@@ -1,0 +1,10 @@
+filament,measurements,truth,answer,first,probability
+DR1,infrared + raman,PET,PET,PET,1.0
+DR1,infrared + dsc,PET,PET,PET,1.0
+DR1,raman + dsc,PET,PET,PET,0.999
+DR2,infrared + raman,PET,PET,PET,1.0
+DR2,infrared + dsc,PET,PET,PET,1.0
+DR2,raman + dsc,PET,PET,PET,0.999
+DR4,infrared + raman,PET,PET,PET,1.0
+DR4,infrared + dsc,PET,PET,PET,0.999
+DR4,raman + dsc,PET,PET,PET,0.998
