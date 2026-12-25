@@ -61,3 +61,17 @@ def test_xps_finds_the_anode():
         y += h * np.exp(-((be - e) / 1.2) ** 2)
     r = xps_elements.identify(be, y + np.random.default_rng(0).normal(0, 5, len(be)))
     assert r["elements"][0][0] == "Ag" and r["source"] == 1253.6
+
+
+def test_bruker_text_file(tmp_path):
+    from agents.metals import uxd
+    p = tmp_path / "a.uxd"
+    p.write_text("; made up\n_START=14.0\n_STEPSIZE=0.05\n_2THETACOUNTS\n   14.0000   120\n   14.0500   131\n", "cp1251")
+    x, y = uxd(p)
+    assert x.tolist() == [14.0, 14.05] and y.tolist() == [120.0, 131.0]
+
+
+def test_russian_steel_names_reach_their_grade():
+    from ident.grade import verdict
+    v = verdict({"Fe": 84.6, "Cr": 13., "C": .2, "Mn": .6, "Si": .6, "Ni": .6, "P": .03, "S": .025})      # 20X13
+    assert v["answer"] == "fits" and v["grades"][0][0] == "420"

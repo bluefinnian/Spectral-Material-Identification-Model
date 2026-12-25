@@ -1,4 +1,4 @@
-"""Measured diffraction patterns of metals and alloys, from open deposits on Zenodo and from the corpus.
+"""Measured diffraction patterns of metals and alloys, from open deposits on Zenodo and Mendeley Data and from the corpus.
 
 usage: python -m agents.metals [fetch|build]      (no argument = both)
 
@@ -53,6 +53,11 @@ XPS = {
     "xps_316l": (20493900, "316L polished and laser textured in air and argon", r"."),
     "xps_in718": (24399683, "Inconel 718 powder, fresh and used seven times", r"xps_|eds_|README|\.zip$"),
     "xps_ti": (18278016, "Titanium 99.99 %, grade 2 and Ti-Nb-Ta-Zr", r"xps|\.zip$"),
+}
+# Mendeley Data asks for a human check, so these are downloaded in a browser and put into data/raw/metals_<name>/ with a _record.json (title, license id, creators) like Zenodo's.
+HAND = {
+    "aa2024_chips": ("https://doi.org/10.17632/zx3nwcmd8h.1", "Aluminium 2024: chips and the powders milled from them"),
+    "b319_ce": ("https://doi.org/10.17632/cvxgw3mm9w.1", "Aluminium casting alloy B319 with 0 to 1 % cerium"),
 }
 # Iron-cobalt samples for laser sparks: figshare 21984989, put by hand into data/raw/metals_libs_feco (the record's interface gives no licence value: training only, not shared).
 dec = lambda s: float(str(s).replace(",", "."))
@@ -109,6 +114,11 @@ def two(p, cols=(0, 1)):
     return np.array(out).T
 
 
+def uxd(p):
+    """Bruker text file: header lines start with _ or ;, then angle and counts."""
+    return np.array([[float(v) for v in ln.split()] for ln in p.read_text("cp1251").splitlines() if re.match(r"\s*\d", ln)]).T
+
+
 def rasc(p):
     t = p.read_text(errors="replace")
     g = lambda k: float(re.search(rf"\*{k}\s*=\s*([-\d.]+)", t)[1])
@@ -126,6 +136,8 @@ def pairs(p, sheet, head):
                 yield n.strip(), q.iloc[:, 0].to_numpy(float), q.iloc[:, 1].to_numpy(float)
 
 
+# The raw label inside each AA2024 file, which decides: file numbers 3 and 4 are swapped against the regime numbers of the deposit. PAV is stearic acid, added so that the powder doesn't weld.
+AA2024 = {"chips": "chips, as cut", "No1": "milled 100 min", "No2": "milled 10 min, then 90 min with stearic acid", "No3": "milled 100 min with stearic acid (regime 4)", "No4": "milled 30 min, then 70 min with stearic acid (regime 3a)"}
 IN718 = {"Ni": 52.5, "Cr": 19, "Fe": 18.5, "Nb": 5.1, "Mo": 3, "Ti": .9, "Al": .5}
 S316 = {"Fe": 66, "Cr": 17, "Ni": 12, "Mo": 2.5, "Mn": 1.5}
 M300 = {"Fe": 67, "Ni": 18.5, "Co": 9, "Mo": 4.8, "Ti": .7}
@@ -229,6 +241,13 @@ def rows(name):
     elif name == "ti64_anodised":
         for p in F(r"XRD/.*\.dat$"):
             yield r(*two(p), CU, p.stem, *TI["Ti64"], state="anodised", surface=True)
+    elif name == "aa2024_chips":       # the deposit says AA2024, the files say D16, its Russian counterpart
+        for p in F(r"\.uxd$"):
+            yield r(*uxd(p), CU, p.stem, "AA2024", {"Al": 93.5, "Cu": 4.4, "Mg": 1.5, "Mn": .6}, "fcc", state=AA2024[p.stem.split("_")[1]])
+    elif name == "b319_ce":            # the tube isn't stated: copper, from the aluminium lines
+        for p, ce in zip(F(r"Figure 7-[a-d]\.xlsx$"), (0, .1, .3, 1.)):
+            q = pd.read_excel(p, header=None).iloc[3:, :2].apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float)
+            yield r(*q.T, CU, f"B319 + {ce} % Ce", "B319", {"Al": 90 - ce, "Si": 6, "Cu": 3.5, "Mg": .3} | ({"Ce": ce} if ce else {}), "fcc", state="cast", other_phases="Si and Al2Cu, normal for this alloy")
 
 
 def corpus_rows():
@@ -287,11 +306,11 @@ def build_xps():
 
 def build():
     out = []
-    for name, (rec, title, _) in SOURCES.items():
+    for name, url in [(k, f"https://zenodo.org/records/{v[0]}") for k, v in SOURCES.items()] + [(k, v[0]) for k, v in HAND.items()]:
         j = json.loads((RAW / f"metals_{name}/_record.json").read_text())["metadata"]
         got = list(rows(name))
         for q in got:
-            out.append(dict(source_id=name, licence_id=j["license"]["id"], url=f"https://zenodo.org/records/{rec}", authors="; ".join(dict.fromkeys(c["name"] for c in j["creators"])),
+            out.append(dict(source_id=name, licence_id=j["license"]["id"], url=url, authors="; ".join(dict.fromkeys(c["name"] for c in j["creators"])),
                             laboratory=next((c["affiliation"] for c in j["creators"] if c.get("affiliation")), "")) | q)
         print(f"{name:18s} {len(got):5d}", flush=True)
     c = list(corpus_rows()); print("corpus", len(c)); out += c
