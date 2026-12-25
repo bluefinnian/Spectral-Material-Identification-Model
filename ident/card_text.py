@@ -256,7 +256,7 @@ These were added for a second measurement, not for a name. Each record is compar
 
 - **The elements plus one refractive index value are a strong pair for inorganic solids.** The table's rows with elements count only materials that share their elements with another material on the list. Where no other material has the same elements, the elements have already settled it. The elements were taken from the formula, so this assumes that EDS or XRF found exactly the right ones, which it often doesn't (see the EDS section). A single value from a refractometer does as well here as the whole curve.
 - **EELS alone gives a shortlist.** The records share few materials, so its rows are thin.
-- **Pyrolysis averages can be tested on polystyrene only.** It is the one plastic that two laboratories measured, 6 runs in all. The products of a second laboratory's pure plastics could not be used, because their spectra are overloaded.
+- **Pyrolysis averages can be tested on polystyrene only.** It is the one plastic that two laboratories measured, 6 runs in all. The products of a second laboratory's pure plastics could not be used, because their spectra are overloaded. Its run averages come from the same overloaded scans, so the polystyrene row above is shaky too.
 
 **Refractive index beside an infrared or Raman spectrum.** Four plastics have an index at 589 nm from two or more laboratories. The index of one laboratory is weighed against the others' values. The filter source is left out, because there the spectrum shows the filter.
 
