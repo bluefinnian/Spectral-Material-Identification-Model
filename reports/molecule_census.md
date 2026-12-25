@@ -61,7 +61,7 @@ Spectra from HMDB, MoNA and the no-derivatives part of MassBank, like all others
 | pigment or paint | tattoo_pigment_ms | Py-GC-MS (EI), one pyrolysis product | 107 |
 | silicone | tattoo_pigment_ms | Py-GC-MS (EI), average of the run | 1 |
 
-No NMR spectrum of a polymer itself was found under a usable licence.
+Eight 13C spectra of plastics themselves (ABS, polypropylene, a polyurethane) were found later. They are in corpus/techniques/nmr_plastics.parquet; see technique_census.md.
 
 ## By material
 

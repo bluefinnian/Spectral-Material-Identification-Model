@@ -97,6 +97,10 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 
 These identify molecules, not solid plastics, so they have their own tables: `corpus/molecules/ms.parquet`, `nmr.parquet`, `molecules.parquet` (with PubChem numbers) and `links.parquet` (which class goes with which monomer, additive or breakdown product). Every spectrum keeps its source, authors, licence and link. [reports/molecule_census.md](reports/molecule_census.md) says what there is and what is missing, `data/molecules/SOURCES.md` lists the licences, and `splits/molecules_*.csv` hold the splits. The spectra are not in git. nmrshiftdb2's licence asks that software relying on its data be open source.
 
+## More techniques
+
+`corpus/techniques/*.parquet` hold 7,227 further spectra and curves: pyrolysis GC-MS, MALDI, electron energy loss, atomic emission, optical constants and UV-Vis, wide-angle X-ray scattering, GPC, and carbon NMR of plastics. [reports/technique_census.md](reports/technique_census.md) says what each one can be used for and how far a single spectrum narrows a material down. `agents/techniques.py` reads the sources, `data/techniques/SOURCES.md` lists the licences, `splits/techniques.csv` holds the groups. The spectra are not in git. The electron energy loss spectra come from the [EELS Data Base](https://eelsdb.eu) under the Open Database License, which also applies to a database made from them.
+
 ## Records from papers
 
 166 PubMed Central papers and 38 deposits belonging to papers are included. `data/papers/papers.csv` lists the PubMed Central papers (DOI, licence, files, methods as the paper states them) and `data/papers/curves.csv` says which columns of which attached file are which material; both were read by hand and checked against known peak positions. `agents/papers.py` turns them into records.

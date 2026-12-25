@@ -1,0 +1,713 @@
+technique,record_id,material,rank,materials_compared
+"Py-GC-MS, average of the run",pe_soil_pygcms-00042,PS,2,54
+"Py-GC-MS, average of the run",alm_pygcms-000066,PS,6,60
+"Py-GC-MS, average of the run",alm_pygcms-000079,PS,4,60
+"Py-GC-MS, average of the run",alm_pygcms-000092,PS,1,60
+"Py-GC-MS, average of the run",alm_pygcms-000105,PS,1,60
+"Py-GC-MS, average of the run",alm_pygcms-000118,PS,1,60
+"EELS, core loss",eelsdb-00024,Al2O3,1,11
+"EELS, core loss",eelsdb-00025,Al2O3,7,12
+"EELS, core loss",eelsdb-00026,Al2O3,1,12
+"EELS, core loss",eelsdb-00027,Al2O3,2,14
+"EELS, core loss",eelsdb-00028,Al2O3,3,14
+"EELS, core loss",eelsdb-00029,Al2O3,1,13
+"EELS, core loss",eelsdb-00031,Al2O3,2,16
+"EELS, core loss",eelsdb-00048,BN,2,70
+"EELS, core loss",eelsdb-00049,BN,3,56
+"EELS, core loss",eelsdb-00050,BN,5,56
+"EELS, core loss",eelsdb-00053,BN,1,12
+"EELS, core loss",eelsdb-00055,BN,3,65
+"EELS, core loss",eelsdb-00056,C,1,59
+"EELS, core loss",eelsdb-00057,C,1,31
+"EELS, core loss",eelsdb-00060,C,2,31
+"EELS, core loss",eelsdb-00068,C,12,29
+"EELS, core loss",eelsdb-00070,C,5,29
+"EELS, core loss",eelsdb-00071,BN,3,16
+"EELS, core loss",eelsdb-00072,BN,1,31
+"EELS, core loss",eelsdb-00088,Co,2,62
+"EELS, core loss",eelsdb-00089,Co,4,20
+"EELS, core loss",eelsdb-00092,Co3O4,60,61
+"EELS, core loss",eelsdb-00094,Co3O4,19,23
+"EELS, core loss",eelsdb-00095,CoO,1,61
+"EELS, core loss",eelsdb-00097,CoO,1,23
+"EELS, core loss",eelsdb-00098,CoO,37,45
+"EELS, core loss",eelsdb-00099,CoO,1,29
+"EELS, core loss",eelsdb-00119,Fe2O3,2,32
+"EELS, core loss",eelsdb-00120,Fe2O3,3,28
+"EELS, core loss",eelsdb-00122,Fe2O3,9,33
+"EELS, core loss",eelsdb-00141,FeTiO3,31,32
+"EELS, core loss",eelsdb-00142,FeTiO3,30,30
+"EELS, core loss",eelsdb-00177,MgO,27,64
+"EELS, core loss",eelsdb-00178,MgO,18,19
+"EELS, core loss",eelsdb-00179,MgO,18,45
+"EELS, core loss",eelsdb-00180,MgO,7,8
+"EELS, core loss",eelsdb-00215,Si3N4,1,72
+"EELS, core loss",eelsdb-00217,Si3N4,3,8
+"EELS, core loss",eelsdb-00218,Si3N4,1,13
+"EELS, core loss",eelsdb-00236,SrTiO3,1,58
+"EELS, core loss",eelsdb-00237,SrTiO3,12,45
+"EELS, core loss",eelsdb-00238,SrTiO3,19,32
+"EELS, core loss",eelsdb-00240,SrTiO3,3,28
+"EELS, core loss",eelsdb-00241,SrTiO3,3,28
+"EELS, core loss",eelsdb-00242,SrTiO3,3,28
+"EELS, core loss",eelsdb-00243,SrTiO3,41,45
+"EELS, core loss",eelsdb-00244,SrTiO3,40,45
+"EELS, core loss",eelsdb-00245,SrTiO3,34,45
+"EELS, core loss",eelsdb-00247,SrTiO3,27,50
+"EELS, core loss",eelsdb-00249,SrTiO3,1,48
+"EELS, core loss",eelsdb-00250,SrTiO3,21,45
+"EELS, core loss",eelsdb-00258,TiO2,46,49
+"EELS, core loss",eelsdb-00260,TiO2,29,29
+"EELS, core loss",eelsdb-00261,TiO2,38,45
+"EELS, core loss",eelsdb-00263,TiO2,28,29
+"EELS, core loss",eelsdb-00264,TiO2,44,45
+"EELS, low loss",eelsdb-00015,SiO2,1,46
+"EELS, low loss",eelsdb-00035,AlN,2,46
+"EELS, low loss",eelsdb-00036,AlN,1,37
+"EELS, low loss",eelsdb-00046,BN,1,37
+"EELS, low loss",eelsdb-00047,BN,5,37
+"EELS, low loss",eelsdb-00051,BN,35,47
+"EELS, low loss",eelsdb-00052,BN,20,47
+"EELS, low loss",eelsdb-00054,BN,1,45
+"EELS, low loss",eelsdb-00058,C,36,46
+"EELS, low loss",eelsdb-00059,C,21,46
+"EELS, low loss",eelsdb-00061,C,23,46
+"EELS, low loss",eelsdb-00065,C,12,47
+"EELS, low loss",eelsdb-00066,C,11,47
+"EELS, low loss",eelsdb-00067,C,11,47
+"EELS, low loss",eelsdb-00069,C,25,47
+"EELS, low loss",eelsdb-00080,CaTiO3,40,47
+"EELS, low loss",eelsdb-00083,CaTiO3,46,47
+"EELS, low loss",eelsdb-00084,CaTiO3,46,47
+"EELS, low loss",eelsdb-00148,Ge,4,47
+"EELS, low loss",eelsdb-00150,Ge,3,47
+"EELS, low loss",eelsdb-00205,Si,2,45
+"EELS, low loss",eelsdb-00206,Si,2,45
+"EELS, low loss",eelsdb-00208,Si,1,46
+"EELS, low loss",eelsdb-00210,Si,1,37
+"EELS, low loss",eelsdb-00211,Si,11,47
+"EELS, low loss",eelsdb-00212,Si,1,47
+"EELS, low loss",eelsdb-00214,Si3N4,8,47
+"EELS, low loss",eelsdb-00216,Si3N4,6,46
+"EELS, low loss",eelsdb-00228,SiO2,1,37
+"EELS, low loss",eelsdb-00229,SiO2,1,37
+"EELS, low loss",eelsdb-00239,SrTiO3,1,47
+"EELS, low loss",eelsdb-00246,SrTiO3,1,45
+"EELS, low loss",eelsdb-00248,SrTiO3,2,40
+"EELS, low loss",eelsdb-00256,TiO2,7,37
+"EELS, low loss",eelsdb-00257,TiO2,36,47
+"EELS, low loss",eelsdb-00259,TiO2,29,45
+"EELS, low loss",eelsdb-00262,TiO2,3,45
+"Optical constants (n, k)",refractiveindex-00003,soda-lime,3,336
+"Optical constants (n, k)",refractiveindex-00004,soda-lime,1,336
+"Optical constants (n, k)",refractiveindex-00007,soda-lime,3,342
+"Optical constants (n, k)",refractiveindex-00008,soda-lime,3,342
+"Optical constants (n, k)",refractiveindex-00009,soda-lime,3,342
+"Optical constants (n, k)",refractiveindex-00010,soda-lime,3,342
+"Optical constants (n, k)",refractiveindex-00011,soda-lime,3,342
+"Optical constants (n, k)",refractiveindex-00012,soda-lime,10,340
+"Optical constants (n, k)",refractiveindex-00013,soda-lime,10,340
+"Optical constants (n, k)",refractiveindex-00014,soda-lime,10,340
+"Optical constants (n, k)",refractiveindex-00017,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00019,Ag,2,341
+"Optical constants (n, k)",refractiveindex-00020,Ag,1,341
+"Optical constants (n, k)",refractiveindex-00021,Ag,1,341
+"Optical constants (n, k)",refractiveindex-00022,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00023,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00024,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00025,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00026,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00027,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00028,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00029,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00034,Ag,1,340
+"Optical constants (n, k)",refractiveindex-00036,Ag,1,340
+"Optical constants (n, k)",refractiveindex-00037,Ag,1,342
+"Optical constants (n, k)",refractiveindex-00054,Al,9,342
+"Optical constants (n, k)",refractiveindex-00055,Al,1,342
+"Optical constants (n, k)",refractiveindex-00058,Al,3,342
+"Optical constants (n, k)",refractiveindex-00062,Al,1,341
+"Optical constants (n, k)",refractiveindex-00063,Al2O3,3,342
+"Optical constants (n, k)",refractiveindex-00064,Al2O3,8,341
+"Optical constants (n, k)",refractiveindex-00067,Al2O3,14,340
+"Optical constants (n, k)",refractiveindex-00068,Al2O3,13,340
+"Optical constants (n, k)",refractiveindex-00069,Al2O3,13,340
+"Optical constants (n, k)",refractiveindex-00070,Al2O3,14,334
+"Optical constants (n, k)",refractiveindex-00071,Al2O3,5,334
+"Optical constants (n, k)",refractiveindex-00072,Al2O3,233,334
+"Optical constants (n, k)",refractiveindex-00073,Al2O3,6,341
+"Optical constants (n, k)",refractiveindex-00074,Al2O3,13,342
+"Optical constants (n, k)",refractiveindex-00078,AlN,22,342
+"Optical constants (n, k)",refractiveindex-00081,AlN,30,342
+"Optical constants (n, k)",refractiveindex-00082,AlN,22,342
+"Optical constants (n, k)",refractiveindex-00085,AlSb,1,340
+"Optical constants (n, k)",refractiveindex-00086,AlSb,1,342
+"Optical constants (n, k)",refractiveindex-00087,AlSb,1,342
+"Optical constants (n, k)",refractiveindex-00120,Au,1,342
+"Optical constants (n, k)",refractiveindex-00122,Au,1,341
+"Optical constants (n, k)",refractiveindex-00123,Au,1,341
+"Optical constants (n, k)",refractiveindex-00124,Au,1,342
+"Optical constants (n, k)",refractiveindex-00125,Au,1,342
+"Optical constants (n, k)",refractiveindex-00126,Au,1,342
+"Optical constants (n, k)",refractiveindex-00127,Au,1,342
+"Optical constants (n, k)",refractiveindex-00128,Au,1,342
+"Optical constants (n, k)",refractiveindex-00129,Au,1,342
+"Optical constants (n, k)",refractiveindex-00130,Au,1,342
+"Optical constants (n, k)",refractiveindex-00131,Au,1,342
+"Optical constants (n, k)",refractiveindex-00132,Au,1,342
+"Optical constants (n, k)",refractiveindex-00133,Au,1,342
+"Optical constants (n, k)",refractiveindex-00134,Au,1,342
+"Optical constants (n, k)",refractiveindex-00135,Au,1,342
+"Optical constants (n, k)",refractiveindex-00136,Au,1,342
+"Optical constants (n, k)",refractiveindex-00137,Au,1,342
+"Optical constants (n, k)",refractiveindex-00138,Au,1,342
+"Optical constants (n, k)",refractiveindex-00139,Au,1,342
+"Optical constants (n, k)",refractiveindex-00140,Au,1,342
+"Optical constants (n, k)",refractiveindex-00141,Au,1,342
+"Optical constants (n, k)",refractiveindex-00142,Au,1,342
+"Optical constants (n, k)",refractiveindex-00146,Au,2,342
+"Optical constants (n, k)",refractiveindex-00147,Au,1,342
+"Optical constants (n, k)",refractiveindex-00148,Au,1,342
+"Optical constants (n, k)",refractiveindex-00150,Au,3,340
+"Optical constants (n, k)",refractiveindex-00152,Au,1,342
+"Optical constants (n, k)",refractiveindex-00153,Au,1,342
+"Optical constants (n, k)",refractiveindex-00154,Au,5,342
+"Optical constants (n, k)",refractiveindex-00155,Au,1,342
+"Optical constants (n, k)",refractiveindex-00156,Au,3,342
+"Optical constants (n, k)",refractiveindex-00157,Au,1,342
+"Optical constants (n, k)",refractiveindex-00161,BN,47,342
+"Optical constants (n, k)",refractiveindex-00162,BN,16,342
+"Optical constants (n, k)",refractiveindex-00165,BN,16,342
+"Optical constants (n, k)",refractiveindex-00166,BN,15,342
+"Optical constants (n, k)",refractiveindex-00167,BN,2,342
+"Optical constants (n, k)",refractiveindex-00168,BN,56,342
+"Optical constants (n, k)",refractiveindex-00169,BN,6,342
+"Optical constants (n, k)",refractiveindex-00170,BN,25,336
+"Optical constants (n, k)",refractiveindex-00171,BN,1,336
+"Optical constants (n, k)",refractiveindex-00173,BaB2O4,1,342
+"Optical constants (n, k)",refractiveindex-00174,BaB2O4,1,342
+"Optical constants (n, k)",refractiveindex-00175,BaB2O4,1,342
+"Optical constants (n, k)",refractiveindex-00176,BaB2O4,2,342
+"Optical constants (n, k)",refractiveindex-00184,BaF2,1,322
+"Optical constants (n, k)",refractiveindex-00185,BaF2,1,340
+"Optical constants (n, k)",refractiveindex-00186,BaF2,10,334
+"Optical constants (n, k)",refractiveindex-00187,BaF2,4,342
+"Optical constants (n, k)",refractiveindex-00188,BaF2,1,342
+"Optical constants (n, k)",refractiveindex-00189,BaF2,4,342
+"Optical constants (n, k)",refractiveindex-00204,BaTiO3,24,342
+"Optical constants (n, k)",refractiveindex-00205,BaTiO3,19,342
+"Optical constants (n, k)",refractiveindex-00206,BaTiO3,27,342
+"Optical constants (n, k)",refractiveindex-00209,BaTiO3,82,342
+"Optical constants (n, k)",refractiveindex-00210,BaTiO3,85,342
+"Optical constants (n, k)",refractiveindex-00211,BaTiO3,57,342
+"Optical constants (n, k)",refractiveindex-00223,Bi,63,342
+"Optical constants (n, k)",refractiveindex-00225,Bi,30,340
+"Optical constants (n, k)",refractiveindex-00228,Bi2Se3,1,336
+"Optical constants (n, k)",refractiveindex-00229,Bi2Se3,1,341
+"Optical constants (n, k)",refractiveindex-00230,Bi2Se3,44,341
+"Optical constants (n, k)",refractiveindex-00231,Bi2Se3,1,341
+"Optical constants (n, k)",refractiveindex-00232,Bi2Se3,1,341
+"Optical constants (n, k)",refractiveindex-00233,Bi2Se3,1,341
+"Optical constants (n, k)",refractiveindex-00242,C,1,342
+"Optical constants (n, k)",refractiveindex-00246,C,1,341
+"Optical constants (n, k)",refractiveindex-00247,C,3,336
+"Optical constants (n, k)",refractiveindex-00248,C,5,336
+"Optical constants (n, k)",refractiveindex-00249,C,7,336
+"Optical constants (n, k)",refractiveindex-00250,C,2,342
+"Optical constants (n, k)",refractiveindex-00251,C,11,341
+"Optical constants (n, k)",refractiveindex-00252,C,1,342
+"Optical constants (n, k)",refractiveindex-00253,C,1,342
+"Optical constants (n, k)",refractiveindex-00254,C,2,334
+"Optical constants (n, k)",refractiveindex-00255,C,2,334
+"Optical constants (n, k)",refractiveindex-00256,C,1,334
+"Optical constants (n, k)",refractiveindex-00257,C,4,334
+"Optical constants (n, k)",refractiveindex-00258,C,3,334
+"Optical constants (n, k)",refractiveindex-00259,C,2,334
+"Optical constants (n, k)",refractiveindex-00260,C,1,334
+"Optical constants (n, k)",refractiveindex-00261,C,1,341
+"Optical constants (n, k)",refractiveindex-00262,C,1,341
+"Optical constants (n, k)",refractiveindex-00263,C,124,341
+"Optical constants (n, k)",refractiveindex-00264,C,1,341
+"Optical constants (n, k)",refractiveindex-00265,C,117,341
+"Optical constants (n, k)",refractiveindex-00266,C,1,341
+"Optical constants (n, k)",refractiveindex-00267,C,1,341
+"Optical constants (n, k)",refractiveindex-00268,C,1,342
+"Optical constants (n, k)",refractiveindex-00269,C,1,341
+"Optical constants (n, k)",refractiveindex-00270,C,1,342
+"Optical constants (n, k)",refractiveindex-00274,CS2,1,329
+"Optical constants (n, k)",refractiveindex-00275,CS2,1,342
+"Optical constants (n, k)",refractiveindex-00286,CaF2,1,342
+"Optical constants (n, k)",refractiveindex-00287,CaF2,1,342
+"Optical constants (n, k)",refractiveindex-00289,CaF2,1,322
+"Optical constants (n, k)",refractiveindex-00290,CaF2,1,340
+"Optical constants (n, k)",refractiveindex-00291,CaF2,2,342
+"Optical constants (n, k)",refractiveindex-00292,CaF2,1,342
+"Optical constants (n, k)",refractiveindex-00293,CaF2,5,342
+"Optical constants (n, k)",refractiveindex-00321,CdS,3,341
+"Optical constants (n, k)",refractiveindex-00322,CdS,4,341
+"Optical constants (n, k)",refractiveindex-00323,CdS,10,340
+"Optical constants (n, k)",refractiveindex-00331,CdTe,1,340
+"Optical constants (n, k)",refractiveindex-00336,CdTe,1,340
+"Optical constants (n, k)",refractiveindex-00339,Co,44,342
+"Optical constants (n, k)",refractiveindex-00341,Co,14,340
+"Optical constants (n, k)",refractiveindex-00342,Cr,35,342
+"Optical constants (n, k)",refractiveindex-00345,Cr,9,342
+"Optical constants (n, k)",refractiveindex-00350,CsBr,1,322
+"Optical constants (n, k)",refractiveindex-00351,CsBr,9,334
+"Optical constants (n, k)",refractiveindex-00352,CsBr,1,342
+"Optical constants (n, k)",refractiveindex-00355,CsI,1,322
+"Optical constants (n, k)",refractiveindex-00356,CsI,21,334
+"Optical constants (n, k)",refractiveindex-00357,CsI,1,342
+"Optical constants (n, k)",refractiveindex-00360,Cu,1,342
+"Optical constants (n, k)",refractiveindex-00362,Cu,1,342
+"Optical constants (n, k)",refractiveindex-00363,Cu,1,342
+"Optical constants (n, k)",refractiveindex-00364,Cu,1,342
+"Optical constants (n, k)",refractiveindex-00366,Cu,2,334
+"Optical constants (n, k)",refractiveindex-00371,Cu,13,340
+"Optical constants (n, k)",refractiveindex-00388,Fe,8,342
+"Optical constants (n, k)",refractiveindex-00390,Fe,13,334
+"Optical constants (n, k)",refractiveindex-00392,Fe,27,340
+"Optical constants (n, k)",refractiveindex-00396,GaAs,2,340
+"Optical constants (n, k)",refractiveindex-00397,GaAs,1,342
+"Optical constants (n, k)",refractiveindex-00402,GaAs,1,341
+"Optical constants (n, k)",refractiveindex-00404,GaAs,1,342
+"Optical constants (n, k)",refractiveindex-00405,GaAs,1,342
+"Optical constants (n, k)",refractiveindex-00407,GaAs,1,341
+"Optical constants (n, k)",refractiveindex-00409,GaN,16,342
+"Optical constants (n, k)",refractiveindex-00410,GaN,4,342
+"Optical constants (n, k)",refractiveindex-00411,GaN,12,342
+"Optical constants (n, k)",refractiveindex-00412,GaN,3,342
+"Optical constants (n, k)",refractiveindex-00413,GaN,12,342
+"Optical constants (n, k)",refractiveindex-00414,GaP,1,340
+"Optical constants (n, k)",refractiveindex-00415,GaP,1,342
+"Optical constants (n, k)",refractiveindex-00417,GaP,1,341
+"Optical constants (n, k)",refractiveindex-00418,GaP,1,342
+"Optical constants (n, k)",refractiveindex-00424,GaSb,2,340
+"Optical constants (n, k)",refractiveindex-00425,GaSb,2,342
+"Optical constants (n, k)",refractiveindex-00426,GaSb,2,342
+"Optical constants (n, k)",refractiveindex-00434,Ge,14,341
+"Optical constants (n, k)",refractiveindex-00435,Ge,38,341
+"Optical constants (n, k)",refractiveindex-00436,Ge,1,342
+"Optical constants (n, k)",refractiveindex-00438,Ge,9,341
+"Optical constants (n, k)",refractiveindex-00439,Ge,248,341
+"Optical constants (n, k)",refractiveindex-00441,Ge,1,341
+"Optical constants (n, k)",refractiveindex-00452,Ge,1,342
+"Optical constants (n, k)",refractiveindex-00455,GeO2,16,342
+"Optical constants (n, k)",refractiveindex-00456,GeO2,17,342
+"Optical constants (n, k)",refractiveindex-00467,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00468,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00469,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00470,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00471,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00472,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00474,H2O,5,342
+"Optical constants (n, k)",refractiveindex-00475,H2O,5,342
+"Optical constants (n, k)",refractiveindex-00476,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00477,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00478,H2O,5,342
+"Optical constants (n, k)",refractiveindex-00479,H2O,5,342
+"Optical constants (n, k)",refractiveindex-00480,H2O,5,342
+"Optical constants (n, k)",refractiveindex-00481,H2O,5,342
+"Optical constants (n, k)",refractiveindex-00486,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00488,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00489,H2O,1,342
+"Optical constants (n, k)",refractiveindex-00490,He,1,337
+"Optical constants (n, k)",refractiveindex-00492,He,1,342
+"Optical constants (n, k)",refractiveindex-00496,HfO2,33,342
+"Optical constants (n, k)",refractiveindex-00497,HfO2,25,342
+"Optical constants (n, k)",refractiveindex-00498,HfO2,17,341
+"Optical constants (n, k)",refractiveindex-00513,InAs,1,340
+"Optical constants (n, k)",refractiveindex-00514,InAs,1,342
+"Optical constants (n, k)",refractiveindex-00516,InP,4,340
+"Optical constants (n, k)",refractiveindex-00517,InP,4,342
+"Optical constants (n, k)",refractiveindex-00520,InSb,1,340
+"Optical constants (n, k)",refractiveindex-00521,InSb,1,342
+"Optical constants (n, k)",refractiveindex-00522,InSb,1,342
+"Optical constants (n, k)",refractiveindex-00525,Ir,3,342
+"Optical constants (n, k)",refractiveindex-00526,Ir,1,342
+"Optical constants (n, k)",refractiveindex-00527,Ir,1,342
+"Optical constants (n, k)",refractiveindex-00536,KCl,10,322
+"Optical constants (n, k)",refractiveindex-00537,KCl,5,334
+"Optical constants (n, k)",refractiveindex-00542,KNbO3,1,342
+"Optical constants (n, k)",refractiveindex-00543,KNbO3,1,342
+"Optical constants (n, k)",refractiveindex-00544,KNbO3,1,342
+"Optical constants (n, k)",refractiveindex-00545,KNbO3,1,342
+"Optical constants (n, k)",refractiveindex-00546,KNbO3,1,342
+"Optical constants (n, k)",refractiveindex-00547,KNbO3,1,342
+"Optical constants (n, k)",refractiveindex-00568,LaF3,73,341
+"Optical constants (n, k)",refractiveindex-00571,LaF3,44,341
+"Optical constants (n, k)",refractiveindex-00573,Li,1,341
+"Optical constants (n, k)",refractiveindex-00574,Li,1,340
+"Optical constants (n, k)",refractiveindex-00575,Li,1,340
+"Optical constants (n, k)",refractiveindex-00576,Li,2,342
+"Optical constants (n, k)",refractiveindex-00598,Lu2O3,2,342
+"Optical constants (n, k)",refractiveindex-00600,Lu2O3,3,342
+"Optical constants (n, k)",refractiveindex-00604,Mg,4,342
+"Optical constants (n, k)",refractiveindex-00605,Mg,7,337
+"Optical constants (n, k)",refractiveindex-00607,MgAl2O4,1,341
+"Optical constants (n, k)",refractiveindex-00608,MgAl2O4,1,342
+"Optical constants (n, k)",refractiveindex-00609,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00610,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00611,MgF2,2,341
+"Optical constants (n, k)",refractiveindex-00612,MgF2,1,322
+"Optical constants (n, k)",refractiveindex-00613,MgF2,1,322
+"Optical constants (n, k)",refractiveindex-00614,MgF2,25,341
+"Optical constants (n, k)",refractiveindex-00615,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00616,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00617,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00618,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00619,MgF2,1,342
+"Optical constants (n, k)",refractiveindex-00620,MgF2,2,342
+"Optical constants (n, k)",refractiveindex-00622,MgO,7,342
+"Optical constants (n, k)",refractiveindex-00623,MgO,7,342
+"Optical constants (n, k)",refractiveindex-00624,MgO,2,340
+"Optical constants (n, k)",refractiveindex-00625,Mn,3,342
+"Optical constants (n, k)",refractiveindex-00626,Mn,3,334
+"Optical constants (n, k)",refractiveindex-00628,Mo,30,342
+"Optical constants (n, k)",refractiveindex-00630,Mo,7,334
+"Optical constants (n, k)",refractiveindex-00632,Mo,31,340
+"Optical constants (n, k)",refractiveindex-00635,MoO3,14,342
+"Optical constants (n, k)",refractiveindex-00636,MoO3,50,342
+"Optical constants (n, k)",refractiveindex-00637,MoO3,66,342
+"Optical constants (n, k)",refractiveindex-00638,MoO3,93,340
+"Optical constants (n, k)",refractiveindex-00639,MoO3,2,342
+"Optical constants (n, k)",refractiveindex-00643,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00644,MoS2,1,336
+"Optical constants (n, k)",refractiveindex-00645,MoS2,1,336
+"Optical constants (n, k)",refractiveindex-00646,MoS2,1,336
+"Optical constants (n, k)",refractiveindex-00647,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00648,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00649,MoS2,3,342
+"Optical constants (n, k)",refractiveindex-00650,MoS2,5,342
+"Optical constants (n, k)",refractiveindex-00652,MoS2,2,342
+"Optical constants (n, k)",refractiveindex-00653,MoS2,20,342
+"Optical constants (n, k)",refractiveindex-00654,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00655,MoS2,5,337
+"Optical constants (n, k)",refractiveindex-00656,MoS2,1,337
+"Optical constants (n, k)",refractiveindex-00657,MoS2,3,341
+"Optical constants (n, k)",refractiveindex-00658,MoS2,1,341
+"Optical constants (n, k)",refractiveindex-00659,MoS2,1,341
+"Optical constants (n, k)",refractiveindex-00660,MoS2,5,341
+"Optical constants (n, k)",refractiveindex-00661,MoS2,5,341
+"Optical constants (n, k)",refractiveindex-00662,MoS2,1,341
+"Optical constants (n, k)",refractiveindex-00663,MoS2,1,341
+"Optical constants (n, k)",refractiveindex-00664,MoS2,1,341
+"Optical constants (n, k)",refractiveindex-00665,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00666,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00667,MoS2,1,342
+"Optical constants (n, k)",refractiveindex-00668,MoS2,2,342
+"Optical constants (n, k)",refractiveindex-00669,MoS2,5,338
+"Optical constants (n, k)",refractiveindex-00670,MoS2,1,336
+"Optical constants (n, k)",refractiveindex-00671,MoS2,1,336
+"Optical constants (n, k)",refractiveindex-00672,MoSe2,1,342
+"Optical constants (n, k)",refractiveindex-00673,MoSe2,1,342
+"Optical constants (n, k)",refractiveindex-00674,MoSe2,1,342
+"Optical constants (n, k)",refractiveindex-00675,MoSe2,1,342
+"Optical constants (n, k)",refractiveindex-00676,MoSe2,2,337
+"Optical constants (n, k)",refractiveindex-00677,MoSe2,1,337
+"Optical constants (n, k)",refractiveindex-00678,MoSe2,1,342
+"Optical constants (n, k)",refractiveindex-00679,MoSe2,1,342
+"Optical constants (n, k)",refractiveindex-00680,MoSe2,5,336
+"Optical constants (n, k)",refractiveindex-00681,MoSe2,1,336
+"Optical constants (n, k)",refractiveindex-00682,MoTe2,6,342
+"Optical constants (n, k)",refractiveindex-00683,MoTe2,177,337
+"Optical constants (n, k)",refractiveindex-00684,MoTe2,5,337
+"Optical constants (n, k)",refractiveindex-00693,Na,1,341
+"Optical constants (n, k)",refractiveindex-00694,Na,1,341
+"Optical constants (n, k)",refractiveindex-00697,Na,1,338
+"Optical constants (n, k)",refractiveindex-00700,NaCl,4,322
+"Optical constants (n, k)",refractiveindex-00701,NaCl,2,334
+"Optical constants (n, k)",refractiveindex-00705,Nb,11,341
+"Optical constants (n, k)",refractiveindex-00706,Nb,9,341
+"Optical constants (n, k)",refractiveindex-00707,Nb,9,341
+"Optical constants (n, k)",refractiveindex-00708,Nb,7,342
+"Optical constants (n, k)",refractiveindex-00710,Nb2O5,1,341
+"Optical constants (n, k)",refractiveindex-00711,Nb2O5,7,342
+"Optical constants (n, k)",refractiveindex-00712,Nb2O5,16,342
+"Optical constants (n, k)",refractiveindex-00713,Nb2O5,1,342
+"Optical constants (n, k)",refractiveindex-00719,Ni,49,342
+"Optical constants (n, k)",refractiveindex-00724,Ni,10,340
+"Optical constants (n, k)",refractiveindex-00731,Pb,14,341
+"Optical constants (n, k)",refractiveindex-00733,Pb,17,341
+"Optical constants (n, k)",refractiveindex-00734,Pb,15,340
+"Optical constants (n, k)",refractiveindex-00735,Pb,15,340
+"Optical constants (n, k)",refractiveindex-00738,Pb,14,340
+"Optical constants (n, k)",refractiveindex-00753,Pd,1,342
+"Optical constants (n, k)",refractiveindex-00754,Pd,1,337
+"Optical constants (n, k)",refractiveindex-00758,Pd,10,340
+"Optical constants (n, k)",refractiveindex-00769,PtSe2,36,336
+"Optical constants (n, k)",refractiveindex-00770,PtSe2,19,342
+"Optical constants (n, k)",refractiveindex-00771,PtSe2,21,342
+"Optical constants (n, k)",refractiveindex-00772,PtSe2,34,342
+"Optical constants (n, k)",refractiveindex-00773,PtSe2,22,342
+"Optical constants (n, k)",refractiveindex-00774,PtSe2,21,342
+"Optical constants (n, k)",refractiveindex-00775,PtSe2,19,342
+"Optical constants (n, k)",refractiveindex-00776,PtSe2,19,342
+"Optical constants (n, k)",refractiveindex-00777,PtSe2,17,342
+"Optical constants (n, k)",refractiveindex-00778,PtSe2,19,342
+"Optical constants (n, k)",refractiveindex-00779,PtSe2,20,342
+"Optical constants (n, k)",refractiveindex-00796,Rh,44,342
+"Optical constants (n, k)",refractiveindex-00799,Rh,27,342
+"Optical constants (n, k)",refractiveindex-00804,Sc2O3,51,342
+"Optical constants (n, k)",refractiveindex-00805,Sc2O3,36,342
+"Optical constants (n, k)",refractiveindex-00812,Si,1,342
+"Optical constants (n, k)",refractiveindex-00815,Si,1,341
+"Optical constants (n, k)",refractiveindex-00816,Si,1,341
+"Optical constants (n, k)",refractiveindex-00817,Si,1,341
+"Optical constants (n, k)",refractiveindex-00818,Si,1,341
+"Optical constants (n, k)",refractiveindex-00819,Si,1,341
+"Optical constants (n, k)",refractiveindex-00820,Si,1,341
+"Optical constants (n, k)",refractiveindex-00821,Si,1,341
+"Optical constants (n, k)",refractiveindex-00822,Si,1,341
+"Optical constants (n, k)",refractiveindex-00823,Si,1,341
+"Optical constants (n, k)",refractiveindex-00824,Si,2,341
+"Optical constants (n, k)",refractiveindex-00825,Si,1,341
+"Optical constants (n, k)",refractiveindex-00826,Si,1,341
+"Optical constants (n, k)",refractiveindex-00827,Si,1,341
+"Optical constants (n, k)",refractiveindex-00828,Si,2,341
+"Optical constants (n, k)",refractiveindex-00829,Si,1,342
+"Optical constants (n, k)",refractiveindex-00830,Si,1,342
+"Optical constants (n, k)",refractiveindex-00831,Si,1,341
+"Optical constants (n, k)",refractiveindex-00832,Si,2,342
+"Optical constants (n, k)",refractiveindex-00833,Si,2,342
+"Optical constants (n, k)",refractiveindex-00834,Si,1,342
+"Optical constants (n, k)",refractiveindex-00835,Si,2,342
+"Optical constants (n, k)",refractiveindex-00836,Si,1,342
+"Optical constants (n, k)",refractiveindex-00851,Si,6,342
+"Optical constants (n, k)",refractiveindex-00853,Si,1,342
+"Optical constants (n, k)",refractiveindex-00860,Si,2,342
+"Optical constants (n, k)",refractiveindex-00861,Si,1,342
+"Optical constants (n, k)",refractiveindex-00862,Si,1,342
+"Optical constants (n, k)",refractiveindex-00863,Si,1,342
+"Optical constants (n, k)",refractiveindex-00864,Si,1,342
+"Optical constants (n, k)",refractiveindex-00865,Si,2,342
+"Optical constants (n, k)",refractiveindex-00866,Si,2,342
+"Optical constants (n, k)",refractiveindex-00867,Si,2,342
+"Optical constants (n, k)",refractiveindex-00868,Si,2,342
+"Optical constants (n, k)",refractiveindex-00869,Si,1,341
+"Optical constants (n, k)",refractiveindex-00870,Si,1,341
+"Optical constants (n, k)",refractiveindex-00871,Si,1,341
+"Optical constants (n, k)",refractiveindex-00872,Si,1,341
+"Optical constants (n, k)",refractiveindex-00873,Si,2,341
+"Optical constants (n, k)",refractiveindex-00874,Si3N4,1,342
+"Optical constants (n, k)",refractiveindex-00876,Si3N4,6,342
+"Optical constants (n, k)",refractiveindex-00877,Si3N4,1,342
+"Optical constants (n, k)",refractiveindex-00878,Si3N4,35,340
+"Optical constants (n, k)",refractiveindex-00879,Si3N4,11,340
+"Optical constants (n, k)",refractiveindex-00880,Si3N4,22,340
+"Optical constants (n, k)",refractiveindex-00883,SiC,40,341
+"Optical constants (n, k)",refractiveindex-00887,SiC,87,341
+"Optical constants (n, k)",refractiveindex-00888,SiC,99,341
+"Optical constants (n, k)",refractiveindex-00889,SiC,91,341
+"Optical constants (n, k)",refractiveindex-00890,SiC,99,341
+"Optical constants (n, k)",refractiveindex-00893,SiO2,1,342
+"Optical constants (n, k)",refractiveindex-00894,SiO2,3,341
+"Optical constants (n, k)",refractiveindex-00895,SiO2,3,341
+"Optical constants (n, k)",refractiveindex-00896,SiO2,1,341
+"Optical constants (n, k)",refractiveindex-00897,SiO2,4,342
+"Optical constants (n, k)",refractiveindex-00898,SiO2,1,341
+"Optical constants (n, k)",refractiveindex-00899,SiO2,1,341
+"Optical constants (n, k)",refractiveindex-00901,SiO2,2,342
+"Optical constants (n, k)",refractiveindex-00902,SiO2,1,340
+"Optical constants (n, k)",refractiveindex-00905,SiO2,1,342
+"Optical constants (n, k)",refractiveindex-00906,SiO2,1,342
+"Optical constants (n, k)",refractiveindex-00907,SiO2,4,341
+"Optical constants (n, k)",refractiveindex-00921,SrF2,1,341
+"Optical constants (n, k)",refractiveindex-00923,SrF2,1,322
+"Optical constants (n, k)",refractiveindex-00924,SrF2,56,341
+"Optical constants (n, k)",refractiveindex-00927,SrTiO3,48,336
+"Optical constants (n, k)",refractiveindex-00928,SrTiO3,106,342
+"Optical constants (n, k)",refractiveindex-00929,SrTiO3,85,342
+"Optical constants (n, k)",refractiveindex-00936,Ta2O5,7,342
+"Optical constants (n, k)",refractiveindex-00937,Ta2O5,4,342
+"Optical constants (n, k)",refractiveindex-00938,Ta2O5,3,342
+"Optical constants (n, k)",refractiveindex-00939,Ta2O5,7,342
+"Optical constants (n, k)",refractiveindex-00940,Ta2O5,2,342
+"Optical constants (n, k)",refractiveindex-00941,Ta2O5,1,342
+"Optical constants (n, k)",refractiveindex-00942,Ta2O5,2,342
+"Optical constants (n, k)",refractiveindex-00943,Ta2O5,3,342
+"Optical constants (n, k)",refractiveindex-00944,Ta2O5,1,342
+"Optical constants (n, k)",refractiveindex-00945,Ta2O5,17,342
+"Optical constants (n, k)",refractiveindex-00946,Ta2O5,22,342
+"Optical constants (n, k)",refractiveindex-00947,Ta2O5,14,342
+"Optical constants (n, k)",refractiveindex-00948,Ta2O5,3,341
+"Optical constants (n, k)",refractiveindex-00949,Ta2O5,2,341
+"Optical constants (n, k)",refractiveindex-00950,Ta2O5,1,342
+"Optical constants (n, k)",refractiveindex-00951,Ta2O5,2,341
+"Optical constants (n, k)",refractiveindex-00956,Tb3Ga5O12,1,341
+"Optical constants (n, k)",refractiveindex-00957,Tb3Ga5O12,1,342
+"Optical constants (n, k)",refractiveindex-00960,Te,27,341
+"Optical constants (n, k)",refractiveindex-00961,Te,50,340
+"Optical constants (n, k)",refractiveindex-00962,Te,33,340
+"Optical constants (n, k)",refractiveindex-00968,Ti,11,342
+"Optical constants (n, k)",refractiveindex-00969,Ti,13,342
+"Optical constants (n, k)",refractiveindex-00971,Ti,7,337
+"Optical constants (n, k)",refractiveindex-00975,Ti,32,340
+"Optical constants (n, k)",refractiveindex-00981,TiN,1,342
+"Optical constants (n, k)",refractiveindex-00982,TiN,1,339
+"Optical constants (n, k)",refractiveindex-00983,TiN,1,342
+"Optical constants (n, k)",refractiveindex-00984,TiN,3,342
+"Optical constants (n, k)",refractiveindex-00985,TiN,2,342
+"Optical constants (n, k)",refractiveindex-00986,TiN,1,342
+"Optical constants (n, k)",refractiveindex-00987,TiN,30,342
+"Optical constants (n, k)",refractiveindex-00989,TiO2,1,336
+"Optical constants (n, k)",refractiveindex-00990,TiO2,1,336
+"Optical constants (n, k)",refractiveindex-00991,TiO2,1,342
+"Optical constants (n, k)",refractiveindex-00992,TiO2,1,342
+"Optical constants (n, k)",refractiveindex-00993,TiO2,19,341
+"Optical constants (n, k)",refractiveindex-00994,TiO2,3,342
+"Optical constants (n, k)",refractiveindex-00995,TiO2,8,342
+"Optical constants (n, k)",refractiveindex-00997,TiO2,38,340
+"Optical constants (n, k)",refractiveindex-00998,TiO2,1,342
+"Optical constants (n, k)",refractiveindex-00999,TiO2,1,342
+"Optical constants (n, k)",refractiveindex-01004,V,17,342
+"Optical constants (n, k)",refractiveindex-01005,V,27,337
+"Optical constants (n, k)",refractiveindex-01007,V,48,340
+"Optical constants (n, k)",refractiveindex-01023,W,341,342
+"Optical constants (n, k)",refractiveindex-01025,W,46,340
+"Optical constants (n, k)",refractiveindex-01028,WS2,24,336
+"Optical constants (n, k)",refractiveindex-01029,WS2,1,342
+"Optical constants (n, k)",refractiveindex-01030,WS2,1,342
+"Optical constants (n, k)",refractiveindex-01031,WS2,3,342
+"Optical constants (n, k)",refractiveindex-01032,WS2,1,342
+"Optical constants (n, k)",refractiveindex-01033,WS2,11,337
+"Optical constants (n, k)",refractiveindex-01034,WS2,1,337
+"Optical constants (n, k)",refractiveindex-01035,WS2,9,342
+"Optical constants (n, k)",refractiveindex-01036,WS2,1,342
+"Optical constants (n, k)",refractiveindex-01037,WS2,10,336
+"Optical constants (n, k)",refractiveindex-01038,WS2,6,336
+"Optical constants (n, k)",refractiveindex-01039,WSe2,7,336
+"Optical constants (n, k)",refractiveindex-01040,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01041,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01042,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01043,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01044,WSe2,5,342
+"Optical constants (n, k)",refractiveindex-01045,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01046,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01047,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01049,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01050,WSe2,4,337
+"Optical constants (n, k)",refractiveindex-01051,WSe2,1,337
+"Optical constants (n, k)",refractiveindex-01052,WSe2,4,342
+"Optical constants (n, k)",refractiveindex-01053,WSe2,1,342
+"Optical constants (n, k)",refractiveindex-01054,WSe2,3,336
+"Optical constants (n, k)",refractiveindex-01055,WSe2,1,336
+"Optical constants (n, k)",refractiveindex-01082,Y3Al5O12,2,336
+"Optical constants (n, k)",refractiveindex-01083,Y3Al5O12,1,341
+"Optical constants (n, k)",refractiveindex-01084,Y3Al5O12,1,341
+"Optical constants (n, k)",refractiveindex-01085,Y3Al5O12,1,339
+"Optical constants (n, k)",refractiveindex-01104,Zn,310,334
+"Optical constants (n, k)",refractiveindex-01106,Zn,340,340
+"Optical constants (n, k)",refractiveindex-01133,ZnO,57,341
+"Optical constants (n, k)",refractiveindex-01135,ZnO,54,336
+"Optical constants (n, k)",refractiveindex-01136,ZnO,52,336
+"Optical constants (n, k)",refractiveindex-01137,ZnO,31,334
+"Optical constants (n, k)",refractiveindex-01138,ZnO,29,340
+"Optical constants (n, k)",refractiveindex-01139,ZnS,1,341
+"Optical constants (n, k)",refractiveindex-01140,ZnS,1,336
+"Optical constants (n, k)",refractiveindex-01141,ZnS,1,342
+"Optical constants (n, k)",refractiveindex-01142,ZnS,6,342
+"Optical constants (n, k)",refractiveindex-01143,ZnS,2,334
+"Optical constants (n, k)",refractiveindex-01144,ZnSe,4,340
+"Optical constants (n, k)",refractiveindex-01145,ZnSe,9,341
+"Optical constants (n, k)",refractiveindex-01157,Zr,254,337
+"Optical constants (n, k)",refractiveindex-01158,Zr,40,334
+"Optical constants (n, k)",refractiveindex-01168,(C16H14O3)n,6,336
+"Optical constants (n, k)",refractiveindex-01169,(C16H14O3)n,4,338
+"Optical constants (n, k)",refractiveindex-01178,(C2H6OSi)n,5,342
+"Optical constants (n, k)",refractiveindex-01179,(C2H6OSi)n,2,342
+"Optical constants (n, k)",refractiveindex-01184,(C2H6OSi)n,9,338
+"Optical constants (n, k)",refractiveindex-01185,(C2H6OSi)n,5,338
+"Optical constants (n, k)",refractiveindex-01186,(C2H6OSi)n,3,338
+"Optical constants (n, k)",refractiveindex-01187,(C2H6OSi)n,5,338
+"Optical constants (n, k)",refractiveindex-01198,(C5H8O2)n,1,342
+"Optical constants (n, k)",refractiveindex-01201,(C5H8O2)n,2,336
+"Optical constants (n, k)",refractiveindex-01202,(C5H8O2)n,1,342
+"Optical constants (n, k)",refractiveindex-01206,(C5H8O2)n,1,338
+"Optical constants (n, k)",refractiveindex-01207,(C5H8O2)n,6,338
+"Optical constants (n, k)",refractiveindex-01218,(C8H8)n,3,336
+"Optical constants (n, k)",refractiveindex-01219,(C8H8)n,2,338
+"Optical constants (n, k)",refractiveindex-01230,C2H3N,1,329
+"Optical constants (n, k)",refractiveindex-01232,C2H3N,1,338
+"Optical constants (n, k)",refractiveindex-01237,C2H6O,1,329
+"Optical constants (n, k)",refractiveindex-01242,C2H6O,1,342
+"Optical constants (n, k)",refractiveindex-01243,C2H6O,1,342
+"Optical constants (n, k)",refractiveindex-01244,C2H6O2,10,341
+"Optical constants (n, k)",refractiveindex-01247,C2H6O2,17,342
+"Optical constants (n, k)",refractiveindex-01248,C2H6O2,17,342
+"Optical constants (n, k)",refractiveindex-01257,C3H8O,1,329
+"Optical constants (n, k)",refractiveindex-01259,C3H8O,2,338
+"Optical constants (n, k)",refractiveindex-01261,C3H8O,6,342
+"Optical constants (n, k)",refractiveindex-01262,C3H8O,6,342
+"Optical constants (n, k)",refractiveindex-01276,C4H10O,2,329
+"Optical constants (n, k)",refractiveindex-01277,C4H10O,1,341
+"Optical constants (n, k)",refractiveindex-01278,C4H10O,6,338
+"Optical constants (n, k)",refractiveindex-01279,C4H10O,3,338
+"Optical constants (n, k)",refractiveindex-01284,C4H8O,3,329
+"Optical constants (n, k)",refractiveindex-01285,C4H8O,3,322
+"Optical constants (n, k)",refractiveindex-01286,C4H8O2,1,329
+"Optical constants (n, k)",refractiveindex-01287,C4H8O2,1,338
+"Optical constants (n, k)",refractiveindex-01289,C4H8O2,22,322
+"Optical constants (n, k)",refractiveindex-01322,C6H6,3,329
+"Optical constants (n, k)",refractiveindex-01323,C6H6,4,338
+"Optical constants (n, k)",refractiveindex-01332,C7H8,4,329
+"Optical constants (n, k)",refractiveindex-01335,C7H8,6,338
+"Optical constants (n, k)",refractiveindex-01337,C8H10,15,329
+"Optical constants (n, k)",refractiveindex-01338,C8H10,4,322
+"Optical constants (n, k)",refractiveindex-01360,CCl4,2,329
+"Optical constants (n, k)",refractiveindex-01363,CCl4,1,338
+"Optical constants (n, k)",refractiveindex-01365,CH2Cl2,1,329
+"Optical constants (n, k)",refractiveindex-01366,CH2Cl2,2,322
+"Optical constants (n, k)",refractiveindex-01374,CH4O,1,329
+"Optical constants (n, k)",refractiveindex-01375,CH4O,2,341
+"Optical constants (n, k)",refractiveindex-01377,CH4O,1,338
+"Optical constants (n, k)",refractiveindex-01431,kapton,25,342
+"Optical constants (n, k)",refractiveindex-01434,kapton,23,342
+"Optical constants (n, k)",refractiveindex-01478,aual2,3,339
+"Optical constants (n, k)",refractiveindex-01479,aual2,3,342
+"Optical constants (n, k)",refractiveindex-01532,in2o3-sno2,135,341
+"Optical constants (n, k)",refractiveindex-01533,in2o3-sno2,1,341
+"Optical constants (n, k)",refractiveindex-01534,in2o3-sno2,1,342
+"Optical constants (n, k)",refractiveindex-01535,in2o3-sno2,14,342
+"Optical constants (n, k)",refractiveindex-01536,in2o3-sno2,1,342
+"Optical constants (n, k)",refractiveindex-01537,in2o3-sno2,1,342
+"Optical constants (n, k)",refractiveindex-01549,air,1,337
+"Optical constants (n, k)",refractiveindex-01550,air,1,342
+"Optical constants (n, k)",refractiveindex-01555,air,1,341
+"Optical constants (n, k)",refractiveindex-01579,noa-61,70,341
+"Optical constants (n, k)",refractiveindex-01580,noa-61,56,342
+"Optical constants (n, k)",refractiveindex-01590,ch3nh3pbbr3,2,342
+"Optical constants (n, k)",refractiveindex-01591,ch3nh3pbbr3,1,342
+"Optical constants (n, k)",refractiveindex-01593,ch3nh3pbi3,3,342
+"Optical constants (n, k)",refractiveindex-01595,ch3nh3pbi3,28,342
+"Optical constants (n, k)",refractiveindex-01596,ch3nh3pbi3,6,342
+"Optical constants (n, k)",refractiveindex-01605,cspbcl3,24,336
+"Optical constants (n, k)",refractiveindex-01606,cspbcl3,33,336
+"Optical constants (n, k)",refractiveindex-01607,cspbcl3,28,338
+"Optical constants (n, k)",refractiveindex-01623,alas-gaas,2,340
+"Optical constants (n, k)",refractiveindex-01624,alas-gaas,1,340
+"Optical constants (n, k)",refractiveindex-01625,alas-gaas,2,342
+"Optical constants (n, k)",refractiveindex-01626,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01627,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01628,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01629,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01630,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01631,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01632,alas-gaas,2,342
+"Optical constants (n, k)",refractiveindex-01633,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01639,alas-gaas,2,342
+"Optical constants (n, k)",refractiveindex-01640,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01641,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01642,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01643,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01644,alas-gaas,1,342
+"Optical constants (n, k)",refractiveindex-01673,bombyx mori,4,342
+"Optical constants (n, k)",refractiveindex-01674,bombyx mori,1,342
+"Optical constants (n, k)",refractiveindex-01675,bombyx mori,4,342
+"Optical constants (n, k)",refractiveindex-01676,bombyx mori,1,342
+"Optical constants (n, k)",refractiveindex-01677,bombyx mori,1,342
+"Optical constants (n, k)",refractiveindex-01678,bombyx mori,1,342
+"Optical constants (n, k)",refractiveindex-01679,bombyx mori,1,342
+"Optical constants (n, k)",refractiveindex-01680,bombyx mori,1,339
+"Optical constants (n, k)",refractiveindex-01681,bombyx mori,1,339
+"Optical constants (n, k)",refractiveindex-01682,bombyx mori,3,339

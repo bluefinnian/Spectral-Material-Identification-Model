@@ -120,7 +120,7 @@ def main():
     L += [""] + table(nmr.groupby("nucleus").agg(spectra=("record_id", "size"), molecules=("inchikey14", "nunique"), sources=("contributor", "nunique")).sort_values("spectra", ascending=False))
     pol = ms[ms.material_label.notna() & (ms.material_label != "")]
     L += ["", "## Spectra taken on a polymer or a pigment itself", ""] + table(pol.groupby(["material_label", "source_id", "technique"]).size().rename("spectra").reset_index())
-    L += ["", "No NMR spectrum of a polymer itself was found under a usable licence.", ""]
+    L += ["", "Eight 13C spectra of plastics themselves (ABS, polypropylene, a polyurethane) were found later. They are in corpus/techniques/nmr_plastics.parquet; see technique_census.md.", ""]
     L += ["## By material", "", "Molecules tied to each material and how many of them have at least one spectrum. EI = the GC-MS kind that pyrolysis gives.", ""]
     cl = link[link.match_on == "class"]
     L += table(cl.assign(EI=cl.ei_spectra > 0, MS=cl.ms_spectra > 0, H=cl["nmr_1H"] > 0, C=cl["nmr_13C"] > 0).groupby("material").agg(

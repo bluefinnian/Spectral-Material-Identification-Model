@@ -67,7 +67,7 @@ HELD = {
     "BMRB metabolomics": "The data policy says free of charge, but gives no licence.",
     "NP-MRD": "CC BY-NC 4.0 and usable, but a natural-products collection. Not taken.",
     "Zenodo 18386647 (pyrolysis GC-MS of pristine and aged polymers)": "CC BY-NC-SA 4.0, but the deposit holds one small PDF and no spectra.",
-    "Zenodo 12697969 (pyrolysis of plastics in soil)": "No licence in the record.",
+    "Zenodo 12697969 (pyrolysis of plastics in soil)": "No licence in the record. Used for training only, in the techniques tables (agents/techniques.py), never shared.",
 }
 MS_COLUMNS = ["record_id", "source_id", "accession", "inchikey", "name", "smiles", "formula", "pubchem_cid", "material_label", "sample", "technique", "ms_level", "ion_mode", "ionisation",
               "collision_energy", "precursor_mz", "adduct", "instrument", "instrument_type", "chromatography", "retention_time", "retention_index", "splash",
@@ -204,6 +204,30 @@ ALM = [  # run name -> what was pyrolysed, taken from the authors' read-me
     (r"_PP_2-3_100_PS_3-2_20", "mixture", "PP 100 ng + PS 20 ng", {"PP": 100, "PS": 20}), (r"^cupVide|^Blc_", "blank", "empty cup or solvent blank", None)]
 
 
+def pyrolysis_spectra(t, mz, M, block=5, wide=41, near=15, top=12):
+    """Background-corrected sum spectrum of a full-scan pyrolysis run, then the spectra at its largest chromatogram peaks, as (retention time or None, m/z, intensity).
+
+    M has one row per scan and one column per unit mass. `block` scans are averaged first; a background that lasts longer than `wide` of those steps is taken off,
+    and two peaks lie at least `near` steps apart. The defaults are for about 15 scans a second: 0.3 s, 13 s and 5 s."""
+    n = len(M) // block
+    B, tb = M[:n * block].reshape(n, block, -1).mean(1), t[:n * block].reshape(n, block).mean(1)
+    B = B - maximum_filter1d(minimum_filter1d(B, wide, axis=0), wide, axis=0)  # column bleed (m/z 207, 281) rises through the run
+    tic, s = B.sum(1), B.sum(0)
+    out = [(None, mz[s > 0], s[s > 0])]
+    free = np.ones(n, bool)
+    for _ in range(top):
+        i = int(np.argmax(np.where(free, tic, -1)))
+        if tic[i] < 0.01 * tic.max():
+            break
+        free[max(0, i - near):i + near + 1] = False
+        p = np.clip(B[i] - np.minimum(B[max(0, i - near)], B[min(n - 1, i + near)]), 0, None)
+        if p.max() <= 0:
+            continue
+        k = p > 0.002 * p.max()
+        out.append((tb[i], mz[k], p[k]))
+    return out
+
+
 def alm_pygcms(top=12):
     """Each run gives its background-corrected sum spectrum and the spectra at its largest chromatogram peaks. Unit mass resolution (triple quadrupole, full scan)."""
     for sf in sorted((RAW / "alm_pygcms").glob("*MSScan.bin")):
@@ -217,12 +241,7 @@ def alm_pygcms(top=12):
         for i, s in enumerate(scans):
             x, y = spectrum(s)
             np.add.at(M[i], np.clip(np.rint(x).astype(int) - lo, 0, hi - lo + 1), y)
-        t = scans["time_min"]
-        block = 5  # scans per averaged step, 0.3 s
-        n = len(M) // block
-        B, tb = M[:n * block].reshape(n, block, -1).mean(1), t[:n * block].reshape(n, block).mean(1)
-        B = B - maximum_filter1d(minimum_filter1d(B, 41, axis=0), 41, axis=0)  # column bleed (m/z 207, 281) rises through the run: take off what lasts longer than 12 s
-        tic, mz = B.sum(1), np.arange(lo, hi + 2.)
+        (_, mz, s), *peaks = pyrolysis_spectra(scans["time_min"], np.arange(lo, hi + 2.), M, top=top)
         base = dict(material_label=lab, sample=what, ms_level="MS", ion_mode="positive", ionisation="EI", collision_energy="70 eV", instrument="Agilent GC/MS triple quadrupole with pyrolyser",
                     instrument_type="Py-GC-EI-QQQ", contributor="Université Laval (Gigault)", chromatography="Agilent 122-5562UI",
                     name=what, authors="Adèle Luthi-Maire, Mia Rondinelli, Sabhjeet Kaur, George C. diCenzo, Jesse Greener, Julien Gigault")
@@ -232,22 +251,12 @@ def alm_pygcms(top=12):
         if re.search(r"^D_|_deut_|_d8_|^Blc", run):
             note += "; m/z 112 and 84 belong to the deuterated styrene of the internal standard"
         note += "" if mix is None else "; nominal amounts " + json.dumps(mix)
-        s = B.sum(0)
-        yield dict(base, accession=f"alm_pygcms:{run}:run", technique="Py-GC-MS (EI), average of the run", notes=note, mz=mz[s > 0], intensity=s[s > 0])
+        yield dict(base, accession=f"alm_pygcms:{run}:run", technique="Py-GC-MS (EI), average of the run", notes=note, mz=mz, intensity=s)
         if lab == "blank":
             continue
-        free = np.ones(n, bool)
-        for _ in range(top):
-            i = int(np.argmax(np.where(free, tic, -1)))
-            if tic[i] < 0.01 * tic.max():
-                break
-            free[max(0, i - 15):i + 16] = False
-            p = np.clip(B[i] - np.minimum(B[max(0, i - 15)], B[min(n - 1, i + 15)]), 0, None)
-            if p.max() <= 0:
-                continue
-            k = p > 0.002 * p.max()
-            product, smi = pyrolysis_product(mz[k], p[k]) if lab in ("PS", "PVC") else ("", "")
-            yield dict(base | ({"name": product, "smiles": smi} if product else {}), accession=f"alm_pygcms:{run}:{tb[i]:.2f}", technique="Py-GC-MS (EI), one pyrolysis product", retention_time=f"{tb[i]:.2f} min", notes=note + (f"; {product} named by us from its ions, not checked against a standard" if product else ""), mz=mz[k], intensity=p[k])
+        for tr, x, p in peaks:
+            product, smi = pyrolysis_product(x, p) if lab in ("PS", "PVC") else ("", "")
+            yield dict(base | ({"name": product, "smiles": smi} if product else {}), accession=f"alm_pygcms:{run}:{tr:.2f}", technique="Py-GC-MS (EI), one pyrolysis product", retention_time=f"{tr:.2f} min", notes=note + (f"; {product} named by us from its ions, not checked against a standard" if product else ""), mz=x, intensity=p)
 
 
 # Molecules that show plainly in the pyrolysis runs of PS and PVC: largest ion, then the least and most that other ions may have relative to it. Our reading, no standard was run.
