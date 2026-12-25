@@ -1,0 +1,276 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+        <title>Crystallography Open Database</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link rel="canonical" href="https://www.crystallography.net/cod/" />
+        <link rel="search" type="application/opensearchdescription+xml" title="COD" href="opensearch-plugin.xml" />
+        <link rel="alternate" type="application/rss+xml" title="What's New on COD" href="news.rss" />
+        <link rel="alternate" type="application/rss+xml" title="New Structures in Crystallography Open Database" href="structures.rss" />
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+    </head>
+<body>
+<div id="main">
+  <div id="logo" class="sidebar">
+    <img src="images/cod-blue-yellow.svg" alt="COD logo" height="70" />
+  </div>
+  <div id="title">
+    Crystallography Open Database  </div>
+  <div class="clear"></div>
+  <div class="sidebar">
+    <ul class="links-first">
+      <li>COD Home
+        <ul class="links-second">
+          <li><a href="index.php">Home</a></li>
+          <li>
+            <a href="new.php">What's new?</a>
+            <a href="news.rss" type="application/rss+xml"
+               title="What's New on COD" class="feedlink"></a>
+          </li>
+        </ul>
+      </li>
+      <li>Accessing COD Data
+        <ul class="links-second">
+          <li><a href="browse.php">Browse</a></li>
+          <li><a href="search.php">Search</a></li>
+          <li><input type="checkbox" class="isexpanded" id="box_search_formula" />
+            <label for="box_search_formula" id="lbl_search_formula">
+              Search by structural formula
+            </label>
+            <ul>
+              <li class="expandable"><a href="jsme_search.php">
+                JSME search</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li>Add Your Data
+        <ul class="links-second">
+          <li><a href="https://depositions.crystallography.net/cod/initiate_deposition.php">
+            Deposit your data          </a></li>
+          <li><a href="https://depositions.crystallography.net/cod/manage_depositions.php">
+            Manage depositions          </a></li>
+          <li><a href="https://depositions.crystallography.net/cod/my_depositions.php?filter=prepublications">
+            Manage/release prepublications          </a></li>
+        </ul>
+      </li>
+      <li>Documentation
+        <ul class="links-second">
+          <li><a href="https://wiki.crystallography.net">COD Wiki</a></li>
+          <li><a href="https://wiki.crystallography.net/howtoobtaincod/">Obtaining COD</a></li>
+          <li><a href="https://creativecommons.org/publicdomain/zero/1.0/" class="license">
+    <span class="name">CC0</span>
+    License</a>
+</li>
+          <li><a href="documents/topic/privacy/COD-privacy-GDPR.pdf">Privacy and GDPR</a></li>
+          <li><a href="https://wiki.crystallography.net/howtoquerycod/">Querying COD</a></li>
+          <li><a href="https://wiki.crystallography.net/cod/citing/">Citing COD</a></li>
+          <li><a href="https://wiki.crystallography.net/codmirrors/">COD Mirrors</a></li>
+          <li><a href="donators/advices.html">Advice to donators</a></li>
+          <li><a href="https://wiki.crystallography.net/useful_links/">Useful links</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+  <div id="page">
+
+<!--
+<div class="news">
+    <div class="textpanelhead" style="color: #000000; background-color: #fdfd96">Notice</div>
+    <div class="textpanel">
+    <p>
+      The Vilnius COD server will be temporarily shutdown for
+      maintenance from
+      <span style="white-space: nowrap; font-weight: bold;">2021-03-11 18:00 EEST</span> to
+      <span style="white-space: nowrap; font-weight: bold;">2021-03-12 14:00 EEST</span>.
+      Please use the
+      <a href="https://wiki.crystallography.net/codmirrors/">COD mirrors</a>
+      during the downtime. We apologise for the inconvenience.
+    </p>
+    </div>
+</div>
+-->
+
+<!--
+<div class="news">
+    <div class="textpanelhead" style="color: #000000; background-color: #c4fe83">Notice</div>
+    <div class="textpanel">
+    <p>
+         The Vilnius COD server is resuming normal operations
+         after routine upgrades that were carried out on 2020-03-02.
+      </p>
+    </div>
+</div>
+-->
+
+<!--
+<table border="0" cellspacing="0" cellpadding="0" width="770" leftmargin="0" >
+<tr>
+<td align="center">
+<img src="images/MerryCrystals2010.png" height="600" />
+</td>
+</tr>
+
+<tr>
+<td align="center">
+<span style="color:green">
+
+<big>
+<big>
+All the best in the New Year 2011!
+</big>
+</big>
+
+</span>
+</td>
+</tr>
+</table>
+-->
+
+<div id="index">
+<a href="https://www.ipetitions.com/petition/an-open-letter-from-european-scientists-against/">
+  <img src="images/cod-blue-yellow.svg" alt="COD logo" class="logo" />
+</a>
+
+<h3>
+  <span class="nobr">Open-access</span> collection of crystal structures of organic,
+  inorganic, <span class="nobr">metal-organic</span> compounds and minerals,
+  excluding <a href="https://www.wwpdb.org">biopolymers</a>.
+</h3>
+
+<span style="font-size:13pt">
+  <em>
+    Including data and <a
+    href="https://github.com/BlueObelisk/jumbo-converters">software</a>
+    from <a
+    href="http://www-pmr.ch.cam.ac.uk/wiki/CrystalEye">CrystalEye</a>,
+    developed by Nick&nbsp;Day at the <a
+    href="http://www-pmr.ch.cam.ac.uk/wiki/Main_Page">department
+    of Chemistry</a>, the University of Cambridge under
+    supervision of <a
+    href="https://www.ch.cam.ac.uk/person/pm286">Peter&nbsp;Murray-Rust</a>.
+  </em>
+</span>
+
+<p>
+  All data on this site have been placed in the
+  <a href="#license">public domain</a> by the contributors.
+</p>
+
+
+<p>Currently there are
+<strong>535110</strong> entries in the COD.<br />Latest deposited structure: <a href="2002350.html">2002350</a> on <b><span class="nobr">2026-12-23</span></b> at <b><span class="nobr">14:16:40 UTC</span></b>
+</p>
+
+<p>
+  <a href="index.php"
+     onmouseover="chgImg(&quot;open_crystallography&quot;, &quot;image2&quot;)"
+     onmouseout="chgImg(&quot;open_crystallography&quot;, &quot;image1&quot;)">
+     <img src="images/cod2small.jpg" id="open_crystallography" style="margin-left: 100px;"
+          alt="Crystallography Open Database" height="77" width="200" />
+  </a>
+  
+</p>
+
+<h3><a href="donators/index.html">CIFs Donators</a></h3>
+<hr class="donators_top" />
+<a href="https://www.rruff.net/amcsd/"><!--
+  --><img src="images/UofA.gif" alt="AMCSD logo" height="60" width="60" /><!--
+  --></a>
+<a href="https://www.nsf.gov"><!--
+  --><img src="images/nsf.gif" alt="NFS" height="60" width="60" /><!--
+  --></a>
+<a href="http://www.minsocam.org"><!--
+  --><img src="images/MSAws.gif" alt="MSAws logo" height="60" width="61" /><!--
+  --></a>
+<a href="https://www.mineralogicalassociation.ca"><!--
+  --><img src="images/canmin.gif" alt="Canmin logo" height="60" width="60" /><!--
+  --></a>
+<a href="https://www.schweizerbart.de/journals/ejm/about"><!--
+  --><img src="images/ejm.gif" alt="EJM logo" height="60" width="60" /><!--
+  --></a>
+<a href="https://www.iucr.org"><!--
+  --><img src="images/iucr-small.gif" alt="IUCr logo" height="60" /><!--
+  --></a>
+<br />
+<hr class="donators_bottom" />
+
+<h3 id="AdvisoryBoard">Advisory Board</h3>
+<ul class="linearizable">
+  <li>Daniel Chateigner<span class="sep">,</span></li>
+  <li>Xiaolong Chen<span class="sep">,</span></li>
+  <li>Marco Ciriotti<span class="sep">,<br/></span></li>
+  <li>Robert T. Downs<span class="sep">,</span></li>
+  <li>Saulius Gražulis<span class="sep">,</span></li>
+  <li>Werner Kaminsky<span class="sep">,</span></li>
+  <li>Armel Le Bail<span class="sep">,</span></li>
+  <li>Luca Lutterotti<span class="sep">,<br/></span></li>
+  <li>Yoshitaka Matsushita<span class="sep">,</span></li>
+  <li>Andrius Merkys<span class="sep">,</span></li>
+  <li>Peter Moeck<span class="sep">,</span></li>
+  <li>Peter Murray-Rust<span class="sep">,</span></li>
+  <li>Miguel Quir&oacute;s Oloz&aacute;bal<span class="sep">,</span><br/></li>
+  <li>Thomas Sander<span class="sep">,</span></li>
+  <li>Antanas Vaitkus<span class="sep">,</span></li>
+  <li>Alexandre F.T. Yokochi</li>
+</ul>
+
+<p>
+  If you find bugs in the COD or have any feedback, please
+  contact us at
+  <br />
+  <img src="images/codbugs-email.png"
+       alt="COD bug report e-mail"
+       height="22pt" class="bugs-email" />
+</p>
+
+<h3>Acknowledgements</h3>
+<table border="0">
+  <tr>
+    <td>
+      <a href="https://www.data-center.vu.lt" target="_blank">
+        <img src="images/DC-logo-EN.svg" alt="Data Center English language logo"/>
+      </a>
+    </td>
+    <td style="padding-left: 2em; padding-right: 2em">
+      The COD currently participates in the <a href="https://www.data-center.vu.lt">Data Center for Machine Learning and Quantum Computing in Natural and Biomedical Sciences</a> project,
+      funded by the Research Council of Lithuania under the Programme "University Excellence Initiatives" of the Ministry of Education, Science and Sports of the Republic of Lithuania
+      (Measure No. 12-001-01-01-01 "Improving the Research and Study Environment"). Project No.: S-A-UEI-23-11
+    </td>
+    <td>
+      <a href="https://www.data-center.vu.lt" target="_blank">
+        <img src="images/DC-logo-LT.svg" alt="Data Center Lithuanian language logo"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+
+    <div class="footer">
+        <hr/>
+        <div>
+          <a href="#top">Top of the page</a>
+        </div>
+        <div id="license">
+          All data in the COD and the database itself are dedicated to the
+          public domain and licensed under the
+          <a href="https://creativecommons.org/publicdomain/zero/1.0/" class="license">
+    <span class="name">CC0</span>
+    License</a>
+.
+          Users of the data should acknowledge the original authors of the
+          structural data.
+        </div>
+    </div>
+
+    <div id="right-sidebar" class="sidebar"></div>
+
+  </div> <!-- <div id="page"> -->
+</div> <!-- <div id="main"> -->
+
+    </body>
+</html>

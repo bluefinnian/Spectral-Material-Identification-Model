@@ -1,0 +1,183 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "measurement record",
+ "type": "object",
+ "required": [
+  "record_id",
+  "material_label",
+  "material_family",
+  "measurement_type",
+  "instrument",
+  "sample_id",
+  "source_id",
+  "licence_id",
+  "simulated_flag",
+  "retrieved_at",
+  "raw_file"
+ ],
+ "properties": {
+  "record_id": {
+   "type": "string",
+   "description": "source_id plus a hash of the numbers"
+  },
+  "material_label": {
+   "type": "string",
+   "description": "class from agents/vocab.py, or 'mixture', or 'unmapped'"
+  },
+  "material_family": {
+   "type": "string",
+   "description": "polymer, crystalline, soil or rock mixture, vegetation, liquid, unmapped"
+  },
+  "measurement_type": {
+   "type": "string",
+   "description": "infrared, infrared_near, raman, reflectance, xrd, eds (electron-excited X-ray), xrf (X-ray fluorescence), xps (photoelectron), xas (X-ray absorption, XANES or EXAFS), dsc, dsc_isothermal, dsc_oxidation, tga"
+  },
+  "axis": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "wavenumber, wavelength, angle, energy, temperature or time",
+   "items": {
+    "type": "number"
+   }
+  },
+  "values": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "description": "signal",
+   "items": {
+    "type": "number"
+   }
+  },
+  "instrument": {
+   "type": "string",
+   "description": "as the source states it"
+  },
+  "sample_id": {
+   "type": "string",
+   "description": "source_id/sample: repeats of one specimen share it"
+  },
+  "source_id": {
+   "type": "string",
+   "description": "row in data/SOURCES.md"
+  },
+  "licence_id": {
+   "type": "string",
+   "description": "licence of this record"
+  },
+  "simulated_flag": {
+   "type": "boolean",
+   "description": "true when no instrument measured it"
+  },
+  "retrieved_at": {
+   "type": "string",
+   "description": "UTC time of download"
+  },
+  "material_raw": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "label exactly as the source gives it"
+  },
+  "label_basis": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "known_material, library_match or expert_assignment"
+  },
+  "components": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "JSON {component: weight %}; % null when the source names the parts only"
+  },
+  "mixture_kind": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "polymer_blend, filled_polymer, plastic_in_substrate, textile_blend"
+  },
+  "axis_unit": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "cm-1, nm, deg 2theta, keV or eV, 1/angstrom, degC, min; the xps axis says whether it is binding or kinetic energy in conditions"
+  },
+  "value_kind": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "what the values are, e.g. absorbance, transmittance %, absolute reflectance, heat flow W/g"
+  },
+  "conditions": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "JSON. For DSC it always carries heating_rate_K_min, cooling_rate_K_min, sample_mass_mg, atmosphere, gas_flow_ml_min, pan_type, segment, read_from_heat, tg_convention, exotherm_direction; null means the source does not say"
+  },
+  "raw_file": {
+   "type": "string",
+   "description": "source_id/file::member"
+  },
+  "n_points_raw": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "points before thinning to at most 8192"
+  },
+  "phase": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "state of the specimen when measured (for DSC and TGA: before the run), as the source says it: semicrystalline, amorphous, crystal, cured network, ... null means not stated"
+  },
+  "form": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "film, fibre, powder, pellet, filament, part, particle, ... null means not stated"
+  },
+  "solvent": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "solvent it was cast, spun or dissolved in; null means not stated"
+  },
+  "temperature_C": {
+   "type": [
+    "number",
+    "null"
+   ],
+   "description": "specimen temperature of a spectrum or pattern; null means not stated, or that temperature is the axis"
+  },
+  "preparation": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "processing, thermal history, ageing; null means not stated"
+  },
+  "paper": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "DOI of the article the record belongs to"
+  }
+ },
+ "additionalProperties": false
+}

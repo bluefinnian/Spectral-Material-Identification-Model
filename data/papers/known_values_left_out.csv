@@ -1,0 +1,287 @@
+material_raw,polymer,property,value,uncertainty,unit,convention,method,heat_run,rate_K_min,place_in_source,reason,source,licence_id
+EVA,EVA,dHm,66.2,,J/g,not stated,not stated,not stated,,"Table 1, column ""ΔHm1 (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym15061411,CC-BY-4.0
+PVC,PVC,Tg,59.0,,degC,not stated,not stated,not stated,,"Table 6, column ""Glass Transition Temperature (Tg) (°C)""",outside 60 to 95,https://doi.org/10.3390/ma16062527,CC-BY-4.0
+PVC,PVC,Tm,302.0,,degC,not stated,not stated,not stated,,"Table 6, column ""Melting Temperature (Tm) (°C)""",no window for PVC,https://doi.org/10.3390/ma16062527,CC-BY-4.0
+Polylactic acid,PLA,Td,309.0,,degC,not stated,TGA,not stated,,"Table 1, column ""Td [± 3 °C]""",point of the curve not stated,https://doi.org/10.1038/s41598-023-32174-7,CC-BY-4.0
+Polycarbonate,PC,Tg,115.0,,degC,onset,not stated,first heat,10.0,"Table 1, column ""Tg [± 3 °C]""",outside 135 to 160,https://doi.org/10.1038/s41598-023-32174-7,CC-BY-4.0
+Polycarbonate,PC,Td,410.0,,degC,not stated,TGA,not stated,,"Table 1, column ""Td [± 3 °C]""",point of the curve not stated,https://doi.org/10.1038/s41598-023-32174-7,CC-BY-4.0
+PBAT,PBAT,Td,20.4,,degC,onset,TGA,not stated,,"Table 2, column ""Cooling Scan | Tonset-Tc (°C)""",outside 200 to 620,https://doi.org/10.3390/ijms24076451,CC-BY-4.0
+PPS,PPS,Tg,134.7,,degC,not stated,DSC,not stated,10.0,"Table 7, column ""Tg (°C)""",outside 80 to 100,https://doi.org/10.3390/polym15081851,CC-BY-4.0
+PVC,PVC,dHm,0.65,,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""Heat of Fusion (ΔfusH)/kJ∙kg−1""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym15091986,CC-BY-4.0
+PVC,PVC,dHm,0.65,,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""Heat of Fusion (ΔfusH)/kJ∙kg−1""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym15091986,CC-BY-4.0
+PVC,PVC,dHm,0.65,,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""Heat of Fusion (ΔfusH)/kJ∙kg−1""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym15091986,CC-BY-4.0
+PP,PP,Tm,79.29,,degC,not stated,DSC,not stated,10.0,"Table 2, column ""Tm Area (J/g)""",outside 145 to 172,https://doi.org/10.3390/polym15102306,CC-BY-4.0
+PLA,PLA,Tm,183.2,,degC,not stated,DSC,first heat,,"Table 4, column ""Tm (°C)""",outside 140 to 182,https://doi.org/10.3390/molecules28124811,CC-BY-4.0
+PHB,PHB,Td,136.0,,degC,onset,TGA,not stated,,"Table 6, column ""1st Heating Run | Tonset | (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHBV,PHBV,Td,135.0,,degC,onset,TGA,not stated,,"Table 6, column ""1st Heating Run | Tonset | (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHB,PHB,Tm,91.0,,degC,not stated,not stated,second heat,10.0,"Table 7, column ""Cooling Run | Tm1 (°C)""",outside 150 to 185,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHB,PHB,Td,67.0,,degC,onset,TGA,not stated,,"Table 7, column ""Cooling Run | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHBV,PHBV,Tm,83.0,,degC,not stated,not stated,second heat,10.0,"Table 7, column ""Cooling Run | Tm1 (°C)""",outside 130 to 180,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHBV,PHBV,Td,55.0,,degC,onset,TGA,not stated,,"Table 7, column ""Cooling Run | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHB,PHB,Td,139.0,,degC,onset,TGA,not stated,,"Table 8, column ""2nd Heating Run | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PHBV,PHBV,Td,128.0,,degC,onset,TGA,not stated,,"Table 8, column ""2nd Heating Run | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132896,CC-BY-4.0
+PA6,PA6,Td,392.1,,degC,not stated,TGA,not stated,,"Table 2, column ""Td a (°C)""",point of the curve not stated,https://doi.org/10.3390/polym15132812,CC-BY-4.0
+HDPE,HDPE,Td,123.0,,degC,onset,TGA,not stated,,"Table 3, column ""Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15132910,CC-BY-4.0
+HDPE,HDPE,Tg,31.52,,degC,not stated,DMA,not stated,10.0,"Table 4, column ""Storage Modulus | Tg Value (°C)""",outside -140 to -90,https://doi.org/10.3390/polym15132910,CC-BY-4.0
+HDPE,HDPE,Tg,48.63,,degC,not stated,DMA,not stated,10.0,"Table 4, column ""Loss Modulus | Tg Value (°C)""",outside -140 to -90,https://doi.org/10.3390/polym15132910,CC-BY-4.0
+HDPE,HDPE,Tg,113.11,,degC,not stated,DMA,not stated,10.0,"Table 4, column ""Tan δ Peak | Tg Value (°C)""",outside -140 to -90,https://doi.org/10.3390/polym15132910,CC-BY-4.0
+PHB,PHB,Tg,55.3,,degC,not stated,DSC,first heat,10.0,"Table 4, column ""Tg (°C)""",outside -15 to 15,https://doi.org/10.3390/polym15132874,CC-BY-4.0
+PHB,PHB,Tg,62.9,,degC,not stated,DSC,first heat,10.0,"Table 4, column ""Tg (°C)""",outside -15 to 15,https://doi.org/10.3390/polym15132874,CC-BY-4.0
+PCL,PCL,Tg,-43.1,,degC,not stated,DSC,first heat,10.0,"Table 4, column ""Tg (°C)""",outside -72 to -50,https://doi.org/10.3390/polym15132874,CC-BY-4.0
+PCL,PCL,Tg,-41.7,,degC,not stated,DSC,first heat,10.0,"Table 4, column ""Tg (°C)""",outside -72 to -50,https://doi.org/10.3390/polym15132874,CC-BY-4.0
+PCL,PCL,Td,37.54,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp (°C)""",outside 200 to 620,https://doi.org/10.3390/polym15143013,CC-BY-4.0
+PA1010,PA1010,dHm,102.4,,J/g,not stated,DSC,second heat,,"Table 2, column ""2nd Heating | ΔHf | J/g""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym15143111,CC-BY-4.0
+LDPE,LDPE,Tg,69.7,,degC,not stated,DSC,not stated,10.0,"Table 3, column ""Tg (°C)""",outside -140 to -90,https://doi.org/10.3390/polym15193977,CC-BY-4.0
+LDPE,LDPE,dHm,-54.77,,J/g,not stated,DSC,not stated,10.0,"Table 3, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym15193977,CC-BY-4.0
+PHBV,PHBV,Td,296.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td1 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym15234507,CC-BY-4.0
+PE,PE,Tg,-28.0,,degC,not stated,DSC,first heat,10.0,"Table 2, column ""Tg1 (°C)""",outside -140 to -90,https://doi.org/10.3390/polym15234494,CC-BY-4.0
+PE,PE,Tg,7.0,,degC,not stated,DSC,first heat,10.0,"Table 2, column ""Tg2 (°C)""",outside -140 to -90,https://doi.org/10.3390/polym15234494,CC-BY-4.0
+PE,PE,Tm,48.0,,degC,not stated,DSC,first heat,10.0,"Table 2, column ""Tm (°C)""",outside 105 to 140,https://doi.org/10.3390/polym15234494,CC-BY-4.0
+PVDF,PVDF,Tg,32.3,,degC,not stated,not stated,not stated,5.0,"Table 2, column ""Tg (°C)""",outside -50 to -25,https://doi.org/10.3390/ma17040821,CC-BY-4.0
+PVDF,PVDF,Tm,101.4,,degC,not stated,not stated,not stated,5.0,"Table 2, column ""Tm (°C)""",outside 155 to 180,https://doi.org/10.3390/ma17040821,CC-BY-4.0
+neat PLA,PLA,Td,346.7,,degC,not stated,TGA,not stated,,"Table 3, column ""TGA | Td (°C)""",point of the curve not stated,https://doi.org/10.1021/acsomega.4c01594,CC-BY-4.0
+TPU,TPU,dHm,13.86,,J/g,not stated,not stated,second heat,,"Table 2, column ""ΔHm [J/g]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym16152138,CC-BY-4.0
+TPU,TPU,dHm,9.247,,J/g,not stated,not stated,second heat,,"Table 2, column ""ΔHm [J/g]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym16152138,CC-BY-4.0
+TPU,TPU,dHm,16.41,,J/g,not stated,not stated,second heat,,"Table 2, column ""ΔHm [J/g]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym16152138,CC-BY-4.0
+TPU,TPU,dHm,9.782,,J/g,not stated,not stated,second heat,,"Table 2, column ""ΔHm [J/g]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym16152138,CC-BY-4.0
+PA6,PA6,Tg,81.2,,degC,not stated,DSC,not stated,,"Table 2, column ""Temp. Glass Transition, [°C]""",outside 40 to 70,https://doi.org/10.3390/polym16192742,CC-BY-4.0
+PP,PP,Td,159.9,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp,m /°C""",outside 200 to 620,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PP,PP,Td,116.5,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp,c /°C""",outside 200 to 620,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PA 6,PA6,Td,187.5,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp,c /°C""",outside 200 to 620,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PET,PET,Td,172.9,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp,c /°C""",outside 200 to 620,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PCL,PCL,Td,53.7,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp,m /°C""",outside 200 to 620,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PCL,PCL,Td,26.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tp,c /°C""",outside 200 to 620,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PS,PS,Tg,-266.25,,degC,midpoint,not stated,second heat,20.0,"Table 3, column ""± Tg,max/K""",outside 85 to 110,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PVC,PVC,Tg,-271.65,,degC,midpoint,not stated,second heat,20.0,"Table 3, column ""± Tg,max/K""",outside 60 to 95,https://doi.org/10.1007/s11356-024-33100-8,CC-BY-4.0
+PLA,PLA,Td,124.0,,degC,5 % mass loss,TGA,not stated,,"Table 6, column ""Td5% (°C) | SC""",outside 200 to 620,https://doi.org/10.3390/polym16233406,CC-BY-4.0
+TPU,TPU,Tg,-18.76,,degC,not stated,DSC,not stated,10.0,"Table 2, column ""Tg (°C)""",outside -60 to -20,https://doi.org/10.3390/polym16233356,CC-BY-4.0
+TPU,TPU,Tm,57.99,,degC,not stated,DSC,not stated,10.0,"Table 2, column ""Tm (°C)""",outside 150 to 220,https://doi.org/10.3390/polym16233356,CC-BY-4.0
+TPU,TPU,dHm,-44.65,,J/g,not stated,DSC,not stated,10.0,"Table 2, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym16233356,CC-BY-4.0
+LDPE,LDPE,Td,-116.15,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-116.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,-108.15,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,-107.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-20.15,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-20.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-9.15,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-9.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,6.85,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,7.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,22.85,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,23.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,36.85,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,37.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,41.85,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,42.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-146.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-93.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,-144.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,-85.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-60.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,22.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,-26.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,97.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (°C) | β-process""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,-46.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 4, column ""Tmax (°C)""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+LDPE,LDPE,Td,53.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 4, column ""Tmax (°C)""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,7.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 4, column ""Tmax (°C)""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+HDPE,HDPE,Td,103.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 4, column ""Tmax (°C)""",outside 200 to 620,https://doi.org/10.3390/polym16243510,CC-BY-4.0
+TPU,TPU,Tg,104.0,,degC,not stated,DSC,not stated,10.0,"Table 1, column ""Tg2 [°C]""",outside -60 to -20,https://doi.org/10.3390/molecules30020420,CC-BY-4.0
+TPU,TPU,dHm,2.38,,J/g,not stated,DSC,not stated,10.0,"Table 1, column ""ΔHm [J/g]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/molecules30020420,CC-BY-4.0
+Pure PLA,PLA,Tg,0.7318,,degC,not stated,DSC,second heat,10.0,"Table 4, column ""Tg | ΔCp [J/(°C·g)]""",outside 45 to 75,https://doi.org/10.3390/polym17020146,CC-BY-4.0
+PLA,PLA,Tg,0.7318,,degC,not stated,DSC,second heat,10.0,"Table 5, column ""Tg | ΔCp [J·(°C·g)−1]""",outside 45 to 75,https://doi.org/10.3390/polym17020146,CC-BY-4.0
+PBT,PBT,Td,359.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/polym17020156,CC-BY-4.0
+PET,PET,Td,392.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/polym17020156,CC-BY-4.0
+PLA,PLA,Td,376.8,,degC,not stated,TGA,not stated,,"Table 3, column ""Thermal Decomposition Temperature (°C) | Tendset""",point of the curve not stated,https://doi.org/10.3390/polym17030283,CC-BY-4.0
+PLA,PLA,Td,362.5,,degC,not stated,TGA,not stated,,"Table 3, column ""Thermal Decomposition Temperature (°C) | Td""",point of the curve not stated,https://doi.org/10.3390/polym17030283,CC-BY-4.0
+PEO,PEO,dHm,205.9,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""∆Hm,PEO (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym17060800,CC-BY-4.0
+Neat PA6,PA6,Tg,0.88,,degC,not stated,not stated,first heat,30.0,"Table 3, column ""TG Residue (wt.%)""",outside 40 to 70,https://doi.org/10.3390/ma18071413,CC-BY-4.0
+PPS,PPS,Tg,148.7,,degC,not stated,DSC,not stated,10.0,"Table 3, column ""Tg (°C)""",outside 80 to 100,https://doi.org/10.3390/polym17070835,CC-BY-4.0
+PLA,PLA,Td,297.2,,degC,not stated,TGA,not stated,,"Table 4, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/polym17091134,CC-BY-4.0
+PBS,PBS,Tm,87.5,,degC,not stated,DSC,second heat,15.0,"Table 4, column ""Tm (°C)""",outside 105 to 120,https://doi.org/10.3390/polym17121675,CC-BY-4.0
+PP,PP,Td,458.3,,degC,not stated,TGA,not stated,,"Table 6, column ""Td (°C)""",point of the curve not stated,https://doi.org/10.3390/polym17131821,CC-BY-4.0
+PP,PP,Td,458.3,,degC,not stated,TGA,not stated,,"Table 6, column ""Td (°C)""",point of the curve not stated,https://doi.org/10.3390/polym17131821,CC-BY-4.0
+HDPE,HDPE,dHm,264.7,,J/g,not stated,DSC,not stated,,"1, column ""ΔH m (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.1021/acs.macromol.5c01495,CC-BY-4.0
+Neat PBS,PBS,Tm,98.6,,degC,not stated,not stated,not stated,10.0,"Table 3, column ""Tm °C""",outside 105 to 120,https://doi.org/10.3390/polym17172381,CC-BY-4.0
+PETg,PETG,Tm,244.0,0.61,degC,not stated,not stated,not stated,20.0,"Table 2, column ""Tm (°C)""",no window for PETG,https://doi.org/10.3390/ma18184394,CC-BY-4.0
+PETg,PETG,Tm,244.0,0.61,degC,not stated,not stated,not stated,20.0,"Table 2, column ""Tm (°C)""",no window for PETG,https://doi.org/10.3390/ma18184394,CC-BY-4.0
+PETg,PETG,dHm,33.0,0.33,J/g,not stated,not stated,not stated,20.0,"Table 2, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma18184394,CC-BY-4.0
+Pure PLA,PLA,Td,500.0,,degC,not stated,TGA,not stated,,"Table 9, column ""Thermal Decomposition Temperature | Tendset (°C)""",point of the curve not stated,https://doi.org/10.3390/polym17243311,CC-BY-4.0
+Pure PLA,PLA,Td,69.05,,degC,not stated,TGA,not stated,,"Table 9, column ""Thermal Decomposition Temperature | Mass Loss (%)""",point of the curve not stated,https://doi.org/10.3390/polym17243311,CC-BY-4.0
+PHBV,PHBV,Tm,180.7,,degC,not stated,DSC,first heat,10.0,"Table 5, column ""First Heating Scan | Tm [°C] | T efm""",outside 130 to 180,https://doi.org/10.3390/ma19020268,CC-BY-4.0
+PLA,PLA,dHm,-30.8,,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18030347,CC-BY-4.0
+PLA,PLA,dHm,-0.6,,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18030347,CC-BY-4.0
+PLA,PLA,Td,345.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td,PLA (°C)""",point of the curve not stated,https://doi.org/10.3390/molecules31060921,CC-BY-4.0
+PBAT,PBAT,Td,404.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td,PBAT (°C)""",point of the curve not stated,https://doi.org/10.3390/molecules31060921,CC-BY-4.0
+PA6,PA6,Td,468.3,,degC,not stated,TGA,not stated,,"Table 4, column ""Td1 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym18091049,CC-BY-4.0
+PA6,PA6,Td,575.2,,degC,not stated,TGA,not stated,,"Table 4, column ""Td2 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym18091049,CC-BY-4.0
+PA6,PA6,Tg,102.1,,degC,not stated,DSC,not stated,,"Table 5, column ""Tg1 (°C)""",outside 40 to 70,https://doi.org/10.3390/polym18091049,CC-BY-4.0
+Neat PCL,PCL,Tm,45.6,0.2,degC,not stated,not stated,not stated,,"Table 3, column ""PCL Tm/°C & ΔHm/J/g | Tm1""",outside 48 to 70,https://doi.org/10.3390/polym18091132,CC-BY-4.0
+TPU,TPU,dHm,16.9,,J/g,not stated,DSC,not stated,10.0,"Table 4, column "" | ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18131665,CC-BY-4.0
+PHB,PHB,dHm,-70.4,,J/g,not stated,DSC,second heat,,"Table 5, column "" | ΔHm (J/g) | 2nd Heating""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18131641,CC-BY-4.0
+PLA,PLA,dHm,-22.7,,J/g,not stated,DSC,second heat,,"Table 5, column "" | ΔHm (J/g) | 2nd Heating""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18131641,CC-BY-4.0
+PHB,PHB,dHm,-70.4,,J/g,not stated,DSC,second heat,,"Table 6, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18131641,CC-BY-4.0
+PBAT,PBAT,dHm,-15.1,,J/g,not stated,DSC,second heat,,"Table 6, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18131641,CC-BY-4.0
+EVA,EVA,dHm,-64.66,,J/g,peak,DSC,not stated,,"3, column ""heating (endo peak) | ΔH m(J/g) | second heating for filament samples""",negative or above 85 % of a perfect crystal,https://doi.org/10.1021/acsami.6c10093,CC-BY-4.0
+PMMA,PMMA,Td,12.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax (D Point) [°C]""",outside 200 to 620,https://doi.org/10.3390/ma19163409,CC-BY-4.0
+PMMA,PMMA,Td,135.1,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Tmax1 (E Point) [°C]""",outside 200 to 620,https://doi.org/10.3390/ma19163409,CC-BY-4.0
+PEI,PEI,Tg,228.0,,degC,inflection,DSC,not stated,10.0,"Table 5, column ""Tg Midpoint (°C)""",outside 205 to 225,https://doi.org/10.3390/polym18161972,CC-BY-4.0
+PP,PP,Tm,176.0,,degC,not stated,not stated,not stated,,"Table 4, column ""Melting Point (°C)""",outside 145 to 172,https://doi.org/10.3390/ma19204364,CC-BY-4.0
+PLA,PLA,Td,402.0,2.0,degC,not stated,TGA,not stated,,"Table 3, column ""TGA | Td2-PLA | (°C)""",point of the curve not stated,https://doi.org/10.3390/ma19204406,CC-BY-4.0
+Neat TPU,TPU,dHm,38.5,0.4,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""ΔHm (Jg−1)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232950,CC-BY-4.0
+Neat TPU,TPU,Td,101.4,0.3,degC,onset,TGA,not stated,,"Table 2, column ""Ton,c (°C)""",outside 200 to 620,https://doi.org/10.3390/polym18232950,CC-BY-4.0
+Neat TPU,TPU,Td,152.1,0.8,degC,onset,TGA,not stated,,"Table 2, column ""Ton,m (°C)""",outside 200 to 620,https://doi.org/10.3390/polym18232950,CC-BY-4.0
+HDPE,HDPE,dHm,293.0,,J/g,not stated,not stated,not stated,,"Table 2, column ""Sp. Melting Enthalpy, Δhm0, kJ/kg""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232972,CC-BY-4.0
+LDPE,LDPE,dHm,293.0,,J/g,not stated,not stated,not stated,,"Table 2, column ""Sp. Melting Enthalpy, Δhm0, kJ/kg""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232972,CC-BY-4.0
+PA6,PA6,dHm,230.0,,J/g,not stated,not stated,not stated,,"Table 2, column ""Sp. Melting Enthalpy, Δhm0, kJ/kg""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232972,CC-BY-4.0
+PP,PP,dHm,207.0,,J/g,not stated,not stated,not stated,,"Table 2, column ""Sp. Melting Enthalpy, Δhm0, kJ/kg""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232972,CC-BY-4.0
+PTFE,PTFE,dHm,82.0,,J/g,not stated,not stated,not stated,,"Table 2, column ""Sp. Melting Enthalpy, Δhm0, kJ/kg""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232972,CC-BY-4.0
+PVC,PVC,dHm,176.0,,J/g,not stated,not stated,not stated,,"Table 2, column ""Sp. Melting Enthalpy, Δhm0, kJ/kg""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym18232972,CC-BY-4.0
+PBS,PBS,Td,406.1,,degC,not stated,TGA,not stated,,"Table 4, column "" | Td d (°C)""",point of the curve not stated,https://doi.org/10.3390/biom3030461,CC-BY-3.0
+PBS,PBS,Tg,41.9,0.2,degC,inflection,not stated,not stated,10.0,"Table 5, column ""Tg (°C) | 1st Heating Scan""",outside -45 to -20,https://doi.org/10.3390/ma10070809,CC-BY-4.0
+PBS,PBS,Tg,102.3,0.1,degC,inflection,not stated,not stated,10.0,"Table 5, column ""Tg (°C) | 1st Heating Scan""",outside -45 to -20,https://doi.org/10.3390/ma10070809,CC-BY-4.0
+PBS,PBS,Tm,69.5,0.9,degC,not stated,not stated,not stated,10.0,"Table 5, column ""Tm (°C) | 1st Heating Scan""",outside 105 to 120,https://doi.org/10.3390/ma10070809,CC-BY-4.0
+pure PP,PP,Td,121.1,,degC,peak of the mass loss rate,TGA,not stated,,"Table 1, column ""Tp (°C)""",outside 200 to 620,https://doi.org/10.1098/rsos.171070,CC-BY-4.0
+4,PE,Td,129.2,,degC,onset,TGA,not stated,,"Table 2, column ""Tonset °C""",outside 200 to 620,https://doi.org/10.3390/ma11081383,CC-BY-4.0
+PA12,PA12,Td,147.3,,degC,onset,TGA,not stated,,"Table 2, column ""PA12 | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/nano8110932,CC-BY-4.0
+PMMA,PMMA,Td,290.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td a (°C)""",point of the curve not stated,https://doi.org/10.3390/molecules18033152,CC-BY-3.0
+PHB,PHB,Td,191.9,,degC,5 % mass loss,TGA,not stated,,"Table 1, column ""T5% (°C)""",outside 200 to 620,https://doi.org/10.3390/polym10111249,CC-BY-4.0
+PLA,PLA,Td,368.2,,degC,not stated,TGA,not stated,,"Table 4, column ""Td (°C)""",point of the curve not stated,https://doi.org/10.3390/polym11010066,CC-BY-4.0
+PLA,PLA,Td,106.99,,degC,onset,TGA,not stated,,"Table 3, column ""Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym10070796,CC-BY-4.0
+pure POM,POM,dHm,-138.5,,J/g,not stated,DSC,first heat,20.0,"Table 1, column ""∆Hm1 (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym10020203,CC-BY-4.0
+pure POM,POM,dHm,-134.3,,J/g,not stated,DSC,first heat,20.0,"Table 1, column ""∆Hm2 (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym10020203,CC-BY-4.0
+PEF,PEF,dHm,0.9,,J/g,not stated,DSC,not stated,10.0,"Table 2, column ""DSC | Second Heating Scan at 10 °C/min | ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym9090305,CC-BY-4.0
+PEF,PEF,dHm,29.6,,J/g,not stated,DSC,not stated,10.0,"Table 2, column ""DSC | Scan after Annealing at 150 °C for 30 min | ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym9090305,CC-BY-4.0
+PVDF,PVDF,Td,138.1,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Properties | (Tp) c (°C)""",outside 200 to 620,https://doi.org/10.3390/nano9030361,CC-BY-4.0
+HDPE,HDPE,Td,118.2,,degC,peak of the mass loss rate,TGA,not stated,,"Table 3, column ""Properties | (Tp) c (°C)""",outside 200 to 620,https://doi.org/10.3390/nano9030361,CC-BY-4.0
+PBAT,PBAT,Td,420.77,,degC,not stated,TGA,not stated,,"Table 3, column ""Final degradation temperature Tdf [°C]""",point of the curve not stated,https://doi.org/10.1186/s11671-019-2987-x,CC-BY-4.0
+PLA,PLA,Tg,81.4,,degC,not stated,DMA,not stated,,"Table 1, column ""Tg2 (°C)""",outside 45 to 75,https://doi.org/10.3390/polym11050771,CC-BY-4.0
+EVOH,EVOH,dHm,82.8,0.4,J/g,not stated,DSC,first heat,10.0,"Table 2, column ""First Heating Scan | ΔHm (J g−1)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym11050922,CC-BY-4.0
+EVOH,EVOH,dHm,83.2,0.1,J/g,not stated,DSC,first heat,10.0,"Table 2, column ""First Heating Scan | ΔHm (J g−1)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym11050922,CC-BY-4.0
+EVOH,EVOH,dHm,2.2,0.2,J/g,not stated,DSC,first heat,10.0,"Table 2, column ""First Heating Scan | ΔHm (J g−1)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym11050922,CC-BY-4.0
+EVOH,EVOH,Tm,104.9,0.4,degC,not stated,DSC,first heat,10.0,"Table 2, column ""First Heating Scan | Tm (°C)""",outside 155 to 195,https://doi.org/10.3390/polym11050922,CC-BY-4.0
+EVOH,EVOH,Tm,71.8,0.4,degC,not stated,DSC,first heat,10.0,"Table 2, column ""First Heating Scan | Tm (°C)""",outside 155 to 195,https://doi.org/10.3390/polym11050922,CC-BY-4.0
+PHB,PHB,Td,302.0,,degC,not stated,TGA,not stated,,"Table 9, column ""TpHRR (°C)""",point of the curve not stated,https://doi.org/10.3390/ma12142239,CC-BY-4.0
+PHBV,PHBV,Tm,184.0,,degC,not stated,not stated,not stated,,"Table 2, column ""Tm (° C)""",outside 130 to 180,https://doi.org/10.3390/polym11091477,CC-BY-4.0
+PS,PS,Td,391.9,,degC,not stated,TGA,not stated,,"Table 5, column ""Decomposition Temperature (°C) | 10 wt.% LDH""",point of the curve not stated,https://doi.org/10.3390/nano9111528,CC-BY-4.0
+PS,PS,Td,391.9,,degC,not stated,TGA,not stated,,"Table 5, column ""Decomposition Temperature (°C) | 15 wt.% LDH""",point of the curve not stated,https://doi.org/10.3390/nano9111528,CC-BY-4.0
+PLA,PLA,Td,346.13,,degC,not stated,TGA,not stated,,"Table 2, column ""Td1 (°C)""",point of the curve not stated,https://doi.org/10.3390/ma13020422,CC-BY-4.0
+PLA,PLA,Td,467.4,,degC,not stated,TGA,not stated,,"Table 2, column ""Td2 (°C)""",point of the curve not stated,https://doi.org/10.3390/ma13020422,CC-BY-4.0
+PET,PET,Td,420.56,,degC,not stated,TGA,not stated,,"Table 2, column ""Td1 (°C)""",point of the curve not stated,https://doi.org/10.3390/ma13020422,CC-BY-4.0
+PET,PET,Td,526.8,,degC,not stated,TGA,not stated,,"Table 2, column ""Td2 (°C)""",point of the curve not stated,https://doi.org/10.3390/ma13020422,CC-BY-4.0
+PLA,PLA,Td,357.3,,degC,not stated,TGA,not stated,,"Table 4, column ""Td (°C)""",point of the curve not stated,https://doi.org/10.3390/polym12010074,CC-BY-4.0
+PLA,PLA,Tm,121.0,,degC,not stated,DSC,second heat,10.0,"Table 2, column ""Tm (°C) | II""",outside 140 to 182,https://doi.org/10.3390/ma13081986,CC-BY-4.0
+PLA,PLA,dHm,-39.1,,J/g,not stated,DSC,not stated,,"Table 2, column ""DSC Parameters | ∆Hm PLA (J g−1)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym12061344,CC-BY-4.0
+PA1010,PA1010,dHm,75.94,,J/g,not stated,DSC,not stated,10.0,"Table 5, column ""ΔHm | J/g""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym12071482,CC-BY-4.0
+ABS,ABS,Tm,129.3,,degC,not stated,DSC,not stated,10.0,"Table 5, column ""Tm (°C)""",no window for ABS,https://doi.org/10.3390/ma13163581,CC-BY-4.0
+ABS,ABS,dHm,1.5,,J/g,not stated,DSC,not stated,10.0,"Table 5, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma13163581,CC-BY-4.0
+ABS,ABS,Tm,135.0,,degC,not stated,DSC,not stated,10.0,"Table 6, column ""Tm (°C)""",no window for ABS,https://doi.org/10.3390/ma13163581,CC-BY-4.0
+ABS,ABS,dHm,1.3,,J/g,not stated,DSC,not stated,10.0,"Table 6, column ""ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma13163581,CC-BY-4.0
+PA 6,PA6,Td,387.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PET,PET,Td,402.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PBT,PBT,Td,373.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PLA,PLA,Td,321.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PP,PP,Td,399.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+LDPE,LDPE,Td,440.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+HDPE,HDPE,Td,436.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PVDF,PVDF,Td,431.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PEEK,PEEK,Td,569.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PPS,PPS,Td,494.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PEI,PEI,Td,515.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PMMA,PMMA,Td,334.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PC,PC,Td,471.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td [°C]""",point of the curve not stated,https://doi.org/10.3390/ma13194298,CC-BY-4.0
+PLA,PLA,Td,377.83,,degC,not stated,TGA,not stated,,"Table 5, column ""Final Degradation Temperature, Tfinal (°C)""",point of the curve not stated,https://doi.org/10.3390/polym12112604,CC-BY-4.0
+PS,PS,Td,94.48,,degC,peak of the mass loss rate,TGA,not stated,,"Table 9, column ""Tp (°C)""",outside 200 to 620,https://doi.org/10.3390/polym12112612,CC-BY-4.0
+PHB,PHB,Td,281.4,,degC,not stated,TGA,not stated,,"Table 1, column ""Td2 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym12112446,CC-BY-4.0
+PBAT,PBAT,Tm,48.8,,degC,not stated,not stated,first heat,10.0,"Table 2, column ""Tm1PBAT (°C)""",outside 105 to 135,https://doi.org/10.3390/ma13235395,CC-BY-4.0
+PEI,PEI,Tg,179.0,,degC,not stated,DMA,not stated,10.0,"Table 1, column ""Tg (Onset)""",outside 205 to 225,https://doi.org/10.3390/polym12122765,CC-BY-4.0
+PBAT,PBAT,dHm,-23.41,,J/g,not stated,DSC,not stated,20.0,"Table 1, column ""DSC | ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym12122891,CC-BY-4.0
+PBAT,PBAT,Tg,68.0,,degC,not stated,DMA,not stated,20.0,"Table 1, column ""DMA | Tg2 (°C)""",outside -45 to -15,https://doi.org/10.3390/polym12122891,CC-BY-4.0
+PMMA,PMMA,Tm,368.6,,degC,not stated,DSC,not stated,,"Table 4, column ""DSC | Tm/°C""",no window for PMMA,https://doi.org/10.3390/ijms21249663,CC-BY-4.0
+EVOH,EVOH,dHm,70.0,,J/g,not stated,DSC,second heat,10.0,"Table 2, column ""Second Heating | ∆Hm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym13010068,CC-BY-4.0
+PCL,PCL,dHm,-67.34,,J/g,not stated,not stated,not stated,10.0,"Table 8, column ""Variation of Melting Enthalpy (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/pharmaceutics13020260,CC-BY-4.0
+PLA,PLA,Td,355.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td1 (°C) | (±1 °C)""",point of the curve not stated,https://doi.org/10.3390/polym13040627,CC-BY-4.0
+PCL,PCL,Td,393.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td2 (°C) | (±1 °C)""",point of the curve not stated,https://doi.org/10.3390/polym13040627,CC-BY-4.0
+PLA,PLA,Td,383.0,1.0,degC,not stated,TGA,not stated,,"Table 4, column ""TpHRR | [°C]""",point of the curve not stated,https://doi.org/10.3390/polym13060890,CC-BY-4.0
+Polypropylene,PP,Tm,179.0,,degC,not stated,not stated,not stated,,"Table 1, column ""Melting Point 1 [°C]""",outside 145 to 172,https://doi.org/10.3390/molecules26071840,CC-BY-4.0
+PVA,PVA,Td,431.1,,degC,not stated,TGA,not stated,,"Table 2, column ""Sharp Decomposition Temperature in the Second Decomposition Stage (°C)""",point of the curve not stated,https://doi.org/10.3390/ijms22094325,CC-BY-4.0
+PLA,PLA,Td,167.0,3.2,degC,onset,TGA,not stated,,"Table 2, column ""(a) | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym13101643,CC-BY-4.0
+PLA,PLA,Td,176.0,0.1,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""(a) | Tpeak (°C)""",outside 200 to 620,https://doi.org/10.3390/polym13101643,CC-BY-4.0
+PLA,PLA,Td,167.0,3.2,degC,onset,TGA,not stated,,"Table 2, column ""(a) | Tonset (°C)""",outside 200 to 620,https://doi.org/10.3390/polym13101643,CC-BY-4.0
+PLA,PLA,Td,176.0,0.1,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""(a) | Tpeak (°C)""",outside 200 to 620,https://doi.org/10.3390/polym13101643,CC-BY-4.0
+HDPE,HDPE,Tg,-78.0,,degC,not stated,not stated,not stated,10.0,"Table 1, column ""Glass Transition (°C)""",outside -140 to -90,https://doi.org/10.3390/ma14112823,CC-BY-4.0
+TPU,TPU,Tg,41.4,,degC,not stated,DMA,not stated,20.0,"Table 6, column ""Tg 1 | (°C)""",outside -60 to -20,https://doi.org/10.3390/polym13111837,CC-BY-4.0
+PCL,PCL,Td,402.3,,degC,not stated,TGA,not stated,,"Table 2, column ""DSC | Td/mx/oC""",point of the curve not stated,https://doi.org/10.3390/ijms22137021,CC-BY-4.0
+PMMA,PMMA,Td,368.6,,degC,not stated,TGA,not stated,,"Table 2, column ""DSC | Td/mx/oC""",point of the curve not stated,https://doi.org/10.3390/ijms22137021,CC-BY-4.0
+PLA,PLA,Tg,82.0,,degC,not stated,DSC,not stated,20.0,"Table 6, column ""Tg2 (°C)""",outside 45 to 75,https://doi.org/10.3390/polym13152475,CC-BY-4.0
+PVDF,PVDF,Tg,-80.0,1.0,degC,not stated,not stated,not stated,,"Table 4, column ""Tg−BDS (°C)""",outside -50 to -25,https://doi.org/10.3390/polym13152442,CC-BY-4.0
+PLA,PLA,Tg,41.1,,degC,not stated,DSC,not stated,10.0,"Table 1, column ""Tg (°C)""",outside 45 to 75,https://doi.org/10.1021/acs.molpharmaceut.1c00193,CC-BY-4.0
+PVDF,PVDF,Td,138.8,,degC,peak of the mass loss rate,TGA,not stated,,"Table 1, column ""Properties | Tp (°C)""",outside 200 to 620,https://doi.org/10.3390/polym13162626,CC-BY-4.0
+PCL,PCL,Td,380.0,,degC,not stated,TGA,not stated,,"Table 3, column ""Td (°C)""",point of the curve not stated,https://doi.org/10.3390/polym13183193,CC-BY-4.0
+PLA,PLA,Td,301.1,,degC,not stated,TGA,not stated,,"Table 1, column ""Td (°C) b""",point of the curve not stated,https://doi.org/10.3390/polym13193374,CC-BY-4.0
+Virgin PET,PET,Td,326.0,,degC,not stated,TGA,not stated,,"Table 2, column ""T d,2%""",point of the curve not stated,https://doi.org/10.3390/polym13203531,CC-BY-4.0
+Virgin PET,PET,Td,432.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td1 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym13203531,CC-BY-4.0
+Virgin PET,PET,Td,560.9,,degC,not stated,TGA,not stated,,"Table 2, column ""Td2 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym13203531,CC-BY-4.0
+9,PC,Tm,184.5,,degC,not stated,DSC,not stated,10.0,"Table 2, column ""Tm (°C)""",no window for PC,https://doi.org/10.3390/polym13213702,CC-BY-4.0
+10,PETG,Tm,157.1,,degC,not stated,DSC,not stated,10.0,"Table 2, column ""Tm (°C)""",no window for PETG,https://doi.org/10.3390/polym13213702,CC-BY-4.0
+11,PETG,Tm,158.8,,degC,not stated,DSC,not stated,10.0,"Table 2, column ""Tm (°C)""",no window for PETG,https://doi.org/10.3390/polym13213702,CC-BY-4.0
+PP,PP,Td,458.5,,degC,not stated,TGA,not stated,,"Table 2, column ""Td (°C)""",point of the curve not stated,https://doi.org/10.3390/ijms23010304,CC-BY-4.0
+PA11,PA11,Tg,0.69,,degC,not stated,not stated,not stated,10.0,"Table 2, column ""Tg/Tm""",outside 35 to 55,https://doi.org/10.3390/polym14020299,CC-BY-4.0
+Neat PET,PET,dHm,-45.6,,J/g,not stated,DSC,not stated,10.0,"Table 3, column ""First Cycle | ∆Hm | J/g""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14030630,CC-BY-4.0
+100PES,PES,dHm,50.7,,J/g,not stated,DSC,not stated,10.0,"Table 6, column ""ΔHm (J/g) *""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14030481,CC-BY-4.0
+100PES,PES,dHm,33.81,,J/g,not stated,DSC,not stated,10.0,"Table 6, column ""ΔHm (J/g) **""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14030481,CC-BY-4.0
+100PES,PES,Tg,77.52,,degC,not stated,DSC,not stated,10.0,"Table 6, column ""Tg (°C) ***""",outside 210 to 235,https://doi.org/10.3390/polym14030481,CC-BY-4.0
+POM,POM,Td,159.0,,degC,onset,TGA,not stated,,"Table 2, column ""Tonset (°C) | First heating run""",outside 200 to 620,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+POM,POM,Td,171.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | First heating run""",outside 200 to 620,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+POM,POM,Td,149.0,,degC,onset,TGA,not stated,,"Table 2, column ""Tonset (°C) | First heating run""",outside 200 to 620,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+POM,POM,Td,139.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | First heating run""",outside 200 to 620,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+POM,POM,Td,160.0,,degC,onset,TGA,not stated,,"Table 2, column ""Tonset (°C) | First heating run""",outside 200 to 620,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+POM,POM,Td,173.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (°C) | First heating run""",outside 200 to 620,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+POM,POM,Tm,-73.65,,degC,not stated,not stated,not stated,,"Table 4, column ""Tm0 (K)""",outside 155 to 180,https://doi.org/10.3390/nano12050858,CC-BY-4.0
+Pure LLDPE,LLDPE,Tm,146.0,,degC,not stated,not stated,not stated,10.0,"Table 2, column ""Heat | 1st Cycle | Tm (°C)""",outside 105 to 130,https://doi.org/10.3390/ma15062154,CC-BY-4.0
+Pure LLDPE,LLDPE,Tm,140.0,,degC,not stated,not stated,not stated,10.0,"Table 2, column ""Heat | 2nd Cycle | Tm (°C)""",outside 105 to 130,https://doi.org/10.3390/ma15062154,CC-BY-4.0
+Pure-PET,PET,Td,141.9,,degC,onset,TGA,not stated,,"table 5, column ""T onset (°C)""",outside 200 to 620,https://doi.org/10.1039/d1ra07410e,CC-BY-3.0
+Pure PMMA,PMMA,Td,175.07,,degC,5 % mass loss,TGA,not stated,,"Table 5, column ""T5% (°C)""",outside 200 to 620,https://doi.org/10.3390/ma15072439,CC-BY-4.0
+PLA,PLA,Td,368.7,,degC,not stated,TGA,not stated,,"Table 2, column ""Td-PLA [°C]""",point of the curve not stated,https://doi.org/10.3390/molecules27082390,CC-BY-4.0
+PVA,PVA,Tg,94.0,,degC,not stated,not stated,not stated,10.0,"table 1, column ""T g, °C""",outside 40 to 90,https://doi.org/10.1039/d0ra04150e,CC-BY-NC-3.0
+PET,PET,Tg,-15.2,,degC,not stated,DSC,not stated,10.0,"table 2, column ""Heating process | T g (°C)""",outside 65 to 90,https://doi.org/10.1039/c7ra13634j,CC-BY-NC-3.0
+PLA,PLA,dHm,-16.1,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-24.9,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-30.6,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-25.0,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_1 b [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-37.0,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-16.1,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-21.9,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-30.3,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-12.9,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_1 b [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-37.1,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-16.1,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-25.6,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-26.9,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-23.7,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_1 b [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PLA,PLA,dHm,-33.0,,J/g,not stated,not stated,not stated,10.0,"Table 2, column ""ΔHm_c d [J·g−1]""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15093133,CC-BY-4.0
+PA1010,PA1010,dHm,49.5,0.4,J/g,not stated,not stated,not stated,10.0,"Table 3, column ""First Heating | ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14091843,CC-BY-4.0
+PA1010,PA1010,dHm,46.7,0.4,J/g,not stated,not stated,not stated,10.0,"Table 3, column ""Second Heating | ΔHm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14091843,CC-BY-4.0
+PS,PS,Tg,51.0,,degC,midpoint,not stated,second heat,10.0,"Table 1, column ""Tg (°C)""",outside 85 to 110,https://doi.org/10.3390/polym14091644,CC-BY-4.0
+PMMA,PMMA,Tg,36.0,,degC,midpoint,not stated,second heat,10.0,"Table 1, column ""Tg (°C)""",outside 90 to 130,https://doi.org/10.3390/polym14091644,CC-BY-4.0
+PVC,PVC,Tg,-55.0,,degC,midpoint,not stated,second heat,10.0,"Table 1, column ""Tg (°C)""",outside 60 to 95,https://doi.org/10.3390/polym14091644,CC-BY-4.0
+PA11,PA11,Tm,31.0,,degC,not stated,DSC,second heat,10.0,"Table 5, column ""Tm–Tc (°C)""",outside 180 to 195,https://doi.org/10.3390/ma15103421,CC-BY-4.0
+PLA,PLA,Td,145.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 1, column ""First Stage | Tmax, °C (DTG)""",outside 200 to 620,https://doi.org/10.3390/molecules27123769,CC-BY-4.0
+PLA,PLA,Td,145.0,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""First Stage | Tmax, °C (DTG)""",outside 200 to 620,https://doi.org/10.3390/molecules27123769,CC-BY-4.0
+PLA,PLA,Tg,0.412,,degC,not stated,DSC,not stated,20.0,"Table 3, column ""Glass Transition | ΔCp, J/g·°C""",outside 45 to 75,https://doi.org/10.3390/molecules27123769,CC-BY-4.0
+PLLA,PLLA,Tg,40.84,,degC,not stated,not stated,first heat,5.0,"Table 1, column ""Tg (°C) C""",outside 50 to 75,https://doi.org/10.3390/pharmaceutics14061138,CC-BY-4.0
+PCL,PCL,Td,30.8,,degC,onset,TGA,not stated,,"TABLE 2, column ""Tonset (°C)""",outside 200 to 620,https://doi.org/10.3389/fbioe.2022.964080,CC-BY-4.0
+PCL,PCL,Tm,71.1,,degC,not stated,not stated,not stated,10.0,"Table 3, column ""First Heat Cycle | Tm (°C)""",outside 48 to 70,https://doi.org/10.3390/molecules27165351,CC-BY-4.0
+EVOH,EVOH,dHm,68.8,,J/g,not stated,DSC,not stated,10.0,"Table 2, column ""First Heating Scan | ∆Hm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14163405,CC-BY-4.0
+EVOH,EVOH,dHm,66.5,,J/g,not stated,DSC,not stated,10.0,"Table 2, column ""Second Heating Scan | ∆Hm (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14163405,CC-BY-4.0
+EVA,EVA,dHm,23.2,,J/g,not stated,DSC,not stated,,"Table 4, column ""Melting Enthalpy (J·g−1)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/ma15175867,CC-BY-4.0
+pure PLA,PLA,Tg,80.4,,degC,not stated,DMA,not stated,10.0,"Table 1, column ""Tg2 (°C)""",outside 45 to 75,https://doi.org/10.3390/polym14183748,CC-BY-4.0
+PA66,PA66,Td,1.687,,degC,peak of the mass loss rate,TGA,not stated,,"Table 5, column ""Tmax (min)""",outside 200 to 620,https://doi.org/10.3390/polym14183879,CC-BY-4.0
+PMMA,PMMA,Tg,137.0,,degC,onset,not stated,second heat,10.0,"Table 1, column ""Tg (°C) Range | Endset Point""",outside 90 to 130,https://doi.org/10.3390/molecules27196372,CC-BY-4.0
+EVA,EVA,dHm,60.5,,J/g,not stated,not stated,not stated,10.0,"Table 1, column ""ΔHm1 (J/g)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/polym14194171,CC-BY-4.0
+neat PEF,PEF,dHm,47.8,,J/g,not stated,not stated,not stated,,"Table 1, column ""Heating of Quenched Samples | ΔHm (J/gr)""",negative or above 85 % of a perfect crystal,https://doi.org/10.3390/molecules27196653,CC-BY-4.0
+neat PEF,PEF,Td,154.85,,degC,peak of the mass loss rate,TGA,not stated,,"Table 2, column ""Tmax (K)""",outside 200 to 620,https://doi.org/10.3390/molecules27196653,CC-BY-4.0
+PHB,PHB,Td,288.37,,degC,not stated,TGA,not stated,,"Table 2, column ""Td1 (°C)""",point of the curve not stated,https://doi.org/10.3390/polym14194197,CC-BY-4.0
+EVA,EVA,Td,153.0,4.0,degC,not stated,TGA,not stated,,"Table 3, column ""TpHRR (s)""",point of the curve not stated,https://doi.org/10.3390/polym14204408,CC-BY-4.0
+PE,PE,Td,463.5,,degC,not stated,TGA,not stated,,"Table 1, column ""TGA | Td,ons (°C)""",point of the curve not stated,https://doi.org/10.3390/molecules28031220,CC-BY-4.0
+Pure PET,PET,Td,105.0,,degC,not stated,TGA,not stated,,"Table 3, column ""TpHRR/s""",point of the curve not stated,https://doi.org/10.3390/polym15030662,CC-BY-4.0
+PP,PP,Td,349.0,,degC,not stated,TGA,not stated,,"Table 2, column ""Td, °C""",point of the curve not stated,https://doi.org/10.3390/polym15040799,CC-BY-4.0

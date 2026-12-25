@@ -1,0 +1,6 @@
+data/raw/
+corpus/
+reports/eda/
+__pycache__/
+*.pyc
+.pytest_cache/

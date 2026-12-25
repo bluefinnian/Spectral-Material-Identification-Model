@@ -1,0 +1,1792 @@
+source_id,measurement_type,material_raw,material_family,records
+ftir_agri,infrared,not stated (file cannot be linked to its library match),unmapped,356
+ftir_platereader,infrared,not stated,unmapped,234
+tahoe_litter,infrared,Unknown,unmapped,117
+ftir_platereader,infrared,paint,unmapped,80
+ftir_platereader,infrared,Other Plastic,unmapped,66
+ftir_platereader,infrared,Plastic,unmapped,64
+raman_aspex,raman,rotiprotect Latex Handschuh weiss,unmapped,53
+weddell,infrared,styrene_butyl_methacrylate,unmapped,49
+weddell,infrared,algae_fucus_serratus,unmapped,48
+weddell,infrared,crangon _chitin_exuvie,unmapped,25
+raman_aspex,raman,PKSD 82 poly(vinyl stearate) powder,unmapped,25
+ftir_platereader,infrared,Paraffin,unmapped,24
+ftir_platereader,infrared,Umweltprobe,unmapped,24
+ftir_platereader,infrared,amber,unmapped,24
+ftir_platereader,infrared,tomato skin,unmapped,24
+raman_aspex,raman,Honigwachs weiss Drohnen,unmapped,23
+os_moore,infrared,Alcojet evap solid,unmapped,23
+os_moore,infrared,Limonite,unmapped,20
+weddell,infrared,amber,unmapped,19
+raman_aspex,raman,Honigwachs ausgebrütet hellbraun,unmapped,19
+weddell,infrared,algae_desmarestia_viridis,unmapped,18
+os_moore,infrared,Opal,unmapped,18
+weddell,infrared,hydroxypropyl_cellulose,unmapped,16
+raman_aspex,raman,Expandable polystyrene weiss,unmapped,16
+ftir_platereader,infrared,C5/C9 Copolymer Harz,unmapped,16
+ftir_platereader,infrared,Unknown,unmapped,16
+ftir_platereader,infrared,Varnish,unmapped,16
+ftir_platereader,infrared,coal,unmapped,16
+ftir_platereader,infrared,fibre_poplar_down,unmapped,16
+raman_aspex,raman,PKSD 71 poly(tetrafluoroethylene) powder,unmapped,14
+weddell,infrared,fur_wild_boar,unmapped,13
+weddell,infrared,sealing_ring_Gardena_2824_small,unmapped,13
+weddell,infrared,styrene_ethylene_butylene,unmapped,13
+weddell,infrared,sealing_ring_EPDM,unmapped,12
+weddell,infrared,fibre_grass,unmapped,11
+ftir_platereader,infrared,Camel Hair,unmapped,11
+weddell,infrared,fur_red_deer,unmapped,10
+weddell,infrared,merino_scoured_wool_made_rough,unmapped,10
+raman_aged,raman,"PVC, thermally degraded (category 3)",unmapped,10
+os_moore,infrared,Bauxite,unmapped,10
+mnhn,infrared,Wood,unmapped,10
+weddell,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,9
+weddell,infrared,polyethylene_chlorinated,unmapped,9
+raman_aspex,raman,Kunstfaser Viskose,unmapped,9
+raman_aspex,raman,PKSD 87 styrene/butyl methacrylate copolymer powder,unmapped,9
+weddell,infrared,sealing_ring_Gardena_2824_medium,unmapped,8
+raman_aspex,raman,Alroko Polyethylenwachs CWO 312 Powder,unmapped,8
+raman_aspex,raman,Edeka Gut und Günstig Kerze weiss Teelicht,unmapped,8
+raman_aged,raman,"PA, thermally degraded (category 3)",unmapped,8
+os_moore,infrared,Alcojet solid,unmapped,8
+ftir_platereader,infrared,NPSF,unmapped,8
+ftir_platereader,infrared,PBE,unmapped,8
+ftir_platereader,infrared,PHI,unmapped,8
+ftir_platereader,infrared,Resin,unmapped,8
+ftir_platereader,infrared,Verbundfolie PE/PA/PE,unmapped,8
+ftir_platereader,infrared,black_broodcomb,unmapped,8
+ftir_platereader,infrared,broodcomb,unmapped,8
+ftir_platereader,infrared,broodcomb_once_brooded,unmapped,8
+ftir_platereader,infrared,ethylene_ethyl_acrylate,unmapped,8
+ftir_platereader,infrared,feather,unmapped,8
+ftir_platereader,infrared,fibre_cocoanut,unmapped,8
+ftir_platereader,infrared,fibre_grass,unmapped,8
+ftir_platereader,infrared,fibre_mulberry_silk,unmapped,8
+ftir_platereader,infrared,fibre_turf,unmapped,8
+ftir_platereader,infrared,fibre_tussah_silk,unmapped,8
+ftir_platereader,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,8
+ftir_platereader,infrared,fur_alpaca,unmapped,8
+ftir_platereader,infrared,fur_angora_rabbit,unmapped,8
+ftir_platereader,infrared,fur_camel,unmapped,8
+ftir_platereader,infrared,fur_cat_european_shorthair,unmapped,8
+ftir_platereader,infrared,fur_cow,unmapped,8
+ftir_platereader,infrared,fur_lama,unmapped,8
+ftir_platereader,infrared,fur_mohair_angora_goat,unmapped,8
+ftir_platereader,infrared,fur_yak,unmapped,8
+ftir_platereader,infrared,fur_yak_bleached,unmapped,8
+ftir_platereader,infrared,gum rosin,unmapped,8
+ftir_platereader,infrared,honeycomb,unmapped,8
+ftir_platereader,infrared,honeycomb_freshly_removed,unmapped,8
+ftir_platereader,infrared,honeycomb_freshly_removed_with_nectar,unmapped,8
+ftir_platereader,infrared,honeycomb_middle_wall,unmapped,8
+ftir_platereader,infrared,honeycomb_top_bar,unmapped,8
+ftir_platereader,infrared,merino_scoured_wool_made_rough,unmapped,8
+ftir_platereader,infrared,scoured wool_ not_made_rough,unmapped,8
+raman_aspex,raman,Honigwachs Mittelland weiss,unmapped,7
+raman_aged,raman,"PET, thermally degraded (category 4)",unmapped,7
+raman_aged,raman,"PS, thermally degraded (category 4)",unmapped,7
+raman_aspex,raman,Spezial Haftgrund Harzdispersion Hammerite rot,unmapped,6
+raman_aspex,raman,"mf folien Polyamid 66, 60um",unmapped,6
+raman_aged,raman,"PAM, thermally degraded (category 3)",unmapped,6
+raman_aged,raman,"PAM, thermally degraded (category 4)",unmapped,6
+raman_aged,raman,"PE, thermally degraded (category 3)",unmapped,6
+raman_aged,raman,"PET, thermally degraded (category 3)",unmapped,6
+raman_aged,raman,"PMMA, thermally degraded (category 3)",unmapped,6
+raman_aged,raman,"PS, thermally degraded (category 3)",unmapped,6
+xps_asolectin,xps,soy phospholipids (asolectin),organic compound,5
+weddell,infrared,poly(diallyl_isophthalate),unmapped,5
+weddell,infrared,resin_dispersion,unmapped,5
+weddell,infrared,wood_pine,unmapped,5
+raman_aspex,raman,WACKER Silicon ELASTOSIL RT 625,unmapped,5
+raman_aged,raman,"PA, thermally degraded (category 4)",unmapped,5
+raman_aged,raman,"PMMA, thermally degraded (category 4)",unmapped,5
+raman_aged,raman,"PP, thermally degraded (category 4)",unmapped,5
+raman_aged,raman,"PVC, thermally degraded (category 4)",unmapped,5
+mnhn,infrared,"Amber (Totolapa - Mexico, Miocene)",unmapped,5
+mnhn,infrared,Iron Formation,unmapped,5
+dsc_agriplast,infrared,"biodegradable mulch film, composition not stated",unmapped,5
+dsc_agriplast,tga,"biodegradable mulch film, composition not stated",unmapped,5
+xps_uracil,xps,uracil,organic compound,4
+weddell,infrared,ethylene_ethyl_acrylate,unmapped,4
+weddell,infrared,fur_cow,unmapped,4
+weddell,infrared,sealing_ring_Gardena_2824_large,unmapped,4
+raman_aspex,raman,Alroko Polyethylenwachs CWF 101 Powder,unmapped,4
+raman_aspex,raman,Long Chain Hydrocarbon [Olive Oil],unmapped,4
+raman_aspex,raman,Merck Paraffin dickflüssig,unmapped,4
+raman_aspex,raman,ORBITA FILM Polypropylen,unmapped,4
+raman_aged,raman,"PE, thermally degraded (category 4)",unmapped,4
+raman_aged,raman,"PP, thermally degraded (category 3)",unmapped,4
+mnhn,infrared,"Amber (Ethiopia, Cenozoic)",unmapped,4
+mnhn,infrared,"Amber (Oise-France, Lower Eocene)",unmapped,4
+dsc_mulch_uv,dsc,"biodegradable mulch film (commercial, blend not stated)",unmapped,4
+weddell,infrared,broodcomb,unmapped,3
+weddell,infrared,fur_dog,unmapped,3
+weddell,infrared,lahmian_medium_acrylic_paint,unmapped,3
+usgs_splib07,reflectance,Alunite0.5+Kaol_KGa-1_AMX3,soil or rock mixture,3
+usgs_splib07,reflectance,Alunite_NH4+Jaro_NMNH145596A,soil or rock mixture,3
+usgs_splib07,reflectance,Chabazite+Thom+Wair_HS193.3B,soil or rock mixture,3
+usgs_splib07,reflectance,ClinozoisiteEpidote_HS299.2B,soil or rock mixture,3
+usgs_splib07,reflectance,Cordierite-QtzMus_HS346.3B,soil or rock mixture,3
+usgs_splib07,reflectance,Covellite-Pyrite_HS477.2B,soil or rock mixture,3
+usgs_splib07,reflectance,Kaol.5+MuscCU91-250A_AMX13,soil or rock mixture,3
+usgs_splib07,reflectance,Kaol_Wxl+0.5Musc_Ruby_AMX12,soil or rock mixture,3
+usgs_splib07,reflectance,Praseodymium_Oxide_GDS35,unmapped,3
+usgs_splib07,reflectance,Pyrophyl.25+wxlKaol.75_AMX17,soil or rock mixture,3
+usgs_splib07,reflectance,Samarium_Oxide_GDS36,unmapped,3
+usgs_splib07,reflectance,Zincite+Franklin_HS147.3B,soil or rock mixture,3
+raman_aspex,raman,BASF Polyoxymethylen,unmapped,3
+raman_aspex,raman,Lahmian Medium acrylic paint Citadel transparent,unmapped,3
+raman_aspex,raman,Millipore Membranfilter Polycarbonat,unmapped,3
+raman_aspex,raman,Norflex Polystyrol ohne Beschichtung,unmapped,3
+phbv_rhodo,infrared,residue of depolymerised PET,unmapped,3
+mnhn,infrared,Granite,unmapped,3
+ftir_rusanda,infrared,fibre grass,unmapped,3
+ftir_rusanda,infrared,not stated,unmapped,3
+dsc_pa6can,dsc,polyamide covalent adaptable network CANFR13,unmapped,3
+dsc_pa6can,dsc,polyamide covalent adaptable network CANFR15,unmapped,3
+blop,infrared,Sugarcane,unmapped,3
+blop,raman,Sugarcane,unmapped,3
+xps_polymers,xps,PC4S (as the file is named),unmapped,2
+weddell,infrared,algae_laminaria_digita_and_hyperborea,unmapped,2
+weddell,infrared,copolyamide,unmapped,2
+weddell,infrared,poly(vinyl_formal),unmapped,2
+weddell,infrared,polyethylene_wax,unmapped,2
+usgs_splib07,reflectance,1-2-3-Trimethylbenzene_85K,unmapped,2
+usgs_splib07,reflectance,2-4-Diaminopyrimidine_468231,unmapped,2
+usgs_splib07,reflectance,2-6-Diaminopurine_247847,unmapped,2
+usgs_splib07,reflectance,2-Aminopurine_SA-A3509,unmapped,2
+usgs_splib07,reflectance,2-Methylnaptha_SA-442359_85K,unmapped,2
+usgs_splib07,reflectance,2-Methylnapthalen_SA-442359,unmapped,2
+usgs_splib07,reflectance,4-3H-Pyrimidinone_SA-858064,unmapped,2
+usgs_splib07,reflectance,5-Aminouracil_SA-855286,unmapped,2
+usgs_splib07,reflectance,5-Hydroxymethyluracil,unmapped,2
+usgs_splib07,reflectance,6-Cyanopurine_SA-852503,unmapped,2
+usgs_splib07,reflectance,7-8-Benzoquinoline_SA-123617,unmapped,2
+usgs_splib07,reflectance,9-Anthronitrile_SA-152765,unmapped,2
+usgs_splib07,reflectance,Acridine_SA-A23609,unmapped,2
+usgs_splib07,reflectance,Adenine_SA-A8626,unmapped,2
+usgs_splib07,reflectance,Alun.33+Kaol.33+Musc.33_AMX2,soil or rock mixture,2
+usgs_splib07,reflectance,Alunite.5+MuscCU91-250A_AMX4,soil or rock mixture,2
+usgs_splib07,reflectance,Alunite0.35K+.65Na_CU91-217H,soil or rock mixture,2
+usgs_splib07,reflectance,Anthrone_SA-A1631,unmapped,2
+usgs_splib07,reflectance,Antipyrine_SA-A5882,unmapped,2
+usgs_splib07,reflectance,Beidellite+Montmor_GDS123,soil or rock mixture,2
+usgs_splib07,reflectance,Benzopyrene_SA-B1760,unmapped,2
+usgs_splib07,reflectance,Biphenyl_SA-B34656,unmapped,2
+usgs_splib07,reflectance,Calc.25+Dolo.25+Ca-Mont_AMX7,soil or rock mixture,2
+usgs_splib07,reflectance,Calc.25+Dolo.25+Na-Mon_AMX18,soil or rock mixture,2
+usgs_splib07,reflectance,Coronene_SA-C84801,unmapped,2
+usgs_splib07,reflectance,Cyanide_Cadmium_Potassium,unmapped,2
+usgs_splib07,reflectance,Cyanide_Nickel_Potassium,unmapped,2
+usgs_splib07,reflectance,Cyanide_Zinc_Potassium,unmapped,2
+usgs_splib07,reflectance,Cytosine_SA-C3506,unmapped,2
+usgs_splib07,reflectance,DL-Alanine_SA-A7502,unmapped,2
+usgs_splib07,reflectance,Dibenzothiophene_SA-D32202,unmapped,2
+usgs_splib07,reflectance,Erionite+Merlinoite_GDS144,soil or rock mixture,2
+usgs_splib07,reflectance,Erionite+Offretite_GDS72,soil or rock mixture,2
+usgs_splib07,reflectance,Fluoranthene_SA-423947,unmapped,2
+usgs_splib07,reflectance,Fluorene_SA-128333,unmapped,2
+usgs_splib07,reflectance,Glycine_SA-G7126,unmapped,2
+usgs_splib07,reflectance,Guanine_SA-G11950,unmapped,2
+usgs_splib07,reflectance,Halloysite+Kaolinite_CM29,soil or rock mixture,2
+usgs_splib07,reflectance,Hypoxanthine_SA-H9377,unmapped,2
+usgs_splib07,reflectance,Indole_SA-I3408,unmapped,2
+usgs_splib07,reflectance,Isocytosine_SA-I2127,unmapped,2
+usgs_splib07,reflectance,Isocytosine_SA-I2127_85K,unmapped,2
+usgs_splib07,reflectance,Kaol+Muscov_intimate_CU93-5C,soil or rock mixture,2
+usgs_splib07,reflectance,Kaolin-Smect_KLF511_.12Kaol,soil or rock mixture,2
+usgs_splib07,reflectance,Kaolin_Smect_KLF508_.85Kaol,soil or rock mixture,2
+usgs_splib07,reflectance,Kaolwxl.75+Alun_HS295_AMX14,soil or rock mixture,2
+usgs_splib07,reflectance,L-Alanine_SA-26802,unmapped,2
+usgs_splib07,reflectance,L-Cysteine_SA-W326305,unmapped,2
+usgs_splib07,reflectance,L-Glutamine_NF,unmapped,2
+usgs_splib07,reflectance,L-Histidine_SA-H8000,unmapped,2
+usgs_splib07,reflectance,L-Lysine_SA-L5501,unmapped,2
+usgs_splib07,reflectance,L-Proline_SA-P0380,unmapped,2
+usgs_splib07,reflectance,L-Tyrosine_NF,unmapped,2
+usgs_splib07,reflectance,Mesolite+Hydroxyapop_GDS6,soil or rock mixture,2
+usgs_splib07,reflectance,Methane_XCEL_liquid_T~77K,unmapped,2
+usgs_splib07,reflectance,Mordenite+Clinopt._GDS151,soil or rock mixture,2
+usgs_splib07,reflectance,Muscov+Jaros_CU93-314_coatng,soil or rock mixture,2
+usgs_splib07,reflectance,Naphthalene_ENOZ,unmapped,2
+usgs_splib07,reflectance,Natrolite+Zeolite_HS168.3B,soil or rock mixture,2
+usgs_splib07,reflectance,Neodymium_Oxide_GDS34,unmapped,2
+usgs_splib07,reflectance,Nonane_fine_frost_84K,unmapped,2
+usgs_splib07,reflectance,Pentacene_SA-P1802,unmapped,2
+usgs_splib07,reflectance,Perylene_SA-P11204,unmapped,2
+usgs_splib07,reflectance,Phenanthraquinone_SA-275034,unmapped,2
+usgs_splib07,reflectance,Phenanthrene_SA-P11409,unmapped,2
+usgs_splib07,reflectance,Phenazine_SA-P13207,unmapped,2
+usgs_splib07,reflectance,Purine_SA-P55805,unmapped,2
+usgs_splib07,reflectance,Pyrazine_SA-W401501,unmapped,2
+usgs_splib07,reflectance,Pyrene_AA-L08162,unmapped,2
+usgs_splib07,reflectance,Pyrimidine_SA-131695,unmapped,2
+usgs_splib07,reflectance,Sanidine+albite_NMNH103200,soil or rock mixture,2
+usgs_splib07,reflectance,Taurine_NF,unmapped,2
+usgs_splib07,reflectance,Teepleite+Trona_NMNH102798,soil or rock mixture,2
+usgs_splib07,reflectance,Theobromine_SA-T4500,unmapped,2
+usgs_splib07,reflectance,Theobromine_SA-T4500_85K,unmapped,2
+usgs_splib07,reflectance,Thymine_SA-T0376,unmapped,2
+usgs_splib07,reflectance,Triphenylene_SA-T82600,unmapped,2
+usgs_splib07,reflectance,Uracil_SA-U0750,unmapped,2
+usgs_splib07,reflectance,Violanthrone79_SA-641790,unmapped,2
+usgs_splib07,reflectance,Xanthine_SA-X0626,unmapped,2
+usgs_splib07,reflectance,o-Terphenyl_SA-T2800,unmapped,2
+usgs_splib07,reflectance,trans-beta-Methylstyrene_85K,unmapped,2
+thermal_pha,dsc,"poly(3-hydroxy-2,2-dimethylbutyrate)",unmapped,2
+thermal_pha,dsc,poly(5-hydroxyvalerate),unmapped,2
+tahoe_litter,infrared,Poly(vinyl butyral),unmapped,2
+raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,2
+raman_aspex,raman,Merck Quartz fine granular,unmapped,2
+raman_aspex,raman,ORBITA FILM Low Densitiy Polyethylen,unmapped,2
+raman_aspex,raman,PKSD 58 poly(ethylene glycol) flakes,unmapped,2
+os_gorzsas,raman,"Pectin, citrus",unmapped,2
+os_davidson,infrared,Poly(vinyl.butyral),unmapped,2
+mnhn,infrared,Amber,unmapped,2
+mnhn,infrared,Bauxite,unmapped,2
+mnhn,infrared,Bitumen,unmapped,2
+mnhn,infrared,Ocher,unmapped,2
+cellulose_ma,dsc,MA,liquid,2
+xrf_accu,xrf,Cu calibration sample 0.025.spx,reference sample,1
+xrf_accu,xrf,Cu calibration sample 0.25.spx,reference sample,1
+xrf_accu,xrf,Cu calibration sample 10.spx,reference sample,1
+xrf_accu,xrf,Cu calibration sample 2.5.spx,reference sample,1
+xrf_accu,xrf,Cu calibration sample 25.spx,reference sample,1
+xrf_accu,xrf,Cu calibration sample 50.spx,reference sample,1
+xrf_accu,xrf,Fe calibration sample 0.25.spx,reference sample,1
+xrf_accu,xrf,Fe calibration sample 10.spx,reference sample,1
+xrf_accu,xrf,Fe calibration sample 100.spx,reference sample,1
+xrf_accu,xrf,Fe calibration sample 2.5.spx,reference sample,1
+xrf_accu,xrf,Fe calibration sample 25.spx,reference sample,1
+xrf_accu,xrf,Fe calibration sample 50.spx,reference sample,1
+xrf_accu,xrf,Mn calibration sample 0.spx,reference sample,1
+xrf_accu,xrf,Mn calibration sample 10.spx,reference sample,1
+xrf_accu,xrf,Mn calibration sample 2.spx,reference sample,1
+xrf_accu,xrf,Mn calibration sample 25.spx,reference sample,1
+xrf_accu,xrf,Mn calibration sample 5.spx,reference sample,1
+xrf_accu,xrf,Mn calibration sample 50.spx,reference sample,1
+xrf_accu,xrf,Zn calibration sample 0.025.spx,reference sample,1
+xrf_accu,xrf,Zn calibration sample 0.25.spx,reference sample,1
+xrf_accu,xrf,Zn calibration sample 10.spx,reference sample,1
+xrf_accu,xrf,Zn calibration sample 2.5.spx,reference sample,1
+xrf_accu,xrf,Zn calibration sample 25.spx,reference sample,1
+xrf_accu,xrf,Zn calibration sample 50.spx,reference sample,1
+xas_c1s,xas,BSA,organic compound,1
+xas_c1s,xas,DNA,organic compound,1
+xas_c1s,xas,PE-lipid,organic compound,1
+xas_c1s,xas,agarose,organic compound,1
+xas_c1s,xas,alginate,organic compound,1
+xas_c1s,xas,catechol,organic compound,1
+xas_c1s,xas,oxalic acid,organic compound,1
+weddell,infrared,algae laminaria sacharina,unmapped,1
+weddell,infrared,epoxide_resin,unmapped,1
+weddell,infrared,fibre_turf,unmapped,1
+weddell,infrared,fur_angora_rabbit,unmapped,1
+weddell,infrared,fur_camel,unmapped,1
+weddell,infrared,fur_cat_european_shorthair,unmapped,1
+weddell,infrared,fur_yak_bleached,unmapped,1
+weddell,infrared,poly(acrylic_acid),unmapped,1
+weddell,infrared,poly(isobutyl_methacrylate),unmapped,1
+weddell,infrared,poly(phenylene_sulfide),unmapped,1
+weddell,infrared,polyethylene_chlorosulfonated,unmapped,1
+weddell,infrared,wood_glue,unmapped,1
+usgs_splib07,reflectance,2-3-Benzanthracene_SA-B2403,unmapped,1
+usgs_splib07,reflectance,2-4-Diaminopyrimidine_85K,unmapped,1
+usgs_splib07,reflectance,2-4-Diaminopyrimidine_90K,unmapped,1
+usgs_splib07,reflectance,2-4Diamino6hydroxypyrim_100K,unmapped,1
+usgs_splib07,reflectance,2-4Diamino6hydroxypyrim_85K,unmapped,1
+usgs_splib07,reflectance,2-4Diamino6hydroxypyrimidin,unmapped,1
+usgs_splib07,reflectance,2-4Diamino6hydroxypyrimidine,unmapped,1
+usgs_splib07,reflectance,2-6-Diaminopurine_247847_85K,unmapped,1
+usgs_splib07,reflectance,2-6-Diaminopurine_247847_90K,unmapped,1
+usgs_splib07,reflectance,2-Aminopurine_SA-A3509_85K,unmapped,1
+usgs_splib07,reflectance,2-Aminopurine_SA-A3509_90K,unmapped,1
+usgs_splib07,reflectance,4-3H-Pyrimidi_SA-858064_90K,unmapped,1
+usgs_splib07,reflectance,4-3H-Pyrimidin_SA-858064_85K,unmapped,1
+usgs_splib07,reflectance,5-AminooroticAcid_SA-191213,unmapped,1
+usgs_splib07,reflectance,5-Aminoorotic_SA-191213_85K,unmapped,1
+usgs_splib07,reflectance,5-Aminoorotic_SA-191213_90K,unmapped,1
+usgs_splib07,reflectance,5-Aminoorotic_acid_SA-191213,unmapped,1
+usgs_splib07,reflectance,5-Aminouracil_SA-855286_85K,unmapped,1
+usgs_splib07,reflectance,5-Aminouracil_SA-855286_88K,unmapped,1
+usgs_splib07,reflectance,5-Hydroxymethyluracil_85K,unmapped,1
+usgs_splib07,reflectance,5-Hydroxymethyluracil_90K,unmapped,1
+usgs_splib07,reflectance,5-Phenyl-1H-Tetrazol_347744,unmapped,1
+usgs_splib07,reflectance,5-Phenyl-1H-Tetrazole_347744,unmapped,1
+usgs_splib07,reflectance,5-Phenyl-1H-Tetrz_347744_82K,unmapped,1
+usgs_splib07,reflectance,5-Phenyl-1H-Tetrz_347744_85K,unmapped,1
+usgs_splib07,reflectance,6-Cyanopurine_SA-852503_85K,unmapped,1
+usgs_splib07,reflectance,6-Cyanopurine_SA-852503_87K,unmapped,1
+usgs_splib07,reflectance,7-8-Benzoquino_SA-123617_75K,unmapped,1
+usgs_splib07,reflectance,7-8-Benzoquino_SA-123617_85K,unmapped,1
+usgs_splib07,reflectance,9Anthronitrile_SA-152765_75K,unmapped,1
+usgs_splib07,reflectance,9Anthronitrile_SA-152765_85K,unmapped,1
+usgs_splib07,reflectance,Acetylene_MTG_80K,unmapped,1
+usgs_splib07,reflectance,Acid_Mine_Dr_Assemb1-Fe3+,soil or rock mixture,1
+usgs_splib07,reflectance,Acid_Mine_Dr_Assemb2-Fe3+,soil or rock mixture,1
+usgs_splib07,reflectance,Acridine_SA-A23609_85K,unmapped,1
+usgs_splib07,reflectance,Actinolite-Hornfels_BR93-5a,soil or rock mixture,1
+usgs_splib07,reflectance,Actinolite-Tremolit_BR93-22C,soil or rock mixture,1
+usgs_splib07,reflectance,Actinolite_Dolomit_BR93-60B,soil or rock mixture,1
+usgs_splib07,reflectance,Adenine_SA-A8626_85K,unmapped,1
+usgs_splib07,reflectance,Alizarin_crimson_(dk)_GDS780,unmapped,1
+usgs_splib07,reflectance,Allylbenzene_SA-A29402_75K,unmapped,1
+usgs_splib07,reflectance,Allylbenzene_SA-A29402_85K,unmapped,1
+usgs_splib07,reflectance,Aluminum_brushed_293K,unmapped,1
+usgs_splib07,reflectance,Alun0.3+Musc0.4+Pyro0.3_AMX1,soil or rock mixture,1
+usgs_splib07,reflectance,Alun366+.50PyroPYS1A_GDS222,soil or rock mixture,1
+usgs_splib07,reflectance,Alun_Na+Kaol+Hemat_MV00-11a,soil or rock mixture,1
+usgs_splib07,reflectance,Alunite+Dickite_MV99-6-26b,soil or rock mixture,1
+usgs_splib07,reflectance,Alunite+Pyrophyl_SD1093A,soil or rock mixture,1
+usgs_splib07,reflectance,Alunite-K_CU91-217G1_HiTemp,soil or rock mixture,1
+usgs_splib07,reflectance,Alunite0.66K+.34Na_CU91-217A,soil or rock mixture,1
+usgs_splib07,reflectance,Alunite0.73K+.27Na_CU91-217D,soil or rock mixture,1
+usgs_splib07,reflectance,Alunite_K_CU98-5C_MedTemp,soil or rock mixture,1
+usgs_splib07,reflectance,Ammonium_Chloride_GDS77,unmapped,1
+usgs_splib07,reflectance,Amylose_potato_SA-A0512,unmapped,1
+usgs_splib07,reflectance,Anthracene_AA-42197,unmapped,1
+usgs_splib07,reflectance,Anthracene_AA-42197_85K,unmapped,1
+usgs_splib07,reflectance,Anthrone_SA-A1631_85K,unmapped,1
+usgs_splib07,reflectance,Antigorite+.2DryGrass_AMX26,vegetation,1
+usgs_splib07,reflectance,Antigorite+.33DryGrass_AMX25,vegetation,1
+usgs_splib07,reflectance,Antipyrine_SA-A5882_85K,unmapped,1
+usgs_splib07,reflectance,Aspen_Aspen-1_green-top,vegetation,1
+usgs_splib07,reflectance,Aspen_Aspen-2_green-bottom,vegetation,1
+usgs_splib07,reflectance,Aspen_Aspen-3_yellowGreenTop,vegetation,1
+usgs_splib07,reflectance,Aspen_Aspen-4_yellow-top,vegetation,1
+usgs_splib07,reflectance,Aspen_Leaf-A_DW92-2,vegetation,1
+usgs_splib07,reflectance,Aspen_Leaf-B_DW92-3,vegetation,1
+usgs_splib07,reflectance,Aspen_YNP-AS-1_forest,vegetation,1
+usgs_splib07,reflectance,Asphalt_GDS376_Blck_Road_old,unmapped,1
+usgs_splib07,reflectance,Asphalt_Shingle_GDS366_Tan,unmapped,1
+usgs_splib07,reflectance,Asphalt_Shingle_GDS367_DkGry,unmapped,1
+usgs_splib07,reflectance,Asphalt_Shingle_GDS368_Lgray,unmapped,1
+usgs_splib07,reflectance,Asphalt_Tar_GDS346_Blck_Roof,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+1.2%_H2O2_293K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+1.2%_H2O2_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%Dimethylformamide,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%Propionitrile_88K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-CNbnzcyclo_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-CNbnzcyclobute,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Decene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Decyne,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Decyne_86K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Heptene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Heptene_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Heptyne,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Hexene_87K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Hexyne_293K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Nonene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Nonene_87K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Nonyne,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Nonyne_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Octene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Octene_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Octyne,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Octyne_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_1-Pentene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_2-Propanol,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_2-Propanol_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_3-Hexyne_293K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_4-Octyne,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_4-Octyne_87K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_5-Decyne,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_5-Decyne_87K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Acetone_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Acetonitrile,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Acetonitrile_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Acrylonitril_84K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Acrylonitrile,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Ammonia,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Ammonia_86K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Benzene_84K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_BenzylAlcohol,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_BenzylAlcohol_83K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Benzylamine,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Benzylamine_86K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Chloroform,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Chloroform_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Cyclohexane,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Cyclohexane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Cyclopentane,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Cyclopentane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Decalin,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Decane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Ethanol,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Ethanol_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Formaldehyde,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Heptane,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Heptane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Methanol_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Nonane,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Nonane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Octane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Pentane,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Pentane_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Propionitrile,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Pyridine,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Pyrrole,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_Pyrrole_84K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_cis-2-Heptene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_cis-2-Heptene_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_tran-2-Octene_87K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_trans-2-Octene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_trans-5-Decene,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+4%_trn-5-Decene_85K,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+7%_Decane,unmapped,1
+usgs_splib07,reflectance,BHVO-2F+8%_Nitrobenzene,unmapped,1
+usgs_splib07,reflectance,Bacterial_mat_YNP-B1,vegetation,1
+usgs_splib07,reflectance,Basalt_BHVO-2F_100%,unmapped,1
+usgs_splib07,reflectance,Basalt_BHVO-2F_Htd16hr_480K,unmapped,1
+usgs_splib07,reflectance,Basalt_BHVO-2F_Htd86hr_480K,unmapped,1
+usgs_splib07,reflectance,Basalt_fresh_BR93-46B,soil or rock mixture,1
+usgs_splib07,reflectance,Basalt_weathered_BR93-43,soil or rock mixture,1
+usgs_splib07,reflectance,Benzene_JTB-9155_T~84K,unmapped,1
+usgs_splib07,reflectance,Benzopyrene_SA-B1760_75K,unmapped,1
+usgs_splib07,reflectance,Benzopyrene_SA-B1760_85K,unmapped,1
+usgs_splib07,reflectance,Biphenyl_SA-B34656_75K,unmapped,1
+usgs_splib07,reflectance,Biphenyl_SA-B34656_85K,unmapped,1
+usgs_splib07,reflectance,Blackbrush_ANP92-9A_leaves,vegetation,1
+usgs_splib07,reflectance,Blck_Mn_Coat_Tailngs_LV95-3,unmapped,1
+usgs_splib07,reflectance,Blue_Efflorscnt_Min_SU93-300,soil or rock mixture,1
+usgs_splib07,reflectance,Blue_Spruce_DW92-5_needles,vegetation,1
+usgs_splib07,reflectance,Bone_black_GDS808,unmapped,1
+usgs_splib07,reflectance,Brick_GDS347_Paving_Tan,unmapped,1
+usgs_splib07,reflectance,Brick_GDS348_Pave_DkBrwngrey,unmapped,1
+usgs_splib07,reflectance,Brick_GDS349_Paving_Red,unmapped,1
+usgs_splib07,reflectance,Brick_GDS350_Dk_Red_Building,unmapped,1
+usgs_splib07,reflectance,Brick_GDS353_Building_MedRed,unmapped,1
+usgs_splib07,reflectance,Brick_GDS354_Building_Lt_Gry,unmapped,1
+usgs_splib07,reflectance,Brick_GDS355_Paving_Dk_Gry,unmapped,1
+usgs_splib07,reflectance,Brilliant(Hansa)yellowGDS785,unmapped,1
+usgs_splib07,reflectance,Buckbrush_CA01-CECU-1_bush_1,vegetation,1
+usgs_splib07,reflectance,Buckbrush_CA01-CECU-2_bush_2,vegetation,1
+usgs_splib07,reflectance,Buckbrush_CA01-CECU-3_bush_3,vegetation,1
+usgs_splib07,reflectance,Buddingtnt+Na-Mont_CU93-260B,soil or rock mixture,1
+usgs_splib07,reflectance,Burlap_Fabric_GDS430_Brown,unmapped,1
+usgs_splib07,reflectance,BurnArea_TopSurface_WRF00-02,soil or rock mixture,1
+usgs_splib07,reflectance,BurnArea_Traverse_WRF00-01,soil or rock mixture,1
+usgs_splib07,reflectance,Burnt_umber_GDS811,unmapped,1
+usgs_splib07,reflectance,Butane_Camco_frost_78K,unmapped,1
+usgs_splib07,reflectance,Butane_Camco_frost_83K,unmapped,1
+usgs_splib07,reflectance,Cactus_Opuntia-1_purple_pad,vegetation,1
+usgs_splib07,reflectance,Cadmium_orange_0_GDS786,unmapped,1
+usgs_splib07,reflectance,Cadmium_orange_1_(dk)_GDS781,unmapped,1
+usgs_splib07,reflectance,Cadmium_red_2_GDS778,unmapped,1
+usgs_splib07,reflectance,Cadmium_yellow_6_med_GDS788,unmapped,1
+usgs_splib07,reflectance,Camphene_SA-456055,unmapped,1
+usgs_splib07,reflectance,Cardboard_GDS371_Brn_Corgted,unmapped,1
+usgs_splib07,reflectance,Cattail_YNP-CT-1,vegetation,1
+usgs_splib07,reflectance,Cedar_Shake_GDS357_Fresh,unmapped,1
+usgs_splib07,reflectance,Cedar_Shake_GDS358_SlgWeathr,unmapped,1
+usgs_splib07,reflectance,Cedar_Shake_GDS359_MedWeathr,unmapped,1
+usgs_splib07,reflectance,Cedar_Shake_GDS360_H_Weamoss,unmapped,1
+usgs_splib07,reflectance,Cedar_Shake_GDS361_HiWeather,unmapped,1
+usgs_splib07,reflectance,Cerium_Oxide_5-9s_SPEX_11781,unmapped,1
+usgs_splib07,reflectance,Cerulean_blue_GDS797,unmapped,1
+usgs_splib07,reflectance,Chamise_CA01-ADFA-1_bush_1,vegetation,1
+usgs_splib07,reflectance,Chamise_CA01-ADFA-2_bush_2,vegetation,1
+usgs_splib07,reflectance,Cheatgrass_ANP92-11A,vegetation,1
+usgs_splib07,reflectance,Cheatgrass_ANPC1_field_calib,vegetation,1
+usgs_splib07,reflectance,Chl.33+Epid.33+Cal.33_GDS319,soil or rock mixture,1
+usgs_splib07,reflectance,Chlor+Goethite_CU93-4B_Phyl,soil or rock mixture,1
+usgs_splib07,reflectance,Chlor.2+Epid.2+Calc.6_GDS314,soil or rock mixture,1
+usgs_splib07,reflectance,Chlor.2+Epid.6+Calc.2_GDS312,soil or rock mixture,1
+usgs_splib07,reflectance,Chlor.6+Epid.2+Calc.2_GDS313,soil or rock mixture,1
+usgs_splib07,reflectance,Chlorit.33+Calcite.67_GDS315,soil or rock mixture,1
+usgs_splib07,reflectance,Cinder_Block_GDS356_Lg_Grey,unmapped,1
+usgs_splib07,reflectance,ClinozoisiteEpidote_HS299.1B,soil or rock mixture,1
+usgs_splib07,reflectance,ClinozoisiteEpidote_HS299.4B,soil or rock mixture,1
+usgs_splib07,reflectance,ClinozoisiteEpidote_HS299.6,soil or rock mixture,1
+usgs_splib07,reflectance,Coated_Steel_Girder_WTC01-8,unmapped,1
+usgs_splib07,reflectance,Cobalt_blue_GDS790,unmapped,1
+usgs_splib07,reflectance,Cobalt_green_GDS816,unmapped,1
+usgs_splib07,reflectance,Cobalt_violet_GDS803,unmapped,1
+usgs_splib07,reflectance,Concrete_GDS375_Lt_Gry_Road,unmapped,1
+usgs_splib07,reflectance,Concrete_WTC01-37A,unmapped,1
+usgs_splib07,reflectance,Conifer-Meadow-Mix_YNP-CM-1,vegetation,1
+usgs_splib07,reflectance,Cordierite-QtzMus_HS346.1B,soil or rock mixture,1
+usgs_splib07,reflectance,Cordierite-QtzMus_HS346.2B,soil or rock mixture,1
+usgs_splib07,reflectance,Cordierite-QtzMus_HS346.4B,soil or rock mixture,1
+usgs_splib07,reflectance,Coronene_SA-C84801_75K,unmapped,1
+usgs_splib07,reflectance,Coronene_SA-C84801_85K,unmapped,1
+usgs_splib07,reflectance,Covellite-Pyrite_HS477.4B,soil or rock mixture,1
+usgs_splib07,reflectance,Covellite-Pyrite_HS477.6,soil or rock mixture,1
+usgs_splib07,reflectance,Cyanide_Potassium_Ferro,unmapped,1
+usgs_splib07,reflectance,Cyanide_Trihydrate_CT1,unmapped,1
+usgs_splib07,reflectance,Cytosine_SA-C3506_85K,unmapped,1
+usgs_splib07,reflectance,D.spicata_DWV6-0511_dryNPV.a,vegetation,1
+usgs_splib07,reflectance,DL-Alanine_SA-A7502_85K,unmapped,1
+usgs_splib07,reflectance,Decane_SA-30550_T~76K,unmapped,1
+usgs_splib07,reflectance,Decane_SA-30550_frost_76K,unmapped,1
+usgs_splib07,reflectance,Desert_Varnish_ANP90-14,unmapped,1
+usgs_splib07,reflectance,Desert_Varnish_GDS141,unmapped,1
+usgs_splib07,reflectance,Desert_Varnish_GDS78A_Rhy,unmapped,1
+usgs_splib07,reflectance,Dibenzothiophn_SA-D32202_75K,unmapped,1
+usgs_splib07,reflectance,Dibenzothiophn_SA-D32202_85K,unmapped,1
+usgs_splib07,reflectance,Dic.4+msc.3+gyp.2+jr.1_AMX20,soil or rock mixture,1
+usgs_splib07,reflectance,Dickite+others_CU91-219B,soil or rock mixture,1
+usgs_splib07,reflectance,Dihydrouracil_SA-D7628,unmapped,1
+usgs_splib07,reflectance,Dihydrouracil_SA-D7628_100K,unmapped,1
+usgs_splib07,reflectance,Dihydrouracil_SA-D7628_290K,unmapped,1
+usgs_splib07,reflectance,Dihydrouracil_SA-D7628_85K,unmapped,1
+usgs_splib07,reflectance,Dolomit+Calcite+Talc_PC99-1E,soil or rock mixture,1
+usgs_splib07,reflectance,Dotriacontane_SA-D223107,unmapped,1
+usgs_splib07,reflectance,Douglas-Fir_YNP-DF-1_forest,vegetation,1
+usgs_splib07,reflectance,Douglas-Fir_YNP-DF-2_forest,vegetation,1
+usgs_splib07,reflectance,Douglas-Fir_YNP-DF-3_forest,vegetation,1
+usgs_splib07,reflectance,Dysprosium_Oxide_JMC315,unmapped,1
+usgs_splib07,reflectance,Ellagic_Acid_SA-E2250,unmapped,1
+usgs_splib07,reflectance,Engelmann-Spruce_ES-Needls-1,vegetation,1
+usgs_splib07,reflectance,Erbium_Oxide_J.M._317,unmapped,1
+usgs_splib07,reflectance,Espruce-Sfir_YNP-SF-1_forst,vegetation,1
+usgs_splib07,reflectance,Espruce-Sfir_YNP-SF-2_forst,vegetation,1
+usgs_splib07,reflectance,Espruce-Sfir_YNP-SF-3_forst,vegetation,1
+usgs_splib07,reflectance,Espruce-Sfir_YNP-SF-4_forst,vegetation,1
+usgs_splib07,reflectance,Espruce-Sfir_YNP-SF-5_forst,vegetation,1
+usgs_splib07,reflectance,Ethane_MTG_77K,unmapped,1
+usgs_splib07,reflectance,Ethane_MTG_T~76K,unmapped,1
+usgs_splib07,reflectance,Ethylbenzene_SA-03079_85K,unmapped,1
+usgs_splib07,reflectance,Ethylene_MTG_ice_block_80K,unmapped,1
+usgs_splib07,reflectance,Europium_Oxide_A-4_SPEX,unmapped,1
+usgs_splib07,reflectance,Europium_Oxide_GDS33,unmapped,1
+usgs_splib07,reflectance,Europium_Oxide_GDS33C,unmapped,1
+usgs_splib07,reflectance,Fe-Hydroxide_SU93-106_amorph,soil or rock mixture,1
+usgs_splib07,reflectance,Flavone_SA-F2003,unmapped,1
+usgs_splib07,reflectance,Flouranthene_SA-423947_75K,unmapped,1
+usgs_splib07,reflectance,Flower_Geranium-1_Red-Orange,vegetation,1
+usgs_splib07,reflectance,Flower_Pansy-1_Yellow,vegetation,1
+usgs_splib07,reflectance,Flower_Petunia-1_Pink,vegetation,1
+usgs_splib07,reflectance,Flower_Petunia-2_Purple,vegetation,1
+usgs_splib07,reflectance,Flower_Petunia-3_White,vegetation,1
+usgs_splib07,reflectance,Flower_Platycodon-1_Purple,vegetation,1
+usgs_splib07,reflectance,Flower_Platycodon-2_White,vegetation,1
+usgs_splib07,reflectance,Fluoranthene_SA-423947_85K,unmapped,1
+usgs_splib07,reflectance,Fluorene_SA-128333_75K,unmapped,1
+usgs_splib07,reflectance,Fluorene_SA-128333_95K,unmapped,1
+usgs_splib07,reflectance,Gadolinium_Nitrate_Hydrate,unmapped,1
+usgs_splib07,reflectance,Gadolinium_Oxide_A-5_SPEX,unmapped,1
+usgs_splib07,reflectance,Gadolinium_Oxide_JMC313,unmapped,1
+usgs_splib07,reflectance,Gallic_Acid_SA-G7384,unmapped,1
+usgs_splib07,reflectance,GalvanizedSheetMetal_GDS334,unmapped,1
+usgs_splib07,reflectance,Glucose_SA-G8270,unmapped,1
+usgs_splib07,reflectance,Glycine_SA-G7126_85K,unmapped,1
+usgs_splib07,reflectance,Goeth+qtz.5+Jarosite.5_AMX11,soil or rock mixture,1
+usgs_splib07,reflectance,Grass-FescueNeedlg_YNP-FN-1,vegetation,1
+usgs_splib07,reflectance,Grass-FescueWheatg_YNP-FW-1,vegetation,1
+usgs_splib07,reflectance,Grass-FescueWheatg_YNP-FW-2,vegetation,1
+usgs_splib07,reflectance,Grass-FescueWheatg_YNP-FW-3,vegetation,1
+usgs_splib07,reflectance,Grass-Smoothbrome_YNP-SB-1,vegetation,1
+usgs_splib07,reflectance,Grass_AETR70_CA01-AETR-2_NPV,vegetation,1
+usgs_splib07,reflectance,Grass_AETR95_CA01-AETR-1_NPV,vegetation,1
+usgs_splib07,reflectance,Grass_CA01-TACA-1_meadow_NPV,vegetation,1
+usgs_splib07,reflectance,Grass_Golden_Dry_GDS480,vegetation,1
+usgs_splib07,reflectance,Grass_dry.4+.6green_AMX27,vegetation,1
+usgs_splib07,reflectance,Grass_dry.5+.5green_AMX28,vegetation,1
+usgs_splib07,reflectance,Grass_dry.6+.4green_AMX29,vegetation,1
+usgs_splib07,reflectance,Grass_dry.7+.3green_AMX30,vegetation,1
+usgs_splib07,reflectance,Grass_dry.8+.2green_AMX31,vegetation,1
+usgs_splib07,reflectance,Grass_dry.83+.17NaMont_AMX35,vegetation,1
+usgs_splib07,reflectance,Grass_dry.9+.1green_AMX32,vegetation,1
+usgs_splib07,reflectance,Gray-Pine_CA01-PISA-1_branch,vegetation,1
+usgs_splib07,reflectance,Gray-Pine_CA01-PISA-2_branch,vegetation,1
+usgs_splib07,reflectance,Gray-Pine_CA01-PISA-3_needls,vegetation,1
+usgs_splib07,reflectance,Green_Slime_SM93-14A_Summitv,unmapped,1
+usgs_splib07,reflectance,Guanine_SA-G11950_75K,unmapped,1
+usgs_splib07,reflectance,Guanine_SA-G11950_85K,unmapped,1
+usgs_splib07,reflectance,Gyp+jar+ill_BRCM1_Marysvale,soil or rock mixture,1
+usgs_splib07,reflectance,Gyp.3+jr.1+msc.4+dic.2_AMX22,soil or rock mixture,1
+usgs_splib07,reflectance,Gyp.4+jr20+msc.2+dic.2_AMX23,soil or rock mixture,1
+usgs_splib07,reflectance,Gyp.5+Kjar.3+hAlmsc.2_AMX24,soil or rock mixture,1
+usgs_splib07,reflectance,H2O-Ice_GDS136_77K,liquid,1
+usgs_splib07,reflectance,Halloysite_CU91-242D,soil or rock mixture,1
+usgs_splib07,reflectance,Hematitic_Alt._Tuff_CU91-223,soil or rock mixture,1
+usgs_splib07,reflectance,Heptane_SA-H2198_MedFrost85K,unmapped,1
+usgs_splib07,reflectance,Heptane_SA-H2198_MedGrn_92K,unmapped,1
+usgs_splib07,reflectance,Hexane_SA-139386_CrsFrost85K,unmapped,1
+usgs_splib07,reflectance,Hexane_SA-139386_MedFrst87K,unmapped,1
+usgs_splib07,reflectance,Hexatriacontane_H12552_290K,unmapped,1
+usgs_splib07,reflectance,Holmium_Oxide_11281,unmapped,1
+usgs_splib07,reflectance,Hyacinth_DWO-3-DEL-2_leaf.a,vegetation,1
+usgs_splib07,reflectance,Hydrated_Volc_Tuff_CU01-4A,soil or rock mixture,1
+usgs_splib07,reflectance,Hypoxanthine_SA-H9377_82K,unmapped,1
+usgs_splib07,reflectance,Hypoxanthine_SA-H9377_93K,unmapped,1
+usgs_splib07,reflectance,Illite_CU00-5B_Hi-Al+Quartz,soil or rock mixture,1
+usgs_splib07,reflectance,Indole_SA-I3408_75K,unmapped,1
+usgs_splib07,reflectance,Indole_SA-I3408_85K,unmapped,1
+usgs_splib07,reflectance,IronPowder_SA-209309_325mesh,unmapped,1
+usgs_splib07,reflectance,Iron_Oxide_SA-480665_gamma,unmapped,1
+usgs_splib07,reflectance,Iron_Powder_SA-267953_lt10_um,unmapped,1
+usgs_splib07,reflectance,Iron_Sulfide_Cerac-I-1047,unmapped,1
+usgs_splib07,reflectance,Iron_oxide_#4820_GDS782,unmapped,1
+usgs_splib07,reflectance,Iron_oxide_GDS810_(Mars)_blk,unmapped,1
+usgs_splib07,reflectance,Italian_burnt_sienna_GDS812,unmapped,1
+usgs_splib07,reflectance,Italian_nat_sienna_GDS805,unmapped,1
+usgs_splib07,reflectance,J.roemer._DWV1-0511a_gr.a,vegetation,1
+usgs_splib07,reflectance,J.roemer._DWV1-0511b_dkgrn.a,vegetation,1
+usgs_splib07,reflectance,J.roemer._DWV1-0511c_grbrn.a,vegetation,1
+usgs_splib07,reflectance,J.roemer._DWV1-0511d_NPV.a,vegetation,1
+usgs_splib07,reflectance,J.roemer._DWV6a2-0511_NPV.a,vegetation,1
+usgs_splib07,reflectance,Jarosite_Rhyolite_CU91-20A,soil or rock mixture,1
+usgs_splib07,reflectance,Jarosite_Thin_Film_GDS243,unmapped,1
+usgs_splib07,reflectance,Jarosite_on_Qtzite_BR93-34A2,unmapped,1
+usgs_splib07,reflectance,Juniper_IH91-4B,vegetation,1
+usgs_splib07,reflectance,Kalun+kaol+gth_mv2-ar3,soil or rock mixture,1
+usgs_splib07,reflectance,Kaol_wxl+others_CU00-19A,soil or rock mixture,1
+usgs_splib07,reflectance,Kaol_wxl+others_CU91-200A,soil or rock mixture,1
+usgs_splib07,reflectance,Kaolin_Smect_H89-FR-2_.5Kao,soil or rock mixture,1
+usgs_splib07,reflectance,Kaolin_Smect_H89-FR-2_.5Kaol,soil or rock mixture,1
+usgs_splib07,reflectance,Kaolin_Smect_H89-FR-5_.3Kaol,soil or rock mixture,1
+usgs_splib07,reflectance,Kaolin_Smect_KLF506_.95Kaol,soil or rock mixture,1
+usgs_splib07,reflectance,Kaolin_Smect_KLF506_.95kaol,soil or rock mixture,1
+usgs_splib07,reflectance,Kerogen_BK-Cornell,unmapped,1
+usgs_splib07,reflectance,L-Alanine_SA-26802_lt75um85K,unmapped,1
+usgs_splib07,reflectance,L-Cysteine_SA-W326305_84K,unmapped,1
+usgs_splib07,reflectance,L-Cysteine_SA-W326305_85K,unmapped,1
+usgs_splib07,reflectance,L-Glutamine_NF_85K,unmapped,1
+usgs_splib07,reflectance,L-Histidine_SA-H8000_82K,unmapped,1
+usgs_splib07,reflectance,L-Histidine_SA-H8000_85K,unmapped,1
+usgs_splib07,reflectance,L-Lysine_SA-L5501_82K,unmapped,1
+usgs_splib07,reflectance,L-Lysine_SA-L5501_85K,unmapped,1
+usgs_splib07,reflectance,L-Proline_SA-P0380_82K,unmapped,1
+usgs_splib07,reflectance,L-Proline_SA-P0380_85K,unmapped,1
+usgs_splib07,reflectance,L-Tyrosine_NF_85K,unmapped,1
+usgs_splib07,reflectance,Lanthanum_Oxide_1271_SPEX,unmapped,1
+usgs_splib07,reflectance,LawnGrass_GDS91b_+1shf-unshf,vegetation,1
+usgs_splib07,reflectance,LawnGrass_GDS91b_+1shft_3nm,vegetation,1
+usgs_splib07,reflectance,LawnGrass_GDS91b_+const_1.0,vegetation,1
+usgs_splib07,reflectance,LawnGrass_GDS91b_-shiftd_3nm,vegetation,1
+usgs_splib07,reflectance,LawnGrass_GDS91b_shifted_3nm,vegetation,1
+usgs_splib07,reflectance,Lawn_Grass_GDS91_green,vegetation,1
+usgs_splib07,reflectance,Lead-tin_yellow_GDS793,unmapped,1
+usgs_splib07,reflectance,Lead_White_GDS796,unmapped,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-A1-Jul98,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-A1-Jun98,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-A1-Oct97,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-A1-Sep97,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-A2-Jun98,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-B1-Jul98,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-B1-Oct97,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-B2-Jul98,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-B3-Jul98,vegetation,1
+usgs_splib07,reflectance,LeafySpurge_Spurge-C1-Oct97,vegetation,1
+usgs_splib07,reflectance,Lichen_Acarospora-1,vegetation,1
+usgs_splib07,reflectance,Lichen_Licedea-1,vegetation,1
+usgs_splib07,reflectance,Lichen_Licedea-2,vegetation,1
+usgs_splib07,reflectance,Lichen_Xanthoparmelia-1,vegetation,1
+usgs_splib07,reflectance,Lichen_Xanthoparmelia-2,vegetation,1
+usgs_splib07,reflectance,Lichen_Xanthoria-1,vegetation,1
+usgs_splib07,reflectance,Limestone_CU02-11A,soil or rock mixture,1
+usgs_splib07,reflectance,Lodgepole-Pine_LP-Needles-1,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_LP-Needles-2,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_LP-Needles-3,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP0-MOD,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP0-VIG,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP1-A,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP1-B,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP1-C,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP1-D,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP2-A,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP2-B,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP3-A,vegetation,1
+usgs_splib07,reflectance,Lodgepole-Pine_YNP-LP3-B,vegetation,1
+usgs_splib07,reflectance,Lutetium_Oxide_LU60-2_SPEX,unmapped,1
+usgs_splib07,reflectance,Lythr.lineare_CRMS326v59_grn,vegetation,1
+usgs_splib07,reflectance,Manganese_violet_GDS804,unmapped,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-1_bush_1,vegetation,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-2_bush_2,vegetation,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-3_bush_3,vegetation,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-4_bush_4,vegetation,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-5_bush_5,vegetation,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-6_bush_6,vegetation,1
+usgs_splib07,reflectance,Manzanita_CA01-ARVI-7_leaves,vegetation,1
+usgs_splib07,reflectance,Maple_Leaves_DW92-1,vegetation,1
+usgs_splib07,reflectance,MarshWater_CRMS121v69-NoGlnt,vegetation,1
+usgs_splib07,reflectance,Marsh_DISP60%...._CRMS326v59,vegetation,1
+usgs_splib07,reflectance,Marsh_DISP65%...a_CRMS326v84,vegetation,1
+usgs_splib07,reflectance,Marsh_DISP80%..._CRMS326v64,vegetation,1
+usgs_splib07,reflectance,Marsh_PHAU_100%_DWO-3-DEL-2,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM-DISP..CRMS326v48a,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM-DISP..CRMS326v50a,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM-DISP..CRMS326v71a,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM42%...._CRMS326v50,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM45%..._CRMS121v28,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM50%...._CRMS326v48,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM50%..._CRMS121v32,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM60%...._CRMS326v71,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM66%..._CRMS121v38,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM71%..._CRMS121v49,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM72%..._CRMS121v33,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM77%..._CRMS121v34,vegetation,1
+usgs_splib07,reflectance,Marsh_SCAM81%..._CRMS121v37,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL50%..._CRMS322v52,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL50%...a_CRMS322v52,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL55%...a_CRMS322v25,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL60%...a_CRMS322v55,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL70%...a_CRMS322v16,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL70%...a_CRMS322v79,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL77%..._CRMS322v83,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL80%...a_CRMS322v06,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL92%...a_CRMS322v78,vegetation,1
+usgs_splib07,reflectance,Marsh_SPAL95%...a_CRMS322v68,vegetation,1
+usgs_splib07,reflectance,Marsh_SPPA35%...a_CRMS326v81,vegetation,1
+usgs_splib07,reflectance,Marsh_SPPA49%...a_CRMS326v06,vegetation,1
+usgs_splib07,reflectance,Marsh_SPPA55%...a_CRMS326v02,vegetation,1
+usgs_splib07,reflectance,Marsh_SPPA67%...a_CRMS326v10,vegetation,1
+usgs_splib07,reflectance,Marsh_sediment_DWV3-0511_dry,vegetation,1
+usgs_splib07,reflectance,Marsh_water40%..._CRMS121v69,vegetation,1
+usgs_splib07,reflectance,Marsh_water55%..._CRMS121v47,vegetation,1
+usgs_splib07,reflectance,Marsh_water75%..._CRMS322v84,vegetation,1
+usgs_splib07,reflectance,Marsh_water80%..._CRMS121v23,vegetation,1
+usgs_splib07,reflectance,Marsh_water_CRMS121v69-glint,vegetation,1
+usgs_splib07,reflectance,Marsh_water_CRMS322v84a_sunl,vegetation,1
+usgs_splib07,reflectance,Marsh_wrack_DWV1-0511_NPV.a,vegetation,1
+usgs_splib07,reflectance,Marsh_wrack_DWV3-0511_dryNPV,vegetation,1
+usgs_splib07,reflectance,Melting_snow_mSnw01a,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw01a+0.5_veg,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw03,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw03+0.5_veg,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw04,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw05,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw08,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw08+0.5_veg,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw09+0.5_veg,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw09_(slush),liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw12_(slush),liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw14_(slush),liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw15_(slush),liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw16+0.25_veg,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw16+0.5_veg,liquid,1
+usgs_splib07,reflectance,Melting_snow_mSnw16_(slush),liquid,1
+usgs_splib07,reflectance,Montmorill+Benzene_SWy_1ml,unmapped,1
+usgs_splib07,reflectance,Montmorill+TCE_SWy_saturated,unmapped,1
+usgs_splib07,reflectance,Montmorill+Toluene_SWy_.5ml,unmapped,1
+usgs_splib07,reflectance,Montmorill+Trichlor_SWy_1ml,unmapped,1
+usgs_splib07,reflectance,Montmorill+Unleaded_Gas_SWy,unmapped,1
+usgs_splib07,reflectance,Montmorillonite+Illite_CM37,soil or rock mixture,1
+usgs_splib07,reflectance,Montmorillonite+Illite_CM42,soil or rock mixture,1
+usgs_splib07,reflectance,Montmorillonite-Na_CU93-52A,soil or rock mixture,1
+usgs_splib07,reflectance,Mylar_1-way_trans_RefStd,unmapped,1
+usgs_splib07,reflectance,Naphthalene_ENOZ_75K,unmapped,1
+usgs_splib07,reflectance,Naphthalene_ENOZ_85K,unmapped,1
+usgs_splib07,reflectance,Naphthalene_ENOZ_cgr_89K,unmapped,1
+usgs_splib07,reflectance,Naples_yellow_GDS787,unmapped,1
+usgs_splib07,reflectance,Naringenin_SA-N5893,unmapped,1
+usgs_splib07,reflectance,Nat.Madder_Lake_Albas_GDS784,unmapped,1
+usgs_splib07,reflectance,Natrolite+Zeolite_HS168.1B,soil or rock mixture,1
+usgs_splib07,reflectance,Natrolite+Zeolite_HS168.2B,soil or rock mixture,1
+usgs_splib07,reflectance,Natrolite+Zeolite_HS168.4B,soil or rock mixture,1
+usgs_splib07,reflectance,Natural_umber_GDS809_(raw),unmapped,1
+usgs_splib07,reflectance,Neodymium_Oxide_GDS34B,unmapped,1
+usgs_splib07,reflectance,Neodymium_Oxide_ND64-1_SPEX,unmapped,1
+usgs_splib07,reflectance,Nickel_Powder_SA-268283_lt1um,unmapped,1
+usgs_splib07,reflectance,Nickel_Powder_SA-577995_nano,unmapped,1
+usgs_splib07,reflectance,Nitrobenzene_SA-72980_85K,unmapped,1
+usgs_splib07,reflectance,Nonadecane_SA-N28906,unmapped,1
+usgs_splib07,reflectance,Nontronite+others_CU00-13A,soil or rock mixture,1
+usgs_splib07,reflectance,Oak_Oak-Leaf-1_fresh,vegetation,1
+usgs_splib07,reflectance,Oak_Oak-Leaf-2_dried,vegetation,1
+usgs_splib07,reflectance,Oak_QUDU_CA01-QUDU-1_bush_1,vegetation,1
+usgs_splib07,reflectance,Oak_QUDU_CA01-QUDU-2_bush_2,vegetation,1
+usgs_splib07,reflectance,Oak_QUDU_CA01-QUDU-3_bush_3,vegetation,1
+usgs_splib07,reflectance,Octane_SA-74822_medfrost_85K,unmapped,1
+usgs_splib07,reflectance,Octane_SA-74822_medfrost_87K,unmapped,1
+usgs_splib07,reflectance,Oil01_Water99_DWH10-3_28mm,unmapped,1
+usgs_splib07,reflectance,Oil01_Water99_DWH10-3_foam,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_.025mm,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_0.05mm,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_0.1_mm,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_0.5_mm,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_1.85mm,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_4_mm,unmapped,1
+usgs_splib07,reflectance,Oil23_Water77_DWH10-3_8_mm,unmapped,1
+usgs_splib07,reflectance,Oil40_Water60_DWH10-3_0.05mm,unmapped,1
+usgs_splib07,reflectance,Oil40_Water60_DWH10-3_0.1_mm,unmapped,1
+usgs_splib07,reflectance,Oil40_Water60_DWH10-3_0.5_mm,unmapped,1
+usgs_splib07,reflectance,Oil40_Water60_DWH10-3_1.85mm,unmapped,1
+usgs_splib07,reflectance,Oil40_Water60_DWH10-3_4_mm,unmapped,1
+usgs_splib07,reflectance,Oil40_Water60_DWH10-3_8_mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_.025mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_0.05mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_0.1_mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_0.5_mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_1.85mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_4_mm,unmapped,1
+usgs_splib07,reflectance,Oil60_Water40_DWH10-3_8_mm,unmapped,1
+usgs_splib07,reflectance,Oil75_Water25_DWH10-3_8_mm,unmapped,1
+usgs_splib07,reflectance,Oil92_Water08_DWH10-3_0.05mm,unmapped,1
+usgs_splib07,reflectance,Oil92_Water08_DWH10-3_0.1_mm,unmapped,1
+usgs_splib07,reflectance,Oil92_Water08_DWH10-3_0.5_mm,unmapped,1
+usgs_splib07,reflectance,Oil92_Water08_DWH10-3_1.85mm,unmapped,1
+usgs_splib07,reflectance,Oil92_Water08_DWH10-3_4_mm,unmapped,1
+usgs_splib07,reflectance,Oil_BlackPoolonBeach_DWO-06b,unmapped,1
+usgs_splib07,reflectance,Oil_Water_Benzene10_DWH10-3,unmapped,1
+usgs_splib07,reflectance,Oil_Water_Benzene17_DWH10-3,unmapped,1
+usgs_splib07,reflectance,Oil_waterEmuls._DWO-3-BAT-09,unmapped,1
+usgs_splib07,reflectance,OiledMarshPlant_DWO-2-BAT-08,unmapped,1
+usgs_splib07,reflectance,OiledMarshPlant_DWO-2-BAT-09,unmapped,1
+usgs_splib07,reflectance,OiledMarshPlant_DWO-2-DEL-04,unmapped,1
+usgs_splib07,reflectance,Oiled_P.austral._DWO-3-DEL-1,unmapped,1
+usgs_splib07,reflectance,Oiled_S.altern._DWO-3-BAT-06,unmapped,1
+usgs_splib07,reflectance,Oiled_marsh_DWO-3-BAT-06,unmapped,1
+usgs_splib07,reflectance,Oiled_marsh_DWO-3-BAT-09,unmapped,1
+usgs_splib07,reflectance,Oiled_marsh_dry_DWO-3-BAT-09,unmapped,1
+usgs_splib07,reflectance,Oiled_sand_area_GrndIsle,unmapped,1
+usgs_splib07,reflectance,Oiled_sand_brown_GrndIsle,unmapped,1
+usgs_splib07,reflectance,Oiled_sand_dark_GrndIsle,unmapped,1
+usgs_splib07,reflectance,Opalized_Tuff_CU00-15E,soil or rock mixture,1
+usgs_splib07,reflectance,Oxide_of_chromium_GDS795,unmapped,1
+usgs_splib07,reflectance,P.aus._DWO-3-DEL-2d_dryNPV.a,vegetation,1
+usgs_splib07,reflectance,P.austr._DWO-3-DEL-2a_stems,vegetation,1
+usgs_splib07,reflectance,P.austr._DWO-3-DEL-2b_grn.a,vegetation,1
+usgs_splib07,reflectance,P.austr._DWO-3-DEL-2c_stem.a,vegetation,1
+usgs_splib07,reflectance,P.australis_CRMS-0153_dryNPV,vegetation,1
+usgs_splib07,reflectance,Painted_Aluminum_GDS333_LgGr,unmapped,1
+usgs_splib07,reflectance,Paper_Cotton_Bond_PAPR1_100%,unmapped,1
+usgs_splib07,reflectance,Paraffin_gfwax_273K,unmapped,1
+usgs_splib07,reflectance,Paraffin_gfwax_T~85K,unmapped,1
+usgs_splib07,reflectance,Particle_Board_GDS364_Fn_Gr,unmapped,1
+usgs_splib07,reflectance,Pentacene_SA-P1802_75K,unmapped,1
+usgs_splib07,reflectance,Pentacene_SA-P1802_85K,unmapped,1
+usgs_splib07,reflectance,Pentane_SA-76878_fine_fr86K,unmapped,1
+usgs_splib07,reflectance,Pentane_SA-76878_fine_gr_85K,unmapped,1
+usgs_splib07,reflectance,Peptidogylcan_SA-69554,unmapped,1
+usgs_splib07,reflectance,Perylene_SA-P11204_75K,unmapped,1
+usgs_splib07,reflectance,Perylene_SA-P11204_80K,unmapped,1
+usgs_splib07,reflectance,Phenanthraquin_SA-275034_75K,unmapped,1
+usgs_splib07,reflectance,Phenanthraquin_SA-275034_85K,unmapped,1
+usgs_splib07,reflectance,Phenanthrene_SA-P11409_75K,unmapped,1
+usgs_splib07,reflectance,Phenanthrene_SA-P11409_85K,unmapped,1
+usgs_splib07,reflectance,Phenazine_SA-P13207_85K,unmapped,1
+usgs_splib07,reflectance,Phenol_SA-P5566,unmapped,1
+usgs_splib07,reflectance,Phenylacetylen_SA117706_85K,unmapped,1
+usgs_splib07,reflectance,PhosphoricAcid_SA-466123_80K,unmapped,1
+usgs_splib07,reflectance,Phthalocyaninie_blue_GDS799,unmapped,1
+usgs_splib07,reflectance,Pinon_Pine_ANP92-14A_needle,vegetation,1
+usgs_splib07,reflectance,Plastic_GGA-54_Grnhouse_Roof,unmapped,1
+usgs_splib07,reflectance,Plastic_Pipe_GDS342_Black,unmapped,1
+usgs_splib07,reflectance,Plastic_Pipe_GDS344_Blue,unmapped,1
+usgs_splib07,reflectance,Plastic_Tarp_GDS339_Green,unmapped,1
+usgs_splib07,reflectance,Plastic_Tarp_GDS340_Blu_Wovn,unmapped,1
+usgs_splib07,reflectance,Plastic_Tyvek_GDS369_White,unmapped,1
+usgs_splib07,reflectance,Plastic_Vinyl_GDS372_White,unmapped,1
+usgs_splib07,reflectance,Plastic_Vinyl_GDS395_Clr1mm,unmapped,1
+usgs_splib07,reflectance,Plastic_Vinyl_GDS396_Clr1mm,unmapped,1
+usgs_splib07,reflectance,Plastic_Vinyl_GDS397_Cl0.4mm,unmapped,1
+usgs_splib07,reflectance,Plastic_Vinyl_GDS398_Red_Toy,unmapped,1
+usgs_splib07,reflectance,Plastic_Visqueen_GDS370_Clr,unmapped,1
+usgs_splib07,reflectance,Plywood_GDS365_Fresh_Pine,unmapped,1
+usgs_splib07,reflectance,Potassium_Sulfate_JT1-3282,unmapped,1
+usgs_splib07,reflectance,Praseodymium_Chloride_39386,unmapped,1
+usgs_splib07,reflectance,Praseodymium_Nitrate_Hexahyd,unmapped,1
+usgs_splib07,reflectance,Praseodymium_Oxide_PR62_SPEX,unmapped,1
+usgs_splib07,reflectance,Propane_SA-536172_78K_ground,unmapped,1
+usgs_splib07,reflectance,Propene_SA-295663_ice_77K,unmapped,1
+usgs_splib07,reflectance,Propyne_SA-295493_Frost_80K,unmapped,1
+usgs_splib07,reflectance,Protein_soy_powder_NC2,unmapped,1
+usgs_splib07,reflectance,Protein_veg_powder_NC1,unmapped,1
+usgs_splib07,reflectance,Prussian_blue_GDS802,unmapped,1
+usgs_splib07,reflectance,Purine_SA-P55805_85K,unmapped,1
+usgs_splib07,reflectance,Purine_SA-P55805_90K,unmapped,1
+usgs_splib07,reflectance,Pyrazine_SA-W401501_82K,unmapped,1
+usgs_splib07,reflectance,Pyrene_AA-L08162_75K,unmapped,1
+usgs_splib07,reflectance,Pyrene_AA-L08162_85K,unmapped,1
+usgs_splib07,reflectance,Pyridazine_SA-P57204_82K,unmapped,1
+usgs_splib07,reflectance,Pyridine_SA-494410_85K,unmapped,1
+usgs_splib07,reflectance,Pyrimidine_SA-131695_82K,unmapped,1
+usgs_splib07,reflectance,Pyrimidine_SA-131695_85K,unmapped,1
+usgs_splib07,reflectance,Pyrogallol_SA-16040,unmapped,1
+usgs_splib07,reflectance,Pyrophyl+Muscovite_JH_PYRM1,soil or rock mixture,1
+usgs_splib07,reflectance,Pyrophyl.50+Ca-Mont.50_AMX16,soil or rock mixture,1
+usgs_splib07,reflectance,Pyroxene_Basalt_CU01-20A,soil or rock mixture,1
+usgs_splib07,reflectance,Quercetin_SA-Q4951,unmapped,1
+usgs_splib07,reflectance,Rabbitbrush_ANP92-27,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-004_S08%_G27%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-005_S25%_G24%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-006_S01%_G39%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-010_S12%_G15%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-013_S06%_G08%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-014_S26%_G25%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-017_S20%_G19%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-019_S20%_G14%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-021_S11%_G07%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-022_S12%_G22%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-027_S27%_G19%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-031_S15%_G14%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-032_S34%_G15%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-037_S37%_G13%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-041_S15%_G06%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-047_S09%_G12%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-050_S18%_G12%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-052_S22%_G24%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-066_S11%_G17%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-068_S05%_G43%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-070_S02%_G31%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-073_S30%_G24%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-074_S24%_G16%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-076_S13%_G13%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-080_S18%_G15%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-081_S07%_G23%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-085_S06%_G24%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-086_S29%_G13%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-089_S20%_G21%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-090_S14%_G31%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-091_S30%_G17%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-095_S09%_G08%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C03-097_S07%_G21%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-151_S29%_G05%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-153_S12%_G16%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-154_S12%_G10%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-155A_S03%_G38%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-166_S09%_G10%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-170_S30%_G24%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-175_S06%_G23%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-197_S17%_G15%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-200_S03%_G17%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-203_S21%_G07%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-204_S24%_G06%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-208_S15%_G20%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-209A_S17%_G04%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-211_S03%_G16%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-214_S03%_G17%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-226_S05%_G25%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-232_S23%_G13%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-233_S16%_G06%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-236_S20%_G18%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-237_S05%_G25%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-243A_S05%G02%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-251_S17%_G07%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-252_S08%_G05%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-253_S27%_G21%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-264_S09%_G18%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-272_S04%_G36%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-273_S25%_G08%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-288_S19%_G34%,vegetation,1
+usgs_splib07,reflectance,Rangeland_C04-295_S17%_G17%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-005_S14%_G16%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-013_S00%_G31%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-015_S01%_G35%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-019_S01%_G06%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-022_S20%_G09%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-023_S01%_G56%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-025_S00%_G21%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-042_S01%_G57%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-043_S01%_G07%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-045_S01%_G04%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-046_S16%_G20%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-054_S00%_G21%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-057_S01%_G47%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-058_S00%_G25%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-060_S00%_G13%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-061_S00%_G06%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-068A_S00%_G38%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-069_S00%_G99%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L02-077_S00%_G28%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-035_S03%_G54%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-047_S00%_G47%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-058_S34%_G25%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-072_S30%_G21%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-075A_S00%_G49%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-091_S10%_G11%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-095_S01%_G51%,vegetation,1
+usgs_splib07,reflectance,Rangeland_L04-096_S00%_G45%,vegetation,1
+usgs_splib07,reflectance,Red_Coated_Algea_Water_RCAW1,liquid,1
+usgs_splib07,reflectance,Renyolds_TnlSldgWet_SM93-15w,unmapped,1
+usgs_splib07,reflectance,Renyolds_Tnl_Sludge_SM93-15,unmapped,1
+usgs_splib07,reflectance,Roofing_Felt_GDS377_Black,unmapped,1
+usgs_splib07,reflectance,Russian_Olive_DW92-4,vegetation,1
+usgs_splib07,reflectance,Rusted_Tin_Can_GDS378_MV99-6,unmapped,1
+usgs_splib07,reflectance,S.altern._DWV1-0511_NPV.a,vegetation,1
+usgs_splib07,reflectance,S.altern._DWV6a2-0511_stem.a,vegetation,1
+usgs_splib07,reflectance,S.altern._DWV6a4-0511_gray.a,vegetation,1
+usgs_splib07,reflectance,S.altern._DWV6b3-0511_NPV.a,vegetation,1
+usgs_splib07,reflectance,S.alternif._CRMS322v06_grn.a,vegetation,1
+usgs_splib07,reflectance,S.alterniflora_CRMS322_NPV,vegetation,1
+usgs_splib07,reflectance,S.america._CRMS121v38_yellow,vegetation,1
+usgs_splib07,reflectance,S.americanus_CRMS326v06_gr.a,vegetation,1
+usgs_splib07,reflectance,Sagebrush_IH91-1B,vegetation,1
+usgs_splib07,reflectance,Sagebrush_Sage-Leaves-1_dry,vegetation,1
+usgs_splib07,reflectance,Sagebrush_YNP-SS-1,vegetation,1
+usgs_splib07,reflectance,Sagebrush_YNP-SS-2,vegetation,1
+usgs_splib07,reflectance,Sagebrush_YNP-SS-3,vegetation,1
+usgs_splib07,reflectance,Sagebrush_YNP-SS-4,vegetation,1
+usgs_splib07,reflectance,Saltbrush_ANP92-31A,vegetation,1
+usgs_splib07,reflectance,Samarium_Oxide_B-5_SPEX,unmapped,1
+usgs_splib07,reflectance,Sand_DWO-3-DEL2a_no_vis.oil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_DWO-3-DEL2ar1_no_oil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_DWO-3-DEL2ar2_wet_noOil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_DWO-3-DEL2b_wet_no_oil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_DWO-3-DEL2c_no_vis.oil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_DWO-3-DEL2d_wet_no_oil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_GrndIsle1_no_oil,soil or rock mixture,1
+usgs_splib07,reflectance,Sand_GrndIsle2_no_visibl_oil,soil or rock mixture,1
+usgs_splib07,reflectance,Scandium_Oxide_J.M._300_S575,unmapped,1
+usgs_splib07,reflectance,Seawater_Coast_Chl_SW1,liquid,1
+usgs_splib07,reflectance,Seawater_Open_Ocean_SW2_lwch,liquid,1
+usgs_splib07,reflectance,Sedge_YNP-SE-1,vegetation,1
+usgs_splib07,reflectance,Sheet_Metal_GDS352_crg_Galvn,unmapped,1
+usgs_splib07,reflectance,Sodium_Sulfate_JT1-3989,unmapped,1
+usgs_splib07,reflectance,Spar.patens_CRMS322v06_grn.a,vegetation,1
+usgs_splib07,reflectance,Spectralon99WhiteRef_LSPHERE,unmapped,1
+usgs_splib07,reflectance,Stonewall_Playa_Dry_Mud_2001,soil or rock mixture,1
+usgs_splib07,reflectance,Stonwll_Ply+.1grnGrass_AMX33,vegetation,1
+usgs_splib07,reflectance,Stonwll_Ply+.2grnGrass_AMX34,vegetation,1
+usgs_splib07,reflectance,Strand_Board_GDS362_Oriented,unmapped,1
+usgs_splib07,reflectance,Styrene_SA-S4972_85K,unmapped,1
+usgs_splib07,reflectance,Tannic_Acid_SA-403040,unmapped,1
+usgs_splib07,reflectance,Tar_Paper_GDS285A_New_Blk,unmapped,1
+usgs_splib07,reflectance,Tar_Paper_GDS285B_Weath_Blk,unmapped,1
+usgs_splib07,reflectance,Taurine_NF_85K,unmapped,1
+usgs_splib07,reflectance,Terbium_(III)_Chloride_35798,unmapped,1
+usgs_splib07,reflectance,Terbium_Oxide_10917_G17T013,unmapped,1
+usgs_splib07,reflectance,Terra_Pozzuoli_GDS806,unmapped,1
+usgs_splib07,reflectance,Terrycloth_Fabric_GDS537_Yel,unmapped,1
+usgs_splib07,reflectance,Tetracene_SA-B2403,unmapped,1
+usgs_splib07,reflectance,Tetracene_SA-B2403_75K,unmapped,1
+usgs_splib07,reflectance,Tetracene_SA-B2403_85K,unmapped,1
+usgs_splib07,reflectance,Tetracosane_SA-T8752,unmapped,1
+usgs_splib07,reflectance,Thulium_Oxide_J.M._318_S4939,unmapped,1
+usgs_splib07,reflectance,Thymine_SA-T0376_85K,unmapped,1
+usgs_splib07,reflectance,Titanium_dioxide_GDS798_TiO2,unmapped,1
+usgs_splib07,reflectance,Toluene_SA-244511_frost_84K,unmapped,1
+usgs_splib07,reflectance,Toyon_CA01-HEAR-1_bush,vegetation,1
+usgs_splib07,reflectance,Triphenylene_SA-T82600_85K,unmapped,1
+usgs_splib07,reflectance,Tumbleweed_ANP92-2C_Dry,vegetation,1
+usgs_splib07,reflectance,Ultramarine_GDS791_sy_vdark,unmapped,1
+usgs_splib07,reflectance,Uracil_SA-U0750_75K,unmapped,1
+usgs_splib07,reflectance,Uracil_SA-U0750_85K,unmapped,1
+usgs_splib07,reflectance,Venetian_red_GDS783,unmapped,1
+usgs_splib07,reflectance,Verdigris_GDS789,unmapped,1
+usgs_splib07,reflectance,Vermiculite+0wt%amph._GDS327,unmapped,1
+usgs_splib07,reflectance,Vermiculite+1wt%amph._GDS451,unmapped,1
+usgs_splib07,reflectance,Vermiculite+5wt%amph._GDS454,unmapped,1
+usgs_splib07,reflectance,Vermiculite_ALB006CH01_exOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_ALB22SC00_expOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_ALB23SC00_expOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS327_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS332_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS445_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS450_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS453_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS455_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS460_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS626_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS627_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS628_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS629_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS649_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS650_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS651_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS652_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS653_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS663_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS700_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS701_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS823_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS836_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS847_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS850_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS886_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS887_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS906_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS907_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS908_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS909_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS910_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS911_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS912_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS913_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS914_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS915_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS916_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS917_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS918_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS919_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS920_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS921_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS922_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS923_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS924_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_GDS925_expandOre,unmapped,1
+usgs_splib07,reflectance,Vermiculite_Li2UI_expand_Ore,unmapped,1
+usgs_splib07,reflectance,Vermiculite_at1UI_expand_Ore,unmapped,1
+usgs_splib07,reflectance,Vermillion_GDS779,unmapped,1
+usgs_splib07,reflectance,Violanthrone79_SA-641790_75K,unmapped,1
+usgs_splib07,reflectance,Violanthrone79_SA-641790_85K,unmapped,1
+usgs_splib07,reflectance,Viridian_GDS800,unmapped,1
+usgs_splib07,reflectance,WTC_Dust_Debris_WTC01-2,unmapped,1
+usgs_splib07,reflectance,WTC_Dust_Debris_WTC01-28,unmapped,1
+usgs_splib07,reflectance,Walnut_Leaf_SUN_(Green),vegetation,1
+usgs_splib07,reflectance,Water+Montmor_SWy-2+0.50g-l,liquid,1
+usgs_splib07,reflectance,Water+Montmor_SWy-2+1.67g-l,liquid,1
+usgs_splib07,reflectance,Water+Montmor_SWy-2+16.5g-l,liquid,1
+usgs_splib07,reflectance,Water+Montmor_SWy-2+5.01g-l,liquid,1
+usgs_splib07,reflectance,Wetland_YNP-WT-1,vegetation,1
+usgs_splib07,reflectance,Wetland_YNP-WT-2,vegetation,1
+usgs_splib07,reflectance,White_Crust_LV30_starkeyite,soil or rock mixture,1
+usgs_splib07,reflectance,WhitebarkPine_YNP-WB-1_frst,vegetation,1
+usgs_splib07,reflectance,WhitebarkPine_YNP-WB-2_frst,vegetation,1
+usgs_splib07,reflectance,Willow-Sedge-Mix_YNP-WS-1,vegetation,1
+usgs_splib07,reflectance,Willow_Dead_FluvTailSite_A,vegetation,1
+usgs_splib07,reflectance,Willow_Willow-Leaves-1_dry,vegetation,1
+usgs_splib07,reflectance,Willow_YNP-WI-1,vegetation,1
+usgs_splib07,reflectance,Wood_Beam_GDS363_Nw_Pine_2X4,unmapped,1
+usgs_splib07,reflectance,Xanthine_SA-X0626_85K,unmapped,1
+usgs_splib07,reflectance,Xanthine_SA-X0626_90K,unmapped,1
+usgs_splib07,reflectance,Xenotime+Monazite_REE_WS384,soil or rock mixture,1
+usgs_splib07,reflectance,Xylene(s)_ice_77K,unmapped,1
+usgs_splib07,reflectance,Yellow_ochre_GDS794_Germany,unmapped,1
+usgs_splib07,reflectance,Yerba_Santa_CA01-ERCA-1_bush,vegetation,1
+usgs_splib07,reflectance,Yerba_Santa_CA01-ERCA-2_bush,vegetation,1
+usgs_splib07,reflectance,Ytterbium_Oxide_J.M._319,unmapped,1
+usgs_splib07,reflectance,Yttrium_Oxide_5-9s_SPEX,unmapped,1
+usgs_splib07,reflectance,Yttrium_Oxide_J.M._301,unmapped,1
+usgs_splib07,reflectance,Zinc_oxide_GDS807_(ZnO),unmapped,1
+usgs_splib07,reflectance,Zincite+Franklin_HS147.1B,soil or rock mixture,1
+usgs_splib07,reflectance,Zincite+Franklin_HS147.2B,soil or rock mixture,1
+usgs_splib07,reflectance,Zincite+Franklin_HS147.4B,soil or rock mixture,1
+usgs_splib07,reflectance,cis-Stilbene_SA-S4808_75K,unmapped,1
+usgs_splib07,reflectance,cis-Stilbene_SA-S4808_85K,unmapped,1
+usgs_splib07,reflectance,o-Terphenyl_SA-T2800_75K,unmapped,1
+usgs_splib07,reflectance,o-Terphenyl_SA-T2800_85K,unmapped,1
+thermal_softrobotics,tga,FsCO-BMI689,unmapped,1
+thermal_pha,tga,poly(5-hydroxyvalerate),unmapped,1
+tga_biochar,tga,SWP550,unmapped,1
+tga_biochar,tga,SWP700,unmapped,1
+refl_mixtures,reflectance,Bu5__0,substrate,1
+refl_mixtures,reflectance,C__0,substrate,1
+refl_mixtures,reflectance,DIW__0,substrate,1
+refl_mixtures,reflectance,TG__0,substrate,1
+refl_mixtures,reflectance,V__0,substrate,1
+refl_mixtures,reflectance,W6__0,substrate,1
+raman_selfbuilt,raman,SRTT175,unmapped,1
+raman_selfbuilt,raman,UHPS,unmapped,1
+raman_aspex,raman,BASF Polyamid 6,unmapped,1
+raman_aspex,raman,BASF Polyamid 66,unmapped,1
+raman_aspex,raman,BENE Polypropylen Klarsichth├╝lle,unmapped,1
+raman_aspex,raman,DEUREX Polyethylenwachs E08 K├╝gelchen,unmapped,1
+raman_aspex,raman,DEUREX Polyethylenwachs E09K K├╝gelchen,unmapped,1
+raman_aspex,raman,DEUREX Polyethylenwachs EO40 Kügelchen,unmapped,1
+raman_aspex,raman,DEUREX Polyethylenwachs EO40 K├╝gelchen,unmapped,1
+raman_aspex,raman,Edeka Gut und G├╝nstig Kerze weiss Teelicht,unmapped,1
+raman_aspex,raman,Ethylen Vinylakohol 18%,unmapped,1
+raman_aspex,raman,Fluka AG Chitin,unmapped,1
+raman_aspex,raman,Folienwerk Wolfen Polycarbonat,unmapped,1
+raman_aspex,raman,Folienwerk Wolfen Polymilchs├ñure,unmapped,1
+raman_aspex,raman,Holzleim Ponal wei├ƒ,unmapped,1
+raman_aspex,raman,Honigwachs ausgebr├╝tet hellbraun,unmapped,1
+raman_aspex,raman,Kunstfaser Acetat,unmapped,1
+raman_aspex,raman,Merck Paraffin dickfl├╝ssig,unmapped,1
+raman_aspex,raman,Naturfaser Seide Kammzug,unmapped,1
+raman_aspex,raman,Norflex Polystyrol antistatisch beschichtet,unmapped,1
+raman_aspex,raman,ORBITA FILM Linear Low Densitiy Polyethylen,unmapped,1
+raman_aspex,raman,PKSD 100 zein purified powder,unmapped,1
+raman_aspex,raman,PKSD 11 ethylene ethyl acrylate copolymer,unmapped,1
+raman_aspex,raman,PKSD 2 alginic acid sodium salt powder,unmapped,1
+raman_aspex,raman,PKSD 22 hydroxypropyl cellulose powder,unmapped,1
+raman_aspex,raman,PKSD 25 methyl vinyl ether,unmapped,1
+raman_aspex,raman,PKSD 26 methyl vinyl ether,unmapped,1
+raman_aspex,raman,PKSD 3 butylmethacrylate,unmapped,1
+raman_aspex,raman,PKSD 38 poly(acrylic acid) powder,unmapped,1
+raman_aspex,raman,PKSD 43 poly(n-butyl methacrylate) beads,unmapped,1
+raman_aspex,raman,PKSD 47 poly(diallyl isophtalate) powder,unmapped,1
+raman_aspex,raman,PKSD 50 poly(ethyl methacrylate) powder,unmapped,1
+raman_aspex,raman,"PKSD 51 polyethylene, 25% chlorinated powder",unmapped,1
+raman_aspex,raman,"PKSD 52 polyethylene, 36% chlorinated powder",unmapped,1
+raman_aspex,raman,"PKSD 53 polyethylene, 42% chlorinated powder",unmapped,1
+raman_aspex,raman,"PKSD 54 polyethylene, 43% chlorosulfonated chunks",unmapped,1
+raman_aspex,raman,PKSD 62 poly(isobutyl methacrylate) powder,unmapped,1
+raman_aspex,raman,PKSD 67 poly(phenylene sulfide) powder,unmapped,1
+raman_aspex,raman,PKSD 76 poly(vinyl butyral) powder,unmapped,1
+raman_aspex,raman,PKSD 79 poly(vinyl formal) granular,unmapped,1
+raman_aspex,raman,PKSD 83 styrene acrylonirtile copolymer,unmapped,1
+raman_aspex,raman,PKSD 87 styrene butylmethacrylate copolyme powder,unmapped,1
+raman_aspex,raman,"PKSD 88 styrene ethyelene-butylene, ABA blockcopolymer",unmapped,1
+raman_aspex,raman,PKSD 90 styrene maleic anhydride copolymer powder,unmapped,1
+raman_aspex,raman,"PKSD 91 styrene maleic anhydride, partial methyl ester powder",unmapped,1
+raman_aspex,raman,PKSD 96 vinyl chloride,unmapped,1
+raman_aspex,raman,PKSD 99 N-vinylpyrrolidone,unmapped,1
+raman_aspex,raman,PSKD 11 ethylene/ethyl acrylate copolymer beads,unmapped,1
+raman_aspex,raman,Poly(butyl methacrylate),unmapped,1
+raman_aspex,raman,Protein [Silk],unmapped,1
+raman_aspex,raman,P├╝tz Folien Polymilchs├ñure,unmapped,1
+raman_aspex,raman,SafeGrip Nitril Handschuh blau,unmapped,1
+raman_aspex,raman,Sand frei von organischer Substanz,unmapped,1
+raman_aspex,raman,Schaetti Copolyamid 100-500 um,unmapped,1
+raman_aspex,raman,Schaetti Polyamid 80-200 um,unmapped,1
+raman_aspex,raman,TECNAR Lignin ARBOFORM LV100 Pellets,unmapped,1
+raman_aspex,raman,Tierfaser Cashmere Kasachstan,unmapped,1
+raman_aspex,raman,Tierfaser Merino Waschwolle aufgekratzt,unmapped,1
+raman_aspex,raman,Tierfaser Schafwolle supersoft,unmapped,1
+raman_aspex,raman,Tierfaser Wolle,unmapped,1
+raman_aspex,raman,White Petroleum Jelly,unmapped,1
+raman_aspex,raman,"mf folien Polyamid 6, 30um",unmapped,1
+raman_aspex,raman,"mf folien Polyamid 6, 60um",unmapped,1
+raman_aspex,raman,"mf folien Polyethylene Polyamid Polyethylen, 22um",unmapped,1
+pmc_9918487,infrared,ANF,unmapped,1
+pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA/BSA/Hap],unmapped,1
+pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA/BSA],unmapped,1
+pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA],unmapped,1
+pmc_11099186,dsc,poly(butyl methacrylate-co-methyl methacrylate),unmapped,1
+phbv_rhodo,infrared,bacterial triacylglycerols,unmapped,1
+phbv_rhodo,infrared,terephthalic acid,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 01,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 02,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 03,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 04,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 05,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 06,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 07,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 08,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 09,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 10,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 11,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 12,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 13,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 14,unmapped,1
+pet_interlab,infrared,(F) non-PET CA 15,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 01,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 02,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 03,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 04,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 05,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 06,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 07,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 08,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 09,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 10,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 11,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 12,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 13,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 14,unmapped,1
+pet_interlab,infrared,(F) non-PET HO 15,unmapped,1
+pet_interlab,infrared,(I) non-PET 01,unmapped,1
+pet_interlab,infrared,(I) non-PET 02,unmapped,1
+pet_interlab,infrared,(I) non-PET 03,unmapped,1
+pet_interlab,infrared,(I) non-PET 04,unmapped,1
+pet_interlab,infrared,(I) non-PET 05,unmapped,1
+pet_interlab,infrared,(I) non-PET 06,unmapped,1
+pet_interlab,infrared,(I) non-PET 07,unmapped,1
+pet_interlab,infrared,(I) non-PET 08,unmapped,1
+pet_interlab,infrared,(I) non-PET 09,unmapped,1
+pet_interlab,infrared,(I) non-PET 10,unmapped,1
+pet_interlab,infrared,(I) non-PET 11,unmapped,1
+pet_interlab,infrared,(I) non-PET 12,unmapped,1
+pet_interlab,infrared,(I) non-PET 13,unmapped,1
+pet_interlab,infrared,(I) non-PET 14,unmapped,1
+pet_interlab,infrared,(I) non-PET 15,unmapped,1
+pet_interlab,infrared,(I) non-PET 16,unmapped,1
+pet_interlab,infrared,(I) non-PET 17,unmapped,1
+pet_interlab,infrared,(I) non-PET 18,unmapped,1
+pet_interlab,infrared,(I) non-PET 19,unmapped,1
+pet_interlab,infrared,(I) non-PET 20,unmapped,1
+pet_interlab,infrared,(I) non-PET 21,unmapped,1
+pet_interlab,infrared,(I) non-PET 22,unmapped,1
+pet_interlab,infrared,(I) non-PET 23,unmapped,1
+pet_interlab,infrared,(I) non-PET 24,unmapped,1
+pet_interlab,infrared,(I) non-PET 25,unmapped,1
+pet_interlab,infrared,(I) non-PET 26,unmapped,1
+pet_interlab,infrared,(I) non-PET 27,unmapped,1
+pet_interlab,infrared,(I) non-PET 28,unmapped,1
+pet_interlab,infrared,(I) non-PET 29,unmapped,1
+pet_interlab,infrared,(I) non-PET 30,unmapped,1
+pet_interlab,infrared,(I) non-PET 31,unmapped,1
+pet_interlab,infrared,(I) non-PET 32,unmapped,1
+pet_interlab,infrared,(I) non-PET 33,unmapped,1
+pet_interlab,infrared,(I) non-PET 34,unmapped,1
+pet_interlab,infrared,(I) non-PET 35,unmapped,1
+pet_interlab,infrared,(I) non-PET 36,unmapped,1
+pet_interlab,infrared,(I) non-PET 37,unmapped,1
+pet_interlab,infrared,CA 16,unmapped,1
+pet_interlab,infrared,CA 17,unmapped,1
+pet_interlab,infrared,CA 18,unmapped,1
+pet_interlab,infrared,CA 19,unmapped,1
+pet_interlab,infrared,CA 20,unmapped,1
+pet_interlab,infrared,CA 21,unmapped,1
+pet_interlab,infrared,CA 22,unmapped,1
+pet_interlab,infrared,CA 24,unmapped,1
+pet_interlab,infrared,CA 25,unmapped,1
+pet_interlab,infrared,CA 27,unmapped,1
+pet_interlab,infrared,CA 29,unmapped,1
+pet_interlab,infrared,CA 30,unmapped,1
+pet_interlab,infrared,CA 32,unmapped,1
+pet_interlab,infrared,CA 34,unmapped,1
+pet_interlab,infrared,CA 35,unmapped,1
+pet_interlab,infrared,CA 36,unmapped,1
+pet_interlab,infrared,CA 37,unmapped,1
+pet_interlab,infrared,CA 38,unmapped,1
+pet_interlab,infrared,CA 39,unmapped,1
+pet_interlab,infrared,CA 41,unmapped,1
+pet_interlab,infrared,CA 42,unmapped,1
+pet_interlab,infrared,CA 43,unmapped,1
+pet_interlab,infrared,CA 46,unmapped,1
+pet_interlab,infrared,CA 47,unmapped,1
+pet_interlab,infrared,CA 49,unmapped,1
+pet_interlab,infrared,CA 51,unmapped,1
+pet_interlab,infrared,CA 52,unmapped,1
+pet_interlab,infrared,CA 54,unmapped,1
+pet_interlab,infrared,CA 56,unmapped,1
+pet_interlab,infrared,CA 57,unmapped,1
+pet_interlab,infrared,CA 58,unmapped,1
+pet_interlab,infrared,CA 59,unmapped,1
+pet_interlab,infrared,CA 60,unmapped,1
+pet_interlab,infrared,CA 61,unmapped,1
+pet_interlab,infrared,CA 62,unmapped,1
+pet_interlab,infrared,CA 64,unmapped,1
+pet_interlab,infrared,CA 65,unmapped,1
+pet_interlab,infrared,CA 66,unmapped,1
+pet_interlab,infrared,CA 67,unmapped,1
+pet_interlab,infrared,CA 68,unmapped,1
+pet_interlab,infrared,CA 69,unmapped,1
+pet_interlab,infrared,CA 70,unmapped,1
+pet_interlab,infrared,CA 71,unmapped,1
+pet_interlab,infrared,CA 72,unmapped,1
+pet_interlab,infrared,CA 73,unmapped,1
+pet_interlab,infrared,HO 00,unmapped,1
+pet_interlab,infrared,HO 16,unmapped,1
+pet_interlab,infrared,HO 17,unmapped,1
+pet_interlab,infrared,HO 18,unmapped,1
+pet_interlab,infrared,HO 19,unmapped,1
+pet_interlab,infrared,HO 20,unmapped,1
+pet_interlab,infrared,HO 21,unmapped,1
+pet_interlab,infrared,HO 22,unmapped,1
+pet_interlab,infrared,HO 23,unmapped,1
+pet_interlab,infrared,HO 24,unmapped,1
+pet_interlab,infrared,HO 25,unmapped,1
+pet_interlab,infrared,HO 26,unmapped,1
+pet_interlab,infrared,HO 27,unmapped,1
+pet_interlab,infrared,HO 28,unmapped,1
+pet_interlab,infrared,HO 29,unmapped,1
+pet_interlab,infrared,HO 30,unmapped,1
+pet_interlab,infrared,HO 31,unmapped,1
+pet_interlab,infrared,HO 32,unmapped,1
+pet_interlab,infrared,HO 33,unmapped,1
+pet_interlab,infrared,HO 35,unmapped,1
+pet_interlab,infrared,HO 37,unmapped,1
+pet_interlab,infrared,HO 38,unmapped,1
+pet_interlab,infrared,HO 39,unmapped,1
+pet_interlab,infrared,HO 41,unmapped,1
+pet_interlab,infrared,HO 42,unmapped,1
+pet_interlab,infrared,HO 43,unmapped,1
+pet_interlab,infrared,HO 45,unmapped,1
+pet_interlab,infrared,HO 46,unmapped,1
+pet_interlab,infrared,HO 47,unmapped,1
+pet_interlab,infrared,HO 48,unmapped,1
+pet_interlab,infrared,HO 49,unmapped,1
+pet_interlab,infrared,HO 50,unmapped,1
+pet_interlab,infrared,non PET 40,unmapped,1
+pet_interlab,infrared,non PET 44,unmapped,1
+pet_interlab,infrared,non PET 46,unmapped,1
+pet_interlab,infrared,non PET 51,unmapped,1
+pet_interlab,infrared,non PET 61,unmapped,1
+pet_interlab,infrared,non PET 63,unmapped,1
+pet_interlab,infrared,non PET 68,unmapped,1
+pet_interlab,infrared,non PET 69,unmapped,1
+pet_interlab,infrared,non PET 75,unmapped,1
+pe_rotomould,tga,spent coffee grounds,unmapped,1
+pasuruan,infrared,unidentified,unmapped,1
+os_slopp,raman,Tall oil rosin,unmapped,1
+os_gorzsas,infrared,"Pectin, citrus",unmapped,1
+os_gorzsas,infrared,"Xylan, poplar, DMSO-extracted",unmapped,1
+os_gorzsas,infrared,"Xylan, poplar, alkali-extracted",unmapped,1
+os_gorzsas,infrared,"Xylan, poplar, alkali-extracted, delignified",unmapped,1
+os_gorzsas,raman,2-Deoxy-D-glucose,unmapped,1
+os_gorzsas,raman,Cellobiose,unmapped,1
+os_gorzsas,raman,D-Galactose,unmapped,1
+os_gorzsas,raman,D-Glucose,unmapped,1
+os_gorzsas,raman,D-Glucuronic acid,unmapped,1
+os_gorzsas,raman,D-Rhamnose,unmapped,1
+os_gorzsas,raman,"Xylan, birch",unmapped,1
+os_flopp,infrared,*acrylic 4. purple yarn fiber,unmapped,1
+os_flopp,infrared,*acrylic 5. pink fiber,unmapped,1
+os_flopp,infrared,*acrylic 7. white fiber,unmapped,1
+os_flopp,infrared,*acrylic 8. orange fiber,unmapped,1
+os_flopp,infrared,Black bike handle cover foam,unmapped,1
+os_flopp,infrared,C1. black fiber,unmapped,1
+os_flopp,infrared,C10. grey fiber,unmapped,1
+os_flopp,infrared,C11. pink fiber,unmapped,1
+os_flopp,infrared,C12. orange fiber,unmapped,1
+os_flopp,infrared,C2. blue fiber,unmapped,1
+os_flopp,infrared,C3. blue fiber,unmapped,1
+os_flopp,infrared,C4. green fiber,unmapped,1
+os_flopp,infrared,C5. pink fiber bundle,unmapped,1
+os_flopp,infrared,C6. red fiber,unmapped,1
+os_flopp,infrared,C7. blue fiber,unmapped,1
+os_flopp,infrared,C8. pink fiber bundle,unmapped,1
+os_flopp,infrared,C9. grey fiber,unmapped,1
+os_flopp,infrared,Pea 1. clear double sided tape,unmapped,1
+os_flopp,infrared,Sr 1. clear fragment,unmapped,1
+os_flopp,infrared,White shoe sole fragment,unmapped,1
+os_chsos,raman,Alizarin 23600 532,unmapped,1
+os_chsos,raman,Alizarin 23600 785,unmapped,1
+os_chsos,raman,Azurite10200 532,unmapped,1
+os_chsos,raman,Bitumen z0098 532,unmapped,1
+os_chsos,raman,Blue bice10184 532,unmapped,1
+os_chsos,raman,Bone black 47100 532,unmapped,1
+os_chsos,raman,Bone black 47100 638,unmapped,1
+os_chsos,raman,Bone black 47100 785,unmapped,1
+os_chsos,raman,Burnt sienna 40430 532,unmapped,1
+os_chsos,raman,Burnt sienna 40430 785,unmapped,1
+os_chsos,raman,Burnt umber 40710 532,unmapped,1
+os_chsos,raman,Burnt umber 40710 638,unmapped,1
+os_chsos,raman,Cadmium green 44510 532,unmapped,1
+os_chsos,raman,Cadmium green 44510 638,unmapped,1
+os_chsos,raman,Cadmium green 44510 785,unmapped,1
+os_chsos,raman,Cadmium red 21120 638,unmapped,1
+os_chsos,raman,Cadmium yellow 21010 532,unmapped,1
+os_chsos,raman,Cadmium yellow 21010 785,unmapped,1
+os_chsos,raman,Carmine lake 42100 532,unmapped,1
+os_chsos,raman,Carmine lake 42100 785,unmapped,1
+os_chsos,raman,Cerulean blue c0040 532,unmapped,1
+os_chsos,raman,Cerulean blue c0040 785,unmapped,1
+os_chsos,raman,Chrome green 44200 532,unmapped,1
+os_chsos,raman,Chrome yellow lc11053f 532,unmapped,1
+os_chsos,raman,Chrome yellow lc11053f 638,unmapped,1
+os_chsos,raman,Chrome yellow lc11053f 785,unmapped,1
+os_chsos,raman,Cobalt aluminate c0953 532,unmapped,1
+os_chsos,raman,Cobalt aluminate c0953 785,unmapped,1
+os_chsos,raman,Cobalt cerulean blue 45730 532,unmapped,1
+os_chsos,raman,Cobalt cerulean blue 45730 785,unmapped,1
+os_chsos,raman,Cobalt titanate green 44100 532,unmapped,1
+os_chsos,raman,Cobalt titanate green 44100 638,unmapped,1
+os_chsos,raman,Cobalt titanate green 44100 785,unmapped,1
+os_chsos,raman,Cobalt violet 45800 532,unmapped,1
+os_chsos,raman,Cobalt violet 45800 638,unmapped,1
+os_chsos,raman,Cobalt violet 45800 785,unmapped,1
+os_chsos,raman,Cobalt yellow 43500 532,unmapped,1
+os_chsos,raman,Cobalt yellow 43500 785,unmapped,1
+os_chsos,raman,Egyptian blue 10060 532,unmapped,1
+os_chsos,raman,Gamboge 37050 785,unmapped,1
+os_chsos,raman,Green earth 11000 532,unmapped,1
+os_chsos,raman,Gum arabic 532,unmapped,1
+os_chsos,raman,Indigo 36000 532,unmapped,1
+os_chsos,raman,Indigo 36000 785,unmapped,1
+os_chsos,raman,Ivory black 12000 532,unmapped,1
+os_chsos,raman,Ivory black 12000 638,unmapped,1
+os_chsos,raman,Ivory black 12000 785,unmapped,1
+os_chsos,raman,Lac dye 36020 638,unmapped,1
+os_chsos,raman,Lamp black 47250 532,unmapped,1
+os_chsos,raman,Lamp black 47250 638,unmapped,1
+os_chsos,raman,Lead tin yellow i 10100 532,unmapped,1
+os_chsos,raman,Lead tin yellow i 10100 638,unmapped,1
+os_chsos,raman,Lead tin yellow i 10100 785,unmapped,1
+os_chsos,raman,Lead tin yellow ii0120 532,unmapped,1
+os_chsos,raman,Lead tin yellow ii0120 638,unmapped,1
+os_chsos,raman,Lead tin yellow ii0120 785,unmapped,1
+os_chsos,raman,Lead white 46000 532,unmapped,1
+os_chsos,raman,Lead white 46000 785,unmapped,1
+os_chsos,raman,Lithopone 46100 532,unmapped,1
+os_chsos,raman,Lithopone 46100 638,unmapped,1
+os_chsos,raman,Lithopone 46100 785,unmapped,1
+os_chsos,raman,Massicot 43010 532,unmapped,1
+os_chsos,raman,Massicot 43010 638,unmapped,1
+os_chsos,raman,Massicot 43010 785,unmapped,1
+os_chsos,raman,Maya blue 36007 532,unmapped,1
+os_chsos,raman,Maya blue 36007 638,unmapped,1
+os_chsos,raman,Maya blue 36007 785,unmapped,1
+os_chsos,raman,Naples yellow 10130 532,unmapped,1
+os_chsos,raman,Naples yellow 10130 638,unmapped,1
+os_chsos,raman,Naples yellow 10130 785,unmapped,1
+os_chsos,raman,Orpiment 10700 532,unmapped,1
+os_chsos,raman,Orpiment 10700 638,unmapped,1
+os_chsos,raman,Orpiment 10700 785,unmapped,1
+os_chsos,raman,Phtalo green 23000 532,unmapped,1
+os_chsos,raman,Phtalo green 23000 638,unmapped,1
+os_chsos,raman,Phtalo green 23000 785,unmapped,1
+os_chsos,raman,Phthalo blue 23050 532,unmapped,1
+os_chsos,raman,Phthalo blue 23050 638,unmapped,1
+os_chsos,raman,Phthalo blue 23050 785,unmapped,1
+os_chsos,raman,Prussian blue 45202 532,unmapped,1
+os_chsos,raman,Prussian blue 45202 638,unmapped,1
+os_chsos,raman,Prussian blue 45202 785,unmapped,1
+os_chsos,raman,Raw sienna 17050 532,unmapped,1
+os_chsos,raman,Raw sienna 17050 638,unmapped,1
+os_chsos,raman,Raw sienna 17050 785,unmapped,1
+os_chsos,raman,Raw umber 40610 532,unmapped,1
+os_chsos,raman,Raw umber 40610 785,unmapped,1
+os_chsos,raman,Realgar 10800 532,unmapped,1
+os_chsos,raman,Realgar 10800 638,unmapped,1
+os_chsos,raman,Realgar 10800 785,unmapped,1
+os_chsos,raman,Red lead 42500 532,unmapped,1
+os_chsos,raman,Red lead 42500 638,unmapped,1
+os_chsos,raman,Red lead 42500 785,unmapped,1
+os_chsos,raman,Red ochre 11174 532,unmapped,1
+os_chsos,raman,Red ochre 11174 785,unmapped,1
+os_chsos,raman,Saffron 36300 785,unmapped,1
+os_chsos,raman,Smalt 10000 532,unmapped,1
+os_chsos,raman,Titanium white 46200 532,unmapped,1
+os_chsos,raman,Titanium white 46200 638,unmapped,1
+os_chsos,raman,Titanium white 46200 785,unmapped,1
+os_chsos,raman,Ultramarine nat 10510 532,unmapped,1
+os_chsos,raman,Ultramarine nat 10510 532 diopside,unmapped,1
+os_chsos,raman,Ultramarine nat 10510 532 hematite,unmapped,1
+os_chsos,raman,Ultramarine nat 10510 638,unmapped,1
+os_chsos,raman,Ultramarine nat 10510 785,unmapped,1
+os_chsos,raman,Van dyke brown 41000 532,unmapped,1
+os_chsos,raman,Verdigris 44450 532,unmapped,1
+os_chsos,raman,Vermilion 10610 532,unmapped,1
+os_chsos,raman,Vermilion 10610 638,unmapped,1
+os_chsos,raman,Vermilion 10610 785,unmapped,1
+os_chsos,raman,Vine black 47000 532,unmapped,1
+os_chsos,raman,Vine black 47000 638,unmapped,1
+os_chsos,raman,Vine black 47000 785,unmapped,1
+os_chsos,raman,Viridian 44250 532,unmapped,1
+os_chsos,raman,Yellow ochre 40010 532,unmapped,1
+os_chsos,raman,Yellow ochre 40010 785,unmapped,1
+os_chsos,raman,Zinc white 46300 532,unmapped,1
+mnhn,infrared,"Amber (Archingeay-les-Nouillers - France, Cretaceous)",unmapped,1
+mnhn,infrared,"Amber (Baltic sea, Eocene)",unmapped,1
+mnhn,infrared,Archaeological clay agglomerate (B6),unmapped,1
+mnhn,infrared,Archaeological clay agglomerate (B9),unmapped,1
+mnhn,infrared,Archaeological clay figurine - F1,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F10,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F12,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F13,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F16,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F17,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F18,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F19,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F2,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F20,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F21,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F3,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F4,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F5,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F6,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F7,unmapped,1
+mnhn,infrared,Archaeological clay figurine - F8,unmapped,1
+mnhn,infrared,Arjan resin,unmapped,1
+mnhn,infrared,Basalt,unmapped,1
+mnhn,infrared,Bat Guano,unmapped,1
+mnhn,infrared,Beewax,unmapped,1
+mnhn,infrared,Birch bark tar,unmapped,1
+mnhn,infrared,Bone Collagen,unmapped,1
+mnhn,infrared,"Bone Mineral - Calcite 0,5",unmapped,1
+mnhn,infrared,Bone Mineral - Calcite 1,unmapped,1
+mnhn,infrared,"Bone Mineral - Calcite 1,5",unmapped,1
+mnhn,infrared,Bone Mineral - Calcite 10,unmapped,1
+mnhn,infrared,Bone Mineral - Calcite 15,unmapped,1
+mnhn,infrared,Bone Mineral - Calcite 2,unmapped,1
+mnhn,infrared,"Bone Mineral - Calcite 2,5",unmapped,1
+mnhn,infrared,Bone Mineral - Calcite 20,unmapped,1
+mnhn,infrared,Bone Mineral - Calcite 5,unmapped,1
+mnhn,infrared,"Bone Modern - Calcite 0,5",unmapped,1
+mnhn,infrared,Bone Modern - Calcite 1,unmapped,1
+mnhn,infrared,"Bone Modern - Calcite 1,5",unmapped,1
+mnhn,infrared,Bone Modern - Calcite 10,unmapped,1
+mnhn,infrared,Bone Modern - Calcite 15,unmapped,1
+mnhn,infrared,Bone Modern - Calcite 2,unmapped,1
+mnhn,infrared,"Bone Modern - Calcite 2,5",unmapped,1
+mnhn,infrared,Bone Modern - Calcite 20,unmapped,1
+mnhn,infrared,Bone Modern - Calcite 5,unmapped,1
+mnhn,infrared,Bone glue,unmapped,1
+mnhn,infrared,Bone-Archaeological-BZ-2011-02,unmapped,1
+mnhn,infrared,Bone-Archaeological-BZ-2011-27,unmapped,1
+mnhn,infrared,Bone-Archaeological-BZ-O30-10,unmapped,1
+mnhn,infrared,Bone-Archaeological-BZ-O30-18,unmapped,1
+mnhn,infrared,Bone-Archaeological-BZ-PJ1-05,unmapped,1
+mnhn,infrared,Bone-Archaeological-BZ-PJ1-06,unmapped,1
+mnhn,infrared,Bone-Archaeological-CAR,unmapped,1
+mnhn,infrared,Bone-Archaeological-EH2-23,unmapped,1
+mnhn,infrared,Bone-Archaeological-EH2-25,unmapped,1
+mnhn,infrared,Bone-Archaeological-Org-3,unmapped,1
+mnhn,infrared,Bone-Archaeological-PAT-74,unmapped,1
+mnhn,infrared,Bone-Archaeological-PAT-78,unmapped,1
+mnhn,infrared,Bone-Archaeological-SAN7,unmapped,1
+mnhn,infrared,Bone-Archaeological-VIRE,unmapped,1
+mnhn,infrared,Bone-Burnt-100C-60min,unmapped,1
+mnhn,infrared,Bone-Burnt-100C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-120C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-140C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-160C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-180C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-180C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-200C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-200C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-220C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-220C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-240C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-240C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-260C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-260C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-280C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-280C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-300C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-300C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-350C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-400C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-400C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-450C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-450C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-500C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-500C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-550C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-550C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-600C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-600C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-650C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-700C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-700C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-750C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-750C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-800C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-800C-90min,unmapped,1
+mnhn,infrared,Bone-Burnt-850C-60min (normalized),unmapped,1
+mnhn,infrared,Bone-Burnt-850C-90min,unmapped,1
+mnhn,infrared,Bone-Modern-Horse,unmapped,1
+mnhn,infrared,Bone-Modern-Turkey,unmapped,1
+mnhn,infrared,Cement-Horse,unmapped,1
+mnhn,infrared,Consolidant-Butvar-B76,unmapped,1
+mnhn,infrared,Consolidant-Butvar-B98,unmapped,1
+mnhn,infrared,Consolidant-Mowilith-60,unmapped,1
+mnhn,infrared,Consolidant-Mowital-B60HH,unmapped,1
+mnhn,infrared,Consolidant-Mowital-DMC2,unmapped,1
+mnhn,infrared,Consolidant-Paraloid-B72,unmapped,1
+mnhn,infrared,Consolidant-Paraloid-B82,unmapped,1
+mnhn,infrared,Diorite,unmapped,1
+mnhn,infrared,Disthene-Kyanite,unmapped,1
+mnhn,infrared,Dolerite,unmapped,1
+mnhn,infrared,Enamel-Horse,unmapped,1
+mnhn,infrared,Glauconite,unmapped,1
+mnhn,infrared,Kaolinite-1050C,unmapped,1
+mnhn,infrared,Kaolinite-250C,unmapped,1
+mnhn,infrared,Kaolinite-350C,unmapped,1
+mnhn,infrared,Kaolinite-450C,unmapped,1
+mnhn,infrared,Kaolinite-500C,unmapped,1
+mnhn,infrared,Kaolinite-550C,unmapped,1
+mnhn,infrared,Kaolinite-650C,unmapped,1
+mnhn,infrared,Kaolinite-750C,unmapped,1
+mnhn,infrared,Kaolinite-850C,unmapped,1
+mnhn,infrared,Kaolinite-950C,unmapped,1
+mnhn,infrared,Mixture-Bone Apatite-Kaolinite0,unmapped,1
+mnhn,infrared,"Mixture-Bone Apatite-Kaolinite0,5",unmapped,1
+mnhn,infrared,Mixture-Bone Apatite-Kaolinite1,unmapped,1
+mnhn,infrared,"Mixture-Bone Apatite-Kaolinite2,5",unmapped,1
+mnhn,infrared,Mixture-Bone Apatite-Kaolinite5,unmapped,1
+mnhn,infrared,"Mixture-Bone Apatite-Kaolinite7,5",unmapped,1
+mnhn,infrared,Mixture-Bone-Kaolinite0,unmapped,1
+mnhn,infrared,Mixture-Bone-Kaolinite05,unmapped,1
+mnhn,infrared,Mixture-Bone-Kaolinite075,unmapped,1
+mnhn,infrared,Mixture-Bone-Kaolinite1,unmapped,1
+mnhn,infrared,"Mixture-Bone-Kaolinite2,5",unmapped,1
+mnhn,infrared,Mixture-Bone-Kaolinite5,unmapped,1
+mnhn,infrared,Mixture-Humic acid,unmapped,1
+mnhn,infrared,Montmorillonite-1050C,unmapped,1
+mnhn,infrared,Montmorillonite-1150C,unmapped,1
+mnhn,infrared,Montmorillonite-250C,unmapped,1
+mnhn,infrared,Montmorillonite-350C,unmapped,1
+mnhn,infrared,Montmorillonite-450C,unmapped,1
+mnhn,infrared,Montmorillonite-550C,unmapped,1
+mnhn,infrared,Montmorillonite-650C,unmapped,1
+mnhn,infrared,Montmorillonite-750C,unmapped,1
+mnhn,infrared,Montmorillonite-850C,unmapped,1
+mnhn,infrared,Montmorillonite-950C,unmapped,1
+mnhn,infrared,Obsidian,unmapped,1
+mnhn,infrared,Pigment - Blue Prussie,unmapped,1
+mnhn,infrared,Pigment - Blue Winson,unmapped,1
+mnhn,infrared,Pigment - Burnt Sienna,unmapped,1
+mnhn,infrared,Pigment - Indian Red,unmapped,1
+mnhn,infrared,Pigment - Manganese oxide,unmapped,1
+mnhn,infrared,Pigment - Raw Sienna,unmapped,1
+mnhn,infrared,Pigment - Raw Umber,unmapped,1
+mnhn,infrared,Pigment - Terre Vert,unmapped,1
+mnhn,infrared,Pigment - Winsor Green,unmapped,1
+mnhn,infrared,Pigment - Yellow Ochre,unmapped,1
+mnhn,infrared,Pine resin,unmapped,1
+mnhn,infrared,Pistacia resin,unmapped,1
+mnhn,infrared,Red sandstone,unmapped,1
+mnhn,infrared,Reddish clays S1 (Raw material),unmapped,1
+mnhn,infrared,Reddish clays S2 (Raw material),unmapped,1
+mnhn,infrared,S1E5-Sample-X21,unmapped,1
+mnhn,infrared,S2E1-Sample-1,unmapped,1
+mnhn,infrared,S2E1-Sample-7,unmapped,1
+mnhn,infrared,S4W5-Sample-10,unmapped,1
+mnhn,infrared,S4W5-Sample-14,unmapped,1
+mnhn,infrared,S6E2-Sample-23,unmapped,1
+mnhn,infrared,S6E2-Sample-50,unmapped,1
+mnhn,infrared,S8E1-Sample-16,unmapped,1
+mnhn,infrared,S8E1-Sample-17,unmapped,1
+mnhn,infrared,S8E3-Sample-36,unmapped,1
+mnhn,infrared,S8E3-Sample-45,unmapped,1
+mnhn,infrared,S8E4-Sample34,unmapped,1
+mnhn,infrared,S9W6-Sample-52,unmapped,1
+mnhn,infrared,S9W6-Sample-53,unmapped,1
+mnhn,infrared,Serpentine,unmapped,1
+mnhn,infrared,Skin glue,unmapped,1
+mnhn,infrared,Soil -geophagy-C sample,unmapped,1
+mnhn,infrared,Soil -geophagy-H sample,unmapped,1
+mnhn,infrared,South Trench-A,unmapped,1
+mnhn,infrared,South Trench-B,unmapped,1
+mnhn,infrared,South Trench-C,unmapped,1
+mnhn,infrared,South Trench-D,unmapped,1
+mnhn,infrared,South Trench-E,unmapped,1
+mnhn,infrared,South Trench-F,unmapped,1
+mnhn,infrared,South Trench-G,unmapped,1
+mnhn,infrared,South Trench-MM1,unmapped,1
+mnhn,infrared,South Trench-MM2,unmapped,1
+mnhn,infrared,South Trench-MM3,unmapped,1
+mnhn,infrared,South Trench-MM4,unmapped,1
+mnhn,infrared,Yew Tar,unmapped,1
+ftir_rusanda,infrared,algae fucus serratus,unmapped,1
+ftir_rusanda,infrared,zwieselite,unmapped,1
+ftir_prezero,infrared,PreZero recyclate 06HH06T10,unmapped,1
+ftir_prezero,infrared,PreZero recyclate 06MT05C15,unmapped,1
+dsc_plaphsq,tga,phSQ,unmapped,1
+dsc_pa6can,dsc,polyamide covalent adaptable network CANFR10,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_01,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_02,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_03,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_04,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_05,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_06,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_07,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_08,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_09,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_10,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_11,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0005_12,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0036_01,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0036_02,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0036_03,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0036_04,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0036_05,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0036_06,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0050_01,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0050_02,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0050_03,unmapped,1
+dsc_ftpo_rex,dsc,not stated: sample 0050_04,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 1,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 13,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 15,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 19,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 21,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 25,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 27,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 32,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 37,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 42,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 45,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 48,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 5,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 50,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 55,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 6,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 60,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 64,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 66,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 7,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 70,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 72,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 77,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 82,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 87,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 9,unmapped,1
+dsc_ftpo_kneader,dsc,not stated: sample Sample 92,unmapped,1
+dsc_blacktea,infrared,BTW,unmapped,1
+cellulose_ma,infrared,MA,liquid,1
+cellulose_ma,tga,MA,liquid,1
+blop,infrared,Bamboo,unmapped,1
+blop,infrared,Cornstarch,unmapped,1
+blop,raman,Bamboo,unmapped,1
+blop,raman,Cornstarch,unmapped,1

@@ -1,0 +1,465 @@
+record_id,part,group,source_id,instrument,sample_id,material_label
+dsc_biolldpe:84197b8db9a267125477,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-20,LDPE
+dsc_biolldpe:e6abbda3defd3c9de3ec,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_0,LDPE
+dsc_biolldpe:b518f5848b3e8e12705c,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_0,LDPE
+dsc_biolldpe:b4518dd6df0b28b9ae7c,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-1,LDPE
+dsc_biolldpe:5aba36ece1bc4ca988d6,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-1,LDPE
+dsc_biolldpe:f61c270146768b287ced,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-2,LDPE
+dsc_biolldpe:389852a95ad966dfd276,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-2,LDPE
+dsc_biolldpe:fcc11746b601b729d1f1,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-5,LDPE
+dsc_biolldpe:bd49d09f49d869463230,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-5,LDPE
+dsc_biolldpe:a7b5700c102f0fc477f0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-8,LDPE
+dsc_biolldpe:2717cdb788ec53c873f7,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-8,LDPE
+dsc_biolldpe:c7e5c88fe87876c29e04,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-12,LDPE
+dsc_biolldpe:9d30c80638e05d0ba470,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-12,LDPE
+dsc_biolldpe:79221fa3d934348580d2,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-16,LDPE
+dsc_biolldpe:e7d8b4f174c14a1dba40,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-16,LDPE
+dsc_biolldpe:019ff8d13526bf2634a5,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-20,LDPE
+dsc_biolldpe:0cfef81a704063df99b0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_90-20_CH,LDPE
+dsc_biolldpe:a48fa9ed6dc8da590682,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-1,LDPE
+dsc_biolldpe:e15d67375707edde04eb,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-1,LDPE
+dsc_biolldpe:38f980439a808648e434,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-2,LDPE
+dsc_biolldpe:554c54755bafba16d271,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-2,LDPE
+dsc_biolldpe:6c9658bf03802fa9adcd,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-5,LDPE
+dsc_biolldpe:92de62ec0cebecba1dc3,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-5,LDPE
+dsc_biolldpe:a87ccff6b41b02eb123c,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-8,LDPE
+dsc_biolldpe:5e704a029c14c6096384,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-8,LDPE
+dsc_biolldpe:1ec22993ff6c9b1ecac2,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-12,LDPE
+dsc_biolldpe:9a40b99583e9a32c18b9,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-12,LDPE
+dsc_biolldpe:b9cb2128409509c85ba7,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-16,LDPE
+dsc_biolldpe:66742e17d2a278ce1fe9,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-16,LDPE
+dsc_biolldpe:ee73e1aba1e74040d932,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-20,LDPE
+dsc_biolldpe:af572222201ebeef04d0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_100-20,LDPE
+dsc_biolldpe:2f2034c843e59b63198b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-1,LDPE
+dsc_biolldpe:b78620ae1d87c568e49f,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-1,LDPE
+dsc_biolldpe:cc62095cdfb9bb2f0ba0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-2,LDPE
+dsc_biolldpe:93035f06b34e72620301,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-2,LDPE
+dsc_biolldpe:2750e390ebab15c5315f,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-5,LDPE
+dsc_biolldpe:4cf02da0329e72cb7f1c,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-5,LDPE
+dsc_biolldpe:2bd2e5bfa6943629c6b8,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-8,LDPE
+dsc_biolldpe:b2942484b3755a87690a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-8,LDPE
+dsc_biolldpe:60d733568862d1abeb1a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-12,LDPE
+dsc_biolldpe:7b0464ed469b1f9f61d1,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-12,LDPE
+dsc_biolldpe:5340766960ebfdd6348a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-16,LDPE
+dsc_biolldpe:074139182d150de418be,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-16,LDPE
+dsc_biolldpe:1f4a41c2d9d470c44a1b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-20,LDPE
+dsc_biolldpe:79e688afa759cfd9099a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SBC-818_110-20,LDPE
+dsc_biolldpe:8a1fa2e174c599fc2537,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_0,LDPE
+dsc_biolldpe:6b3255968dd9870a0d9b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_0,LDPE
+dsc_biolldpe:86dbeec02a4ca8d31340,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-1,LDPE
+dsc_biolldpe:0e2930bdade0b001ef48,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-1,LDPE
+dsc_biolldpe:5ff4aca59d9c0b215f83,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-2,LDPE
+dsc_biolldpe:be81ca9a1e8d6c7cbe2b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-2,LDPE
+dsc_biolldpe:57bc5e24d6c76029f7be,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-5,LDPE
+dsc_biolldpe:56cfa0c77d6b426b2ed1,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-5,LDPE
+dsc_biolldpe:80fdbfd54e13953266c0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-8,LDPE
+dsc_biolldpe:bf4468df825f2b1b4251,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-8,LDPE
+dsc_biolldpe:8114a6d3a2dd9d505725,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-10,LDPE
+dsc_biolldpe:0fdc113fd1363d912a05,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-10,LDPE
+dsc_biolldpe:dd45a3190ea7cddb613e,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-16,LDPE
+dsc_biolldpe:dccbaab714ccf1c915f3,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-16,LDPE
+dsc_biolldpe:03031ab6e170bc68dac0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-20,LDPE
+dsc_biolldpe:846735177aa47a524d84,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_90-20,LDPE
+dsc_biolldpe:e586daf9022bf4d18441,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-1,LDPE
+dsc_biolldpe:b7849a36581adf6fb641,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-1,LDPE
+dsc_biolldpe:d32805b4031585c5b71d,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-2,LDPE
+dsc_biolldpe:299862502d3950f4a8f3,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-2,LDPE
+dsc_biolldpe:6b0b4a5effa068a79b2f,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-5,LDPE
+dsc_biolldpe:1fc3449b23851189fd8a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-5,LDPE
+dsc_biolldpe:83473e3c431f45a56a72,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-8,LDPE
+dsc_biolldpe:6f9e20c4ccf6c1ba331e,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-8,LDPE
+dsc_biolldpe:346768f32ce2dc7241b9,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-12,LDPE
+dsc_biolldpe:2e7cee853e82d4bc8580,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-12,LDPE
+dsc_biolldpe:65dd005971cedaa2db6b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-16,LDPE
+dsc_biolldpe:c585eab5b9ff8b003d9f,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-16,LDPE
+dsc_biolldpe:7eb264e1c764ed0c7f82,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-20,LDPE
+dsc_biolldpe:b77cef7293512c2f2206,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_100-20,LDPE
+dsc_biolldpe:4649c4096c3c9a400a60,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-1,LDPE
+dsc_biolldpe:e2c2be2e224e3c13160b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-1,LDPE
+dsc_biolldpe:ce92d438a3fa86931ddc,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-2,LDPE
+dsc_biolldpe:ac939db2e0a9e20410af,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-2,LDPE
+dsc_biolldpe:abb780f283479e3c3b22,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-5,LDPE
+dsc_biolldpe:4ba027b2a1d1c5c94903,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-5,LDPE
+dsc_biolldpe:76b4958e072eadf6b678,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-8,LDPE
+dsc_biolldpe:dfccd3ca4258d0c0d419,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-8,LDPE
+dsc_biolldpe:41d43015b4d22cad146f,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-12,LDPE
+dsc_biolldpe:f6cd19503152fea500e0,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-12,LDPE
+dsc_biolldpe:63ca973692747e2ee59d,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-16,LDPE
+dsc_biolldpe:4fe55b83c10f12338f22,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-16,LDPE
+dsc_biolldpe:9082b5421229ce4e61e8,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-20,LDPE
+dsc_biolldpe:395dff6756f4adecded9,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SEB-853_110-20,LDPE
+dsc_biolldpe:3d53f8b25b826bf42ac7,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_0,LDPE
+dsc_biolldpe:a687d2eb533a48fe5b25,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_0,LDPE
+dsc_biolldpe:1322e6d4bf2ff749673e,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-1,LDPE
+dsc_biolldpe:4cf16bd66ab9f84b4887,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-1,LDPE
+dsc_biolldpe:0af1edada2840e105810,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-2,LDPE
+dsc_biolldpe:8c2785e5c0d89bdfb7e5,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-2,LDPE
+dsc_biolldpe:a820784de92f6f44dcc5,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-5,LDPE
+dsc_biolldpe:3dce8923a74ee9ff621b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-5,LDPE
+dsc_biolldpe:2cf3e43ff937eb555a34,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-8,LDPE
+dsc_biolldpe:6806c68e2c4f803c3a6a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-8,LDPE
+dsc_biolldpe:985bd85f2351d2249614,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-12,LDPE
+dsc_biolldpe:cf4c46b8f60e3cd88d1b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-12,LDPE
+dsc_biolldpe:ab546c58262970a75705,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-16,LDPE
+dsc_biolldpe:52670009c9dd819569ed,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-16,LDPE
+dsc_biolldpe:86134e6694c1fdb9755e,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-20,LDPE
+dsc_biolldpe:8d30c79e81be4fb2ed60,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_90-20,LDPE
+dsc_biolldpe:9145d889d5c9959a48b2,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-1,LDPE
+dsc_biolldpe:0c0f8d06599d347faa94,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-1,LDPE
+dsc_biolldpe:4a3f3724f25b9d1a1a52,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-2,LDPE
+dsc_biolldpe:c15489da397e2afed8fd,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-2,LDPE
+dsc_biolldpe:b5cc150cbbc64ca43b00,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-5,LDPE
+dsc_biolldpe:acb90809e7cc9b5cee72,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-5,LDPE
+dsc_biolldpe:f843185eed72419bc90a,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-8,LDPE
+dsc_biolldpe:0b8113b7293bec5d6039,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-8,LDPE
+dsc_biolldpe:2309f1edda2030490517,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-12,LDPE
+dsc_biolldpe:cc78051a6a17525a06ec,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-16,LDPE
+dsc_biolldpe:dd70704bfb49a1482c87,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-16,LDPE
+dsc_biolldpe:ef50959236b6cc9c5da8,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-20,LDPE
+dsc_biolldpe:dd44da864db8ae60d70b,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_100-20,LDPE
+dsc_biolldpe:d5e5674f3dacd7c235a3,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-1,LDPE
+dsc_biolldpe:d0247f1c7fd954de82a2,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-1,LDPE
+dsc_biolldpe:cb7f26be1cb0be21e849,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-2,LDPE
+dsc_biolldpe:3dd77798f43a329348e6,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-2,LDPE
+dsc_biolldpe:071c577dfe77053dc1af,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-5,LDPE
+dsc_biolldpe:fdf9bcec3c81ef4975f8,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-5,LDPE
+dsc_biolldpe:ba68b9d14268680056ee,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-8,LDPE
+dsc_biolldpe:0e5e79cfc0c898c305fb,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-8,LDPE
+dsc_biolldpe:3a620b09f10c8853e104,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-12,LDPE
+dsc_biolldpe:b47ea0568abbc18ab735,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-12,LDPE
+dsc_biolldpe:6766d8a2810868bd0bec,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-16,LDPE
+dsc_biolldpe:7b6bc495b93622c9f6ea,train,dsc_pefpbf,dsc_biolldpe,NETZSCH DSC 204F1 Phoenix,dsc_biolldpe/LDPE-SPB-681_110-16,LDPE
+dsc_blacktea:16b412346b6044279316,train,dsc_pefpbf,dsc_blacktea,NETZSCH DSC 204F1 Phoenix,dsc_blacktea/LDPE-SEB-853,LDPE
+dsc_blacktea:121b89986d4b5895dff9,train,dsc_pefpbf,dsc_blacktea,NETZSCH DSC 204F1 Phoenix,dsc_blacktea/LDPE-SEB-853,LDPE
+dsc_cups:0d6c5e6de6fda02d2c6c,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup 1000h,PLA
+dsc_cups:93376362764788467850,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup 1000h,PLA
+dsc_cups:8db5f3f0fe9555a0b9c3,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup 1000h,PLA
+dsc_cups:f94ffa9dae8fc92ac1bb,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup 500h,PLA
+dsc_cups:768466b73c1b3a691a59,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup 500h,PLA
+dsc_cups:1e9e55e6c8b495e0ec1f,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup 500h,PLA
+dsc_cups:8c4355ca0574a9fc8030,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup,PLA
+dsc_cups:b6277a084a314f187b31,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup,PLA
+dsc_cups:345d6d212b5b13d8a1b6,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup,PLA
+dsc_cups:534f82bd5ade29d58d36,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP
+dsc_cups:716ed736f3d737e9dfbc,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP
+dsc_cups:a3a2d6df498d308ec937,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP
+dsc_cups:b60ebaec2e4a9edefdff,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 500h,PP
+dsc_cups:6962c27f6569c23692a7,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 500h,PP
+dsc_cups:a033f0a4408976472157,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 500h,PP
+dsc_cups:b2b8c728ba661a8459c5,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup Virgin,PP
+dsc_cups:40ef216399304183fe48,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup Virgin,PP
+dsc_cups:131fbe325f3f8746424c,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup Virgin,PP
+dsc_epoxy_mnp:0b88b987726b0d5908df,train,dsc_epoxy_mnp,dsc_epoxy_mnp,"Mettler Toledo (STARe export), AITIIP","dsc_epoxy_mnp/[]&EP-MNP-CA-3, 12.09.2024 13:13:27",epoxy
+dsc_epoxy_wind:9be8c5c2b0d6698928d1,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D10,epoxy
+dsc_epoxy_wind:34a07d16ee4a72cb5d47,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D10,epoxy
+dsc_epoxy_wind:8117f72f11b644ba738c,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D10,epoxy
+dsc_epoxy_wind:7ca41ef71f24add9a1a1,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D10,epoxy
+dsc_epoxy_wind:c77088a14cb42d6ee774,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D11,epoxy
+dsc_epoxy_wind:42dcfa734a126a09b050,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D11,epoxy
+dsc_epoxy_wind:ea64521fbe29a84860ad,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D11,epoxy
+dsc_epoxy_wind:40b070343250dd69359c,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D11,epoxy
+dsc_epoxy_wind:99a0eec2a8f408fd15fc,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/E1,epoxy
+dsc_epoxy_wind:cb65734f42861b376ac3,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/E1,epoxy
+dsc_epoxy_wind:c662a16ba960aba51914,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/E1,epoxy
+dsc_epoxy_wind:1c20e2ebff6234338519,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D12,epoxy
+dsc_epoxy_wind:223181bde08f64cdd4e7,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D12,epoxy
+dsc_epoxy_wind:00837e8832ed509ee77b,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D12,epoxy
+dsc_epoxy_wind:a6cc4dc4579cb77c1911,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D12,epoxy
+dsc_epoxy_wind:9c9037f4b0967b94f61e,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D9,epoxy
+dsc_epoxy_wind:253d964985cf258e6a36,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D9,epoxy
+dsc_epoxy_wind:7e0ca6961c596fa4c936,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D9,epoxy
+dsc_epoxy_wind:149d556b68a0a2d4b0e9,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/D9,epoxy
+dsc_epoxy_wind:79961717dafddaa8ab1f,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B6,epoxy
+dsc_epoxy_wind:7a1d206cc7bb04bbbc82,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B6,epoxy
+dsc_epoxy_wind:8316d10deb0d18c156e7,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C5,epoxy
+dsc_epoxy_wind:79e9fb570600942da23c,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C5,epoxy
+dsc_epoxy_wind:765e53f70713ae647c77,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B4,epoxy
+dsc_epoxy_wind:d2f816bc34fef29ca4e6,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B4,epoxy
+dsc_epoxy_wind:29f1d0e3433b69ca7764,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C9,epoxy
+dsc_epoxy_wind:f05c8029485c6aeb13d1,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C9,epoxy
+dsc_epoxy_wind:d6fdf561be6a6146e299,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B10,epoxy
+dsc_epoxy_wind:24273be10693640ef12b,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B10,epoxy
+dsc_epoxy_wind:a475c761e3607c18b896,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C4,epoxy
+dsc_epoxy_wind:d9ed38449fcd4048d831,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C4,epoxy
+dsc_epoxy_wind:73e295086a7cc826e667,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B1,epoxy
+dsc_epoxy_wind:3c04982e9c41a444dccf,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B1,epoxy
+dsc_epoxy_wind:f9d39d18d10220a3c027,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C3,epoxy
+dsc_epoxy_wind:e3847bc13cd4c1e8e015,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C3,epoxy
+dsc_epoxy_wind:289099b413e66edfa8f4,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B7,epoxy
+dsc_epoxy_wind:a21806e4088275623693,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B7,epoxy
+dsc_epoxy_wind:1eed11724af46d155210,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B12,epoxy
+dsc_epoxy_wind:4e0b8f72ae854cb126b9,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B12,epoxy
+dsc_epoxy_wind:98f597cad05dbd8b4ba0,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B2,epoxy
+dsc_epoxy_wind:fb1d1669fe9bce19020f,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B2,epoxy
+dsc_epoxy_wind:cf089400f9e11544906d,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B9,epoxy
+dsc_epoxy_wind:b8e4af8d1d8c30a76520,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B9,epoxy
+dsc_epoxy_wind:3362d1d39f4f76504eef,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C7,epoxy
+dsc_epoxy_wind:ed76d86ffae539c05d30,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C7,epoxy
+dsc_epoxy_wind:48897fef0370e4cf5a6f,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C1,epoxy
+dsc_epoxy_wind:5ce1e34f48e465fc3393,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C1,epoxy
+dsc_epoxy_wind:c0a929e402a68d775f3d,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B11,epoxy
+dsc_epoxy_wind:e9c5a2423b4066a9595b,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B11,epoxy
+dsc_epoxy_wind:3cc8a268e7866cb26b31,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B8,epoxy
+dsc_epoxy_wind:011a7bc06424964e48b7,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B8,epoxy
+dsc_epoxy_wind:71e4d10d69a8ad439a93,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C2,epoxy
+dsc_epoxy_wind:3332ccb345467b39ff20,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/C2,epoxy
+dsc_epoxy_wind:e90aaad7a6ee69ea2a85,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B3,epoxy
+dsc_epoxy_wind:0116e23b93f9e8641823,validation,dsc_epoxy_wind,dsc_epoxy_wind,NETZSCH DSC 214,dsc_epoxy_wind/B3,epoxy
+dsc_ldpefill:50db4622ca42dd4dabef,train,dsc_ldpefill,dsc_ldpefill,NETZSCH STA (LDPE diatomite/MCC study),dsc_ldpefill/PE,LDPE
+dsc_microwpc:732e6f5d854d9d5f81eb,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-HDPE 0h-3,HDPE
+dsc_microwpc:8f3a8e2c876cdfc07459,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-HDPE 100h-3,HDPE
+dsc_microwpc:0d2148af8447ea8a14e3,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-HDPE 500h-3,HDPE
+dsc_microwpc:36f2633ece22f248193f,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-HDPE 1000h-3,HDPE
+dsc_microwpc:023c1b59e28d872ac401,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LLDPE 0h-3,LDPE
+dsc_microwpc:dd156ffc9b108d4c6c68,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LLDPE 100h-3,LDPE
+dsc_microwpc:015aa6151e0d536d8446,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LLDPE 500h-3,LDPE
+dsc_microwpc:c51e0d9290c5d54a6abf,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LLDPE 1000h-3,LDPE
+dsc_microwpc:ed1a43efd5f12edba635,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LDPE 0h-3,LDPE
+dsc_microwpc:6b5732a73806aecdeff2,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LDPE 100h-3,LDPE
+dsc_microwpc:9cdfe3e0db0b3472ff31,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LDPE 500h-3,LDPE
+dsc_microwpc:7de20e74acc7dda39c74,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-LDPE 1000h-3,LDPE
+dsc_microwpc:a8eeb3728c20d086b7eb,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP1 0h-3,PP
+dsc_microwpc:c4a82da763d923f0d0d0,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP1 100h-3,PP
+dsc_microwpc:b922c78ce6c1f276dbe3,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP1 500h-3,PP
+dsc_microwpc:3d256362db8103cb0c12,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP1 1000h-3,PP
+dsc_microwpc:cbd9a7682611671e7965,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP1 1000h - 2-3,PP
+dsc_microwpc:fedd88b2125843357b4d,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP2 0h-3,PP
+dsc_microwpc:ebd133ba6f447c0522a7,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP2 100h-3,PP
+dsc_microwpc:1d0889f9a02beccc3414,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP2 500h-3,PP
+dsc_microwpc:25d2194d3e233937a5d0,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set1-PP2 1000h-3,PP
+dsc_microwpc:5bb119a47d1730eda59b,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LDPE-3,LDPE
+dsc_microwpc:7c739057a105a0450778,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LDPE 100h-3,LDPE
+dsc_microwpc:57488d935c3f5bb50a3d,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LDPE 500h-3,LDPE
+dsc_microwpc:d19278f66eafc7170e1e,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LDPE 1000h-3,LDPE
+dsc_microwpc:7bb63741677756e0471e,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-HDPE-3,HDPE
+dsc_microwpc:b0b4a1b650bbd810eefe,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-HDPE 100h-3,HDPE
+dsc_microwpc:f94438a5e83c00196024,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-HDPE 500h-3,HDPE
+dsc_microwpc:da17e6146f9d9054ae39,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-HDPE 1000h-3,HDPE
+dsc_microwpc:2b66caab5fb0d1f47b66,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LLDPE-3,LDPE
+dsc_microwpc:7ba48e3f000703d5eb8e,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LLDPE 100h-3,LDPE
+dsc_microwpc:6731914e865b2d0cdf40,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LLDPE 500h-3,LDPE
+dsc_microwpc:e2c34d67721497dc3bab,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-LLDPE 1000h-3,LDPE
+dsc_microwpc:6f83db482d912c110074,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP1-3,PP
+dsc_microwpc:fe556e024fa0925307b5,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP1 100h-3,PP
+dsc_microwpc:20302acf20d35ca1f58f,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP1 500h-3,PP
+dsc_microwpc:07141e6d007d8fc075c3,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP1 1000h-3,PP
+dsc_microwpc:e36945a8dd1c8f447858,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP2 100h-3,PP
+dsc_microwpc:d65a2fff7a4a2a02aad9,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP2 500h-3,PP
+dsc_microwpc:b64b07b7aa3d0425568b,test,dsc_microwpc,dsc_microwpc,"Mettler Toledo (STARe export), MicroWPC project",dsc_microwpc/DSC_set2-PP2 1000h-3,PP
+dsc_p3ht:858a6f06f96c980c0892,train,dsc_p3ht,dsc_p3ht,"DSC, model not stated (P3HT/PCBM study)",dsc_p3ht/P3HT,other polymer
+dsc_p3ht:1e5274ed2d558c1effe9,train,dsc_p3ht,dsc_p3ht,"DSC, model not stated (P3HT/PCBM study)",dsc_p3ht/P3HT,other polymer
+dsc_pa6pa66:608e4395b686409a3bc9,train,dsc_pefpbf,dsc_pa6pa66,NETZSCH DSC 204F1 Phoenix,dsc_pa6pa66/ExpDat_PA6_rein_2,PA6
+dsc_pa6pa66:7bdb75474da202941011,train,dsc_pefpbf,dsc_pa6pa66,NETZSCH DSC 204F1 Phoenix,dsc_pa6pa66/ExpDat_PA6_rein_2,PA6
+dsc_pa6pa66:ff9d875caec8474e7090,train,dsc_pefpbf,dsc_pa6pa66,NETZSCH DSC 204F1 Phoenix,dsc_pa6pa66/ExpDat_PA6_rein,PA6
+dsc_pa6pa66:5ae893f3e48ef60ed942,train,dsc_pefpbf,dsc_pa6pa66,NETZSCH DSC 204F1 Phoenix,dsc_pa6pa66/ExpDat_PA6_rein,PA6
+dsc_pa6pa66:47e905ebe44df8e1713e,train,dsc_pefpbf,dsc_pa6pa66,NETZSCH DSC 204F1 Phoenix,dsc_pa6pa66/ExpDat_PA66_rein,PA66
+dsc_pa6pa66:a255199b009e0d5c8b84,train,dsc_pefpbf,dsc_pa6pa66,NETZSCH DSC 204F1 Phoenix,dsc_pa6pa66/ExpDat_PA66_rein,PA66
+dsc_papado1:fbf00e882df9e45d9a94,train,dsc_papado1,dsc_papado1,"DSC, model not stated (biochar composite study)",dsc_papado1/PLA neat,PLA
+dsc_papado1:68a0ad9dd571e7ba728c,train,dsc_papado1,dsc_papado1,"DSC, model not stated (biochar composite study)",dsc_papado1/PLA neat,PLA
+dsc_papado3:2407fcb35c79be226f41,test,dsc_papado3,dsc_papado3,"DSC, model not stated (biochar composite study)",dsc_papado3/PBSu 0d,other polymer
+dsc_papado3:2cdc53229697e3f494ed,test,dsc_papado3,dsc_papado3,"DSC, model not stated (biochar composite study)",dsc_papado3/PBSu 7d,other polymer
+dsc_papado3:a66db605cdc0cecc40b1,test,dsc_papado3,dsc_papado3,"DSC, model not stated (biochar composite study)",dsc_papado3/PBSu 14d,other polymer
+dsc_papado3:3b7e701cae92e247006f,test,dsc_papado3,dsc_papado3,"DSC, model not stated (biochar composite study)",dsc_papado3/PBSu 21d,other polymer
+dsc_pcl:f149f45d2f9b2e383746,train,dsc_pla_stereo,dsc_pcl,TA Instruments DSC Q20,dsc_pcl/PCL,other polymer
+dsc_pcl:18c94e40f1a145b8bf4e,train,dsc_pla_stereo,dsc_pcl,TA Instruments DSC Q20,dsc_pcl/PCL,other polymer
+dsc_pcl:da16c8c09778a65f270d,train,dsc_pla_stereo,dsc_pcl,TA Instruments DSC Q20,dsc_pcl/PCL,other polymer
+dsc_pcl:6c4d65c1c4f6e9db8215,train,dsc_pla_stereo,dsc_pcl,TA Instruments DSC Q20,dsc_pcl/PCL,other polymer
+dsc_pcl_np:ad6a3b9f45b65179ca73,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-1,other polymer
+dsc_pcl_np:89600eefac21f55849e8,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-1,other polymer
+dsc_pcl_np:fba17a0c003b17ea57a6,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-1,other polymer
+dsc_pcl_np:3e971cc74e221bd15ec9,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-2,other polymer
+dsc_pcl_np:929a3286dc3fee5400ba,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-2,other polymer
+dsc_pcl_np:ec21288a1cf4cf9f0230,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-2,other polymer
+dsc_pcl_np:e10ee3ba65106a91bd4d,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-3,other polymer
+dsc_pcl_np:45ea0890470e2b951d07,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-3,other polymer
+dsc_pcl_np:b28d0e69e0b848191fc1,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-3,other polymer
+dsc_pcl_np:2da5642fe61e17af045c,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200 ,dsc_pcl_np/PCL-7,other polymer
+dsc_pcl_np:f805a410a3a1dfd9f87c,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200 ,dsc_pcl_np/PCL-7,other polymer
+dsc_pcl_np:ab2f067be157d6ee0c41,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200 ,dsc_pcl_np/PCL-7,other polymer
+dsc_pcl_np:02bc6b68046e4649f7de,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-9,other polymer
+dsc_pcl_np:f1007e270650a8364dcc,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-9,other polymer
+dsc_pcl_np:90befff7b88995aba80e,train,dsc_pcl_np,dsc_pcl_np,TA Instruments DSC Q200,dsc_pcl_np/PCL-9,other polymer
+dsc_pdlla15k:71cf1eec70f304f502fe,train,dsc_pla_stereo,dsc_pdlla15k,TA Instruments DSC Q20,dsc_pdlla15k/PDLLA_15K,PLA
+dsc_pefpbf:bc384c22b8a60f0c0a4a,train,dsc_pefpbf,dsc_pefpbf,NETZSCH DSC 204F1 Phoenix,dsc_pefpbf/Kauczuk epox,other polymer
+dsc_pefpbf:b0135a8b2d42655e88fb,train,dsc_pefpbf,dsc_pefpbf,NETZSCH DSC 204F1 Phoenix,dsc_pefpbf/PBF,other polymer
+dsc_pefpbf:5e708e7de68389f7520c,train,dsc_pefpbf,dsc_pefpbf,NETZSCH DSC 204F1 Phoenix,dsc_pefpbf/PBF,other polymer
+dsc_pefpbf:df4eb6c26c281b591606,train,dsc_pefpbf,dsc_pefpbf,NETZSCH DSC 204F1 Phoenix,dsc_pefpbf/PEF,other polymer
+dsc_pepp_env:b7970880737cc68e5bda,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 1983,PE (grade not stated)
+dsc_pepp_env:db57da7d45f0c5179d63,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 1983,PE (grade not stated)
+dsc_pepp_env:c12de657be02dc222324,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 1983,PE (grade not stated)
+dsc_pepp_env:f30a254f1c31d79a8cbe,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2003,PE (grade not stated)
+dsc_pepp_env:d76b8f59050c68850cd5,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2003,PE (grade not stated)
+dsc_pepp_env:feb20f3ae5629392c829,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2003,PE (grade not stated)
+dsc_pepp_env:7f68effbc2c7d6b08fe0,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2007,PE (grade not stated)
+dsc_pepp_env:fb9340bc4a1c7a6e5dfd,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2007,PE (grade not stated)
+dsc_pepp_env:9d4f81433790f677b449,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2007,PE (grade not stated)
+dsc_pepp_env:8335ee83f24d41fc2919,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Degraded Tub,PP
+dsc_pepp_env:3db0b6b9a7ad591a1bc7,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Degraded Tub,PP
+dsc_pepp_env:8b6ac1653b44ae8424dc,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Degraded Tub,PP
+dsc_pepp_env:a305b63f359916163014,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Virgin Tub,PP
+dsc_pepp_env:85c4df89795c49e62cfe,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Virgin Tub,PP
+dsc_pepp_env:979552c09c80f5b04c07,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Virgin Tub,PP
+dsc_pet_enz:7e48b660af9da72330d2,test,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_Control,PET
+dsc_pet_enz:704e7b62efae664010e9,test,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_Control,PET
+dsc_pet_enz:ac7a1866d6379e7a8d9b,test,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_PET96h,PET
+dsc_pet_enz:610b58d6956a61ddfad9,test,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_PET96h,PET
+dsc_petpc:9bc4255bb4e5d311d214,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PC-reference,PC
+dsc_petpc:87799a5f8f53ac2bf499,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PC-reference,PC
+dsc_petpc:c762ccbd0e315843f772,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PET-reference,PET
+dsc_petpc:989eccbaa41edbd60555,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PET-reference,PET
+dsc_petpc:85311613014ee3e03031,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PBT-reference,other polymer
+dsc_petpc:fadb2d27463fdeed6bd9,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PBT-reference,other polymer
+dsc_pha_unsat:dff5101079ee4a25984f,train,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer
+dsc_pha_unsat:3d5b01b296b8922fc408,train,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer
+dsc_pha_unsat:0aff15c5460088c97158,train,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer
+dsc_pine:0f13fd76ccd2512193f7,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA
+dsc_pine:37ea682aeb525448b45a,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA
+dsc_pine:b2053ce918c461081f5d,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA
+dsc_pine:bffc6020acba3f90a097,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA
+dsc_pine:1ec06772d32bc6762010,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA
+dsc_pine:4946fdcb76d56bb4dd90,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA
+dsc_pla_stereo:7ffb4e4bcf3cbe33deb7,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA
+dsc_pla_stereo:90f90485fb1182b82d09,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA
+dsc_pla_stereo:1f1e330fb2d7dcdb6aae,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA
+dsc_pla_stereo:9ffd9cedfa1bd873b722,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA
+dsc_pla_stereo:e2b563370ddf9b7f8052,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA
+dsc_pla_stereo:97c095bb2a49f94d3ddc,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA
+dsc_pla_stereo:e961ec7244de23c762f6,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA
+dsc_pla_stereo:b2f8290b175f7cd03b6c,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA
+dsc_pla_stereo:1d635a625407ac2c462d,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA
+dsc_pla_stereo:777e68b7edfa790331bc,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA
+dsc_pla_stereo:ac012afc53bca813cf9e,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA
+dsc_pla_stereo:8e8006b286a3cd3189df,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA
+dsc_pla_stereo:73f55dd0b07ef9acfb96,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA
+dsc_pla_stereo:eb04e86cdb4b33643d53,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA
+dsc_pla_stereo:378e4ac073849ddd3427,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA
+dsc_pla_stereo:5ced2bcf37350fe833b7,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA
+dsc_pla_stereo:c3f9c020f972fb93db23,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA
+dsc_pla_stereo:854a8ad2854d23c77071,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA
+dsc_pla_stereo:82014951a571e775ac13,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA
+dsc_pla_stereo:d553bc66c645d79dad4e,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA
+dsc_pla_stereo:837855ceb776492f9367,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA
+dsc_pla_stereo:636d4f0f8b63d67edc9e,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA
+dsc_pla_stereo:d40531425c8e9048dc49,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA
+dsc_pla_stereo:2e16bc2ffd294dde1c3d,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA
+dsc_pla_stereo:b0fd047542a64b61aa04,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA
+dsc_pla_stereo:67e05fd7cbf6b1035170,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA
+dsc_pla_stereo:8e918d6fd494d13ba001,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA
+dsc_pla_stereo:a1397ef5887abc85a7ed,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA
+dsc_pla_stereo:0a6b3bcf5ba3303de990,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA
+dsc_pla_stereo:880f884f6e1c67046430,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA
+dsc_pla_stereo:145f03893a09db8f1031,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA
+dsc_pla_stereo:2129b7c7d87b948d8cf5,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA
+dsc_pla_stereo:34f644d35902f959c0a1,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA
+dsc_pla_stereo:83489a2aa31d8d4c9648,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA
+dsc_pla_stereo:81e872b1290fd53da756,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA
+dsc_plapbsu:741ee5960ae131eb1296,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA,PLA
+dsc_plapbsu:f01cd2d42b3d74907c3d,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 1,PLA
+dsc_plapbsu:52e8e519cf5d2836b59f,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 2.5,PLA
+dsc_plapbsu:b27e27858d1a44cff047,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 5,PLA
+dsc_plapbsu:4c4f17fd173beb9e0de2,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 10,PLA
+dsc_plapbsu:c5ee69fec5a51b960984,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 15,PLA
+dsc_plapbsu:a429b2506dc8d86090b0,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA,PLA
+dsc_plapbsu:94c1e7eefb724d3d453d,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 1,PLA
+dsc_plapbsu:04c7e0be40b145b0cd13,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 2.5,PLA
+dsc_plapbsu:392bfd371b57e838d77e,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 5,PLA
+dsc_plapbsu:40556ed4357b280386ef,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 10,PLA
+dsc_plapbsu:c9157d6e0a7d661fe82a,train,dsc_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 15,PLA
+dsc_plapha:bf91e1115fb74f3bfd7d,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA
+dsc_plapha:2f7daf1e3007a2ebdd8e,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA
+dsc_plapha:e7dce62c5ce48a2c58eb,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA
+dsc_plapha:b6a4bc310c8cfe636f43,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA
+dsc_plapha:a5e7714aa581ccbb1b20,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA
+dsc_plapha:f4e21959d48ecd8c81e9,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA
+dsc_plapha:73f41566211e853ec78f,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA
+dsc_plapha:4cf299c0d36e946eda86,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA
+dsc_plapha:45846876b32d91c35d33,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA
+dsc_plapha:a610f9931c856c96c839,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA
+dsc_plapha:1c13e96afcc6d89b0769,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA
+dsc_plapha:d69f44872e082326c290,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA
+dsc_plapha:b1fbcde95f303e8c2365,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA
+dsc_plapha:4a54f4d449db3fbad21e,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA
+dsc_plapha:950b119f011c373bf232,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA
+dsc_plapha:213feae037980d4073a8,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA
+dsc_plapha:a73129f7bd0f045971b0,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA
+dsc_plapha:1da73fd66c2115aaff52,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA
+dsc_plaphsq:acf756c20ceb1a8e2a19,test,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA
+dsc_plaphsq:20d55ac01c52005446e5,test,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA
+dsc_plaphsq:f17ef0907ab0b8df5e4a,test,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA
+dsc_pllatap:4d7fc626416953409a4b,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/PLLA,PLA
+dsc_pllatap:edf7842aebd012de73fe,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 01,PLA
+dsc_pllatap:d8013aa2f799de961ce9,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 02,PLA
+dsc_pllatap:cc0efb2ac16854daffa6,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 04,PLA
+dsc_pllatap:e7526043d831dbf65f25,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 06,PLA
+dsc_pllatap:64e3af074a94b0cfee0b,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 08,PLA
+dsc_pllatap:27680a3f92fd524677c7,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 1,PLA
+dsc_ppcf:b2652660efc4efb5b4f5,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PP-g-MAH,PP
+dsc_ppcf:96256ed6cf3a9a13faf9,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PP-g-MAH,PP
+dsc_ppcf:d1020ee944f6ff06c762,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-0.5,PP
+dsc_ppcf:5fcd0730b9d03adc4289,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-0.5,PP
+dsc_ppcf:1a1ceee24dd47b09c8f9,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-0.75,PP
+dsc_ppcf:b156e1aa9a5b4cf4a14b,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-0.75,PP
+dsc_ppcf:a45084b2547be93cbce8,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-1.0,PP
+dsc_ppcf:c71e1be1bbc834405261,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-1.0,PP
+dsc_rpp:880ad95c76ce1f229c8b,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Filament,PP
+dsc_rpp:28b740a986eeab83dbdb,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/PP Grinded,PP
+dsc_rpp:8067c016cdc83449f1e7,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T0,PP
+dsc_rpp:18db96dc3a7ab6d670e2,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T1,PP
+dsc_rpp:57be673243571a07608b,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T2,PP
+dsc_rpp:55a2c0e2b0ed6a9c18cf,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn170,PP
+dsc_rpp:a6d11d80388217cdfb6e,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn210,PP
+dsc_rpp:a30fc9ba4623d35d2dda,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs25,PP
+dsc_rpp:5eff0ae60c9f3f1a8e75,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP
+dsc_rpp:725822326c0d0af46d95,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb80,PP
+dsc_rpp:ae5f6581cefdc47e9b0c,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb100,PP
+dsc_rpp:9b9ce3a548e028aee8e3,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T0,PP
+dsc_rpp:2b90213bd64d0d5fb5ac,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T1,PP
+dsc_rpp:33e6dcf4bf19c52653cd,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T2,PP
+dsc_rpp:9c445ebcc705a523b557,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn170,PP
+dsc_rpp:7daf902178eefd48560d,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn210,PP
+dsc_rpp:1d32e75d88f91cb22c2f,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs25,PP
+dsc_rpp:65601a1dc83db9f358f2,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP
+dsc_rpp:c0adb4b190807c143f8a,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb60,PP
+dsc_rpp:23a8f1cf6cea5e434f78,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb80,PP
+dsc_rpp:d0241aa1e63e0434727a,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb100,PP
+dsc_sodis_pp:580eaffab4d6daee4d70,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 0)",PP
+dsc_sodis_pp:912a0448f560edbda838,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 3)",PP
+dsc_sodis_pp:8aeafe081a152f35e1eb,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 6)",PP
+dsc_sodis_pp:bcc70bcdfddd9a03f6a7,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 12)",PP
+dsc_sodis_pp:94ea9ba9b27aeb2d89e2,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 0)",PP
+dsc_sodis_pp:3781e4f7a4892a08bcc9,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 3)",PP
+dsc_sodis_pp:5cbecf762b281531f6ab,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 6)",PP
+dsc_sodis_pp:a50571662bbcc42ae050,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 12)",PP
+dsc_trex:030424179c6e56eb026f,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET
+dsc_trex:f8753540832c6177a93d,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET
+dsc_trex:b69ee76f5bae15e17af0,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET
+dsc_trex:cd1412de8c6027d41f44,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET
+dsc_trex:036416b99d20a895b9e9,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET
+dsc_trex:a16f6400ec52cb43c494,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET
+dsc_trex:9e2166f9b0e40ee69310,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET
+dsc_trex:ee99d3f157b19f6a2f09,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET
+dsc_trex:af8fac30a3b02ab6a174,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET
+dsc_trex:470ed4bf6c84b6246196,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET
+dsc_trex:53dfa6108897422eb20a,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET
+dsc_trex:53707fc25d8f3da12c22,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET
+dsc_trex:65b0593a293363397a9c,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-02,PET
+dsc_trex:bc51ed902dd6df967eda,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-02,PET
+dsc_trex:fcdc1c86b561b29020a8,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-02,PET
+dsc_trex:23a433f9d332c46a23f2,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET
+dsc_trex:6e0ac7a85209b47532fd,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET
+dsc_trex:9e4c6d8aa123f24a0e4f,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET
+dsc_trex:200c4fd9c0605ae89164,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET
+dsc_trex:824b0600f59f8b193b4f,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET
+dsc_trex:b4bfe7d3189a005a23ef,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET
+dsc_vitrimer:38f0a20f4f4167e9a3eb,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-1 day,other polymer
+dsc_vitrimer:4b86e063e90d460289e7,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-2 days,other polymer
+dsc_vitrimer:e65cef6acdeae619a443,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-5 days,other polymer
+dsc_vitrimer:25c4f006ef80089105a6,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-10 days,other polymer
+dsc_vitrimer:2c4df81eabf1f3a35d0a,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-1 day,other polymer
+dsc_vitrimer:f4788b4006c117a9e918,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-2 days,other polymer
+dsc_vitrimer:bb0794fb1167c099616f,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-5 days,other polymer
+dsc_vitrimer:e6b9a5a22340d4958d16,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-10 days,other polymer
+dsc_vitrimer:6a657cad801f183016e7,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-1 day,other polymer
+dsc_vitrimer:9339893def82892f170b,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-2 days,other polymer
+dsc_vitrimer:3dddfbb953f11f06ab7a,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-5 days,other polymer
+dsc_vitrimer:3ac2485747552faf44e0,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-10 days,other polymer

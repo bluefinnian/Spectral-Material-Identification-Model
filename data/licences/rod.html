@@ -1,0 +1,203 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+                          "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="Keywords" content="Raman spectroscopy database, Raman Spectra, Open Data" />
+    <meta name="Description" content="Database of crystal structures" />
+    <title>Raman Open Database</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <link rel="canonical" href="http://www.crystallography.net/" />
+    <link rel="search" type="application/opensearchdescription+xml"
+                       title="ROD"
+                       href="rod-opensearch-plugin.xml" />
+    <link rel="alternate" type="application/rss+xml"
+                          title="What's New on ROD"
+                          href="news.rss" />
+    <link rel="alternate" type="application/rss+xml"
+                          title="New Structures in Raman Open Database"
+                          href="structures.rss" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+</head>
+<body>
+<div id="main">
+  <div id="logo" class="sidebar">
+    <img src="images/logo-solsa-fd-blanc.jpg" alt="SOLSA logo" height="90" />
+  </div>
+  <div id="title">
+    Raman Open Database
+  </div>
+  <div class="clear"></div>
+  <div class="sidebar">
+    <ul class="links-first">
+      <li>ROD Home
+        <ul class="links-second">
+          <li><a href="index.php">Home</a></li>
+          <li>
+            <a href="new.html">What's new?</a>
+            <a href="news.rss" type="application/rss+xml"
+               title="What's New on ROD" class="feedlink"></a>
+          </li>
+        </ul>
+      </li>
+      <li>Accessing ROD Data
+        <ul class="links-second">
+          <!-- <li><a href="browse.html">Browse</a></li> -->
+          <li><a href="search.html">Search</a></li>
+          <!--
+          <li><input type="checkbox" class="isexpanded" id="box_search_formula" />
+            <label for="box_search_formula" id="lbl_search_formula">
+              Search by structural formula
+            </label>
+            <ul>
+              <li class="expandable"><a href="jsme_search.html">
+                JSME search</a></li>
+            </ul>
+          </li>
+          -->
+        </ul>
+      </li>
+      <li>Add Your Data
+        <ul class="links-second">
+          <li><a href="initiate_deposition.php">
+            Deposit your data
+          </a></li>
+          <li><a href="manage_depositions.php">
+            Manage depositions
+          </a></li>
+          <li><a href="my_depositions.php?filter=prepublications">
+            Manage/release prepublications
+          </a></li>
+        </ul>
+      </li>
+      <li>Documentation
+        <ul class="links-second">
+          <li><a href="https://wiki.crystallography.net/rod">ROD Wiki</a></li>
+          <li><a href="https://creativecommons.org/publicdomain/zero/1.0/" class="license">License</a></li>
+          <li><a href="https://wiki.crystallography.net/rod/citing">Citing ROD</a></li>
+          <li><a href="documents/topic/privacy/ROD-privacy-GDPR.pdf">Privacy and GDPR</a></li>
+          <!--
+          <li><a href="https://wiki.crystallography.net/howtoobtaincod/">Obtaining COD</a></li>
+          <li><a href="https://wiki.crystallography.net/howtoquerycod/">Querying COD</a></li>
+          <li><a href="https://wiki.crystallography.net/codmirrors/">COD Mirrors</a></li>
+          <li><a href="donators/advices.html">Advice to donators</a></li>
+          <li><a href="https://wiki.crystallography.net/useful_links/">Useful links</a></li>
+          -->
+        </ul>
+      </li>
+    </ul>
+  </div>
+  <div id="page">
+
+<!--
+<div class="news">
+    <div class="textpanelhead" style="color: #000000; background-color: #fdfd96">Notice</div>
+    <div class="textpanel">
+    <p>
+      The Vilnius ROD server will be temporarily shutdown for
+      maintenance from
+      <span style="white-space: nowrap; font-weight: bold;">2021-03-11 18:00 EEST</span> to
+      <span style="white-space: nowrap; font-weight: bold;">2021-03-12 14:00 EEST</span>.
+      Please use the
+      <a href="https://wiki.crystallography.net/codmirrors/">ROD mirrors</a>
+      during the downtime. We apologise for the inconvenience.
+    </p>
+    </div>
+</div>
+-->
+
+<div id="index">
+
+<h3>
+  <span class="nobr">Open-access</span> collection of Raman spectra used for the
+  <a href="https://solsa-dem-up.eu/en/our-journey/background-h2020-project">SOLSA H2020</a> project.
+</h3>
+
+<p>
+  All data on this site have been placed in the public domain by the
+  contributors.
+</p>
+
+
+<p>Currently there are
+<strong>1133</strong> entries in the ROD.<br />Latest deposited structure: <a href="2100051.html">2100051</a> on <b><span class="nobr">2025-10-30</span></b> at <b><span class="nobr">15:42:26 UTC</span></b>
+</p>
+
+<p>
+  <a href="index.php"
+     onmouseover="chgImg(&quot;open_crystallography&quot;, &quot;image2&quot;)"
+     onmouseout="chgImg(&quot;open_crystallography&quot;, &quot;image1&quot;)">
+     <img src="images/cod2small.jpg" id="open_crystallography" style="margin-left: 100px;"
+          alt="Raman Open Database" height="77" width="200" />
+  </a>
+  
+</p>
+
+<h3 id="AdvisoryBoard">Advisory Board</h3>
+<ul class="linearizable">
+  <li>Lahfid Abdeltif<span class="sep">,</span></li>
+  <li>Mohamed-Ramzi Ammar<span class="sep">,</span></li>
+  <li>Jean-François Bardeau<span class="sep">,</span></li>
+  <li>Xavier Bourrat<span class="sep">,</span></li>
+  <li>Thanh Bui<span class="sep">,</span></li>
+  <li>Daniel Chateigner<span class="sep">,</span></li>
+  <li>Cédric Duée<span class="sep">,</span></li>
+  <li>Yassine El Mendili<span class="sep">,</span></li>
+  <li>Stephanie Gascoin<span class="sep">,</span></li>
+  <li>Saulius Gražulis<span class="sep">,</span></li>
+  <li>Bernard Hehlen<span class="sep">,</span></li>
+  <li>Marc Jeannin<span class="sep">,</span></li>
+  <li>Arun Kumar<span class="sep">,</span></li>
+  <li>Monique Le Guen<span class="sep">,</span></li>
+  <li>Charles Le Losq<span class="sep">,</span></li>
+  <li>Gino Mariotto<span class="sep">,</span></li>
+  <li>Nicolas Maubec<span class="sep">,</span></li>
+  <li>Andrius Merkys<span class="sep">,</span></li>
+  <li>Sébastien Petit<span class="sep">,</span></li>
+  <li>Henry Pilliere<span class="sep">,</span></li>
+  <li>Andrea Sanson<span class="sep">,</span></li>
+  <li>Maria Secchi<span class="sep">,</span></li>
+  <li>Adolfo Speghini<span class="sep">,</span></li>
+  <li>Antanas Vaitkus<span class="sep">,</span></li>
+  <li>Marco Zanatta</li>
+</ul>
+
+<p>
+  If you find bugs in the ROD or have any feedback, please
+  contact us at
+  <br />
+  <img src="images/codbugs-email.png"
+       alt="ROD bug report e-mail"
+       height="22pt" class="bugs-email" />
+</p>
+
+<h3>Acknowledgements</h3>
+<p>
+  Raman Open Database has received funding from the European
+  Union's Horizon&nbsp;2020 research and innovation program under
+  grant agreement <a href="https://cordis.europa.eu/project/id/689868">No.&nbsp;689868</a>.
+</p>
+</div>
+
+
+    <div class="footer">
+        <hr/>
+        <div>
+          <a href="#top">Top of the page</a>
+        </div>
+        <div id="license">
+          All data in the ROD and the database itself are dedicated to the
+          public domain and licensed under the
+          <a href="https://creativecommons.org/publicdomain/zero/1.0/" class="license">
+          <span class="name">CC0</span> License</a>.
+          Users of the data should acknowledge the original authors of the
+          structural data.
+        </div>
+    </div>
+
+    <div id="right-sidebar" class="sidebar"></div>
+
+  </div> <!-- <div id="page"> -->
+</div> <!-- <div id="main"> -->
+</body>
+</html>

@@ -1,0 +1,15 @@
+srm,material,property,value,uncertainty,unit,status,use,certificate_file
+SRM 2232a,indium,melting temperature,156.5985,0.0003,degC,certified,DSC temperature calibration,data/raw/nist_srm/2232a.pdf
+SRM 2232a,indium,enthalpy of fusion,28.58,0.17,J/g,certified,DSC heat calibration,data/raw/nist_srm/2232a.pdf
+RM 8103,adamantane,solid-solid transition temperature,-64.58,0.20,degC,non-certified,DSC temperature calibration below 0 degC,data/raw/nist_srm/8103.pdf
+RM 8103,adamantane,enthalpy of transition,21.64,0.34,J/g,non-certified,DSC heat calibration below 0 degC,data/raw/nist_srm/8103.pdf
+SRM 1474b,polyethylene,melt flow rate 190 degC / 2.16 kg,5.01,0.38,g/10 min,certified,melt flow; this SRM certifies no melting point,data/raw/nist_srm/1474b.pdf
+SRM 1475a,polyethylene (linear),melt flow rate 190 degC / 0.325 kg,2.02,0.24,g/10 min,certified,melt flow,data/raw/nist_srm/1475a.pdf
+SRM 1475a,polyethylene (linear),density,0.97844,0.00004,g/cm3,certified (uncertainty is the standard deviation of the mean),density,data/raw/nist_srm/1475a.pdf
+SRM 1475a,polyethylene (linear),mass-average molar mass (light scattering),52000,2000,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/1475a.pdf
+SRM 1475a,polyethylene (linear),Mn,18310,360,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/1475a.pdf
+SRM 1475a,polyethylene (linear),Mw,53070,620,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/1475a.pdf
+SRM 1475a,polyethylene (linear),Mz,138000,3700,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/1475a.pdf
+SRM 705a,polystyrene,Mn,170900,580,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/705a.pdf
+SRM 705a,polystyrene,Mw (light scattering),179300,740,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/705a.pdf
+SRM 705a,polystyrene,Mw (sedimentation),189800,2100,g/mol,certified (uncertainty is the standard deviation of the mean),molar mass,data/raw/nist_srm/705a.pdf
