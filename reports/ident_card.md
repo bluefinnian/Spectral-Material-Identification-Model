@@ -446,8 +446,9 @@ These were added for a second measurement, not for a name. Each record is compar
 | EELS, core loss | the curve and the elements | 16 / 5 | 2 | **44 %** (0 to 71) | 100 % | 100 % | 38 % |
 | EELS, low loss | the curve | 37 / 10 | 46 | **30 %** (11 to 52) | 51 % | 59 % |  |
 | Py-GC-MS, average of the run | the curve | 57 / 8 | 61 | **21 %** (5 to 42) | 60 % | 86 % |  |
-| DMA | the curve | 20 / 3 | 24 | **70 %** (0 to 100) | 80 % | 80 % |  |
+| DMA | the curve | 22 / 4 | 24 | **59 %** (0 to 89) | 73 % | 73 % |  |
 | Evolved gas, infrared | the curve | 38 / 5 | 14 | **68 %** (45 to 84) | 95 % | 97 % |  |
+| ToF-SIMS, positive ions | the curve | 11 / 5 | 25 | **45 %** (20 to 73) | 73 % | 82 % |  |
 
 - **The elements plus one refractive index value are a strong pair for inorganic solids.** The table's rows with elements count only materials that share their elements with another material on the list. Where no other material has the same elements, the elements have already settled it. The elements were taken from the formula, so this assumes that EDS or XRF found exactly the right ones, which it often doesn't (see the EDS section). A single value from a refractometer does as well here as the whole curve.
 - **EELS alone gives a shortlist.** The records share few materials, so its rows are thin.
@@ -477,17 +478,17 @@ A density or an elemental analysis cannot name a plastic, but it can settle a sh
 
 | Spectrum | Number | Plastics | Held-out spectra | Right one first: alone | with the number | In the first three: alone | with the number |
 |---|---|---|---|---|---|---|---|
-| infrared | CHNS | PE, PP, PS | 2,131 | 99 % | **99 %** | 99 % | 99 % |
+| infrared | CHNS | ABS, PA, PC, PE, PET, PLA, PP, PS, PU, PVC | 2,363 | 89 % | **93 %** | 99 % | 99 % |
 | infrared | density | ABS, PA, PC, PE, PET, PP, PS, PVC | 2,283 | 88 % | **89 %** | 99 % | 99 % |
-| raman | CHNS | PE, PP, PS | 264 | 80 % | **85 %** | 93 % | 99 % |
+| raman | CHNS | ABS, PA, PC, PE, PET, PLA, PMMA, PP, PS, PU, PVC | 419 | 82 % | **90 %** | 90 % | 99 % |
 | raman | density | ABS, PA, PC, PE, PET, PP, PS, PVC | 383 | 84 % | **89 %** | 92 % | 99 % |
-| reflectance | CHNS | PE, PP, PS | 27 | 85 % | **91 %** | 92 % | 92 % |
+| reflectance | CHNS | PE, PET, PP, PS, PVC | 41 | 78 % | **89 %** | 91 % | 91 % |
 | reflectance | density | PE, PET, PP, PS, PVC | 41 | 78 % | **80 %** | 91 % | 91 % |
 
 - **A density helps Raman most.** With it, PET rises from 49 % to 78 % and PP from 58 % to 72 %. Infrared is already right on most of these plastics.
 - **It can also mislead.** PVC falls from 86 % to 71 %, because its density depends on the recipe and only two laboratories gave one. Glass fibre, plasticiser and foam shift a density too, and those samples are left out of the table.
 - **These plastics are the easy ones, because they have a reference value.** PLA, PTFE and silicone have no usable density in the library and get an average chance. So a wrong candidate without a value is pushed down, and that flatters the scores.
-- CHNS cannot separate PE from PP, nor PA6 from PA66, because they have the same composition. It was measured on PE, PP and PS only, among the plastics tested here.
+- CHNS cannot separate PE from PP, nor PA6 from PA66, because they have the same composition.
 - The least spread assumed for a density (0.02 g/cm3) was chosen before the first run and not changed after it.
 
 **Whole pyrolysis runs.** Instead of naming each product, the tool can compare a run with whole runs of other laboratories:
@@ -503,12 +504,46 @@ Matching the separate products beats matching the sum. With only 9 to 20 plastic
 
 | Number | Runs | Right one first: run alone | with the number | In the first five: run alone | with the number |
 |---|---|---|---|---|---|
-| CHNS | 32 | 44 % | **74 %** | 94 % | 99 % |
+| CHNS | 57 | 46 % | **86 %** | 93 % | 99 % |
 | density | 48 | 44 % | **85 %** | 94 % | 100 % |
 
 A run with a density is the strongest new pair, but it rests on three laboratories and a few plastics, and the caution about reference values applies here as well.
 
-**Near-infrared on two new sets, one look.** The reflectance identifier was run as built, on spectra it had never seen. On 40 pieces from a sorting laboratory it ranked the right plastic first on 39, named 21 and was right on 21 of those. It also met 15 spectra of plastics it was never taught (ABS and PC) and named 0 of them. Thin black farm film defeated it: right first on 1 of 16, and named 0.
+## New laboratories, one look
+
+The tool was run as built, with its own thresholds, on laboratories it had never seen. Nothing was changed afterwards.
+
+**The same 23 plastic pieces with several techniques** (RAMSES, Helmholtz Institute Freiberg). Here two spectra really come from one piece. "Pieces" counts those whose plastic every measurement in the row was taught, and the two scores next to it use those. The named columns count all 23 pieces.
+
+| Measurement | Pieces | Right one first | In the first three | Named | Right when named | Conflict reported |
+|---|---|---|---|---|---|---|
+| infrared as read | 23 | 30 % | 30 % | 3 | 3 | 0 |
+| infrared, converted | 23 | 57 % | 87 % | 4 | 4 | 0 |
+| Raman | 23 | 91 % | 100 % | 21 | 21 | 0 |
+| near-infrared | 15 | 87 % | 87 % | 9 | 9 | 0 |
+| infrared as read + Raman | 23 | 96 % | 100 % | 16 | 16 | 5 |
+| infrared as read + near-infrared | 15 | 87 % | 87 % | 11 | 11 | 0 |
+| infrared, converted + Raman | 23 | 91 % | 100 % | 21 | 21 | 0 |
+| infrared, converted + near-infrared | 15 | 87 % | 87 % | 12 | 12 | 0 |
+| Raman + near-infrared | 15 | 100 % | 100 % | 21 | 21 | 0 |
+
+- **No piece got a wrong name, in any row.** Raman alone nearly settles these clean pieces. Raman could not name two black ABS pieces, and no pair could either.
+- **Infrared reflected off the surface is not the infrared the tool was taught.** Read as it is, it is weak. A Kramers-Kronig transform turns a mirror-like reflection into an absorption and helps (`--ir-kind reflectance`), but a normal ATR spectrum is far better. Both readings were fixed before looking.
+- Near-infrared scores cover fewer pieces, because the tool was never taught near-infrared of ABS, PC, PMMA and PTFE.
+
+**Near-infrared of plastics and litter, dry.**
+
+| Laboratory | Curves | Right one first | In the first three | Named | Right when named |
+|---|---|---|---|---|---|
+| MADLib, Oldenburg (Garaba) | 161 | 48 % | 83 % | 9 | 9 |
+| MADLib, Palermo (Corbari) | 32 | 100 % | 100 % | 20 | 20 |
+| MADLib, VITO and VLIZ (Knaeps, Leone) | 186 | 94 % | 95 % | 76 | 76 |
+| farm film, thin and black | 16 | 6 % | 50 % | 0 | 0 |
+| sorting laboratory, pieces | 40 | 98 % | 100 % | 21 | 21 |
+
+Of 435 curves of plastics it knows, it named 126 and was right on 126. Of 29 curves of plastics it was never taught, it named 2, and both are EVA called PE, which is mostly ethylene. It names few curves and is careful. Thin black film defeats it. MADLib is dominated by a few sample sets, and many curves are the same material aged in different ways.
+
+**ToF-SIMS** (`--sims`) has two laboratories, read off printed figures, with five plastics in common. Of 11 spectra the right plastic comes first in 5 and in the first five in 8. PE fails in one direction. It gives a shortlist only.
 
 ### Ruled out
 

@@ -193,9 +193,14 @@ def more_numbers():
     out["py_second"] = md([(k, len(r), P(r.a.mean()), f"**{P(r.b.mean())}**", P(r.a5.mean()), P(r.b5.mean())) for k, r in s], ["Number", "Runs", "Right one first: run alone", "with the number", "In the first five: run alone", "with the number"])
     n = pd.read_csv(ROOT / "results/near_infrared.csv")
     n["named"] = n.answer != "ABSTAIN"
-    h, f = n[(n.source == "nir_hsi_types") & n.taught], n[(n.source == "nir_farm_film") & n.taught]
-    x = n[~n.taught]
-    return out | dict(nir_n=len(h), nir_first=int((h["rank"] == 1).sum()), nir_named=int(h.named.sum()), nir_right=int((h.answer == h.plastic).sum()), nir_film=len(f), nir_film_first=int((f["rank"] == 1).sum()), nir_film_named=int(f.named.sum()), nir_x=len(x), nir_x_named=int(x.named.sum()))
+    k, x = n[n.taught], n[~n.taught]
+    names = {"nir_hsi_types": "sorting laboratory, pieces", "nir_farm_film": "farm film, thin and black"}
+    out["nir_table"] = md([(names.get(s, s.replace("madlib, ", "MADLib, ")), len(g), P((g["rank"] == 1).mean()), P((g["rank"] <= 3).mean()), int(g.named.sum()), int((g.answer == g.plastic).sum())) for s, g in k.groupby("source")], ["Laboratory", "Curves", "Right one first", "In the first three", "Named", "Right when named"])
+    from .new_laboratory import summary
+    z = summary(pd.read_csv(ROOT / "results/new_laboratory.csv"))
+    z = z[~z.used.str.contains("density")]
+    out["lab_table"] = md([(r.used, r.taught, P(r["first"]), P(r.three), int(r.named), int(r.named_right), r.conflict) for _, r in z.iterrows()], ["Measurement", "Pieces", "Right one first", "In the first three", "Named", "Right when named", "Conflict reported"])
+    return out | dict(nir_n=len(k), nir_named=int(k.named.sum()), nir_right=int((k.answer == k.plastic).sum()), nir_x=len(x), nir_x_named=int(x.named.sum()))
 
 
 def molecules(seed):

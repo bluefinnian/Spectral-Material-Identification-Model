@@ -333,3 +333,11 @@ def test_a_pyrolysis_run_finds_its_own_plastic():
     b = dict(runs=runs, sums=s, products=[s[:1], s[1:]], temperature={w: .05 for w in r.WAYS})
     out = r.find(b, (x, [1, 8, 5, 0]), [(x, [1, 8, 5, 0])])
     assert out[0]["name"] == "PMMA" and out[0]["share"] > .9
+
+
+def test_a_mirror_reflection_becomes_an_absorption():
+    from ident.preprocess import absorption_index
+    x = np.linspace(650, 4000, 4000)
+    n = np.sqrt(2.25 + sum(s * c * c / (c * c - x * x - 1j * w * x) for c, w, s in ((1100, 20, .02), (1730, 25, .03), (2920, 30, .01))))
+    k, m = absorption_index(x, abs((n - 1) / (n + 1)) ** 2), (x > 900) & (x < 3300)
+    assert np.corrcoef(k[m], n.imag[m])[0, 1] > .95

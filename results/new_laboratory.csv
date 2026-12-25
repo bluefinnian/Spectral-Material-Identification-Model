@@ -1,0 +1,283 @@
+specimen,plastic,colour,used,taught,answer,best,search,rank
+ABS_std1,ABS,white,infrared as read,True,ABSTAIN,PVC,PET,13.0
+ABS_std1,ABS,white,"infrared, converted",True,ABSTAIN,ABS,PE,1.0
+ABS_std1,ABS,white,Raman,True,ABS,ABS,ABS,1.0
+ABS_std1,ABS,white,near-infrared,False,ABSTAIN,PS,PS,
+ABS_std1,ABS,white,infrared as read + Raman,True,ABS,ABS,,1.0
+ABS_std1,ABS,white,infrared as read + near-infrared,False,ABSTAIN,ABS,,20.0
+ABS_std1,ABS,white,"infrared, converted + Raman",True,ABS,ABS,,1.0
+ABS_std1,ABS,white,"infrared, converted + near-infrared",False,ABSTAIN,ABS,,1.0
+ABS_std1,ABS,white,Raman + near-infrared,False,ABS,ABS,,1.0
+ABS_std1,ABS,white,infrared as read + density,True,,share of densities that put it first,,0.0
+ABS_std1,ABS,white,"infrared, converted + density",True,,share of densities that put it first,,1.0
+ABS_std1,ABS,white,Raman + density,True,,share of densities that put it first,,1.0
+ABS_std2,ABS,black,infrared as read,True,ABSTAIN,ABS,PS,1.0
+ABS_std2,ABS,black,"infrared, converted",True,ABSTAIN,PS,PS,2.0
+ABS_std2,ABS,black,Raman,True,ABSTAIN,PS,PS,2.0
+ABS_std2,ABS,black,near-infrared,False,ABSTAIN,iron oxide,quartz,
+ABS_std2,ABS,black,infrared as read + Raman,True,ABSTAIN,ABS,,1.0
+ABS_std2,ABS,black,infrared as read + near-infrared,False,ABSTAIN,ABS,,1.0
+ABS_std2,ABS,black,"infrared, converted + Raman",True,ABSTAIN,PS,,2.0
+ABS_std2,ABS,black,"infrared, converted + near-infrared",False,ABSTAIN,PS,,2.0
+ABS_std2,ABS,black,Raman + near-infrared,False,ABSTAIN,PS,,2.0
+ABS_std2,ABS,black,infrared as read + density,True,,share of densities that put it first,,1.0
+ABS_std2,ABS,black,"infrared, converted + density",True,,share of densities that put it first,,0.0
+ABS_std2,ABS,black,Raman + density,True,,share of densities that put it first,,0.0
+ABS_std3,ABS,black,infrared as read,True,ABSTAIN,ABS,PS,1.0
+ABS_std3,ABS,black,"infrared, converted",True,ABSTAIN,ABS,PS,1.0
+ABS_std3,ABS,black,Raman,True,ABSTAIN,PS,PS,2.0
+ABS_std3,ABS,black,near-infrared,False,ABSTAIN,silicate glass,PVC,
+ABS_std3,ABS,black,infrared as read + Raman,True,ABSTAIN,PS,,2.0
+ABS_std3,ABS,black,infrared as read + near-infrared,False,ABSTAIN,ABS,,20.0
+ABS_std3,ABS,black,"infrared, converted + Raman",True,ABSTAIN,PS,,2.0
+ABS_std3,ABS,black,"infrared, converted + near-infrared",False,ABSTAIN,ABS,,1.0
+ABS_std3,ABS,black,Raman + near-infrared,False,ABSTAIN,PS,,2.0
+ABS_std3,ABS,black,infrared as read + density,True,,share of densities that put it first,,1.0
+ABS_std3,ABS,black,"infrared, converted + density",True,,share of densities that put it first,,1.0
+ABS_std3,ABS,black,Raman + density,True,,share of densities that put it first,,0.0
+PC_std1,PC,white,infrared as read,True,ABSTAIN,PC,PC,1.0
+PC_std1,PC,white,"infrared, converted",True,ABSTAIN,PC,PC,1.0
+PC_std1,PC,white,Raman,True,PC,PC,PC,1.0
+PC_std1,PC,white,near-infrared,False,ABSTAIN,silicate glass,silicate glass,
+PC_std1,PC,white,infrared as read + Raman,True,PC,PC,,1.0
+PC_std1,PC,white,infrared as read + near-infrared,False,ABSTAIN,ABS,,20.0
+PC_std1,PC,white,"infrared, converted + Raman",True,PC,PC,,1.0
+PC_std1,PC,white,"infrared, converted + near-infrared",False,ABSTAIN,ABS,,20.0
+PC_std1,PC,white,Raman + near-infrared,False,PC,PC,,1.0
+PC_std1,PC,white,infrared as read + density,True,,share of densities that put it first,,1.0
+PC_std1,PC,white,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PC_std1,PC,white,Raman + density,True,,share of densities that put it first,,1.0
+PC_std2,PC,transparent,infrared as read,True,ABSTAIN,PC,PC,1.0
+PC_std2,PC,transparent,"infrared, converted",True,PC,PC,PC,1.0
+PC_std2,PC,transparent,Raman,True,PC,PC,PC,1.0
+PC_std2,PC,transparent,near-infrared,False,ABSTAIN,silicate glass,PET,
+PC_std2,PC,transparent,infrared as read + Raman,True,PC,PC,,1.0
+PC_std2,PC,transparent,infrared as read + near-infrared,False,ABSTAIN,ABS,,20.0
+PC_std2,PC,transparent,"infrared, converted + Raman",True,PC,PC,,1.0
+PC_std2,PC,transparent,"infrared, converted + near-infrared",False,PC,PC,,1.0
+PC_std2,PC,transparent,Raman + near-infrared,False,PC,PC,,1.0
+PC_std2,PC,transparent,infrared as read + density,True,,share of densities that put it first,,1.0
+PC_std2,PC,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PC_std2,PC,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PET_std1,PET,transparent,infrared as read,True,PET,PET,PET,1.0
+PET_std1,PET,transparent,"infrared, converted",True,PET,PET,PET,1.0
+PET_std1,PET,transparent,Raman,True,PET,PET,PET,1.0
+PET_std1,PET,transparent,near-infrared,True,PET,PET,PET,1.0
+PET_std1,PET,transparent,infrared as read + Raman,True,PET,PET,,1.0
+PET_std1,PET,transparent,infrared as read + near-infrared,True,PET,PET,,1.0
+PET_std1,PET,transparent,"infrared, converted + Raman",True,PET,PET,,1.0
+PET_std1,PET,transparent,"infrared, converted + near-infrared",True,PET,PET,,1.0
+PET_std1,PET,transparent,Raman + near-infrared,True,PET,PET,,1.0
+PET_std1,PET,transparent,infrared as read + density,True,,share of densities that put it first,,1.0
+PET_std1,PET,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PET_std1,PET,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PET_std1,PET,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PET_std2,PET,transparent,infrared as read,True,ABSTAIN,PE,PE,7.0
+PET_std2,PET,transparent,"infrared, converted",True,ABSTAIN,PLA,PE,6.0
+PET_std2,PET,transparent,Raman,True,PET,PET,PET,1.0
+PET_std2,PET,transparent,near-infrared,True,ABSTAIN,PET,PET,1.0
+PET_std2,PET,transparent,infrared as read + Raman,True,PET,PET,,1.0
+PET_std2,PET,transparent,infrared as read + near-infrared,True,ABSTAIN,PET,,1.0
+PET_std2,PET,transparent,"infrared, converted + Raman",True,PET,PET,,1.0
+PET_std2,PET,transparent,"infrared, converted + near-infrared",True,ABSTAIN,PET,,1.0
+PET_std2,PET,transparent,Raman + near-infrared,True,PET,PET,,1.0
+PET_std2,PET,transparent,infrared as read + density,True,,share of densities that put it first,,0.0
+PET_std2,PET,transparent,"infrared, converted + density",True,,share of densities that put it first,,0.0
+PET_std2,PET,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PET_std2,PET,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PE_HD_std1,PE,transparent,infrared as read,True,ABSTAIN,PLA,PTFE,7.0
+PE_HD_std1,PE,transparent,"infrared, converted",True,ABSTAIN,PET,quartz,3.0
+PE_HD_std1,PE,transparent,Raman,True,PE,PE,PE,1.0
+PE_HD_std1,PE,transparent,near-infrared,True,PE,PE,PE,1.0
+PE_HD_std1,PE,transparent,infrared as read + Raman,True,PE,PE,,1.0
+PE_HD_std1,PE,transparent,infrared as read + near-infrared,True,PE,PE,,1.0
+PE_HD_std1,PE,transparent,"infrared, converted + Raman",True,PE,PE,,1.0
+PE_HD_std1,PE,transparent,"infrared, converted + near-infrared",True,PE,PE,,1.0
+PE_HD_std1,PE,transparent,Raman + near-infrared,True,PE,PE,,1.0
+PE_HD_std1,PE,transparent,infrared as read + density,True,,share of densities that put it first,,0.1
+PE_HD_std1,PE,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PE_HD_std1,PE,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PE_HD_std1,PE,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PE_HD_std2,PE,natural,infrared as read,True,ABSTAIN,PA,quartz,9.0
+PE_HD_std2,PE,natural,"infrared, converted",True,ABSTAIN,PET,PE,2.0
+PE_HD_std2,PE,natural,Raman,True,PE,PE,PE,1.0
+PE_HD_std2,PE,natural,near-infrared,True,PE,PE,PE,1.0
+PE_HD_std2,PE,natural,infrared as read + Raman,True,CONFLICT,PE,,1.0
+PE_HD_std2,PE,natural,infrared as read + near-infrared,True,PE,PE,,1.0
+PE_HD_std2,PE,natural,"infrared, converted + Raman",True,PE,PE,,1.0
+PE_HD_std2,PE,natural,"infrared, converted + near-infrared",True,PE,PE,,1.0
+PE_HD_std2,PE,natural,Raman + near-infrared,True,PE,PE,,1.0
+PE_HD_std2,PE,natural,infrared as read + density,True,,share of densities that put it first,,0.0
+PE_HD_std2,PE,natural,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PE_HD_std2,PE,natural,Raman + density,True,,share of densities that put it first,,1.0
+PE_HD_std2,PE,natural,near-infrared + density,True,,share of densities that put it first,,1.0
+PE_HD_std3,PE,black,infrared as read,True,PE,PE,PE,1.0
+PE_HD_std3,PE,black,"infrared, converted",True,ABSTAIN,PE,iron oxide,1.0
+PE_HD_std3,PE,black,Raman,True,PE,PE,PE,1.0
+PE_HD_std3,PE,black,near-infrared,True,ABSTAIN,PVC,PVC,8.0
+PE_HD_std3,PE,black,infrared as read + Raman,True,PE,PE,,1.0
+PE_HD_std3,PE,black,infrared as read + near-infrared,True,PE,PE,,1.0
+PE_HD_std3,PE,black,"infrared, converted + Raman",True,PE,PE,,1.0
+PE_HD_std3,PE,black,"infrared, converted + near-infrared",True,ABSTAIN,PE,,1.0
+PE_HD_std3,PE,black,Raman + near-infrared,True,PE,PE,,1.0
+PE_HD_std3,PE,black,infrared as read + density,True,,share of densities that put it first,,1.0
+PE_HD_std3,PE,black,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PE_HD_std3,PE,black,Raman + density,True,,share of densities that put it first,,1.0
+PE_HD_std3,PE,black,near-infrared + density,True,,share of densities that put it first,,1.0
+PE_HD_std4,PE,black,infrared as read,True,PE,PE,PE,1.0
+PE_HD_std4,PE,black,"infrared, converted",True,PE,PE,PE,1.0
+PE_HD_std4,PE,black,Raman,True,PE,PE,PE,1.0
+PE_HD_std4,PE,black,near-infrared,True,ABSTAIN,quartz,calcite,7.0
+PE_HD_std4,PE,black,infrared as read + Raman,True,PE,PE,,1.0
+PE_HD_std4,PE,black,infrared as read + near-infrared,True,PE,PE,,1.0
+PE_HD_std4,PE,black,"infrared, converted + Raman",True,PE,PE,,1.0
+PE_HD_std4,PE,black,"infrared, converted + near-infrared",True,PE,PE,,1.0
+PE_HD_std4,PE,black,Raman + near-infrared,True,PE,PE,,1.0
+PE_HD_std4,PE,black,infrared as read + density,True,,share of densities that put it first,,1.0
+PE_HD_std4,PE,black,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PE_HD_std4,PE,black,Raman + density,True,,share of densities that put it first,,1.0
+PE_HD_std4,PE,black,near-infrared + density,True,,share of densities that put it first,,1.0
+PE_LD_std1,PE,transparent,infrared as read,True,ABSTAIN,PC,PTFE,13.0
+PE_LD_std1,PE,transparent,"infrared, converted",True,ABSTAIN,PE,iron oxide,1.0
+PE_LD_std1,PE,transparent,Raman,True,PE,PE,PE,1.0
+PE_LD_std1,PE,transparent,near-infrared,True,PE,PE,PE,1.0
+PE_LD_std1,PE,transparent,infrared as read + Raman,True,CONFLICT,PE,,1.0
+PE_LD_std1,PE,transparent,infrared as read + near-infrared,True,PE,PE,,1.0
+PE_LD_std1,PE,transparent,"infrared, converted + Raman",True,PE,PE,,1.0
+PE_LD_std1,PE,transparent,"infrared, converted + near-infrared",True,PE,PE,,1.0
+PE_LD_std1,PE,transparent,Raman + near-infrared,True,PE,PE,,1.0
+PE_LD_std1,PE,transparent,infrared as read + density,True,,share of densities that put it first,,0.0
+PE_LD_std1,PE,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PE_LD_std1,PE,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PE_LD_std1,PE,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PE_UHMW_std1,PE,transparent,infrared as read,True,ABSTAIN,PLA,PTFE,7.0
+PE_UHMW_std1,PE,transparent,"infrared, converted",True,ABSTAIN,PET,quartz,3.0
+PE_UHMW_std1,PE,transparent,Raman,True,PE,PE,PE,1.0
+PE_UHMW_std1,PE,transparent,near-infrared,True,PE,PE,PE,1.0
+PE_UHMW_std1,PE,transparent,infrared as read + Raman,True,PE,PE,,1.0
+PE_UHMW_std1,PE,transparent,infrared as read + near-infrared,True,PE,PE,,1.0
+PE_UHMW_std1,PE,transparent,"infrared, converted + Raman",True,PE,PE,,1.0
+PE_UHMW_std1,PE,transparent,"infrared, converted + near-infrared",True,PE,PE,,1.0
+PE_UHMW_std1,PE,transparent,Raman + near-infrared,True,PE,PE,,1.0
+PE_UHMW_std1,PE,transparent,infrared as read + density,True,,share of densities that put it first,,0.1
+PE_UHMW_std1,PE,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PE_UHMW_std1,PE,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PE_UHMW_std1,PE,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PMMA_std1,PMMA,white,infrared as read,True,ABSTAIN,PU,PET,4.0
+PMMA_std1,PMMA,white,"infrared, converted",True,ABSTAIN,PMMA,PET,1.0
+PMMA_std1,PMMA,white,Raman,True,PMMA,PMMA,PMMA,1.0
+PMMA_std1,PMMA,white,near-infrared,False,ABSTAIN,PET,silicate glass,
+PMMA_std1,PMMA,white,infrared as read + Raman,True,PMMA,PMMA,,1.0
+PMMA_std1,PMMA,white,infrared as read + near-infrared,False,ABSTAIN,ABS,,20.0
+PMMA_std1,PMMA,white,"infrared, converted + Raman",True,PMMA,PMMA,,1.0
+PMMA_std1,PMMA,white,"infrared, converted + near-infrared",False,ABSTAIN,ABS,,20.0
+PMMA_std1,PMMA,white,Raman + near-infrared,False,PMMA,PMMA,,1.0
+PP_std1,PP,transparent,infrared as read,True,ABSTAIN,ABS,quartz,19.0
+PP_std1,PP,transparent,"infrared, converted",True,ABSTAIN,PP,PP,1.0
+PP_std1,PP,transparent,Raman,True,PP,PP,PP,1.0
+PP_std1,PP,transparent,near-infrared,True,PP,PP,PP,1.0
+PP_std1,PP,transparent,infrared as read + Raman,True,CONFLICT,PP,,1.0
+PP_std1,PP,transparent,infrared as read + near-infrared,True,PP,PP,,1.0
+PP_std1,PP,transparent,"infrared, converted + Raman",True,PP,PP,,1.0
+PP_std1,PP,transparent,"infrared, converted + near-infrared",True,PP,PP,,1.0
+PP_std1,PP,transparent,Raman + near-infrared,True,PP,PP,,1.0
+PP_std1,PP,transparent,infrared as read + density,True,,share of densities that put it first,,0.0
+PP_std1,PP,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PP_std1,PP,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PP_std1,PP,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PP_std2,PP,grey,infrared as read,True,ABSTAIN,PE,PET,9.0
+PP_std2,PP,grey,"infrared, converted",True,ABSTAIN,PP,iron oxide,1.0
+PP_std2,PP,grey,Raman,True,PP,PP,PP,1.0
+PP_std2,PP,grey,near-infrared,True,PP,PP,PP,1.0
+PP_std2,PP,grey,infrared as read + Raman,True,PP,PP,,1.0
+PP_std2,PP,grey,infrared as read + near-infrared,True,PP,PP,,1.0
+PP_std2,PP,grey,"infrared, converted + Raman",True,PP,PP,,1.0
+PP_std2,PP,grey,"infrared, converted + near-infrared",True,PP,PP,,1.0
+PP_std2,PP,grey,Raman + near-infrared,True,PP,PP,,1.0
+PP_std2,PP,grey,infrared as read + density,True,,share of densities that put it first,,0.0
+PP_std2,PP,grey,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PP_std2,PP,grey,Raman + density,True,,share of densities that put it first,,1.0
+PP_std2,PP,grey,near-infrared + density,True,,share of densities that put it first,,1.0
+PP_std3,PP,natural (high transparency),infrared as read,True,ABSTAIN,ABS,quartz,20.0
+PP_std3,PP,natural (high transparency),"infrared, converted",True,PP,PP,PP,1.0
+PP_std3,PP,natural (high transparency),Raman,True,PP,PP,PP,1.0
+PP_std3,PP,natural (high transparency),near-infrared,True,ABSTAIN,PP,PP,1.0
+PP_std3,PP,natural (high transparency),infrared as read + Raman,True,CONFLICT,PP,,1.0
+PP_std3,PP,natural (high transparency),infrared as read + near-infrared,True,ABSTAIN,PP,,1.0
+PP_std3,PP,natural (high transparency),"infrared, converted + Raman",True,PP,PP,,1.0
+PP_std3,PP,natural (high transparency),"infrared, converted + near-infrared",True,PP,PP,,1.0
+PP_std3,PP,natural (high transparency),Raman + near-infrared,True,PP,PP,,1.0
+PP_std3,PP,natural (high transparency),infrared as read + density,True,,share of densities that put it first,,0.0
+PP_std3,PP,natural (high transparency),"infrared, converted + density",True,,share of densities that put it first,,1.0
+PP_std3,PP,natural (high transparency),Raman + density,True,,share of densities that put it first,,1.0
+PP_std3,PP,natural (high transparency),near-infrared + density,True,,share of densities that put it first,,1.0
+PS_std1,PS,transparent,infrared as read,True,ABSTAIN,PC,PU,8.0
+PS_std1,PS,transparent,"infrared, converted",True,ABSTAIN,PS,PS,1.0
+PS_std1,PS,transparent,Raman,True,PS,PS,PS,1.0
+PS_std1,PS,transparent,near-infrared,True,PS,PS,PS,1.0
+PS_std1,PS,transparent,infrared as read + Raman,True,PS,PS,,1.0
+PS_std1,PS,transparent,infrared as read + near-infrared,True,PS,PS,,1.0
+PS_std1,PS,transparent,"infrared, converted + Raman",True,PS,PS,,1.0
+PS_std1,PS,transparent,"infrared, converted + near-infrared",True,PS,PS,,1.0
+PS_std1,PS,transparent,Raman + near-infrared,True,PS,PS,,1.0
+PS_std1,PS,transparent,infrared as read + density,True,,share of densities that put it first,,1.0
+PS_std1,PS,transparent,"infrared, converted + density",True,,share of densities that put it first,,1.0
+PS_std1,PS,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PS_std1,PS,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PTFE_std1,PTFE,white,infrared as read,True,ABSTAIN,iron oxide,PE,5.0
+PTFE_std1,PTFE,white,"infrared, converted",True,ABSTAIN,PET,ABS,4.0
+PTFE_std1,PTFE,white,Raman,True,PTFE,PTFE,PTFE,1.0
+PTFE_std1,PTFE,white,near-infrared,False,ABSTAIN,iron oxide,iron oxide,
+PTFE_std1,PTFE,white,infrared as read + Raman,True,CONFLICT,PTFE,,1.0
+PTFE_std1,PTFE,white,infrared as read + near-infrared,False,ABSTAIN,iron oxide,,5.0
+PTFE_std1,PTFE,white,"infrared, converted + Raman",True,PTFE,PTFE,,1.0
+PTFE_std1,PTFE,white,"infrared, converted + near-infrared",False,ABSTAIN,PET,,4.0
+PTFE_std1,PTFE,white,Raman + near-infrared,False,PTFE,PTFE,,1.0
+PTFE_std2,PTFE,white,infrared as read,True,ABSTAIN,iron oxide,PE,4.0
+PTFE_std2,PTFE,white,"infrared, converted",True,ABSTAIN,PET,PE,3.0
+PTFE_std2,PTFE,white,Raman,True,PTFE,PTFE,PTFE,1.0
+PTFE_std2,PTFE,white,near-infrared,False,ABSTAIN,PA,PVC,
+PTFE_std2,PTFE,white,infrared as read + Raman,True,PTFE,PTFE,,1.0
+PTFE_std2,PTFE,white,infrared as read + near-infrared,False,ABSTAIN,iron oxide,,4.0
+PTFE_std2,PTFE,white,"infrared, converted + Raman",True,PTFE,PTFE,,1.0
+PTFE_std2,PTFE,white,"infrared, converted + near-infrared",False,ABSTAIN,ABS,,20.0
+PTFE_std2,PTFE,white,Raman + near-infrared,False,PTFE,PTFE,,1.0
+PVC_std1,PVC,white,infrared as read,True,ABSTAIN,iron oxide,PS,19.0
+PVC_std1,PVC,white,"infrared, converted",True,ABSTAIN,PA,PVC,3.0
+PVC_std1,PVC,white,Raman,True,PVC,PVC,PVC,1.0
+PVC_std1,PVC,white,near-infrared,True,PVC,PVC,PVC,1.0
+PVC_std1,PVC,white,infrared as read + Raman,True,PVC,PVC,,1.0
+PVC_std1,PVC,white,infrared as read + near-infrared,True,PVC,PVC,,1.0
+PVC_std1,PVC,white,"infrared, converted + Raman",True,PVC,PVC,,1.0
+PVC_std1,PVC,white,"infrared, converted + near-infrared",True,PVC,PVC,,1.0
+PVC_std1,PVC,white,Raman + near-infrared,True,PVC,PVC,,1.0
+PVC_std1,PVC,white,infrared as read + density,True,,share of densities that put it first,,0.0
+PVC_std1,PVC,white,"infrared, converted + density",True,,share of densities that put it first,,0.0
+PVC_std1,PVC,white,Raman + density,True,,share of densities that put it first,,1.0
+PVC_std1,PVC,white,near-infrared + density,True,,share of densities that put it first,,1.0
+PVC_std2,PVC,transparent,infrared as read,True,ABSTAIN,quartz,PVC,20.0
+PVC_std2,PVC,transparent,"infrared, converted",True,ABSTAIN,PA,talc,2.0
+PVC_std2,PVC,transparent,Raman,True,PVC,PVC,PVC,1.0
+PVC_std2,PVC,transparent,near-infrared,True,ABSTAIN,PVC,PP,1.0
+PVC_std2,PVC,transparent,infrared as read + Raman,True,PVC,PVC,,1.0
+PVC_std2,PVC,transparent,infrared as read + near-infrared,True,ABSTAIN,ABS,,20.0
+PVC_std2,PVC,transparent,"infrared, converted + Raman",True,PVC,PVC,,1.0
+PVC_std2,PVC,transparent,"infrared, converted + near-infrared",True,ABSTAIN,ABS,,20.0
+PVC_std2,PVC,transparent,Raman + near-infrared,True,PVC,PVC,,1.0
+PVC_std2,PVC,transparent,infrared as read + density,True,,share of densities that put it first,,0.0
+PVC_std2,PVC,transparent,"infrared, converted + density",True,,share of densities that put it first,,0.5
+PVC_std2,PVC,transparent,Raman + density,True,,share of densities that put it first,,1.0
+PVC_std2,PVC,transparent,near-infrared + density,True,,share of densities that put it first,,1.0
+PVC_std3,PVC,black,infrared as read,True,ABSTAIN,iron oxide,PE,20.0
+PVC_std3,PVC,black,"infrared, converted",True,ABSTAIN,PMMA,PET,11.0
+PVC_std3,PVC,black,Raman,True,PVC,PVC,PVC,1.0
+PVC_std3,PVC,black,near-infrared,True,ABSTAIN,PVC,PVC,1.0
+PVC_std3,PVC,black,infrared as read + Raman,True,PVC,PVC,,1.0
+PVC_std3,PVC,black,infrared as read + near-infrared,True,ABSTAIN,ABS,,20.0
+PVC_std3,PVC,black,"infrared, converted + Raman",True,PVC,PVC,,1.0
+PVC_std3,PVC,black,"infrared, converted + near-infrared",True,ABSTAIN,ABS,,20.0
+PVC_std3,PVC,black,Raman + near-infrared,True,PVC,PVC,,1.0
+PVC_std3,PVC,black,infrared as read + density,True,,share of densities that put it first,,0.0
+PVC_std3,PVC,black,"infrared, converted + density",True,,share of densities that put it first,,0.0
+PVC_std3,PVC,black,Raman + density,True,,share of densities that put it first,,1.0
+PVC_std3,PVC,black,near-infrared + density,True,,share of densities that put it first,,1.0

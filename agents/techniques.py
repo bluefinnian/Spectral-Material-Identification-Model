@@ -206,7 +206,8 @@ def pe_soil_pygcms():
 
 NREL = {"EVA": ("EVA", "other polymer"), "EVOH": ("EVOH", "other polymer"), "NYLON6": ("PA6", "PA6"), "NYLON66": ("PA66", "PA66"), "PAN": ("PAN", "other polymer"), "PHB": ("PHB", "other polymer"),
         "PBT": ("PBT", "other polymer"), "PU": ("PU", "PU"), "PVAC": ("PVAc", "other polymer"), "PVOH": ("PVOH", "other polymer"), "SAN": ("SAN", "other polymer"), "PE": ("PE", "PE (grade not stated)"),
-        "PE4": ("LDPE", "LDPE"), "PE5": ("LDPE", "LDPE"), "PE8": ("LDPE", "LDPE"), "PE9": ("LDPE", "LDPE"), "PE6": ("HDPE", "HDPE"), "PE10": ("HDPE", "HDPE"), "PE11": ("HDPE", "HDPE")}  # grades as in the headers of its infrared files
+        "PE4": ("LDPE", "LDPE"), "PE5": ("LDPE", "LDPE"), "PE8": ("LDPE", "LDPE"), "PE9": ("LDPE", "LDPE"), "PE6": ("HDPE", "HDPE"), "PE10": ("HDPE", "HDPE"), "PE11": ("HDPE", "HDPE"),
+        "PE1": ("HDPE", "HDPE"), "PE2": ("HDPE", "HDPE"), "PE7": ("HDPE", "HDPE"), "PK": ("polyketone", "other polymer")}  # grades as in Table 1 of its paper; PE-2 (NIST SRM 1475) by its melting point, 136 C
 
 
 def nrel(name):

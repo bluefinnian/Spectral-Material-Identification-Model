@@ -122,3 +122,18 @@ def derivative(X, M):
     D = np.gradient(X, axis=-1)
     E = M & np.roll(M, 1, -1) & np.roll(M, -1, -1)
     return np.where(E, D, 0).astype("f4"), E
+
+
+def absorption_index(x, r):
+    """Mirror-like infrared reflectance (0 to 1) to the absorption index k, by the Kramers-Kronig relation: the phase follows from the reflectance at all wavenumbers.
+    Holds for a thick, smooth sample at near-normal incidence. Light that comes back from inside the sample makes it wrong."""
+    o = np.argsort(x)
+    v = np.linspace(x[o][0], x[o][-1], 1700)
+    L = .5 * np.log(np.clip(np.interp(v, x[o], r[o]), 1e-5, None))
+    h, phase = v[1] - v[0], np.zeros(len(v))
+    for i in range(len(v)):         # Maclaurin's rule: every other point, so the pole is never touched
+        j = np.arange((i + 1) % 2, len(v), 2)       # L[i] is taken off because the integral of a constant is zero over all wavenumbers, not over a window
+        phase[i] = -4 * h * v[i] / np.pi * np.sum((L[j] - L[i]) / (v[j] ** 2 - v[i] ** 2))
+    a = np.exp(L)
+    k = 2 * a * np.sin(phase) / (1 + a ** 2 - 2 * a * np.cos(phase))
+    return np.interp(x, v, k)

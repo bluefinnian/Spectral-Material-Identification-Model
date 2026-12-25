@@ -1,4 +1,4 @@
-"""Six more techniques: near-infrared reflectance, dynamic mechanical analysis (DMA), evolved gas (TGA with infrared), density, CHNS analysis. ToF-SIMS has no open data yet.
+"""Six more techniques: near-infrared reflectance, dynamic mechanical analysis (DMA), evolved gas (TGA with infrared), density, CHNS analysis, ToF-SIMS.
 
 usage: python -m agents.six_techniques [fetch|build]      (no argument = both)
 
@@ -6,6 +6,7 @@ corpus/techniques/near_infrared, dma, evolved_gas .parquet   curves, in the colu
     near-infrared  x in nm, y the reflectance
     DMA            x in C, y the storage modulus in MPa, y2 the loss factor (tan delta)
     evolved gas    infrared absorbance of the gas at each weight loss, and the weight curve
+corpus/techniques/sims.parquet, vibrational.parquet          ToF-SIMS peaks, and infrared and Raman of the RAMSES pieces, from agents/supplied.py
 corpus/techniques/density.parquet, chns.parquet              one row per value; measured = False means calculated
 data/raw/hand_values/*.csv holds the values read from papers. It stays out of the public repository.
 """
@@ -14,6 +15,7 @@ import numpy as np, pandas as pd
 
 from . import techniques as T
 from .harvest import OUT, RAW
+from . import supplied
 from .molecules import _z
 from .techniques import DEST, members, nrel, numbers, sheets, stem
 
@@ -52,14 +54,14 @@ SOURCES = {
     "glass_density": _z(17387446, "Composition and density of silicate glasses", "Gong, Olivetti", note="Values from molecular dynamics are marked as calculated."),
     "ea_ps_pe": _z(14860269, "Carbon content of PS and PE microplastics", "Medina Faull, Taylor, Beaupré"),
     "hand_values": dict(kind="web", url="", files={}, licence_id="see each row", public=False, title="Densities and CHNS analyses read from tables in papers and application notes", by="named per row"),
-}
+} | supplied.SOURCES
 NOT_USED = {
-    "ToF-SIMS": "No open set of plastics was found. The reference collection (Surface Science Spectra 26, 025003) isn't open; the open deposits are cells, fossils, inks and thin films.",
+    "Other ToF-SIMS": "No open set of plastics was found; the open deposits are cells, fossils, inks and thin films. The two papers in agents/supplied.py were handed over as PDF, so their spectra are read off figures; the electronic files are still missing.",
     "Zenodo 11392841": "DMA of samples known only by number.",
     "Zenodo 25599402": "Melt rheology, not DMA.",
     "Zenodo 18864159": "Elemental analysis of sulfonated plastics, which are no longer the plastic itself.",
     "Zenodo 13377060": "River plastics whose number codes couldn't be matched to a material.",
-    "Zenodo 23040141": "DMA of an epoxy resin; access to the files is restricted.",
+    "Zenodo 23040141": "DMA of an epoxy resin; access to the files is restricted. One curve was read off the figure of its paper instead (epoxy_fatigue).",
     "NREL thermal analysis (figshare 24462004, 24593118, 24595626)": "Files of the instrument maker's own format (.tri).",
     "MDPI Polymers 18, 2628": "Its table gives PVC 68.5 % carbon and PP 73.7 %, which doesn't fit the formulas (38.4 and 85.6 %).",
 }
@@ -128,7 +130,7 @@ def nir_hsi_types():
         nm = np.array([float(v) for v in re.search(r"wavelength = \{([^}]*)\}", head)[1].split(",")])
         assert get("data type") == "12" and get("interleave") == "bsq"
         return nm, np.frombuffer(z.read(path + ".dat"), "<u2").reshape(len(nm), int(get("lines")), int(get("samples"))) / 65535
-    base = dict(technique="Near-infrared reflectance", laboratory="Helmholtz Institute Freiberg (Arbash)", instrument="AsiaFENIX camera", x_unit="nm", y_unit="reflectance")
+    base = dict(technique="Near-infrared reflectance", laboratory="Helmholtz Institute Freiberg", instrument="AsiaFENIX camera", x_unit="nm", y_unit="reflectance")
     for path, m, label in (("PC/PC", "PC", "PC"), ("PE/PE_HD", "HDPE", "HDPE"), ("PE/PE_LD", "LDPE", "LDPE"), ("PE/PE_UHMW", "UHMWPE", "HDPE"), ("PP/PP", "PP", "PP"), ("PET/PET", "PET", "PET")):
         nm, c = cube(f"training (ref)/{path}_std1_VNIR_SWIR")
         y = c[:, c.max(0) > 0].mean(1)
@@ -301,8 +303,8 @@ def nrel_ega():
                 yield dict(base, technique="Evolved gas, weight curve", x_unit="C", y_unit="weight %", x=x, y=y)
 
 
-READERS = [nir_recycling_plant, nir_farm_film, nir_hsi_types, earlier_nir, dma_petpc, dma_pla_phsq, dma_pa66_ps, dma_pla_chitin, dma_irradiated, dma_pmma_ldpe2, dma_extrusion, dma_pla_fbg, dma_ep5089, dma_pc_pcabs, nrel_ega]
-FILES = {"near_infrared": "Near-infrared", "dma": "DMA", "evolved_gas": "Evolved gas"}
+READERS = [nir_recycling_plant, nir_farm_film, nir_hsi_types, earlier_nir, dma_petpc, dma_pla_phsq, dma_pa66_ps, dma_pla_chitin, dma_irradiated, dma_pmma_ldpe2, dma_extrusion, dma_pla_fbg, dma_ep5089, dma_pc_pcabs, nrel_ega, *supplied.READERS]
+FILES = {"near_infrared": "Near-infrared", "dma": "DMA", "evolved_gas": "Evolved gas"} | supplied.FILES
 
 
 # ---- density and CHNS: one value per row ----
@@ -315,7 +317,7 @@ REPEAT = {  # repeat units for the calculated composition
     "PVDF": ("C2H2F2", "other polymer"), "PLA": ("C3H4O2", "PLA"), "PHB": ("C4H6O2", "other polymer"), "PCL": ("C6H10O2", "other polymer"), "PVAc": ("C4H6O2", "other polymer"), "PVOH": ("C2H4O", "other polymer"),
     "PEO": ("C2H4O", "other polymer"), "PAN": ("C3H3N", "other polymer"), "cellulose": ("C6H10O5", "cellulose"), "silicone (PDMS)": ("C2H6OSi", "silicone"), "PEEK": ("C19H12O3", "other polymer"),
     "PPS": ("C6H4S", "other polymer"), "polysulfone": ("C27H22O4S", "other polymer"), "polyimide (Kapton)": ("C22H10N2O5", "other polymer"), "polyisoprene": ("C5H8", "other polymer"), "polybutadiene": ("C4H6", "other polymer"),
-    "polychloroprene": ("C4H5Cl", "other polymer"), "PPO": ("C8H8O", "other polymer"), "aramid (Kevlar)": ("C14H10N2O2", "other polymer")}
+    "polychloroprene": ("C4H5Cl", "other polymer"), "polyketone": ("C3H4O", "other polymer"), "PPO": ("C8H8O", "other polymer"), "aramid (Kevlar)": ("C14H10N2O2", "other polymer")}
 
 
 def weights(formula):

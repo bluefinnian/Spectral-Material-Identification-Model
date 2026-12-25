@@ -278,7 +278,7 @@ A density or an elemental analysis cannot name a plastic, but it can settle a sh
 - **A density helps Raman most.** With it, PET rises from {{nu_PET_a}} to {{nu_PET_b}} and PP from {{nu_PP_a}} to {{nu_PP_b}}. Infrared is already right on most of these plastics.
 - **It can also mislead.** PVC falls from {{nu_PVC_a}} to {{nu_PVC_b}}, because its density depends on the recipe and only two laboratories gave one. Glass fibre, plasticiser and foam shift a density too, and those samples are left out of the table.
 - **These plastics are the easy ones, because they have a reference value.** PLA, PTFE and silicone have no usable density in the library and get an average chance. So a wrong candidate without a value is pushed down, and that flatters the scores.
-- CHNS cannot separate PE from PP, nor PA6 from PA66, because they have the same composition. It was measured on PE, PP and PS only, among the plastics tested here.
+- CHNS cannot separate PE from PP, nor PA6 from PA66, because they have the same composition.
 - The least spread assumed for a density (0.02 g/cm3) was chosen before the first run and not changed after it.
 
 **Whole pyrolysis runs.** Instead of naming each product, the tool can compare a run with whole runs of other laboratories:
@@ -291,7 +291,25 @@ Matching the separate products beats matching the sum. With only 9 to 20 plastic
 
 A run with a density is the strongest new pair, but it rests on three laboratories and a few plastics, and the caution about reference values applies here as well.
 
-**Near-infrared on two new sets, one look.** The reflectance identifier was run as built, on spectra it had never seen. On {{nir_n}} pieces from a sorting laboratory it ranked the right plastic first on {{nir_first}}, named {{nir_named}} and was right on {{nir_right}} of those. It also met {{nir_x}} spectra of plastics it was never taught (ABS and PC) and named {{nir_x_named}} of them. Thin black farm film defeated it: right first on {{nir_film_first}} of {{nir_film}}, and named {{nir_film_named}}.
+## New laboratories, one look
+
+The tool was run as built, with its own thresholds, on laboratories it had never seen. Nothing was changed afterwards.
+
+**The same 23 plastic pieces with several techniques** (RAMSES, Helmholtz Institute Freiberg). Here two spectra really come from one piece. "Pieces" counts those whose plastic every measurement in the row was taught, and the two scores next to it use those. The named columns count all 23 pieces.
+
+{{lab_table}}
+
+- **No piece got a wrong name, in any row.** Raman alone nearly settles these clean pieces. Raman could not name two black ABS pieces, and no pair could either.
+- **Infrared reflected off the surface is not the infrared the tool was taught.** Read as it is, it is weak. A Kramers-Kronig transform turns a mirror-like reflection into an absorption and helps (`--ir-kind reflectance`), but a normal ATR spectrum is far better. Both readings were fixed before looking.
+- Near-infrared scores cover fewer pieces, because the tool was never taught near-infrared of ABS, PC, PMMA and PTFE.
+
+**Near-infrared of plastics and litter, dry.**
+
+{{nir_table}}
+
+Of {{nir_n}} curves of plastics it knows, it named {{nir_named}} and was right on {{nir_right}}. Of {{nir_x}} curves of plastics it was never taught, it named {{nir_x_named}}, and both are EVA called PE, which is mostly ethylene. It names few curves and is careful. Thin black film defeats it. MADLib is dominated by a few sample sets, and many curves are the same material aged in different ways.
+
+**ToF-SIMS** (`--sims`) has two laboratories, read off printed figures, with five plastics in common. Of 11 spectra the right plastic comes first in 5 and in the first five in 8. PE fails in one direction. It gives a shortlist only.
 
 ### Ruled out
 
