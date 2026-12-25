@@ -31,6 +31,10 @@ ROLE = {  # technique: (role, why)
     "UV-Vis transmittance": ("supports", "Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness."),
     "Near-infrared reflectance": ("narrows", "Fast and needs no contact, the method of recycling plants. Carbon black can hide the bands; the black pieces here were recognised about as often as the others, but one laboratory supplied most of them."),
     "Near-infrared, raw counts": ("training only", "Real recycling plant, but without a white reference, so it can't be compared with other instruments."),
+    "Near-infrared, wet or in water": ("training only", "Water absorbs most of the light beyond 1400 nm, so the bands of the plastic fade with depth. Shows what a dry library can't recognise."),
+    "ToF-SIMS": ("names a plastic", "The fragments of the outermost layers show the repeat unit. Sensitive to any film of dirt or additive; ion source and polarity change the pattern. Read off printed figures here."),
+    "Infrared reflectance": ("names a plastic", "The same bands as infrared absorption, with distorted shapes. Joins the main corpus with version 4."),
+    "Raman": ("names a plastic", "Joins the main corpus with version 4."),
     "DMA": ("narrows", "Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead."),
     "Evolved gas, infrared": ("names some plastics", "Names the gas a plastic gives off, such as hydrogen chloride from PVC and acetic acid from EVA. PE and PP both give plain hydrocarbons."),
     "Evolved gas, weight curve": ("narrows", "An ordinary TGA curve, taken together with the gas."),
@@ -42,11 +46,11 @@ ROLE = {  # technique: (role, why)
 
 def key(d):
     """What counts as the same material: the plastic's class for pyrolysis, the formula for the others (the name where there is none)."""
-    pyro = d.technique.str.startswith("Py") | d.technique.str.startswith("MALDI") | d.technique.str.startswith("GPC") | d.technique.str.startswith("NMR") | d.technique.str.startswith("UV") | d.technique.str.contains("^Near-inf|^DMA|^Evolved") | d.technique.str.contains("LIBS")
+    pyro = d.technique.str.startswith("Py") | d.technique.str.startswith("MALDI") | d.technique.str.startswith("GPC") | d.technique.str.startswith("NMR") | d.technique.str.startswith("UV") | d.technique.str.contains("^Near-inf|^DMA|^Evolved|^ToF|^Infrared|^Raman") | d.technique.str.contains("LIBS")
     name = d.formula.where(d.formula != "", d.material.str.lower())
     pool = d.material_label.str.startswith("other") | (d.material_label == "pigment or paint") | (d.material_label == "")  # pooled classes are not a material
     label = d.material_label.replace({"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE"})  # none of these techniques is asked for the grade
-    return label.where(pyro & ~pool, name).where(~d.material.isin(["blank", "mixture", "rock or mineral powder", "unknown waste plastic", "soil", "farm film, plastic not stated", "biodegradable film, plastic not stated", "black plastic, kind not stated", "alloy steel, grade not stated"]), "")
+    return label.where(pyro & ~pool, name).where(~d.material.isin(["blank", "mixture", "rock or mineral powder", "unknown waste plastic", "soil", "litter, plastic not stated", "farm film, plastic not stated", "biodegradable film, plastic not stated", "black plastic, kind not stated", "alloy steel, grade not stated"]), "")
 
 
 def rank(sim, keys, labs, i, wanted):
@@ -116,6 +120,16 @@ def sim_dma(d):
     return sim_curve(np.log10(on_grid(d, np.arange(-150, 251, 1.0))), 40, slope=True)
 
 
+def sim_sims(d):
+    """Cosine of the square roots of the peak heights, masses 12 to 200 without sodium and potassium."""
+    X = np.zeros((len(d), 201))
+    for i, (x, y) in enumerate(zip(d.x, d.y)):
+        k = (x >= 12) & (x <= 200) & ~np.isin(x, [23, 39])
+        X[i, x[k].astype(int)] = np.sqrt(y[k])
+    X /= np.linalg.norm(X, axis=1, keepdims=True)
+    return X @ X.T
+
+
 def value_baselines():
     """Density: nearest value of another laboratory. CHNS: nearest calculated composition; where carbon alone was measured, carbon alone counts."""
     rows = []
@@ -143,7 +157,7 @@ def value_baselines():
 def baselines(t):
     rows = value_baselines()
     ev = {"EELS, core loss": np.arange(0, 3000, 0.5), "EELS, low loss": np.arange(3, 100, 0.2)}
-    for name in ("Py-GC-MS, average of the run", "EELS, core loss", "EELS, low loss", "Optical constants (n, k)", "Near-infrared reflectance", "DMA", "Evolved gas, infrared"):
+    for name in ("Py-GC-MS, average of the run", "EELS, core loss", "EELS, low loss", "Optical constants (n, k)", "Near-infrared reflectance", "DMA", "Evolved gas, infrared", "ToF-SIMS, positive ions"):
         d = t[(t.technique == name) & t.measured].reset_index(drop=True)
         d["key"] = key(d)
         if name.startswith("Optical"):
@@ -154,6 +168,8 @@ def baselines(t):
             S = sim_near_infrared(d)
         elif name == "DMA":
             S = sim_dma(d)
+        elif name.startswith("ToF"):
+            S = sim_sims(d)
         elif name.startswith("Evolved"):  # one laboratory only: other samples stand in for other laboratories
             S = sim_curve(on_grid(d, np.arange(650, 3999, 2.0)), 40)
             d["laboratory"] = d.specimen

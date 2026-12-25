@@ -43,6 +43,11 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [glass_density](https://zenodo.org/records/17387446) | Composition and density of silicate glasses. Values from molecular dynamics are marked as calculated. | Gong, Olivetti | CC-BY-4.0 | yes |
 | [ea_ps_pe](https://zenodo.org/records/14860269) | Carbon content of PS and PE microplastics.  | Medina Faull, Taylor, Beaupré | CC-BY-4.0 | yes |
 | [hand_values]() | Densities and CHNS analyses read from tables in papers and application notes.  | named per row | see each row | no |
+| [kern2019](https://doi.org/10.1116/1.5096485) | ToF-SIMS reference spectra of 14 plastics, positive and negative ions. Surface Science Spectra 26, 025003. Read off the figures; for training here only, never shared. | Kern, Kern, Rohnke | copyright AVS | no |
+| [abmayr2006](Surface Science Spectra 13, 117 (2006)) | ToF-SIMS spectra of 25 polyolefins and other polymers, positive ions. Read off the figures, masses up to 200; for training here only, never shared. | Abmayr | copyright AVS | no |
+| [ramses](https://doi.org/10.14278/rodare.2448) | Multi-sensor spectral database of WEEE polymers (RAMSES polymer library). Its FX50 camera images (2.7 to 5.3 µm) are left out: the infrared spectrometer covers that range on the same pieces. Six of its 23 FENIX images are already in nir_hsi_types. | de Lima Ribeiro, Fuchs, Lorenz, Röder, Heitmann, Gloaguen | CC-BY-4.0 | yes |
+| [madlib](https://doi.org/10.4121/059551d3-2383-4e20-af2d-011c9a59d3ac) | MADLib, marine debris reflectance collected from 13 data sets. Its readme and record page state no licence, so for training here only, never shared. Paper: Earth Syst. Sci. Data 17, 7293 (2025). | Ohall, Bisson, Garaba, Rivero-Calle and the authors of the 13 sets | none found | no |
+| [epoxy_fatigue](Eur. J. Mech. A 2025, S0997-7538(25)00075-0) | DMA of a DGEBA epoxy, read off Fig. 9 of the paper.  | named in the paper | CC-BY-4.0 | yes |
 
 The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copied from the mass spectrum table; see data/molecules/SOURCES.md.
 
@@ -59,11 +64,11 @@ The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copie
 - **Atomic absorption (AAS)**: Published as concentrations, not as spectra. An elemental analysis can be compared with the known compositions of alloys and fillers instead.
 - **Small-angle X-ray and neutron scattering, micro-CT**: Open sets are about shape and structure of one sample, not a library of named materials.
 - **EBSD**: Open sets are large and cover a handful of phases (nickel, silicon, aluminium, steel, zirconium hydrides, quartz). EBSD names a phase by matching a pattern to a crystal structure, for which the structure library is there.
-- **ToF-SIMS**: No open set of plastics was found. The reference collection (Surface Science Spectra 26, 025003) isn't open; the open deposits are cells, fossils, inks and thin films.
+- **Other ToF-SIMS**: No open set of plastics was found; the open deposits are cells, fossils, inks and thin films. The two papers in agents/supplied.py were handed over as PDF, so their spectra are read off figures; the electronic files are still missing.
 - **Zenodo 11392841**: DMA of samples known only by number.
 - **Zenodo 25599402**: Melt rheology, not DMA.
 - **Zenodo 18864159**: Elemental analysis of sulfonated plastics, which are no longer the plastic itself.
 - **Zenodo 13377060**: River plastics whose number codes couldn't be matched to a material.
-- **Zenodo 23040141**: DMA of an epoxy resin; access to the files is restricted.
+- **Zenodo 23040141**: DMA of an epoxy resin; access to the files is restricted. One curve was read off the figure of its paper instead (epoxy_fatigue).
 - **NREL thermal analysis (figshare 24462004, 24593118, 24595626)**: Files of the instrument maker's own format (.tri).
 - **MDPI Polymers 18, 2628**: Its table gives PVC 68.5 % carbon and PP 73.7 %, which doesn't fit the formulas (38.4 and 85.6 %).
