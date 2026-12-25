@@ -1,4 +1,4 @@
-# The wide hyperparameter sweep, for the cluster. NOT RUN YET. Scored on dev sources only, each predicted without itself.
+# The wide hyperparameter sweep, for the cluster. Run on 25 December 2026, results/sweep/sweep_full.csv. Scored on dev sources only, each predicted without itself.
 task: sweep
 channels: [infrared, raman, dsc]
 cnn:

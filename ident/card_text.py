@@ -49,7 +49,7 @@ CARD = """# Identification card
 
 **Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in {{pair_irra}} of the held-out cases. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
 
-Corpus: version 3 of 2026-12-25 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Every number is one run with seed 0 on one 4-core machine, except the SIMULATED alloy limits, which come from a computing cluster (three seeds). The SYNTHETIC infrared limits were made with corpus version 2, whose reference spectra are nearly the same, and the cluster will redo them with more series.
+Corpus: version 3 of 2026-12-25 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster.
 
 ## Old corpus against new
 
@@ -108,6 +108,21 @@ So the tool uses a second-opinion rule: it answers only when the model is sure *
 (This was a separate training run, so the model rows differ from the operating-point table by a point or two.)
 
 It helps in both ways and cures neither. On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still names ABS as something else when ABS was never taught, and often PP too. In Raman nothing here rejects polystyrene, ABS or PMMA well once they are missing from training.
+
+### Five random starts
+
+The same training repeated with five seeds on the held-out sources, lowest to highest. The library search has no random part.
+
+{{seed_table}}
+
+- **The rule that both must agree is what holds.** Alone, the infrared model is right on 91 to 99 % of its answers, depending only on the random start. With the search as a second opinion it stays at 99 % every time.
+- Differences of 2 to 4 points between models are the random start, not progress.
+
+The full sweep, scored on development sources only:
+
+{{sweep_table}}
+
+The settings stay as they are. For infrared and Raman the setting in use is the best or within half a point of it. For DSC, boosting looks 3 points better, about what the random start alone moves it (4 points on the held-out set), and it is slightly worse on the mean over classes.
 
 ## Channel by channel
 
@@ -332,7 +347,7 @@ Percentages for spectra are shares of the *signal*, not weight. Turning one into
 
 ### Limit of detection: two polymers by infrared, SYNTHETIC
 
-Smallest share of the minor component found in 95 % of {{ir_series}} series, with 5 % false alarms, for the worse of two instruments. Mixtures bend: part of each sample is patchy, strong bands saturate, bands shift, baselines drift, and the unmixing references come from other laboratories.
+Smallest share of the minor component found in 95 % of {{ir_series}} series (three seeds together), with 5 % false alarms, for the worse of two instruments. One seed alone had PC on the second instrument, so those cells rest on 500 series there. Mixtures bend: part of each sample is patchy, strong bands saturate, bands shift, baselines drift, and the unmixing references come from other laboratories.
 
 One spectrum, components not known:
 
@@ -439,7 +454,7 @@ The shipped model is trained on every source, held-out ones included. The accura
 
 ## Limits of this card
 
-- One seed. The training repeated twice gave dev accuracies up to 3 points apart, so differences smaller than that between model settings mean nothing. Only four settings were compared here. The full sweep is a cluster job.
+- The model in the tool is one random start (seed 0). "Five random starts" shows how far others differ.
 - Preprocessing cuts 1850 to 2700 cm-1 to remove CO2, and the nitrile band at 2237 goes with it. That band is what separates ABS from PS.
 - The corpus labels cellulose acetate as cellulose, and one PS and PVC blend as PS. Both show up as "errors" in Raman.
 - Search or model was chosen on dev sources, where the model looked slightly better. On the held-out sources the search leads in infrared, reflectance and TGA and the model in Raman and DSC. I have not switched, because choosing on the test set would spoil it.

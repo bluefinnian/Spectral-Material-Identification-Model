@@ -101,7 +101,7 @@ ONE, SERIES = "least squares, identity unknown", "curve resolution (MCR-ALS), pa
 
 
 def lod(seed=0):
-    d = pd.read_csv(ROOT / f"results/ir_lod_SYNTHETIC_seed{seed}.csv")
+    d = pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC.csv")
     lev = [.02, .05, .1, .15, .2, .3, .4, .5]
     for kind, name, size in (("polymer pair", "lod_polymer_pairs_SYNTHETIC", (11, 4.4)), ("mineral filler", "lod_fillers_SYNTHETIC", (8, 2.8))):
         g = d[d.kind == kind]

@@ -2,7 +2,7 @@
 
 **Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 72 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 95 % of the held-out cases. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
 
-Corpus: version 3 of 2026-12-25 (29421 split records, 9c545164c330). All tables below are written by `ident/card.py` from the files in `results/`. Every number is one run with seed 0 on one 4-core machine, except the SIMULATED alloy limits, which come from a computing cluster (three seeds). The SYNTHETIC infrared limits were made with corpus version 2, whose reference spectra are nearly the same, and the cluster will redo them with more series.
+Corpus: version 3 of 2026-12-25 (29421 split records, 9c545164c330). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster.
 
 ## Old corpus against new
 
@@ -159,6 +159,35 @@ So the tool uses a second-opinion rule: it answers only when the model is sure *
 (This was a separate training run, so the model rows differ from the operating-point table by a point or two.)
 
 It helps in both ways and cures neither. On held-out infrared the rule answers 72 % of the records and is right on 99 % of those, and it is the answer the tool prints. It still names ABS as something else when ABS was never taught, and often PP too. In Raman nothing here rejects polystyrene, ABS or PMMA well once they are missing from training.
+
+### Five random starts
+
+The same training repeated with five seeds on the held-out sources, lowest to highest. The library search has no random part.
+
+| Channel | Answer from | Right if forced | Answers | Right when it answers |
+|---|---|---|---|---|
+| DSC | trained model alone | 74 % to 79 % | never answers | n/a |
+| Infrared | trained model alone | 75 % to 77 % | 70 % to 79 % | 91 % to 99 % |
+| Infrared | model and search agree | n/a | 69 % to 72 % | 99 % |
+| Raman | trained model alone | 72 % to 76 % | 49 % to 50 % | 99 % |
+| Raman | model and search agree | n/a | 48 % to 49 % | 99 % |
+| Reflectance | trained model alone | 66 % to 71 % | 29 % to 32 % | 100 % |
+| Reflectance | model and search agree | n/a | 29 % to 32 % | 100 % |
+| TGA | trained model alone | 52 % to 56 % | never answers | n/a |
+| infrared + raman + reflectance + dsc | all four spectra together | 95 % to 97 % | 84 % to 90 % | 99 % |
+
+- **The rule that both must agree is what holds.** Alone, the infrared model is right on 91 to 99 % of its answers, depending only on the random start. With the search as a second opinion it stays at 99 % every time.
+- Differences of 2 to 4 points between models are the random start, not progress.
+
+The full sweep, scored on development sources only:
+
+| Channel | Settings tried | Setting in use, dev sources | Best setting, dev sources | Best setting |
+|---|---|---|---|---|
+| Infrared | 12 | 89 % | 89 % | cnn {'width': 40, 'epochs': 18} |
+| Raman | 12 | 86 % | 86 % | cnn |
+| DSC | 5 | 48 % | 51 % | boosting |
+
+The settings stay as they are. For infrared and Raman the setting in use is the best or within half a point of it. For DSC, boosting looks 3 points better, about what the random start alone moves it (4 points on the held-out set), and it is slightly worse on the mean over classes.
 
 ## Channel by channel
 
@@ -566,35 +595,35 @@ Percentages for spectra are shares of the *signal*, not weight. Turning one into
 
 ### Limit of detection: two polymers by infrared, SYNTHETIC
 
-Smallest share of the minor component found in 95 % of 60 series, with 5 % false alarms, for the worse of two instruments. Mixtures bend: part of each sample is patchy, strong bands saturate, bands shift, baselines drift, and the unmixing references come from other laboratories.
+Smallest share of the minor component found in 95 % of 1500 series (three seeds together), with 5 % false alarms, for the worse of two instruments. One seed alone had PC on the second instrument, so those cells rest on 500 series there. Mixtures bend: part of each sample is patchy, strong bands saturate, bands shift, baselines drift, and the unmixing references come from other laboratories.
 
 One spectrum, components not known:
 
 | major \ minor | PE | PP | PS | PET | PVC | PA | PLA | PC | PU |
 |---|---|---|---|---|---|---|---|---|---|
-| **PE** |  | > 50 | > 50 | 50 | > 50 | 50 | 50 | 50 | > 50 |
-| **PP** | > 50 |  | > 50 | > 50 | > 50 | 40 | > 50 | 30 | > 50 |
+| **PE** |  | > 50 | > 50 | > 50 | > 50 | 40 | 50 | 40 | 50 |
+| **PP** | > 50 |  | > 50 | > 50 | > 50 | 40 | 50 | 30 | > 50 |
 | **PS** | > 50 | > 50 |  | 50 | > 50 | > 50 | > 50 | 40 | > 50 |
-| **PET** | > 50 | 40 | > 50 |  | > 50 | 30 | > 50 | 30 | > 50 |
-| **PVC** | > 50 | > 50 | > 50 | > 50 |  | 40 | 40 | 50 | > 50 |
-| **PA** | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 30 | > 50 |
-| **PLA** | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 50 | > 50 |
-| **PC** | > 50 | > 50 | 50 | 30 | > 50 | 50 | 30 |  | > 50 |
-| **PU** | 30 | > 50 | 40 | 50 | 40 | 50 | 30 | 30 |  |
+| **PET** | > 50 | 40 | > 50 |  | > 50 | 40 | > 50 | 40 | > 50 |
+| **PVC** | > 50 | > 50 | > 50 | > 50 |  | 40 | 50 | > 50 | > 50 |
+| **PA** | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 40 | > 50 |
+| **PLA** | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 30 | > 50 |
+| **PC** | > 50 | > 50 | > 50 | 30 | > 50 | 50 | 30 |  | > 50 |
+| **PU** | 40 | > 50 | 50 | 50 | > 50 | 40 | 50 | 30 |  |
 
 A series of nine blends of the same two materials, both known:
 
 | major \ minor | PE | PP | PS | PET | PVC | PA | PLA | PC | PU |
 |---|---|---|---|---|---|---|---|---|---|
-| **PE** |  | > 50 | > 50 | 15 | 15 | 15 | 15 | 20 | 15 |
-| **PP** | > 50 |  | 15 | 15 | 15 | 15 | 15 | 30 | 15 |
-| **PS** | 20 | 10 |  | 15 | 15 | 15 | 40 | 15 | 20 |
-| **PET** | 15 | 20 | 30 |  | 15 | 15 | 20 | 10 | 20 |
-| **PVC** | 20 | 30 | 50 | > 50 |  | 15 | > 50 | 40 | 30 |
-| **PA** | 15 | 20 | 40 | 20 | 20 |  | 30 | 15 | 15 |
-| **PLA** | 20 | 30 | 30 | 50 | 40 | 30 |  | > 50 | 15 |
+| **PE** |  | > 50 | 20 | 15 | 15 | 15 | 15 | 20 | 15 |
+| **PP** | > 50 |  | 30 | 15 | 30 | 15 | 20 | 30 | 15 |
+| **PS** | 50 | > 50 |  | 15 | 15 | 20 | 20 | 30 | 20 |
+| **PET** | 20 | 30 | 30 |  | 15 | 20 | 30 | 10 | 20 |
+| **PVC** | 20 | 20 | 15 | > 50 |  | 15 | > 50 | 30 | 30 |
+| **PA** | 20 | 15 | 40 | > 50 | 30 |  | 30 | 15 | 15 |
+| **PLA** | 20 | 30 | 30 | > 50 | 30 | 30 |  | > 50 | 15 |
 | **PC** | 20 | 20 | 30 | 50 | 30 | 30 | > 50 |  | 15 |
-| **PU** | 10 | 10 | 10 | > 50 | 15 | 15 | 10 | 15 |  |
+| **PU** | 10 | 15 | 15 | > 50 | 20 | 15 | 20 | 15 |  |
 
 ### Polymer with mineral filler by infrared, SYNTHETIC
 
@@ -607,15 +636,15 @@ One spectrum, components not known:
 | **PE** | 30 | 40 | > 50 |
 | **PS** | 30 | 30 | > 50 |
 | **PET** | 50 | 40 | > 50 |
-| **PVC** | 30 | > 50 | > 50 |
+| **PVC** | 40 | > 50 | > 50 |
 
 A series, both known:
 
 | major \ minor | calcite | talc | quartz |
 |---|---|---|---|
-| **PE** | 10 | 30 | 40 |
-| **PS** | 10 | 15 | 10 |
-| **PET** | 15 | 15 | > 50 |
+| **PE** | 10 | 30 | 50 |
+| **PS** | 10 | 10 | > 50 |
+| **PET** | 15 | 20 | > 50 |
 | **PVC** | > 50 | > 50 | > 50 |
 
 ### Two-phase alloys by diffraction, SIMULATED
@@ -641,14 +670,14 @@ The limits can only fall on the tested steps (0.5, 1, 2, 5, 10, 20, 30, 40 and 5
 
 | Mixture | Method | Pairs found at 50 % or below | Median limit, where found | Median rms error at 5 % | at 20 % | at 50 % |
 |---|---|---|---|---|---|---|
-| polymer pair | least squares, identity unknown | 79 of 128 | 30 % | 5 | 11 | 20 |
-| polymer pair | least squares, pair known | 88 of 128 | 35 % | 11 | 11 | 12 |
-| polymer pair | curve resolution (MCR-ALS), pair known | 119 of 128 | 15 % | 5 | 10 | 20 |
-| polymer pair | matrix factorisation (NMF), pair known | 120 of 128 | 15 % | 6 | 10 | 20 |
-| mineral filler | least squares, identity unknown | 7 of 12 | 30 % | 4 | 14 | 18 |
-| mineral filler | least squares, pair known | 7 of 12 | 40 % | 9 | 12 | 13 |
-| mineral filler | curve resolution (MCR-ALS), pair known | 8 of 12 | 15 % | 8 | 13 | 27 |
-| mineral filler | matrix factorisation (NMF), pair known | 8 of 12 | 20 % | 9 | 12 | 26 |
+| polymer pair | least squares, identity unknown | 74 of 128 | 40 % | 5 | 12 | 20 |
+| polymer pair | least squares, pair known | 81 of 128 | 40 % | 12 | 12 | 12 |
+| polymer pair | curve resolution (MCR-ALS), pair known | 115 of 128 | 15 % | 6 | 10 | 21 |
+| polymer pair | matrix factorisation (NMF), pair known | 116 of 128 | 20 % | 8 | 10 | 22 |
+| mineral filler | least squares, identity unknown | 7 of 12 | 40 % | 4 | 12 | 18 |
+| mineral filler | least squares, pair known | 6 of 12 | 40 % | 9 | 13 | 13 |
+| mineral filler | curve resolution (MCR-ALS), pair known | 7 of 12 | 15 % | 7 | 12 | 30 |
+| mineral filler | matrix factorisation (NMF), pair known | 6 of 12 | 17.5 % | 8 | 11 | 27 |
 
 - **Curve resolution (MCR-ALS) wins below about 20 %**, with matrix factorisation (NMF) close behind. Both need a series of blends and the names of the two materials.
 - **Least squares with the pair known is better near 50:50**, where the other two let the components drift into each other. It is also the only one of the three that works on a single spectrum.
@@ -791,7 +820,7 @@ The shipped model is trained on every source, held-out ones included. The accura
 
 ## Limits of this card
 
-- One seed. The training repeated twice gave dev accuracies up to 3 points apart, so differences smaller than that between model settings mean nothing. Only four settings were compared here. The full sweep is a cluster job.
+- The model in the tool is one random start (seed 0). "Five random starts" shows how far others differ.
 - Preprocessing cuts 1850 to 2700 cm-1 to remove CO2, and the nitrile band at 2237 goes with it. That band is what separates ABS from PS.
 - The corpus labels cellulose acetate as cellulose, and one PS and PVC blend as PS. Both show up as "errors" in Raman.
 - Search or model was chosen on dev sources, where the model looked slightly better. On the held-out sources the search leads in infrared, reflectance and TGA and the model in Raman and DSC. I have not switched, because choosing on the test set would spoil it.

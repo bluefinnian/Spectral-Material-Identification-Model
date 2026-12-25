@@ -175,6 +175,19 @@ def techniques():
     return out | dict(wx_all=len(w), wx_named=int(n.sum()), wx_right=int((n & (w.rank_elements == 1)).sum()), wx_first=int((w["rank"] == 1).sum()), wx_bare=int((w.answer != "ABSTAIN").sum()))
 
 
+def seeds():
+    """Five random starts of the training, and the full sweep on dev sources."""
+    t = pd.read_csv(ROOT / "results/seeds.csv")
+    r = lambda v: "n/a" if v.isna().all() else P(v.min()) if P(v.min()) == P(v.max()) else f"{P(v.min())} to {P(v.max())}"
+    lab = {"model": "trained model alone", "both agree": "model and search agree", "fusion": "all four spectra together"}
+    rows = [(NAMES.get(c, c), lab[m], r(g.accuracy), r(g.answered) if g.answered.any() else "never answers", r(g.right_when_answered)) for (c, m), g in t[t.method != "search"].groupby(["channel", "method"], sort=False) if m != "both agree" or g.answered.any()]
+    w = pd.read_csv(ROOT / "results/sweep/sweep_full.csv")
+    best = w.sort_values("source_mean_accuracy", ascending=False).groupby("channel").first()
+    used = {"infrared": "cnn", "raman": "cnn", "dsc": "trees"}
+    s = [(NAMES[c], int((w.channel == c).sum()), P(w[(w.channel == c) & (w.model == m)].source_mean_accuracy.iloc[-1 if c == "dsc" else 0]), P(best.source_mean_accuracy[c]), f"{best.model[c]} {best.options[c]}".replace("{}", "").strip()) for c, m in used.items()]
+    return dict(seed_table=md(rows, ["Channel", "Answer from", "Right if forced", "Answers", "Right when it answers"]), sweep_table=md(s, ["Channel", "Settings tried", "Setting in use, dev sources", "Best setting, dev sources", "Best setting"]))
+
+
 def metals():
     """Counts of the free-cell route on alloys not seen before, from ident/metal_report.py."""
     m = json.loads((ROOT / "results/metals_summary.json").read_text())["held out, alloys and metals"]
@@ -253,7 +266,7 @@ def split_source(c, source, seed):
 
 def main(seed=0):
     R, f = load(seed), json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())
-    d = pd.read_csv(ROOT / f"results/ir_lod_SYNTHETIC_seed{seed}.csv")
+    d = pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC.csv")
     x = pd.read_csv(ROOT / "results/xrd_lod_SIMULATED.csv")
     iv = json.loads((ROOT / f"results/ir_interval_SYNTHETIC_seed{seed}.json").read_text())
     B = {c: band_table(c) for c in ("infrared", "raman")}
@@ -297,7 +310,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= techniques() | more_numbers() | metals() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= techniques() | more_numbers() | metals() | seeds() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():
