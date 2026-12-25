@@ -53,6 +53,7 @@ Start with [reports/summary.md](reports/summary.md). `fa/` holds the application
 | `reports/fracture_card.md` | recall, confusion matrix, calibration, off-topic test |
 | `fa/rules.csv` | the root cause rules, each with its source and a quote. The 17 PubMed Central quotes were compared with the article text. The quotes of R01, R03, R04 and R14 were read through a web page reader and not compared with the original file. Edit it in a spreadsheet |
 | `cases/` | three demonstration cases. `case.json` says what the submitter told us, `analysis/trace.csv` ties every claim to a file |
+| `reports/new_labs.md` | a one-time check on published spectra from new laboratories. It is not the blind test |
 | `blind/PROTOCOL.md` | the blind test. Read it before measuring anything |
 
 Train the classifier: put the NFFA-EUROPE images in a folder, then `python -m fa.train --offtopic FOLDER` (about 7 minutes on 4 cores) and `python -m fa.train --final --holdout PMC12525770,PMC9459718`. `models/` is not in git. The spectra of cases C1 and C3 are in the corpus, so their reports use an identifier built without those two studies: `python -m ident.build --without pc_fibres,pmc_13280842 --out models/identify_demo.pkl`. After new identifiers, run `python -m fa.ident_facts`, `fa.score`, `fa.report` for each case and `fa.summary`, all before the blind test is frozen.

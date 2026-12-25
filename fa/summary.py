@@ -6,6 +6,7 @@ import pandas as pd
 from . import ident_facts as ident
 from .blind import status
 from .fracture import CLASSES, NAMES, ROOT
+from .new_labs_report import facts
 from .report import pct
 from .score import SHORT
 
@@ -39,12 +40,13 @@ def content():
     blind = ("**The blind test has not been run: no part has been collected or measured, so there is no accuracy on real parts to report.** The protocol, the metrics, the answer key form and the scoring script are fixed and in the repo. Until the 20 parts are scored, nothing below shows that the tool works on a real broken part."
              if st == "PENDING" else f"**Blind test: {st}.** Every miss is listed in blind/result.json.")
     kap = "Agreement with a second person (Cohen's kappa) is pending. Label 1 was made by Claude, an AI model." if k["status"] == "PENDING" else f"Cohen's kappa with a second person on 50 crops is {k['kappa']:.2f} ({k['interval_95'][0]:.2f} to {k['interval_95'][1]:.2f}). Label 1 was made by Claude, an AI model."
-    t = ident.tool()
+    t = ident.tool(); f = facts(); n, bio = f["known"], f["by_set"]["zenodo 4004763", "infrared"]
     return dict(
         blind=blind, corpus=ident.corpus(),
         held=ident.held_out(), held_note="Accuracy if forced to answer, on laboratories the tool never saw, with 95 % intervals. TGA had too few curves, so each source was left out in turn. The intervals of model and search overlap in every channel, so for spectra the tool answers only where both agree: "
                   f"it then answers {t['Infrared'][0]} of held-out infrared and {t['Raman'][0]} of Raman cases, right on {t['Infrared'][1]} and {t['Raman'][1]} of those. That rule was set after a first look at these laboratories, and one odd laboratory can move the figure by ten points. DSC and TGA never name a material without a spectrum. "
-                  f"Materials it was never taught are its weak spot: it stays silent on {t['Infrared'][2]} of them in infrared and {t['Raman'][2]} in Raman, and names the rest wrongly.",
+                  f"Materials it was never taught are its weak spot: it stays silent on {t['Infrared'][2]} of them in infrared and {t['Raman'][2]} in Raman, and names the rest wrongly. "
+                  f"**A later one-time check on {len({a for a, _ in f['by_set']})} new published sets** gave {n['spectra']} spectra of known plastics: it named {n['named_share']}, {n['right']} of {n['named']} right, but on shop products sold as bioplastics only {bio['named_share']}, {bio['right']} of {bio['named']} right ([details](new_labs.md)).",
         frac=f"{s['crops']} crops from {s['specimens']} specimens, papers or test series, five folds with none of them on both sides. Forced to choose, the classifier is right on {p(s['accuracy_forced'])} ({100 * s['accuracy_interval'][0]:.0f} to {100 * s['accuracy_interval'][1]:.0f} %). Allowed to abstain, it names a mode for {p(s['answered_when_mode_visible'])} of the crops that show one and is right {p(s['precision_answered'])} of the time when it does. "
              f"**On a laboratory it had never seen it did much worse:** on {s['new_lab']['crops']} nylon crops the earlier model was right on {p(s['new_lab']['forced'])} when forced, and on {s['new_lab']['named_right']} of the {s['new_lab']['named']} it named. Those crops are now in the training set. "
              f"Fine-tuning brought {'no gain' if s['probe_accuracy'] >= s['accuracy_forced'] else 'a gain'}: a simple classifier on the untouched network gets {p(s['probe_accuracy'])}. It stays silent on {p(s['offtopic_abstained'])} of {s['offtopic_images']:,} off-topic SEM images. {kap}",
@@ -121,8 +123,8 @@ def pdf(c, path):
     pic.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("LEFTPADDING", (0, 0), (0, 0), 0)]))
     box = Table([[par(c["blind"])]], colWidths=[W]); box.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#fff4d6")), ("BOX", (0, 0), (-1, -1), .6, colors.HexColor("#d9a400")), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]))
     out = [Paragraph("Material and failure identification: summary", ParagraphStyle("t", parent=P, fontName="Helvetica-Bold", fontSize=16, leading=21)), box,
-           par("Identification on instruments it has never seen", H), tab("held", [.16, .22, .22, .40]), Spacer(1, 4), par(c["held_note"] + " " + c["corpus"]),
-           par("Fracture mode", H), par(c["frac"]), tab("matrix", [.18, .085, .095, .13, .085, .1, .1, .115, .11], diag), Spacer(1, 4), par("Rows are label 1, columns the tool's answer when it may abstain. " + c["frac_note"]), pic, PageBreak(),
+           par("Identification on instruments it has never seen", H), tab("held", [.16, .22, .22, .40]), Spacer(1, 4), par(re.sub(r"\[(.+?)\]\(.+?\)", "reports/new_labs.md", c["held_note"]) + " " + c["corpus"]),
+           par("Fracture mode", H), par(c["frac"]), tab("matrix", [.18, .085, .095, .13, .085, .1, .1, .115, .11], diag), Spacer(1, 4), par("Rows are label 1, columns the tool's answer when it may abstain. " + c["frac_note"]), PageBreak(), pic,
            par("How much of a second material it can see", H), tab("lod", [.136] + [.072] * 12, good), Spacer(1, 4), par(c["lod_note"] + " Shaded: 30 % or less. Empty: not simulated."),
            par("Three worked cases", H), tab("cases", [.25, .18, .2, .24, .13]), Spacer(1, 4), par(c["cases_note"]), par("What needs people", H)] + [par(f"{i}. {x}") for i, x in enumerate(c["people"], 1)]
 

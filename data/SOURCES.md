@@ -567,3 +567,17 @@ Looked at and not used: NiTi wire fatigue overviews (Zenodo 14653769, CC BY 4.0,
 | C2 | two SEM images | Figures 7 and 8 of doi:10.3390/ma18194487 | CC BY 4.0 |
 | C3 | infrared and TGA curves | doi:10.1021/acsomega.6c00738 | CC BY 4.0 |
 | C3 | SEM image | Figure 12 of doi:10.3390/polym14173466 | CC BY 4.0 |
+
+## Spectra used only for the one-time check on new laboratories
+
+Downloaded 2026-12-25. None of them is in the corpus or in any training set, and no file of theirs is in this repo. Rules and result: `reports/new_labs_rules.md` and `reports/new_labs.md`. The licence is the one the record states.
+
+| Record | Licence | Used |
+|---|---|---|
+| https://zenodo.org/records/19407211 | cc-by-4.0 | infrared of LDPE, PET, PP and titania |
+| https://zenodo.org/records/4004763 (doi:10.1016/j.envint.2020.106066) | cc-by-4.0 | `FTIR_data.zip` only |
+| https://data.mendeley.com/datasets/tnzb85wcdh/1 | CC BY 4.0 | infrared of polypropylene grids |
+| https://data.mendeley.com/datasets/gx9mbxvnf2/2 | CC BY 4.0 | infrared, Raman and DSC of PET filaments |
+| https://zenodo.org/records/18306167 | cc-by-4.0 | one Raman curve of polystyrene |
+| https://data.mendeley.com/datasets/kpygrf9fg6/2 | CC BY 4.0 | Raman of standard plastics and weathered debris |
+| https://data.mendeley.com/datasets/s4g2y7c7c7/2 (doi:10.1021/acs.est.3c04851) | CC BY 4.0 | `Flooring_SI6_Rawdata_ATR-FTIR.zip` only |
