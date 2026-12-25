@@ -34,17 +34,17 @@ Classes and sources overlap: most intergranular, fatigue and brittle-plastic cro
 
 | main \ second | PE | PP | PS | PET | PVC | PA | PLA | PC | PU | calcite | talc | quartz |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| PE |  | > 50 | > 50 | 50 | > 50 | 50 | 50 | 50 | > 50 | 30 | 40 | > 50 |
-| PP | > 50 |  | > 50 | > 50 | > 50 | 40 | > 50 | 30 | > 50 |  |  |  |
+| PE |  | > 50 | > 50 | > 50 | > 50 | 40 | 50 | 40 | 50 | 30 | 40 | > 50 |
+| PP | > 50 |  | > 50 | > 50 | > 50 | 40 | 50 | 30 | > 50 |  |  |  |
 | PS | > 50 | > 50 |  | 50 | > 50 | > 50 | > 50 | 40 | > 50 | 30 | 30 | > 50 |
-| PET | > 50 | 40 | > 50 |  | > 50 | 30 | > 50 | 30 | > 50 | 50 | 40 | > 50 |
-| PVC | > 50 | > 50 | > 50 | > 50 |  | 40 | 40 | 50 | > 50 | 30 | > 50 | > 50 |
-| PA | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 30 | > 50 |  |  |  |
-| PLA | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 50 | > 50 |  |  |  |
-| PC | > 50 | > 50 | 50 | 30 | > 50 | 50 | 30 |  | > 50 |  |  |  |
-| PU | 30 | > 50 | 40 | 50 | 40 | 50 | 30 | 30 |  |  |  |  |
+| PET | > 50 | 40 | > 50 |  | > 50 | 40 | > 50 | 40 | > 50 | 50 | 40 | > 50 |
+| PVC | > 50 | > 50 | > 50 | > 50 |  | 40 | 50 | > 50 | > 50 | 40 | > 50 | > 50 |
+| PA | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 40 | > 50 |  |  |  |
+| PLA | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 30 | > 50 |  |  |  |
+| PC | > 50 | > 50 | > 50 | 30 | > 50 | 50 | 30 |  | > 50 |  |  |  |
+| PU | 40 | > 50 | 50 | 50 | > 50 | 40 | 50 | 30 |  |  |  |  |
 
-Smallest share of the column material found in the row material in 95 % of mixtures, in per cent of the infrared signal, one spectrum, components unknown. **All of it is SYNTHETIC**: mixed on a computer from pure spectra of corpus version 2. The filler spectra were taken in reflection, so the last three columns say nothing about ATR. A single spectrum of a real blend will usually name only the main component.
+Smallest share of the column material found in the row material in 95 % of mixtures, in per cent of the infrared signal, one spectrum, components unknown. **All of it is SYNTHETIC**: mixed on a computer from pure spectra of corpus version 3, 1,500 mixtures for each share and pair on each instrument (500 for PC on one). The filler spectra were taken in reflection, so the last three columns say nothing about ATR. A single spectrum of a real blend will usually name only the main component.
 
 ## Three worked cases
 

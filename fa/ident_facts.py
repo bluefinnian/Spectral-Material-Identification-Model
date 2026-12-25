@@ -48,7 +48,7 @@ def tga_classes():
 
 def limits():
     """One spectrum, components unknown, SYNTHETIC: the worse of the instruments, None when not found at 50 per cent."""
-    d = pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC_seed0.csv")
+    d = pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC.csv")
     d = d[d.method == "least squares, identity unknown"]
     return [(k, a, b, None if g.limit_of_detection.isna().any() else round(100 * g.limit_of_detection.max(), 1)) for (k, a, b), g in d.groupby(["kind", "major", "minor"])]
 
