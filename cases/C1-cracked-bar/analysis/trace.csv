@@ -1,0 +1,46 @@
+claim,file,field,sha256
+"Plastic test bars, cracked in a plasticiser oil",case.json,title,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+"Demonstration, not a real customer case. The curve and the images are real, published measurements of polycarbonate, but they come from two laboratories and two different specimens. The curve is in the corpus, so the identifier used here was built without its whole study. The images were not used in training.",case.json,demonstration,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+"PC, probability over 99 %.",analysis/identification.json,answer,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+"Crazing-led brittle fracture of a plastic, probability 92 %.",analysis/fracture.json,probability,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+Environmental stress cracking: a chemical and a standing stress together open crazes that no load alone would open.,analysis/cause.json,rule.mechanism,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
+"Keep that chemical off the part, or approve one by a stressed-coupon test; lower assembly and moulded-in stress; if contact cannot be avoided, use a semicrystalline resin.",analysis/cause.json,rule.change,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
+MODERATE,analysis/confidence.json,level,6b5f8db5c7033198c9a5693d4291325f16faa9753837bf97d869db92020d9cb9
+"The authors ran an environmental stress cracking test in dioctyl phthalate, so the true cause is known: environmental stress cracking (doi:10.3390/polym14173693).",case.json,known_outcome,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+"Test bars of polycarbonate with 0.5 % titania, held in bending with dioctyl phthalate on the surface until they broke (images). The infrared spectrum is from a polycarbonate fibre mat of another study. The submitter gave the tool no material.",case.json,part,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+Context given to the rule table: load static; plasticizer.,case.json,context,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+"Polycarbonate fibre mat, Thermo Nicolet iS5, record pc_fibres:c9bdc4a0a32a2697f1e3, https://zenodo.org/records/23808798, CC BY 4.0.",case.json,measurements.infrared,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+Curve as recorded in ftir.csv.,ftir.csv,,4a91892dfab69349f5ea50866c326e4a633048a4566517b46197d3cfd2486e5d
+On its own this measurement names PC.,analysis/identification.json,per_channel.infrared.answer,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+"Bands that fit PC: 1190 cm-1, C-O stretch of the carbonate; 1772 cm-1, carbonate C=O stretch.",analysis/identification.json,per_channel.infrared.bands,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+"Published band positions, compared without any library spectrum, point to PC. That table covers 22 materials and does not change the answer.",analysis/identification.json,per_channel.infrared.table_lookup,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+over 99 %,analysis/identification.json,ranked.0,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+below 1 %,analysis/identification.json,ranked.1,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+below 1 %,analysis/identification.json,ranked.2,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+below 1 %,analysis/identification.json,ranked.3,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+below 1 %,analysis/identification.json,ranked.4,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+"PC over 99 %, silicone below 1 %, calcite below 1 %",analysis/identification.json,per_channel.infrared.ranked,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+"PC 0.97, PET 0.42, PP 0.41",analysis/identification.json,per_channel.infrared.library_search,f6c558f129595098b23960baf026694058a0442187339d74e1f8800bd30b839c
+"Middle of the fracture surface. Figure 10 (c) of doi:10.3390/polym14173693, CC BY 4.0, cropped.",sem_middle.jpg,,1d87ab172241d10950465265b5f050e056cbb86119f6e4d56f5d61e110b421c8
+Crazing-led brittle fracture of a plastic,analysis/fracture.json,images.0.answer,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+92 %,analysis/fracture.json,images.0.ranked.0,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+5 %,analysis/fracture.json,images.0.ranked.1,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+1 %,analysis/fracture.json,images.0.ranked.2,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+1 %,analysis/fracture.json,images.0.ranked.3,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+"Edge that was in contact with the oil. Figure 10 (a) of the same paper, cropped.",sem_edge.jpg,,05abb9cd8c25edcbb28c26ff19821908febdd344b6ded25916304f313252cc78
+Cannot tell,analysis/fracture.json,images.1.answer,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+32 %,analysis/fracture.json,images.1.ranked.0,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+28 %,analysis/fracture.json,images.1.ranked.1,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+24 %,analysis/fracture.json,images.1.ranked.2,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+8 %,analysis/fracture.json,images.1.ranked.3,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
+Rule R01 applies. It asks for material: PC or PMMA or PS or ABS; mode: crazing-led brittle fracture; context: solvent or cleaner or oil or plasticizer or alcohol.,analysis/cause.json,rule,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
+"Source: ASM chapter on environmental stress cracking (The Madison Group), p. 367: “a mechanism of fracture that results from the simultaneous and synergistic exposure of a plastic to chemical and stress”",analysis/cause.json,rule.quote,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
+"Other causes are possible if the part also met one of these, which the case file does not mention: steam (rule R03); weld line (rule R12).",analysis/cause.json,would_need,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
+Not measured: Raman spectrum; reflectance spectrum; DSC curve; TGA curve; diffraction pattern; elemental composition (EDS or XRF); molecular weight; hardness or tensile test; stress on the part in service. Nothing was filled in from a library for these.,case.json,,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
+The identifier often names a material it was never taught: in the held-out test it stayed silent on 80 % of untaught infrared spectra and 91 % of untaught Raman spectra.,analysis/method_facts.json,statements.identify_unknown,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"On instruments it had not seen, the trained model was not clearly better than a plain library search for spectra, so it answers only where both agree. It then answered 72 % of the infrared cases and 48 % of the Raman cases, and 99 % and 99 % of those answers were right. That rule was set after a first look at these instruments, and one odd laboratory can move the figure by ten points.",analysis/method_facts.json,statements.identify_instrument,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"One infrared spectrum usually misses a blend and names its main component. For most pairs the second plastic must reach 30 to 50 % or more to be found, and that limit comes from synthetic mixtures only.",analysis/method_facts.json,statements.mixture,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"The fracture classifier was right on 90 % of the crops for which it named a mode, on specimens it had not seen, and it named a mode for 38 % of the crops that show one. On 36 crops from a laboratory that was in no training data, an earlier version was right on only 33 % when forced to choose.",analysis/method_facts.json,statements.fracture_score,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"Its training labels were made by one labeller, an AI model. Agreement with a second person has not been measured yet.",analysis/method_facts.json,statements.fracture_labels,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"The cause is looked up in a table and is a likely mechanism, not a proof. It is only as good as the history the submitter gave.",analysis/method_facts.json,statements.rules,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"The blind test on parts of known material has not been scored yet, so the overall accuracy of this report on real parts is unknown.",analysis/method_facts.json,statements.blind,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295

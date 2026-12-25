@@ -1,0 +1,51 @@
+{
+ "crops": 661,
+ "specimens": 188,
+ "accuracy_forced": 0.7534039334341907,
+ "accuracy_interval": [
+  0.7083004385964913,
+  0.7930144107760999
+ ],
+ "balanced_forced": 0.7761729681167665,
+ "probe_accuracy": 0.7579425113464447,
+ "largest_class": 0.41906202723146746,
+ "precision_answered": 0.8957055214723927,
+ "precision_interval": [
+  0.8053068612803126,
+  0.9555637254901961
+ ],
+ "answered_when_mode_visible": 0.3828125,
+ "abstained_when_label_cannot_tell": 0.9422382671480144,
+ "ece": 0.0584167927382753,
+ "offtopic_abstained": 0.9489589530041642,
+ "offtopic_images": 1681,
+ "kappa": "PENDING",
+ "recall_forced": {
+  "dimple": 0.9391891891891891,
+  "cleavage": 0.7818181818181819,
+  "intergranular": 0.8636363636363636,
+  "fatigue": 0.8113207547169812,
+  "polymer_brittle": 0.6491228070175439,
+  "polymer_ductile": 0.7346938775510204,
+  "cannot_tell": 0.6534296028880866
+ },
+ "recall_answered": {
+  "dimple": 0.6351351351351351,
+  "cleavage": 0.2,
+  "intergranular": 0.45454545454545453,
+  "fatigue": 0.20754716981132076,
+  "polymer_brittle": 0.17543859649122806,
+  "polymer_ductile": 0.20408163265306123,
+  "cannot_tell": 0.9422382671480144
+ },
+ "depositor_agreement": 1.0,
+ "depositor_crops": 148,
+ "new_lab": {
+  "crops": 36,
+  "specimens": 12,
+  "forced": 0.3333333333333333,
+  "named": 6,
+  "named_right": 3,
+  "showing": 20
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "answer": "polymer_brittle",
+ "probability": 0.923,
+ "best_image": "sem_middle.jpg",
+ "reason": "1 of 2 images named it",
+ "images": [
+  {
+   "file": "sem_middle.jpg",
+   "answer": "polymer_brittle",
+   "reason": "",
+   "ranked": [
+    [
+     "polymer_brittle",
+     0.923
+    ],
+    [
+     "cannot_tell",
+     0.054
+    ],
+    [
+     "cleavage",
+     0.014
+    ],
+    [
+     "polymer_ductile",
+     0.006
+    ],
+    [
+     "dimple",
+     0.001
+    ],
+    [
+     "fatigue",
+     0.001
+    ],
+    [
+     "intergranular",
+     0.001
+    ]
+   ],
+   "distance": 0.559,
+   "distance_limit": 0.625,
+   "p_min": 0.91,
+   "model": {
+    "crops": 657,
+    "specimens": 186,
+    "left_out": [
+     "PMC12525770",
+     "PMC9459718"
+    ],
+    "seed": 0
+   }
+  },
+  {
+   "file": "sem_edge.jpg",
+   "answer": "cannot_tell",
+   "reason": "the best guess, crazing-led brittle fracture of a plastic, has a probability of 32%, below the 91% the tool needs",
+   "ranked": [
+    [
+     "polymer_brittle",
+     0.323
+    ],
+    [
+     "cannot_tell",
+     0.279
+    ],
+    [
+     "fatigue",
+     0.237
+    ],
+    [
+     "polymer_ductile",
+     0.075
+    ],
+    [
+     "cleavage",
+     0.057
+    ],
+    [
+     "intergranular",
+     0.023
+    ],
+    [
+     "dimple",
+     0.006
+    ]
+   ],
+   "distance": 0.616,
+   "distance_limit": 0.625,
+   "p_min": 0.91,
+   "model": {
+    "crops": 657,
+    "specimens": 186,
+    "left_out": [
+     "PMC12525770",
+     "PMC9459718"
+    ],
+    "seed": 0
+   }
+  }
+ ]
+}

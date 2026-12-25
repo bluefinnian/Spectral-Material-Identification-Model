@@ -1,0 +1,30 @@
+{
+ "material": "steel",
+ "material_basis": "stated by the submitter",
+ "rule": {
+  "id": "R15",
+  "applies_to": "steel",
+  "mixture": "",
+  "mode": "intergranular",
+  "load": "",
+  "context": "wet steam|fretting",
+  "mechanism": "Stress corrosion cracking of hard steel in wet steam, often from a fretting pit",
+  "change": "Look for pits at the origin; remove the fretting; use a tougher, softer temper; shorten the inspection interval",
+  "source": "Locking pins of a 600 MW steam turbine, PMC12525770",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12525770/",
+  "quote": "primarily caused by the combined effects of fretting wear and stress corrosion cracking"
+ },
+ "others": [],
+ "would_need": [
+  {
+   "id": "R14",
+   "word": "plating|pickling|cathodic protection"
+  },
+  {
+   "id": "R16",
+   "word": "tempered 425-565 C"
+  }
+ ],
+ "mixture": [],
+ "residue_percent": null
+}

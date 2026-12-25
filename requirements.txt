@@ -17,3 +17,6 @@ torch
 pyyaml
 matplotlib
 lxml
+torchvision
+opencv-python-headless
+reportlab

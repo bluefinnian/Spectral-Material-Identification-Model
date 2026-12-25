@@ -1,0 +1,53 @@
+{
+ "answer": "cannot_tell",
+ "reason": "the features in the image do not settle it",
+ "images": [
+  {
+   "file": "sem.jpg",
+   "answer": "cannot_tell",
+   "reason": "the features in the image do not settle it",
+   "ranked": [
+    [
+     "cannot_tell",
+     0.641
+    ],
+    [
+     "polymer_brittle",
+     0.186
+    ],
+    [
+     "intergranular",
+     0.096
+    ],
+    [
+     "fatigue",
+     0.053
+    ],
+    [
+     "cleavage",
+     0.016
+    ],
+    [
+     "polymer_ductile",
+     0.007
+    ],
+    [
+     "dimple",
+     0.002
+    ]
+   ],
+   "distance": 0.484,
+   "distance_limit": 0.625,
+   "p_min": 0.91,
+   "model": {
+    "crops": 657,
+    "specimens": 186,
+    "left_out": [
+     "PMC12525770",
+     "PMC9459718"
+    ],
+    "seed": 0
+   }
+  }
+ ]
+}

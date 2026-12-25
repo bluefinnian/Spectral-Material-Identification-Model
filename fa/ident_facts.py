@@ -1,0 +1,61 @@
+"""What the identification card says, read from its tables, so that no accuracy is typed into a report by hand.
+
+  python -m fa.ident_facts      # rewrites blind/lod_matrix.csv from the mixture benchmark; after a freeze this file may not change
+"""
+import csv, json, re
+
+import pandas as pd
+
+from .fracture import ROOT
+
+CHANNELS = ("Infrared", "Raman", "Reflectance", "DSC", "TGA")
+
+
+def rows():
+    for line in (ROOT / "reports/ident_card.md").read_text().splitlines():
+        if line.startswith("|"):
+            yield [x.strip().replace("**", "") for x in line.strip().strip("|").split("|")]
+
+
+def held_out():
+    """[channel, library search, trained model, records / specimens / sources] on held-out sources."""
+    t = {}
+    for c in rows():
+        if len(c) == 7 and c[0] in CHANNELS and c[1] in ("library search", "trained model") and c[6].count("/") == 2:
+            t.setdefault(c[0], {"n": c[6]})[c[1]] = c[3]
+    if set(t) != set(CHANNELS):
+        raise SystemExit(f"reports/ident_card.md: score table found for {sorted(t)} only")
+    return [[k, v["library search"], v["trained model"], v["n"]] for k, v in t.items()]
+
+
+def tool():
+    """{channel: (answers known materials, right when it answers, silent on untaught ones)} for the rule the tool uses, on held-out sources."""
+    t = {c[0]: (c[3], c[4], c[5].split(" of ")[0]) for c in rows() if len(c) == 6 and c[1:3] == ["held out", "both agree"]}
+    if not {"Infrared", "Raman"} <= set(t):
+        raise SystemExit("reports/ident_card.md: no held-out rows for the second-opinion rule")
+    return t
+
+
+def corpus():
+    m = re.search(r"Corpus: version (\d+) of ([\d-]+) \((\d+) split records, (\w+)\)", (ROOT / "reports/ident_card.md").read_text())
+    return f"Corpus version {m[1]} ({m[2]}, {int(m[3]):,} split records, {m[4]})."
+
+
+def tga_classes():
+    s = (ROOT / "reports/ident_card.md").read_text().split("### TGA")[1]
+    return re.search(r"Classes: (.+?)\.", s)[1].split(", ")
+
+
+def limits():
+    """One spectrum, components unknown, SYNTHETIC: the worse of the instruments, None when not found at 50 per cent."""
+    d = pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC_seed0.csv")
+    d = d[d.method == "least squares, identity unknown"]
+    return [(k, a, b, None if g.limit_of_detection.isna().any() else round(100 * g.limit_of_detection.max(), 1)) for (k, a, b), g in d.groupby(["kind", "major", "minor"])]
+
+
+if __name__ == "__main__":
+    if (ROOT / "blind/frozen.json").exists():
+        raise SystemExit("the blind test is frozen")
+    with (ROOT / "blind/lod_matrix.csv").open("w", newline="") as h:
+        w = csv.writer(h, lineterminator="\n"); w.writerow(["kind", "major", "minor", "limit_percent"]); w.writerows([k, a, b, "" if v is None else v] for k, a, b, v in limits())
+    print(json.dumps(dict(tool=tool(), corpus=corpus(), limits=len(limits()))))

@@ -1,0 +1,198 @@
+{
+ "per_channel": {
+  "infrared": {
+   "answer": "PC",
+   "reason": "",
+   "ranked": [
+    [
+     "PC",
+     0.996
+    ],
+    [
+     "silicone",
+     0.001
+    ],
+    [
+     "calcite",
+     0.001
+    ],
+    [
+     "POM",
+     0.0
+    ],
+    [
+     "PLA",
+     0.0
+    ]
+   ],
+   "library_search": [
+    [
+     "PC",
+     0.966
+    ],
+    [
+     "PET",
+     0.425
+    ],
+    [
+     "PP",
+     0.405
+    ]
+   ],
+   "nearest_record": "ftir_platereader:d92900a73bf538cfd676",
+   "nearest_correlation": 0.966,
+   "read_as": "absorbance",
+   "bands": [
+    {
+     "table_cm1": 1186,
+     "found_cm1": 1190.0,
+     "relative_height": 1.0,
+     "assignment": "C-O stretch of the carbonate",
+     "points_to": [
+      "PC"
+     ]
+    },
+    {
+     "table_cm1": 1201,
+     "found_cm1": 1190.0,
+     "relative_height": 1.0,
+     "assignment": "CF2 asymmetric stretch",
+     "points_to": [
+      "PTFE"
+     ]
+    },
+    {
+     "table_cm1": 1166,
+     "found_cm1": 1160.0,
+     "relative_height": 0.99,
+     "assignment": "CH bending and CH3 rocking",
+     "points_to": [
+      "PP"
+     ]
+    },
+    {
+     "table_cm1": 1768,
+     "found_cm1": 1772.0,
+     "relative_height": 0.47,
+     "assignment": "carbonate C=O stretch",
+     "points_to": [
+      "PC"
+     ]
+    },
+    {
+     "table_cm1": 1010,
+     "found_cm1": 1010.0,
+     "relative_height": 0.47,
+     "assignment": "Si-O stretch of the talc sheet",
+     "points_to": [
+      "talc"
+     ]
+    },
+    {
+     "table_cm1": 840,
+     "found_cm1": 830.0,
+     "relative_height": 0.37,
+     "assignment": "CH2 rocking and C-CH3 stretch of the isotactic helix",
+     "points_to": [
+      "PP"
+     ]
+    },
+    {
+     "table_cm1": 1492,
+     "found_cm1": 1502.0,
+     "relative_height": 0.35,
+     "assignment": "aromatic ring stretch",
+     "points_to": [
+      "PS",
+      "ABS"
+     ]
+    },
+    {
+     "table_cm1": 1094,
+     "found_cm1": 1082.0,
+     "relative_height": 0.35,
+     "assignment": "C-O stretch",
+     "points_to": [
+      "PET"
+     ]
+    }
+   ],
+   "table_lookup": {
+    "answer": "PC",
+    "best": "PC",
+    "materials_in_table": [
+     "ABS",
+     "EVA",
+     "PA",
+     "PC",
+     "PCL",
+     "PE",
+     "PEEK",
+     "PET",
+     "PHB",
+     "PLA",
+     "PMMA",
+     "PP",
+     "PS",
+     "PTFE",
+     "PVC",
+     "PVDF",
+     "calcite",
+     "cellulose",
+     "huntite",
+     "hydromagnesite",
+     "kaolinite",
+     "quartz"
+    ]
+   },
+   "mixture": {
+    "reads_as_mixture": false,
+    "components": [
+     {
+      "component": "PC",
+      "signal_share": 0.41,
+      "interval_90": [
+       0.0,
+       0.89
+      ]
+     },
+     {
+      "component": "PTFE",
+      "signal_share": 0.25,
+      "interval_90": [
+       0.0,
+       0.89
+      ]
+     }
+    ],
+    "unexplained": 0.3,
+    "note": "Shares of the signal, not weight per cent. The interval was set on SYNTHETIC mixtures. Mineral fillers have no reference here and show up only as unexplained signal."
+   }
+  }
+ },
+ "corpus": "29885 split records, 229454d172f3",
+ "answer": "PC",
+ "ranked": [
+  [
+   "PC",
+   0.996
+  ],
+  [
+   "silicone",
+   0.001
+  ],
+  [
+   "calcite",
+   0.001
+  ],
+  [
+   "POM",
+   0.0
+  ],
+  [
+   "PLA",
+   0.0
+  ]
+ ],
+ "status": "ANSWER"
+}

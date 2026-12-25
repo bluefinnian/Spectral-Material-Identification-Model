@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Label 50 fracture surfaces</title>
+<style>
+:root{--ink:#1c2733;--mute:#566575;--line:#c6d1db;--paper:#f7f9fb;--accent:#1f4e79}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:1080px;margin:0 auto;padding:20px 16px 40px;display:grid;grid-template-columns:minmax(280px,430px) 1fr;gap:28px}
+h1{font-size:22px;margin:0 0 4px}header{max-width:1080px;margin:0 auto;padding:20px 16px 0}p{margin:6px 0;color:var(--mute);max-width:70ch}
+#im{width:100%;aspect-ratio:1;background:#ddd;display:block}.row{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+button{font:inherit;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:6px;padding:8px 14px;cursor:pointer;min-height:44px}
+button:focus-visible{outline:3px solid #7fb2e0}button:disabled{opacity:.45;cursor:default}
+.c{display:grid;grid-template-columns:64px 1fr;gap:12px;text-align:left;width:100%;margin-bottom:8px;padding:8px;align-items:center}.c img{width:64px;height:64px}.c b{display:block}.c span{font-size:14px;color:var(--mute)}
+.c[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}#save{background:var(--accent);color:#fff;border-color:var(--accent)}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Label 50 fracture surfaces</h1><p>Choose the one class whose feature covers more than half of the picture. Label what you see. If nothing does, or you hesitate for more than about 20 seconds, choose “cannot tell”. Please don't look the pictures up or ask what the first labeller chose. Your answers stay on this computer until you save the file.</p></header>
+<main><section><img id="im" alt="Crop to label"><div class="row"><button id="back">Back</button><button id="next">Next</button><span id="n"></span></div><div class="row"><button id="save">Save second_labels.csv</button><span id="left"></span></div></section><section id="cls"></section></main>
+<script>
+const crops=/*CROPS*/[],guide=/*GUIDE*/[],key="fracture-second-labels";let i=0,a={};try{a=JSON.parse(localStorage.getItem(key))||{}}catch(e){}
+const $=x=>document.getElementById(x);
+guide.forEach((g,k)=>{const b=document.createElement("button");b.className="c";b.dataset.id=g.id;const m=document.createElement("img");m.src=g.src;m.alt="";const d=document.createElement("div"),t=document.createElement("b"),s=document.createElement("span");t.textContent=(k+1)+". "+g.name;s.textContent=g.text;d.append(t,s);b.append(m,d);b.onclick=()=>pick(g.id);$("cls").append(b)});
+function pick(c){a[crops[i].crop]=c;try{localStorage.setItem(key,JSON.stringify(a))}catch(e){}if(i<crops.length-1)i++;show()}
+function show(){$("im").src=crops[i].src;$("n").textContent="Picture "+(i+1)+" of "+crops.length;$("back").disabled=i==0;$("next").disabled=i==crops.length-1;
+ document.querySelectorAll(".c").forEach(b=>b.setAttribute("aria-pressed",a[crops[i].crop]===b.dataset.id));const l=crops.filter(c=>!a[c.crop]).length;$("save").disabled=l>0;$("left").textContent=l?l+" still to label":"All done. Save the file and send it back."}
+$("back").onclick=()=>{i--;show()};$("next").onclick=()=>{i++;show()};
+$("save").onclick=()=>{const s="crop,label_2\n"+crops.map(c=>c.crop+","+a[c.crop]).join("\n")+"\n",u=document.createElement("a");u.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));u.download="second_labels.csv";u.click()};
+addEventListener("keydown",e=>{const k=+e.key;if(k>=1&&k<=guide.length)pick(guide[k-1].id);if(e.key=="ArrowLeft"&&i)$("back").click();if(e.key=="ArrowRight"&&i<crops.length-1)$("next").click()});show();
+</script></body></html>

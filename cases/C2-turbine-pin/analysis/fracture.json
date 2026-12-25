@@ -1,0 +1,102 @@
+{
+ "answer": "intergranular",
+ "probability": 0.954,
+ "best_image": "sem_origin_a.jpg",
+ "reason": "1 of 2 images named it",
+ "images": [
+  {
+   "file": "sem_origin_a.jpg",
+   "answer": "intergranular",
+   "reason": "",
+   "ranked": [
+    [
+     "intergranular",
+     0.954
+    ],
+    [
+     "fatigue",
+     0.018
+    ],
+    [
+     "cannot_tell",
+     0.007
+    ],
+    [
+     "polymer_brittle",
+     0.007
+    ],
+    [
+     "cleavage",
+     0.006
+    ],
+    [
+     "dimple",
+     0.005
+    ],
+    [
+     "polymer_ductile",
+     0.002
+    ]
+   ],
+   "distance": 0.355,
+   "distance_limit": 0.625,
+   "p_min": 0.91,
+   "model": {
+    "crops": 657,
+    "specimens": 186,
+    "left_out": [
+     "PMC12525770",
+     "PMC9459718"
+    ],
+    "seed": 0
+   }
+  },
+  {
+   "file": "sem_origin_b.jpg",
+   "answer": "cannot_tell",
+   "reason": "the best guess, intergranular fracture, has a probability of 84%, below the 91% the tool needs",
+   "ranked": [
+    [
+     "intergranular",
+     0.84
+    ],
+    [
+     "cannot_tell",
+     0.107
+    ],
+    [
+     "dimple",
+     0.025
+    ],
+    [
+     "cleavage",
+     0.01
+    ],
+    [
+     "polymer_brittle",
+     0.007
+    ],
+    [
+     "polymer_ductile",
+     0.006
+    ],
+    [
+     "fatigue",
+     0.005
+    ]
+   ],
+   "distance": 0.425,
+   "distance_limit": 0.625,
+   "p_min": 0.91,
+   "model": {
+    "crops": 657,
+    "specimens": 186,
+    "left_out": [
+     "PMC12525770",
+     "PMC9459718"
+    ],
+    "seed": 0
+   }
+  }
+ ]
+}

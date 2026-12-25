@@ -1,0 +1,62 @@
+# Material and failure identification: summary
+
+**The blind test has not been run: no part has been collected or measured, so there is no accuracy on real parts to report.** The protocol, the metrics, the answer key form and the scoring script are fixed and in the repo. Until the 20 parts are scored, nothing below shows that the tool works on a real broken part.
+
+## Identification on instruments it has never seen
+
+| Measurement | Library search | Trained model | Held-out records / specimens / sources |
+|---|---|---|---|
+| Infrared | 82 % (65 to 92) | 76 % (57 to 88) | 3,304 / 1,147 / 41 |
+| Raman | 68 % (62 to 74) | 75 % (69 to 81) | 462 / 317 / 7 |
+| Reflectance | 78 % (63 to 90) | 66 % (50 to 80) | 41 / 37 / 3 |
+| DSC | 60 % (50 to 70) | 74 % (66 to 82) | 98 / 73 / 12 |
+| TGA | 64 % (51 to 79) | 56 % (40 to 74) | 50 / 41 / 22 |
+
+Accuracy if forced to answer, on laboratories the tool never saw, with 95 % intervals. TGA had too few curves, so each source was left out in turn. The intervals of model and search overlap in every channel, so for spectra the tool answers only where both agree: it then answers 72 % of held-out infrared and 48 % of Raman cases, right on 99 % and 99 % of those. That rule was set after a first look at these laboratories, and one odd laboratory can move the figure by ten points. DSC and TGA never name a material without a spectrum. Materials it was never taught are its weak spot: it stays silent on 80 % of them in infrared and 91 % in Raman, and names the rest wrongly. Corpus version 3 (2026-12-25, 29,421 split records, 9c545164c330).
+
+## Fracture mode
+
+661 crops from 188 specimens, papers or test series, five folds with none of them on both sides. Forced to choose, the classifier is right on 75 % (71 to 79 %). Allowed to abstain, it names a mode for 38 % of the crops that show one and is right 90 % of the time when it does. **On a laboratory it had never seen it did much worse:** on 36 nylon crops the earlier model was right on 33 % when forced, and on 3 of the 6 it named. Those crops are now in the training set. Fine-tuning brought no gain: a simple classifier on the untouched network gets 76 %. It stays silent on 95 % of 1,681 off-topic SEM images. Agreement with a second person (Cohen's kappa) is pending. Label 1 was made by Claude, an AI model.
+
+| Label \ answer | dimple | cleavage | intergranular | fatigue | plastic, brittle | plastic, ductile | cannot tell | recall, forced |
+|---|---|---|---|---|---|---|---|---|
+| dimple (148) | 94 | 0 | 0 | 0 | 0 | 0 | 54 | 94 % |
+| cleavage (55) | 1 | 11 | 0 | 0 | 0 | 0 | 43 | 78 % |
+| intergranular (22) | 0 | 0 | 10 | 0 | 0 | 0 | 12 | 86 % |
+| fatigue (53) | 0 | 0 | 0 | 11 | 0 | 0 | 42 | 81 % |
+| plastic, brittle (57) | 0 | 0 | 0 | 0 | 10 | 0 | 47 | 65 % |
+| plastic, ductile (49) | 0 | 0 | 0 | 0 | 0 | 10 | 39 | 73 % |
+| cannot tell (277) | 6 | 4 | 0 | 1 | 1 | 4 | 261 | 65 % |
+
+Classes and sources overlap: most intergranular, fatigue and brittle-plastic crops come from papers, so part of the score may be the look of the source. The average gap between stated and true probability is 6 points. Details: [fracture_card.md](fracture_card.md).
+
+## How much of a second material it can see
+
+| main \ second | PE | PP | PS | PET | PVC | PA | PLA | PC | PU | calcite | talc | quartz |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| PE |  | > 50 | > 50 | 50 | > 50 | 50 | 50 | 50 | > 50 | 30 | 40 | > 50 |
+| PP | > 50 |  | > 50 | > 50 | > 50 | 40 | > 50 | 30 | > 50 |  |  |  |
+| PS | > 50 | > 50 |  | 50 | > 50 | > 50 | > 50 | 40 | > 50 | 30 | 30 | > 50 |
+| PET | > 50 | 40 | > 50 |  | > 50 | 30 | > 50 | 30 | > 50 | 50 | 40 | > 50 |
+| PVC | > 50 | > 50 | > 50 | > 50 |  | 40 | 40 | 50 | > 50 | 30 | > 50 | > 50 |
+| PA | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 30 | > 50 |  |  |  |
+| PLA | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 50 | > 50 |  |  |  |
+| PC | > 50 | > 50 | 50 | 30 | > 50 | 50 | 30 |  | > 50 |  |  |  |
+| PU | 30 | > 50 | 40 | 50 | 40 | 50 | 30 | 30 |  |  |  |  |
+
+Smallest share of the column material found in the row material in 95 % of mixtures, in per cent of the infrared signal, one spectrum, components unknown. **All of it is SYNTHETIC**: mixed on a computer from pure spectra of corpus version 2. The filler spectra were taken in reflection, so the last three columns say nothing about ATR. A single spectrum of a real blend will usually name only the main component.
+
+## Three worked cases
+
+| Case | Material | Failure mode | Likely cause | Confidence |
+|---|---|---|---|---|
+| C1: Plastic test bars, cracked in a plasticiser oil | PC, over 99 % | crazing-led brittle fracture of a plastic, 92 % | Environmental stress cracking | MODERATE |
+| C2: Locking pin from a 600 MW steam turbine, broken in service | H11 tool steel (ASTM A681) (stated, not identified) | intergranular fracture, 95 % | Stress corrosion cracking of hard steel in wet steam, often from a fretting pit | LOW |
+| C3: Coated technical fabric of unknown make | cannot tell | cannot tell | no cause given | LOW |
+
+Built from published data and marked as demonstrations. Their spectra are in the corpus, so C1 and C3 use an identifier built without those two studies, and the fracture model never saw the images. I picked the cases to show three different outcomes, so they say nothing about how often the tool is right. C3, a lignin-coated PET fabric, had exposed a fault: two weak hints added up to polypropylene. The identifier now answers only when at least one measurement names a material by itself.
+
+## What needs people
+
+1. **A second labeller** opens second_labeller_kit.html, labels 50 crops (about 20 minutes) and sends back the file it saves. Then kappa exists.
+2. **You** collect 20 known plastic parts, fill in the answer key, freeze, and only then break and measure them. Two or three filled or blended parts test the matrix above.

@@ -1,0 +1,26 @@
+{
+ "case_id": "C2",
+ "title": "Locking pin from a 600 MW steam turbine, broken in service",
+ "demonstration": "Demonstration built from a published failure analysis, not a customer case. Both images are held out: this pin was in no training fold of the model used here.",
+ "part": "Pin of H11 tool steel that locks a turbine blade in its root. It worked in wet steam and rubbed against the rotor. Two images from the early part of the crack.",
+ "material_stated": "H11 tool steel (ASTM A681)",
+ "material_class": "steel",
+ "context": {
+  "words": [
+   "wet steam",
+   "fretting"
+  ]
+ },
+ "measurements": {},
+ "images": [
+  {
+   "file": "sem_origin_a.jpg",
+   "note": "Early crack growth zone. Figure 7 (a) of doi:10.3390/ma18194487, CC BY 4.0, cropped."
+  },
+  {
+   "file": "sem_origin_b.jpg",
+   "note": "Early crack growth zone. Figure 8 (a) of the same paper, cropped."
+  }
+ ],
+ "known_outcome": "The authors concluded that fretting wear and stress corrosion cracking broke the pin (doi:10.3390/ma18194487). The rule that applies here cites the same paper, so this agreement shows that the report works. It is not a test of the rule."
+}

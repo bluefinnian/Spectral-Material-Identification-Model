@@ -1,0 +1,30 @@
+{
+ "material": "PC",
+ "material_basis": "identified",
+ "rule": {
+  "id": "R01",
+  "applies_to": "PC|PMMA|PS|ABS",
+  "mixture": "",
+  "mode": "polymer_brittle",
+  "load": "",
+  "context": "solvent|cleaner|oil|plasticizer|alcohol",
+  "mechanism": "Environmental stress cracking: a chemical and a standing stress together open crazes that no load alone would open",
+  "change": "Keep that chemical off the part, or approve one by a stressed-coupon test; lower assembly and moulded-in stress; if contact cannot be avoided, use a semicrystalline resin",
+  "source": "ASM chapter on environmental stress cracking (The Madison Group), p. 367",
+  "url": "https://madisongroup.com/wp-content/uploads/2023/12/Environmental-Stress-Cracking-ASM-Chapter.pdf",
+  "quote": "a mechanism of fracture that results from the simultaneous and synergistic exposure of a plastic to chemical and stress"
+ },
+ "others": [],
+ "would_need": [
+  {
+   "id": "R03",
+   "word": "steam"
+  },
+  {
+   "id": "R12",
+   "word": "weld line"
+  }
+ ],
+ "mixture": [],
+ "residue_percent": null
+}

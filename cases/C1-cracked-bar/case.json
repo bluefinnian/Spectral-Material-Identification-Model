@@ -1,0 +1,31 @@
+{
+ "case_id": "C1",
+ "title": "Plastic test bars, cracked in a plasticiser oil",
+ "demonstration": "Demonstration, not a real customer case. The curve and the images are real, published measurements of polycarbonate, but they come from two laboratories and two different specimens. The curve is in the corpus, so the identifier used here was built without its whole study. The images were not used in training.",
+ "part": "Test bars of polycarbonate with 0.5 % titania, held in bending with dioctyl phthalate on the surface until they broke (images). The infrared spectrum is from a polycarbonate fibre mat of another study. The submitter gave the tool no material.",
+ "identifier": "models/identify_demo.pkl",
+ "context": {
+  "load": "static",
+  "words": [
+   "plasticizer"
+  ]
+ },
+ "measurements": {
+  "infrared": {
+   "file": "ftir.csv",
+   "y_label": "absorbance",
+   "note": "Polycarbonate fibre mat, Thermo Nicolet iS5, record pc_fibres:c9bdc4a0a32a2697f1e3, https://zenodo.org/records/23808798, CC BY 4.0."
+  }
+ },
+ "images": [
+  {
+   "file": "sem_middle.jpg",
+   "note": "Middle of the fracture surface. Figure 10 (c) of doi:10.3390/polym14173693, CC BY 4.0, cropped."
+  },
+  {
+   "file": "sem_edge.jpg",
+   "note": "Edge that was in contact with the oil. Figure 10 (a) of the same paper, cropped."
+  }
+ ],
+ "known_outcome": "The authors ran an environmental stress cracking test in dioctyl phthalate, so the true cause is known: environmental stress cracking (doi:10.3390/polym14173693)."
+}

@@ -1,0 +1,279 @@
+{
+ "per_channel": {
+  "infrared": {
+   "answer": "ABSTAIN",
+   "reason": "4 materials stay possible",
+   "ranked": [
+    [
+     "cellulose",
+     0.198
+    ],
+    [
+     "PP",
+     0.115
+    ],
+    [
+     "quartz",
+     0.103
+    ],
+    [
+     "PU",
+     0.103
+    ],
+    [
+     "PVC",
+     0.1
+    ]
+   ],
+   "library_search": [
+    [
+     "PU",
+     0.63
+    ],
+    [
+     "PS",
+     0.539
+    ],
+    [
+     "cellulose",
+     0.529
+    ]
+   ],
+   "nearest_record": "pmc_7428285:96faaaf1af02e9275b57",
+   "nearest_correlation": 0.63,
+   "read_as": "absorbance",
+   "bands": [
+    {
+     "table_cm1": 2915,
+     "found_cm1": 2924.0,
+     "relative_height": 0.54,
+     "assignment": "CH2 asymmetric stretch",
+     "points_to": [
+      "PE"
+     ]
+    },
+    {
+     "table_cm1": 1713,
+     "found_cm1": 1706.0,
+     "relative_height": 0.52,
+     "assignment": "conjugated ester C=O stretch",
+     "points_to": [
+      "PET"
+     ]
+    },
+    {
+     "table_cm1": 972,
+     "found_cm1": 980.0,
+     "relative_height": 0.38,
+     "assignment": "CH3 rocking and C-C stretch",
+     "points_to": [
+      "PP"
+     ]
+    },
+    {
+     "table_cm1": 717,
+     "found_cm1": 722.0,
+     "relative_height": 0.36,
+     "assignment": "CH2 rocking of long chains; split 717/730 when crystalline",
+     "points_to": [
+      "PE"
+     ]
+    },
+    {
+     "table_cm1": 720,
+     "found_cm1": 722.0,
+     "relative_height": 0.36,
+     "assignment": "aromatic ring C-H bending with the ester",
+     "points_to": [
+      "PET"
+     ]
+    },
+    {
+     "table_cm1": 1241,
+     "found_cm1": 1244.0,
+     "relative_height": 0.35,
+     "assignment": "aromatic ester C-O stretch",
+     "points_to": [
+      "PET"
+     ]
+    },
+    {
+     "table_cm1": 1255,
+     "found_cm1": 1244.0,
+     "relative_height": 0.35,
+     "assignment": "CH bending next to chlorine",
+     "points_to": [
+      "PVC"
+     ]
+    },
+    {
+     "table_cm1": 1427,
+     "found_cm1": 1424.0,
+     "relative_height": 0.13,
+     "assignment": "CH2 bending next to chlorine",
+     "points_to": [
+      "PVC"
+     ]
+    }
+   ],
+   "table_lookup": {
+    "answer": "ABSTAIN",
+    "best": "PVDF",
+    "materials_in_table": [
+     "ABS",
+     "EVA",
+     "PA",
+     "PC",
+     "PCL",
+     "PE",
+     "PEEK",
+     "PET",
+     "PHB",
+     "PLA",
+     "PMMA",
+     "PP",
+     "PS",
+     "PTFE",
+     "PVC",
+     "PVDF",
+     "calcite",
+     "cellulose",
+     "huntite",
+     "hydromagnesite",
+     "kaolinite",
+     "quartz"
+    ]
+   },
+   "mixture": {
+    "reads_as_mixture": false,
+    "components": [
+     {
+      "component": "quartz",
+      "signal_share": 0.3,
+      "interval_90": [
+       0.0,
+       0.94
+      ]
+     },
+     {
+      "component": "PA",
+      "signal_share": 0.13,
+      "interval_90": [
+       0.0,
+       0.82
+      ]
+     },
+     {
+      "component": "PMMA",
+      "signal_share": 0.11,
+      "interval_90": [
+       0.0,
+       0.8
+      ]
+     }
+    ],
+    "unexplained": 0.2,
+    "note": "Shares of the signal, not weight per cent. The interval was set on SYNTHETIC mixtures. Mineral fillers have no reference here and show up only as unexplained signal."
+   }
+  },
+  "tga": {
+   "answer": "ABSTAIN",
+   "reason": "4 materials stay possible",
+   "ranked": [
+    [
+     "PA",
+     0.405
+    ],
+    [
+     "PP",
+     0.235
+    ],
+    [
+     "PU",
+     0.141
+    ],
+    [
+     "PE",
+     0.074
+    ],
+    [
+     "PMMA",
+     0.04
+    ]
+   ],
+   "library_search": [
+    [
+     "PA",
+     0.992
+    ],
+    [
+     "PP",
+     0.983
+    ],
+    [
+     "PU",
+     0.953
+    ]
+   ],
+   "nearest_record": "thermal_rcf_tape:ef7ec4532772cfd889fa",
+   "nearest_correlation": 0.992,
+   "read": [
+    {
+     "name": "T5%",
+     "value": 257.3,
+     "u": 5.0,
+     "unit": "degC",
+     "convention": "5 % mass loss from 60 degC"
+    },
+    {
+     "name": "T50%",
+     "value": 427.9,
+     "u": 5.0,
+     "unit": "degC",
+     "convention": "50 % mass loss from 60 degC"
+    },
+    {
+     "name": "Tmax",
+     "value": 428.0,
+     "u": 5.0,
+     "unit": "degC",
+     "convention": "peak of the rate of loss"
+    },
+    {
+     "name": "residue",
+     "value": 9.7,
+     "u": 2.0,
+     "unit": "%",
+     "convention": "mass left at 600 degC"
+    }
+   ],
+   "notes": "Thin method: see the record count in the card."
+  }
+ },
+ "corpus": "29885 split records, 229454d172f3",
+ "status": "ABSTAIN",
+ "answer": "ABSTAIN",
+ "ranked": [
+  [
+   "PP",
+   0.396
+  ],
+  [
+   "PU",
+   0.212
+  ],
+  [
+   "cellulose",
+   0.099
+  ],
+  [
+   "quartz",
+   0.045
+  ],
+  [
+   "PA",
+   0.043
+  ]
+ ],
+ "reason": "no single measurement names a material, so the combination does not either"
+}

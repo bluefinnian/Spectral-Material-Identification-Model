@@ -1,0 +1,32 @@
+claim,file,field,sha256
+"Locking pin from a 600 MW steam turbine, broken in service",case.json,title,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+"Demonstration built from a published failure analysis, not a customer case. Both images are held out: this pin was in no training fold of the model used here.",case.json,demonstration,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+"H11 tool steel (ASTM A681), stated by the submitter. Not identified here, because the tool has no method for alloys.",case.json,material_stated,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+"Intergranular fracture, probability 95 %.",analysis/fracture.json,probability,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+"Stress corrosion cracking of hard steel in wet steam, often from a fretting pit.",analysis/cause.json,rule.mechanism,5d93d130f551b82d0cfca14ad99986f60355c7020d0c1c4292d2fe72635d5686
+"Look for pits at the origin; remove the fretting; use a tougher, softer temper; shorten the inspection interval.",analysis/cause.json,rule.change,5d93d130f551b82d0cfca14ad99986f60355c7020d0c1c4292d2fe72635d5686
+LOW,analysis/confidence.json,level,35e2f8e6ba6a7016d4df0bea9447df53b603bc791b09f2aa87af2630f8705954
+"The authors concluded that fretting wear and stress corrosion cracking broke the pin (doi:10.3390/ma18194487). The rule that applies here cites the same paper, so this agreement shows that the report works. It is not a test of the rule.",case.json,known_outcome,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+Pin of H11 tool steel that locks a turbine blade in its root. It worked in wet steam and rubbed against the rotor. Two images from the early part of the crack.,case.json,part,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+"Context given to the rule table: load not stated; wet steam, fretting.",case.json,context,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+No spectrum or thermal curve was measured.,analysis/identification.json,status,4001797e061339bdb0efb2543cb51c40b26688d0e3c6ab3e0020134d2742f3c8
+"Early crack growth zone. Figure 7 (a) of doi:10.3390/ma18194487, CC BY 4.0, cropped.",sem_origin_a.jpg,,53ab185003c00a3e7760452e824a3712fb09165f1ba39190a68c4572d4d51f4b
+Intergranular fracture,analysis/fracture.json,images.0.answer,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+95 %,analysis/fracture.json,images.0.ranked.0,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+2 %,analysis/fracture.json,images.0.ranked.1,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+1 %,analysis/fracture.json,images.0.ranked.2,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+1 %,analysis/fracture.json,images.0.ranked.3,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+"Early crack growth zone. Figure 8 (a) of the same paper, cropped.",sem_origin_b.jpg,,a7bb45c7065ee7bad8163b96d662dd3cd3c859e5966b8b2023bb9a5b7bb13d4d
+Cannot tell,analysis/fracture.json,images.1.answer,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+84 %,analysis/fracture.json,images.1.ranked.0,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+11 %,analysis/fracture.json,images.1.ranked.1,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+2 %,analysis/fracture.json,images.1.ranked.2,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+1 %,analysis/fracture.json,images.1.ranked.3,b77b74074316b26f222146baff687ba0d89527a5d3938e568250b879f5022e91
+Rule R15 applies. It asks for material: steel; mode: intergranular; context: wet steam or fretting.,analysis/cause.json,rule,5d93d130f551b82d0cfca14ad99986f60355c7020d0c1c4292d2fe72635d5686
+"Source: Locking pins of a 600 MW steam turbine, PMC12525770: “primarily caused by the combined effects of fretting wear and stress corrosion cracking”",analysis/cause.json,rule.quote,5d93d130f551b82d0cfca14ad99986f60355c7020d0c1c4292d2fe72635d5686
+"Other causes are possible if the part also met one of these, which the case file does not mention: plating or pickling or cathodic protection (rule R14); tempered 425-565 C (rule R16).",analysis/cause.json,would_need,5d93d130f551b82d0cfca14ad99986f60355c7020d0c1c4292d2fe72635d5686
+Not measured: infrared spectrum; Raman spectrum; reflectance spectrum; DSC curve; TGA curve; diffraction pattern; elemental composition (EDS or XRF); molecular weight; hardness or tensile test; stress on the part in service. Nothing was filled in from a library for these.,case.json,,e61f15c54d2b51534c7e973bc7fc8bf192a91080f351469558d98c9809afb857
+"The fracture classifier was right on 90 % of the crops for which it named a mode, on specimens it had not seen, and it named a mode for 38 % of the crops that show one. On 36 crops from a laboratory that was in no training data, an earlier version was right on only 33 % when forced to choose.",analysis/method_facts.json,statements.fracture_score,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"Its training labels were made by one labeller, an AI model. Agreement with a second person has not been measured yet.",analysis/method_facts.json,statements.fracture_labels,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"The cause is looked up in a table and is a likely mechanism, not a proof. It is only as good as the history the submitter gave.",analysis/method_facts.json,statements.rules,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295
+"The blind test on parts of known material has not been scored yet, so the overall accuracy of this report on real parts is unknown.",analysis/method_facts.json,statements.blind,d26f7dc32a6a54c99968cb20da694c89b3c9de58d8fa094589d2f81c18d11295

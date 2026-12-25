@@ -1,0 +1,28 @@
+{
+ "case_id": "C3",
+ "title": "Coated technical fabric of unknown make",
+ "demonstration": "Demonstration, not a real customer case. Both curves are real, published and from the same material: a PET fabric with a lignin coating. The image is of PET from another study. The curves are in the corpus, so the identifier used here was built without that whole study. The image was not used in training.",
+ "part": "Coated fabric. The submitter does not know the plastic, the load or the history.",
+ "identifier": "models/identify_demo.pkl",
+ "context": {},
+ "measurements": {
+  "infrared": {
+   "file": "ftir.csv",
+   "y_label": "absorbance",
+   "note": "Fabric as received, Nicolet spectrometer, record pmc_13280842:8f4aa4bf9d043a27be20, doi:10.1021/acsomega.6c00738, CC BY 4.0."
+  },
+  "tga": {
+   "file": "tga.csv",
+   "y_label": "mass, %",
+   "note": "The same fabric, Mettler Toledo, 10 K/min, record pmc_13280842:289502162c202c9ad6c8, doi:10.1021/acsomega.6c00738, CC BY 4.0."
+  }
+ },
+ "images": [
+  {
+   "file": "sem.jpg",
+   "note": "Fracture surface of virgin PET pulled in repeated tension. Figure 12 (fourth panel) of doi:10.3390/polym14173466, CC BY 4.0, cropped."
+  }
+ ],
+ "if_undecided": "Take an infrared spectrum of the uncoated back or of a scraped, washed fibre, because a coating hides the fabric under it. Run DSC on a heating ramp: a melting point would separate PET from polypropylene. Ask for the load and the history.",
+ "known_outcome": "The fabric is PET with a lignin coating (doi:10.1021/acsomega.6c00738). The tool was never taught lignin or coated fabrics, so silence is the right answer."
+}
