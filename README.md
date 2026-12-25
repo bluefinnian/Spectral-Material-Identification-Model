@@ -107,3 +107,7 @@ These identify molecules, not solid plastics, so they have their own tables: `co
 - INFRA-ART's XRF spectra are for private use here and never go into the repository.
 - Reflectance is kept as reflectance and never mixed with absorbance.
 - Some sources allow non-commercial use only. Check `licence_id` before reusing a record. `corpus/` and `data/raw/` stay out of the repository.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). It does not cover data, images or text taken from other sources: those keep their own licences, listed in `data/SOURCES.md` and `data/molecules/SOURCES.md` and beside the files.
