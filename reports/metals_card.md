@@ -27,16 +27,28 @@ One laboratory each, every specimen predicted from the others, so this describes
 
 ## Grade
 
-A grade needs the composition; diffraction can't tell 304 from 316. Our table has 40 grades. Only 4 of the 41 certified specimens fall inside one of them; the spectrum gave the right grade first for 3. Of the 37 that fit none, 4 got a grade anyway: brasses within a few per cent zinc of one. 
+A grade needs the composition; diffraction can't tell 304 from 316. The table has 209 grades: carbon, alloy, stainless and tool steels, aluminium, copper, nickel, cobalt, titanium, magnesium and zinc alloys, each with the sheet it comes from. Limits were read from those sheets through a page reader and checked for plausibility, not against a second source.
 
-The fair test came last: 11 commercial alloys whose compositions another laboratory measured with up to four kinds of instrument (Seidel et al. 2021, Rodare record 957, CC BY 4.0). The table and the settings were fixed before the deposit was opened.
+The tool gives one of three answers:
 
-| | Measured compositions | Result |
-|---|---|---|
-| 5 alloys our table has (5083, 6082, 304, 4140, Zamak 5) | 17 | right grade first 14 times, always in the list; all 3 misses put 4130 ahead of 4140 |
-| 6 alloys it lacks | 24 | no grade 10 times; a neighbour 14 times (1100 for Al 99.5, C36000 for CuZn39Pb3, C51000 for CuSn8) |
+- **fits**: inside the limits, give or take the measuring error. All grades that fit are listed, because many overlap.
+- **close to**: the nearest grade, but the sample is outside its limits. Not a name.
+- **no answer**: nothing in the table is near.
 
-Only right grades came out at misfit 0, inside every limit. All neighbours had a misfit above 0, but so did 11 of the 17 answers for alloys in the table, so read a misfit above 0 as "this or something close". 4130 and 4140 differ mainly in carbon, which these instruments don't report. Every row is in `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
+**Measured by another laboratory**: 11 commercial alloys on up to four kinds of instrument, 41 compositions (Seidel et al. 2021, Rodare record 957, CC BY 4.0).
+
+| Table | Alloys in it | Right grade among those that fit | Right, but only "close to" | Wrong | Alloys not in it |
+|---|---|---|---|---|---|
+| first 40 grades, old ranking; an unseen test | 5 | right grade ranked first 14 of 17, always listed | | | 24 compositions: 10 without an answer, 14 given a neighbour |
+| 209 grades with the three answers; not an unseen test | 10 | 29 of 37 (the only one that fits: 14) | 4 | 4 | 45NiCrMo16, 4 compositions: none said to fit |
+
+The second row is not a fair test: the residuals steel may hold and the three answers were set after the first row was known, and the added grades include those these alloys needed. Three of the four wrong answers come from the portable X-ray instrument, which read 6.2 % magnesium where the others read 4.1 to 5.0; the fourth puts 4130 before 4140. Rows: `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
+
+**SIMULATED** compositions, 40 per grade, drawn inside the limits with 5 % error and without carbon: the right grade is among those that fit in 98 %, and is the only one in 59 %. With the grade taken out of the table, the tool wrongly says that another one fits in 39 %. These are mostly twins such as 304 and 303 or 6082 and 6351, so "fits" means "this or a near twin that may not be in the table".
+
+**Glow discharge** specimens (41, one laboratory): the certificate fits a grade for 13, and the spectrum gave one of those first for 8. Of the 28 that fit none, 7 were said to fit one anyway.
+
+4130 and 4140 differ mainly in carbon, which X-ray instruments don't report; the tool says so when carbon is missing.
 
 ## XPS and Auger
 

@@ -425,7 +425,7 @@ def main(argv=None):
     if a.pattern:
         r = identify(*read_file(a.pattern), a.wavelength or TUBES[a.tube], a.elements, "neutron" if a.neutron else "X-ray", comp, phase.library() if a.elements or comp else None)
     if comp:
-        r["grades"] = grade.grades(comp)
+        r["grades"] = grade.verdict(comp)
     if a.json:
         print(json.dumps(r, indent=1, default=float)); return r
     if a.pattern:
@@ -435,7 +435,8 @@ def main(argv=None):
         for c in r.get("extras", {}).get("compounds", []):
             print(f"  small amounts, against {c['reference']}: {c['formula']}")
     if comp:
-        print("Grades whose limits hold the composition, nearest first (0 = inside every limit): " + (", ".join(f"{g} ({m})" for g, m in r["grades"]) or "none of the " + str(len(grade.table())) + " in the table"))
+        g = r["grades"]; names = ", ".join(q for q, _ in g["grades"][:8]) + (f" and {len(g['grades']) - 8} more" if len(g["grades"]) > 8 else "")
+        print("Grade: " + (f"{g['answer']} {names}" if names else "no answer") + (f" ({g['note']})" if g["note"] else ""))
     return r
 
 

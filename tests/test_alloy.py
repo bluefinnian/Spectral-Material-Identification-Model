@@ -42,6 +42,14 @@ def test_expected_cell():
     assert abs(alloy.expected_cell(alloy.atomic(dict(Cu=100)), "fcc") / 3.615 - 1) < .004 and alloy.expected_cell({"Xx": 1}, "fcc") is None
 
 
+def test_grade_verdict_fits_comes_close_or_declines():
+    v = grade.verdict(dict(Fe=93.3, Ni=3.96, Cr=1.36, Mn=.34, Mo=.2, Si=.26))          # 45NiCrMo16, in no table of ours
+    assert v["answer"] == "close to" and len(v["grades"]) == 1
+    assert grade.verdict(dict(Au=100))["answer"] == "none"
+    v = grade.verdict(dict(Fe=98.5, Mn=.75)); assert v["answer"] == "fits" and "carbon" in v["note"]
+    assert grade.verdict(dict(Ni=53, Cr=19, Fe=18, Nb=5, Mo=3, Ti=.9, Al=.5))["grades"][0][0] == "Inconel 718"
+
+
 def test_grades():
     assert grade.grades(dict(Fe=68, Cr=17, Ni=12, Mo=2.5, Mn=1.2, Si=.5))[0] == ("316", 0.)
     assert grade.grades(dict(Cu=70, Zn=30))[0][0] == "C26000" and grade.grades(dict(Au=100)) == []

@@ -288,3 +288,1247 @@ AZ91D,magnesium,Zn,0.35,1.0,published limit,https://www.dynacast.com/die-cast-me
 AZ91D,magnesium,Mn,0.15,0.5,published limit,https://www.dynacast.com/die-cast-metal-properties
 AZ91D,magnesium,Si,0,0.1,published limit,https://www.dynacast.com/die-cast-metal-properties
 AZ91D,magnesium,Mg,,,balance,https://www.dynacast.com/die-cast-metal-properties
+1050,Al,Si,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Cu,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Mn,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Mg,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Zn,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Ti,0,0.03,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1050,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Si,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Fe,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Cu,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Mn,0,0.03,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Mg,0,0.03,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Zn,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Ti,0,0.03,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1060,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Si,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Cu,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Mn,0,0.01,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Cr,0,0.01,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Zn,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+1350,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Si,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Cu,5.0,6.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Zn,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Bi,0.2,0.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Pb,0.2,0.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2011,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Si,0.5,1.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Cu,3.9,5.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Mn,0.4,1.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Mg,0.2,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2014,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Si,0.2,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Cu,3.5,4.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Mn,0.4,1.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Mg,0.4,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2017,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Si,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Fe,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Cu,3.8,4.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Mn,0.3,0.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Mg,1.2,1.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2124,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Si,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Fe,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Cu,5.8,6.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Mn,0.2,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Mg,0,0.02,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Ti,0.02,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Zr,0.1,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2219,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Si,0.1,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Fe,0.9,1.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Cu,1.9,2.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Mg,1.3,1.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Ni,0.9,1.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Ti,0.04,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+2618,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Si,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Cu,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Mn,1.0,1.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Mg,0.8,1.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3004,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Si,0,0.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Cu,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Mn,0.3,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Mg,0.2,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Cr,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Zn,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Ti,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+3105,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Si,11.0,13.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Fe,0,1.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Cu,0.5,1.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Mg,0.8,1.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Ni,0.5,1.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4032,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Si,4.5,6.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Fe,0,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Cu,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Mn,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Mg,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Ti,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4043,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Si,11.0,13.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Fe,0,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Cu,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Mn,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Mg,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Zn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+4047,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Si,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Cu,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Mn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Mg,0.5,1.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5005,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Si,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Fe,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Mn,0.2,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Mg,3.5,4.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Cr,0.05,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5086,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Si,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Mn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Mg,3.1,3.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Cr,0.15,0.35,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Zn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Ti,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5154,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Si,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Fe,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Cu,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Mn,0.2,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Mg,4.0,5.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Ti,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5182,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Si,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Mn,0.5,1.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Mg,2.4,3.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Cr,0.05,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Ti,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5454,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Si,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Mn,0.5,1.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Mg,4.7,5.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Cr,0.05,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Ti,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5456,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Si,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Mn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Mg,2.6,3.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Cr,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Zn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+5754,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Si,0.5,0.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Fe,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Cu,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Mn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Mg,0.4,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Cr,0,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Zn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Ti,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6005A,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Si,1.0,1.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Fe,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Cu,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Mn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Mg,0.25,0.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Cr,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Zn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6016,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Si,0.3,0.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Fe,0.1,0.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Mn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Mg,0.35,0.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Cr,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Zn,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Ti,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6060,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Si,0.3,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Fe,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Mn,0,0.03,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Mg,0.35,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Cr,0,0.03,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6101,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Si,0.4,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Fe,0,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Cu,0.15,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Mn,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Mg,0.8,1.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Cr,0.04,0.14,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Zn,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Ti,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Bi,0.4,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Pb,0.4,0.7,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6262,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Si,0.7,1.3,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Fe,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Mn,0.4,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Mg,0.4,0.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Zn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Ti,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+6351,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Si,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Fe,0,0.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Cu,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Mn,0.05,0.5,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Mg,1.0,1.4,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Cr,0.1,0.35,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Zn,4.0,5.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Zr,0.08,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7020,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Si,0,0.06,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Fe,0,0.08,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Cu,1.3,2.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Mn,0,0.04,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Mg,1.2,1.8,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Cr,0,0.04,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Zn,7.0,8.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Ti,0,0.06,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Zr,0.08,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7085,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Si,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Fe,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Cu,1.2,2.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Mn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Mg,2.1,2.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Cr,0.18,0.28,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Zn,5.1,6.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Ti,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7175,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Si,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Fe,0,0.12,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Cu,1.2,1.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Mn,0,0.06,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Mg,1.9,2.6,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Cr,0.18,0.25,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Zn,5.2,6.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Ti,0,0.06,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+7475,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Si,0.5,0.9,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Fe,0.6,1.0,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Cu,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Mn,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Mg,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Cr,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Ti,0,0.08,published limit,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+8011,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2021-11/TealSheet.pdf
+206.0,Al,Si,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Fe,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Cu,4.2,5.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Mn,0.2,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Mg,0.15,0.35,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Ni,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Ti,0.15,0.3,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+206.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Si,5.5,6.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Fe,0,1.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Cu,3.0,4.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Mn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Mg,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Ni,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Zn,0,1.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Ti,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+319.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Si,8.5,10.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Fe,0,1.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Cu,2.0,4.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Mn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Mg,0.5,1.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Ni,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Zn,0,1.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Ti,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+332.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Si,6.5,7.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Fe,0,0.6,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Cu,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Mn,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Mg,0.2,0.45,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Zn,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Ti,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+356.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Si,6.5,7.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Fe,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Cu,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Mn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Mg,0.25,0.45,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Ti,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A356.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Si,6.5,7.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Fe,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Cu,0,0.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Mn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Mg,0.4,0.7,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Zn,0,0.1,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Ti,0.04,0.2,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+A357.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Si,9.0,10.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Fe,0,2.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Cu,0,0.6,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Mn,0,0.35,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Mg,0.4,0.6,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Ni,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Zn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Sn,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+360.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Si,4.5,6.0,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Fe,0,0.8,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Cu,0,0.6,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Mn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Mg,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Cr,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Zn,0,0.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Ti,0,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+443.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Si,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Fe,0,0.15,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Cu,0,0.05,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Mn,0.1,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Mg,6.2,7.5,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Ti,0.1,0.25,published limit,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+535.0,Al,Al,,,balance,https://www.aluminum.org/sites/default/files/2025-10/Pink%20Sheets%202025.pdf
+383,Al,Cu,2.0,3.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Si,9.5,11.5,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Mg,0,0.1,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Fe,0,1.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Mn,0,0.5,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Ni,0,0.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Sn,0,0.15,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Zn,0,3.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+383,Al,Al,,,balance,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Cu,4.0,5.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Si,16.0,18.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Mg,0.45,0.65,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Fe,0,1.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Mn,0,0.5,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Ni,0,0.1,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Zn,0,1.5,published limit,https://www.dynacast.com/die-cast-metal-properties
+B390,Al,Al,,,balance,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Cu,0,1.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Si,11.0,13.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Mg,0,0.1,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Fe,0,1.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Mn,0,0.35,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Ni,0,0.5,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Sn,0,0.15,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Zn,0,0.5,published limit,https://www.dynacast.com/die-cast-metal-properties
+A413,Al,Al,,,balance,https://www.dynacast.com/die-cast-metal-properties
+1008,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1008,steel,S,0,0.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1008,steel,C,0,0.1,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1008,steel,Mn,0.3,0.5,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1008,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1010,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1010,steel,S,0,0.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1010,steel,C,0.08,0.13,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1010,steel,Mn,0.3,0.6,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1010,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1020,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1020,steel,S,0,0.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1020,steel,C,0.18,0.23,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1020,steel,Mn,0.3,0.6,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1020,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+SAE 1060,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+SAE 1060,steel,S,0,0.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+SAE 1060,steel,C,0.55,0.65,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+SAE 1060,steel,Mn,0.6,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+SAE 1060,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1080,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1080,steel,S,0,0.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1080,steel,C,0.75,0.88,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1080,steel,Mn,0.6,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1080,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1117,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1117,steel,S,0.08,0.13,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1117,steel,C,0.14,0.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1117,steel,Mn,1.0,1.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1117,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1144,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1144,steel,S,0.24,0.33,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1144,steel,C,0.4,0.48,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1144,steel,Mn,1.35,1.65,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1144,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1215,steel,P,0.04,0.09,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1215,steel,S,0.26,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1215,steel,C,0,0.09,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1215,steel,Mn,0.75,1.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1215,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1541,steel,P,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1541,steel,S,0,0.05,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1541,steel,C,0.36,0.44,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1541,steel,Mn,1.35,1.65,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1541,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,Cr,0,0.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,Mo,0,0.06,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,C,0.38,0.43,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,Mn,1.6,1.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+1340,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,Cr,0,0.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,Mo,0.2,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,C,0.25,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,Mn,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4027,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,Cr,0.4,0.6,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,Mo,0.08,0.15,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,C,0.18,0.23,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,Mn,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4118,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,Cr,0.8,1.1,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,Mo,0.15,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,C,0.48,0.53,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,Mn,0.75,1.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4150,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,Ni,1.65,2.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,Cr,0.4,0.6,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,Mo,0.2,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,C,0.17,0.22,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,Mn,0.45,0.65,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4320,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,Ni,1.65,2.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,Cr,0,0.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,Mo,0.2,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,C,0.17,0.22,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,Mn,0.45,0.65,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4620,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,Ni,3.25,3.75,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,Cr,0,0.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,Mo,0.2,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,C,0.18,0.23,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,Mn,0.5,0.7,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+4820,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,Cr,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,Mo,0,0.06,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,C,0.17,0.22,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,Mn,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5120,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,Cr,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,Mo,0,0.06,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,C,0.38,0.43,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,Mn,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5140,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,Cr,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,Mo,0,0.06,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,C,0.56,0.64,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,Mn,0.75,1.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+5160,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,Cr,0.8,1.1,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,Mo,0,0.06,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,C,0.48,0.53,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,Mn,0.7,0.9,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,V,0.15,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+6150,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,Ni,0.4,0.7,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,Cr,0.4,0.6,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,Mo,0.15,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,C,0.38,0.43,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,Mn,0.75,1.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8640,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,Ni,0.4,0.7,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,Cr,0.4,0.6,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,Mo,0.2,0.3,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,C,0.38,0.43,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,Mn,0.75,1.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+8740,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,Si,1.8,2.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,Ni,0,0.25,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,Cr,0,0.2,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,Mo,0,0.06,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,C,0.56,0.64,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,Mn,0.75,1.0,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9260,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,Si,0.15,0.35,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,P,0,0.035,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,S,0,0.04,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,Ni,3.0,3.5,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,Cr,1.0,1.4,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,Mo,0.08,0.15,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,C,0.08,0.13,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,Mn,0.45,0.65,published limit,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+9310,steel,Fe,,,balance,https://timkensteel.com/what-we-make/high-performance-steel/-/media/Files/Practical_Data_Metallurgists.ashx.pdf
+201,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+201,stainless,C,0,0.15,published limit,https://www.ssina.com/?p=1291
+201,stainless,Mn,5.5,7.5,published limit,https://www.ssina.com/?p=1291
+201,stainless,Cr,16.0,18.0,published limit,https://www.ssina.com/?p=1291
+201,stainless,Ni,3.5,5.5,published limit,https://www.ssina.com/?p=1291
+201,stainless,N,0,0.25,published limit,https://www.ssina.com/?p=1291
+201,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+301,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+301,stainless,C,0,0.15,published limit,https://www.ssina.com/?p=1291
+301,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+301,stainless,Cr,16.0,18.0,published limit,https://www.ssina.com/?p=1291
+301,stainless,Ni,6.0,8.0,published limit,https://www.ssina.com/?p=1291
+301,stainless,N,0,0.1,published limit,https://www.ssina.com/?p=1291
+301,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+303,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+303,stainless,C,0,0.15,published limit,https://www.ssina.com/?p=1291
+303,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+303,stainless,S,0.15,0.4,published limit,https://www.ssina.com/?p=1291
+303,stainless,Cr,17.0,19.0,published limit,https://www.ssina.com/?p=1291
+303,stainless,Ni,8.0,10.0,published limit,https://www.ssina.com/?p=1291
+303,stainless,Mo,0,0.6,published limit,https://www.ssina.com/?p=1291
+303,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+309S,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+309S,stainless,C,0,0.08,published limit,https://www.ssina.com/?p=1291
+309S,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+309S,stainless,Cr,22.0,24.0,published limit,https://www.ssina.com/?p=1291
+309S,stainless,Ni,12.0,15.0,published limit,https://www.ssina.com/?p=1291
+309S,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+310S,stainless,Si,0,1.5,published limit,https://www.ssina.com/?p=1291
+310S,stainless,C,0,0.08,published limit,https://www.ssina.com/?p=1291
+310S,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+310S,stainless,Cr,24.0,26.0,published limit,https://www.ssina.com/?p=1291
+310S,stainless,Ni,19.0,22.0,published limit,https://www.ssina.com/?p=1291
+310S,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+317L,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+317L,stainless,C,0,0.03,published limit,https://www.ssina.com/?p=1291
+317L,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+317L,stainless,Cr,18.0,20.0,published limit,https://www.ssina.com/?p=1291
+317L,stainless,Ni,11.0,15.0,published limit,https://www.ssina.com/?p=1291
+317L,stainless,Mo,3.0,4.0,published limit,https://www.ssina.com/?p=1291
+317L,stainless,N,0,0.1,published limit,https://www.ssina.com/?p=1291
+317L,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+321,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+321,stainless,C,0,0.08,published limit,https://www.ssina.com/?p=1291
+321,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+321,stainless,Cr,17.0,19.0,published limit,https://www.ssina.com/?p=1291
+321,stainless,Ni,9.0,12.0,published limit,https://www.ssina.com/?p=1291
+321,stainless,Ti,0.15,0.7,published limit,https://www.ssina.com/?p=1291
+321,stainless,N,0,0.1,published limit,https://www.ssina.com/?p=1291
+321,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+347,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+347,stainless,C,0,0.08,published limit,https://www.ssina.com/?p=1291
+347,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+347,stainless,Cr,17.0,19.0,published limit,https://www.ssina.com/?p=1291
+347,stainless,Ni,9.0,13.0,published limit,https://www.ssina.com/?p=1291
+347,stainless,Nb,0.2,1.0,published limit,https://www.ssina.com/?p=1291
+347,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+409,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+409,stainless,C,0,0.03,published limit,https://www.ssina.com/?p=1291
+409,stainless,Mn,0,1.0,published limit,https://www.ssina.com/?p=1291
+409,stainless,Cr,10.5,11.7,published limit,https://www.ssina.com/?p=1291
+409,stainless,Ni,0,0.5,published limit,https://www.ssina.com/?p=1291
+409,stainless,Ti,0.1,0.5,published limit,https://www.ssina.com/?p=1291
+409,stainless,Nb,0,0.17,published limit,https://www.ssina.com/?p=1291
+409,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+410,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+410,stainless,C,0.08,0.15,published limit,https://www.ssina.com/?p=1291
+410,stainless,Mn,0,1.0,published limit,https://www.ssina.com/?p=1291
+410,stainless,Cr,11.5,13.5,published limit,https://www.ssina.com/?p=1291
+410,stainless,Ni,0,0.75,published limit,https://www.ssina.com/?p=1291
+410,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+416,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+416,stainless,C,0,0.15,published limit,https://www.ssina.com/?p=1291
+416,stainless,Mn,0,1.25,published limit,https://www.ssina.com/?p=1291
+416,stainless,S,0.15,0.4,published limit,https://www.ssina.com/?p=1291
+416,stainless,Cr,12.0,14.0,published limit,https://www.ssina.com/?p=1291
+416,stainless,Mo,0,0.6,published limit,https://www.ssina.com/?p=1291
+416,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+420,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+420,stainless,C,0.15,0.4,published limit,https://www.ssina.com/?p=1291
+420,stainless,Mn,0,1.0,published limit,https://www.ssina.com/?p=1291
+420,stainless,Cr,12.0,14.0,published limit,https://www.ssina.com/?p=1291
+420,stainless,Mo,0,0.5,published limit,https://www.ssina.com/?p=1291
+420,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+440C,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+440C,stainless,C,0.95,1.2,published limit,https://www.ssina.com/?p=1291
+440C,stainless,Mn,0,1.0,published limit,https://www.ssina.com/?p=1291
+440C,stainless,Cr,16.0,18.0,published limit,https://www.ssina.com/?p=1291
+440C,stainless,Mo,0,0.75,published limit,https://www.ssina.com/?p=1291
+440C,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+2304,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+2304,stainless,C,0,0.03,published limit,https://www.ssina.com/?p=1291
+2304,stainless,Mn,0,2.5,published limit,https://www.ssina.com/?p=1291
+2304,stainless,Cr,21.5,24.5,published limit,https://www.ssina.com/?p=1291
+2304,stainless,Ni,3.0,5.5,published limit,https://www.ssina.com/?p=1291
+2304,stainless,Mo,0.05,0.6,published limit,https://www.ssina.com/?p=1291
+2304,stainless,Cu,0.05,0.6,published limit,https://www.ssina.com/?p=1291
+2304,stainless,N,0.05,0.2,published limit,https://www.ssina.com/?p=1291
+2304,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+2507,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+2507,stainless,C,0,0.03,published limit,https://www.ssina.com/?p=1291
+2507,stainless,Mn,0,1.2,published limit,https://www.ssina.com/?p=1291
+2507,stainless,Cr,24.0,26.0,published limit,https://www.ssina.com/?p=1291
+2507,stainless,Ni,6.0,8.0,published limit,https://www.ssina.com/?p=1291
+2507,stainless,Mo,3.0,5.0,published limit,https://www.ssina.com/?p=1291
+2507,stainless,Cu,0,0.5,published limit,https://www.ssina.com/?p=1291
+2507,stainless,N,0.24,0.32,published limit,https://www.ssina.com/?p=1291
+2507,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+904L,stainless,Si,0,1.0,published limit,https://www.ssina.com/?p=1291
+904L,stainless,C,0,0.02,published limit,https://www.ssina.com/?p=1291
+904L,stainless,Mn,0,2.0,published limit,https://www.ssina.com/?p=1291
+904L,stainless,Cr,19.0,23.0,published limit,https://www.ssina.com/?p=1291
+904L,stainless,Ni,23.0,28.0,published limit,https://www.ssina.com/?p=1291
+904L,stainless,Mo,4.0,5.0,published limit,https://www.ssina.com/?p=1291
+904L,stainless,Cu,1.0,2.0,published limit,https://www.ssina.com/?p=1291
+904L,stainless,N,0,0.1,published limit,https://www.ssina.com/?p=1291
+904L,stainless,Fe,,,balance,https://www.ssina.com/?p=1291
+15-5 PH,stainless,C,0,0.07,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Mn,0,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Si,0,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Cr,14.0,15.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Ni,3.5,5.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Cu,2.5,4.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Nb,0.15,0.45,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+15-5 PH,stainless,Fe,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+A2,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,C,0.95,1.05,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,Mn,0,1.0,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,Si,0,0.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,Cr,4.75,5.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,Mo,0.9,1.4,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,V,0.15,0.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A2,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,C,0.65,0.75,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,Mn,1.8,2.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,Si,0,0.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,Cr,0.9,1.2,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,Mo,0.9,1.4,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+A6,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,C,1.4,1.6,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Mn,0,0.6,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Si,0,0.6,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Cr,11.0,13.0,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Mo,0.7,1.2,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,V,0,1.1,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Co,0,1.0,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+D2,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,C,0.78,0.88,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Mn,0.15,0.88,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Si,0.2,0.45,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Cr,3.75,4.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Mo,4.5,5.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,V,1.75,2.2,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,W,5.5,6.75,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,C,0.85,1.0,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,Mn,1.0,1.4,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,Si,0,0.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,Cr,0.4,0.6,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,W,0.4,0.6,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,V,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+O1,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,C,0.45,0.55,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,Mn,0.2,0.8,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,Si,0.2,1.0,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,Cr,3.0,3.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,Mo,1.3,1.8,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,V,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+S7,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+H11,tool steel,C,0.33,0.41,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H11,tool steel,Mn,0.25,0.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H11,tool steel,Si,0.8,1.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H11,tool steel,Cr,4.8,5.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H11,tool steel,Mo,1.1,1.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H11,tool steel,V,0.3,0.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H11,tool steel,Fe,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,C,0.3,0.4,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,Mn,0.2,0.4,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,Si,0.8,1.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,Cr,4.75,5.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,Mo,1.25,1.75,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,V,0.8,1.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+H13,tool steel,Fe,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,C,0.13,0.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,Mn,0.95,1.35,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,Si,0.2,0.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,Cr,0.75,1.15,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,P,0,0.035,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,S,0,0.04,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+16MnCr5,tool steel,Fe,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Ni,17.0,19.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Co,8.5,10.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Mo,4.5,5.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Ti,0.5,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Al,0.05,0.15,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Si,0,0.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Mn,0,0.15,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,C,0,0.03,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Maraging 300,tool steel,Fe,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+C21000,copper,Cu,94.0,96.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C21000,copper,Pb,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C21000,copper,Fe,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C21000,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C22000,copper,Cu,89.0,91.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C22000,copper,Pb,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C22000,copper,Fe,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C22000,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C24000,copper,Cu,78.5,81.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C24000,copper,Pb,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C24000,copper,Fe,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C24000,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C27000,copper,Cu,63.0,68.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C27000,copper,Pb,0,0.09,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C27000,copper,Fe,0,0.07,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C27000,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C27200,copper,Cu,62.0,65.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C27200,copper,Pb,0,0.07,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C27200,copper,Fe,0,0.07,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C27200,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C31400,copper,Cu,87.5,90.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C31400,copper,Pb,1.3,2.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C31400,copper,Fe,0,0.1,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C31400,copper,Ni,0,0.7,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C31400,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C33000,copper,Cu,65.0,68.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C33000,copper,Pb,0.25,0.7,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C33000,copper,Fe,0,0.07,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C33000,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C35300,copper,Cu,60.0,63.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C35300,copper,Pb,1.5,2.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C35300,copper,Fe,0,0.15,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C35300,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C37700,copper,Cu,58.0,61.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C37700,copper,Pb,1.5,2.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C37700,copper,Fe,0,0.3,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C37700,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C38000,copper,Cu,55.0,60.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38000,copper,Pb,1.5,2.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38000,copper,Fe,0,0.35,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38000,copper,Sn,0,0.3,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38000,copper,Al,0,0.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38000,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C38500,copper,Cu,55.0,59.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38500,copper,Pb,2.5,3.5,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38500,copper,Fe,0,0.35,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C38500,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C44300,copper,Cu,70.0,73.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C44300,copper,Pb,0,0.07,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C44300,copper,Fe,0,0.06,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C44300,copper,Sn,0.8,1.2,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C44300,copper,As,0.02,0.06,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C44300,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C46400,copper,Cu,59.0,62.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C46400,copper,Pb,0,0.2,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C46400,copper,Fe,0,0.1,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C46400,copper,Sn,0.5,1.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C46400,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C48500,copper,Cu,59.0,62.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C48500,copper,Pb,1.3,2.2,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C48500,copper,Fe,0,0.1,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C48500,copper,Sn,0.5,1.0,published limit,https://datasheets.copper.org/wrought-brasses.pdf
+C48500,copper,Zn,,,balance,https://datasheets.copper.org/wrought-brasses.pdf
+C50500,copper,Sn,1.0,1.7,published limit,https://uns.copper.org/wrought/bronzes.php
+C50500,copper,Pb,0,0.05,published limit,https://uns.copper.org/wrought/bronzes.php
+C50500,copper,Zn,0,0.3,published limit,https://uns.copper.org/wrought/bronzes.php
+C50500,copper,Fe,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C50500,copper,P,0.03,0.35,published limit,https://uns.copper.org/wrought/bronzes.php
+C50500,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C51900,copper,Sn,5.0,7.0,published limit,https://uns.copper.org/wrought/bronzes.php
+C51900,copper,Pb,0,0.05,published limit,https://uns.copper.org/wrought/bronzes.php
+C51900,copper,Zn,0,0.3,published limit,https://uns.copper.org/wrought/bronzes.php
+C51900,copper,Fe,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C51900,copper,P,0.03,0.35,published limit,https://uns.copper.org/wrought/bronzes.php
+C51900,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C52100,copper,Sn,7.0,9.0,published limit,https://uns.copper.org/wrought/bronzes.php
+C52100,copper,Pb,0,0.05,published limit,https://uns.copper.org/wrought/bronzes.php
+C52100,copper,Zn,0,0.2,published limit,https://uns.copper.org/wrought/bronzes.php
+C52100,copper,Fe,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C52100,copper,P,0.03,0.35,published limit,https://uns.copper.org/wrought/bronzes.php
+C52100,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C52400,copper,Sn,9.0,11.0,published limit,https://uns.copper.org/wrought/bronzes.php
+C52400,copper,Pb,0,0.05,published limit,https://uns.copper.org/wrought/bronzes.php
+C52400,copper,Zn,0,0.2,published limit,https://uns.copper.org/wrought/bronzes.php
+C52400,copper,Fe,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C52400,copper,P,0.03,0.35,published limit,https://uns.copper.org/wrought/bronzes.php
+C52400,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C54400,copper,Sn,3.5,4.5,published limit,https://uns.copper.org/wrought/bronzes.php
+C54400,copper,Pb,3.0,4.0,published limit,https://uns.copper.org/wrought/bronzes.php
+C54400,copper,Zn,1.5,4.5,published limit,https://uns.copper.org/wrought/bronzes.php
+C54400,copper,Fe,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C54400,copper,P,0.01,0.5,published limit,https://uns.copper.org/wrought/bronzes.php
+C54400,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Al,8.7,9.5,published limit,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Fe,3.5,4.3,published limit,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Ni,4.0,4.8,published limit,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Mn,1.2,2.0,published limit,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Pb,0,0.02,published limit,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Si,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C63200,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Al,6.3,7.6,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Si,1.5,2.2,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Fe,0,0.3,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Ni,0,0.25,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Sn,0,0.2,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Zn,0,0.5,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Pb,0,0.05,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Mn,0,0.1,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,As,0,0.09,published limit,https://uns.copper.org/wrought/bronzes.php
+C64200,copper,Cu,,,balance,https://uns.copper.org/wrought/bronzes.php
+C18200,copper,Cr,0.6,1.2,published limit,https://uns.copper.org/wrought/high-copper-alloys.php
+C18200,copper,Fe,0,0.1,published limit,https://uns.copper.org/wrought/high-copper-alloys.php
+C18200,copper,Si,0,0.1,published limit,https://uns.copper.org/wrought/high-copper-alloys.php
+C18200,copper,Pb,0,0.05,published limit,https://uns.copper.org/wrought/high-copper-alloys.php
+C18200,copper,Cu,,,balance,https://uns.copper.org/wrought/high-copper-alloys.php
+C90300,copper,Sn,7.5,9.0,published limit,https://uns.copper.org/cast/bronzes.php
+C90300,copper,Zn,3.0,5.0,published limit,https://uns.copper.org/cast/bronzes.php
+C90300,copper,Pb,0,0.3,published limit,https://uns.copper.org/cast/bronzes.php
+C90300,copper,Fe,0,0.2,published limit,https://uns.copper.org/cast/bronzes.php
+C90300,copper,Ni,0,1.0,published limit,https://uns.copper.org/cast/bronzes.php
+C90300,copper,P,0,0.05,published limit,https://uns.copper.org/cast/bronzes.php
+C90300,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C90500,copper,Sn,9.0,11.0,published limit,https://uns.copper.org/cast/bronzes.php
+C90500,copper,Zn,1.0,3.0,published limit,https://uns.copper.org/cast/bronzes.php
+C90500,copper,Pb,0,0.3,published limit,https://uns.copper.org/cast/bronzes.php
+C90500,copper,Fe,0,0.2,published limit,https://uns.copper.org/cast/bronzes.php
+C90500,copper,Ni,0,1.0,published limit,https://uns.copper.org/cast/bronzes.php
+C90500,copper,P,0,0.05,published limit,https://uns.copper.org/cast/bronzes.php
+C90500,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C92200,copper,Sn,5.5,6.5,published limit,https://uns.copper.org/cast/bronzes.php
+C92200,copper,Zn,3.0,5.0,published limit,https://uns.copper.org/cast/bronzes.php
+C92200,copper,Pb,1.0,2.0,published limit,https://uns.copper.org/cast/bronzes.php
+C92200,copper,Fe,0,0.25,published limit,https://uns.copper.org/cast/bronzes.php
+C92200,copper,Ni,0,1.0,published limit,https://uns.copper.org/cast/bronzes.php
+C92200,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C93200,copper,Sn,6.3,7.5,published limit,https://uns.copper.org/cast/bronzes.php
+C93200,copper,Zn,1.0,4.0,published limit,https://uns.copper.org/cast/bronzes.php
+C93200,copper,Pb,6.0,8.0,published limit,https://uns.copper.org/cast/bronzes.php
+C93200,copper,Fe,0,0.2,published limit,https://uns.copper.org/cast/bronzes.php
+C93200,copper,Ni,0,1.0,published limit,https://uns.copper.org/cast/bronzes.php
+C93200,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C93700,copper,Sn,9.0,11.0,published limit,https://uns.copper.org/cast/bronzes.php
+C93700,copper,Zn,0,0.8,published limit,https://uns.copper.org/cast/bronzes.php
+C93700,copper,Pb,8.0,11.0,published limit,https://uns.copper.org/cast/bronzes.php
+C93700,copper,Fe,0,0.7,published limit,https://uns.copper.org/cast/bronzes.php
+C93700,copper,Ni,0,0.5,published limit,https://uns.copper.org/cast/bronzes.php
+C93700,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C95200,copper,Al,8.5,9.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95200,copper,Fe,2.5,4.0,published limit,https://uns.copper.org/cast/bronzes.php
+C95200,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C95400,copper,Al,10.0,11.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95400,copper,Fe,3.0,5.0,published limit,https://uns.copper.org/cast/bronzes.php
+C95400,copper,Ni,0,1.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95400,copper,Mn,0,0.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95400,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C95500,copper,Al,10.0,11.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95500,copper,Fe,3.0,5.0,published limit,https://uns.copper.org/cast/bronzes.php
+C95500,copper,Ni,3.0,5.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95500,copper,Mn,0,3.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95500,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C95800,copper,Al,8.5,9.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95800,copper,Fe,3.5,4.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95800,copper,Ni,4.0,5.0,published limit,https://uns.copper.org/cast/bronzes.php
+C95800,copper,Mn,0.8,1.5,published limit,https://uns.copper.org/cast/bronzes.php
+C95800,copper,Pb,0,0.03,published limit,https://uns.copper.org/cast/bronzes.php
+C95800,copper,Cu,,,balance,https://uns.copper.org/cast/bronzes.php
+C70600,copper,Ni,9.0,11.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C70600,copper,Fe,1.0,1.8,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C70600,copper,Zn,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C70600,copper,Mn,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C70600,copper,Pb,0,0.05,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C70600,copper,Cu,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71000,copper,Ni,19.0,23.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71000,copper,Fe,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71000,copper,Zn,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71000,copper,Mn,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71000,copper,Pb,0,0.05,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71000,copper,Cu,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71500,copper,Ni,29.0,33.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71500,copper,Fe,0.4,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71500,copper,Zn,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71500,copper,Mn,0,1.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71500,copper,Pb,0,0.05,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C71500,copper,Cu,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C74500,copper,Fe,0,0.25,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C74500,copper,Mn,0,0.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C74500,copper,Cu,63.5,66.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C74500,copper,Ni,9.0,11.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C74500,copper,Pb,0,0.09,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C74500,copper,Zn,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75200,copper,Fe,0,0.25,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75200,copper,Mn,0,0.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75200,copper,Cu,63.0,66.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75200,copper,Ni,16.5,19.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75200,copper,Pb,0,0.05,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75200,copper,Zn,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75700,copper,Fe,0,0.25,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75700,copper,Mn,0,0.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75700,copper,Cu,63.5,66.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75700,copper,Ni,11.0,13.0,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75700,copper,Pb,0,0.05,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C75700,copper,Zn,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C77000,copper,Fe,0,0.25,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C77000,copper,Mn,0,0.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C77000,copper,Cu,53.5,56.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C77000,copper,Ni,16.5,19.5,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C77000,copper,Pb,0,0.05,published limit,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+C77000,copper,Zn,,,balance,https://archive.copper.org/resources/properties/db/datasheets/all-alloys.pdf
+Nickel 200,nickel,Cu,0,0.25,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Nickel 200,nickel,Fe,0,0.4,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Nickel 200,nickel,Mn,0,0.35,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Nickel 200,nickel,C,0,0.15,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Nickel 200,nickel,Si,0,0.35,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Nickel 200,nickel,S,0,0.01,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Nickel 200,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Cu,27.0,33.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Al,2.3,3.15,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Ti,0.35,0.85,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Fe,0,2.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Mn,0,1.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,C,0,0.25,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Si,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,S,0,0.01,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Monel K-500,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Cr,20.0,24.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Co,10.0,15.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Mo,8.0,10.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Al,0.8,1.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Fe,0,3.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Ti,0,0.6,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Mn,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Si,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Cu,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,C,0.05,0.15,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 617,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,Cr,27.0,31.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,Fe,7.0,11.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,Mn,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,Si,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,Cu,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,C,0,0.05,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 690,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Cr,14.0,17.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Fe,5.0,9.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Ti,2.25,3.75,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Al,0.4,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Nb,0.7,1.2,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Mn,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Si,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Cu,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Co,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,C,0,0.08,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Mo,15.0,17.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Cr,14.5,16.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Fe,4.0,7.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,W,3.0,4.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Co,0,2.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,V,0,0.35,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Mn,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Si,0,0.08,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,C,0,0.01,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Alloy C-276,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Ni,58.0,63.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Cr,21.0,25.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Al,1.0,1.7,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Mn,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Si,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Cu,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,C,0,0.1,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel 601,nickel,Fe,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Ni,30.0,35.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Cr,19.0,23.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Al,0.15,0.6,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Ti,0.15,0.6,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Mn,0,1.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Si,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Cu,0,0.75,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,C,0,0.1,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 800,nickel,Fe,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Ni,38.0,46.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Cr,19.5,23.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Mo,2.5,3.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Cu,1.5,3.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Ti,0.6,1.2,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Al,0,0.2,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Mn,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Si,0,0.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,C,0,0.05,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 825,nickel,Fe,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 903,nickel,Ni,36.0,40.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 903,nickel,Co,13.0,17.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 903,nickel,Al,0.3,1.15,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 903,nickel,Ti,1.0,1.85,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 903,nickel,Nb,2.4,3.5,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Incoloy 903,nickel,Fe,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Hastelloy X,nickel,Cr,20.5,23.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Fe,17.0,20.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Mo,8.0,10.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Co,0.5,2.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,W,0.2,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Si,0,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Mn,0,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Al,0,0.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Ti,0,0.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,C,0.05,0.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Hastelloy X,nickel,Ni,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Cr,20.0,24.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,W,13.0,15.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Mo,1.0,3.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Mn,0.3,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Si,0.25,0.75,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Al,0.2,0.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Co,0,5.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Fe,0,3.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,C,0.05,0.15,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Haynes 230,nickel,Ni,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Cr,21.0,23.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Co,18.0,20.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Ti,3.0,4.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,W,1.0,3.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Al,1.5,2.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Ta,1.0,2.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Nb,0.5,1.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Mn,0,0.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,C,0,0.25,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 939,nickel,Ni,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Cr,15.7,16.3,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Co,8.0,9.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Al,3.2,3.7,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Ti,3.2,3.7,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,W,2.4,2.8,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Mo,1.5,2.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Ta,1.5,2.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Nb,0.6,1.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,C,0.06,0.13,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 738 LC,nickel,Ni,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,W,9.3,9.7,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Co,9.0,9.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Cr,8.0,8.5,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Al,5.3,5.8,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Ta,3.0,3.4,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Hf,1.2,1.6,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Ti,0.6,0.9,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Mo,0.4,0.6,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,C,0.05,0.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy 247 LC,nickel,Ni,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Alloy C-22,nickel,Cr,19.8,24.2,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Mo,11.7,14.3,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,W,2.7,3.3,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Fe,2.7,3.3,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Co,0,2.5,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Mn,0,0.5,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Si,0,0.08,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,V,0,0.35,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Cu,0,0.5,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,C,0,0.01,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Alloy C-22,nickel,Ni,,,balance,https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Cr,18.0,22.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Co,9.0,11.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Mo,7.65,9.35,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Ti,1.89,2.31,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Al,1.35,1.65,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Fe,0,1.5,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Mn,0,0.3,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Si,0,0.15,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,C,-0.04,0.16,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 282,nickel,Ni,,,balance,https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Cr,17.1,20.9,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Co,12.15,14.85,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Mo,3.87,4.73,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Ti,2.7,3.3,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Al,1.35,1.65,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Fe,0,2.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Mn,0,0.1,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Si,0,0.15,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Cu,0,0.1,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Zr,-0.05,0.15,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,C,-0.02,0.18,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Waspaloy,nickel,Ni,,,balance,https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Cr,18.0,22.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,W,13.5,16.5,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Ni,9.0,11.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Fe,2.7,3.3,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Mn,1.35,1.65,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Mo,0,1.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Si,0,0.4,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,C,0.0,0.2,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 25,cobalt,Co,,,balance,https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,Ni,19.8,24.2,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,Cr,19.8,24.2,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,W,12.6,15.4,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,Fe,0,3.0,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,Mn,0,1.25,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,Si,0.25,0.45,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,C,0.0,0.2,"nominal figure, widened here",https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+Haynes 188,cobalt,Co,,,balance,https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions
+CoCrMo F75,cobalt,Cr,27.0,30.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Mo,5.0,7.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Ni,0,0.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Fe,0,0.75,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Si,0,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Mn,0,1.0,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,W,0,0.2,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Al,0,0.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Ti,0,0.1,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,C,0,0.02,published limit,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+CoCrMo F75,cobalt,Co,,,balance,https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf
+Ti grade 1,titanium,Fe,0,0.2,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 1,titanium,O,0,0.18,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 1,titanium,C,0,0.08,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 1,titanium,N,0,0.03,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 1,titanium,Ti,,,balance,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 4,titanium,Fe,0,0.5,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 4,titanium,O,0,0.4,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 4,titanium,C,0,0.1,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 4,titanium,N,0,0.05,published limit,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti grade 4,titanium,Ti,,,balance,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,Al,2.7,3.3,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,V,2.25,2.75,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,Fe,0,0.2,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,O,0,0.15,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,C,0,0.05,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,N,0,0.03,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-3Al-2.5V,titanium,Ti,,,balance,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,V,9.0,11.0,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,Fe,1.71,2.09,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,Al,2.7,3.3,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,O,0,0.13,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,C,0,0.05,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,N,0,0.05,"nominal figure, widened here",https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Ti-10V-2Fe-3Al,titanium,Ti,,,balance,https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf
+Zamak 2,zinc,Al,3.5,4.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 2,zinc,Cu,2.5,3.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 2,zinc,Mg,0.02,0.05,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 2,zinc,Fe,0,0.1,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 2,zinc,Zn,,,balance,https://www.dynacast.com/die-cast-metal-properties
+Zamak 7,zinc,Al,3.5,4.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 7,zinc,Cu,0,0.25,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 7,zinc,Mg,0.005,0.02,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 7,zinc,Fe,0,0.075,published limit,https://www.dynacast.com/die-cast-metal-properties
+Zamak 7,zinc,Zn,,,balance,https://www.dynacast.com/die-cast-metal-properties
+ZA-8,zinc,Al,8.0,8.8,published limit,https://www.dynacast.com/die-cast-metal-properties
+ZA-8,zinc,Cu,0.8,1.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+ZA-8,zinc,Mg,0.015,0.03,published limit,https://www.dynacast.com/die-cast-metal-properties
+ZA-8,zinc,Fe,0,0.075,published limit,https://www.dynacast.com/die-cast-metal-properties
+ZA-8,zinc,Zn,,,balance,https://www.dynacast.com/die-cast-metal-properties
+ACuZinc5,zinc,Al,2.8,3.3,published limit,https://www.dynacast.com/die-cast-metal-properties
+ACuZinc5,zinc,Cu,5.0,6.0,published limit,https://www.dynacast.com/die-cast-metal-properties
+ACuZinc5,zinc,Mg,0.025,0.05,published limit,https://www.dynacast.com/die-cast-metal-properties
+ACuZinc5,zinc,Fe,0,0.075,published limit,https://www.dynacast.com/die-cast-metal-properties
+ACuZinc5,zinc,Zn,,,balance,https://www.dynacast.com/die-cast-metal-properties
+AZ31B,magnesium,Al,2.5,3.5,published limit,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
+AZ31B,magnesium,Zn,0.7,1.3,published limit,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
+AZ31B,magnesium,Mn,0.2,1.0,published limit,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
+AZ31B,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
+AZ61A,magnesium,Al,5.4,6.6,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ61A,magnesium,Zn,0.9,1.1,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ61A,magnesium,Mn,0.2,0.4,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ61A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ80A,magnesium,Al,7.65,9.35,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ80A,magnesium,Zn,0.4,0.6,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ80A,magnesium,Mn,0.12,0.5,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ80A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+ZK60A,magnesium,Zn,4.8,6.2,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+ZK60A,magnesium,Zr,0.45,1.0,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+ZK60A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AM50A,magnesium,Al,4.5,5.3,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM50A,magnesium,Zn,0,0.2,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM50A,magnesium,Mn,0.28,0.5,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM50A,magnesium,Si,0,0.05,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM50A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM60B,magnesium,Al,5.6,6.4,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM60B,magnesium,Zn,0,0.2,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM60B,magnesium,Mn,0.26,0.5,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM60B,magnesium,Si,0,0.05,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AM60B,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AS41B,magnesium,Al,3.7,4.8,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AS41B,magnesium,Zn,0,0.1,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AS41B,magnesium,Mn,0.35,0.6,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AS41B,magnesium,Si,0.6,1.4,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
+AS41B,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf

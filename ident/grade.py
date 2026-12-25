@@ -1,6 +1,7 @@
 """Alloy grades from a measured composition, and compositions from emission spectra of one instrument.
 
 grades(composition): the grades of data/alloys.csv whose limits hold the composition, nearest first. Several grades can fit; a composition near a border fits both.
+verdict(composition): "fits" (every element inside the limits, give or take the measuring error), "close to" (nearest grade, but outside its limits) or "none".
 Emission: a ridge regression on the spectrum of certified samples. It holds for the instrument and the alloy group it was taught on, as every emission spectrometer is calibrated.
 """
 import re
@@ -13,6 +14,10 @@ from agents.harvest import ROOT
 MINOR = {"P", "S", "N", "C", "B", "O", "H"}      # rarely measured by X-ray methods: a missing value says nothing
 
 
+# What an element the sheet doesn't mention may reach: steel standards leave these residuals open, scrap brings them in. Our allowance, not a published limit.
+RESIDUAL = {"steel": dict(Si=.6, Cu=.35, Ni=.25, Cr=.2, Mo=.06), "tool steel": dict(Cu=.35, Ni=.3, Mo=.1), "stainless": dict(Cu=.75, Mo=.75, Co=.5, Ni=.75, W=.2, V=.2)}
+
+
 @lru_cache(1)
 def table():
     d = pd.read_csv(ROOT / "data/alloys.csv"); out = {}
@@ -21,24 +26,32 @@ def table():
     return out
 
 
-def grades(comp, rel=.08, floor=.1, top=8, out_of=3.):
+def grades(comp, rel=.08, floor=.1, top=8, out_of=3., leave_out=()):
     """[(grade, misfit)]: misfit is the root sum square of how far each element lies outside the limits, in units of the measuring error (rel x value + floor, in wt %).
-    0 = inside every limit. Elements the grade's sheet doesn't list may reach 0.15 %."""
+    0 = inside every limit. Elements the grade's sheet doesn't list may reach 0.15 %, more for the usual residuals of steel."""
     res = []
     for g, t in table().items():
-        s = 0.
+        if g in leave_out:
+            continue
+        s = 0.; spare = RESIDUAL.get(t["family"], {})
         for e in {*comp, *t["limits"]}:
             v = comp.get(e)
             if v is None and e in MINOR or e == t["balance"]:
                 continue
-            v = v or 0.; lo, hi = t["limits"].get(e, (0, .05 if e in MINOR else .15))
+            v = v or 0.; lo, hi = t["limits"].get(e, (0, spare.get(e, .05 if e in MINOR else .15)))
             s += (max(lo - v, v - hi, 0) / (rel * max(v, lo) + floor)) ** 2
-        if t["balance"]:
-            most = max(comp, key=comp.get)
-            if most != t["balance"] and not (t["balance"] == "Zn" and most == "Cu"):
-                continue
         res.append((g, round(float(np.sqrt(s)), 2)))
     return [r for r in sorted(res, key=lambda r: r[1]) if r[1] < out_of][:top]
+
+
+def verdict(comp, **kw):
+    """dict(answer, grades, note). "fits": misfit up to 1, that is within the measuring error. Several grades may fit, and all are listed. "close to": the nearest grade only, not a name for the sample."""
+    r = grades(comp, top=None, **kw); fit = [q for q in r if q[1] <= 1]; note = ""
+    if fit and comp.get("C") is None and any(table()[g]["family"].endswith("steel") for g, _ in fit):
+        note = "carbon is missing, and steels that differ only in carbon can't be told apart"
+    if fit:
+        return dict(answer="fits", grades=fit, note=note)
+    return dict(answer="close to", grades=r[:1], note="outside the limits of every grade in the table; elements you didn't give count as zero") if r else dict(answer="none", grades=[], note=f"none of the {len(table())} grades in the table is near; elements you didn't give count as zero")
 
 
 def spectrum(x, y, step=.1):

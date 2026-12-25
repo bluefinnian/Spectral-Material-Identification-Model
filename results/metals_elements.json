@@ -492,15 +492,18 @@
     }
    }
   },
-  "certificate_fits_a_grade_of_our_table": 4,
-  "of_those_right_grade_first": 3,
-  "certificate_fits_none": 37,
-  "of_those_given_a_grade_anyway": 4,
+  "certificate_fits_a_grade_of_our_table": 13,
+  "of_those_right_grade_first": 8,
+  "certificate_fits_none": 28,
+  "of_those_given_a_grade_anyway": 7,
   "rows": [
    {
     "specimen": "3 315",
     "sold_as": "Al99,98R",
     "grade_by_certificate": [
+     "1050",
+     "1060",
+     "1350",
      "1100"
     ],
     "grade_by_spectrum": []
@@ -509,43 +512,82 @@
     "specimen": "431 01",
     "sold_as": "AlSiCuNi",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "4032",
+      2.07
+     ]
+    ]
    },
    {
     "specimen": "433 01",
     "sold_as": "AlSiCuNi",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.17
+     ]
+    ]
    },
    {
     "specimen": "434 01",
     "sold_as": "AlSiCuNi",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.81
+     ]
+    ]
    },
    {
     "specimen": "616 01",
     "sold_as": "AlMgSi0,8",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "6016",
+      2.72
+     ]
+    ]
    },
    {
     "specimen": "8 222",
     "sold_as": "AlCuSiMn",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "2011",
+      2.73
+     ]
+    ]
    },
    {
     "specimen": "8463",
     "sold_as": "AlSi12(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.86
+     ],
+     [
+      "360.0",
+      2.94
+     ]
+    ]
    },
    {
     "specimen": "8466",
     "sold_as": "AlSiCuNi",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.6
+     ]
+    ]
    },
    {
     "specimen": "8471",
@@ -563,7 +605,12 @@
     "specimen": "8756",
     "sold_as": "AlSiCuNi",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "319.0",
+      2.8
+     ]
+    ]
    },
    {
     "specimen": "BAM-306",
@@ -571,94 +618,223 @@
     "grade_by_certificate": [],
     "grade_by_spectrum": [
      [
+      "332.0",
+      1.02
+     ],
+     [
       "A380",
       2.0
+     ],
+     [
+      "383",
+      2.13
      ]
     ]
    },
    {
     "specimen": "BAM-309",
     "sold_as": "AlSi12",
-    "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_certificate": [
+     "4047",
+     "A413"
+    ],
+    "grade_by_spectrum": [
+     [
+      "A413",
+      0.0
+     ],
+     [
+      "4047",
+      0.22
+     ]
+    ]
    },
    {
     "specimen": "BAM318",
     "sold_as": "AlSi1,2Mg0,4",
-    "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_certificate": [
+     "6016"
+    ],
+    "grade_by_spectrum": [
+     [
+      "6016",
+      2.93
+     ]
+    ]
    },
    {
     "specimen": "BCS 501 1",
     "sold_as": "AlSi10Mg(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "360.0",
+      0.65
+     ],
+     [
+      "356.0",
+      2.76
+     ]
+    ]
    },
    {
     "specimen": "BCS 502 1",
     "sold_as": "AlSi10Mg(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "360.0",
+      1.54
+     ],
+     [
+      "356.0",
+      2.94
+     ]
+    ]
    },
    {
     "specimen": "BCS 503 1",
     "sold_as": "AlSi10Mg(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "360.0",
+      2.55
+     ],
+     [
+      "A413",
+      2.96
+     ]
+    ]
    },
    {
     "specimen": "BCS 504 1",
     "sold_as": "AlSi12(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "A413",
+      1.1
+     ],
+     [
+      "4047",
+      1.82
+     ],
+     [
+      "360.0",
+      1.99
+     ]
+    ]
    },
    {
     "specimen": "BCS 505 1",
     "sold_as": "AlSi12(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "A413",
+      0.59
+     ],
+     [
+      "4047",
+      2.08
+     ]
+    ]
    },
    {
     "specimen": "BCS 506 1",
     "sold_as": "AlSi12(Cu)",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "A413",
+      1.19
+     ],
+     [
+      "4047",
+      1.75
+     ],
+     [
+      "360.0",
+      2.77
+     ]
+    ]
    },
    {
     "specimen": "ERM-EB312a",
     "sold_as": "AlMgSi0,5",
-    "grade_by_certificate": [],
+    "grade_by_certificate": [
+     "6060",
+     "6101"
+    ],
     "grade_by_spectrum": [
+     [
+      "5005",
+      0.97
+     ],
+     [
+      "3105",
+      2.14
+     ],
      [
       "6063",
       2.47
+     ],
+     [
+      "6060",
+      2.99
      ]
     ]
    },
    {
     "specimen": "ERM-EB374",
     "sold_as": "brass",
-    "grade_by_certificate": [],
+    "grade_by_certificate": [
+     "C52100"
+    ],
     "grade_by_spectrum": []
    },
    {
     "specimen": "ERM-EB378",
     "sold_as": "brass",
     "grade_by_certificate": [
-     "C51000"
+     "C51000",
+     "C51900"
     ],
     "grade_by_spectrum": [
      [
+      "C51900",
+      0.0
+     ],
+     [
+      "C52100",
+      0.58
+     ],
+     [
       "C51000",
       1.29
+     ],
+     [
+      "C52400",
+      2.91
      ]
     ]
    },
    {
     "specimen": "NBS SRM 1100",
     "sold_as": "brass",
-    "grade_by_certificate": [],
+    "grade_by_certificate": [
+     "C27000"
+    ],
     "grade_by_spectrum": [
+     [
+      "C33000",
+      0.2
+     ],
+     [
+      "C27000",
+      2.13
+     ],
      [
       "C26000",
       2.31
@@ -681,12 +857,16 @@
       0.09
      ],
      [
-      "C28000",
-      1.23
+      "C27000",
+      0.27
      ],
      [
-      "C23000",
-      2.07
+      "C27200",
+      0.89
+     ],
+     [
+      "C28000",
+      1.23
      ]
     ]
    },
@@ -700,12 +880,16 @@
       0.25
      ],
      [
-      "C23000",
-      1.61
+      "C27000",
+      0.76
      ],
      [
-      "C28000",
-      1.68
+      "C24000",
+      0.86
+     ],
+     [
+      "C27200",
+      1.34
      ]
     ]
    },
@@ -713,7 +897,12 @@
     "specimen": "NBS SRM 1103",
     "sold_as": "brass",
     "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_spectrum": [
+     [
+      "C48500",
+      2.49
+     ]
+    ]
    },
    {
     "specimen": "NBS SRM 1104",
@@ -721,8 +910,20 @@
     "grade_by_certificate": [],
     "grade_by_spectrum": [
      [
+      "C48500",
+      1.33
+     ],
+     [
+      "C38000",
+      1.47
+     ],
+     [
       "C36000",
       2.47
+     ],
+     [
+      "C35300",
+      2.5
      ]
     ]
    },
@@ -732,6 +933,18 @@
     "grade_by_certificate": [],
     "grade_by_spectrum": [
      [
+      "C35300",
+      0.26
+     ],
+     [
+      "C37700",
+      0.64
+     ],
+     [
+      "C38000",
+      0.83
+     ],
+     [
       "C36000",
       1.19
      ]
@@ -740,14 +953,32 @@
    {
     "specimen": "NBS SRM 1106",
     "sold_as": "brass",
-    "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_certificate": [
+     "C46400"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C46400",
+      0.0
+     ],
+     [
+      "C44300",
+      1.69
+     ]
+    ]
    },
    {
     "specimen": "NBS SRM 1107",
     "sold_as": "brass",
-    "grade_by_certificate": [],
-    "grade_by_spectrum": []
+    "grade_by_certificate": [
+     "C46400"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C48500",
+      2.91
+     ]
+    ]
    },
    {
     "specimen": "NBS SRM 1108",
@@ -755,12 +986,20 @@
     "grade_by_certificate": [],
     "grade_by_spectrum": [
      [
-      "C28000",
-      2.78
+      "C46400",
+      0.71
      ],
      [
-      "C26000",
-      2.86
+      "C44300",
+      2.25
+     ],
+     [
+      "C33000",
+      2.62
+     ],
+     [
+      "C27000",
+      2.74
      ]
     ]
    },
@@ -770,16 +1009,20 @@
     "grade_by_certificate": [],
     "grade_by_spectrum": [
      [
+      "C24000",
+      1.56
+     ],
+     [
       "C23000",
       1.64
      ],
      [
-      "C26000",
-      1.99
+      "C22000",
+      1.94
      ],
      [
-      "C28000",
-      2.98
+      "C26000",
+      1.99
      ]
     ]
    },
@@ -795,8 +1038,16 @@
       0.05
      ],
      [
-      "C26000",
-      1.79
+      "C24000",
+      0.31
+     ],
+     [
+      "C22000",
+      0.74
+     ],
+     [
+      "C21000",
+      1.36
      ]
     ]
    },
@@ -810,8 +1061,16 @@
       0.06
      ],
      [
-      "C26000",
-      2.13
+      "C22000",
+      0.36
+     ],
+     [
+      "C24000",
+      0.7
+     ],
+     [
+      "C21000",
+      0.99
      ]
     ]
    },
@@ -821,19 +1080,45 @@
     "grade_by_certificate": [],
     "grade_by_spectrum": [
      [
+      "C21000",
+      1.12
+     ],
+     [
+      "C22000",
+      1.17
+     ],
+     [
       "C23000",
       1.5
+     ],
+     [
+      "C24000",
+      1.94
      ]
     ]
    },
    {
     "specimen": "NBS SRM 1113",
     "sold_as": "brass",
-    "grade_by_certificate": [],
+    "grade_by_certificate": [
+     "C21000"
+    ],
     "grade_by_spectrum": [
+     [
+      "C21000",
+      0.1
+     ],
+     [
+      "C22000",
+      0.71
+     ],
      [
       "C23000",
       1.35
+     ],
+     [
+      "C24000",
+      1.93
      ]
     ]
    },
@@ -847,23 +1132,41 @@
       0.22
      ],
      [
-      "C26000",
-      2.12
+      "C22000",
+      0.43
+     ],
+     [
+      "C24000",
+      0.72
+     ],
+     [
+      "C21000",
+      1.03
      ]
     ]
    },
    {
     "specimen": "NBS SRM 1116",
     "sold_as": "brass",
-    "grade_by_certificate": [],
+    "grade_by_certificate": [
+     "C22000"
+    ],
     "grade_by_spectrum": [
+     [
+      "C22000",
+      0.61
+     ],
      [
       "C23000",
       0.76
      ],
      [
-      "C26000",
-      2.53
+      "C21000",
+      0.87
+     ],
+     [
+      "C24000",
+      1.24
      ]
     ]
    },
