@@ -1,0 +1,20 @@
+# The wide hyperparameter sweep, for the cluster. NOT RUN YET. Scored on dev sources only, each predicted without itself.
+task: sweep
+channels: [infrared, raman, dsc]
+cnn:
+  - {}
+  - {epochs: 24}
+  - {width: 40, epochs: 18}
+  - {width: 64, epochs: 30}
+  - {lr: 0.004}
+  - {lr: 0.001, epochs: 24}
+  - {shift: 2.0, blur: 2.0}
+  - {slope: 0.8, noise: 0.04}
+  - {dropout: 0.5, smoothing: 0.1}
+boosting:
+  - {}
+  - {rounds: 300, lr: 0.05}
+  - {leaves: 31}
+trees:
+  - {}
+  - {leaf: 3, cols: 0.3}

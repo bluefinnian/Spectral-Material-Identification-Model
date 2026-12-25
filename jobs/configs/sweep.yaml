@@ -1,0 +1,12 @@
+# The small sweep that chose the settings in ident/channels.py. Dev sources only, each predicted without itself; the test part is never opened.
+task: sweep
+channels: [infrared, raman, dsc]
+cnn:
+  - {}
+  - {slope: 0.8, noise: 0.04}
+  - {dropout: 0.5, smoothing: 0.1}
+boosting:
+  - {}
+trees:
+  - {}
+  - {leaf: 3, cols: 0.3}

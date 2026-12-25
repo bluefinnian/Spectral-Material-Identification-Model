@@ -1,0 +1,32 @@
+set,channel,method,spectra,specimens,rank_correlation,mean_error,rms_error,rms_error_after_response
+LDPE + cellulose,infrared,least squares,20,6,0.01,-0.024,0.064,0.056
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),20,6,-0.01,0.12,0.297,0.248
+LDPE + cellulose,infrared,matrix factorisation (NMF),20,6,-0.0,0.115,0.286,0.246
+LDPE + cellulose,infrared,"least squares, identity unknown",20,6,-0.03,-0.039,0.056,0.131
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",18,6,0.4,0.188,0.265,
+PEF + epoxidised natural rubber,infrared,least squares,3,3,1.0,-0.038,0.063,0.086
+PEF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),3,3,1.0,-0.048,0.084,0.135
+PEF + epoxidised natural rubber,infrared,matrix factorisation (NMF),3,3,1.0,-0.011,0.08,0.126
+PBF + epoxidised natural rubber,infrared,least squares,3,3,1.0,-0.182,0.221,0.126
+PBF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),3,3,1.0,-0.208,0.241,0.082
+PBF + epoxidised natural rubber,infrared,matrix factorisation (NMF),3,3,1.0,-0.039,0.056,0.157
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,17,17,0.95,0.095,0.191,0.186
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),17,17,0.93,0.104,0.197,0.19
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),17,17,0.93,0.106,0.198,0.19
+PA6 + PA66,"DSC, cooling",least squares,12,12,0.85,-0.125,0.201,0.22
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),12,12,0.92,-0.092,0.168,0.149
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),12,12,0.95,-0.084,0.164,0.147
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,9,9,0.87,-0.009,0.072,0.121
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),9,9,0.95,-0.013,0.075,0.126
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),9,9,0.86,-0.013,0.075,0.126
+PA6 + PA66,"DSC, heating",least squares,13,13,0.98,0.03,0.175,0.206
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),13,13,0.98,0.023,0.179,0.234
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),13,13,0.98,0.023,0.18,0.237
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",9,9,0.86,-0.016,0.062,0.092
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",13,13,0.94,0.029,0.147,0.147
+PE in substrate,reflectance,least squares,36,36,0.7,0.276,0.39,
+PET in substrate,reflectance,least squares,36,36,0.85,0.174,0.282,
+PLA in substrate,reflectance,least squares,36,36,0.78,0.174,0.288,
+PP in substrate,reflectance,least squares,36,36,0.71,0.317,0.446,
+PVC in substrate,reflectance,least squares,36,36,0.78,0.157,0.281,
+SBR in substrate,reflectance,least squares,36,36,0.44,-0.012,0.177,

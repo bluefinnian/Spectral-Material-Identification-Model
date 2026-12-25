@@ -1,0 +1,4 @@
+set,spectra,specimens,classes,search,model,search_lo,search_hi,model_lo,model_hi,answered,answered_right
+spectrum agrees with the name,24,23,9.0,1.0,1.0,1.0,1.0,1.0,1.0,22,22
+every specimen with a claimed class,38,37,14.0,0.6316,0.6316,0.4595,0.7692,0.4595,0.7692,27,22
+materials the model was never taught,17,16,,,,,,,,6,0

@@ -1,0 +1,920 @@
+record_id,material_raw,instrument,kv,want,found,missed,false_any,false_5
+eds_nist:320087aab7c21773b70e,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:642505c28cc5e81551ee,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg,
+eds_nist:9fd0cf508ff71c43b0a6,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg Ga,
+eds_nist:b643922e29838f69d5da,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg,
+eds_nist:d261c41b61fe5070ff62,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg,
+eds_nist:955e17cca79602805387,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg Ga,
+eds_nist:fc8267abf27b3f362129,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg,
+eds_nist:e6a997829c0113cb90b6,As2Te3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mg Ga,
+eds_nist:0bc87bb9863494ebb600,As,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Mg Ga W,Mg 7
+eds_nist:1ebe9520ec3f83924e5f,Te,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:7a8781600a36b6124392,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Cd Y,
+eds_nist:63b9c7cba453fc6b70b8,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:5fe56d37415d119e3e7e,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:3188f4c466f88a9229ac,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:149eeee1ec4f1292a8ce,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:b52afd66996d65214941,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:cb6d949a0a991a632aa5,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:5d18e94c3ed10709afdc,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:c54f7d2560211f60f5cb,Bi2Se3,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag Y,
+eds_nist:7972b0b3d7f3d2a86ffb,Bi,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Rh Cd W Y,
+eds_nist:f5d7274000417623e6e6,Se,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:5f59e3477396e124110c,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:afcb22b9a9dd5590329f,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:948d6dfa4335327a1a4d,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:1df0efbaddcd8441ce6e,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:25367a893b9b1ea25059,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:ad2e6596def857f04464,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:11d3a8acc3ece7142740,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:774c16cc48428fbb1221,CdSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge,
+eds_nist:a3f2c082a0d9ee61582f,Cd,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:5b57d4e6b76678c88553,Cd,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:905a06358809007450da,Cd,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:1b22718b7227642889f6,Cd,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:2950d594ecae24dfe881,Se,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:18eb77028178c0cbc516,Se,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:e0096bfd7f937b7a6144,Se,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:2ec9ba6fc1f6fbbb6e72,Se,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:c84321999a1ad4548cfd,CdS,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Si,
+eds_nist:750aeecb3b84d8583aa3,CdS,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mo Si,Mo 5
+eds_nist:fb6c93570eb6e9a9c774,CdS,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mo Si,Mo 6
+eds_nist:8e09553cb9f714efe149,CdS,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Mo Si,Mo 5
+eds_nist:5269fb40426da6016d66,Cd,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si Cl,
+eds_nist:85d8d903af32da2c25a5,CuS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Cu,Ag Si,Ag 11
+eds_nist:f47bf2c6669e819a0633,Co,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ge Se,Ge 57 Se 43
+eds_nist:41341e4d82b910484f16,Cr,JEOL8500f Bruker2019 (NIST),5.0,0,0,,As Ge,As 52 Ge 48
+eds_nist:48d2bc7797d4eae61672,C,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:35594a6a37f730a78ebc,MgO,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca Si,
+eds_nist:7b2451bf329fd9d73010,Co,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ge,Ge 100
+eds_nist:77a1c5661beb609d46fd,Co-4Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 76 Ge 7
+eds_nist:9460d87167fa94b5821d,Co-4Al,JEOL8500f Bruker2019 (NIST),5.0,1,0,Al,Br Ge,Br 94 Ge 6
+eds_nist:7d44c195a9bcd65f3171,Co-4Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 64 Ge 7
+eds_nist:abeb0ed1e864d278d413,Co-4Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 73 Ge 7
+eds_nist:67424f465ede0619aae8,Co-4Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 76 Ge 7
+eds_nist:e94011cb85c5bbec2367,Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br As,Br 22
+eds_nist:cb52215a0ce1d47bc7dc,Co50-Ta50,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Hg Y,
+eds_nist:0d58283aacd0f0ac0d7b,Ta,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Pb Hg Y,
+eds_nist:c3975a766c6eae17ed36,WCo-alloy,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se P,
+eds_nist:0310af971309bc332cd3,Alloy_Cobalt-tantalum,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Y Hg,
+eds_nist:52619b1eb21f617df035,W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se Pb Mo P,
+eds_nist:66cf5ae9d24976a51450,Co50-W50,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se P,
+eds_nist:fdc507a04c6ec791b3ae,Cu2O,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,Ge,Ge 100
+eds_nist:45df715dcda04694b370,Cu2O,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:4897beb34ef2f5073ef3,Cu2O,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:92859a8120670c4cfcdf,Cu,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:df7be182ace88184e85b,C,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ta Ca,Ta 87 Ca 13
+eds_nist:0c83662c65201d273ee3,MgO,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ta Pb,
+eds_nist:2a505e25965791dea032,MgO,JEOL8500f Bruker2019 (NIST),5.0,1,1,,W Ca,
+eds_nist:b33a237e9703721e800e,Cu75-Ni25,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:8001dadd71b8a5eda8cc,Cu,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,As Mg Cl,As 61 Mg 25 Cl 14
+eds_nist:d3205a6176828fe2a1ee,C,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ca Si Zn,Ca 63 Si 23 Zn 14
+eds_nist:90e09da3dce54e6109be,MgO,JEOL8500f Bruker2019 (NIST),5.0,1,1,,W Ca,
+eds_nist:c6efc05f365882474d0f,Ni,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:85331d1ca3dfd5ba855d,CuS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Cu,Ag Si,Ag 12
+eds_nist:da4c119a18d1089882d2,CuS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Cu,Ag Si,Ag 11
+eds_nist:8876a2746a22211407fa,CuS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Cu,Ag Si,Ag 10
+eds_nist:cd0502e8ee1360acd52d,CuS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Cu,Ag Si,Ag 11
+eds_nist:5d3ac9a52155bec5f607,Cu2O,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:3be363411f82b23d4fa9,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:73e2dc51b6c1e0a54021,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:fed8b13faafc8ee107fb,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:fb602bf2786d8d661def,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:d7a8f0ab90781ff90fd9,Cu,JEOL8500f Bruker2019 (NIST),10.0,1,0,Cu,,
+eds_nist:5033d0e624b3905faa9c,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:448ac26a9c4ab66fd014,Cu,JEOL8500f Bruker2019 (NIST),15.0,1,1,,W,
+eds_nist:6e67d78b74d02d2983fb,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:ee011d4252607d4674a0,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:a9bbf661e0ad5941e540,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:df0574f9dedef1f69e06,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:c3c51805147490ca25c1,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:10785ddb9139f3eacc03,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:f59ced018ed2e8b9ba63,Cu,JEOL8500f Bruker2019 (NIST),15.0,1,1,,,
+eds_nist:089bf64c8d8c29cd5c0c,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:99b5cf4d32d65e727040,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:b68f5de6028f4c1f8375,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:aae9386f9cf5c4b65fe9,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ca,
+eds_nist:5bfa941d54721a7a3e3b,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:5a6d6a367ffedfdf61e9,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:2b9148b301c91dc10748,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:9d29cceb0ea7acc233c0,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:8e292ad62d761a1a84f8,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:fdf02780fbbba14c3c57,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:882ad1ecad8e4e2288cd,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:875d06faced5adc6d219,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Zn,
+eds_nist:c7c5de71c67280d8be79,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Co,Co 99
+eds_nist:0054f685940421e0f662,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:c35723dddcb5a327a13b,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:a6d342a90dd6dc5c32c2,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:6e9f78f9280f0655fc95,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:41f45aa0ce4ebb47b1db,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:cd8c860fe1a776950215,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:cafde563d7ec4ab9d66a,Cu,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:8e684d2fe5d61a3de8dd,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:0e23828d962856a702bb,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ni,Ni 82
+eds_nist:02757a4a3a620a5fbaa9,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ti,Ti 100
+eds_nist:08ef2cb4887bb29aa5e7,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:3f67afca81e82457fa3c,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:c0b79c8d5c71854d6ae1,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:17b3fbf60203cd43c060,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:e179f12b84fa20ca24eb,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Cr,Cr 100
+eds_nist:e92ab585ff99c0341e39,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:24596735e8937c1a08a2,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ti,Ti 100
+eds_nist:b0c1fb9cf3be0c166728,Cu,JEOL8500f Bruker2019 (NIST),10.0,1,0,Cu,,
+eds_nist:798688effd17bda11dc4,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:10a03ded5b437afe295c,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:a8339d401d65aab0c25b,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ni,
+eds_nist:75059342fd77e89efce0,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:5490c116ad38301bb652,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ca,
+eds_nist:35adc60cea1317fb5093,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,Ca,
+eds_nist:dfa9bd6d383dfe0c3b76,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:f0d43651ef70dec82135,Cu,JEOL8500f Bruker2019 (NIST),20.0,1,1,,,
+eds_nist:efa5c29156dabc829c9a,Fe2Al5,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 22
+eds_nist:4cf2b8064f0a4d34fb5c,Fe2Al5,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 22
+eds_nist:de3dc91ea6d54cda0a15,Fe2Al5,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 23
+eds_nist:951cd23a988ff0a7d57d,Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ca,Br 25
+eds_nist:4647d5a7ffd122719d2c,Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si Ca,Br 22
+eds_nist:4cf20e9de42cf59156e3,C,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:53d995a05e7cad7dd253,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:8a14f3a38222edd313a9,Fe,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:c328eb410dfdd73bc607,Fe,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:a6f5e5872fcd8a72ab8a,MgO,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca,
+eds_nist:e34ed5a2768e3f910b01,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:baf2d21464aa3f3e75ae,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:63072130269608232f9b,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:fdca9648ecd05c1354ad,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:576844275e7a5546cd82,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:e620180e89b24878e93f,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:276afebeab61095184a4,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:5da5e0a3279010e5c42d,Fe2O3,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:a731415aacafa99aa7da,Fe,JEOL8500f Bruker2019 (NIST),5.0,0,0,,As,As 100
+eds_nist:e1dd7204fd6316ff5db8,MgO,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca,
+eds_nist:5938596c7aaf795938bf,FeAl3,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 25
+eds_nist:586c0d3f526c6be2a3e1,FeAl3,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 26
+eds_nist:9319532c9321aa458e39,FeAl3,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si Cl,Br 26
+eds_nist:ac850b10812f77a50a03,FeS2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:3669f4c1f8ff44a13de8,FeS2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:da947fc17cfb0927230c,FeS2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si,
+eds_nist:47f13e4aa8e697d9e1ae,FeS2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Si Ge,
+eds_nist:a77b85b8443678d0e3ff,FeAl3,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 26
+eds_nist:e3e6b5cee7cc23050be6,FeS,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:b6453cfd536aa13e7e29,FeS,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:f9742abc6eb0e1c19ac2,FeS,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:649a28f0262248858afb,FeS,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Cu Na,
+eds_nist:52f4e8d614cec3659d7d,Fe,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:c9a9f7ae35b01551739a,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:34e7a51def80755038ec,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:5eeff6b03d5b4b7a1e4b,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:93de1f9760ab3cd44601,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:8f038fbbf5af088bd178,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:b9bddd9157f80f7dae68,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:73c0f7d0ba4c05069a20,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:2ec5acd035ad433265bd,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:bcc9de3ba9128b4e8faa,As,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Mg Ga,Mg 8
+eds_nist:bf18954984773a4f192e,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:cf572148da41c4834936,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Rh Si Cl,
+eds_nist:36e4fa13135175a325be,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:6dd0287021b024e07514,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:a66a4ef87b93eb1594ff,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:25964615d46a27514549,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:8e7b79d552d8dfda298b,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:778b5d2ee9b5a4e56118,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:96c3e133b2df77dffd38,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:5a7d5d674920d931f0c3,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:5af30b67be6d8133281c,Fluorapatite,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Cl Si,
+eds_nist:9662b715b58e04560c8d,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Ag Rh Si Cl,
+eds_nist:735e4bddde65f6b24316,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:d2edaea20ac2756db955,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:5dd92933d2e203d5b49c,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:41ddf6374709cb4966d9,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:e5a58c7506c2bbf85d5a,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:467f1087221337555717,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:26f23774c875190b8a20,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:51d6ade5be2929b67cf8,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:d12065c45b9190094c21,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:139556c5821741bcafe2,Sb,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:139d3d8f5343550c3794,Sb,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:18bbaa2be3645b6b2c4b,Sb,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:f6a0bebabd21e57cb2d7,Sb,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:21a40e111c57d11e7f33,GeO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:cdaffbf9431608765ac5,GeO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:b8dd4af6e470bbc538ac,GeO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:aaf249693be3beafa71e,GeO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:310e231c913f6519cd78,GeO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Zn,
+eds_nist:8f0648fc427c5187b1db,Ge,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:b87aa0a2de1a8005d841,SiO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca,
+eds_nist:fc49138f101f97cbebe1,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:a20d266afe35692efce4,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:6b3e2b3d91a69d96a56e,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:6c7b7672e578b97f22b6,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:e34e320f45111999087a,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:9b59f706b5084552dde2,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:70410a167e5ab6253192,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:bb8ad92c6c0706c85fdc,GeTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:662564283d631491f78c,Ge,JEOL8500f Bruker2019 (NIST),5.0,1,1,,,
+eds_nist:8044bcca849f2f6afc94,Te,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Pb Se,
+eds_nist:c8dfa7ebb41dd5495bc6,Ni-13W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se Ge,
+eds_nist:5becf3eb898945a2b5ed,Ni-13W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se Ge,Se 5
+eds_nist:90fd2d5ec96715ff1f16,Ni-13W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se Ge,Se 5
+eds_nist:5167ebabf5f27e78bc07,Ni-13W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se Ge,Se 5
+eds_nist:dd44c96f1f9eef9cceae,Ni-13W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se Ge,Se 5
+eds_nist:77eaa27b86af61975cdd,Ni,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ge,Ge 100
+eds_nist:02fdc6d09609f32c6760,Ni-25Cr,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ge,Ge 100
+eds_nist:8bc6cdc35887ec398622,Ni-80_Ta-20,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:92ac351a3d6a5102bf59,Ni-80_Ta-20,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:7849f8d51fdd79de9422,Ni-80_Ta-20,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:b474c0f0560e113f8d82,Ni-80_Ta-20,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:1b0b1775be2ff12ca17b,Ni-80_Ta-20,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ge,
+eds_nist:d07451bb52ba9b6b089f,Ni-8Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 64 Ge 8
+eds_nist:ece662c7ea6ea34d81e8,Ni-8Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 61 Ge 7
+eds_nist:28ce9d233d84b4511922,Ni-8Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 65 Ge 7
+eds_nist:4ed2c250fd267c362e8a,Ni-8Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 55 Ge 7
+eds_nist:02b08bfe54bd46129445,Ni-8Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Ge,Br 64 Ge 7
+eds_nist:4c34188e31d690bca326,NiO,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:c033f321e05af602d9cd,NiO,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:9fca3ec654c073e38f2b,NiO,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:94c7c17f2ddf959040af,NiO,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:d033f7561b362b0ec880,Ni,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:ff762f7cb2724f5b940f,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Rh Sr Ag S Cl,
+eds_nist:8c72cf82bfd869d5cc92,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Ca Cl,
+eds_nist:cde3281b19f88e2d345b,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Cl,
+eds_nist:d676033326ff992682b9,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Sr Cl,
+eds_nist:c892e66cf2502f1260f3,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:5d668323bc2b7ba5df85,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:1d96cd543884eb3a6e47,PbSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Cl,
+eds_nist:533ca5dfd1c3a9b37721,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Rh Sr Ag Cl,
+eds_nist:c741896b31b062e4461a,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:9ea737002830f9011c68,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:fe0f77b41835ae6be40a,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:db02aeca1722c3dfde3f,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:082c8dc665840d8f7385,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:6a1a2efc8aa8516d238d,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:0be5f06033df82a37007,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:c1217dcbef594e9e9ea5,PbTe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:4a6b17aafb1f80068362,Cu75-Ni25,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:0dc0fad57a8b55c2e74c,CdS,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Si,
+eds_nist:9cb6cbda13d0671031bc,Co77-Cr23,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:3af5bc819050fee6f49c,Co50-Ta50,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Hg Y,
+eds_nist:bcfb19da7ab6954305ec,Cu2O,JEOL8500f Bruker2019 (NIST),5.0,1,0,Cu,,
+eds_nist:c56b12dc85556366f9eb,Fe2Al5,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 22
+eds_nist:f84a4ce43af20e5278e4,FeAl3,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br Si,Br 25
+eds_nist:9e4ead9c39491ab79be9,GaAs,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:aec2b31cc91a9ebc2943,GaP,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ca Si,
+eds_nist:0fa495bc4991adb421d1,GaSb,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:f034e3d54a50bbd5f7dc,Ni-8Al,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Br,Br 39
+eds_nist:9e11af02c094b9fe55ba,Ni-25Cr,JEOL8500f Bruker2019 (NIST),5.0,0,0,,,
+eds_nist:265c3c66637d7f2fbc14,Ni-13W,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se,
+eds_nist:d0f9b2ea162fbe41120e,Co50-W50,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Se P,
+eds_nist:29a058377dec8565134c,SiO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca,
+eds_nist:3798daf63e8dcb5208ff,SiO2,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca,
+eds_nist:25c2bfb874d1b2d0c6a9,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:45da6b7153d9a6ef00e5,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ge Pd Mg Na,
+eds_nist:b7b50f99251ce7496eb3,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Si,
+eds_nist:8aaaa6be7b3bbbd1f469,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:3c55ffe8e604771d797b,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:ce96b9bf73d6d3972ef6,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:2dccb343d43419108603,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,Ag,
+eds_nist:afb06834d135f541ce78,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:ec972880dababb9654d6,SnSe,JEOL8500f Bruker2019 (NIST),5.0,2,2,,,
+eds_nist:addcc1e187f5943574f8,C,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Ca Si Zn,Ca 51 Si 31 Zn 18
+eds_nist:cd52037c9a7bd215e3c8,Si,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Ca,
+eds_nist:116b0657cae4dda3a6bd,V,JEOL8500f Bruker2019 (NIST),5.0,0,0,,As Ca,As 71 Ca 29
+eds_nist:3d119d192a6374b89952,V,JEOL8500f Bruker2019 (NIST),5.0,0,0,,Si,Si 100
+eds_nist:7e002c8270979d087acd,Zn,JEOL8500f Bruker2019 (NIST),5.0,1,1,,Cu Ca Si,
+eds_nist:260cac87a91c55516afd,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:279ab789eebde2a9c6b1,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:c237b2db49cc0f5f5e64,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:30c5cbd07c4bf91bf1b4,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:1085290058635aacda9a,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:c6a85eb968ed75ba44f6,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:93a4c703ae4caeba3f0e,ZnS,JEOL8500f Bruker2019 (NIST),5.0,2,1,Zn,,
+eds_nist:740cc75a52db48f42684,50Fe-50Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:7fa24cb752911dade73e,50Fe-50Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:ab4c9a907798790ef3f1,50Fe-50Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:c27d3561da4af03bf181,50Fe-50Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:ad05da0f30460391444a,50Fe-50Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Pt W Mo,Pt 46 W 31 Mo 23
+eds_nist:90034448dec40fa54f35,Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:08aed9dbc9cde8c9d193,Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:91f42abc999b60d629b5,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,Pb Pt Sr Si,Pb 40 Pt 31 Sr 22 Si 7
+eds_nist:7ad1d00fa71190f1b199,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:d1249142d7c50962782b,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:7e105e6f8af60c62454a,Fe,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:3c30d535eaa14d7c7850,Fe,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:df79d3856c2c514ac93e,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Pb,
+eds_nist:29086e97a734bb0526a9,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:44302f203e4c60d7c427,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Si S,Br 21
+eds_nist:e02948959af96af26182,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:bd4766ec6627acdd1868,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:4a6db2089fe9b6a13116,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ag,
+eds_nist:255e4eb26c0995c4590b,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:0fd8ed29dcfeaa82b5f1,Al3Ni2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:aeaa190bea0f72a043b4,Al2O3,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ca Ag Si P,
+eds_nist:8512486d6151451cbc11,Al2O3,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ca,
+eds_nist:b1bbc3d5ea784668a6f2,Al,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag,Br 20
+eds_nist:295453926d48dbb70e70,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,Ta W Ca,Ta 57 W 31 Ca 11
+eds_nist:3d8d5964ad4a0713e3f4,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca Si Zn,Ca 53 Si 34 Zn 12
+eds_nist:b5e88281476b9753f871,Fe,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,As,As 100
+eds_nist:42b5603a797ea78550fe,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Bi W,
+eds_nist:d87cf4146ab2520f17a6,Ni,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:283d73f20f49f31fd880,Ni,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:26469602ca1371b8f092,SiNi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:2ef38f337104e05618fd,Si,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W Sn,Ta 52 W 15
+eds_nist:cd6d4f1640654c0cec7f,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ta Ag,Br 26
+eds_nist:b1abe6aa34804720c4ca,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Sn,Ta 52
+eds_nist:0ce736b2fa125b9843d4,TiC,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:249498adf6fdcd5ff55c,TiNi,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:63c2b0a8aa6a81a2cee0,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Sn,Ta 62
+eds_nist:b7bc263d585040c36916,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W Sn,Ta 60 W 13
+eds_nist:7ec623b37226969c4b0d,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:601da237c9478486295c,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W,Ta 64 W 12
+eds_nist:24bf7874a053cad449ca,Ti,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:012ffae28da987271c91,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ag,
+eds_nist:c6f44d571fd01735a0a3,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ag,
+eds_nist:8e66befe09cc280c8262,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ag,
+eds_nist:afa0317f3f578abe50c8,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:08ab9eb0d76c53c03a02,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:f6109cdb357aeb10f0fa,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:23ee07b7fdf1d11506b2,Al3Ni,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ag,
+eds_nist:d7d7904dea8886c17ad8,AlN,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag,Br 24
+eds_nist:35658c172d34038efcc9,AlN,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag W,Br 27
+eds_nist:2d6d64ee2472d44e5d1d,AlN,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag,Br 23
+eds_nist:aea50cb6c602fadbdc79,AlN,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag,Br 24
+eds_nist:157779c77012483db6cf,Al,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag,Br 28
+eds_nist:61a24a712008a9dc2e51,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:96d1a8662a5b036b7f01,GaN,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,W Nb,
+eds_nist:3b1fa47508497aa97dd8,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Si,
+eds_nist:e7fac2f62276620579e9,BaCl2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Na,
+eds_nist:43a96307a3f885007063,BaCO3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Sr Na,Sr 85 Na 15
+eds_nist:fa375e54241dce083a45,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:01fd420d18d918865f7a,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Mo Si,
+eds_nist:b4e9b1c3fc60df224481,Si,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,Sn 6
+eds_nist:dec33daf2d6af0174ce0,BaSi2O5,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Zn,
+eds_nist:81424aac6f40a827a4e5,BaSi2O5,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Zn,
+eds_nist:f2f01be8db07573a66ae,BaSi2O5,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Na Mo,
+eds_nist:220d4e8ba2bad6fbf546,BaSi2O5,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Na,
+eds_nist:71dbd10fa063f3fad1fb,BaSi2O5,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Na,
+eds_nist:6463bc3095c7814f37cb,CdSe,JEOL8500f Bruker QUAD (NIST),5.0,2,2,,Ge Mg,
+eds_nist:aaa46d0bfdda8d5977a3,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:bc74678243b8a3a278a4,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:cdeca8f5cd19b95bc774,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:7cca182f938a39cc2b3c,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:435d3899846bde030625,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:e01bee62322e3fed8c6b,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:c8ac7b45effa15b4d5c7,Cr2O3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:8d576a4ffa61ec88a2b6,Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta Ca,Ta 74 Ca 26
+eds_nist:a7a981dd002ecf2980d0,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca Si Zn,Ca 52 Si 29 Zn 18
+eds_nist:6bf679f037aca063b398,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Ca Si,
+eds_nist:15d5e47d8c13d3d30b3f,B,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta Si,Ta 81 Si 19
+eds_nist:e134563e963bf0d23874,Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:0cf7ba542c9732212192,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:04b0ee761139bfa9a839,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Si,
+eds_nist:0558163e85fa4fbe5cb7,CuO,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,,
+eds_nist:459acf35e42f144d08e4,CuO,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,W,W 100
+eds_nist:2dc85fd2f111848882c3,CuO,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,,
+eds_nist:b28fd317bd15b739c44c,CuO,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,,
+eds_nist:2d67b16cb434da0d48f8,CuO,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,,
+eds_nist:7f1ab88f52ba4e8ba035,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,As Sr Mg,As 45 Sr 29 Mg 26
+eds_nist:65ca187bacbb02a64f50,Ni,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:38a254e1a7d4d347993f,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:4b9734c37187e3b37dff,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr,
+eds_nist:6a69557911c1e95d199b,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:af613790d85920a1e195,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:69fed14cb39ed7dcc314,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:551580ee5bb89875479e,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:8237bb063df7e485101f,Cu,JEOL8500f Bruker QUAD (NIST),15.0,1,1,,Sr Mg,
+eds_nist:12b6b5dd4ed2b1a430b9,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr Mg,
+eds_nist:dcd0eb80d53514abbf50,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:7d8a08df3a8646fb4022,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:2fcae22384d9f1a3f57e,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Ti,Ti 100
+eds_nist:1844873cc8472c78a25e,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr,
+eds_nist:65ee787b4fca739681eb,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:14cdf38917061e1bf0ed,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:71be3bf29c4fbad59955,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:ba6a5a9d43d46a79e01c,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:ce1e8c31ee9c0d5cb94c,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:1a6ecb1dbbde2818c64c,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:ec880fbca42c558c4013,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:71e438fdb7ef1c3e992c,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:f75d862cfa8daeaa4139,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:b09db442c862fab2de1f,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:0e1f0b903aa42be85a8d,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:36a45c30c56e53ccb196,Cu,JEOL8500f Bruker QUAD (NIST),3.0,1,0,Cu,,
+eds_nist:0dc12cca9f60f3bc5c1c,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr,
+eds_nist:a4555db5569978529f26,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:41c5fc4fa6b43cddbd69,Cu,JEOL8500f Bruker QUAD (NIST),15.0,1,1,,W,
+eds_nist:e98f007a91d24bffe791,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr Mg,
+eds_nist:691661be6602160721d9,Cu,JEOL8500f Bruker QUAD (NIST),15.0,1,1,,,
+eds_nist:9accd8029e0a35b91418,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Si,
+eds_nist:8b8dde4f602d504841b4,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:e29c154188d01d582b21,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Fe Mg,Fe 100
+eds_nist:6423a1ac804939bb4427,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:69396498af74022dabef,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr Mg,
+eds_nist:16aeddeee7dcf6d496c1,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr,
+eds_nist:83071b50f4eb8481640f,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:44de0a1aed9200f9728f,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:9b8cd5e344a3bce2146e,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:5cdae4f2ed0613205762,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:0732d9f52d47aef6cc98,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:b30978c6b84ceb831db0,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr,
+eds_nist:e9dccd0cf15daa1bfe62,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:fa609927ac60cc83ac38,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:7bdb078a58643b20f898,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:025b179ad73351965859,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Ti W,Ti 100
+eds_nist:91c10e137698eaa4ba4a,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:5b89271303cc0b467816,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:6c2cc6e5ce1604975eb1,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:b4197a3c0ef27b0c4eb2,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:998854a4af917ef30dc1,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:e6fcc8f27a2058e96133,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:c78c06e17dbf97a1f006,Cu,JEOL8500f Bruker QUAD (NIST),10.0,1,0,Cu,W,W 100
+eds_nist:68d9275f57bdabef71fa,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:3f295f2bd7bdc8faf216,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Sr,
+eds_nist:d2a33bc92e1b596488e9,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:965cceb4f0e835f34b4e,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:15724f16c573769c18f6,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:c798b8f9b2bba5c7dce5,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:0217a8a26222835ae40d,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,Zn W,
+eds_nist:e629636795ace1de3142,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:c3af5a086f1adb0eea99,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W Mg,
+eds_nist:099b6f4eca96f72a6212,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:90907a67098870a3bb27,Cu,JEOL8500f Bruker QUAD (NIST),15.0,1,1,,,
+eds_nist:b3590578954cf43365da,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,W,
+eds_nist:5b0f523d1ea6af3205b0,Cu,JEOL8500f Bruker QUAD (NIST),20.0,1,1,,,
+eds_nist:8797230abe5a8e98ea0e,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:c01f94239f8635453f20,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:461086d50f9970ce0f8b,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:433c90fb84635befd157,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:a5227cc37d149fd763e7,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:81712f1bbe941007a07f,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:2e2bd5c085a0adfb51d2,Fe3C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:44b205e4053f25af7bf3,Fe,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,W,W 100
+eds_nist:ef67058ef074ccbedfbc,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:2e993d7687a526319899,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:a582dbe076c1440eebce,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:4c6cf00eaf882946a2b0,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:e6911e73df4b0e280a61,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:5c82ee3dd07da35f08fe,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:cac424855b38a522542b,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:f3ae72d75aa6ce55cfef,MoC,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:34f8bb99ffff2dabc188,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:93c2957a5d88a9dd686c,Mo,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:05985b2cdc471628cb94,NiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:d6d520681da1ef6f06af,Ni,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Si,Si 100
+eds_nist:155b5691910db5f5ddc9,Si,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:1f63469d76c9fbc02153,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W Cl,Ta 43 W 14
+eds_nist:d6c169d7b3b046ee65ba,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W,Ta 57 W 12
+eds_nist:ecc0347364c04e8cc26f,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta,Ta 58
+eds_nist:992ca3bf8a62e51eb07c,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta,Ta 29
+eds_nist:f351b7d3f9b66f414419,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W,Ta 45 W 15
+eds_nist:dbb9070233eb08a21641,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W,Ta 41 W 14
+eds_nist:4393508e56c6875b2cc9,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta W,Ta 60 W 12
+eds_nist:3cd16c8fc04f702e5872,SRM479,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:ca9c71f58e86bd5df7d2,Cr,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:a0b0b0d99a406812dfde,Fe,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:8c435d813bf03d08d640,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ta Si Ca,
+eds_nist:d2835552b999fe1ab1d8,Ag,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Te,
+eds_nist:8a9c6922affc35e60466,Au,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd Bi,
+eds_nist:52e242e3cae05f884bc2,Au,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Bi Pd,
+eds_nist:7e8017acb6896f66fd4a,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,Cl,Cl 100
+eds_nist:06f43edfc7edce5e45c3,Ag,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Te W,
+eds_nist:8bd3c07c82228dd4acb5,Ag,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Te,
+eds_nist:8cf09082135dbbad402f,Au,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:f3b36322f8a2f7d7ee69,Au,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:61c12dc255a2fdde090e,Au,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Pd,
+eds_nist:ecd8680e77c7a750e04e,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,W As Mg Cl,W 45 As 23 Mg 18 Cl 13
+eds_nist:455d4bfabef32256d252,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,W Cl,W 77 Cl 23
+eds_nist:d74ae9752fb665cc55c9,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,W Cl,W 79 Cl 21
+eds_nist:7927312a412ffde95c8e,Cu,JEOL8500f Bruker QUAD (NIST),5.0,1,0,Cu,W As Mg Cl,W 39 As 30 Mg 16 Cl 16
+eds_nist:28f2cdfe4a1c32e710cd,Au,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,,
+eds_nist:b6ccab714f678f21fd5c,Ti,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:b1bdb99435063c39ea54,YBa2Cu3O7,JEOL8500f Bruker QUAD (NIST),5.0,2,1,Cu,Ta,Ta 5
+eds_nist:fd36dd7bb311fdbf8f39,AlN,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Br Ag,Br 23
+eds_nist:ef1e097c8841bfa3159e,NiSi,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,Sn 5
+eds_nist:87f0b9273447da9f58e5,BaSi2O5,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Zn,
+eds_nist:01d8f82246c9d83011c0,SiO2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ca Hg Pb,
+eds_nist:710d653e775dc83565f8,SRM479,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Sn,Sn 100
+eds_nist:0650b3771bf218fabce0,TiO2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:899dfce62e7e8feded24,NiO,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:23e310b77520b27a78a7,Si,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Ca,
+eds_nist:059eb6d5752dd5b317e3,B,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:7c58d08131f84ebcd82d,TiB2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,W,W 100
+eds_nist:f1a3a5bd8c0b123146fa,TiB2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,W,W 100
+eds_nist:d302fda4aaab896545db,TiB2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,W,W 100
+eds_nist:4535f3a6ca6ad45fae97,TiB2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,W Pt,W 64 Pt 36
+eds_nist:9167db9a17ff4f4b4c40,TiB2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:24b536f8e1678df19af6,Si3N4,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn Pt,
+eds_nist:681a657db17eadf2c493,Ti,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:6cde511e8b1bdf444a47,Ti,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta Ge W Al,Ta 33 Ge 24 W 22 Al 21
+eds_nist:f5e93aff8af54b61bf51,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,W,W 100
+eds_nist:789a721e1aadbb145258,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:455a17ca0b20f377fe71,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:f51626ffbec6f90229ad,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:71663cfe32670aca9d97,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:4b06e5ef239c7d94a697,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:6274a0da3f0e2f76d15d,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:b00f34ac92c8d03c97ef,TiN,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:3c4a8a902ff88a1f7aec,TiO2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Pt Mo,Pt 62 Mo 38
+eds_nist:ef1afd25dd992f399fb0,TiO2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:0d7709311a19e293bf2c,TiO2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:2ea6d0d4bbb52e357a95,TiO2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:7355a66d8f81ba66e329,TiO2,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,,
+eds_nist:05ea6c99f8c28b15b343,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:4dfd017f5ca01ce55fb3,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn Pt Mo,
+eds_nist:b6227d53eec63ff25a8d,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn Pt Mo,
+eds_nist:faaccb203537012d995b,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:fa781b1ad1405b4b84fc,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:fd721c2678a914839760,TiSi2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Sn,
+eds_nist:6935a0737eb7ad95360d,YBa2Cu3O7,JEOL8500f Bruker QUAD (NIST),5.0,2,1,Cu,Ta,Ta 6
+eds_nist:15927deb1f0f091d82c7,BaCl2,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Na,
+eds_nist:1f1b466dc777430151da,BaCO3,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Sr Na,Sr 87 Na 13
+eds_nist:b6f1469eb3e22f7290a0,CuS,JEOL8500f Bruker QUAD (NIST),5.0,2,1,Cu,Ag W Si Se,Ag 10
+eds_nist:4059ca81e34cb13f9ca4,C,JEOL8500f Bruker QUAD (NIST),5.0,0,0,,Ca W,Ca 57 W 43
+eds_nist:f5b09b64edbb947ef11f,MgO,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Si,
+eds_nist:459b10243abe8e61cac1,Y2O3,JEOL8500f Bruker QUAD (NIST),5.0,1,1,,Si Pb,
+eds_nist:402331362630e5628f6e,NaAlSi3O8,TESCAN EDAX (NIST),5.0,3,2,Na,Mo,
+eds_nist:80de1f009db2186ad61b,Albite,TESCAN EDAX (NIST),5.0,3,2,Na,Br Mo,Br 6
+eds_nist:12a2ade2bce2c085b968,Albite,TESCAN EDAX (NIST),5.0,3,2,Na,Br,Br 6
+eds_nist:d679e5fcd5714e5afe40,Albite,TESCAN EDAX (NIST),5.0,3,2,Na,,
+eds_nist:0276d8e889583becd2ad,Albite,TESCAN EDAX (NIST),5.0,3,2,Na,Mo,
+eds_nist:66f46046729e881797a6,Albite,TESCAN EDAX (NIST),5.0,3,2,Na,Mo,
+eds_nist:1302a8c2cb4a1062a6f5,Al2SiO5,TESCAN EDAX (NIST),5.0,2,2,,Ag Mo P,
+eds_nist:a0bd69a83bf8f7746b54,NaAlSi2O6,TESCAN EDAX (NIST),5.0,3,2,Na,Br Mo,Br 8
+eds_nist:04e50e3e37efd2b05782,AlN,TESCAN EDAX (NIST),5.0,1,1,,Ag,
+eds_nist:d13934d894d37f8db6f5,AlN,TESCAN EDAX (NIST),5.0,1,1,,Ag W,
+eds_nist:51a1d09abebc8e900074,AlN,TESCAN EDAX (NIST),5.0,1,1,,Ag Cl,
+eds_nist:a9aaefc9bf859d5e4801,AlN,TESCAN EDAX (NIST),5.0,1,1,,Ag W,
+eds_nist:6feb8bd0a83ca56e84f8,AlN,TESCAN EDAX (NIST),5.0,1,1,,Ag,
+eds_nist:d9a626b03db810be8b39,FeAsS,TESCAN EDAX (NIST),5.0,2,2,,Mg Ga,Mg 6
+eds_nist:302ef2b2966ea1b708d4,Arsenopyrite_FeAsS_Sp28,TESCAN EDAX (NIST),5.0,2,2,,Mg Ga Si,Mg 6
+eds_nist:52aacc034e32bd118264,Arsenopyrite_FeAsS_Sp28,TESCAN EDAX (NIST),5.0,2,2,,Mg Ga,Mg 8
+eds_nist:cd8005267c973739cf29,Arsenopyrite_FeAsS_Sp28,TESCAN EDAX (NIST),5.0,2,2,,Mg Ga,Mg 5
+eds_nist:93e83a65fc6b7129810b,Arsenopyrite_FeAsS_Sp28,TESCAN EDAX (NIST),5.0,2,2,,Mg Ga,Mg 6
+eds_nist:124edda89f9e367bd218,Arsenopyrite_FeAsS_Sp28,TESCAN EDAX (NIST),5.0,2,2,,Mg Ga,Mg 6
+eds_nist:f6d2e862042607a3362d,As2O3,TESCAN EDAX (NIST),5.0,1,1,,Mg Ga W Cl,Mg 9
+eds_nist:eb5de231d7dca8b8a3e1,FeS2,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:06b3e971f2ea6277dd9e,B4C,TESCAN EDAX (NIST),5.0,0,0,,Ta Ca Si,Ta 48 Ca 26 Si 25
+eds_nist:d7c3600c7898abc58e26,B4C,TESCAN EDAX (NIST),5.0,0,0,,Ta Ca Si,Ta 68 Ca 18 Si 15
+eds_nist:d7a802f2c292ef74f10b,B4C,TESCAN EDAX (NIST),5.0,0,0,,Ca Si,Ca 51 Si 49
+eds_nist:bd6161c31e9ea8a81a3c,B4C,TESCAN EDAX (NIST),5.0,0,0,,Ca Si,Ca 56 Si 44
+eds_nist:d1bf8a3e880cb53239fc,B4C,TESCAN EDAX (NIST),5.0,0,0,,Ta Si,Ta 79 Si 21
+eds_nist:8a57d84d9bdc2195344f,B4C,TESCAN EDAX (NIST),5.0,0,0,,Ag Si,Ag 64 Si 36
+eds_nist:0f285a3e4306c4e410e4,B,TESCAN EDAX (NIST),5.0,0,0,,Al Ta Pd Si,Al 31 Ta 31 Pd 23 Si 15
+eds_nist:f69ffa3e0199b1809ce9,C,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:ade97a34e44475fff613,BN,TESCAN EDAX (NIST),5.0,0,0,,Ta Ca,Ta 81 Ca 19
+eds_nist:fa0c4a48e9639a31aa9f,BN,TESCAN EDAX (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:19935cab0ecb5220b889,BN,TESCAN EDAX (NIST),5.0,0,0,,Ca Si,Ca 62 Si 38
+eds_nist:33abc77fb15344cff92f,BN,TESCAN EDAX (NIST),5.0,0,0,,Ta Ca,Ta 74 Ca 26
+eds_nist:c12547b89ddcaa397aa0,BN,TESCAN EDAX (NIST),5.0,0,0,,Ca Si,Ca 57 Si 43
+eds_nist:9106489c77ef141afef6,Si3N4,TESCAN EDAX (NIST),5.0,1,1,,Br Au Mg,
+eds_nist:a462bb4a6f2f0c6964a0,Ca5P3O12F,TESCAN EDAX (NIST),5.0,2,2,,W,
+eds_nist:43edafee940435f1cfc7,CaF2,TESCAN EDAX (NIST),5.0,1,1,,Se,
+eds_nist:d6876c5305174ab52cf2,CaSO4,TESCAN EDAX (NIST),5.0,2,2,,W Pd,
+eds_nist:b814b93ea9ada390fbaa,CeP5O14,TESCAN EDAX (NIST),5.0,1,1,,Ge,
+eds_nist:0664f27cafe204b5d0ab,CaCO3,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:3954104b3b141e30b190,C,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:db5d7e283d5cd4cb598c,C,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:f767a1185a7f95c8dccd,Cr2N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:32f23b997d749716b916,Cr2N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:a77b58463434573aa5c6,Cr2N,TESCAN EDAX (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:845e5f1ce312ddc829b1,Cr2N,TESCAN EDAX (NIST),5.0,0,0,,Ag Si,Ag 78 Si 22
+eds_nist:240e4a684cc6e2186590,Cr2N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:9e245e12c7bf451189ff,Cr,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:8b22827f1f137e3936c3,Cr3C2,TESCAN EDAX (NIST),5.0,0,0,,W,W 100
+eds_nist:6e26e38b38459fbbe144,Cr3C2,TESCAN EDAX (NIST),5.0,0,0,,Ta,Ta 100
+eds_nist:30225897c2908ff1659e,Cr3C2,TESCAN EDAX (NIST),5.0,0,0,,W,W 100
+eds_nist:3ddd04cd8723d2058ce9,Cr3C2,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:6344cb59c0cbde14d3be,Cr3C2,TESCAN EDAX (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:eaadf7c5d3392b52aafb,Cr3C2,TESCAN EDAX (NIST),5.0,0,0,,Si,Si 100
+eds_nist:821661f58ece73b3fd3a,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Fe Si Cr,
+eds_nist:369225970111abf46d3c,Cu,TESCAN EDAX (NIST),15.0,1,1,,W Fe Cr,
+eds_nist:741d50ec71af9afd03f2,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Si Fe,
+eds_nist:b5bdb9ed768dd7fd8a65,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Si Fe,
+eds_nist:b3ba176e4414da3c3f11,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Fe Si Cr,
+eds_nist:adc161e0afc0d95b9511,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Si Fe,
+eds_nist:45bc3768117364bc8365,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Si Fe,
+eds_nist:e4cda7dbc02a82aa05df,Cu,TESCAN EDAX (NIST),15.0,1,1,,Ge Si Fe,
+eds_nist:183a00a6f5c4c18eb261,Cu,TESCAN EDAX (NIST),15.0,1,1,,S Fe Cl Mg Ca,S 9 Fe 8 Cl 6
+eds_nist:1fbbdbbba20576d04a27,Cu,TESCAN EDAX (NIST),15.0,1,1,,S W Fe Cl Ge Ca,
+eds_nist:3647ccfde33bf4697ab6,Cu,TESCAN EDAX (NIST),15.0,1,1,,S W Fe Cl Ge Ca,
+eds_nist:f0cffbf424d08a6b8187,Cu,TESCAN EDAX (NIST),15.0,1,1,,S Fe Cl Mg Ca,S 22 Fe 19
+eds_nist:586f404683f0f036fec2,Cu,TESCAN EDAX (NIST),15.0,1,1,,Fe S Cl Ge,
+eds_nist:366eecc6cf458390d33c,CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,W,
+eds_nist:4076cbad26171bfd5616,Dolomite_CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:ec658acfc31ebb600b36,Dolomite_CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,Si,
+eds_nist:d1e487c518ba336560aa,Dolomite_CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,Na,
+eds_nist:456b5c40c6cd06c9ce2f,Dolomite_CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,W,
+eds_nist:5906723e67c0bf0ef6cf,Dolomite_CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:0bb13b656824b499e680,MgCaSi2O6,TESCAN EDAX (NIST),5.0,3,3,,Mo,
+eds_nist:1906c08faf74bf242e50,Fe3N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:64aea3920dddaeccc4a4,Fe3N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:e8a3279e864816e8dae1,Fe3N,TESCAN EDAX (NIST),5.0,0,0,,Ag Si,Ag 87 Si 13
+eds_nist:8e5809f93a0284fc828d,Fe3N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:8ea51e97700ad25cf467,Fe3N,TESCAN EDAX (NIST),5.0,0,0,,Ag,Ag 100
+eds_nist:511a1455f3afe64eaca8,Fe,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:e2076b82fa814ccbcae6,GaN,TESCAN EDAX (NIST),5.0,1,1,,W Hg,
+eds_nist:58e36352fef47923f6bc,Fe3O4,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:af3929fc3f55108d9f71,Fe3O4,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:0cbed1e98bb4a11a67e3,Fe,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:23a8ad15db1b2fd702a5,MgAl2O4,TESCAN EDAX (NIST),5.0,2,2,,Br W P Si,Br 18
+eds_nist:bc37c6aaeea442f59219,PbS,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:3239ae41e036acd86f1b,Galena_PbS,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:5729978b5628eb85b492,Galena_PbS,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:aa2d41d91ec7f84d6e3a,Galena_PbS,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:056825aeb15c1b6e5aa7,Galena_PbS,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:b3849b68b8145b13edcd,Galena_PbS,TESCAN EDAX (NIST),5.0,2,2,,Mo Sr Rh,
+eds_nist:667f3da1ebaff562ea26,PbCrO4,TESCAN EDAX (NIST),5.0,1,1,,Sr Rh Cd Cl,
+eds_nist:d7edff88e9791c4d6fc5,MgAl2O4,TESCAN EDAX (NIST),5.0,2,2,,P,
+eds_nist:c8303bd324cd66c13e80,MgAl2O4,TESCAN EDAX (NIST),5.0,2,2,,Br P Si,Br 16
+eds_nist:7034af3dfa874be4314a,MgAl2O4,TESCAN EDAX (NIST),5.0,2,2,,Br W P Si,Br 18
+eds_nist:0f43c0c5395873309be1,MgAl2O4,TESCAN EDAX (NIST),5.0,2,2,,Br W P Si,Br 18
+eds_nist:22cec69dec1fd9b94d32,MgAl2O4,TESCAN EDAX (NIST),5.0,2,2,,Br W P Si,Br 18
+eds_nist:2557d40a80817602f2c3,CaMgC2O6,TESCAN EDAX (NIST),5.0,2,2,,W,
+eds_nist:94d2add07e9494e64cfe,Fe4Ni5S8,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:ebebb41b0b27d688f397,Pentlandite_Fe4Ni5S8,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:8558e0e7fc50013889c0,Pentlandite_Fe4Ni5S8,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:958675079703980821c6,Pentlandite_Fe4Ni5S8,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:8dfbf2dd676f1233d70a,Pentlandite_Fe4Ni5S8,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:dc388f2efffa07460c10,Pentlandite_Fe4Ni5S8,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:ca5933cf0e5cf6e542fd,Fe,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:0f4f1f6f434decf682e3,Ni,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:930e7bc0b1fd0f07f068,MnSiO3,TESCAN EDAX (NIST),5.0,1,1,,Ca Mg Mo,Ca 8
+eds_nist:a94330da419b0788cb41,Rhodonite_MnSiO3,TESCAN EDAX (NIST),5.0,1,1,,Ca Mg,Ca 9
+eds_nist:ffc2d778bbf1664bf064,Rhodonite_MnSiO3,TESCAN EDAX (NIST),5.0,1,1,,Ca Mg Mo,Ca 8
+eds_nist:6e303de780aafc06ba11,Rhodonite_MnSiO3,TESCAN EDAX (NIST),5.0,1,1,,Ca Mg,Ca 8
+eds_nist:72285b9cce7cfc3254c3,Rhodonite_MnSiO3,TESCAN EDAX (NIST),5.0,1,1,,Ca Mg Mo,Ca 9
+eds_nist:6cfa1f82a13f05d433a6,Rhodonite_MnSiO3,TESCAN EDAX (NIST),5.0,1,1,,Ca Mg,Ca 8
+eds_nist:724d75a75934d6bee01e,Mn,TESCAN EDAX (NIST),5.0,0,0,,As Ca Si,As 62 Ca 27 Si 12
+eds_nist:6e0a77a700d65a422fef,SiO2,TESCAN EDAX (NIST),5.0,1,1,,Mo,
+eds_nist:b51d2bed1cb2f44872b9,CaWO4,TESCAN EDAX (NIST),5.0,2,2,,Se P,
+eds_nist:1dcc78c42525dcba7a3e,Scheelite_CaWO4,TESCAN EDAX (NIST),5.0,2,2,,Se,
+eds_nist:987ea3d08a23dd690a86,Scheelite_CaWO4,TESCAN EDAX (NIST),5.0,2,2,,Se,
+eds_nist:6c590c34a1b2b1fdd2ab,Scheelite_CaWO4,TESCAN EDAX (NIST),5.0,2,2,,Se,
+eds_nist:65acdc8e9ec60b9bdeaa,Scheelite_CaWO4,TESCAN EDAX (NIST),5.0,2,2,,Se P,
+eds_nist:6fcfc717afc9530fb65a,Scheelite_CaWO4,TESCAN EDAX (NIST),5.0,2,2,,Se P,
+eds_nist:fb1c6fbd55e9a926316d,W,TESCAN EDAX (NIST),5.0,1,1,,Se Sb P,
+eds_nist:d008fd06772f2c5dccbe,Si3N4,TESCAN EDAX (NIST),5.0,1,1,,Al Au,
+eds_nist:948c29f671a0ad469a06,Si3N4,TESCAN EDAX (NIST),5.0,1,1,,Au Mg,
+eds_nist:6e2c3a579e367d394b96,Si3N4,TESCAN EDAX (NIST),5.0,1,1,,Au Mg,
+eds_nist:3952dd4ec03202ad709b,Si3N4,TESCAN EDAX (NIST),5.0,1,1,,Au Mg,
+eds_nist:27034f270bb05ab7e3ba,Si3N4,TESCAN EDAX (NIST),5.0,1,1,,Br Mg Au,
+eds_nist:d91c5ce4f08fa845aa8e,Si,TESCAN EDAX (NIST),5.0,1,1,,Sn,
+eds_nist:628cbce5e57889304987,SiC,TESCAN EDAX (NIST),5.0,1,1,,Ta Sn Ca Mg,Ta 50
+eds_nist:87e885935afc2abb189e,SiC,TESCAN EDAX (NIST),5.0,1,1,,Sn,
+eds_nist:4d56a488380f6ca4467b,SiC,TESCAN EDAX (NIST),5.0,1,1,,Sn,
+eds_nist:e7e60def39d052a832c6,SiC,TESCAN EDAX (NIST),5.0,1,1,,Sn,
+eds_nist:eaeb4039b0747499743c,SiC,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:3408f9e86b37e981f1fe,C,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:8f0d7688c474b8ecb43d,Ge,TESCAN EDAX (NIST),5.0,1,1,,Pb,
+eds_nist:6135a0315e17dd977509,MgO,TESCAN EDAX (NIST),5.0,1,1,,W Si,
+eds_nist:f69d018b4a8cba8d84e1,PbTe,TESCAN EDAX (NIST),5.0,2,2,,Ag Sr Rh Cl,
+eds_nist:8f4001d2a3251759081b,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:e5653001d0114033c143,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:1621f69f004955cc5a0e,K456,TESCAN EDAX (NIST),5.0,2,2,,W Cl,W 8
+eds_nist:32460f7d1d36ac63e774,K456,TESCAN EDAX (NIST),5.0,2,2,,W Cl,W 8
+eds_nist:f0435742a67e1a1fbf04,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:ffa328cfe7bbaebc4ca2,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:1621e13d0afe8f3a8a44,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:0725b9f5b262f9d1a9d4,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:65c34103b8193ddf3b21,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:b218da7d5e5ff7abaae3,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:a751253d3ed1a0cad590,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:97aa52fee35506084b67,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:e5feb6b214028c1a0bff,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:3eae5fefc81417e3485e,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Cl,
+eds_nist:dbd2266b20ce6393ada2,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:5328cb4762b64f2564f0,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Cl,
+eds_nist:50d47a887d976e588a3c,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Cl,
+eds_nist:0525b4da9da32bab2c77,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:fc8789a29a68b3e18a67,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:682a7c09b88c46d08f8e,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:5e4a05e82ab81440d9f3,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:f0077c67f818d793ed42,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:b8fbef1a9aac87c72ef6,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:3c1c20b5ac65cf126be0,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:b866d929736d855dc5af,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:eed377395c5baed142e0,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:e5ec1c1632cb3856c6a7,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:49eed23dce9c7c26c6af,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:59ea8ab4bad7dd22ed77,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:5b8d820ebc7f0b975011,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:5683cf87f67e898391ee,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:97020fd1dc34429adf2c,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:39a62fc0d8d52bdd44fd,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:eb35dd73cea1f8f1fd1b,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:064a184b31bdc007ab91,K496,TESCAN EDAX (NIST),5.0,3,3,,W,
+eds_nist:95c7d0d1fc912d05d6bb,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:28042323185b9598f845,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:947b0d2b03767417ff49,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:cc67502a351c04a47134,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:74288e32ea75b288035a,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:8b7fcd4ca31b4a1c2ee1,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:2ba7a7a3d0cf91e49d2d,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:016c36bb244da68311e8,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:abc25f947835a4410cb0,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:78e7135e340fcd79d304,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:96646f302fb1757b5949,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:d43ec8e2264dc1b706d5,Al2O3,TESCAN EDAX (NIST),5.0,1,1,,Br,Br 20
+eds_nist:913aaf8dca47b20f7422,CaF2,TESCAN EDAX (NIST),5.0,1,1,,Se,
+eds_nist:82104a17e74d46b591be,Fe2O3,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:7830fef7df73093a4a88,FeS2,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:3c4b22cd0b1ed5156355,FeS,TESCAN EDAX (NIST),5.0,1,1,,,
+eds_nist:c0acfb71ff10a84b8b71,Fe,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:0b717a2b1cb61ba913c2,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:a47b6e13337754bf9c54,MgO,TESCAN EDAX (NIST),5.0,1,1,,Si,
+eds_nist:ba51a745c79ee29a0710,SiO2,TESCAN EDAX (NIST),5.0,1,1,,Ta,Ta 55
+eds_nist:8cd08bfd1e28c9d93a6a,C,TESCAN EDAX (NIST),5.0,0,0,,,
+eds_nist:fdc91ece316ef88280b7,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:96a7cbd9ddb01de669fb,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:c2deca326f58b5627369,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:67577ade574717aa4f2d,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:fcf59c090d6f7c080cc8,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:a585fbacf12d78eceba0,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:3af31caffb987dc53fbd,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:6b939edac6af6ad14533,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:2c2469c87b8afa014536,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:f40dc43c540a6dd7cc18,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:2b5ac93e2ea366813db9,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:176aaf5f6a98f125c466,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:5a92328823efda62c705,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:fc1255a47b1bd5c8631b,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:fe6a077c9f85bd4d981f,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:ff405913c5f7f227c450,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:6c68a3d050e978df086f,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:b0e69b1643881cd2518c,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:c15caf4250568372e1ef,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:c46a1e231941651b80d5,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:f758f1a3699d2c591160,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:4ed065d6453999bc280c,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:f53b17e1b8f42e2ee418,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:62af572b51387fd37662,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:e12ea151954afd0c1fc0,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:7600f15321b53784acd5,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:dc70d96b4956862ce654,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:e82ac9bfed6f0af8843e,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:ba15f90de562abb8d7ed,K453,TESCAN EDAX (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:28ba0d7c9e0786279f53,K456,TESCAN EDAX (NIST),5.0,2,2,,W Rh Cl,W 8
+eds_nist:2b20a79f2f926982cf1b,K458,TESCAN EDAX (NIST),5.0,2,2,,,
+eds_nist:f1b0780ca4fd1a6d1e0d,K496,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:1e389a692fdf12f605af,K411,TESCAN EDAX (NIST),5.0,3,3,,,
+eds_nist:5d66aef4e5f5da8a23c0,K412,TESCAN EDAX (NIST),5.0,4,4,,,
+eds_nist:fd7429250fa90bd001a4,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,Br Ag P,Br 21
+eds_nist:21b3fba81f6660bef627,Al,TESCAN PulseTor (NIST),5.0,1,1,,Br Ag Pb Cu Zn,Br 26
+eds_nist:82794484f61d95be384e,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,Br P,Br 22
+eds_nist:b9305293a55571749ed0,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,P,
+eds_nist:c4a99ef6f08989d6f499,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,Br,Br 22
+eds_nist:379489b1b91c7e94e521,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:a11de0970514f6f6b389,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:42723438195dc3caa916,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Mo Zn,
+eds_nist:38abe1c25ff8c3197dd4,Anhydrite,TESCAN PulseTor (NIST),5.0,2,2,,W,
+eds_nist:ebd26e3788478d32fadf,Calcite,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:c975748c223ea46e3ece,Cu2S,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:88d8f9a2fe56942371c3,Arsenopyrite,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:5e408448cb2704c671e0,FeS2,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:e0e4db5c9e0775a7608b,InAs,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:faedb72064ae2df8eff9,FeS2,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:7abe33f8c0dcd754730f,Arsenopyrite_FeAsS,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:833f4a04e168d4ae06fd,Arsenopyrite_FeAsS,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:ed7c77fdede489ae3f4f,Arsenopyrite_FeAsS,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:3fa3b2d348556e1a4a8f,Arsenopyrite_FeAsS,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:1e83041911e904c3d216,Arsenopyrite_FeAsS,TESCAN PulseTor (NIST),5.0,2,2,,Mg Ga,
+eds_nist:e4b1e601f9b850568ec9,Albite,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn Mo,Zn 20
+eds_nist:720452a1f1a36ab34ac4,BaAl2Si2O8,TESCAN PulseTor (NIST),5.0,2,2,,Zn,
+eds_nist:3a4e5adab43cedb98567,Barite,TESCAN PulseTor (NIST),5.0,1,1,,Na,
+eds_nist:0a39122622954a525064,Celestite,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:5ab3950f2223f0369ea7,SrTiO3,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:1b0375581c9b0e4704b7,Chalcopyrite,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:516fbffeebfdef51000f,Cu,TESCAN PulseTor (NIST),5.0,1,0,Cu,W Ca Si,W 51 Ca 31 Si 18
+eds_nist:c976ac0e0d6ee6a4367c,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:de600eb9af0230c486ef,Chalcopyrite_CuFeS2,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:4b3bdca79ba5d564da21,Chalcopyrite_CuFeS2,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:4c9648cc5548bf570f43,Chalcopyrite_CuFeS2,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:7f439bda7e474edcf9dd,Chalcopyrite_CuFeS2,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:ac15c3c37af140781a5a,Chalcopyrite_CuFeS2,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:6a05136d30163bf4b416,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:df98d2af1426a3c704cd,Cinnabar,TESCAN PulseTor (NIST),5.0,2,2,,Ta Pd Si,
+eds_nist:e3af792668f036fd3b9d,HgTe,TESCAN PulseTor (NIST),5.0,2,2,,Ta,
+eds_nist:9299b350917dbd950f9f,Cinnabar_HgS,TESCAN PulseTor (NIST),5.0,2,2,,Ta Si,
+eds_nist:11b91a9efc04bf008767,Cinnabar_HgS,TESCAN PulseTor (NIST),5.0,2,2,,Ta Si,
+eds_nist:be1e9c6f85d74bca1aef,Cinnabar_HgS,TESCAN PulseTor (NIST),5.0,2,2,,Ta Pd Si,
+eds_nist:d9453c388b3eceb81fa5,Cinnabar_HgS,TESCAN PulseTor (NIST),5.0,2,2,,Ta Si,
+eds_nist:3a9afe0bf386b56d4746,Cinnabar_HgS,TESCAN PulseTor (NIST),5.0,2,2,,Ta Si,
+eds_nist:92ea9d4159536b320170,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:bbac322f36cafcfd207d,Cryolite,TESCAN PulseTor (NIST),5.0,2,1,Na,Zn Br Si,Zn 69 Br 7
+eds_nist:e4e8522389ddb881bcc4,GdF3,TESCAN PulseTor (NIST),5.0,0,0,,Ge Se,Ge 85 Se 15
+eds_nist:2904062bba82302b5681,Cryolite_Na3AlF6,TESCAN PulseTor (NIST),5.0,2,1,Na,Zn,Zn 73
+eds_nist:9308499d553efba3a53d,Cryolite_Na3AlF6,TESCAN PulseTor (NIST),5.0,2,1,Na,Zn Br Si,Zn 71 Br 6
+eds_nist:b505676165b7a0e258c3,Cryolite_Na3AlF6,TESCAN PulseTor (NIST),5.0,2,1,Na,Zn,Zn 73
+eds_nist:a7d8e97378abf0ace7b7,Cryolite_Na3AlF6,TESCAN PulseTor (NIST),5.0,2,1,Na,Zn,Zn 70
+eds_nist:82dfda94dfb262aeebf0,Cryolite_Na3AlF6,TESCAN PulseTor (NIST),5.0,2,1,Na,Zn,Zn 73
+eds_nist:aca5a8545592e6d77d34,Cu,TESCAN PulseTor (NIST),5.0,1,0,Cu,,
+eds_nist:c0779bf13f3db134542b,Cu,TESCAN PulseTor (NIST),20.0,1,1,,W Br,
+eds_nist:0409b1e4deb156c3ea1a,Cu,TESCAN PulseTor (NIST),20.0,1,1,,Fe Br Si,
+eds_nist:35d62e1ad5f69fc2d1e4,Cu,TESCAN PulseTor (NIST),20.0,1,1,,,
+eds_nist:d14fda03ffaf54f37900,Diopside,TESCAN PulseTor (NIST),5.0,3,3,,,
+eds_nist:5b9ec4b582f27e64cb19,MgAl2O4,TESCAN PulseTor (NIST),5.0,2,2,,Br Si P,Br 16
+eds_nist:c393406b961fbaf11ee4,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Mo,
+eds_nist:94371a0812c8ef577d6d,Diopside_MgCaSi2O6,TESCAN PulseTor (NIST),5.0,3,3,,,
+eds_nist:cf0f828e6558be1ba88b,Diopside_MgCaSi2O6,TESCAN PulseTor (NIST),5.0,3,3,,,
+eds_nist:79e925b799657c9693cf,Diopside_MgCaSi2O6,TESCAN PulseTor (NIST),5.0,3,3,,,
+eds_nist:051a5b27f1fbadacc524,Diopside_MgCaSi2O6,TESCAN PulseTor (NIST),5.0,3,3,,,
+eds_nist:2e6208c88855c01f16b0,Diopside_MgCaSi2O6,TESCAN PulseTor (NIST),5.0,3,3,,,
+eds_nist:3b7ccf958b713327a0c5,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:70ad80fadb78cd7e56fd,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:4289ee84f407c51a1f2d,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:dbf0fb2c3c3c867839c5,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:d92c6c95be915eb5066a,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:d214d87ba2c8c69fb60d,Fe2O3,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:84fb544078341034725f,Fluorapatite,TESCAN PulseTor (NIST),5.0,2,2,,W,
+eds_nist:6dec57ce8a3de3b686ee,FeS,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:5d10eadf26c658d99fa4,Galena,TESCAN PulseTor (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:656397174e44d7796921,PbSe,TESCAN PulseTor (NIST),5.0,2,2,,Sr Cd Rh Ca Cl,
+eds_nist:56f5deccc0c6e062129e,Galena_PbS,TESCAN PulseTor (NIST),5.0,2,2,,Sr Cl,
+eds_nist:fb5b0356afacf07526af,Galena_PbS,TESCAN PulseTor (NIST),5.0,2,2,,Sr Cl,
+eds_nist:4d7d0600f712c2d1f416,Galena_PbS,TESCAN PulseTor (NIST),5.0,2,2,,Sr Cl,
+eds_nist:227e0edd92fd0b115816,Galena_PbS,TESCAN PulseTor (NIST),5.0,2,2,,Sr Cl,
+eds_nist:ebc7a3b5722f61572fb1,Galena_PbS,TESCAN PulseTor (NIST),5.0,2,2,,Sr Rh Cl,
+eds_nist:101d71fb104f6702dd29,Hematite,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:b64db108978bd1a73281,Fe3O4,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:df8630ef173540b260f9,Jadeite,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn,Zn 24
+eds_nist:6f2a89d71057f45eab89,Jadeite_NaAlSi2O6,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn,Zn 25
+eds_nist:89b17abab26829fe2333,Jadeite_NaAlSi2O6,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn,Zn 25
+eds_nist:92f61f3fc3bdfe8c9ca6,Jadeite_NaAlSi2O6,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn,Zn 25
+eds_nist:cb3ba7df71691f960438,Jadeite_NaAlSi2O6,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn,Zn 25
+eds_nist:f6be590018d47c082f5a,Jadeite_NaAlSi2O6,TESCAN PulseTor (NIST),5.0,3,2,Na,Zn,Zn 25
+eds_nist:42ebbd4ac731bebc3ec6,Kyanite,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:d0a6ab5aacb3bc8828db,MoS2,TESCAN PulseTor (NIST),5.0,2,2,,Pd,
+eds_nist:2ee70c30b153b1715c90,Mo,TESCAN PulseTor (NIST),5.0,1,1,,Pd,
+eds_nist:4c5d577d5b3de26defe5,FeSi2,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:ed1bc391fe1744ccb671,CaF2,TESCAN PulseTor (NIST),5.0,1,1,,Si,
+eds_nist:e09074ef7301c23b4c34,CaWO4,TESCAN PulseTor (NIST),5.0,2,2,,Se P,
+eds_nist:bfa907a3d4b5b244c1c8,W,TESCAN PulseTor (NIST),5.0,1,1,,Se P,
+eds_nist:b631680026e3ed1ee354,AlN,TESCAN PulseTor (NIST),5.0,1,1,,Ag,Ag 8
+eds_nist:938c5b4f95a1655700ff,Si3N4,TESCAN PulseTor (NIST),5.0,1,1,,Mg,
+eds_nist:9b0c14feb7a832a43d8c,Si3N4,TESCAN PulseTor (NIST),5.0,1,1,,Mg,
+eds_nist:eed9d3e4b5b02c73897e,Si3N4,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:3253229ee1f5ab176d30,Si3N4,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:ec4022b11aa9a0f6a886,Si3N4,TESCAN PulseTor (NIST),5.0,1,1,,Mg,
+eds_nist:7057151a226d3101fc30,C,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:3a64451b901a3e21e586,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:acbedf6f7ba0040aef05,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:68aa680db320d21f8777,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:cc8ae637910a6dd572bf,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:d610288e43ec69b36a10,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:505dd475962ab8b9146c,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:ea94d3bf44b1e7db2f86,SiC,TESCAN PulseTor (NIST),5.0,1,1,,Sn,
+eds_nist:542e01fb1f5c4587093b,Si,TESCAN PulseTor (NIST),5.0,1,1,,Sn,
+eds_nist:07d1b9046d53bc23717f,MgO,TESCAN PulseTor (NIST),5.0,1,1,,W Ca Si,
+eds_nist:51b2a747315e52ab4be8,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Mo,
+eds_nist:73951cc395c11bab6579,Si,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:0dfb0f0b7a02010b153b,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca,
+eds_nist:ca2851875d634a5f18a5,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca Mo,
+eds_nist:dad6d59b40a168f0853b,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca,
+eds_nist:3a6c351c999cb2b94ecc,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca,
+eds_nist:d663e3b18356e1737fb4,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca,
+eds_nist:90d76d47f1cd5aaf1c47,K412,TESCAN PulseTor (NIST),5.0,4,4,,,
+eds_nist:5c9c2e9d6d4fc4097ae8,K412,TESCAN PulseTor (NIST),5.0,4,4,,,
+eds_nist:69e04f2b827e3910f8cd,K412,TESCAN PulseTor (NIST),5.0,4,4,,,
+eds_nist:5516c337a10d58ba3b85,K412,TESCAN PulseTor (NIST),5.0,4,4,,,
+eds_nist:2105b5a398c67535fa01,K412,TESCAN PulseTor (NIST),5.0,4,4,,,
+eds_nist:912b9f57c0663b17cb25,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,Br Ag P,Br 21
+eds_nist:4004554bd4a787a64391,CaF2,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:57f356d494863004dac3,C,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:8e604f8158a115e06831,FeSi2,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:bb9731ada2fa123c8891,Fe,TESCAN PulseTor (NIST),5.0,0,0,,Si,Si 100
+eds_nist:c48ff059cd56dbb57638,MgO,TESCAN PulseTor (NIST),5.0,1,1,,Si,
+eds_nist:84c9e23993b5f5304887,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Mo,
+eds_nist:1602891ada191a0e46f5,Al2O3,TESCAN PulseTor (NIST),5.0,1,1,,Br,Br 22
+eds_nist:9ff6102a19d5907b90be,Cu2S,TESCAN PulseTor (NIST),5.0,2,1,Cu,,
+eds_nist:e978c06f9cf7ea37076c,Fe2P,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:8e18ad36e62087e328ad,Si3N4,TESCAN PulseTor (NIST),5.0,1,1,,Mg,
+eds_nist:75a3b5395274782f938b,SiC,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:e60cfbc413f77768760d,Fe3O4,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:45eeaf0b3d731356ae56,MoS2,TESCAN PulseTor (NIST),5.0,2,2,,Pd,
+eds_nist:969941bdfcafe7972438,FeS2,TESCAN PulseTor (NIST),5.0,1,1,,,
+eds_nist:acf7df8fd33392fc1125,CaWO4,TESCAN PulseTor (NIST),5.0,2,2,,Se P S,
+eds_nist:c72d6fa35b4b93a5a56b,K412,TESCAN PulseTor (NIST),5.0,4,4,,,
+eds_nist:62bf262f1c05bd78bb9d,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca,
+eds_nist:7abd170281b2098f8769,ZnS,TESCAN PulseTor (NIST),5.0,2,1,Zn,,
+eds_nist:be498e8c032a4085be72,Zn2SiO4,TESCAN PulseTor (NIST),5.0,2,2,,Ta Mg,Ta 7
+eds_nist:3e0fb4f58bae18a78217,CaSiO3,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:58883df4882d3964fc1c,ZrSiO4,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:1d8e3b30a9d7d063b773,C,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:1b487c89fe8b39886a0a,TiC,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:931ee7ebce3564883016,TiC,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:6ec1c04bd0721073fa4f,TiC,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:a1f72fb133edf6db1d8c,TiC,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:ca42b44b90b674f5ab98,TiC,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:e5d8128dfda5990676eb,TiC,TESCAN PulseTor (NIST),5.0,0,0,,,
+eds_nist:10f25a39f5a4a244cc08,Ti,TESCAN PulseTor (NIST),5.0,0,0,,Ca,Ca 100
+eds_nist:fcc1f3e48f33a7fa7356,SiO2,TESCAN PulseTor (NIST),5.0,1,1,,Ca,
+eds_nist:5a9a56a894ae5281ca53,Zn2SiO4,TESCAN PulseTor (NIST),5.0,2,2,,Ta Mg,Ta 7
+eds_nist:6de04b41e5351058eb12,CaSiO3,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:67867771970eea29528c,ZrSiO4,TESCAN PulseTor (NIST),5.0,2,2,,P,
+eds_nist:ed097464812fe116f4c2,Zr,TESCAN PulseTor (NIST),5.0,1,1,,Sr Ca,
+eds_nist:4663f47b497155074be3,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,Cu Ca Si,
+eds_nist:bd40bfae31baf776b390,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:4c2cefb75c822c589eb5,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,,
+eds_nist:c8324aef7176cfc00acf,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,Si,
+eds_nist:748b742ab98cc77f5187,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,Ag Si,
+eds_nist:78974a05658d08f28870,ZnS,TESCAN PulseTor (NIST),5.0,2,2,,Si Ca,
+eds_nist:137e7a33ccb41d8bfa66,Zn,TESCAN PulseTor (NIST),5.0,1,1,,Cu W Ca Si,

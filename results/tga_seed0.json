@@ -1,0 +1,387 @@
+{
+ "channel": "tga",
+ "dev_records": 204,
+ "test_records": 0,
+ "classes": [
+  "PA",
+  "PE",
+  "PET",
+  "PLA",
+  "PMMA",
+  "PP",
+  "PU",
+  "PVC",
+  "cellulose",
+  "silicone"
+ ],
+ "thin": true,
+ "held_out": {
+  "search": {
+   "accuracy": 0.64,
+   "accuracy_ci": [
+    0.50877,
+    0.7907
+   ],
+   "class_recall": 0.59464,
+   "class_recall_ci": [
+    0.47895,
+    0.81339
+   ],
+   "source_mean": 0.69456,
+   "records": 50,
+   "specimens": 41,
+   "sources": 22,
+   "classes": 6,
+   "by_source": {
+    "cellulose_ma": [
+     1.0,
+     1
+    ],
+    "dsc_agriplast": [
+     0.66667,
+     3
+    ],
+    "dsc_cups": [
+     1.0,
+     6
+    ],
+    "dsc_ldpefill": [
+     1.0,
+     1
+    ],
+    "dsc_pepp_env": [
+     0.36364,
+     11
+    ],
+    "dsc_plapha": [
+     1.0,
+     1
+    ],
+    "dsc_plaphsq": [
+     1.0,
+     1
+    ],
+    "dsc_ppcf": [
+     0.75,
+     4
+    ],
+    "nanocellulose": [
+     1.0,
+     1
+    ],
+    "pe_rotomould": [
+     1.0,
+     1
+    ],
+    "pla_ldh": [
+     0.5,
+     4
+    ],
+    "pmc_11004134": [
+     1.0,
+     1
+    ],
+    "pmc_11099186": [
+     0.0,
+     1
+    ],
+    "pmc_7428285": [
+     0.0,
+     1
+    ],
+    "tga_biochar": [
+     0.0,
+     1
+    ],
+    "tga_ldpe_pvoh": [
+     1.0,
+     1
+    ],
+    "tga_pla_stearate": [
+     1.0,
+     1
+    ],
+    "tga_plapbsu": [
+     0.0,
+     2
+    ],
+    "tga_pu_bio": [
+     1.0,
+     4
+    ],
+    "tga_pu_lignin": [
+     1.0,
+     1
+    ],
+    "thermal_plastarch": [
+     1.0,
+     1
+    ],
+    "thermal_softrobotics": [
+     0.0,
+     2
+    ]
+   },
+   "ece": 0.30732,
+   "reliability": [
+    [
+     0.23725,
+     0.4,
+     5
+    ],
+    [
+     0.2651,
+     0.6,
+     5
+    ],
+    [
+     0.27919,
+     1.0,
+     5
+    ],
+    [
+     0.29446,
+     0.8,
+     5
+    ],
+    [
+     0.31375,
+     0.6,
+     5
+    ],
+    [
+     0.3748,
+     0.6,
+     5
+    ],
+    [
+     0.4411,
+     0.6,
+     5
+    ],
+    [
+     0.48512,
+     0.6,
+     5
+    ],
+    [
+     0.51084,
+     0.8,
+     5
+    ],
+    [
+     0.67481,
+     0.4,
+     5
+    ]
+   ],
+   "abstain": {
+    "answered": 0.0,
+    "answered_ci": [
+     0.0,
+     0.0
+    ],
+    "right_when_answered": NaN,
+    "right_when_answered_ci": [
+     NaN,
+     NaN
+    ],
+    "answered_records": 0
+   }
+  },
+  "model": {
+   "accuracy": 0.56,
+   "accuracy_ci": [
+    0.40307,
+    0.74419
+   ],
+   "class_recall": 0.55972,
+   "class_recall_ci": [
+    0.43948,
+    0.76367
+   ],
+   "source_mean": 0.62638,
+   "records": 50,
+   "specimens": 41,
+   "sources": 22,
+   "classes": 6,
+   "by_source": {
+    "cellulose_ma": [
+     1.0,
+     1
+    ],
+    "dsc_agriplast": [
+     0.66667,
+     3
+    ],
+    "dsc_cups": [
+     0.5,
+     6
+    ],
+    "dsc_ldpefill": [
+     1.0,
+     1
+    ],
+    "dsc_pepp_env": [
+     0.36364,
+     11
+    ],
+    "dsc_plapha": [
+     1.0,
+     1
+    ],
+    "dsc_plaphsq": [
+     1.0,
+     1
+    ],
+    "dsc_ppcf": [
+     0.75,
+     4
+    ],
+    "nanocellulose": [
+     1.0,
+     1
+    ],
+    "pe_rotomould": [
+     1.0,
+     1
+    ],
+    "pla_ldh": [
+     0.5,
+     4
+    ],
+    "pmc_11004134": [
+     1.0,
+     1
+    ],
+    "pmc_11099186": [
+     0.0,
+     1
+    ],
+    "pmc_7428285": [
+     0.0,
+     1
+    ],
+    "tga_biochar": [
+     0.0,
+     1
+    ],
+    "tga_ldpe_pvoh": [
+     1.0,
+     1
+    ],
+    "tga_pla_stearate": [
+     0.0,
+     1
+    ],
+    "tga_plapbsu": [
+     0.0,
+     2
+    ],
+    "tga_pu_bio": [
+     1.0,
+     4
+    ],
+    "tga_pu_lignin": [
+     1.0,
+     1
+    ],
+    "thermal_plastarch": [
+     1.0,
+     1
+    ],
+    "thermal_softrobotics": [
+     0.0,
+     2
+    ]
+   },
+   "ece": 0.15858,
+   "reliability": [
+    [
+     0.31644,
+     0.4,
+     5
+    ],
+    [
+     0.4151,
+     0.2,
+     5
+    ],
+    [
+     0.46134,
+     0.4,
+     5
+    ],
+    [
+     0.50055,
+     0.6,
+     5
+    ],
+    [
+     0.5415,
+     0.4,
+     5
+    ],
+    [
+     0.60032,
+     0.6,
+     5
+    ],
+    [
+     0.64586,
+     0.4,
+     5
+    ],
+    [
+     0.70012,
+     1.0,
+     5
+    ],
+    [
+     0.78559,
+     1.0,
+     5
+    ],
+    [
+     0.82437,
+     0.6,
+     5
+    ]
+   ],
+   "abstain": {
+    "answered": 0.0,
+    "answered_ci": [
+     0.0,
+     0.0
+    ],
+    "right_when_answered": NaN,
+    "right_when_answered_ci": [
+     NaN,
+     NaN
+    ],
+    "answered_records": 0
+   }
+  }
+ },
+ "confusions": [],
+ "calibration": {
+  "basis": "each source predicted without itself",
+  "records": 50,
+  "groups": 22,
+  "t_search": 9.66724,
+  "t_model": 0.99768,
+  "novel": 0.93652,
+  "q": {
+   "search": 0.97012,
+   "model": 0.94789
+  }
+ },
+ "model_minus_search": {
+  "difference": -0.08,
+  "ci": [
+   -0.18182,
+   0.02476
+  ]
+ },
+ "corpus": "29421 split records, 9c545164c330"
+}

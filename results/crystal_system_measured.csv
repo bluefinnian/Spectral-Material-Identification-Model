@@ -1,0 +1,77 @@
+record_id,source,material,true,answer,best_system,centring,cell,log10_chance,lines_explained,peaks
+pmc_10104804:cb1340effc655da5018f,pmc_10104804,Cu,cubic,ABSTAIN,cubic,F,[3.615],-1.83,3.0,3
+pmc_10104804:3bdc72c74ae634594b90,pmc_10104804,Cu,cubic,ABSTAIN,cubic,P,[7.415],0.99,7.0,41
+pmc_10104804:146403d21643168ef92a,pmc_10104804,Cu,cubic,ABSTAIN,,,,,,2
+pmc_10275897:77544c81dbfc8647a6a2,pmc_10275897,Cu,cubic,ABSTAIN,cubic,F,[3.604],-0.72,3.0,4
+pmc_10344865:0f6bc26b9d79a660996c,pmc_10344865,Pt,cubic,cubic,cubic,F,[3.903],-4.51,5.0,5
+pmc_10344865:8929832de8a055b4229c,pmc_10344865,Pd,cubic,cubic,cubic,F,[3.894],-6.41,5.0,5
+pmc_10344865:c95855d970761813a226,pmc_10344865,Rh,cubic,ABSTAIN,cubic,F,[21.167],0.21,7.0,83
+pmc_10344865:57eca28ddac6ca099e29,pmc_10344865,Ru,hexagonal or trigonal,ABSTAIN,tetragonal,P,"[12.323, 4.243]",-0.21,15.0,75
+pmc_10344865:8b30c7c3c2244af55c9d,pmc_10344865,Cu,cubic,ABSTAIN,cubic,P,[6.955],-0.41,5.0,14
+pmc_10345010:9ed5405fc6190f46a3a1,pmc_10345010,Bi2WO6,orthorhombic,ABSTAIN,cubic,F,[5.453],-6.62,7.0,9
+pmc_10345010:0ddf504a65c4d75f753e,pmc_10345010,BiOBr,tetragonal,ABSTAIN,cubic,I,[11.08],-3.16,8.0,17
+pmc_10345010:e2896baf0788ff760a85,pmc_10345010,BaTiO3,tetragonal,ABSTAIN,cubic,P,[3.989],-5.68,8.0,11
+pmc_10345010:df5a2425fb28b750caad,pmc_10345010,BiVO4,monoclinic,ABSTAIN,cubic,P,[18.579],-0.33,15.0,17
+pmc_10345010:957ea17ec46c49ca575f,pmc_10345010,ZnO,hexagonal or trigonal,ABSTAIN,cubic,P,[9.326],0.37,6.0,10
+pmc_10354103:9777b467a3136ad346eb,pmc_10354103,Al (fcc),cubic,ABSTAIN,,,,,,1
+pmc_10406821:bbfe1b931bb3ce11a0c5,pmc_10406821,PbI2,hexagonal or trigonal,hexagonal or trigonal,hexagonal or trigonal,P,"[4.545, 6.973]",-5.53,9.0,9
+pmc_10406821:2c7929c8d2e6186d353b,pmc_10406821,PbI2,hexagonal or trigonal,hexagonal or trigonal,hexagonal or trigonal,P,"[4.547, 6.98]",-7.6,9.0,9
+pmc_10444825:53ebf5f2cd490b26a317,pmc_10444825,CeO2,cubic,ABSTAIN,cubic,P,[24.478],0.03,15.0,17
+pmc_10556094:f78dde4c902f1fa92b1e,pmc_10556094,Cu,cubic,ABSTAIN,cubic,F,[3.618],-0.87,3.0,8
+pmc_10560245:3542bfc15ad81b341a2f,pmc_10560245,magnetite (Fe3O4),cubic,ABSTAIN,cubic,P,[17.301],0.59,15.0,20
+pmc_10821930:54d746099ca0368afdd9,pmc_10821930,ZIF-8,cubic,cubic,cubic,P,[12.101],-4.74,9.0,9
+pmc_10979025:8a4c9750fc5bf8c23f7a,pmc_10979025,LiCoO2,hexagonal or trigonal,ABSTAIN,cubic,I,[6.602],-0.41,5.0,12
+pmc_11016070:4faf7b7f48b69652204f,pmc_11016070,TiO2,tetragonal,ABSTAIN,tetragonal,P,"[3.792, 9.528]",-2.09,12.0,15
+pmc_11016070:fc286ed619b5d72dfc8e,pmc_11016070,TiO2,tetragonal,ABSTAIN,cubic,P,[3.792],-0.0,3.0,6
+pmc_11144262:745d6bf30fb45fcdf3ce,pmc_11144262,CuO,monoclinic,ABSTAIN,hexagonal or trigonal,R,"[21.213, 4.812]",0.19,15.0,19
+pmc_11144262:1233cad42f224a09d755,pmc_11144262,CuO,monoclinic,ABSTAIN,cubic,I,[11.503],-0.57,4.0,5
+pmc_11144262:95a6a9c64eed53d1ca02,pmc_11144262,Ag,cubic,ABSTAIN,cubic,F,[11.249],1.22,4.0,11
+pmc_11189494:d11daf005a7d4d54b7f7,pmc_11189494,Cu2O,cubic,ABSTAIN,cubic,P,[4.28],-2.13,4.0,4
+pmc_11222431:aa1485ff65530990ad1d,pmc_11222431,MgO,cubic,cubic,cubic,F,[4.219],-6.63,5.0,5
+pmc_11271590:12b6782f95ca98583085,pmc_11271590,Ag,cubic,cubic,cubic,F,[4.091],-6.74,5.0,5
+pmc_11271590:5cbb8a0812c199b9bdf8,pmc_11271590,Ag,cubic,ABSTAIN,cubic,F,[4.09],-1.92,3.0,3
+pmc_11282276:661a63d73009f4f640b3,pmc_11282276,magnetite (Fe3O4),cubic,ABSTAIN,cubic,F,[8.408],-2.21,8.0,16
+pmc_11364766:fb6e73471c17790c73c4,pmc_11364766,CeO2,cubic,cubic,cubic,F,[11.756],-9.13,8.0,8
+pmc_11589784:43dbd27af2efe9464b69,pmc_11589784,Ti3AlC2,hexagonal or trigonal,ABSTAIN,tetragonal,P,"[18.116, 10.809]",-0.36,11.0,14
+pmc_11607447:50a97ce900d2a1054915,pmc_11607447,ZIF-8,cubic,cubic,cubic,P,[11.956],-8.07,16.0,16
+pmc_12069521:35e4a327fdd037dc8004,pmc_12069521,Ni,cubic,ABSTAIN,,,,,,1
+pmc_12343928:a8473419eb2332d812fb,pmc_12343928,magnetite (Fe3O4),cubic,ABSTAIN,cubic,F,[8.364],-5.8,9.0,11
+pmc_12462450:ed26819a6f476082ee33,pmc_12462450,ZIF-8,cubic,cubic,cubic,P,[12.044],-13.41,16.0,16
+pmc_13176337:c0224a9cea02aaaf9c6e,pmc_13176337,Au,cubic,ABSTAIN,cubic,F,[4.084],-3.32,5.0,7
+pmc_13176337:d345ca789c685021d4c1,pmc_13176337,Cu,cubic,ABSTAIN,cubic,F,[3.53],-1.34,3.0,6
+pmc_13334034:2198b538f203f9d31cf2,pmc_13334034,TiO2,tetragonal,ABSTAIN,cubic,P,[7.908],-0.19,4.0,6
+pmc_13376774:50b10d10c679730e07ae,pmc_13376774,MoS2,hexagonal or trigonal,ABSTAIN,cubic,P,[20.06],0.5,10.0,13
+pmc_13376774:6a47d9bb55b624103ac3,pmc_13376774,MoSe2,hexagonal or trigonal,ABSTAIN,cubic,P,[16.407],0.44,6.0,52
+pmc_13503716:4ef9e2179beb2c934c6d,pmc_13503716,graphite,hexagonal or trigonal,ABSTAIN,,,,,,2
+pmc_13534651:cc11670c47895812915d,pmc_13534651,calcite,hexagonal or trigonal,ABSTAIN,hexagonal or trigonal,R,"[5.007, 17.125]",-3.71,9.0,9
+pmc_13796888:91fc5f3d2e3c32cf67a2,pmc_13796888,MoS2,hexagonal or trigonal,ABSTAIN,cubic,P,[20.69],0.67,11.0,79
+pmc_7363915:c94595c85cb422f6508c,pmc_7363915,Ti3AlC2,hexagonal or trigonal,ABSTAIN,hexagonal or trigonal,P,"[3.078, 18.611]",-4.18,10.0,11
+pmc_8280122:b227fc2c93dc26f6857a,pmc_8280122,hematite (Fe2O3),hexagonal or trigonal,ABSTAIN,cubic,P,[7.507],-1.58,8.0,12
+pmc_8648715:5b981396fd68167a0944,pmc_8648715,CuO,monoclinic,ABSTAIN,cubic,P,[9.137],-0.21,8.0,18
+pmc_8648715:4718570db64f69cc1145,pmc_8648715,MoS2,hexagonal or trigonal,ABSTAIN,cubic,P,[18.03],-0.49,13.0,83
+pmc_8758787:52770c482306302f037a,pmc_8758787,ZIF-8,cubic,cubic,cubic,P,[12.036],-16.65,16.0,16
+pmc_9135718:5033025d4cdccef3ff34,pmc_9135718,ZnFe2O4,cubic,ABSTAIN,cubic,P,[24.93],-0.32,18.0,34
+pmc_9135718:932af503512030d74bca,pmc_9135718,alpha-Fe2O3,hexagonal or trigonal,ABSTAIN,cubic,I,[13.783],-3.38,14.0,19
+pmc_9135718:4acb0bf603801c0e1f07,pmc_9135718,ZnO,hexagonal or trigonal,hexagonal or trigonal,hexagonal or trigonal,P,"[3.25, 5.199]",-7.79,10.0,10
+pmc_9163090:496220e380cb306deacd,pmc_9163090,Ag,cubic,ABSTAIN,cubic,F,[4.089],-2.07,3.0,3
+pmc_9163090:2eed47ebffcf23b215de,pmc_9163090,Ag,cubic,ABSTAIN,cubic,F,[4.091],-1.47,3.0,3
+pmc_9329472:735759eb0be287c35d9e,pmc_9329472,magnetite (Fe3O4),cubic,ABSTAIN,cubic,F,[8.382],-9.49,10.0,15
+pmc_9633801:cfbcfd40c9ffaac8b930,pmc_9633801,Ni,cubic,ABSTAIN,cubic,F,[3.524],-2.28,3.0,3
+pmc_9633801:0d378e3c1282a6a536c4,pmc_9633801,Cu,cubic,ABSTAIN,cubic,F,[3.612],-2.28,3.0,3
+pmc_9653467:492822344c67b03f6a5d,pmc_9653467,Nb2AlC,hexagonal or trigonal,ABSTAIN,tetragonal,I,"[9.824, 10.766]",-3.08,9.0,10
+pmc_9653467:2d047870119a658fa065,pmc_9653467,Ti3AlC2,hexagonal or trigonal,hexagonal or trigonal,hexagonal or trigonal,P,"[3.072, 18.541]",-5.47,10.0,10
+pmc_9653467:951e12fedb25b22853eb,pmc_9653467,Mo2Ti2AlC3,hexagonal or trigonal,ABSTAIN,hexagonal or trigonal,P,"[3.015, 11.752]",-3.04,10.0,18
+pmc_9755215:a7ce4648e719a6f17ffd,pmc_9755215,Cu,cubic,ABSTAIN,cubic,F,[3.619],-2.49,3.0,3
+pmc_9814760:4452b154e7e2a31451b7,pmc_9814760,boron nitride (hexagonal),hexagonal or trigonal,ABSTAIN,hexagonal or trigonal,P,"[2.505, 3.332]",-1.26,5.0,5
+pmc_9814760:e0096a10a3efb578b182,pmc_9814760,boron nitride (hexagonal),hexagonal or trigonal,ABSTAIN,,,,,,2
+pmc_9834297:a9b69f1200c9708fb656,pmc_9834297,graphite,hexagonal or trigonal,ABSTAIN,,,,,,1
+pmc_9842651:6b546047481bf5a04abd,pmc_9842651,CsPbBr3,orthorhombic,ABSTAIN,hexagonal or trigonal,R,"[19.269, 20.404]",-1.4,13.0,16
+pmc_9985615:ba95353d50e836078594,pmc_9985615,TiO2,tetragonal,ABSTAIN,cubic,I,[11.163],-0.24,4.0,7
+seidb:248605c1f30ecfa04408,seidb,Li2CO3,monoclinic,ABSTAIN,tetragonal,I,"[23.357, 12.069]",-0.98,17.0,26
+seidb:901e0c25732e8979bc23,seidb,6LiF,cubic,ABSTAIN,cubic,F,[4.031],-3.87,5.0,8
+seidb:705d75f7d6ab330f2177,seidb,7LiF,cubic,ABSTAIN,tetragonal,I,"[8.062, 4.761]",-0.02,6.0,8
+seidb:52b52d73562d0ea796d8,seidb,LiH,cubic,ABSTAIN,cubic,P,[14.464],0.69,8.0,10
+seidb:2253c2bada0fc92b1a98,seidb,LiPF6,hexagonal or trigonal,ABSTAIN,hexagonal or trigonal,R,"[4.925, 12.62]",-2.49,11.0,15
+seidb:e2e5b36526e43eb42a5c,seidb,Li2O,cubic,ABSTAIN,cubic,F,[4.613],-3.92,5.0,7
+seidb:cda375d9bf291fb9141e,seidb,MnF2,tetragonal,ABSTAIN,cubic,P,[24.633],-1.24,19.0,42
+seidb:55263ad8f3d78d3657e3,seidb,NiF2,tetragonal,ABSTAIN,tetragonal,I,"[6.595, 5.157]",-3.15,13.0,18

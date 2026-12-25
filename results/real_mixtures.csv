@@ -1,0 +1,508 @@
+set,channel,method,sample,true,estimate,substrate,after_response
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE,0.0,0.0482,,0.0136
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE,0.0,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE,0.0,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-7M,0.07,0.2169,,0.1161
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-10M,0.1,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-10M,0.1,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-10M,0.1,0.0525,,0.0096
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-10M,0.1,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + cellulose,infrared,least squares,dsc_ldpefill/PE-1M,0.01,0.0825,,0.0623
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE,0.0,0.1958,,0.0976
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE,0.0,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE,0.0,0.0405,,0.0184
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-7M,0.07,0.3817,,0.2574
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-10M,0.1,0.7284,,0.4419
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-10M,0.1,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-10M,0.1,0.2001,,0.0688
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-10M,0.1,0.103,,0.0328
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-3M,0.03,1.0,,1.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-3M,0.03,0.031,,0.0074
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-1M,0.01,0.014,,0.0063
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-1M,0.01,0.0761,,0.0353
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-1M,0.01,0.0131,,0.0059
+LDPE + cellulose,infrared,curve resolution (MCR-ALS),dsc_ldpefill/PE-1M,0.01,0.5132,,0.3189
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE,0.0,0.1793,,0.0742
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE,0.0,0.0025,,0.0009
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE,0.0,0.0431,,0.0162
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-7M,0.07,0.3217,,0.1482
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-7M,0.07,0.0008,,0.0003
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-10M,0.1,0.6836,,0.4399
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-10M,0.1,0.008,,0.0029
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-10M,0.1,0.1853,,0.0763
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-10M,0.1,0.1175,,0.0462
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-3M,0.03,1.0,,1.0
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-3M,0.03,0.051,,0.0193
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-1M,0.01,0.027,,0.0157
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-1M,0.01,0.0833,,0.0497
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-1M,0.01,0.0268,,0.0156
+LDPE + cellulose,infrared,matrix factorisation (NMF),dsc_ldpefill/PE-1M,0.01,0.4696,,0.3374
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE,0.0,0.0446,,0.3322
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE,0.0,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE,0.0,0.0319,,0.2603
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-7M,0.07,0.0236,,0.4036
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-7M,0.07,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-10M,0.1,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-10M,0.1,0.0015,,0.0047
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-10M,0.1,0.0103,,0.0314
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-10M,0.1,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-5M,0.05,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-3M,0.03,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + cellulose,infrared,"least squares, identity unknown",dsc_ldpefill/PE-1M,0.01,0.0,,0.0
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE,0.0,0.1729,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE,0.0,0.1066,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE,0.0,0.0774,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-10D,0.1,0.2028,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-10D,0.1,0.8727,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-10D,0.1,0.1403,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-1D,0.01,0.1857,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-1D,0.01,0.1712,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-1D,0.01,0.1431,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-3D,0.03,0.1255,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-3D,0.03,0.5832,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-3D,0.03,0.1544,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-5D,0.05,0.13,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-5D,0.05,0.1338,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-5D,0.05,0.1852,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-7D,0.07,0.4586,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-7D,0.07,0.1387,,
+LDPE + diatomite,infrared,"unexplained by the polymer, no reference for the filler",dsc_ldpefill/PE-7D,0.07,0.1794,,
+PEF + epoxidised natural rubber,infrared,least squares,dsc_pefpbf/PEF_eK 50_50,0.5,0.5026,,0.6011
+PEF + epoxidised natural rubber,infrared,least squares,dsc_pefpbf/PEF_eK 75_25,0.25,0.1403,,0.1449
+PEF + epoxidised natural rubber,infrared,least squares,dsc_pefpbf/PEF_eK 90_10,0.1,0.0925,,0.1266
+PEF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),dsc_pefpbf/PEF_eK 50_50,0.5,0.5309,,0.7047
+PEF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),dsc_pefpbf/PEF_eK 75_25,0.25,0.114,,0.1368
+PEF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),dsc_pefpbf/PEF_eK 90_10,0.1,0.0608,,0.0891
+PEF + epoxidised natural rubber,infrared,matrix factorisation (NMF),dsc_pefpbf/PEF_eK 50_50,0.5,0.5867,,0.6842
+PEF + epoxidised natural rubber,infrared,matrix factorisation (NMF),dsc_pefpbf/PEF_eK 75_25,0.25,0.1439,,0.1326
+PEF + epoxidised natural rubber,infrared,matrix factorisation (NMF),dsc_pefpbf/PEF_eK 90_10,0.1,0.0864,,0.1006
+PBF + epoxidised natural rubber,infrared,least squares,dsc_pefpbf/PBF_eK 50_50,0.5,0.1485,,0.2984
+PBF + epoxidised natural rubber,infrared,least squares,dsc_pefpbf/PBF_eK 75_25,0.25,0.1074,,0.2969
+PBF + epoxidised natural rubber,infrared,least squares,dsc_pefpbf/PBF_eK 90_10,0.1,0.0492,,0.171
+PBF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),dsc_pefpbf/PBF_eK 50_50,0.5,0.1276,,0.4203
+PBF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),dsc_pefpbf/PBF_eK 75_25,0.25,0.0801,,0.3658
+PBF + epoxidised natural rubber,infrared,curve resolution (MCR-ALS),dsc_pefpbf/PBF_eK 90_10,0.1,0.017,,0.0814
+PBF + epoxidised natural rubber,infrared,matrix factorisation (NMF),dsc_pefpbf/PBF_eK 50_50,0.5,0.516,,0.7411
+PBF + epoxidised natural rubber,infrared,matrix factorisation (NMF),dsc_pefpbf/PBF_eK 75_25,0.25,0.1962,,0.3519
+PBF + epoxidised natural rubber,infrared,matrix factorisation (NMF),dsc_pefpbf/PBF_eK 90_10,0.1,0.0206,,0.0233
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.6073,,0.5456
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.6228,,0.5529
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.6241,,0.5438
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.3018,,0.2112
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.3287,,0.2338
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.3344,,0.2351
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0059,,0.004
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0092,,0.006
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.0525,,0.037
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.0801,,0.0548
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.0855,,0.057
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_Pa66 MB,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_Pa66 MB,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_Pa66 MB,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-1090-1%CNT,0.1,0.0966,,0.0622
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-1090-1%CNT,0.1,0.1165,,0.076
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-1090-1%CNT,0.1,0.1222,,0.0785
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-2080-1%CNT,0.2,0.2436,,0.1664
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-2080-1%CNT,0.2,0.273,,0.2084
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-2080-1%CNT,0.2,0.2791,,0.2085
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-3070-1%CNT,0.3,0.0568,,0.0359
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-3070-1%CNT,0.3,0.0441,,0.0279
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-3070-1%CNT,0.3,0.046,,0.0286
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-4060-1%CNT,0.4,0.5183,,0.4551
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-4060-1%CNT,0.4,0.5332,,0.4611
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-4060-1%CNT,0.4,0.5349,,0.4522
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-5050-1%CNT,0.5,0.9499,,0.9364
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-5050-1%CNT,0.5,0.9654,,0.9544
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-5050-1%CNT,0.5,0.9673,,0.955
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-6040-1%CNT,0.6,0.9946,,0.9931
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-6040-1%CNT,0.6,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-6040-1%CNT,0.6,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-7030-1%CNT,0.7,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-7030-1%CNT,0.7,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-7030-1%CNT,0.7,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-8020-1%CNT,0.8,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-8020-1%CNT,0.8,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-8020-1%CNT,0.8,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,1.0,,1.0
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0015,,0.0035
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0,,0.0
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0,,0.0
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66_rein,1.0,0.9085,,0.9586
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66_rein,1.0,0.9765,,0.992
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66_rein,1.0,0.994,,0.9978
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0,,0.0
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0,,0.0
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0,,0.0
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0,,0.0
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0184,,0.0362
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0259,,0.0471
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.0,,0.0
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.0183,,0.036
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.0258,,0.047
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0,,0.0
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0,,0.0
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0,,0.0
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.0808,,0.046
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.141,,0.2474
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.1517,,0.25
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.1622,,0.096
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.2508,,0.4386
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.2648,,0.4375
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.3912,,0.3439
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.5278,,0.7956
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.5452,,0.7941
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,0.9688,,0.9908
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,0.9768,,0.9932
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,0.9837,,0.9949
+PA6 + PA66,"DSC, cooling",least squares,dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9864,,0.996
+PA6 + PA66,"DSC, cooling",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9909,,0.9974
+PA6 + PA66,"DSC, cooling",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9969,,0.999
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.3963,,0.694
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.3839,,0.707
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.3831,,0.7085
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.1103,,0.1119
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.0997,,0.1059
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.0987,,0.1052
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,0.998,,0.9989
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.0155,,0.0287
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0,,0.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_Pa66 MB,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_Pa66 MB,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_Pa66 MB,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,0.9953,,0.9975
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,1.0,,1.0
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,1.0,,1.0
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66_rein,1.0,1.0,,1.0
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66_rein,1.0,1.0,,1.0
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66_rein,1.0,1.0,,1.0
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0376,,0.041
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0195,,0.0222
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0182,,0.0209
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0378,,0.0412
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0225,,0.0257
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0213,,0.0244
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.0377,,0.0411
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.0224,,0.0256
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.0213,,0.0243
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0473,,0.0515
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0314,,0.0358
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0303,,0.0346
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.3787,,0.6339
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.368,,0.7652
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.3673,,0.7766
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.5894,,0.8031
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.5832,,0.8868
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.5828,,0.8932
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.962,,0.9863
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.9591,,0.9924
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.9591,,0.9929
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-7030,0.7,1.0,,1.0
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-7030,0.7,1.0,,1.0
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-7030,0.7,1.0,,1.0
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,1.0,,1.0
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,1.0,,1.0
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,1.0,,1.0
+PA6 + PA66,"DSC, heating",least squares,dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9946,,0.9981
+PA6 + PA66,"DSC, heating",curve resolution (MCR-ALS),dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9978,,0.9996
+PA6 + PA66,"DSC, heating",matrix factorisation (NMF),dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9982,,0.9997
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_DE-60 % PA6-1% CNT,0.4,0.3682,,0.282
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_DE-70 % PA6-1% CNT,0.3,0.1453,,0.0716
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_DE-PA6-1% CNT,0.0,0.0034,,0.0039
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_DE-PA66-1% CNT,1.0,0.9736,,0.9769
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_Pa6 MB,0.0,0.033,,0.0376
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA6-1%CNT,0.0,0.0001,,0.0001
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_Pa66 MB,1.0,0.9789,,0.9815
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66-1%CNT,1.0,0.9716,,0.9751
+PA6 + PA66 with 1 % or more carbon nanotubes,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-9010-1%CNT,0.9,0.9804,,0.9884
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA6_rein_2,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA6_rein,0.0,0.0,,0.0
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66_rein,1.0,0.9809,,0.9816
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-1090,0.1,0.0953,,0.0971
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-2080-2,0.2,0.0947,,0.0965
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-2080,0.2,0.095,,0.0969
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-3070,0.3,0.0964,,0.0983
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-4060,0.4,0.3709,,0.3759
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-5050,0.5,0.4947,,0.5081
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-6040,0.6,0.8991,,0.9039
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-7030,0.7,0.9854,,0.9861
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-8020,0.8,0.9975,,0.9976
+PA6 + PA66,"DSC, heating","area above and below 235 degC, no reference curves",dsc_pa6pa66/ExpDat_PA66PA6-9010,0.9,0.9697,,0.9713
+PE in substrate,reflectance,least squares,Bu5_PE_0X15,0.0015,0.0082,Bu5,
+PE in substrate,reflectance,least squares,Bu5_PE_0X5,0.005,0.071,Bu5,
+PE in substrate,reflectance,least squares,Bu5_PE_1X5,0.015,0.2553,Bu5,
+PE in substrate,reflectance,least squares,Bu5_PE_5,0.05,0.3842,Bu5,
+PE in substrate,reflectance,least squares,Bu5_PE_15,0.15,0.8801,Bu5,
+PE in substrate,reflectance,least squares,Bu5_PE_50,0.5,0.9746,Bu5,
+PET in substrate,reflectance,least squares,Bu5_PET_0X15,0.0015,0.0169,Bu5,
+PET in substrate,reflectance,least squares,Bu5_PET_0X5,0.005,0.037,Bu5,
+PET in substrate,reflectance,least squares,Bu5_PET_1X5,0.015,0.144,Bu5,
+PET in substrate,reflectance,least squares,Bu5_PET_5,0.05,0.2086,Bu5,
+PET in substrate,reflectance,least squares,Bu5_PET_15,0.15,0.7683,Bu5,
+PET in substrate,reflectance,least squares,Bu5_PET_50,0.5,1.0,Bu5,
+PLA in substrate,reflectance,least squares,Bu5_PLA_0X15,0.0015,0.01,Bu5,
+PLA in substrate,reflectance,least squares,Bu5_PLA_0X5,0.005,0.0437,Bu5,
+PLA in substrate,reflectance,least squares,Bu5_PLA_1X5,0.015,0.0884,Bu5,
+PLA in substrate,reflectance,least squares,Bu5_PLA_5,0.05,0.3567,Bu5,
+PLA in substrate,reflectance,least squares,Bu5_PLA_15,0.15,0.814,Bu5,
+PLA in substrate,reflectance,least squares,Bu5_PLA_50,0.5,1.0,Bu5,
+PP in substrate,reflectance,least squares,Bu5_PP_0X15,0.0015,0.0194,Bu5,
+PP in substrate,reflectance,least squares,Bu5_PP_0X5,0.005,0.0224,Bu5,
+PP in substrate,reflectance,least squares,Bu5_PP_1X5,0.015,0.1903,Bu5,
+PP in substrate,reflectance,least squares,Bu5_PP_5,0.05,0.5461,Bu5,
+PP in substrate,reflectance,least squares,Bu5_PP_15,0.15,0.8615,Bu5,
+PP in substrate,reflectance,least squares,Bu5_PP_50,0.5,0.9868,Bu5,
+PVC in substrate,reflectance,least squares,Bu5_PVC_0X15,0.0015,0.0273,Bu5,
+PVC in substrate,reflectance,least squares,Bu5_PVC_0X5,0.005,0.0226,Bu5,
+PVC in substrate,reflectance,least squares,Bu5_PVC_1X5,0.015,0.0761,Bu5,
+PVC in substrate,reflectance,least squares,Bu5_PVC_5,0.05,0.3642,Bu5,
+PVC in substrate,reflectance,least squares,Bu5_PVC_15,0.15,0.6471,Bu5,
+PVC in substrate,reflectance,least squares,Bu5_PVC_50,0.5,0.8999,Bu5,
+SBR in substrate,reflectance,least squares,Bu5_SBR_0X15,0.0015,0.0232,Bu5,
+SBR in substrate,reflectance,least squares,Bu5_SBR_0X5,0.005,0.0084,Bu5,
+SBR in substrate,reflectance,least squares,Bu5_SBR_1X5,0.015,0.0305,Bu5,
+SBR in substrate,reflectance,least squares,Bu5_SBR_5,0.05,0.0553,Bu5,
+SBR in substrate,reflectance,least squares,Bu5_SBR_15,0.15,0.1483,Bu5,
+SBR in substrate,reflectance,least squares,Bu5_SBR_50,0.5,0.4016,Bu5,
+PE in substrate,reflectance,least squares,W6_PE_0X15,0.0015,0.0075,W6,
+PE in substrate,reflectance,least squares,W6_PE_0X5,0.005,0.0498,W6,
+PE in substrate,reflectance,least squares,W6_PE_1X5,0.015,0.3572,W6,
+PE in substrate,reflectance,least squares,W6_PE_5,0.05,0.5762,W6,
+PE in substrate,reflectance,least squares,W6_PE_15,0.15,0.8123,W6,
+PE in substrate,reflectance,least squares,W6_PE_50,0.5,0.9993,W6,
+PET in substrate,reflectance,least squares,W6_PET_0X15,0.0015,0.052,W6,
+PET in substrate,reflectance,least squares,W6_PET_0X5,0.005,0.1225,W6,
+PET in substrate,reflectance,least squares,W6_PET_1X5,0.015,0.1349,W6,
+PET in substrate,reflectance,least squares,W6_PET_5,0.05,0.2942,W6,
+PET in substrate,reflectance,least squares,W6_PET_15,0.15,0.9018,W6,
+PET in substrate,reflectance,least squares,W6_PET_50,0.5,0.9633,W6,
+PLA in substrate,reflectance,least squares,W6_PLA_0X15,0.0015,0.0338,W6,
+PLA in substrate,reflectance,least squares,W6_PLA_0X5,0.005,0.0866,W6,
+PLA in substrate,reflectance,least squares,W6_PLA_1X5,0.015,0.2239,W6,
+PLA in substrate,reflectance,least squares,W6_PLA_5,0.05,0.7115,W6,
+PLA in substrate,reflectance,least squares,W6_PLA_15,0.15,0.8983,W6,
+PLA in substrate,reflectance,least squares,W6_PLA_50,0.5,0.985,W6,
+PP in substrate,reflectance,least squares,W6_PP_0X15,0.0015,0.0207,W6,
+PP in substrate,reflectance,least squares,W6_PP_0X5,0.005,0.0833,W6,
+PP in substrate,reflectance,least squares,W6_PP_1X5,0.015,0.1952,W6,
+PP in substrate,reflectance,least squares,W6_PP_5,0.05,0.5829,W6,
+PP in substrate,reflectance,least squares,W6_PP_15,0.15,0.8732,W6,
+PP in substrate,reflectance,least squares,W6_PP_50,0.5,1.0,W6,
+PVC in substrate,reflectance,least squares,W6_PVC_0X15,0.0015,0.0154,W6,
+PVC in substrate,reflectance,least squares,W6_PVC_0X5,0.005,0.0657,W6,
+PVC in substrate,reflectance,least squares,W6_PVC_1X5,0.015,0.123,W6,
+PVC in substrate,reflectance,least squares,W6_PVC_5,0.05,0.5928,W6,
+PVC in substrate,reflectance,least squares,W6_PVC_15,0.15,0.7416,W6,
+PVC in substrate,reflectance,least squares,W6_PVC_50,0.5,0.9521,W6,
+SBR in substrate,reflectance,least squares,W6_SBR_0X15,0.0015,0.0158,W6,
+SBR in substrate,reflectance,least squares,W6_SBR_0X5,0.005,0.0188,W6,
+SBR in substrate,reflectance,least squares,W6_SBR_1X5,0.015,0.0174,W6,
+SBR in substrate,reflectance,least squares,W6_SBR_5,0.05,0.0368,W6,
+SBR in substrate,reflectance,least squares,W6_SBR_15,0.15,0.1951,W6,
+SBR in substrate,reflectance,least squares,W6_SBR_50,0.5,0.4019,W6,
+PE in substrate,reflectance,least squares,TG_PE_0X15,0.0015,0.0235,TG,
+PE in substrate,reflectance,least squares,TG_PE_0X5,0.005,0.1075,TG,
+PE in substrate,reflectance,least squares,TG_PE_1X5,0.015,0.0892,TG,
+PE in substrate,reflectance,least squares,TG_PE_5,0.05,0.1362,TG,
+PE in substrate,reflectance,least squares,TG_PE_15,0.15,0.3074,TG,
+PE in substrate,reflectance,least squares,TG_PE_50,0.5,0.8147,TG,
+PET in substrate,reflectance,least squares,TG_PET_0X15,0.0015,0.015,TG,
+PET in substrate,reflectance,least squares,TG_PET_0X5,0.005,0.0114,TG,
+PET in substrate,reflectance,least squares,TG_PET_1X5,0.015,0.0625,TG,
+PET in substrate,reflectance,least squares,TG_PET_5,0.05,0.25,TG,
+PET in substrate,reflectance,least squares,TG_PET_15,0.15,0.5102,TG,
+PET in substrate,reflectance,least squares,TG_PET_50,0.5,0.9698,TG,
+PLA in substrate,reflectance,least squares,TG_PLA_0X15,0.0015,0.0025,TG,
+PLA in substrate,reflectance,least squares,TG_PLA_0X5,0.005,0.0148,TG,
+PLA in substrate,reflectance,least squares,TG_PLA_1X5,0.015,0.0742,TG,
+PLA in substrate,reflectance,least squares,TG_PLA_5,0.05,0.2331,TG,
+PLA in substrate,reflectance,least squares,TG_PLA_15,0.15,0.4405,TG,
+PLA in substrate,reflectance,least squares,TG_PLA_50,0.5,0.8396,TG,
+PP in substrate,reflectance,least squares,TG_PP_0X15,0.0015,0.0184,TG,
+PP in substrate,reflectance,least squares,TG_PP_0X5,0.005,0.0628,TG,
+PP in substrate,reflectance,least squares,TG_PP_1X5,0.015,0.1207,TG,
+PP in substrate,reflectance,least squares,TG_PP_5,0.05,0.1766,TG,
+PP in substrate,reflectance,least squares,TG_PP_15,0.15,0.39,TG,
+PP in substrate,reflectance,least squares,TG_PP_50,0.5,0.8812,TG,
+PVC in substrate,reflectance,least squares,TG_PVC_0X15,0.0015,0.0,TG,
+PVC in substrate,reflectance,least squares,TG_PVC_0X5,0.005,0.0,TG,
+PVC in substrate,reflectance,least squares,TG_PVC_1X5,0.015,0.0,TG,
+PVC in substrate,reflectance,least squares,TG_PVC_5,0.05,0.0452,TG,
+PVC in substrate,reflectance,least squares,TG_PVC_15,0.15,0.1949,TG,
+PVC in substrate,reflectance,least squares,TG_PVC_50,0.5,0.5715,TG,
+SBR in substrate,reflectance,least squares,TG_SBR_0X15,0.0015,0.0002,TG,
+SBR in substrate,reflectance,least squares,TG_SBR_0X5,0.005,0.0,TG,
+SBR in substrate,reflectance,least squares,TG_SBR_1X5,0.015,0.0,TG,
+SBR in substrate,reflectance,least squares,TG_SBR_5,0.05,0.0028,TG,
+SBR in substrate,reflectance,least squares,TG_SBR_15,0.15,0.0077,TG,
+SBR in substrate,reflectance,least squares,TG_SBR_50,0.5,0.0714,TG,
+PE in substrate,reflectance,least squares,C_PE_0X15,0.0015,0.0225,C,
+PE in substrate,reflectance,least squares,C_PE_0X5,0.005,0.087,C,
+PE in substrate,reflectance,least squares,C_PE_1X5,0.015,0.1546,C,
+PE in substrate,reflectance,least squares,C_PE_5,0.05,0.4438,C,
+PE in substrate,reflectance,least squares,C_PE_15,0.15,0.7723,C,
+PE in substrate,reflectance,least squares,C_PE_50,0.5,0.9703,C,
+PET in substrate,reflectance,least squares,C_PET_0X15,0.0015,0.0513,C,
+PET in substrate,reflectance,least squares,C_PET_0X5,0.005,0.055,C,
+PET in substrate,reflectance,least squares,C_PET_1X5,0.015,0.2802,C,
+PET in substrate,reflectance,least squares,C_PET_5,0.05,0.2916,C,
+PET in substrate,reflectance,least squares,C_PET_15,0.15,0.8661,C,
+PET in substrate,reflectance,least squares,C_PET_50,0.5,1.0,C,
+PLA in substrate,reflectance,least squares,C_PLA_0X15,0.0015,0.0134,C,
+PLA in substrate,reflectance,least squares,C_PLA_0X5,0.005,0.0098,C,
+PLA in substrate,reflectance,least squares,C_PLA_1X5,0.015,0.0504,C,
+PLA in substrate,reflectance,least squares,C_PLA_5,0.05,0.2013,C,
+PLA in substrate,reflectance,least squares,C_PLA_15,0.15,0.6754,C,
+PLA in substrate,reflectance,least squares,C_PLA_50,0.5,0.9453,C,
+PP in substrate,reflectance,least squares,C_PP_0X15,0.0015,0.0026,C,
+PP in substrate,reflectance,least squares,C_PP_0X5,0.005,0.0138,C,
+PP in substrate,reflectance,least squares,C_PP_1X5,0.015,0.2577,C,
+PP in substrate,reflectance,least squares,C_PP_5,0.05,0.4536,C,
+PP in substrate,reflectance,least squares,C_PP_15,0.15,0.9369,C,
+PP in substrate,reflectance,least squares,C_PP_50,0.5,0.9966,C,
+PVC in substrate,reflectance,least squares,C_PVC_0X15,0.0015,0.045,C,
+PVC in substrate,reflectance,least squares,C_PVC_0X5,0.005,0.1104,C,
+PVC in substrate,reflectance,least squares,C_PVC_1X5,0.015,0.0969,C,
+PVC in substrate,reflectance,least squares,C_PVC_5,0.05,0.1981,C,
+PVC in substrate,reflectance,least squares,C_PVC_15,0.15,0.4038,C,
+PVC in substrate,reflectance,least squares,C_PVC_50,0.5,0.806,C,
+SBR in substrate,reflectance,least squares,C_SBR_0X15,0.0015,0.0107,C,
+SBR in substrate,reflectance,least squares,C_SBR_0X5,0.005,0.0,C,
+SBR in substrate,reflectance,least squares,C_SBR_1X5,0.015,0.0198,C,
+SBR in substrate,reflectance,least squares,C_SBR_5,0.05,0.0593,C,
+SBR in substrate,reflectance,least squares,C_SBR_15,0.15,0.0503,C,
+SBR in substrate,reflectance,least squares,C_SBR_50,0.5,0.1703,C,
+PE in substrate,reflectance,least squares,V_PE_0X15,0.0015,0.0,V,
+PE in substrate,reflectance,least squares,V_PE_0X5,0.005,0.0048,V,
+PE in substrate,reflectance,least squares,V_PE_1X5,0.015,0.0002,V,
+PE in substrate,reflectance,least squares,V_PE_5,0.05,0.0243,V,
+PE in substrate,reflectance,least squares,V_PE_15,0.15,0.0598,V,
+PE in substrate,reflectance,least squares,V_PE_50,0.5,0.4076,V,
+PET in substrate,reflectance,least squares,V_PET_0X15,0.0015,0.0,V,
+PET in substrate,reflectance,least squares,V_PET_0X5,0.005,0.0,V,
+PET in substrate,reflectance,least squares,V_PET_1X5,0.015,0.0119,V,
+PET in substrate,reflectance,least squares,V_PET_5,0.05,0.0179,V,
+PET in substrate,reflectance,least squares,V_PET_15,0.15,0.1093,V,
+PET in substrate,reflectance,least squares,V_PET_50,0.5,0.5612,V,
+PLA in substrate,reflectance,least squares,V_PLA_0X15,0.0015,0.0,V,
+PLA in substrate,reflectance,least squares,V_PLA_0X5,0.005,0.0,V,
+PLA in substrate,reflectance,least squares,V_PLA_1X5,0.015,0.0,V,
+PLA in substrate,reflectance,least squares,V_PLA_5,0.05,0.0084,V,
+PLA in substrate,reflectance,least squares,V_PLA_15,0.15,0.0719,V,
+PLA in substrate,reflectance,least squares,V_PLA_50,0.5,0.4427,V,
+PP in substrate,reflectance,least squares,V_PP_0X15,0.0015,0.0,V,
+PP in substrate,reflectance,least squares,V_PP_0X5,0.005,0.0,V,
+PP in substrate,reflectance,least squares,V_PP_1X5,0.015,0.0,V,
+PP in substrate,reflectance,least squares,V_PP_5,0.05,0.0195,V,
+PP in substrate,reflectance,least squares,V_PP_15,0.15,0.1199,V,
+PP in substrate,reflectance,least squares,V_PP_50,0.5,0.5483,V,
+PVC in substrate,reflectance,least squares,V_PVC_0X15,0.0015,0.0,V,
+PVC in substrate,reflectance,least squares,V_PVC_0X5,0.005,0.0,V,
+PVC in substrate,reflectance,least squares,V_PVC_1X5,0.015,0.0,V,
+PVC in substrate,reflectance,least squares,V_PVC_5,0.05,0.0,V,
+PVC in substrate,reflectance,least squares,V_PVC_15,0.15,0.0464,V,
+PVC in substrate,reflectance,least squares,V_PVC_50,0.5,0.4035,V,
+SBR in substrate,reflectance,least squares,V_SBR_0X15,0.0015,0.0,V,
+SBR in substrate,reflectance,least squares,V_SBR_0X5,0.005,0.0,V,
+SBR in substrate,reflectance,least squares,V_SBR_1X5,0.015,0.0,V,
+SBR in substrate,reflectance,least squares,V_SBR_5,0.05,0.0,V,
+SBR in substrate,reflectance,least squares,V_SBR_15,0.15,0.0,V,
+SBR in substrate,reflectance,least squares,V_SBR_50,0.5,0.0,V,
+PE in substrate,reflectance,least squares,DIW_PE_0X15,0.0015,0.9012,DIW,
+PE in substrate,reflectance,least squares,DIW_PE_0X5,0.005,0.7676,DIW,
+PE in substrate,reflectance,least squares,DIW_PE_1X5,0.015,0.6128,DIW,
+PE in substrate,reflectance,least squares,DIW_PE_5,0.05,0.5881,DIW,
+PE in substrate,reflectance,least squares,DIW_PE_15,0.15,0.6749,DIW,
+PE in substrate,reflectance,least squares,DIW_PE_50,0.5,0.9301,DIW,
+PET in substrate,reflectance,least squares,DIW_PET_0X15,0.0015,0.0,DIW,
+PET in substrate,reflectance,least squares,DIW_PET_0X5,0.005,0.0,DIW,
+PET in substrate,reflectance,least squares,DIW_PET_1X5,0.015,0.0,DIW,
+PET in substrate,reflectance,least squares,DIW_PET_5,0.05,0.1462,DIW,
+PET in substrate,reflectance,least squares,DIW_PET_15,0.15,0.1517,DIW,
+PET in substrate,reflectance,least squares,DIW_PET_50,0.5,0.6037,DIW,
+PLA in substrate,reflectance,least squares,DIW_PLA_0X15,0.0015,0.3742,DIW,
+PLA in substrate,reflectance,least squares,DIW_PLA_0X5,0.005,0.0046,DIW,
+PLA in substrate,reflectance,least squares,DIW_PLA_1X5,0.015,0.0824,DIW,
+PLA in substrate,reflectance,least squares,DIW_PLA_5,0.05,0.067,DIW,
+PLA in substrate,reflectance,least squares,DIW_PLA_15,0.15,0.1512,DIW,
+PLA in substrate,reflectance,least squares,DIW_PLA_50,0.5,0.6232,DIW,
+PP in substrate,reflectance,least squares,DIW_PP_0X15,0.0015,0.8652,DIW,
+PP in substrate,reflectance,least squares,DIW_PP_0X5,0.005,0.9836,DIW,
+PP in substrate,reflectance,least squares,DIW_PP_1X5,0.015,0.7345,DIW,
+PP in substrate,reflectance,least squares,DIW_PP_5,0.05,0.8897,DIW,
+PP in substrate,reflectance,least squares,DIW_PP_15,0.15,0.8852,DIW,
+PP in substrate,reflectance,least squares,DIW_PP_50,0.5,1.0,DIW,
+PVC in substrate,reflectance,least squares,DIW_PVC_0X15,0.0015,0.0,DIW,
+PVC in substrate,reflectance,least squares,DIW_PVC_0X5,0.005,0.0,DIW,
+PVC in substrate,reflectance,least squares,DIW_PVC_1X5,0.015,0.0,DIW,
+PVC in substrate,reflectance,least squares,DIW_PVC_5,0.05,0.7651,DIW,
+PVC in substrate,reflectance,least squares,DIW_PVC_15,0.15,0.9162,DIW,
+PVC in substrate,reflectance,least squares,DIW_PVC_50,0.5,0.8639,DIW,
+SBR in substrate,reflectance,least squares,DIW_SBR_0X15,0.0015,0.1683,DIW,
+SBR in substrate,reflectance,least squares,DIW_SBR_0X5,0.005,0.118,DIW,
+SBR in substrate,reflectance,least squares,DIW_SBR_1X5,0.015,0.0,DIW,
+SBR in substrate,reflectance,least squares,DIW_SBR_5,0.05,0.4279,DIW,
+SBR in substrate,reflectance,least squares,DIW_SBR_15,0.15,0.5731,DIW,
+SBR in substrate,reflectance,least squares,DIW_SBR_50,0.5,0.8696,DIW,

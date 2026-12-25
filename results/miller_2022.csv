@@ -1,0 +1,85 @@
+record_id,sample_id,material_raw,claimed,check,laser,known,search,model,search_answered,model_answered,both
+miller_2022:56f28f0dbf931dd96086,miller_2022/PLAS256,polystyrene (PS),PS,library match,532.0,True,PS,PS,False,True,True
+miller_2022:80d3b264b738a25289fc,miller_2022/PLAS253,not known,,not known,532.0,False,PP,PP,True,True,True
+miller_2022:496c0cc85a08f9b09d9e,miller_2022/PLAS252,polypropylene (PP),PP,library match,532.0,True,PP,PP,False,True,True
+miller_2022:c59d3779aee44d56c802,miller_2022/PLAS251,polystyrene (PS),PS,library match,532.0,True,PS,PS,False,True,True
+miller_2022:7c0851760803e0ead556,miller_2022/PLAS248,not known,,not known,532.0,False,PE,PE,True,True,True
+miller_2022:5b2b6a1ee10fa17a21ac,miller_2022/PLAS244,not known,,not known,532.0,False,PP,PP,True,True,True
+miller_2022:488815839a51236d8b3b,miller_2022/PLAS241,polypropylene (PP),PP,library match,532.0,True,PP,PP,False,True,True
+miller_2022:cdfddbce9692c5b92944,miller_2022/PLAS240,not known,,not known,532.0,False,PE,PE,True,True,True
+miller_2022:583f70879857de7d3be7,miller_2022/BIOL001,bone,,agrees,532.0,False,PA,POM,False,False,False
+miller_2022:74a1393d84a3fcfd1c9f,miller_2022/BIOL001,bone,,agrees,780.0,False,PA,PA,False,False,False
+miller_2022:e78a135c288019d95fe3,miller_2022/BIOL007,bone,,disagrees,780.0,False,PVC,PA,False,False,False
+miller_2022:d680cdd1657558c31b8b,miller_2022/BIOL008,dentin,,agrees,532.0,False,PE,PE,False,False,False
+miller_2022:4178a2d76e641c2bb60f,miller_2022/BIOL012,chitin,other polymer,not visible,532.0,False,PP,PP,False,False,False
+miller_2022:cda58c32014eb9bfd9b9,miller_2022/BIOL012,chitin,other polymer,agrees,780.0,False,PU,PA,False,False,False
+miller_2022:532460016e3b06944970,miller_2022/BIOL014,calcium carbonate,other crystalline,agrees,532.0,False,calcite,calcite,True,True,True
+miller_2022:5cbd544c4126bff2c1da,miller_2022/BIOL014,calcium carbonate,other crystalline,agrees,780.0,False,PLA,calcite,False,False,False
+miller_2022:39e932084fb699da9dff,miller_2022/BIOL015,myofibrillar protein,,agrees,780.0,False,PE,PA,True,True,False
+miller_2022:2797a5b291148f2e7313,miller_2022/BIOL016,collagen,,disagrees,532.0,False,PE,PE,False,True,True
+miller_2022:88870e7a6e6368b670a6,miller_2022/BIOL021,cellulose,cellulose,not visible,780.0,True,PLA,PP,False,False,False
+miller_2022:34964bd170cf6b10f86b,miller_2022/BIOL022,chitin,other polymer,not visible,780.0,False,PP,ABS,False,False,False
+miller_2022:49b62f05ef33331ed124,miller_2022/BIOL025,calcium carbonate,calcite,agrees,780.0,True,calcite,calcite,False,False,False
+miller_2022:2b435d0b0575dadd0c71,miller_2022/PLAS051,polyphenylene ether (PPE),other polymer,disagrees,532.0,False,PE,PE,True,True,True
+miller_2022:cb09918b942cad4a063a,miller_2022/PLAS052,polyvinyl alcohol (PVA),other polymer,disagrees,532.0,False,PET,PET,True,True,True
+miller_2022:20833c3ca4644dc8182b,miller_2022/PLAS072,polypropylene (PP),PP,disagrees,532.0,True,PET,PET,True,True,True
+miller_2022:d0e41780e5dc4f63a624,miller_2022/PLAS084,cross-linked polyethylene (PEX),PE,agrees,532.0,True,PE,PE,True,True,True
+miller_2022:0d4f3c531fecd91a28ff,miller_2022/PLAS096,nylon (PA),PA,agrees,532.0,True,PA,PA,False,True,True
+miller_2022:63d50a88781de94785e7,miller_2022/PLAS100,nylon (PA),PA,agrees,532.0,True,PA,PA,False,True,True
+miller_2022:d7150870fe84fab60edc,miller_2022/PLAS104,expanded polystyrene (EPS),PS,agrees,532.0,True,PS,PS,False,True,True
+miller_2022:27939d3022d78c8c6cf3,miller_2022/PLAS113,poly(styrene butadiene) (SBS),other polymer,not visible,532.0,False,PE,PE,True,True,True
+miller_2022:3a2de7e96971deb1d6d5,miller_2022/PLAS137,polybutadiene styrene (PBS),other polymer,disagrees,532.0,False,PET,PET,True,True,True
+miller_2022:667bd756f88651a567ce,miller_2022/PLAS140,polybutylene adipate terephthalate (PBAT),other polymer,agrees,532.0,False,PET,PET,False,True,True
+miller_2022:a56099853acae8fe636e,miller_2022/PLAS158,low density polyethylene (LDPE),PE,agrees,532.0,True,PE,PE,True,True,True
+miller_2022:dfa9112b0f91a3ea941e,miller_2022/PLAS160,polystyrene (PS),PS,disagrees,532.0,True,PE,PE,False,True,True
+miller_2022:9cb9976d0d81e955721a,miller_2022/PLAS189,fluorinated ethylene propylene (FEP),other polymer,agrees,532.0,False,PTFE,PTFE,True,True,True
+miller_2022:63d8167fba83456b93b7,miller_2022/PLAS191,polyether ether ketone (PEEK),other polymer,agrees,780.0,False,PVC,PC,False,False,False
+miller_2022:36171bb6965941a2bd96,miller_2022/PLAS193,acrylonitrile butadiene styrene (ABS),ABS,agrees,532.0,True,ABS,ABS,True,True,True
+miller_2022:0029f627b0e68aaa21aa,miller_2022/PLAS194,glycol-modified PET (PETG),other polymer,agrees,532.0,False,PET,PET,False,True,True
+miller_2022:df2741e59c9bc03cdfc5,miller_2022/PLAS195,acrylic (PMMA),PMMA,agrees,532.0,True,PMMA,PMMA,False,True,True
+miller_2022:cc86784c3e388cf7f818,miller_2022/PLAS197,polyimide (PI),other polymer,agrees,780.0,False,PTFE,PVC,False,False,False
+miller_2022:dcc747dd765348776d67,miller_2022/PLAS198,polyetherimide (PEI),other polymer,agrees,780.0,False,PVC,PS,False,False,False
+miller_2022:c768cb1682152d7851ac,miller_2022/PLAS199,polyphenylene oxide (PPO),other polymer,agrees,532.0,False,ABS,PU,False,False,False
+miller_2022:8676ae683b8e5a143bef,miller_2022/PLAS201,polytetrafluoroethylene (PTFE),PTFE,agrees,532.0,True,PTFE,PTFE,True,True,True
+miller_2022:dfdb5215ba9180d39ef6,miller_2022/PLAS206,polyester,other polymer,agrees,532.0,False,PET,PET,False,True,True
+miller_2022:4d377c52f88f13fdf8a1,miller_2022/PLAS213,polyphenylene sulfide (PPS),other polymer,agrees,532.0,False,PS,calcite,False,False,False
+miller_2022:40fc8a43fdaa1574b8e7,miller_2022/PLAS214,polyvinylidene fluoride (PVDF),other polymer,agrees,532.0,False,PTFE,PMMA,False,False,False
+miller_2022:517f02743d697a674fd2,miller_2022/PLAS216,perfluoroalkoxy (PFA),,disagrees,532.0,False,PE,PE,True,False,False
+miller_2022:dc9845dd911b6478ffdf,miller_2022/PLAS218,polyethylene (PE),PE,agrees,532.0,True,PE,PE,True,True,True
+miller_2022:cba5c8e2a542e96b4a38,miller_2022/PLAS233,bisphenol-F dihydroxydiphenylmethane (BPF),,agrees,532.0,False,ABS,PA,True,False,False
+miller_2022:7dbddde49261b101b6f2,miller_2022/PLAS257,cellulose,cellulose,not visible,532.0,True,PP,PTFE,False,False,False
+miller_2022:cea9e22c1bf337f18c6e,miller_2022/PLAS258,polyethylene (PE),PE,agrees,532.0,True,PE,PE,True,True,True
+miller_2022:1c1c7bfc97b81822ab22,miller_2022/PLAS259,acrylonitrile butadiene rubber (NBR),other polymer,not visible,532.0,False,PP,PC,True,False,False
+miller_2022:903c4060ff936c7f86c5,miller_2022/PLAS259,acrylonitrile butadiene rubber (NBR),other polymer,agrees,780.0,False,PP,ABS,False,False,False
+miller_2022:075158e1000e94f485da,miller_2022/PLAS260,high density polyethylene (HDPE),PE,agrees,532.0,True,PE,PE,True,True,True
+miller_2022:01d1d5184f50daff4376,miller_2022/PLAS260,high density polyethylene (HDPE),PE,agrees,780.0,True,PE,PE,True,True,True
+miller_2022:122e45eae56a01e1c352,miller_2022/BIOL002,cellulose,,disagrees,,False,PE,PU,False,False,False
+miller_2022:d65ad4ba0ad7cbfacbef,miller_2022/BIOL003,calcium carbonate,other crystalline,agrees,,False,calcite,calcite,True,True,True
+miller_2022:ba76bd77aa22083e8aba,miller_2022/BIOL004,chitin,other polymer,disagrees,,False,calcite,calcite,True,True,True
+miller_2022:1923bdff2f8352aa6a00,miller_2022/BIOL005,cellulose,cellulose,not visible,,True,PA,PE,False,False,False
+miller_2022:82481cbbd88d00b0c697,miller_2022/BIOL006,algin,other polymer,not visible,,False,PP,PP,False,False,False
+miller_2022:d25793be905c82ce0648,miller_2022/BIOL009,bone,,agrees,,False,PA,PA,False,False,False
+miller_2022:c30a317f4b166b39737f,miller_2022/BIOL010,keratin,other polymer,agrees,,False,PP,PP,False,False,False
+miller_2022:f3e2089b56b17119c85e,miller_2022/BIOL013,myofibrillar protein,,agrees,,False,PVC,PA,False,False,False
+miller_2022:a02417c27e95e933a580,miller_2022/PLAS031,fluorocarbon rubber (FPM),other polymer,disagrees,,False,PE,PE,True,False,False
+miller_2022:45fb84432b42139e77c3,miller_2022/PLAS032,ultra high molecular weight (UHMW),PE,not visible,,True,PVC,PS,False,False,False
+miller_2022:1b21dee6f55c5ebf757f,miller_2022/PLAS055,polypropylene (PP),PP,agrees,,True,PP,PP,True,True,True
+miller_2022:a576d51c0a0d22d305ea,miller_2022/PLAS102,polystyrene (PS),PS,agrees,,True,PS,PS,False,True,True
+miller_2022:b1b6cb03e158defe3d8b,miller_2022/PLAS115,polyethylene terephthalate (PETE),PET,not visible,,True,silicone,PP,False,False,False
+miller_2022:5d4306c3818c07bfbd8a,miller_2022/PLAS117,polyethylene terephthalate (PETE),PET,not visible,,True,PP,PP,False,False,False
+miller_2022:ea12fbd50c65b9ac403c,miller_2022/PLAS126,polyethylene terephthalate (PETE),PET,disagrees,,True,PE,PE,False,False,False
+miller_2022:2121cd0170d9609ea6c8,miller_2022/PLAS143,polycaprolactone (PCL),other polymer,agrees,,False,PVC,PA,False,False,False
+miller_2022:1fe93ed6e8fce1b5e0c4,miller_2022/PLAS151,polyvinyl chloride (PVC),PVC,not visible,,True,PP,PP,False,True,True
+miller_2022:eb406b5c176895a35dd3,miller_2022/PLAS157,polyethylene terephthalate (PETE),PET,not visible,,True,PP,PE,False,False,False
+miller_2022:e6ee411cf3d69302fe90,miller_2022/PLAS163,cellulose acetate (CA),other polymer,not visible,,False,silicone,PE,False,False,False
+miller_2022:7b1ab97a1b33b3161209,miller_2022/PLAS171,polylactic acid (PLA),PLA,disagrees,,True,PP,PP,True,False,False
+miller_2022:8bc22c4f4afcac54e62f,miller_2022/PLAS175,polypropylene (PP),PP,disagrees,,True,PE,PE,True,True,True
+miller_2022:70c50e2eb262bcedb4c0,miller_2022/PLAS176,pressure sensitive adhesive (PSA),,disagrees,,False,PP,PP,True,True,True
+miller_2022:713caff386824394831c,miller_2022/PLAS187,polystyrene (PS),PS,agrees,,True,PS,PS,True,False,False
+miller_2022:875969a3ed2312f3dceb,miller_2022/PLAS188,high density polyethylene (HDPE),PE,agrees,,True,PE,PE,True,True,True
+miller_2022:d472c7699b11970b231b,miller_2022/PLAS190,nylon (PA),PA,agrees,,True,PA,PA,False,True,True
+miller_2022:1ef3b2973296a3267a1d,miller_2022/PLAS221,latex,other polymer,not visible,,False,PP,PP,True,True,True
+miller_2022:d4c282523e38e0f5bc81,miller_2022/PLAS223,polypropylene (PP),PP,agrees,,True,PP,PP,True,True,True
+miller_2022:f3beea8196d70cc4bbeb,miller_2022/PLAS226,polybutadiene rubber (BR),other polymer,not visible,,False,PE,PE,False,False,False
+miller_2022:0ae6fab1be229c2e2113,miller_2022/PLAS232,polyoxymethylene (POM),POM,agrees,,True,POM,POM,False,True,True
+miller_2022:44bcb70346fc5806e07e,miller_2022/PLAS236,polycarbonate (PC),PC,disagrees,,True,PET,PET,False,True,True

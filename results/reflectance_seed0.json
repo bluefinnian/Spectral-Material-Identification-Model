@@ -1,0 +1,717 @@
+{
+ "channel": "reflectance",
+ "dev_records": 1782,
+ "test_records": 1399,
+ "calibration": {
+  "basis": "each dev specimen predicted by a model that did not see it",
+  "records": 1782,
+  "groups": 5,
+  "alpha_set": 0.1,
+  "alpha_novel": 0.05,
+  "t_search": 299.99845,
+  "t_model": 4.99997,
+  "novel": 0.95293,
+  "q": {
+   "search": 0.0,
+   "model": 0.0
+  }
+ },
+ "dev_out_of_source": {
+  "search": {
+   "accuracy": 1.0,
+   "accuracy_ci": [
+    1.0,
+    1.0
+   ],
+   "class_recall": 1.0,
+   "class_recall_ci": [
+    1.0,
+    1.0
+   ],
+   "source_mean": 1.0,
+   "records": 1782,
+   "specimens": 48,
+   "sources": 1,
+   "classes": 5,
+   "by_source": {
+    "refl_vnir_mp": [
+     1.0,
+     1782
+    ]
+   }
+  },
+  "model": {
+   "accuracy": 1.0,
+   "accuracy_ci": [
+    1.0,
+    1.0
+   ],
+   "class_recall": 1.0,
+   "class_recall_ci": [
+    1.0,
+    1.0
+   ],
+   "source_mean": 1.0,
+   "records": 1782,
+   "specimens": 48,
+   "sources": 1,
+   "classes": 5,
+   "by_source": {
+    "refl_vnir_mp": [
+     1.0,
+     1782
+    ]
+   }
+  }
+ },
+ "within": {
+  "search": {
+   "accuracy": 0.96633,
+   "accuracy_ci": [
+    0.92356,
+    1.0
+   ],
+   "class_recall": 0.97073,
+   "class_recall_ci": [
+    0.91765,
+    1.0
+   ],
+   "source_mean": 0.96633,
+   "records": 1782,
+   "specimens": 48,
+   "sources": 1,
+   "classes": 5,
+   "by_source": {
+    "refl_vnir_mp": [
+     0.96633,
+     1782
+    ]
+   }
+  },
+  "model": {
+   "accuracy": 0.96633,
+   "accuracy_ci": [
+    0.92356,
+    1.0
+   ],
+   "class_recall": 0.97073,
+   "class_recall_ci": [
+    0.91765,
+    1.0
+   ],
+   "source_mean": 0.96633,
+   "records": 1782,
+   "specimens": 48,
+   "sources": 1,
+   "classes": 5,
+   "by_source": {
+    "refl_vnir_mp": [
+     0.96633,
+     1782
+    ]
+   }
+  }
+ },
+ "held_out": {
+  "search": {
+   "accuracy": 0.78049,
+   "accuracy_ci": [
+    0.63408,
+    0.90006
+   ],
+   "class_recall": 0.81232,
+   "class_recall_ci": [
+    0.62857,
+    0.93335
+   ],
+   "source_mean": 0.78111,
+   "records": 41,
+   "specimens": 37,
+   "sources": 3,
+   "classes": 5,
+   "by_source": {
+    "refl_mixtures": [
+     0.75,
+     4
+    ],
+    "refl_soil_mp": [
+     0.83333,
+     12
+    ],
+    "usgs_splib07": [
+     0.76,
+     25
+    ]
+   },
+   "ece": 0.17579,
+   "reliability": [
+    [
+     0.70853,
+     0.16667,
+     6
+    ],
+    [
+     0.99128,
+     0.4,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     0.8,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ]
+   ],
+   "abstain": {
+    "answered": 0.31707,
+    "answered_ci": [
+     0.17073,
+     0.475
+    ],
+    "right_when_answered": 1.0,
+    "right_when_answered_ci": [
+     1.0,
+     1.0
+    ],
+    "answered_records": 13,
+    "unseen": {
+     "ABS": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PA": {
+      "records": 8,
+      "specimens": 8,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "PLA": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "TiO2 rutile": {
+      "records": 2,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "calcite": {
+      "records": 26,
+      "specimens": 18,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "cellulose": {
+      "records": 2,
+      "specimens": 2,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "iron oxide": {
+      "records": 59,
+      "specimens": 41,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "other crystalline": {
+      "records": 1224,
+      "specimens": 789,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "other polymer": {
+      "records": 7,
+      "specimens": 7,
+      "abstained": 0.85714,
+      "ci": [
+       0.57143,
+       1.0
+      ]
+     },
+     "quartz": {
+      "records": 8,
+      "specimens": 7,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "silicate glass": {
+      "records": 5,
+      "specimens": 5,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "talc": {
+      "records": 15,
+      "specimens": 10,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "curve": [
+    {
+     "alpha": 0.01,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.02,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.05,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.1,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.15,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.2,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.3,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    }
+   ]
+  },
+  "model": {
+   "accuracy": 0.65854,
+   "accuracy_ci": [
+    0.5,
+    0.8
+   ],
+   "class_recall": 0.78465,
+   "class_recall_ci": [
+    0.57496,
+    0.89775
+   ],
+   "source_mean": 0.78444,
+   "records": 41,
+   "specimens": 37,
+   "sources": 3,
+   "classes": 5,
+   "by_source": {
+    "refl_mixtures": [
+     1.0,
+     4
+    ],
+    "refl_soil_mp": [
+     0.83333,
+     12
+    ],
+    "usgs_splib07": [
+     0.52,
+     25
+    ]
+   },
+   "ece": 0.32127,
+   "reliability": [
+    [
+     0.86202,
+     0.33333,
+     6
+    ],
+    [
+     0.99996,
+     0.0,
+     5
+    ],
+    [
+     1.0,
+     0.6,
+     5
+    ],
+    [
+     1.0,
+     0.4,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ],
+    [
+     1.0,
+     1.0,
+     5
+    ]
+   ],
+   "abstain": {
+    "answered": 0.29268,
+    "answered_ci": [
+     0.15212,
+     0.45
+    ],
+    "right_when_answered": 1.0,
+    "right_when_answered_ci": [
+     1.0,
+     1.0
+    ],
+    "answered_records": 12,
+    "unseen": {
+     "ABS": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PA": {
+      "records": 8,
+      "specimens": 8,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "PLA": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "TiO2 rutile": {
+      "records": 2,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "calcite": {
+      "records": 26,
+      "specimens": 18,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "cellulose": {
+      "records": 2,
+      "specimens": 2,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "iron oxide": {
+      "records": 59,
+      "specimens": 41,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "other crystalline": {
+      "records": 1224,
+      "specimens": 789,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "other polymer": {
+      "records": 7,
+      "specimens": 7,
+      "abstained": 0.85714,
+      "ci": [
+       0.57143,
+       1.0
+      ]
+     },
+     "quartz": {
+      "records": 8,
+      "specimens": 7,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "silicate glass": {
+      "records": 5,
+      "specimens": 5,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "talc": {
+      "records": 15,
+      "specimens": 10,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "curve": [
+    {
+     "alpha": 0.01,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.02,
+     "answered": 0.31707,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.05,
+     "answered": 0.29268,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.1,
+     "answered": 0.29268,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.15,
+     "answered": 0.29268,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.2,
+     "answered": 0.29268,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    },
+    {
+     "alpha": 0.3,
+     "answered": 0.29268,
+     "right": 1.0,
+     "unseen_abstained": 0.99926
+    }
+   ]
+  }
+ },
+ "classes": [
+  "PE",
+  "PET",
+  "PP",
+  "PS",
+  "PVC"
+ ],
+ "model_minus_search": {
+  "difference": -0.12195,
+  "ci": [
+   -0.2439,
+   0.0
+  ]
+ },
+ "confusions": [
+  {
+   "true": "PE",
+   "called": "PVC",
+   "records": 10,
+   "specimens": 10,
+   "sources": [
+    "usgs_splib07"
+   ]
+  },
+  {
+   "true": "PET",
+   "called": "PVC",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "refl_soil_mp",
+    "usgs_splib07"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "PE",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "refl_soil_mp",
+    "usgs_splib07"
+   ]
+  }
+ ],
+ "leaked": {
+  "search": {
+   "accuracy": 0.99452,
+   "accuracy_ci": [
+    0.98534,
+    1.0
+   ],
+   "class_recall": 0.98974,
+   "class_recall_ci": [
+    0.96736,
+    1.0
+   ],
+   "source_mean": 0.74138,
+   "records": 365,
+   "specimens": 79,
+   "sources": 4,
+   "classes": 9,
+   "by_source": {
+    "refl_mixtures": [
+     0.0,
+     1
+    ],
+    "refl_soil_mp": [
+     1.0,
+     2
+    ],
+    "refl_vnir_mp": [
+     1.0,
+     333
+    ],
+    "usgs_splib07": [
+     0.96552,
+     29
+    ]
+   }
+  },
+  "model": {
+   "accuracy": 0.99726,
+   "accuracy_ci": [
+    0.99006,
+    1.0
+   ],
+   "class_recall": 0.999,
+   "class_recall_ci": [
+    0.99603,
+    1.0
+   ],
+   "source_mean": 0.75,
+   "records": 365,
+   "specimens": 79,
+   "sources": 4,
+   "classes": 9,
+   "by_source": {
+    "refl_mixtures": [
+     0.0,
+     1
+    ],
+    "refl_soil_mp": [
+     1.0,
+     2
+    ],
+    "refl_vnir_mp": [
+     1.0,
+     333
+    ],
+    "usgs_splib07": [
+     1.0,
+     29
+    ]
+   }
+  }
+ },
+ "corpus": "29421 split records, 9c545164c330"
+}

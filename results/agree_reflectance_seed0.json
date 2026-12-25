@@ -1,0 +1,84 @@
+{
+ "rules": [
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "search",
+   "known_records": 1782,
+   "answers_known": 0.9203,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 0,
+   "abstains_unfamiliar": null
+  },
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "model",
+   "known_records": 1782,
+   "answers_known": 0.908,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 0,
+   "abstains_unfamiliar": null
+  },
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "agree",
+   "known_records": 1782,
+   "answers_known": 0.908,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 0,
+   "abstains_unfamiliar": null
+  },
+  {
+   "sources": "held out",
+   "rule": "search",
+   "known_records": 41,
+   "answers_known": 0.3171,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 1358,
+   "abstains_unfamiliar": 0.9993
+  },
+  {
+   "sources": "held out",
+   "rule": "model",
+   "known_records": 41,
+   "answers_known": 0.2439,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 1358,
+   "abstains_unfamiliar": 1.0
+  },
+  {
+   "sources": "held out",
+   "rule": "agree",
+   "known_records": 41,
+   "answers_known": 0.2439,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 1358,
+   "abstains_unfamiliar": 1.0
+  }
+ ],
+ "removed_class_abstained": [
+  {
+   "removed": "PE",
+   "records": 22,
+   "specimens": 21,
+   "search": 1.0,
+   "model": 1.0,
+   "agree": 1.0
+  },
+  {
+   "removed": "PET",
+   "records": 9,
+   "specimens": 8,
+   "search": 1.0,
+   "model": 1.0,
+   "agree": 1.0
+  },
+  {
+   "removed": "PVC",
+   "records": 5,
+   "specimens": 4,
+   "search": 1.0,
+   "model": 1.0,
+   "agree": 1.0
+  }
+ ]
+}

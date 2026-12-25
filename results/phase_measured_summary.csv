@@ -1,0 +1,9 @@
+test,patterns_from,given,phase_in_library,patterns,answered,right,best_guess_right,near_relative,in_first_five
+crystal system,all,line positions,,830,242,169,289,,
+crystal system,CNRS,line positions,,682,234,161,233,,
+crystal system,HKUST,line positions,,14,8,8,12,,
+crystal system,USC,line positions,,134,0,0,44,,
+phase,all,lines only,yes,133,0,0,62,0.0,91.0
+phase,all,lines only,no,700,0,0,0,0.0,0.0
+phase,all,lines and elements,yes,133,90,85,102,2.0,113.0
+phase,all,lines and elements,no,700,50,0,0,25.0,0.0

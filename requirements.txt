@@ -11,4 +11,9 @@ rarfile
 py7zr
 h5py
 pytest
+scikit-learn
+lightgbm
+torch
+pyyaml
+matplotlib
 lxml

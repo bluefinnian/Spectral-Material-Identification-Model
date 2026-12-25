@@ -1,0 +1,5 @@
+# Two-phase alloys on SIMULATED patterns. The small series count is what ran here; the cluster value is 500.
+task: xrd
+fractions: [0.0, 0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5]
+series: 60
+workers: 4

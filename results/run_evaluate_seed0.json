@@ -1,0 +1,18 @@
+{
+ "config": {
+  "task": "evaluate",
+  "channels": [
+   "infrared",
+   "raman",
+   "reflectance",
+   "dsc",
+   "tga"
+  ],
+  "withheld": true,
+  "fusion": true
+ },
+ "seed": 0,
+ "minutes": 16.11,
+ "host": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "python": "3.13.18"
+}

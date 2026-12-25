@@ -24,6 +24,7 @@ _M = [("M5", xl.M5_SHELL, [xl.M5N7_LINE, xl.M5N6_LINE]), ("M4", xl.M4_SHELL, [xl
 _POP = {"K": 2, "L3": 4, "L2": 2, "L1": 2, "M5": 6, "M4": 4}
 HIDDEN = .12  # below this share of an overlapping line the line-ratio uncertainty is as large as the signal
 CANDIDATES = "Na Mg Al Si P S Cl K Ca Ti V Cr Mn Fe Co Ni Cu Zn Zr Nb Mo Ag Cd Sn Sb Ba W Pb Bi".split()
+WIDER = CANDIDATES + "Ga Ge As Se Br Sr Y Rh Pd In Te Ta Pt Au Hg".split()  # for a sample that need not be one of the alloys
 
 
 def _try(fn, *a):
@@ -103,13 +104,13 @@ def find_peaks_ev(y, sigma=5.0):
     return sorted(out.items())
 
 
-def _templates(els, comp, e0, x):
-    """Per element and line family, the expected shape for unit mass fraction in a matrix of composition comp."""
+def _templates(els, comp, e0, x, width=1.0, shift=0.0, gain=1.0):
+    """Per element and line family, the expected shape for unit mass fraction in a matrix of composition comp. width, shift (keV) and gain describe the detector."""
     out = {}
     for el in els:
         for e, w, fam in lines(el, e0):
-            s = fwhm(e) / 2.3548 / 1000
-            g = np.exp(-.5 * ((x - e) / s) ** 2) * EV / 1000 / (s * np.sqrt(2 * np.pi))
+            s = width * fwhm(e) / 2.3548 / 1000
+            g = np.exp(-.5 * ((x - e * gain - shift) / s) ** 2) * EV / 1000 / (s * np.sqrt(2 * np.pi))
             out[(el, fam)] = out.get((el, fam), 0) + w * absorption(e, comp, e0) * efficiency(e) * g
     return out
 
@@ -121,7 +122,21 @@ def _continuum(comp, e0, x, knots=7):
     return np.array([base * np.maximum(1 - np.abs(t - k), 0) for k in range(knots)]).T
 
 
-def identify_and_quantify(y, e0=20.0, sigma=6.0, iterations=6):
+def detector(els, e0, x, y, wt):
+    """(width factor, shift in keV, gain) that fit this spectrum best: real detectors differ from the nominal 130 eV and from the nominal energy scale."""
+    from scipy.optimize import minimize
+    comp = {el: 1 / len(els) for el in els}
+    B = _continuum(comp, e0, x)
+
+    def cost(p):
+        t = _templates(els, comp, e0, x, p[0], p[1] / 100, 1 + p[2] / 100)
+        A = np.c_[np.array([v for v in t.values() if (v > 0).any()]).T, B] * wt[:, None]
+        return nnls(A / (np.linalg.norm(A, axis=0) + 1e-300), y * wt)[1] + 1e3 * (max(abs(p[0] - 1.05) - .4, 0) + max(abs(p[1]) - 4, 0) + max(abs(p[2]) - 2, 0))
+    r = minimize(cost, [1., 0., 0.], method="Nelder-Mead", options=dict(maxfev=90, initial_simplex=[[1, 0, 0], [1.12, 0, 0], [1, .8, 0], [1, 0, .4]]))
+    return float(r.x[0]), float(r.x[1] / 100), float(1 + r.x[2] / 100)
+
+
+def identify_and_quantify(y, e0=20.0, sigma=6.0, iterations=6, fit_detector=False, elements=CANDIDATES):
     """Returns ({element: wt %}, {element: height as % of the line that hides it}, peaks). The second dict lists elements that are
     possible but not claimed, because their best line is a small part of another element's line."""
     y = np.asarray(y, float)
@@ -133,7 +148,7 @@ def identify_and_quantify(y, e0=20.0, sigma=6.0, iterations=6):
     peaks = find_peaks_ev(y)
     pk = np.array([p[0] for p in peaks]) / 1000
     els = []
-    for el in CANDIDATES:  # a candidate needs a peak at the strongest line of at least one of its families
+    for el in elements:  # a candidate needs a peak at the strongest line of at least one of its families
         ls = [q for q in lines(el, e0) if .95 < q[0] < e0 * .9]
         for f in {q[2] for q in ls}:
             e = max((q for q in ls if q[2] == f), key=lambda q: q[1] * efficiency(q[0]))[0]
@@ -141,10 +156,11 @@ def identify_and_quantify(y, e0=20.0, sigma=6.0, iterations=6):
                 els.append(el)
                 break
     comp, sig, doubtful = {el: 1 / len(els) for el in els}, {}, {}
+    det = detector(els, e0, X, Y, wt) if fit_detector and els else (1.0, 0.0, 1.0)
     for _ in range(iterations):
         if not comp:
             break
-        t = _templates(list(comp), comp, e0, X)
+        t = _templates(list(comp), comp, e0, X, *det)
         # one free amplitude per line family: M and L yields are too uncertain to tie to K
         names = [k for k in t if (t[k] > 0).any()]
         A = np.c_[np.array([t[k] for k in names]).T, _continuum(comp, e0, X)] * wt[:, None]
@@ -164,7 +180,7 @@ def identify_and_quantify(y, e0=20.0, sigma=6.0, iterations=6):
             i = int(np.argmax(t[(el, f)]))
             others = sum(fam[k][0] * t[k][i] for k in names if k[0] != el)
             if amp * t[(el, f)][i] < HIDDEN * others or (el == "Na" and "Zn" in comp):
-                doubtful[el] = round(100 * amp * t[(el, f)][i] / others)  # hidden under another element's line: not claimed
+                doubtful[el] = round(100 * amp * t[(el, f)][i] / max(others, 1e-9))  # hidden under another element's line: not claimed
                 continue
             keep[el] = amp
         tot = sum(keep.values())

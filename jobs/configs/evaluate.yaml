@@ -1,0 +1,5 @@
+# Train, calibrate and score each channel, then the fusion. Run it with several seeds to see how much of a difference is only the random start.
+task: evaluate
+channels: [infrared, raman, reflectance, dsc, tga]
+withheld: true
+fusion: true

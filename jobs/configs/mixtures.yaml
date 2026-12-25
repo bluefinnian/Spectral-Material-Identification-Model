@@ -1,0 +1,5 @@
+# Synthetic infrared mixtures. The small series count is what ran here; the cluster value is 500.
+task: mixtures
+fractions: [0.0, 0.02, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5]
+series: 60
+workers: 4

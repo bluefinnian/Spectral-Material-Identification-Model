@@ -1,0 +1,266 @@
+"""Identify a material from whatever measurements a case has.
+
+  python -m ident.identify --ir sample_ftir.csv --raman sample_raman.txt --dsc run.csv --rate 10 --mass 5.2 --exo down
+  python -m ident.identify --xrd pattern.xy --json
+
+Files are two columns, axis then value, with any header, separator or decimal comma. Infrared and Raman in cm-1, reflectance in nm, DSC and TGA in degC, XRD in
+degrees 2theta for Cu K-alpha. The answer is a ranked list with probabilities, proportions when an infrared spectrum reads as a mixture, ABSTAIN, or
+CONFLICT with the measurement to repeat.
+"""
+import argparse, json, pickle, re, sys
+from pathlib import Path
+
+import numpy as np
+
+from . import bands, crystal, fusion, mix, phase, readout, thermal, xrd
+from .channels import softmax
+from .preprocess import process
+
+ROOT = Path(__file__).resolve().parents[1]
+MODEL = ROOT / "models/identify.pkl"
+SECOND_OPINION = ("infrared", "raman", "reflectance")    # answered only when the library search names the same material, see ident/agree.py
+MIN_SECOND = .10    # an infrared second component below this is not reported: under it the benchmark misses more than it finds
+
+
+def read_file(path):
+    """(axis, values) from a text file. Lines without two numbers are skipped."""
+    text = Path(path).read_bytes()
+    text = text.decode("utf-16") if text[:2] in (b"\xff\xfe", b"\xfe\xff") else text.decode("utf-8", "replace")
+    comma = bool(re.search(r"\d,\d+\s*[;\t]", text))
+    rows = []
+    for line in text.splitlines():
+        if comma:
+            line = line.replace(",", ".")
+        v = re.findall(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?", line)
+        if len(v) >= 2 and not re.search(r"[A-DF-Za-df-z]{2}", line):
+            rows.append((float(v[0]), float(v[1])))
+    if len(rows) < 25:
+        raise ValueError(f"{path}: found {len(rows)} rows with two numbers, need at least 25")
+    return np.array(rows).T
+
+
+def infrared_kind(y, kind="auto"):
+    """Per cent transmittance has a high floor near 100 with bands pointing down. Fractions of 1 are brought to per cent."""
+    if kind == "auto":
+        hi, mid, lo = np.percentile(y, [98, 50, 2])
+        kind = "transmittance" if hi > 20 or (.3 < hi <= 1.2 and hi - mid < mid - lo and mid > .4) else "absorbance"
+    if kind == "transmittance":
+        return (y if np.percentile(y, 98) > 3 else 100 * y), "transmittance %"
+    return y, "absorbance"
+
+
+class Identifier:
+    def __init__(self, path=MODEL):
+        if not Path(path).exists():
+            raise FileNotFoundError(f"{path} is missing. Build it with: python -m ident.build")
+        with open(path, "rb") as h:         # written by ident.build on this machine; do not load one from a stranger
+            self.b = pickle.load(h)
+
+    def channel(self, name, X, M, Z=None):
+        """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN."""
+        c = self.b["channels"][name]
+        f, cal = c["fitted"], c["cal"]
+        r = f.raw(X[None], M[None], Z)
+        m = fusion.METHOD[name]
+        P, best, ans, size, new = cal.decide(r, m)
+        S = cal.proba(r, "search")[0]
+        o = np.argsort(-P[0])
+        ev = fusion.evidence(name, f.classes, P, new, c["conflict_q"], cal.q[m])[0]
+        second = str(f.classes[int(r["search"][0].argmax())])
+        differ = name in SECOND_OPINION and ans[0] and second != f.classes[best[0]]
+        ans[0] &= not differ
+        ev.alone = bool(ans[0])     # what this channel would have said by itself, second opinion included
+        why = "" if ans[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
+        return dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(P[0][i]), 3)) for i in o[:5]],
+                    library_search=[(str(f.classes[i]), round(float(r["search"][0][i]), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
+                    nearest_correlation=round(float(r["top"][0]), 3)), ev
+
+    def infrared(self, x, y, kind="auto", components=None):
+        y, k = infrared_kind(y, kind)
+        X, M = process(x, y, "infrared", k)
+        out, ev = self.channel("infrared", X, M)
+        out["read_as"] = k
+        out["bands"] = bands.read(X, "infrared")[:8]
+        out["table_lookup"] = self.table(X, M, "infrared")
+        out["mixture"] = self.unmix(X, M, components, sure=out["answer"] != "ABSTAIN")
+        return out, ev
+
+    def unmix(self, X, M, components=None, sure=False):
+        """components: the materials known to be in the sample, if they are known. That narrows the intervals.
+        Without them, "mixture" is only claimed when the second share is larger than pure samples give and no single material was named (ident/mix_gate.py)."""
+        u, t = self.b["unmix"], self.b["interval"]["known" if components else "unknown"]
+        use = np.ones(len(u["owner"]), bool)
+        if components:
+            bad = [c for c in components if c not in u["names"]]
+            if bad:
+                raise ValueError(f"no infrared reference for {', '.join(bad)}; there are references for {', '.join(u['names'])}")
+            use = np.isin(u["owner"], [u["names"].index(c) for c in components])
+        f, _, res = mix.cls(X, u["refs"][use], u["owner"][use], len(u["names"]), M)
+        o = [i for i in np.argsort(-f) if f[i] >= (1e-9 if components else MIN_SECOND)]
+        parts = []
+        for i in o:
+            lo, hi = mix.interval(f[i], t)
+            parts.append(dict(component=u["names"][i], signal_share=round(float(f[i]), 2), interval_90=[round(float(lo), 2), round(float(hi), 2)]))
+        second = float(np.sort(f)[-2])
+        return dict(reads_as_mixture=bool(components) or (second > self.b["second_share_above"] and not sure), components=parts, unexplained=round(float(res), 2),
+                    note="Shares of the signal, not weight per cent. The interval was set on SYNTHETIC mixtures. Mineral fillers have no reference here and show up only as unexplained signal.")
+
+    def table(self, X, M, name):
+        """What the published band positions say, without any example spectrum. A third opinion: it does not change the answer."""
+        t = readout.band_table(name)
+        a, best = readout.decide(readout.score_bands(X, M, name, t))
+        return dict(answer=a, best=best, materials_in_table=sorted(t))
+
+    def spectrum(self, name, x, y):
+        X, M = process(x, y, name)
+        out, ev = self.channel(name, X, M)
+        if name in bands.TABLE:
+            out["bands"] = bands.read(X, name)[:8]
+            out["table_lookup"] = self.table(X, M, name)
+        return out, ev
+
+    def dsc(self, x, y, mass=None, rate=None, exo=None, segment=None, unit=None):
+        segment = segment or ("cooling" if np.median(np.diff(x)) < 0 else "heating")
+        cond = dict(sample_mass_mg=mass, exotherm_direction=exo, segment=segment, **{f"{segment}_rate_K_min": rate})
+        r = thermal.process_dsc(x, y, unit or ("heat flow mW" if mass else ""), cond)
+        import pandas as pd
+        X = thermal.blur(r["X"][None])
+        out, ev = self.channel("dsc", X[0], r["M"], thermal.model_inputs(X, pd.DataFrame([r["scalars"]])))
+        out["read"] = [dict(name=t.name, value=round(t.value, 1), u=round(t.u, 1), unit=t.unit, convention=t.convention) for t in r["transitions"]]
+        out["notes"] = r["notes"]
+        best = out["ranked"][0][0]
+        g = thermal.grade(r["transitions"]).get(best)
+        if g:
+            out["grade_hint"] = g
+        h = next((t for t in r["transitions"] if t.name == "dHm"), None)
+        ref = best if best in thermal.H100 else g if g in thermal.H100 else None
+        if h and ref:
+            v, u = thermal.crystallinity(h.value, h.u, ref)
+            out["crystallinity_percent"] = dict(value=round(v), u=round(u), assumes=f"{ref}, {thermal.H100[ref]:g} J/g when fully crystalline")
+        return out, ev
+
+    def tga(self, x, y):
+        import pandas as pd
+        r = thermal.process_tga(x, y)
+        out, ev = self.channel("tga", r["X"], r["M"], pd.DataFrame([r["scalars"]]).to_numpy(float))
+        out["read"] = [dict(name=t.name, value=round(t.value, 1), u=t.u, unit=t.unit, convention=t.convention) for t in r["transitions"]]
+        out["notes"] = "Thin method: see the record count in the card."
+        return out, ev
+
+    def diffraction(self, x, y, wavelength=None, elements=None):
+        """Phase from the search over simulated line lists, the full-pattern fit of prompt 1's small library beside it, and the crystal system from the peak positions alone."""
+        x, y = np.asarray(x, float), np.asarray(y, float)
+        if wavelength:          # everything here works in degrees for Cu K-alpha
+            q = np.sin(np.radians(x / 2)) * xrd.LAM / wavelength
+            x, y = 2 * np.degrees(np.arcsin(q[(q > 0) & (q < 1)])), y[(q > 0) & (q < 1)]
+        lib = phase.library()
+        out = phase.identify(x, y, lib, elements) if lib else dict(answer="ABSTAIN", reason="the library of SIMULATED patterns is not here: build the corpus", candidates=[], possible=[])
+        c = crystal.from_pattern(x, y)
+        b = c["candidates"][0] if c["candidates"] else {}
+        out["crystal_system"] = dict(answer=c["answer"], reason=c["reason"], cell_angstrom=b.get("cell") if c["answer"] != "ABSTAIN" else None, centring=b.get("centring") if c["answer"] != "ABSTAIN" else None,
+                                     lines_explained=f"{b.get('lines_explained', 0)} of {b.get('lines', len(c.get('peaks', [])))}")
+        out["profile_fit"] = xrd.match(x, y)["candidates"][:3]
+        return out
+
+    def case(self, files, **o):
+        """files: {channel: (axis, values)}. Returns the per-channel answers and the combined one."""
+        res, ev = {}, []
+        for k, (x, y) in files.items():
+            try:
+                if k == "xrd":
+                    res[k] = self.diffraction(x, y, **o.get("xrd", {})); continue
+                a, e = self.infrared(x, y, o.get("ir_kind", "auto"), o.get("components")) if k == "infrared" else self.dsc(x, y, **o.get("dsc", {})) if k == "dsc" else self.tga(x, y) if k == "tga" else self.spectrum(k, x, y)
+                res[k] = a; ev.append(e)
+            except ValueError as err:
+                res[k] = dict(answer="ABSTAIN", reason=f"could not be read: {err}")
+        out = dict(per_channel=res, corpus=self.b["corpus"])
+        if len(ev) == 1:
+            k = ev[0].channel
+            out["answer"], out["ranked"], out["status"] = res[k]["answer"], res[k]["ranked"], "ABSTAIN" if res[k]["answer"] == "ABSTAIN" else "ANSWER"
+        elif ev:
+            fu = self.b["fusion"]
+            u = fu["universe"]
+            d = fusion.decide(ev, u, fu["limit"], fu["reliability"], fu["weight"])
+            out["status"], out["answer"] = d["status"], d["answer"] or d["status"]
+            out["ranked"] = [(u[i], round(float(d["p"][i]), 3)) for i in np.argsort(-d["p"])[:5]]
+            if d["status"] == "ABSTAIN" and not any(e.alone for e in ev):
+                out["reason"] = "no single measurement names a material, so the combination does not either"
+            if d["conflict"]:
+                out["conflict"] = d["conflict"]
+                out["ranked"] = []      # no blended ranking when the measurements contradict each other
+        else:
+            out["status"] = out["answer"] = res["xrd"]["answer"] if "xrd" in res else "ABSTAIN"
+            out["ranked"] = []
+        if "xrd" in res and ev:
+            out["diffraction"] = "Listed beside the answer, not combined with it: its references are simulated and it has no calibrated probability."
+        m = res.get("infrared", {}).get("mixture")
+        if m and m["reads_as_mixture"]:
+            out["mixture"] = m
+        return out
+
+
+def show(r):
+    L = [f"{r['answer']}" + (f"  ({r['ranked'][0][1]:.0%}{', weak: below even odds' if r['ranked'][0][1] < .5 else ''})" if r["status"] == "ANSWER" and r["ranked"] else "")]
+    if "reason" in r:
+        L.append("  " + r["reason"])
+    if "conflict" in r:
+        c = r["conflict"]
+        L.append("  " + "; ".join(f"{k} says {' or '.join(v)}" for k, v in c["say"].items()) + f". Repeat the {c['repeat']} measurement.")
+    if r["ranked"]:
+        L.append("  ranked: " + ", ".join(f"{a} {p:.0%}" for a, p in r["ranked"]))
+    if "mixture" in r:
+        L.append("  mixture: " + ", ".join(f"{c['component']} {c['signal_share']:.0%} ({c['interval_90'][0]:.0%} to {c['interval_90'][1]:.0%})" for c in r["mixture"]["components"]) + " of the signal, not weight")
+    for k, a in r["per_channel"].items():
+        L.append(f"\n{k}: {a['answer']}" + (f" ({a['reason']})" if a.get("reason") else ""))
+        if a.get("ranked"):
+            L.append("  model:  " + ", ".join(f"{c} {p:.0%}" for c, p in a["ranked"][:3]))
+            L.append("  search: " + ", ".join(f"{c} r={p}" for c, p in a["library_search"]))
+        for b in a.get("bands", [])[:5]:
+            L.append(f"  {b['found_cm1']:.0f} cm-1  {b['assignment']}  [{', '.join(b['points_to'])}]")
+        for t in a.get("read", []):
+            L.append(f"  {t['name']} = {t['value']} +/- {t['u']} {t['unit']} (standard uncertainty; {t['convention']})")
+        if "crystallinity_percent" in a:
+            c = a["crystallinity_percent"]; L.append(f"  crystallinity {c['value']} +/- {c['u']} % (standard uncertainty), if it is {c['assumes']}")
+        if "grade_hint" in a:
+            L.append(f"  melting point fits: {a['grade_hint']}")
+        if a.get("table_lookup", {}).get("best"):
+            q = a["table_lookup"]
+            L.append(f"  published bands: {q['answer']}" + (f" (closest: {q['best']})" if q["answer"] == "ABSTAIN" else ""))
+        for c in a.get("candidates", [])[:3]:
+            L.append(f"  {c['phase']} ({c['formula']}, space group {c['space_group']}): log odds {c['log_odds']}, reference {c['reference']}")
+        if len(a.get("possible", [])) > 1:
+            L.append(f"  cannot tell apart from the line positions: {', '.join(a['possible'])}")
+        if "crystal_system" in a:
+            c = a["crystal_system"]
+            L.append(f"  crystal system: {c['answer']}" + (f", cell {' x '.join(map(str, c['cell_angstrom']))} angstrom, {c['lines_explained']} lines explained" if c["cell_angstrom"] else f" ({c['reason']})"))
+        for c in a.get("profile_fit", []):
+            L.append(f"  profile fit {c['phase']}: Rwp {c['Rwp_percent']} % ({c['Rwp_background_removed']} % without background), {c['F_N']}")
+        if k == "xrd":
+            L.append("  " + a.get("note", ""))
+    return "\n".join(L)
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    for f in ("ir", "raman", "reflectance", "dsc", "tga", "xrd"):
+        p.add_argument("--" + f, metavar="FILE")
+    p.add_argument("--ir-kind", choices=("auto", "absorbance", "transmittance"), default="auto")
+    p.add_argument("--components", help="materials known to be in the sample, for example PE,PP; the infrared shares are then fitted for these alone")
+    p.add_argument("--elements", help="the main elements of a diffraction sample, for example Ti,O (from EDS or XRF); without them a pattern gives candidates and no name")
+    p.add_argument("--wavelength", type=float, help="of the diffraction pattern in angstrom; Cu K-alpha if left out")
+    p.add_argument("--mass", type=float, help="DSC sample mass, mg"); p.add_argument("--rate", type=float, help="DSC heating or cooling rate, K/min")
+    p.add_argument("--exo", choices=("up", "down"), help="which way exotherms point in the DSC file"); p.add_argument("--segment", choices=("heating", "cooling"))
+    p.add_argument("--dsc-unit", choices=("W/g", "mW"), help="unit of the DSC heat flow"); p.add_argument("--json", action="store_true"); p.add_argument("--model", default=MODEL)
+    a = p.parse_args(argv)
+    files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga, xrd=a.xrd).items() if v}
+    if not files:
+        p.error("give at least one measurement")
+    unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
+    r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
+                                 xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None))
+    print(json.dumps(r, indent=1, default=str) if a.json else show(r))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

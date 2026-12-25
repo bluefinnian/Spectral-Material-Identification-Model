@@ -1,0 +1,11 @@
+channel,tested_on,records,sources,method,trained_on_old,trained_on_new,gain,gain_lo,gain_hi,train_records_old,train_records_new,train_sources_old,train_sources_new
+dsc,held-out sources of version 2,97,11,search,0.5979,0.5979,0.0,0.0,0.0,557,629,35,36
+dsc,held-out sources of version 2,97,11,model,0.7629,0.7526,-0.0103,-0.033,0.0,557,629,35,36
+dsc,all,97,11,search,0.5979,0.5979,0.0,0.0,0.0,557,629,35,36
+dsc,all,97,11,model,0.7629,0.7526,-0.0103,-0.033,0.0,557,629,35,36
+infrared,held-out sources of version 2,3279,39,search,0.8158,0.8185,0.0027,0.0009,0.0066,13328,13410,60,63
+infrared,held-out sources of version 2,3279,39,model,0.7621,0.76,-0.0021,-0.0057,0.0042,13328,13410,60,63
+infrared,held-out sources added in version 3,25,2,search,0.44,0.4,-0.04,-0.12,0.0,13328,13410,60,63
+infrared,held-out sources added in version 3,25,2,model,0.32,0.28,-0.04,-0.12,0.0,13328,13410,60,63
+infrared,all,3304,41,search,0.813,0.8154,0.0024,0.0006,0.0061,13328,13410,60,63
+infrared,all,3304,41,model,0.7588,0.7564,-0.0024,-0.006,0.0037,13328,13410,60,63

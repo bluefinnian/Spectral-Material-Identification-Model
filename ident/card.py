@@ -1,0 +1,219 @@
+"""Write reports/ident_card.md from results/: python -m ident.card
+
+Every number comes from a results file. The explanations are written by hand in ident/card_text.py and are checked against the results they speak of.
+"""
+import json
+
+import numpy as np, pandas as pd, pyarrow.parquet as pq
+
+from agents.harvest import ROOT
+
+from . import bands, card_text as T
+from .figures import NAMES, ONE, SERIES, load, lod_ir
+
+P = lambda v: "n/a" if v is None or v != v else "99 %" if .99 < v < 1 else f"{100 * v:.0f} %"  # never a false 100
+CI = lambda c: "" if not c or c[0] is None or c[0] != c[0] else f" ({100 * c[0]:.0f} to {100 * c[1]:.0f})"
+
+
+def md(rows, head):
+    return "\n".join(["| " + " | ".join(head) + " |", "|" + "---|" * len(head), *("| " + " | ".join(str(v) for v in r) + " |" for r in rows)])
+
+
+def scores(R):
+    rows = []
+    for c, r in R.items():
+        for m, lab in (("search", "library search"), ("model", "trained model")):
+            h = r["held_out"][m]
+            within, leaked = (P(r[k][m]["accuracy"]) if k in r else "not possible" for k in ("within", "leaked"))
+            rows.append((NAMES[c], lab, within, f"**{P(h['accuracy'])}**{CI(h['accuracy_ci'])}", leaked, P(h["class_recall"]), f"{h['records']:,} / {h['specimens']:,} / {h['sources']}"))
+    return md(rows, ["Channel", "Method", "Within source", "Held-out sources (95 % interval)", "Leaked random split", "Held-out, mean over classes", "Held-out records / specimens / sources"])
+
+
+def operating(R):
+    rows = []
+    for c, r in R.items():
+        for m, lab in (("search", "library search"), ("model", "trained model")):
+            h = r["held_out"][m]; a = h["abstain"]
+            u = a.get("unseen", {})
+            n = sum(v["records"] for v in u.values())
+            rows.append((NAMES[c], lab, P(h["accuracy"]), P(a["right_when_answered"]) + CI(a["right_when_answered_ci"]), P(1 - a["answered"]), f"{h['ece']:.2f}",
+                         f"{P(sum(v['abstained'] * v['records'] for v in u.values()) / n)} of {n:,}" if n else "none in the test", f"{h['records']:,}"))
+    return md(rows, ["Channel", "Method", "Accuracy if forced to answer", "Right when it answers", "Abstains on known materials", "ECE", "Abstains on materials it was never taught", "Records"])
+
+
+def per_source(r, least=1):
+    s, m = r["held_out"]["search"]["by_source"], r["held_out"]["model"]["by_source"]
+    return md([(f"`{k}`", n, P(s[k][0]), P(a)) for k, (a, n) in sorted(m.items(), key=lambda q: -q[1][1]) if n >= least], ["Held-out source", "Records", "Search", "Model"])
+
+
+def confusions(c, r, n=5, without=None):
+    p = pd.read_csv(ROOT / f"results/pred_{c}_seed0.csv")
+    p = p[p.known & (p.model_label != p.y)]
+    p = p[p.source != without]
+    if not len(p):
+        return "No confusions."
+    g = p.groupby(["y", "model_label"]).agg(records=("y", "size"), specimens=("specimen", "nunique"), sources=("source", lambda v: ", ".join(f"`{s}`" for s in sorted(set(v))))).reset_index()
+    g = g.sort_values(["records", "specimens"], ascending=False).head(n)
+    return md([(a.y, a.model_label, a.records, a.specimens, a.sources, T.cause(c, a.y, a.model_label, a.sources)) for a in g.itertuples()], ["True", "Called", "Records", "Specimens", "Source", "Physical cause"])
+
+
+def band_table(c):
+    t = pd.DataFrame(bands.check(c))
+    t.to_csv(ROOT / f"reports/bands_{c}.csv", index=False)
+    return t
+
+
+def lod_table(W):
+    f = lambda v: "" if v == "" else "> 50" if v is None or v != v else f"{100 * v:g}"
+    return md([(f"**{i}**", *(f(v) for v in W.loc[i])) for i in W.index], ["major \\ minor", *W.columns])
+
+
+def methods_table(d):
+    rows = []
+    for (k, m), g in d.groupby(["kind", "method"], sort=False):
+        rows.append((k, m, f"{(g.limit_of_detection.notna()).sum()} of {len(g)}", f"{100 * g.limit_of_detection.median():g} %" if g.limit_of_detection.notna().any() else "n/a",
+                     *(f"{100 * g[f'rmse_at_{f}'].median():.0f}" for f in ("0.05", "0.2", "0.5"))))
+    return md(rows, ["Mixture", "Method", "Pairs found at 50 % or below", "Median limit, where found", "Median rms error at 5 %", "at 20 %", "at 50 %"])
+
+
+def real_table():
+    s = pd.read_csv(ROOT / "results/real_mixtures_summary.csv")
+    n = lambda v, k=1: "" if v != v else f"{k * v:.0f}" if k > 1 else f"{v:.2f}"
+    return md([(a.set, a.channel, a.method, f"{a.spectra} / {a.specimens}", n(a.rank_correlation), n(a.mean_error, 100), n(a.rms_error, 100)) for a in s.itertuples()],
+              ["Real mixture", "Channel", "Method", "Curves / specimens", "Rank correlation", "Mean error, points", "Rms error, points"])
+
+
+def fusion_tables(f):
+    a = md([(t["channels"], t["cases"], P(t["accuracy"]) + CI(t["accuracy_ci"]), P(t["right_when_answered"]), P(1 - t["answered"]), P(t["conflicts"])) for t in f["table"]],
+           ["Channels", "Cases", "Accuracy if forced", "Right when it answers", "No answer", "of which CONFLICT"])
+    g = md([(NAMES[t["channel"]], f"{100 * t['gain_over_the_others']:+.1f} ({100 * t['ci'][0]:+.1f} to {100 * t['ci'][1]:+.1f})", t["cases"]) for t in f["gains"]], ["Channel added last", "Gain, points (95 % interval)", "Cases that have it"])
+    return a, g
+
+
+def versions():
+    t = pd.read_csv(ROOT / "results/versions.csv")
+    t = t[t.tested_on != "all"].drop_duplicates(["channel", "tested_on", "method"])
+    lab = {"search": "library search", "model": "trained model"}
+    return md([(NAMES[a.channel], lab[a.method], "in version 2" if a.tested_on.endswith("version 2") else "added in version 3", f"{a.records:,} / {a.sources}", P(a.trained_on_old), P(a.trained_on_new), f"{100 * a.gain:+.1f} ({100 * a.gain_lo:+.1f} to {100 * a.gain_hi:+.1f})")
+               for a in t.itertuples()], ["Channel", "Method", "Held-out sources", "Records / sources", "Trained on version 2", "Trained on version 3", "Gain, points (95 % interval)"]), \
+        ", ".join(f"{NAMES[c]} went from {g.train_records_old.iloc[0]:,} to {g.train_records_new.iloc[0]:,} records and from {g.train_sources_old.iloc[0]} to {g.train_sources_new.iloc[0]} sources" for c, g in t.groupby("channel", sort=False) if c != "reflectance")
+
+
+def readout_table(seed):
+    rows, out = [], {}
+    for c in ("infrared", "raman"):
+        t = pd.read_csv(ROOT / f"results/readout_{c}.csv")
+        q, u = t[t.in_table], t[~t.in_table]
+        p = pd.read_csv(ROOT / f"results/pred_{c}_seed{seed}.csv").set_index("record_id").loc[q.record_id]
+        a = q.answer != "ABSTAIN"
+        rows.append((NAMES[c], q.y.nunique(), f"{len(q):,} / {q.source.nunique()}", P((q.best == q.y).mean()), P(a.mean()), P((q.answer == q.y)[a].mean()), P((p.search_label == p.y).mean()), P((p.model_label == p.y).mean())))
+        out[c] = f"{P((u.answer == 'ABSTAIN').mean())} of {len(u):,}"
+    return md(rows, ["Channel", "Materials in the table", "Records / sources", "Table lookup, forced", "Table lookup answers", "Right when it answers", "Library search", "Trained model"]), out
+
+
+def new_routes():
+    e, f = pd.read_csv(ROOT / "results/eds_corpus_summary.csv"), pd.read_csv(ROOT / "results/xrd_measured_vs_SIMULATED.csv")
+    s = pd.read_csv(ROOT / "results/phase_measured_summary.csv")
+    n = lambda v: "" if v != v else f"{int(v):,}"
+    group = {"all": "all", "CNRS": "CNRS, compounds", "HKUST": "HKUST, simple solids", "USC": "USC, metal films"}
+    rows = [("Crystal system" if q.test == "crystal system" else "Phase", group[q.patterns_from] if q.test == "crystal system" else f"{q.given}; phase {'in' if q.phase_in_library == 'yes' else 'NOT in'} the library", n(q.patterns), n(q.answered), n(q.right), n(q.near_relative), n(q.best_guess_right), n(q.in_first_five)) for q in s.itertuples()]
+    p = pd.read_csv(ROOT / "results/crystal_system_measured.csv"); a = p.answer != "ABSTAIN"
+    rows.insert(1, ("Crystal system", f"papers, {p.material.nunique()} simple solids", len(p), int(a.sum()), int((p.answer == p.true)[a].sum()), "", int((p.best_system == p.true).sum()), ""))
+    k = pd.read_parquet(ROOT / "corpus/tables/known_values.parquet", columns=["property", "convention"])
+    st = lambda p: (k.property == p) & ~k.convention.fillna("not stated").str.contains("not stated")
+    th = pd.read_csv(ROOT / "results/readout_thermal.csv")
+    x = s.iloc[0]
+    return dict(xs_ans=int(x.answered), xs_wrong=int(x.answered - x.right), eds=md([(q.instrument, f"{q.kv:g}", q.spectra, q.materials, P(q.elements_found), P(q.false_element_above_5_percent)) for q in e[(e.kv == 5) | (e.spectra >= 13)].itertuples()],
+                       ["Detector", "Beam, keV", "Spectra", "Materials", "Elements found", "Materials with a false element above 5 %"]),
+                phase=md(rows, ["Question", "Patterns", "Number", "Answered", "Right", "Near relative", "Best guess right", "Right one in the first five"]), lib_n=f"{pq.read_metadata(ROOT / 'corpus/tables/xrd_library_SIMULATED.parquet').num_rows:,}",
+                kv_ir=int((k.property == "band_infrared").sum()), kv_ra=int((k.property == "band_raman").sum()), kv_tm=int((k.property == "Tm").sum()), kv_tg=int((k.property == "Tg").sum()), kv_tm_ok=int(st("Tm").sum()), kv_tg_ok=int(st("Tg").sum()),
+                th_n=len(th), th_a=int((th.answer != "ABSTAIN").sum()), eds_n=int(e.spectra.sum()), xrd_n=len(f), fit_n=int((f.answer != "ABSTAIN").sum()))
+
+
+def miller():
+    t = pd.read_csv(ROOT / "results/miller_2022_summary.csv")
+    q = dict(zip(("shown", "claimed", "untaught"), t.itertuples()))
+    rows = [("The spectrum shows the labelled material", q["shown"]), ("Every label the tool knows, right or not", q["claimed"])]
+    rows = [(n, f"{a.spectra} / {a.specimens}", int(a.classes), P(a.search), P(a.model), int(a.answered), int(a.answered_right)) for n, a in rows]
+    u = q["untaught"]
+    table = md(rows + [("Materials never taught", f"{u.spectra} / {u.specimens}", "", "", "", int(u.answered), 0)],
+               ["Miller 2022", "Spectra / specimens", "Materials", "Library search", "Trained model", "Both agree and answer", "Of those, right"])
+    return dict(miller=table, mi_n=q["shown"].spectra, mi_lo=f"{100 * .025 ** (1 / q['shown'].specimens):.0f}", mi_u=int(u.answered), mi_un=u.spectra)
+
+
+def answers(c, seed, without=None):
+    p = pd.read_csv(ROOT / f"results/pred_{c}_seed{seed}.csv")
+    p = p[p.known & (p.source != without)]
+    a = p[p.model_answered]
+    right = (a.model_label == a.y).mean()
+    return P(len(a) / len(p)), "more than 99 %" if .995 <= right < 1 else P(right), int((a.model_label != a.y).sum())
+
+
+def few(r):
+    n = [v[1] for v in r["held_out"]["model"]["by_source"].values()]
+    return f"{sum(k < 25 for k in n)} of the {len(n)}"
+
+
+def split_source(c, source, seed):
+    p = pd.read_csv(ROOT / f"results/pred_{c}_seed{seed}.csv")
+    p = p[p.known]
+    k = p.source == source
+    return [P((q[f"{m}_label"] == q.y).mean()) for q in (p[k], p[~k]) for m in ("search", "model")] + [f"{int(k.sum()):,}", f"{len(p):,}"]
+
+
+def main(seed=0):
+    R, f = load(seed), json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())
+    d = pd.read_csv(ROOT / f"results/ir_lod_SYNTHETIC_seed{seed}.csv")
+    x = pd.read_csv(ROOT / f"results/xrd_lod_SIMULATED_seed{seed}.csv")
+    iv = json.loads((ROOT / f"results/ir_interval_SYNTHETIC_seed{seed}.json").read_text())
+    B = {c: band_table(c) for c in ("infrared", "raman")}
+    fa, fg = fusion_tables(f)
+    xt = md([(a.major, a.minor, *("> 50" if v != v else f"{100 * v:g}" for v in (a[3:]))) for a in
+             x.assign(k=x.method).pivot(index=["major", "minor"], columns="k", values="limit_of_detection").reset_index()[["major", "minor", "full-pattern least squares", "curve resolution (MCR-ALS)", "matrix factorisation (NMF)"]].itertuples()],
+            ["major", "minor", "full pattern fit", "MCR-ALS", "NMF"])
+    blocks = dict(corpus=R["infrared"]["corpus"], scores=scores(R), operating=operating(R), fusion=fa, gains=fg, fusion_real=T.real_cases(pd.read_csv(ROOT / f"results/fusion_real_seed{seed}.csv")),
+                  methods=methods_table(d), xrd=xt, real=real_table(), xrd_series=int(x.series.iloc[0]), ir_series=int(d.series.iloc[0]),
+                  iv_unknown=f"{100 * iv['unknown']['median_width_synthetic']:.0f}", iv_known=f"{100 * iv['known']['median_width_synthetic']:.0f}", iv_cov=P(iv["unknown"]["coverage_synthetic"]), iv_cov_known=P(iv["known"]["coverage_synthetic"]))
+    for kind, tag in (("polymer pair", "pairs"), ("mineral filler", "fillers")):
+        L = lod_ir(d[d.kind == kind], (ONE, SERIES))
+        blocks |= {f"lod_{tag}_one": lod_table(L[ONE]), f"lod_{tag}_series": lod_table(L[SERIES])}
+    for c, r in R.items():
+        blocks |= {f"src_{c}": per_source(r), f"conf_{c}": confusions(c, r), f"classes_{c}": ", ".join(r["classes"]), f"n_dev_{c}": f"{r['dev_records']:,}"}
+    for c, t in B.items():
+        blocks[f"n_bands_{c}"] = len(t)
+    A = {c: json.loads((ROOT / f"results/agree_{c}_seed{seed}.json").read_text()) for c in ("infrared", "raman", "reflectance")}
+    lab = dict(search="search alone", model="model alone", agree="**both agree**")
+    blocks["agree"] = md([(NAMES[c], q["sources"], lab[q["rule"]], P(q["answers_known"]), P(q["right_when_answered"]), P(q["abstains_unfamiliar"]) + f" of {q['unfamiliar_records']:,}" if q["unfamiliar_records"] else "none there")
+                          for c in A for q in A[c]["rules"]], ["Channel", "Sources", "Answers when", "Answers known materials", "Right when it answers", "Abstains on unfamiliar materials"])
+    blocks["removed"] = md([(NAMES[c], q["removed"], f"{q['records']} / {q['specimens']}", P(q["search"]), P(q["model"]), P(q["agree"])) for c in ("infrared", "raman") for q in A[c]["removed_class_abstained"]],
+                           ["Channel", "Class removed from training", "Records / specimens", "Search abstains", "Model abstains", "Both-agree rule abstains"])
+    q = next(q for q in A["infrared"]["rules"] if q["rule"] == "agree" and q["sources"] == "held out")
+    blocks |= dict(ag_ans=P(q["answers_known"]), ag_right=P(q["right_when_answered"]))
+    bg = json.loads((ROOT / "results/raman_background.json").read_text())
+    blocks |= dict(conf_infrared_rest=confusions("infrared", R["infrared"], without="ftir_filter"), conf_raman_rest=confusions("raman", R["raman"], without="raman_duv"), src_infrared=per_source(R["infrared"], 20), bg_auc=bg["auc_background"], bg_n=f"{bg['misread']} misread of {bg['records']}")
+    g = json.loads((ROOT / f"results/ir_mixture_gate_seed{seed}.json").read_text())
+    blocks |= dict(gate_cut=P(g["second_share_above"]), gate=md([("pure, as recorded" if r["kind"] != "SYNTHETIC" else "pure, through the SYNTHETIC distortions" if not r["fraction"] else f"SYNTHETIC blend, {100 * r['fraction']:.0f} % minor", r["spectra"], P(r["both"]), P(r["sure"])) for r in sorted(g["rates"], key=lambda r: (r["kind"] == "SYNTHETIC", r["fraction"]))],
+                      ["Spectrum", "Spectra", "Tool says mixture", "Tool names one material"]))
+    blocks["versions"], blocks["train_growth"] = versions()
+    blocks["readout"], u = readout_table(seed)
+    H = {c: r["held_out"] for c, r in R.items()}
+    fi, du = split_source("infrared", "ftir_filter", seed), split_source("raman", "raman_duv", seed)
+    blocks |= new_routes() | dict(readout_out_ir=u["infrared"], readout_out_ra=u["raman"], filter_s=fi[0], filter_m=fi[1], rest_s=fi[2], rest_m=fi[3], filter_n=fi[4], ir_n=fi[5], duv_s=du[0], duv_m=du[1], vis_s=du[2], vis_m=du[3], duv_n=du[4],
+                                  n_tga=H["tga"]["model"]["records"], n_dsc=H["dsc"]["model"]["records"], n_small=f"{H['reflectance']['model']['records']}, {H['dsc']['model']['records']} and {H['tga']['model']['records']}",
+                                  dsc_s=P(H["dsc"]["search"]["accuracy"]), dsc_m=P(H["dsc"]["model"]["accuracy"]), tga_s=P(H["tga"]["search"]["accuracy"]), tga_m=P(H["tga"]["model"]["accuracy"]))
+    ia, ir, iw = answers("infrared", seed)
+    ra, rr, _ = answers("raman", seed)
+    _, irr, iwr = answers("infrared", seed, "ftir_filter")
+    n_src = len(H["infrared"]["model"]["by_source"])
+    blocks |= miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+                              few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
+    text = T.CARD
+    for k, v in blocks.items():
+        text = text.replace("{{" + k + "}}", str(v))
+    assert "{{" not in text, text[text.index("{{"):][:60]
+    (ROOT / "reports/ident_card.md").write_text(text)
+    print(len(text.split()), "words")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,5 @@
+setting,microscope,spectra,materials,elements,found,spectra_with_a_false_element,spectra_with_a_false_element_above_5_percent
+as tested on simulated spectra,JEOL,64,60,45,36,39,22
+as tested on simulated spectra,TESCAN,52,45,78,76,42,35
+"detector fitted per spectrum, more elements",JEOL,64,60,71,61,41,19
+"detector fitted per spectrum, more elements",TESCAN,52,45,83,80,28,10

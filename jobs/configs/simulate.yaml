@@ -1,0 +1,3 @@
+# Line lists (SIMULATED) for every structure in data/raw/cod. Fetch them first: python -m agents.fetch cod
+task: simulate
+file: xrd_lines_SIMULATED.json

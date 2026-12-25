@@ -1,0 +1,5 @@
+channel,model,options,seed,source_mean_accuracy,mean_class_recall,records
+raman,cnn,{},0,0.8819,0.872,3037
+raman,cnn,"{'slope': 0.8, 'noise': 0.04}",0,0.8826,0.8729,3037
+raman,cnn,"{'dropout': 0.5, 'smoothing': 0.1}",0,0.9135,0.8748,3037
+infrared,cnn,{},0,0.8857,0.5218,10384

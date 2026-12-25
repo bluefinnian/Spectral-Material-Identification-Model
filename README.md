@@ -1,10 +1,34 @@
-# Material identification: the measurement corpus
+# Material identification
 
-One table of public measurements paired with what the material is, for plastics and crystals: infrared, Raman, reflectance, DSC/TGA, X-ray diffraction, EDS, XRF, XPS and X-ray absorption curves. Beside it are a table of published values to compare a curve against, and a library of SIMULATED diffraction patterns. Every record keeps its source, licence and file. This part only collects and counts. No model is trained here.
+One table of public measurements paired with what the material is, for plastics and crystals: infrared, Raman, reflectance, DSC/TGA, X-ray diffraction, EDS, XRF, XPS and X-ray absorption curves. Beside it are a table of published values to compare a curve against, and a library of SIMULATED diffraction patterns. Every record keeps its source, licence and file. The first half collects and counts (`agents/`). The second half identifies: `ident/` turns a measurement into a ranked answer, proportions, or ABSTAIN.
 
 Start with [reports/data_census.md](reports/data_census.md): what there is, what there is not, and which measurement types have enough data to learn from.
 
-## Rebuild
+## Identify a sample
+
+```
+python -m ident.identify --ir film.csv --dsc run.csv --mass 5.2 --rate 10 --exo down
+python -m ident.identify --xrd pattern.xy --elements Ti,O
+```
+
+It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained file `models/identify.pkl` is not in git, because it holds spectra under non-commercial licences. Build it from the corpus:
+
+```
+jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
+jobs/submit.sh jobs/configs/mixtures.yaml 0      # synthetic infrared mixtures
+jobs/submit.sh jobs/configs/xrd.yaml 0           # simulated two-phase alloys
+python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
+for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
+python -m ident.versions                         # training data of corpus version 2 against version 3
+python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured
+python -m agents.eds_measured && python -m ident.eds_corpus
+python -m ident.miller miller_2022.parquet       # one look at a Raman library nothing was trained on
+python -m ident.build && python -m ident.figures && python -m ident.card
+```
+
+Each job takes a config file and a seed and writes plain files to `results/`. On a cluster, set `MMI_SCHEDULER=slurm` (or `pbs`), `MMI_CPUS`, `MMI_HOURS` and `MMI_SETUP`, and give several seeds: `jobs/submit.sh jobs/configs/mixtures.yaml "0 1 2 3" --set series=500`. The scheduler lines are all in `jobs/submit.sh`.
+
+## Rebuild the corpus
 
 ```
 pip install -r requirements.txt
