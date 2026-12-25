@@ -13,7 +13,7 @@ python -m ident.identify --msms peaks.txt --precursor 195.0877     # mass spectr
 python -m ident.identify --gcms peaks.txt --c13 "128.4 129.4 130.2 133.7 172.7" --h1 "8.12 7.62 7.48"
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
-python -m ident.alloy pattern.xy --tube Co --composition Fe=66 Cr=17 Ni=12 Mo=2.5     # metals and alloys: structure, cell, family, grade
+python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 

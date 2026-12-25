@@ -341,3 +341,29 @@ def test_a_mirror_reflection_becomes_an_absorption():
     n = np.sqrt(2.25 + sum(s * c * c / (c * c - x * x - 1j * w * x) for c, w, s in ((1100, 20, .02), (1730, 25, .03), (2920, 30, .01))))
     k, m = absorption_index(x, abs((n - 1) / (n + 1)) ** 2), (x > 900) & (x < 3300)
     assert np.corrcoef(k[m], n.imag[m])[0, 1] > .95
+
+
+def test_metals_go_to_the_free_cell_and_compounds_do_not():
+    from ident.identify import is_metal, metals, read_composition, show_metals
+    from ident import alloy
+    assert all(is_metal(e) for e in (["Fe", "C"], ["Al", "Si"], ["Ti"], ["Cu", "Zn"])) and not any(is_metal(e) for e in (["Ti", "O"], ["Ti", "C"], ["Mg", "Si"], ["Si"], ["Si", "C"], ["Fe", "S"], []))
+    c = read_composition("Fe=66, Cr=17,Ni=12,Mo=2.5,S=0.01")
+    assert is_metal(c, c) and not is_metal(["Fe", "S"], dict(Fe=47, S=53))
+    with pytest.raises(ValueError):
+        read_composition("steel")
+    x = np.arange(40, 130, .02); y = 100 + np.random.default_rng(0).normal(0, 5, len(x))
+    for t, h in zip(alloy.angle(alloy.spacing("fcc", 3.597), 1.7902), alloy.LINES["fcc"][1]):
+        if np.isfinite(t):
+            y += 3000 * h * np.exp(-((x - t) / .15) ** 2)
+    files = dict(xrd=(x, y)); r = metals(files, composition=c, wavelength=1.7902)
+    assert not files and r["xrd"]["answer"] == "fcc" and r["xrd"]["phases"][0]["families"][0].startswith("austenitic") and "316" in [g for g, _ in r["grade"]["grades"]]
+    assert "near twin" in show_metals(r)
+    files = dict(xrd=(x, y)); assert metals(files, ["Ti", "O"]) == {} and files            # a compound stays with the phase search
+
+
+def test_a_pattern_of_no_simple_metal_goes_on_to_the_phase_search():
+    from ident.identify import metals
+    x = np.arange(20, 100, .02); g = np.random.default_rng(1)
+    files = dict(xrd=(x, 100 + sum(1000 * h * np.exp(-((x - t) / .1) ** 2) for t, h in zip(g.uniform(22, 98, 25), g.uniform(.2, 1, 25))) + g.normal(0, 5, len(x))))
+    r = metals(files, metal=True)
+    assert r["xrd"]["answer"] == "ABSTAIN" and "xrd" in files and "known phases" in r["xrd"]["reason"]

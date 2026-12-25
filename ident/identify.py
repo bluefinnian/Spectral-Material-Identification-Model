@@ -2,10 +2,11 @@
 
   python -m ident.identify --ir sample_ftir.csv --raman sample_raman.txt --dsc run.csv --rate 10 --mass 5.2 --exo down
   python -m ident.identify --xrd pattern.xy --json
+  python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5
   python -m ident.identify --gcms product.txt --c13 "14.1 60.4 171.1" --solvent CDCl3
 
 Files are two columns, axis then value, with any header, separator or decimal comma. Infrared and Raman in cm-1, reflectance in nm, DSC and TGA in degC, XRD in
-degrees 2theta for Cu K-alpha. The answer is a ranked list with probabilities, proportions when an infrared spectrum reads as a mixture, ABSTAIN, or
+degrees 2theta for Cu K-alpha unless --tube or --wavelength says otherwise. The answer is a ranked list with probabilities, proportions when an infrared spectrum reads as a mixture, ABSTAIN, or
 CONFLICT with the measurement to repeat.
 """
 import argparse, json, pickle, re, sys
@@ -235,6 +236,73 @@ def show_molecules(r):
     return "\n".join(L)
 
 
+NONMETALS = set("H He B C N O F Ne Si P S Cl Ar As Se Br Kr Te I Xe At Rn".split())
+PARTNER = dict(C={"Fe"}, Si={"Fe", "Al", "Cu", "Ni"})      # with these metals they are alloying elements; TiC, SiC or Mg2Si are compounds
+
+
+def is_metal(elements, composition=None):
+    """True when the elements can only be a metal or an alloy. Nonmetals under 2 wt % don't count against it."""
+    small = {e for e, v in (composition or {}).items() if v < 2}
+    e = set(elements) - (small & NONMETALS); m = e - NONMETALS
+    return bool(m) and all(m & PARTNER.get(q, set()) for q in e & NONMETALS)
+
+
+def read_composition(text):
+    """Fe=66,Cr=17 in weight per cent -> {symbol: value}."""
+    v = {e: float(x) for e, x in re.findall(r"([A-Z][a-z]?)\s*[=:]\s*(\d+\.?\d*)", text)}
+    if not v or sum(v.values()) > 105:
+        raise ValueError(f"{text}: give weight per cent, for example Fe=66,Cr=17,Ni=12")
+    return {e: x for e, x in v.items() if x > 0}
+
+
+def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None):
+    """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey.
+    Takes the pattern out of `files` unless no simple metal structure explains it; then the search over fixed cells goes on with it."""
+    out = {}; elements = elements or (sorted(composition) if composition else None)
+    metal = metal or bool(elements) and is_metal(elements, composition)
+    if metal and "xrd" in files:
+        from . import alloy
+        r = alloy.identify(*files["xrd"], wavelength or alloy.TUBES["Cu"], elements, composition=composition, library=phase.library() if elements else None)
+        r["wavelength_A"] = wavelength or alloy.TUBES["Cu"]; r["wavelength_assumed"] = not wavelength
+        if r["answer"] == "ABSTAIN" and ("no usable" in r["reason"] or "none of the simple" in r["reason"]):
+            r["reason"] += "; see the search over known phases instead"
+        else:
+            files.pop("xrd")
+        out["xrd"] = r
+    if composition and metal:
+        from . import grade
+        out["grade"] = grade.verdict(composition)
+    if xps:
+        from . import xps_elements
+        out["xps"] = xps_elements.identify(*read_file(xps), xps_source) | dict(note="XPS sees the outer few nanometres and sometimes lists a small element that is not there. It supports the other measurements and never names a grade; its elements are not passed on to them.")
+    return out
+
+
+def show_metals(r):
+    L = []
+    if "xrd" in r:
+        a = r["xrd"]
+        L.append("metal: " + (f"{a['answer']} structure" if a["answer"] != "ABSTAIN" else f"ABSTAIN ({a['reason']})"))
+        for f in a["phases"] if a["answer"] != "ABSTAIN" else []:
+            L.append(f"  {f['structure']}, a = {f['a']:.3f}" + (f", c = {f['c']:.3f}" if f["c"] else "") + f" angstrom, {f['lines']} lines, {f['share']:.0%} of the peak height (not weight)")
+            L.append("    could be: " + ("; ".join(f["families"][:10]) or "no alloy family in the table has this cell"))
+        c = a.get("extras", {}).get("compounds", [])
+        if c:
+            L.append("  hint, small amounts of: " + ", ".join(f"{q['formula']} ({q['reference']})" for q in c))
+        if a["wavelength_assumed"]:
+            L.append("  Cu radiation was assumed. With another X-ray tube this is wrong: give --tube.")
+    if "grade" in r:
+        g = r["grade"]
+        L.append("grade: " + {"fits": "the composition fits ", "close to": "no grade fits; the nearest is ", "none": "no answer"}[g["answer"]] + ", ".join(q for q, _ in g["grades"]) + (f" ({g['note']})" if g["note"] else ""))
+        if g["answer"] == "fits":
+            L.append("  It is one of these or a near twin that is not in the table.")
+    if "xps" in r:
+        x = r["xps"]
+        L.append("xps, surface: " + (", ".join(e for e, *_ in x["elements"]) or "no element found") + (f"; doubtful: {', '.join(x['doubtful'])}" if x["doubtful"] else ""))
+        L.append("  " + x["note"])
+    return "\n".join(L)
+
+
 def techniques(a):
     """Refractive index, EELS and pyrolysis averages: a shortlist each, narrowed by the elements when they are given."""
     known, out = a.elements.split(",") if a.elements else None, {}
@@ -370,19 +438,31 @@ def main(argv=None):
     p.add_argument("--sims", metavar="LIST", help="ToF-SIMS spectrum of positive ions: nominal mass and height")
     p.add_argument("--density", type=float, help="g/cm3; weighs the shortlist of a plastic again"); p.add_argument("--chns", metavar="LIST", help="elemental analysis in weight per cent, for example C=85.6,H=14.4,N=0; also weighs the shortlist again")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
+    p.add_argument("--metal", action="store_true", help="the sample is a metal or alloy: --xrd then fits the cell freely. Assumed when all --elements are metals")
+    p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --xrd")
+    p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
+    p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
     a = p.parse_args(argv)
+    if a.tube and not a.wavelength:
+        from .alloy import TUBES
+        a.wavelength = TUBES[a.tube]
+    composition = read_composition(a.composition) if a.composition else None
+    a.elements = a.elements or (",".join(sorted(composition)) if composition else None)
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
     files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga, xrd=a.xrd).items() if v}
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
-    if (mol or more) and not files:
-        print(json.dumps(dict(molecules=mol, techniques=more), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_techniques(more), show_molecules(mol)) if v))
+    met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source))
+    if (mol or more or met) and not files:
+        print(json.dumps(dict(metals=met, molecules=mol, techniques=more), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show_techniques(more), show_molecules(mol)) if v))
         return 0
     if not files:
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
                                  xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None))
+    if met:
+        r["metals"] = met
     if mol:
         r["molecules"] = mol
     if more:
@@ -390,7 +470,7 @@ def main(argv=None):
     n = numbers(a)
     if n and r["ranked"]:
         r["numbers"], r["with_numbers"] = n, with_numbers(r["ranked"], n)
-    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show(r), show_techniques(more), show_molecules(mol)) if v))
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show(r), show_techniques(more), show_molecules(mol)) if v))
     return 0
 
 

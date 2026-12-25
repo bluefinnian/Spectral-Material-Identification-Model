@@ -175,6 +175,12 @@ def techniques():
     return out | dict(wx_all=len(w), wx_named=int(n.sum()), wx_right=int((n & (w.rank_elements == 1)).sum()), wx_first=int((w["rank"] == 1).sum()), wx_bare=int((w.answer != "ABSTAIN").sum()))
 
 
+def metals():
+    """Counts of the free-cell route on alloys not seen before, from ident/metal_report.py."""
+    m = json.loads((ROOT / "results/metals_summary.json").read_text())["held out, alloys and metals"]
+    return {f"mt_{k}": m[k] for k in ("patterns", "sources", "named", "right_main", "family_asked", "family_first", "old_route_named")}
+
+
 def more_numbers():
     """Density and CHNS as a second measurement, whole pyrolysis runs, and near-infrared from laboratories the tool had never seen."""
     v = pd.read_csv(ROOT / "results/values_second.csv")
@@ -291,7 +297,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= techniques() | more_numbers() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= techniques() | more_numbers() | metals() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

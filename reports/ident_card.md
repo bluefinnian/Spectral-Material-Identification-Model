@@ -322,6 +322,17 @@ The element finder was first tried on simulated spectra only. It has now been sc
 - **It cannot test alloy grades.** Nearly all spectra are at 5 keV, where the K lines of chromium, iron, nickel and copper are not excited. The ones at 10 to 20 keV are pure copper. Alloy matching has still seen simulated spectra only.
 - EDS cannot separate one hydrocarbon plastic from another. Its best use here is to give the diffraction search its elements.
 
+## Metals and alloys
+
+An alloy keeps the simple structure of its main metal, while its cell stretches with the composition. The phase search above looks for fixed cells, so it is the wrong tool for alloys. When all `--elements` are metals, or with `--metal`, a pattern now goes to a route that fits the cell freely. Methods, sources and limits are in [metals_card.md](metals_card.md).
+
+- **Structure.** On 65 measured patterns from 20 sources not seen before it answered 54, and the main structure was right in 53. The phase search had named 10 of them.
+- **Alloy family.** With the elements known, the right family came first for 46 of 51. Without them several families stay open. Austenitic steel and nickel superalloy share the same cells.
+- **Grade.** Diffraction cannot tell 304 from 316, the composition can (`--composition`). Of 37 compositions measured by another laboratory, the right grade was among those that fit in 29 and the only one in 14. This was not an unseen test. "Fits" means this grade or a near twin, so the tool prints all of them. 209 grades are in the table, and maraging steels are not.
+- **XPS** (`--xps`) found the main metal in 13 of 14 surveys, but 6 of 14 also got an element that is not there. It supports the others, and its elements are not passed on.
+- Give the X-ray tube (`--tube`). With the wrong one every cell is wrong. Compounds in small amounts are a hint only.
+- If a pattern does not belong to a simple metal structure, the tool says so and uses the phase search.
+
 ## Molecules: mass spectra and NMR
 
 These two measurements name a molecule, not a plastic: a monomer, a solvent, an additive, a breakdown product. A solid plastic must be dissolved, extracted or heated until it breaks before either works. So the answers are listed beside the material answer and never combined with it.
@@ -609,7 +620,7 @@ A series, both known:
 
 ### Two-phase alloys by diffraction, SIMULATED
 
-Smallest weight per cent of the minor phase that is found in 95 % of the series. 1,500 series per pair, 3 seeds together. Where the seeds alone give different limits, their range is in brackets. No measured alloy pattern exists in the corpus. Al2Cu has one structure in the database, so there the fit had the exact answer available and its row is optimistic.
+Smallest weight per cent of the minor phase that is found in 95 % of the series. 1,500 series per pair, 3 seeds together. Where the seeds alone give different limits, their range is in brackets. No measured series with known weight fractions exists in the corpus. Al2Cu has one structure in the database, so there the fit had the exact answer available and its row is optimistic.
 
 | major | minor | full pattern fit | MCR-ALS | NMF |
 |---|---|---|---|---|
@@ -764,6 +775,7 @@ This is the harder test, because real channels share a sample and so share its p
 python -m ident.identify --ir film.csv --raman film.txt
 python -m ident.identify --ir blend.csv --components PE,PP
 python -m ident.identify --xrd pattern.xy --elements Ti,O
+python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5
 python -m ident.identify --gcms product.txt
 python -m ident.identify --index 2.61 --elements Ti,O
 python -m ident.identify --raman film.txt --density 1.19 --index 1.49
