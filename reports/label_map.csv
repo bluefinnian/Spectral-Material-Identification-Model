@@ -954,6 +954,61 @@ microwpc_ftir,infrared,HDPE,HDPE,polymer,12
 microwpc_ftir,infrared,LDPE,LDPE,polymer,12
 microwpc_ftir,infrared,LLDPE,LDPE,polymer,12
 microwpc_ftir,infrared,PP,PP,polymer,24
+miller_2022,raman,acrylic (PMMA),PMMA,polymer,1
+miller_2022,raman,acrylonitrile butadiene rubber (NBR),other polymer,polymer,1
+miller_2022,raman,acrylonitrile butadiene rubber (NBR),unmapped,unmapped,1
+miller_2022,raman,acrylonitrile butadiene styrene (ABS),ABS,polymer,1
+miller_2022,raman,algin,unmapped,unmapped,1
+miller_2022,raman,bisphenol-F dihydroxydiphenylmethane (BPF),unmapped,unmapped,1
+miller_2022,raman,bone,unmapped,unmapped,4
+miller_2022,raman,calcium carbonate,calcite,crystalline,1
+miller_2022,raman,calcium carbonate,other crystalline,crystalline,3
+miller_2022,raman,cellulose,unmapped,unmapped,4
+miller_2022,raman,cellulose acetate (CA),unmapped,unmapped,1
+miller_2022,raman,chitin,other polymer,polymer,1
+miller_2022,raman,chitin,unmapped,unmapped,3
+miller_2022,raman,collagen,unmapped,unmapped,1
+miller_2022,raman,cross-linked polyethylene (PEX),PE (grade not stated),polymer,1
+miller_2022,raman,dentin,unmapped,unmapped,1
+miller_2022,raman,expanded polystyrene (EPS),PS,polymer,1
+miller_2022,raman,fluorinated ethylene propylene (FEP),other polymer,polymer,1
+miller_2022,raman,fluorocarbon rubber (FPM),unmapped,unmapped,1
+miller_2022,raman,glycol-modified PET (PETG),other polymer,polymer,1
+miller_2022,raman,high density polyethylene (HDPE),HDPE,polymer,3
+miller_2022,raman,keratin,other polymer,polymer,1
+miller_2022,raman,latex,unmapped,unmapped,1
+miller_2022,raman,low density polyethylene (LDPE),LDPE,polymer,1
+miller_2022,raman,myofibrillar protein,unmapped,unmapped,2
+miller_2022,raman,not known,unmapped,unmapped,4
+miller_2022,raman,nylon (PA),PA (type not stated),polymer,3
+miller_2022,raman,perfluoroalkoxy (PFA),unmapped,unmapped,1
+miller_2022,raman,poly(styrene butadiene) (SBS),unmapped,unmapped,1
+miller_2022,raman,polybutadiene rubber (BR),unmapped,unmapped,1
+miller_2022,raman,polybutadiene styrene (PBS),unmapped,unmapped,1
+miller_2022,raman,polybutylene adipate terephthalate (PBAT),other polymer,polymer,1
+miller_2022,raman,polycaprolactone (PCL),other polymer,polymer,1
+miller_2022,raman,polycarbonate (PC),unmapped,unmapped,1
+miller_2022,raman,polyester,other polymer,polymer,1
+miller_2022,raman,polyether ether ketone (PEEK),other polymer,polymer,1
+miller_2022,raman,polyetherimide (PEI),other polymer,polymer,1
+miller_2022,raman,polyethylene (PE),PE (grade not stated),polymer,2
+miller_2022,raman,polyethylene terephthalate (PETE),unmapped,unmapped,4
+miller_2022,raman,polyimide (PI),other polymer,polymer,1
+miller_2022,raman,polylactic acid (PLA),unmapped,unmapped,1
+miller_2022,raman,polyoxymethylene (POM),POM,polymer,1
+miller_2022,raman,polyphenylene ether (PPE),unmapped,unmapped,1
+miller_2022,raman,polyphenylene oxide (PPO),other polymer,polymer,1
+miller_2022,raman,polyphenylene sulfide (PPS),other polymer,polymer,1
+miller_2022,raman,polypropylene (PP),PP,polymer,4
+miller_2022,raman,polypropylene (PP),unmapped,unmapped,2
+miller_2022,raman,polystyrene (PS),PS,polymer,4
+miller_2022,raman,polystyrene (PS),unmapped,unmapped,1
+miller_2022,raman,polytetrafluoroethylene (PTFE),PTFE,polymer,1
+miller_2022,raman,polyvinyl alcohol (PVA),unmapped,unmapped,1
+miller_2022,raman,polyvinyl chloride (PVC),unmapped,unmapped,1
+miller_2022,raman,polyvinylidene fluoride (PVDF),other polymer,polymer,1
+miller_2022,raman,pressure sensitive adhesive (PSA),unmapped,unmapped,1
+miller_2022,raman,ultra high molecular weight (UHMW),unmapped,unmapped,1
 mnhn,infrared,Actinolite,other crystalline,crystalline,2
 mnhn,infrared,Adularia,other crystalline,crystalline,1
 mnhn,infrared,Aegirine,other crystalline,crystalline,1

@@ -118,6 +118,10 @@ raman_aged,raman,"PE, thermally degraded (category 4)",unmapped,4
 raman_aged,raman,"PP, thermally degraded (category 3)",unmapped,4
 mnhn,infrared,"Amber (Ethiopia, Cenozoic)",unmapped,4
 mnhn,infrared,"Amber (Oise-France, Lower Eocene)",unmapped,4
+miller_2022,raman,bone,unmapped,4
+miller_2022,raman,cellulose,unmapped,4
+miller_2022,raman,not known,unmapped,4
+miller_2022,raman,polyethylene terephthalate (PETE),unmapped,4
 dsc_mulch_uv,dsc,"biodegradable mulch film (commercial, blend not stated)",unmapped,4
 weddell,infrared,broodcomb,unmapped,3
 weddell,infrared,fur_dog,unmapped,3
@@ -140,6 +144,7 @@ raman_aspex,raman,Millipore Membranfilter Polycarbonat,unmapped,3
 raman_aspex,raman,Norflex Polystyrol ohne Beschichtung,unmapped,3
 phbv_rhodo,infrared,residue of depolymerised PET,unmapped,3
 mnhn,infrared,Granite,unmapped,3
+miller_2022,raman,chitin,unmapped,3
 ftir_rusanda,infrared,fibre grass,unmapped,3
 ftir_rusanda,infrared,not stated,unmapped,3
 dsc_pa6can,dsc,polyamide covalent adaptable network CANFR13,unmapped,3
@@ -246,6 +251,8 @@ mnhn,infrared,Amber,unmapped,2
 mnhn,infrared,Bauxite,unmapped,2
 mnhn,infrared,Bitumen,unmapped,2
 mnhn,infrared,Ocher,unmapped,2
+miller_2022,raman,myofibrillar protein,unmapped,2
+miller_2022,raman,polypropylene (PP),unmapped,2
 cellulose_ma,dsc,MA,liquid,2
 xrf_accu,xrf,Cu calibration sample 0.025.spx,reference sample,1
 xrf_accu,xrf,Cu calibration sample 0.25.spx,reference sample,1
@@ -1728,6 +1735,26 @@ mnhn,infrared,South Trench-MM2,unmapped,1
 mnhn,infrared,South Trench-MM3,unmapped,1
 mnhn,infrared,South Trench-MM4,unmapped,1
 mnhn,infrared,Yew Tar,unmapped,1
+miller_2022,raman,acrylonitrile butadiene rubber (NBR),unmapped,1
+miller_2022,raman,algin,unmapped,1
+miller_2022,raman,bisphenol-F dihydroxydiphenylmethane (BPF),unmapped,1
+miller_2022,raman,cellulose acetate (CA),unmapped,1
+miller_2022,raman,collagen,unmapped,1
+miller_2022,raman,dentin,unmapped,1
+miller_2022,raman,fluorocarbon rubber (FPM),unmapped,1
+miller_2022,raman,latex,unmapped,1
+miller_2022,raman,perfluoroalkoxy (PFA),unmapped,1
+miller_2022,raman,poly(styrene butadiene) (SBS),unmapped,1
+miller_2022,raman,polybutadiene rubber (BR),unmapped,1
+miller_2022,raman,polybutadiene styrene (PBS),unmapped,1
+miller_2022,raman,polycarbonate (PC),unmapped,1
+miller_2022,raman,polylactic acid (PLA),unmapped,1
+miller_2022,raman,polyphenylene ether (PPE),unmapped,1
+miller_2022,raman,polystyrene (PS),unmapped,1
+miller_2022,raman,polyvinyl alcohol (PVA),unmapped,1
+miller_2022,raman,polyvinyl chloride (PVC),unmapped,1
+miller_2022,raman,pressure sensitive adhesive (PSA),unmapped,1
+miller_2022,raman,ultra high molecular weight (UHMW),unmapped,1
 ftir_rusanda,infrared,algae fucus serratus,unmapped,1
 ftir_rusanda,infrared,zwieselite,unmapped,1
 ftir_prezero,infrared,PreZero recyclate 06HH06T10,unmapped,1

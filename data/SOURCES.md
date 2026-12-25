@@ -334,6 +334,7 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | pmc_9921971 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9921971/ | CC-BY-4.0 | license_code: CC BY | PubMed Central record of the article | 2026-12-25 | 1 | 321,767 | 3 | `7e504c9b013f49a0e9932990dca93a7f011e5cee6871952ade81b7f8d771f554` |
 | pmc_9925792 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9925792/ | CC-BY-4.0 | license_code: CC BY | PubMed Central record of the article | 2026-12-25 | 1 | 3,293,297 | 2 | `e931ee7da1ce99d7f980dba6c3ca848d31c92639cd7c3e9d827a15a763b890f0` |
 | pmc_9985615 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9985615/ | CC-BY-4.0 | license_code: CC BY | PubMed Central record of the article | 2026-12-25 | 1 | 1,222,930 | 1 | `cd16d882c826ac711eb78e036ce2efbbd8fbf3904c33eb9e2481d883839b4f84` |
+| miller_2022 | https://osf.io/7cqv4 | CC-BY-4.0 | "rights":"Creative Commons Attribution 4.0 International" | DataCite record of the DOI | 2026-12-25 | 2 | 21,373,182 | 84 | `e14f65a72ca25e7d6b1760b830f4f488975e7697a245743d38e5eefb2ac4eafb` |
 
 ## Papers read for the table of known values
 
@@ -370,8 +371,7 @@ Nothing from these is in the corpus.
 | open_specy_osf | https://osf.io/x7dpz | none found | The licence field says only "Other", and the library mixes in commercial collections. Used instead: the parts whose own licence is stated, through the Lugh library. |
 | ecostress | https://speclib.jpl.nasa.gov | all rights reserved | Page footer reserves all rights to Caltech. |
 | pppdb | https://pppdb.uchicago.edu | none found | No licence on the site. It also holds interaction parameters, not spectra. |
-| irug | https://www.irug.org | none found | Copyright stays with contributors. Whether a university student qualifies for downloads has to be answered by IRUG. |
-| miller_2022 | https://osf.io/7cqv4 | CC-BY-4.0 | Licence is fine (CC BY 4.0). OSF answers 403 to this machine, so Data1_raw_csv.zip and Data2_processed.csv have to be downloaded by hand. |
+| irug | https://www.irug.org | none found | Downloads need 10 accepted spectra of your own. The 2026 terms allow personal, non-commercial use and a single copy, and rule out use on any other website. |
 | sdbs | https://sdbs.db.aist.go.jp | site terms | Terms cap downloads per day and forbid bulk collection. View only. |
 | nist_webbook | https://webbook.nist.gov | NIST SRD terms | Standard Reference Data, copyright claimed by the US Secretary of Commerce; not to be scraped. View only. |
 | athas | https://materialsdata.nist.gov | none found | No licence found for the ATHAS heat-capacity tables. |

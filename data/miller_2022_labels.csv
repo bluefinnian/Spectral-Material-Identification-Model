@@ -1,0 +1,80 @@
+particle,name_in_paper,object,classify_as,label_check,reason
+BIOL001,bone,olive ridley sea turtle,bone,agrees,phosphate line at 961
+BIOL002,cellulose,charcoal,charcoal,disagrees,carbon bands at 1327 and 1591; charcoal is no longer cellulose
+BIOL003,calcium carbonate,surf clam shell,aragonite (shell),agrees,1082 and 702 with 203: aragonite
+BIOL004,chitin,dungeness crab carapace,chitin,disagrees,calcite lines at 273 706 and 1080 cover the chitin
+BIOL005,cellulose,eelgrass,cellulose,not visible,fluorescence
+BIOL006,algin,Macrocystis kelp,alginate,not visible,fluorescence
+BIOL007,bone,rhino auklet upper bill,bone,disagrees,no phosphate line; protein bands at 1238 1441 and 1660
+BIOL008,dentin,sea otter tooth,dentin,agrees,phosphate line at 959
+BIOL009,bone,sea otter maxilla,bone,agrees,phosphate line at 959
+BIOL010,keratin,Laysan albatross,wool keratin,agrees,protein bands at 1452 1668 and 2933
+BIOL012,chitin,tiger shrimp,chitin,agrees,at 780 nm; the 532 nm spectrum shows carotenoid at 1156 and 1515
+BIOL013,myofibrillar protein,market squid bell,myofibrillar protein,agrees,1250 1445 and 1655
+BIOL014,calcium carbonate,green mussel shell,aragonite (shell),agrees,1085 704 207 and 154: aragonite
+BIOL015,myofibrillar protein,Chinook salmon muscle,myofibrillar protein,agrees,1257 1436 and 1650
+BIOL016,collagen,Chinook salmon skin,collagen,disagrees,fat bands at 1063 1128 1295 1440 1740 and 2850; no amide band
+BIOL021,cellulose,rope,cellulose,not visible,only a background near 411
+BIOL022,chitin,squid beaks,chitin,not visible,fluorescence
+BIOL025,calcium carbonate,Pacific purple urchin spines,calcium carbonate,agrees,270 704 and 1078 (calcite lines read 8 low at 780 nm); the processed file calls it bone
+PLAS031,fluorocarbon rubber (FPM),Fluorocarbon 50 lb test line,fluorinated rubber,disagrees,hydrocarbon bands at 1060 1129 1294 1438 and 2848; no C-F band
+PLAS032,ultra high molecular weight (UHMW),spectra line,UHMWPE,not visible,fluorescence; none of the polyethylene lines
+PLAS051,polyphenylene ether (PPE),wrapper,PPE,disagrees,polyethylene lines at 1062 1128 1294 1417 and 1439
+PLAS052,polyvinyl alcohol (PVA),Mater-Bi starch-poly bag,PVA,disagrees,aromatic ester lines at 1613 and 1717
+PLAS055,polypropylene (PP),tennis ball can lid,PP,agrees,807 839 1150 1327 and 1456
+PLAS072,polypropylene (PP),turf rug,PP,disagrees,aromatic ester lines at 1613 1725 and 3080
+PLAS084,cross-linked polyethylene (PEX),pipe,PE crosslinked,agrees,1062 1129 1294 1417 and 1439
+PLAS096,nylon (PA),rope,nylon,agrees,amide at 1636 and N-H at 3302
+PLAS100,nylon (PA),black rope,nylon,agrees,amide at 1638 with a carbon band at 1603
+PLAS102,polystyrene (PS),coffee lid,PS,agrees,998 1026 1597 and 3053
+PLAS104,expanded polystyrene (EPS),packaging box,EPS,agrees,1002 1031 1603 and 3055
+PLAS113,poly(styrene butadiene) (SBS),Lego tire,SBS,not visible,no styrene line at 1001; carbon background
+PLAS115,polyethylene terephthalate (PETE),fabric,PETE,not visible,no 1614 or 1726 line
+PLAS117,polyethylene terephthalate (PETE),fabric,PETE,not visible,fluorescence
+PLAS126,polyethylene terephthalate (PETE),mylar balloon,PETE,disagrees,amide at 1636 and N-H at 3300; no aromatic ester line
+PLAS137,polybutadiene styrene (PBS),bioplastic disc,PBS,disagrees,aromatic ester lines at 1614 and 1717; no 1001 line
+PLAS140,polybutylene adipate terephthalate (PBAT),bioplastic disc,PBAT,agrees,1614 and 1726
+PLAS143,polycaprolactone (PCL),bioplastic disc,PCL,agrees,1107 1304 1440 and 1724
+PLAS151,polyvinyl chloride (PVC),blue electrical tape,PVC,not visible,blue pigment lines at 679 1340 and 1526
+PLAS157,polyethylene terephthalate (PETE),produce container,PETE,not visible,no 1614 or 1726 line
+PLAS158,low density polyethylene (LDPE),packaging foam,LDPE,agrees,1062 1128 1294 1417 and 1439
+PLAS160,polystyrene (PS),high temperature glue sticks,PS,disagrees,no 1001 line; CH2 bands at 1063 1128 1295 and 1440 with 1740
+PLAS163,cellulose acetate (CA),cigarette butt,CA,not visible,fluorescence
+PLAS171,polylactic acid (PLA),yellow rope,PLA,disagrees,no 873 or 1769 line; CH bands of polypropylene at 2838 2882 and 2959 beside a strong line at 837
+PLAS175,polypropylene (PP),blue rope,PP,disagrees,polyethylene lines at 1053 1121 1287 and 1435 (read 8 low); no 809 line
+PLAS176,pressure sensitive adhesive (PSA),blue braided line,pressure sensitive adhesive,disagrees,polypropylene lines at 807 839 1153 1328 and 1457
+PLAS187,polystyrene (PS),red cup,PS,agrees,1000 1030 and 1601 beside dye lines
+PLAS188,high density polyethylene (HDPE),pill bottle,HDPE,agrees,1061 1128 1294 and 1439
+PLAS189,fluorinated ethylene propylene (FEP),sheet,fluorinated ethylene propylene,agrees,732 292 385 and 1379
+PLAS190,nylon (PA),sheet,nylon,agrees,amide at 1634 and N-H at 3298
+PLAS191,polyether ether ketone (PEEK),sheet,PEEK,agrees,1139 and 1589 (read 8 low)
+PLAS193,acrylonitrile butadiene styrene (ABS),sheet,ABS,agrees,nitrile at 2237 with 1001 and 1667
+PLAS194,glycol-modified PET (PETG),sheet,PETG,agrees,1614 and 1724
+PLAS195,acrylic (PMMA),sheet,PMMA,agrees,811 600 967 and 1728
+PLAS197,polyimide (PI),sheet,PI,agrees,1387 1602 and 1778
+PLAS198,polyetherimide (PEI),Ultem sheet,PEI,agrees,1375 1597 and 1773
+PLAS199,polyphenylene oxide (PPO),NORYL sheet,PPO,agrees,571 and 1601; NORYL is a blend and 1000 is its polystyrene
+PLAS201,polytetrafluoroethylene (PTFE),sheet,PTFE,agrees,732 291 384 and 1380
+PLAS206,polyester,sheet,polyester,agrees,1614 and 1726
+PLAS213,polyphenylene sulfide (PPS),sheet,PPS,agrees,1076 1573 and 743
+PLAS214,polyvinylidene fluoride (PVDF),sheet,PVDF,agrees,795 838 and 873
+PLAS216,perfluoroalkoxy (PFA),sheet,perfluorinated polymer,disagrees,no 732 line; CH2 bands at 1062 1294 1439 2849 and 2881
+PLAS218,polyethylene (PE),sheet,PE,agrees,1062 1128 1293 and 1438
+PLAS221,latex,blue balloon,latex,not visible,blue pigment lines at 679 1341 and 1527
+PLAS223,polypropylene (PP),drinking straw,PP,agrees,808 840 1152 1328 and 1458
+PLAS226,polybutadiene rubber (BR),bicycle inner tube,polybutadiene,not visible,carbon black at 1355 and 1590
+PLAS232,polyoxymethylene (POM),pipe,POM,agrees,915 537 1092 1331 and 1488
+PLAS233,bisphenol-F dihydroxydiphenylmethane (BPF),syntactic foam,bisphenol-F foam,agrees,828 1183 and 1613
+PLAS236,polycarbonate (PC),upholstery textile,PC,disagrees,aromatic ester lines at 1611 and 1725; no 888 or 1111 line
+PLAS240,not known,green plastic mulch,field item,not known,blue-green pigment lines
+PLAS241,polypropylene (PP),strawberry basket,PP,library match,the authors matched it against their library and a commercial one
+PLAS244,not known,blue strapping tape,field item,not known,blue pigment lines
+PLAS248,not known,drip irrigation tubing,field item,not known,the authors' two library matches disagree
+PLAS251,polystyrene (PS),beachcast white foam sheet,PS,library match,the authors matched it against their library and a commercial one
+PLAS252,polypropylene (PP),white and gray mask filter,PP,library match,the authors matched it against their library and a commercial one
+PLAS253,not known,blue fragment,field item,not known,the authors' two library matches differ
+PLAS256,polystyrene (PS),clear plastic hollow sphere,PS,library match,the authors matched it against their library and a commercial one
+PLAS257,cellulose,blue cotton towel,cellulose,not visible,dye lines between 1286 and 1381
+PLAS258,polyethylene (PE),yellow Tyvek suit,PE,agrees,1062 1129 2849 and 2882 beside dye lines
+PLAS259,acrylonitrile butadiene rubber (NBR),green nitrile glove,NBR,agrees,nitrile at 2232 in the 780 nm spectrum; the 532 nm one shows only pigment
+PLAS260,high density polyethylene (HDPE),white Tyvek suit,HDPE,agrees,1062 1129 1294 1417 and 1440

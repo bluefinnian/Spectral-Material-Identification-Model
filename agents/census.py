@@ -17,7 +17,7 @@ COMMON = ["HDPE", "LDPE", "PP", "PS", "PET", "PVC", "PMMA", "PC", "ABS", "PA6", 
 VIEW_ONLY = {  # second sentence per channel: what is in the count above, against what can only be looked at
     "infrared": "All of these can be held; SDBS, NIST WebBook, INFRA-ART, IRUG and the paid libraries can only be looked at, or used after permission.",
     "infrared_near": "All of these can be held.",
-    "raman": "All of these can be held; RRUFF can be looked at but not kept until its owners answer, and the Miller 2022 set may be held (CC BY 4.0) but has not been downloaded.",
+    "raman": "All of these can be held; RRUFF can be looked at but not kept until its owners answer; the Miller 2022 set (CC BY 4.0) came by hand after version 3 and joins in version 4.",
     "reflectance": "All of these can be held; ECOSTRESS can only be looked at.",
     "DSC/TGA, polymer": "All of these can be held; NETZSCH Identify / KIMW, ATHAS and the figures in papers can only be looked at.",
     "xrd": "All of these can be held; the ICDD Powder Diffraction File is sold under licence and can only be looked at where the university has it.",
@@ -168,10 +168,8 @@ def main():
           f"- {len(dup):,} records were rejected on reading as exact copies, constant signals or unreadable names, each listed in `reports/exact_duplicates.csv`.", ""]
 
     L += ["## What is missing and how to get it", "",
-          "- **Raman of plastics, Miller 2022** (CC BY 4.0): download `Data1_raw_csv.zip` and `Data2_processed.csv` from https://osf.io/7cqv4 by hand. OSF refuses this machine.",
-          "- **Nylon crystal structures**: no open structure of PA6 or PA66 was found. The source papers are Holmes, Bunn and Smith 1955 (PA6) and Bunn and Garner 1947 (PA66), both behind a paywall. PE, PP and PET came from Huan et al. 2016.",
-          "- **Standards**: ISO 11357-1:2023, ASTM D3418 and ASTM E1252 in full. Only the public previews were read.",
-          "- **RRUFF, and INFRA-ART's infrared and Raman spectra**: waiting for permission. **IRUG**: has to say who may download.",
+          "- **Standards** (ISO 11357-1:2023, ASTM D3418, ASTM E1252): sold only, and not needed. They describe how to measure and hold no spectra.",
+          "- **RRUFF, and INFRA-ART's infrared and Raman spectra**: waiting for permission. **IRUG**: downloads need 10 accepted spectra of your own, and its terms rule out use on another website.",
           "- **EDS from a second laboratory, diffraction of metals, X-ray absorption, and DSC or TGA of the plastics with no curve above**: the department's own instruments would fill these fastest.", ""]
 
     L += ["## Vocabulary", "", f"{len(un):,} source labels ({un.records.sum():,} records) fit no class. All of them are in `reports/unmapped_labels.csv`; the largest groups are listed here, and nothing was guessed.", "",

@@ -1,6 +1,6 @@
 """Checks on what was built. Run: python -m pytest -q   (needs corpus/ and splits/)"""
 import json, re
-import pandas as pd, pytest
+import numpy as np, pandas as pd, pytest
 
 from agents.common import corpus, with_channels
 from agents.harvest import OUT, ROOT, SCHEMA, Sink, xy
@@ -129,3 +129,20 @@ def test_known_values_have_a_source_and_a_basis():
     assert (k.value.notna() | (k.value_low.notna() & k.value_high.notna())).all()
     m = k[k.property == "Tm"].groupby("material").value.median()
     assert 155 < m["PP"] < 172 and 240 < m["PET"] < 258 and 212 < m["PA6"] < 228 and 252 < m["PA66"] < 270
+
+
+def test_miller_labels():
+    d = pd.read_parquet(OUT / "miller_2022.parquet")
+    c = d.conditions.map(json.loads)
+    assert len(d) == 84 and d.sample_id.nunique() == 79 and not d.simulated_flag.any()
+    assert (d.material_label[~c.str["label_check"].isin(["agrees", "library match"])] == "unmapped").all()  # a spectrum that shows something else must not teach the claimed name
+
+
+def test_nylon_structures():
+    """Cell densities the two papers state: 1.23 for nylon 6 and 1.24 for nylon 66."""
+    from agents.xrd_library import lines, papers
+    rows = {r["phase"]: r for r in map(lines, papers())}
+    assert abs(rows["PA6 alpha"]["density"] - 1.23) < 0.01 and abs(rows["PA66 alpha"]["density"] - 1.24) < 0.01
+    for r in rows.values():  # the two strong lines every alpha nylon shows
+        two = sorted(np.asarray(r["two_theta"])[np.argsort(r["intensity"])[-3:]])
+        assert abs(two[0] - 20.2) < 0.4 and 23.5 < two[1] < 24.5

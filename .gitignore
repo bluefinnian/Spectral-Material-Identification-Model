@@ -4,3 +4,4 @@ reports/eda/
 __pycache__/
 *.pyc
 .pytest_cache/
+agents/private.py

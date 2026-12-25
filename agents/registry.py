@@ -210,8 +210,7 @@ SOURCES.update({
     "open_specy_osf": _held("https://osf.io/x7dpz", "The licence field says only \"Other\", and the library mixes in commercial collections. Used instead: the parts whose own licence is stated, through the Lugh library."),
     "ecostress": _held("https://speclib.jpl.nasa.gov", "Page footer reserves all rights to Caltech.", "all rights reserved"),
     "pppdb": _held("https://pppdb.uchicago.edu", "No licence on the site. It also holds interaction parameters, not spectra."),
-    "irug": _held("https://www.irug.org", "Copyright stays with contributors. Whether a university student qualifies for downloads has to be answered by IRUG."),
-    "miller_2022": _held("https://osf.io/7cqv4", "Licence is fine (CC BY 4.0). OSF answers 403 to this machine, so Data1_raw_csv.zip and Data2_processed.csv have to be downloaded by hand.", "CC-BY-4.0"),
+    "irug": _held("https://www.irug.org", "Downloads need 10 accepted spectra of your own. The 2026 terms allow personal, non-commercial use and a single copy, and rule out use on any other website."),
     "sdbs": _held("https://sdbs.db.aist.go.jp", "Terms cap downloads per day and forbid bulk collection. View only.", "site terms"),
     "nist_webbook": _held("https://webbook.nist.gov", "Standard Reference Data, copyright claimed by the US Secretary of Commerce; not to be scraped. View only.", "NIST SRD terms"),
     "athas": _held("https://materialsdata.nist.gov", "No licence found for the ATHAS heat-capacity tables."),
@@ -318,3 +317,7 @@ with open(Path(__file__).resolve().parents[1] / "data/papers/papers.csv") as _f:
         SOURCES["pmc_" + _r["paper"][3:].split(".")[0]] = dict(
             kind="pmc", paper_id=_r["paper"], files=_r["files"].split("|"), licence_id=PMC_LICENCE[_r["licence"]], paper=_r["doi"],
             url=f"https://pmc.ncbi.nlm.nih.gov/articles/{_r['paper'].split('.')[0]}/", status="cleared", state={})
+SOURCES["miller_2022"] = dict(
+    kind="web", status="cleared", licence_id="CC-BY-4.0", url="https://osf.io/7cqv4", paper="10.1038/s41597-022-01883-5",
+    files={n: "https://osf.io/7cqv4" for n in ("Data1_raw_csv.zip", "Data2_processed.csv")},  # OSF refuses scripts: download both in a browser into data/raw/miller_2022/
+    licence_url="https://api.datacite.org/dois/10.17605/osf.io/7cqv4", quote_rx=r'"rights": ?"Creative Commons[^"]*"', licence_from="DataCite record of the DOI", state=dict(mineral=False))

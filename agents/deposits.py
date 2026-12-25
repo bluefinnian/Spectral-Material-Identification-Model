@@ -7,9 +7,10 @@ import io, json, re, zipfile
 import numpy as np, pandas as pd
 
 from .adapters import stem
-from .harvest import adapter, dec, files, members, netzsch, num, ramps, xy
+from .harvest import ROOT, adapter, dec, files, members, netzsch, num, ramps, xy
 from .literature import mettler, runs, sheets
 from .registry import SOURCES
+from .vocab import classify
 
 HC = 12.39842
 
@@ -726,3 +727,30 @@ def _(s):
             if nm in ("nan", "None", ""):
                 continue
             xas(s, nm, d.iloc[2:, j].map(num), d.iloc[2:, j + 1].map(num), "C K", el=["C"], label=nm if nm != "PE-lipid" else "lipid", family="organic compound", instrument="ALS beamline 5.3.2.2 STXM", sample=nm, raw_file=f"{f.name}#col{j}", cond=dict(description=what.get(nm)))
+
+
+@adapter("miller_2022")
+def _(s):
+    """Raw spectra where the deposit has them, the authors' processed ones for the other specimens. data/miller_2022_labels.csv holds what the paper
+    calls each specimen and whether its spectrum shows that material. Specimens whose spectrum does not are kept, but unmapped."""
+    what = pd.read_csv(ROOT / "data/miller_2022_labels.csv").set_index("particle")
+    only = {("BIOL012", "532"): "not visible", ("PLAS259", "532"): "not visible"}
+    z, seen = files(s.sid, r"zip$")[0], set()
+
+    def put(p, x, y, laser, raw_file, instrument, kind, **cond):
+        w = what.loc[p]
+        check = only.get((p, laser), w.label_check)
+        ok = check in ("agrees", "library match")
+        s.raman(w.name_in_paper, x, y, label=w.classify_as if ok else "claimed, not confirmed", basis="library_match" if check == "library match" else "known_material", sample=p,
+                raw_file=raw_file, instrument=instrument, kind=kind, form=None, cond=dict(laser_nm=int(laser) if laser else None, object=w.object, claimed_label=classify(w.classify_as)[0], label_check=check, label_check_reason=w.reason, **cond))
+        seen.add(p)
+
+    for n, b in sorted(members(z, r"csv$"), key=lambda q: "24544" in q[0]):  # 33 files are in the zip twice, under a second name
+        k, num_, laser = re.search(r"(PLAS|BIOL) (\d+) (\d+) nm", n).groups()
+        a = np.array([[float(q) for q in ln.split(",")[:2]] for ln in dec(b).splitlines()[2:] if ln.strip(", ")])
+        shift = dict(axis_note="lines read about 6 to 8 cm-1 low against the 532 nm spectra of the same specimens; not corrected. The paper gives the laser as 785 nm") if laser == "780" else {}
+        put(k + num_, a[:, 0], a[:, 1], laser, f"{z.name}::{n}", "HORIBA XploRA PLUS (S&N Labs)" if laser == "780" else "Thermo Scientific DXR Raman microscope (S&N Labs)", "intensity", **shift)
+    f = files(s.sid, r"csv$")[0]
+    for p, d in pd.read_csv(f).groupby("PARTICLE"):
+        if p not in seen:
+            put(p, d.WAVE, d.INTENSITY, None, f"{f.name}#{p}", "Raman microscope, one of two (S&N Labs)", "relative intensity 0-1, baseline removed and smoothed by the authors", laser_note="532 or 785 nm; the file does not say which")

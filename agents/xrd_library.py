@@ -5,7 +5,7 @@ usage: python -m agents.xrd_library
 Writes corpus/tables/xrd_library_SIMULATED.parquet, one row per structure. No instrument measured any of these lines.
 structure_basis says where the atoms come from:
   computed   relaxed with density functional theory (JARVIS-DFT). Its cells are typically about 1 % off the measured ones, so lines are shifted.
-  measured   refined from a diffraction experiment (Crystallography Open Database, opXRD).
+  measured   refined from a diffraction experiment (Crystallography Open Database, opXRD, and nylons 6, 66 and 610 from two papers).
 intensity is |F|^2 summed over the equivalent reflections, times the Lorentz-polarisation factor, divided by the squared cell volume. It is not
 scaled per pattern, so the lines of two phases can be compared for equal volumes of powder. Thermal motion and absorption are left out.
 """
@@ -154,6 +154,31 @@ def opxrd():
                 yield (meta(f"{n.split('/')[-2]}-{n.split('/')[-1][:-5]}" + (f"-{k}" if k else ""), "opxrd", "measured", basis_formula(p["basis"])), [float(v) for v in re.findall(r"[-\d.eE]+", p["lattice"])[:6]], sp, xyz)
 
 
+def papers():
+    """Measured polymer crystals whose atom positions were copied from tables in papers into data/polymer_structures.csv. Those papers list no hydrogens:
+    they are added at their usual distances (C-H 1.09, N-H 1.01 angstrom) and tetrahedral angle."""
+    from pymatgen.core import Lattice, Structure
+    from .harvest import ROOT
+    for name, g in pd.read_csv(ROOT / "data/polymer_structures.csv").groupby("structure", sort=False):
+        r = g.iloc[0]
+        cell = Lattice.from_parameters(r.a, r.b, r.c, r.alpha, r.beta, r.gamma)
+        image = {"P-1": lambda q: -q, "P2_1": lambda q: q * [-1, 1, -1] + [0, 0.5, 0]}[r.space_group]
+        xyz, el, nh = [], [], []
+        for q in g.itertuples():
+            a = q.atoms.split()
+            for v in (np.array([q.x, q.y, q.z]), image(np.array([q.x, q.y, q.z]))):
+                xyz.append(v), el.append(a[0]), nh.append(len(a) - 1)
+        s, h = Structure(cell, el, xyz), []
+        for i, k in enumerate(nh):
+            if k:
+                u = [n.coords - s[i].coords for n in sorted(s.get_neighbors(s[i], 2.0), key=lambda n: n.nn_distance) if n.specie.symbol != "O"][:2]
+                u = [w / np.linalg.norm(w) for w in u]
+                out, side = -(u[0] + u[1]), np.cross(*u)
+                out, side = out / np.linalg.norm(out), side / np.linalg.norm(side)
+                h += [s[i].coords + 1.01 * out] if k == 1 else [s[i].coords + 1.09 * (0.578 * out + e * 0.816 * side) for e in (1, -1)]
+        yield (meta(name, "paper_structures", "measured", f"{r.phase} {r.polymorph}"), cell.matrix, el + ["H"] * len(h), np.vstack([xyz, cell.get_fractional_coords(h)]))
+
+
 def run(job):
     """Any job kind to a row."""
     if len(job) == 2:
@@ -175,7 +200,7 @@ def run(job):
 
 
 def main():
-    jobs = [*jarvis(), *cod(), *polymers(), *opxrd()]
+    jobs = [*jarvis(), *cod(), *polymers(), *papers(), *opxrd()]
     print(len(jobs), "structures", flush=True)
     # Finished chunks are kept on disk, so a run that is stopped goes on where it was. A new set of workers per chunk keeps memory flat.
     parts = OUT / "tables/xrd_library_parts"

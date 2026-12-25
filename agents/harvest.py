@@ -287,6 +287,8 @@ def build(sid, force=False):
 
 def main(argv):
     from . import adapters, deposits, literature, papers, simulate  # noqa: F401  registers every adapter
+    if (ROOT / "agents/private.py").exists():  # sources that stay out of the public repo
+        from . import private  # noqa: F401
     force, ids = "--force" in argv, [a for a in argv if not a.startswith("-")]
     dup_file = ROOT / "reports/exact_duplicates.csv"
     for sid in ids or [k for k, v in SOURCES.items() if v["status"] == "cleared"]:
