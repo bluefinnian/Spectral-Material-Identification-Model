@@ -1,0 +1,55 @@
+import numpy as np, pytest
+
+from ident import alloy, grade, xps_elements
+
+
+def pattern(phases, lam=1.5418, shift=0., lo=20, hi=100, noise=8, seed=0):
+    """SIMULATED pattern: [(structure, a, c, height)] with a resolved K-alpha doublet, a sloping background and counting noise."""
+    x = np.arange(lo, hi, .02); y = 200 - x
+    for k, a, c, height in phases:
+        for t, i in zip(alloy.angle(alloy.spacing(k, a, c), lam, shift), alloy.LINES[k][1]):
+            if np.isfinite(t):
+                d = np.degrees(alloy.DOUBLET[lam] * np.tan(np.radians(t / 2)))
+                y = y + height * i * (np.exp(-((x - t + d * 2 / 3) / .12) ** 2) + .5 * np.exp(-((x - t - d * 4 / 3) / .12) ** 2))
+    return x, y + np.random.default_rng(seed).normal(0, noise, len(x))
+
+
+@pytest.mark.parametrize("kind,a,c,lam", [("fcc", 3.595, None, 1.5418), ("bcc", 2.873, None, 1.7902), ("hcp", 2.93, 4.67, 1.5418), ("fcc", 4.05, None, 1.7902), ("bcc", 3.29, None, .7107)])
+def test_one_phase(kind, a, c, lam):
+    r = alloy.identify(*pattern([(kind, a, c or np.nan, 4000)], lam, lo=12 if lam < 1 else 20, hi=60 if lam < 1 else 110), lam)
+    assert r["answer"] == kind and abs(r["phases"][0]["a"] / a - 1) < .003
+
+
+def test_two_phases_and_a_displaced_specimen():
+    r = alloy.identify(*pattern([("bcc", 2.873, np.nan, 4000), ("fcc", 3.595, np.nan, 1200)], shift=.3))
+    assert r["answer"] == "bcc+fcc" and abs(r["phases"][1]["a"] / 3.595 - 1) < .005
+
+
+def test_no_metal_is_left_alone():
+    x = np.arange(20, 100, .02); rng = np.random.default_rng(1)
+    y = 100 + sum(1000 * h * np.exp(-((x - t) / .1) ** 2) for t, h in zip(rng.uniform(22, 98, 25), rng.uniform(.2, 1, 25))) + rng.normal(0, 5, len(x))
+    assert alloy.identify(x, y)["answer"] == "ABSTAIN"
+    assert alloy.identify(x, rng.normal(100, 10, len(x)))["answer"] == "ABSTAIN"
+
+
+def test_families_use_the_composition():
+    p = dict(structure="fcc", a=3.597, c=None)
+    assert alloy.families(p, dict(Fe=66, Cr=17, Ni=12, Mo=2.5))[0].startswith("austenitic") and "nickel superalloy" in alloy.families(p, dict(Ni=53, Cr=19, Fe=18, Nb=5, Mo=3))
+    assert len(alloy.families(p)) >= 3                                   # the cell alone can't tell them apart
+
+
+def test_expected_cell():
+    assert abs(alloy.expected_cell(alloy.atomic(dict(Cu=100)), "fcc") / 3.615 - 1) < .004 and alloy.expected_cell({"Xx": 1}, "fcc") is None
+
+
+def test_grades():
+    assert grade.grades(dict(Fe=68, Cr=17, Ni=12, Mo=2.5, Mn=1.2, Si=.5))[0] == ("316", 0.)
+    assert grade.grades(dict(Cu=70, Zn=30))[0][0] == "C26000" and grade.grades(dict(Au=100)) == []
+
+
+def test_xps_finds_the_anode():
+    be = np.arange(0, 1100, 1.); y = np.full(len(be), 1000.)
+    for e, h in [(368, 900), (374, 600), (573, 200), (604, 120), (1253.6 - 351, 300), (1253.6 - 357, 250)]:   # silver under magnesium radiation
+        y += h * np.exp(-((be - e) / 1.2) ** 2)
+    r = xps_elements.identify(be, y + np.random.default_rng(0).normal(0, 5, len(be)))
+    assert r["elements"][0][0] == "Ag" and r["source"] == 1253.6

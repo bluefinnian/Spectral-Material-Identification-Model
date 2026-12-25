@@ -1,0 +1,28 @@
+part,source_id,patterns,named,right_main,nothing_wrong_listed,family_asked,family_first,family_in_list,list_length,old_route_named
+tuning,in718_powder,9,6,6,6,6,1,4,2.3,0
+tuning,ss316l_oxid,9,8,8,6,8,8,8,3.0,0
+held out,ti_hydrogen,4,4,4,4,4,4,4,1.5,2
+held out,ti_nitride,3,3,3,3,3,3,3,1.7,1
+tuning,m300_aged,52,52,52,52,52,51,51,2.0,0
+held out,maraging_powder,7,7,7,7,7,7,7,2.0,0
+held out,ti_nb_fe_sn,4,4,4,4,0,0,0,,0
+held out,ca60_nitrided,9,7,7,6,7,4,4,0.6,0
+held out,duplex_neutron,6,3,3,3,6,6,6,2.0,0
+tuning,ta_ti_v_w,9,9,9,9,0,0,0,,0
+held out,fecral_ods,4,4,4,4,4,4,4,1.0,0
+tuning,ti64_cu,2,2,2,2,2,2,2,1.0,1
+held out,ti834_laser,5,5,5,4,5,5,5,1.0,0
+tuning,al_cu_mn,8,8,8,8,8,8,8,1.0,0
+held out,alsi10mg,4,4,4,4,4,4,4,1.0,0
+held out,hea_be,2,2,2,2,0,0,0,,0
+held out,ti64_anodised,2,2,2,2,2,2,2,1.0,0
+held out,opxrd,1,0,0,0,0,0,0,,0
+held out,opxrd_usc,304,167,164,164,0,0,0,,0
+held out,pmc_10275897,1,1,1,1,1,1,1,1.0,1
+held out,pmc_10344865,5,2,2,2,2,2,2,1.0,1
+held out,pmc_10556094,1,0,0,0,1,1,1,1.0,1
+held out,pmc_11144262,1,0,0,0,0,0,0,,0
+held out,pmc_12069521,1,1,0,0,0,0,0,,0
+held out,pmc_13176337,2,2,2,2,2,0,0,0.5,1
+held out,pmc_9633801,2,2,2,2,2,2,2,1.0,2
+held out,pmc_9755215,1,1,1,1,1,1,1,1.0,1

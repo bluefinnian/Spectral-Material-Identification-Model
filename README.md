@@ -13,6 +13,7 @@ python -m ident.identify --msms peaks.txt --precursor 195.0877     # mass spectr
 python -m ident.identify --gcms peaks.txt --c13 "128.4 129.4 130.2 133.7 172.7" --h1 "8.12 7.62 7.48"
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
+python -m ident.alloy pattern.xy --tube Co --composition Fe=66 Cr=17 Ni=12 Mo=2.5     # metals and alloys: structure, cell, family, grade
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
@@ -34,6 +35,7 @@ for p in 13C+1H MS/MS+13C MS/MS+1H EI+13C EI+1H EI+MS/MS materials; do python -m
 python -m ident.techniques; python -m ident.techniques build      # refractive index, EELS, DMA, evolved gas, WAXS
 python -m ident.values; python -m ident.pyrolysis_runs            # density and CHNS as a second measurement; whole pyrolysis runs
 python -m ident.molecules build && python -m ident.pyrolysis
+python -m agents.metals && python -m agents.metal_cells && python -m ident.metal_report && python -m ident.metal_elements      # metals and alloys
 python -m ident.build && python -m ident.near_infrared && python -m ident.figures && python -m ident.card
 ```
 
@@ -107,6 +109,10 @@ These identify molecules, not solid plastics, so they have their own tables: `co
 ## More techniques
 
 `corpus/techniques/*.parquet` hold 14,356 further spectra and curves (1,842 of them copied from the main corpus): pyrolysis GC-MS, near-infrared, DMA, infrared of evolved gas, MALDI, electron energy loss, atomic emission, optical constants and UV-Vis, wide-angle X-ray scattering, GPC, and carbon NMR of plastics. [reports/technique_census.md](reports/technique_census.md) says what each one can be used for and how far a single spectrum narrows a material down. `density.parquet` and `chns.parquet` hold single values, measured and calculated ones marked. `agents/techniques.py` and `agents/six_techniques.py` read the sources, `data/techniques/SOURCES.md` lists the licences, `splits/techniques.csv` holds the groups. The spectra are not in git. The electron energy loss spectra come from the [EELS Data Base](https://eelsdb.eu) under the Open Database License, which also applies to a database made from them.
+
+## Metals and alloys
+
+`agents/metals.py` fetches 1,536 measured diffraction patterns and 103 XPS scans of metals from open deposits; none of them is in this repository. `ident/alloy.py` fits the cell freely instead of looking up a fixed one, because an alloy's cell moves with its composition. Scores on sources it had not seen, and what it can't do: [reports/metals_card.md](reports/metals_card.md).
 
 ## Records from papers
 

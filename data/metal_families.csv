@@ -1,0 +1,23 @@
+family,structure,a_min,a_max,ca_min,ca_max,main,needs,basis
+ferritic or martensitic steel,bcc,2.86,2.892,,,Fe,,"COD cells of Fe and Fe-Cr, Fe-Ni, Fe-Co, Fe-Al solid solutions; carbon steel, low-alloy, maraging and ferritic stainless overlap"
+austenitic stainless or high-manganese steel,fcc,3.57,3.63,,,Fe,Cr Mn Ni,"Dyson and Holmes 1970 (J. Iron Steel Inst. 208, 469): 3.578 A plus alloying terms"
+nickel superalloy,fcc,3.55,3.62,,,Ni,Cr Mo,"COD cells of Ni-Cr, Ni-Mo, Ni-Fe solid solutions"
+nickel or nickel-copper,fcc,3.515,3.58,,,Ni Cu,,COD cells of Ni and Ni-Cu
+cobalt alloy,fcc,3.54,3.61,,,Co,,COD cells of fcc Co and Co-Cr
+cobalt alloy,hcp,2.49,2.57,1.59,1.64,Co,,COD cells of hcp Co and its solid solutions
+copper or lean copper alloy,fcc,3.608,3.635,,,Cu,,COD cells of Cu
+brass or bronze (alpha),fcc,3.62,3.71,,,Cu,Zn Sn Al Si Ni,"COD cells of Cu-Zn, Cu-Sn, Cu-Al solid solutions"
+brass (beta) or copper-aluminium (beta),B2,2.9,2.98,,,Cu Zn,,COD cells of CuZn and Cu-Al
+aluminium alloy,fcc,4.03,4.075,,,Al,,COD cells of Al and Al-Mg
+gold or silver alloy,fcc,3.98,4.095,,,Au Ag,,"COD cells of Au, Ag and their alloys"
+platinum-group alloy,fcc,3.79,3.98,,,Pt Pd Ir Rh,,"COD cells of Pt, Pd, Rh, Ir"
+lead or solder,fcc,4.9,4.98,,,Pb,,COD cells of Pb
+titanium alloy (alpha),hcp,2.915,2.965,1.575,1.61,Ti,,COD cells of Ti and Ti-Al
+titanium alloy (beta),bcc,3.18,3.31,,,Ti,V Nb Mo Fe Cr Ta,"COD cells of Ti-V, Ti-Nb, Ti-Mo solid solutions"
+magnesium alloy,hcp,3.15,3.23,1.605,1.64,Mg,,COD cells of Mg and its solid solutions
+zinc alloy,hcp,2.65,2.69,1.75,1.87,Zn,,COD cells of Zn
+zirconium or hafnium alloy,hcp,3.18,3.26,1.575,1.61,Zr Hf,,COD cells of Zr and Hf
+refractory metal or alloy,bcc,3.02,3.32,,,W Mo Ta Nb V,,"COD cells of V, Mo, W, Nb, Ta and their alloys"
+ruthenium or rhenium alloy,hcp,2.69,2.78,1.57,1.62,Ru Re Os,,"COD cells of Ru, Re, Os"
+high-entropy or other mixed fcc alloy,fcc,3.55,3.67,,,,,"three or more metals above 10 at %; cell from the mixture"
+high-entropy or other mixed bcc alloy,bcc,2.86,3.32,,,,,"three or more metals above 10 at %; cell from the mixture"
