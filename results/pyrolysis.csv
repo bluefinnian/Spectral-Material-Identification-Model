@@ -1,0 +1,17 @@
+run,true,specimen,products,recognised,first,points,molecules
+0_0_bsPVC_25_0-1-DCM_50_1_p2_py_21_240121,PVC,PVC (code bsPVC),12,3,PVC,PVC 2.50; PS 0.50,benzene 1.00; methylbenzene 0.96; naphthalene 0.96
+0_0_bsPVC_25_0-1-DCM_50_2_p2_py_21_240121,PVC,PVC (code bsPVC),12,4,PVC,PVC 2.50; PET 1.00; PS 0.50,benzene 1.00; methylbenzene 0.95; naphthalene 0.98; diphenyl 0.92
+"D_0,2_4_PP_2-3_100_PS_3-2_20_320_500_R1_20240307",mixture,PP 100 ng + PS 20 ng,12,0,none,,
+"D_0,2_4_PP_2-3_100_PS_3-2_20_320_600_R1_20240307",mixture,PP 100 ng + PS 20 ng,12,0,none,,
+"D_0,2_4_PP_2-3_100_PS_3-2_20_320_700_R1_20240307",mixture,PP 100 ng + PS 20 ng,12,0,none,,
+PS_1_50_25_1_p2-250-600_py_R1_240522,PS,polystyrene,12,2,PVC,PVC 1.50; PS 0.50,benzene 0.98; methylbenzene 0.94
+PS_1_50_25_1_p2-250-600_py_R2_240522,PS,polystyrene,12,5,tie,PS 2.50; PVC 2.50,isopropenylbenzene 0.92; ethylbenzene 0.97; methylbenzene 0.96; benzene 0.98; naphthalene 0.98
+PS_1_50_25_1_p2-300-600_py_R1_240528,PS,polystyrene,12,5,PS,PS 3.50; PVC 1.50,isopropenylbenzene 0.99; bibenzyl 0.95; methylbenzene 1.00; ethylbenzene 0.98; benzene 1.00
+PS_1_50_25_1_p2-325-600_py_R1_240623,PS,polystyrene,12,4,PS,PS 3.50; PVC 0.50,isopropenylbenzene 0.98; bibenzyl 0.95; ethylbenzene 0.98; methylbenzene 0.99
+PS_1_50_25_1_p2-350-600_py_R1_240623,PS,polystyrene,12,5,PS,PS 3.50; PVC 1.50,isopropenylbenzene 0.98; bibenzyl 0.95; ethylbenzene 0.98; methylbenzene 0.99; benzene 0.98
+PVCj_20_pyQ_200_R1_20240807_2shot,PVC,PVC (code PVCj),12,4,PVC,PVC 2.50; PS 1.50,benzene 0.99; naphthalene 0.99; methylbenzene 0.97; isopropenylbenzene 0.96
+PVCj_20_pyQ_250_R1_20240808_2shot,PVC,PVC (code PVCj),12,5,tie,PVC 2.50; PS 2.50,benzene 0.99; methylbenzene 0.98; isopropenylbenzene 0.98; naphthalene 0.99; ethylbenzene 0.96
+PVCj_20_pyQ_300_R1_20240808_2shot,PVC,PVC (code PVCj),12,4,PVC,PVC 2.50; PS 1.50,methylbenzene 0.98; benzene 0.99; isopropenylbenzene 0.98; naphthalene 0.99
+PVCj_20_pyQ_350_R1_20240809_2shot,PVC,PVC (code PVCj),12,4,PVC,PVC 2.50; PS 1.50,methylbenzene 0.97; isopropenylbenzene 0.97; benzene 0.98; naphthalene 0.98
+PVCj_20_pyQ_400_R1_20240809_2shot,PVC,PVC (code PVCj),12,4,PS,PS 2.50; PVC 1.50,methylbenzene 0.95; isopropenylbenzene 0.98; ethylbenzene 0.96; naphthalene 0.95
+PVCj_50_pyQ_600_R1_20240806_2shot,PVC,PVC (code PVCj),12,5,tie,PS 2.50; PVC 2.50,isopropenylbenzene 0.97; benzene 0.99; methylbenzene 0.98; naphthalene 0.99; bibenzyl 0.91

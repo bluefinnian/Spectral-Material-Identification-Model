@@ -141,6 +141,28 @@ def miller():
     return dict(miller=table, mi_n=q["shown"].spectra, mi_lo=f"{100 * .025 ** (1 / q['shown'].specimens):.0f}", mi_u=int(u.answered), mi_un=u.spectra)
 
 
+def molecules(seed):
+    from .molecules import interval
+    lab = {"EI": "Mass spectrum, GC-MS type (EI)", "MS/MS": "Mass spectrum, MS/MS", "13C": "13C NMR", "1H": "1H NMR"}
+    rows, out, one = [], {}, lambda v: "n/a" if v is None else P(v)
+    for f, n in lab.items():
+        r = json.loads((ROOT / f"results/molecules_{f.replace('/', '')}_seed{seed}.json").read_text())
+        q = pd.read_csv(ROOT / f"results/molecules_{f.replace('/', '')}_pred_seed{seed}.csv")
+        q = q[q.in_library]
+        d = q.right_model.astype(float) - q.right_search.astype(float)
+        lo, hi = interval(d.to_numpy(), q.group.to_numpy())
+        for m, a in (("library search", r["search"]), ("trained model", r["model"])):
+            rows.append((n, m, f"{a['records']:,} / {a['molecules']:,} / {a['groups']:,}", f"**{P(a['accuracy'])}**{CI(a['accuracy_ci'])}", P(a["in_first_five"]), P(a["same_formula"]) if f in ("EI", "MS/MS") else "", P(a["answered"]), one(a["right_when_answered"]), P(a["abstained_on_them"]) + f" of {a['not_in_library']:,}", one(a["all_answers_right"])))
+        k = f.replace("/", "")
+        out |= {f"mo_dev_{k}": r["dev_queries_in_library"], f"mo_lib_{k}": f"{r['library_spectra']:,} spectra of {r['library_molecules']:,} molecules", f"mo_gain_{k}": f"{100 * d.mean():+.1f} points ({100 * lo:+.1f} to {100 * hi:+.1f})"}
+    who = pd.read_parquet(ROOT / "corpus/molecules/nmr.parquet", columns=["authors"]).authors
+    out["mo_authors"] = f"{int(who.str.startswith('authors of the paper').sum()):,} of the {len(who):,} NMR spectra name the paper by its DOI, because no author list was found for it."
+    t = pd.read_csv(ROOT / "results/pyrolysis.csv")
+    py = md([(g.true.iloc[0], g.specimen.iloc[0], len(g), int((g["first"] == g.true).sum()), int((g["first"] == "tie").sum()), int((~g["first"].isin(["tie", "none"]) & (g["first"] != g.true)).sum()), int((g["first"] == "none").sum())) for _, g in t.groupby(["true", "specimen"])],
+            ["Plastic", "Specimen", "Runs", "Right one ranked first", "Tie", "Wrong one first", "Nothing recognised"])
+    return out | dict(molecules=md(rows, ["Spectrum", "Method", "Spectra / molecules / laboratories or papers", "Right molecule (95 % interval)", "In the first five", "Right formula", "Answers", "Right when it answers", "Abstains when the molecule is not in the library", "Right, all answers"]), pyrolysis=py)
+
+
 def answers(c, seed, without=None):
     p = pd.read_csv(ROOT / f"results/pred_{c}_seed{seed}.csv")
     p = p[p.known & (p.source != without)]
@@ -205,7 +227,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

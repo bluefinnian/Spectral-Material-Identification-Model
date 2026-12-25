@@ -322,6 +322,42 @@ The element finder was first tried on simulated spectra only. It has now been sc
 - **It cannot test alloy grades.** Nearly all spectra are at 5 keV, where the K lines of chromium, iron, nickel and copper are not excited. The ones at 10 to 20 keV are pure copper. Alloy matching has still seen simulated spectra only.
 - EDS cannot separate one hydrocarbon plastic from another. Its best use here is to give the diffraction search its elements.
 
+## Molecules: mass spectra and NMR
+
+These two measurements name a molecule, not a plastic: a monomer, a solvent, an additive, a breakdown product. A solid plastic must be dissolved, extracted or heated until it breaks before either works. So the answers are listed beside the material answer and never combined with it.
+
+The library search compares the peak list with every library spectrum. The trained model takes the search's twenty best molecules and re-ranks them on how the peaks agree, how far ahead the best one is and how much there is to compare. It was trained on spectra from laboratories (mass spectra) or papers (NMR) left out in turn. The limit for answering was set there too, at 95 % right with molecules missing from the library counted as errors. The test below was used once per method, except for GC-MS type spectra, as noted below. MS/MS was run a second time after a speed fix, with the same method. Right means the right connectivity: mirror images count as the same molecule.
+
+| Spectrum | Method | Spectra / molecules / laboratories or papers | Right molecule (95 % interval) | In the first five | Right formula | Answers | Right when it answers | Abstains when the molecule is not in the library | Right, all answers |
+|---|---|---|---|---|---|---|---|---|---|
+| Mass spectrum, GC-MS type (EI) | library search | 236 / 202 / 5 | **74 %** (69 to 91) | 88 % | 84 % | 0 % | n/a | 100 % of 777 | n/a |
+| Mass spectrum, GC-MS type (EI) | trained model | 236 / 202 / 5 | **74 %** (69 to 91) | 89 % | 84 % | 0 % | n/a | 100 % of 777 | n/a |
+| Mass spectrum, MS/MS | library search | 3,047 / 1,224 / 23 | **72 %** (55 to 79) | 81 % | 77 % | 0 % | n/a | 100 % of 2,953 | n/a |
+| Mass spectrum, MS/MS | trained model | 3,047 / 1,224 / 23 | **75 %** (57 to 83) | 83 % | 81 % | 40 % | 99 % | 99 % of 2,953 | 96 % |
+| 13C NMR | library search | 4,512 / 1,818 / 1,609 | **84 %** (77 to 89) | 88 % |  | 78 % | 96 % | 94 % of 1,488 | 93 % |
+| 13C NMR | trained model | 4,512 / 1,818 / 1,609 | **86 %** (80 to 91) | 90 % |  | 85 % | 97 % | 95 % of 1,488 | 95 % |
+| 1H NMR | library search | 4,762 / 1,598 / 2,019 | **71 %** (66 to 76) | 81 % |  | 0 % | n/a | 100 % of 1,238 | n/a |
+| 1H NMR | trained model | 4,762 / 1,598 / 2,019 | **74 %** (68 to 78) | 83 % |  | 60 % | 96 % | 98 % of 1,238 | 95 % |
+
+- **Library sizes:** GC-MS type 11,337 spectra of 8,417 molecules, MS/MS 78,251 spectra of 7,230 molecules, 13C 38,289 spectra of 27,694 molecules, 1H 25,911 spectra of 14,274 molecules.
+- **Gain of the model over the search:** GC-MS type +0.0 points (+0.0 to +0.0), MS/MS +3.3 points (+1.8 to +4.2), 13C +2.4 points (+1.8 to +3.0), 1H +2.4 points (+1.9 to +2.9), with 95 % intervals over laboratories or papers.
+- **GC-MS type spectra never get a name, only a ranked list.** Too few development spectra had their molecule in the library (85) to set a limit that holds. Isomers and relatives also look alike: most phthalates share one main peak at m/z 149.
+- **I set aside GC-MS spectra that belong to another substance.** Metabolites are often measured as trimethylsilyl derivatives and filed under the free molecule, so the spectrum has ions heavier than the molecule. The rule is physical and applied to every part, but I found it on development spectra after an earlier run had scored the test, so this row is a second look. The scores are therefore not comparable with the plain search in the corpus census.
+- NMR input is a list of shifts. Raw NMR curves are not read, because the corpus has none to test on. About 1 in 50 of the spectra that software read out of papers sits on the wrong molecule, which caps the score.
+- **Every match names its source, authors and licence**, as the spectrum's record gives them. 19,873 of the 114,565 NMR spectra name the paper by its DOI, because no author list was found for it.
+- MS/MS needs the precursor mass (`--precursor`).
+
+**From molecule back to plastic, tried on real heated samples.** One laboratory's Py-GC-MS runs were looked up product by product, and each recognised product gave a point to the plastics it is known to come from:
+
+| Plastic | Specimen | Runs | Right one ranked first | Tie | Wrong one first | Nothing recognised |
+|---|---|---|---|---|---|---|
+| PS | polystyrene | 5 | 3 | 1 | 1 | 0 |
+| PVC | PVC (code PVCj) | 6 | 3 | 2 | 1 | 0 |
+| PVC | PVC (code bsPVC) | 2 | 2 | 0 | 0 | 0 |
+| mixture | PP 100 ng + PS 20 ng | 3 | 0 | 0 | 0 | 3 |
+
+The products themselves are recognised well: benzene, toluene, naphthalene, ethylbenzene, alpha-methylstyrene and bibenzyl all match at 0.9 or better. **Naming the plastic from them is not reliable yet.** Polystyrene and PVC both give benzene, toluene and naphthalene. The library has no GC-MS spectrum of styrene from any other source, and styrene is the product that would settle it. The second PVC specimen (code PVCj) also gives styrene as its largest peak, so it isn't clean PVC, and the mistakes on it say little about the method. I did not tune the rule on these runs. The local tool now knows styrene from these same runs, named from its ions without a standard, so it cannot be scored on them. The tool prints which plastics a molecule belongs to and leaves the conclusion to you.
+
 ### Ruled out
 
 XRF (1,310 spectra) and XPS (406) are in the corpus now, but hardly any material in them comes from a second source, so an identifier could not be tested. X-ray absorption has 116 spectra. Micrographs were dropped as a category. Near-infrared and metal DSC come from too few sources to test.
@@ -541,6 +577,9 @@ This is the harder test, because real channels share a sample and so share its p
 python -m ident.identify --ir film.csv --raman film.txt
 python -m ident.identify --ir blend.csv --components PE,PP
 python -m ident.identify --xrd pattern.xy --elements Ti,O
+python -m ident.identify --gcms product.txt
+python -m ident.identify --msms scan.txt --precursor 279.159
+python -m ident.identify --c13 "171.1 60.4 21.0 14.2" --solvent CDCl3
 python -m ident.identify --dsc run.csv --mass 5.2 --rate 10 --exo down
 ```
 

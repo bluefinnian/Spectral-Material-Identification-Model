@@ -2,6 +2,7 @@
 
   python -m ident.identify --ir sample_ftir.csv --raman sample_raman.txt --dsc run.csv --rate 10 --mass 5.2 --exo down
   python -m ident.identify --xrd pattern.xy --json
+  python -m ident.identify --gcms product.txt --c13 "14.1 60.4 171.1" --solvent CDCl3
 
 Files are two columns, axis then value, with any header, separator or decimal comma. Infrared and Raman in cm-1, reflectance in nm, DSC and TGA in degC, XRD in
 degrees 2theta for Cu K-alpha. The answer is a ranked list with probabilities, proportions when an infrared spectrum reads as a mixture, ABSTAIN, or
@@ -199,6 +200,28 @@ class Identifier:
         return out
 
 
+MOLECULES = dict(gcms="EI", msms="MS/MS", c13="13C", h1="1H")      # option: family of spectra
+
+
+def molecules(lists, precursor=None, negative=False, solvent=None):
+    """Peak lists of mass spectra and NMR: a molecule each, listed beside the material answer and never combined with it."""
+    from . import molecules as M
+    find = M.Finder()
+    return {k: find(MOLECULES[k], *M.read_peaks(v), precursor=precursor, negative=negative, solvent=solvent) for k, v in lists.items()}
+
+
+def show_molecules(r):
+    L = []
+    for k, a in r.items():
+        L.append(f"{k} ({MOLECULES[k]}): {a['answer']}" + (f" ({a['reason']})" if a["reason"] else ""))
+        for c in a["ranked"][:5]:
+            L.append(f"  {c['name']}" + (f" {c['formula']}" if c["formula"] else "") + f"  similarity {c['similarity']}" + (f"  belongs to: {', '.join(c['evidence_for'][:4])}" if c["evidence_for"] else ""))
+            who = str(c["authors"] or "").split("; ")
+            L.append(f"    {who[0] or 'authors not given'}{' and others' if len(who) > 1 else ''}, {c['source']} ({c['licence']})" + (f"; {c['notes']}" if c["notes"] else ""))
+        L.append("  " + a["note"])
+    return "\n".join(L)
+
+
 def show(r):
     L = [f"{r['answer']}" + (f"  ({r['ranked'][0][1]:.0%}{', weak: below even odds' if r['ranked'][0][1] < .5 else ''})" if r["status"] == "ANSWER" and r["ranked"] else "")]
     if "reason" in r:
@@ -251,14 +274,25 @@ def main(argv=None):
     p.add_argument("--mass", type=float, help="DSC sample mass, mg"); p.add_argument("--rate", type=float, help="DSC heating or cooling rate, K/min")
     p.add_argument("--exo", choices=("up", "down"), help="which way exotherms point in the DSC file"); p.add_argument("--segment", choices=("heating", "cooling"))
     p.add_argument("--dsc-unit", choices=("W/g", "mW"), help="unit of the DSC heat flow"); p.add_argument("--json", action="store_true"); p.add_argument("--model", default=MODEL)
+    p.add_argument("--gcms", metavar="LIST", help="electron-impact mass spectrum (GC-MS): a file with m/z and height per line")
+    p.add_argument("--msms", metavar="LIST", help="MS/MS spectrum, same format; give --precursor"); p.add_argument("--precursor", type=float, help="precursor m/z of the MS/MS spectrum"); p.add_argument("--negative", action="store_true", help="MS/MS in negative mode")
+    p.add_argument("--c13", metavar="LIST", help="13C shifts in ppm: a file with one per line, or \"128.4 127.9 40.4\""); p.add_argument("--h1", metavar="LIST", help="1H shifts in ppm, one per multiplet")
+    p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
     a = p.parse_args(argv)
+    lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
     files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga, xrd=a.xrd).items() if v}
+    mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
+    if mol and not files:
+        print(json.dumps(dict(molecules=mol), indent=1, default=str) if a.json else show_molecules(mol))
+        return 0
     if not files:
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
                                  xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None))
-    print(json.dumps(r, indent=1, default=str) if a.json else show(r))
+    if mol:
+        r["molecules"] = mol
+    print(json.dumps(r, indent=1, default=str) if a.json else show(r) + ("\n\n" + show_molecules(mol) if mol else ""))
     return 0
 
 

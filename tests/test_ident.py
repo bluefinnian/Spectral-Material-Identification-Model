@@ -233,3 +233,52 @@ def test_two_channels_that_each_abstain_do_not_make_an_answer():
     assert fusion.decide([a, b], u, lim, {})["status"] == "ABSTAIN"
     a.alone = True
     assert fusion.decide([a, b], u, lim, {})["answer"] == "PE"
+
+
+# molecules: small made-up peak lists, nothing downloaded
+def test_molecule_search_scores_itself_highest():
+    from ident import molecules as M
+    x, y = M.clean_ms([50, 77, 51, 105], [20, 100, 40, 1e-9])
+    assert list(x) == [50, 51, 77] and abs(y.sum() - 1) < 1e-9          # sorted, dust removed
+    z = M.clean_ms([91, 92, 65], [100, 60, 10])
+    start = np.array([0, 3, 6]); X, Y = np.r_[x, z[0]], np.r_[y, z[1]]
+    f = M.ms_scores(x, y, -1., True, start, X, Y, np.full(2, -1.), np.ones(2, bool), np.arange(2), 1.3, .53)
+    assert np.allclose(f[0, :5], 1, atol=1e-5) and np.allclose(f[1, :5], 0, atol=1e-5)
+
+
+def test_nmr_search_tolerates_small_shifts():
+    from ident import molecules as M
+    q, m = M.clean_nmr([171.1, 14.2, 60.4])
+    X, start = np.r_[q + .1, q + 5.], np.array([0, 3, 6])
+    f = M.nmr_scores(q, m, start, X, np.zeros(6, np.int8), np.arange(2), .4, M.nmr_self(start, X, .4))
+    assert f[0, 0] > .95 and f[0, 1] == 1 and f[1, 1] == 0 and f[1, 0] < .01
+
+
+def test_spectrum_heavier_than_its_molecule_is_set_aside():
+    from ident import molecules as M
+    d = pd.DataFrame(dict(formula=["C2H5NO2", "C8H8"], mz=[[73, 147, 204], [51, 78, 104]], intensity=[[100, 50, 30], [20, 40, 100]]))
+    assert list(M.too_heavy(d)) == [True, False] and abs(M.mass("C8H8") - 104.0626) < 1e-3
+
+
+def test_answer_limit_needs_the_target():
+    from ident import molecules as M
+    s = np.linspace(1, 0, 200)
+    b = pd.DataFrame(dict(query=np.arange(200), score=s, right=s > .5))
+    assert .45 < M.limit(b, np.repeat(["a", "b"], 100)) < .55
+    assert M.limit(b.assign(right=False), np.repeat(["a", "b"], 100)) == np.inf
+
+
+def test_peak_lists_are_read_in_both_forms():
+    from ident import molecules as M
+    assert list(M.read_peaks("128.4, 127.9 40.4")[0]) == [128.4, 127.9, 40.4]
+    x, y = M.read_peaks("m/z height\n77.0 100\n105.0 50")
+    assert list(x) == [77, 105] and list(y) == [100, 50]
+    with pytest.raises(ValueError):
+        M.read_peaks("no_such_file.txt")
+
+
+def test_pyrolysis_products_share_their_points():
+    from ident.pyrolysis import verdict
+    L = {"a": {"PS": "monomer"}, "b": {"PS": "monomer", "PVC": "pyrolysis product"}}
+    pts, seen = verdict([("a", "x", .95), ("b", "y", .99), ("b", "y", .91), ("a", "x", .5), ("c", "z", 1.)], L)
+    assert pts == {"PS": 1.5, "PVC": .5} and len(seen) == 2

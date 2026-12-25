@@ -1,0 +1,68 @@
+{
+ "family": "1H",
+ "rows": "all",
+ "library_spectra": 25911,
+ "library_molecules": 14274,
+ "search_score": "overlap",
+ "search_scores_on_dev": {
+  "overlap": 0.7490415806546742
+ },
+ "dev_queries": 6000,
+ "dev_queries_in_library": 3391,
+ "dev_groups": 2555,
+ "limits": {
+  "search": Infinity,
+  "model": 0.7893561910792497
+ },
+ "search": {
+  "records": 4762,
+  "molecules": 1598,
+  "groups": 2019,
+  "accuracy": 0.7137757244855103,
+  "accuracy_ci": [
+   0.6581086091836476,
+   0.756407854404578
+  ],
+  "mean_over_groups": 0.7248445404782404,
+  "answered": 0.0,
+  "right_when_answered": null,
+  "not_in_library": 1238,
+  "abstained_on_them": 1.0,
+  "all_answers": 0,
+  "all_answers_right": null,
+  "in_first_five": 0.8063838723225536,
+  "dev_accuracy": 0.7490415806546742,
+  "by_group": {
+   "nmrshiftdb2/bulkload bulkload": [
+    0.201,
+    224
+   ]
+  }
+ },
+ "model": {
+  "records": 4762,
+  "molecules": 1598,
+  "groups": 2019,
+  "accuracy": 0.7381352372952541,
+  "accuracy_ci": [
+   0.6798158883036912,
+   0.7804272826530119
+  ],
+  "mean_over_groups": 0.7527462390685536,
+  "answered": 0.6045779084418311,
+  "right_when_answered": 0.9586662035428969,
+  "not_in_library": 1238,
+  "abstained_on_them": 0.9781906300484653,
+  "all_answers": 2906,
+  "all_answers_right": 0.9497591190640055,
+  "in_first_five": 0.8257034859302814,
+  "dev_accuracy": 0.7732232379828959,
+  "by_group": {
+   "nmrshiftdb2/bulkload bulkload": [
+    0.21,
+    224
+   ]
+  }
+ },
+ "no_candidate": 0
+}
