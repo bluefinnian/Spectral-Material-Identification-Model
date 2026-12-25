@@ -309,3 +309,27 @@ def test_an_index_does_not_judge_a_plastic_it_has_no_value_for():
 def test_elements_ignore_what_xray_spectra_cannot_see():
     from ident import techniques as t
     assert t.elements("CaSO4.2H2O") == {"Ca", "S", "O"} and t.elements("(C8H8)n") == {"C"}
+
+
+def test_a_density_does_not_judge_a_plastic_without_a_value():
+    from ident import values as v
+    t = pd.DataFrame(dict(cls=["PE", "PE", "PET", "PET"], laboratory=list("abab"), value=[.93, .94, 1.40, 1.39], mixed=False, range=False, low=np.nan, high=np.nan))
+    L = v.density_likelihood(.935, t, ["PE", "PTFE", "PET"])
+    assert L[0] > L[1] > L[2]
+
+
+def test_elemental_analysis_cannot_split_pe_from_pp():
+    from ident import values as v
+    ref = pd.DataFrame(dict(cls=["PE", "PP", "PS"], C=[85.6, 85.6, 92.3], H=[14.4, 14.4, 7.7], N=[0., 0., 0.]))
+    a, b, c = v.chns_likelihood(dict(C=85., H=14.), ref, dict(C=2., H=1., N=.5), ["PE", "PP", "PS"])
+    assert a == b > c
+
+
+def test_a_pyrolysis_run_finds_its_own_plastic():
+    from ident import pyrolysis_runs as r
+    x = np.array([50., 69., 100., 104.])
+    runs = pd.DataFrame(dict(run=["1", "2"], key=["PMMA", "PS"], material=["PMMA", "PS"], laboratory=["a", "b"], authors="", url="", licence_id=""))
+    s = r._vectors([(x, [1, 9, 5, 0]), (x, [2, 0, 0, 9])])
+    b = dict(runs=runs, sums=s, products=[s[:1], s[1:]], temperature={w: .05 for w in r.WAYS})
+    out = r.find(b, (x, [1, 8, 5, 0]), [(x, [1, 8, 5, 0])])
+    assert out[0]["name"] == "PMMA" and out[0]["share"] > .9

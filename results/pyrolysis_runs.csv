@@ -1,0 +1,172 @@
+way,run,laboratory,plastic,rank,compared,best
+sum of the run,pe_soil_pygcms|PE Scan|Lupolen 1800P-1,Bayreuth (Bartnick),PE,3,19,PP
+separate products,pe_soil_pygcms|PE Scan|Lupolen 1800P-1,Bayreuth (Bartnick),PE,9,19,PP
+both,pe_soil_pygcms|PE Scan|Lupolen 1800P-1,Bayreuth (Bartnick),PE,8,19,PP
+sum of the run,pe_soil_pygcms|PET Scan|CleanPET WF,Bayreuth (Bartnick),PET,4,19,PVC
+separate products,pe_soil_pygcms|PET Scan|CleanPET WF,Bayreuth (Bartnick),PET,2,19,PP
+both,pe_soil_pygcms|PET Scan|CleanPET WF,Bayreuth (Bartnick),PET,1,19,PET
+sum of the run,pe_soil_pygcms|PS Scan|PS 158 N-L,Bayreuth (Bartnick),PS,8,19,PVC
+separate products,pe_soil_pygcms|PS Scan|PS 158 N-L,Bayreuth (Bartnick),PS,1,19,PS
+both,pe_soil_pygcms|PS Scan|PS 158 N-L,Bayreuth (Bartnick),PS,1,19,PS
+sum of the run,pe_soil_pygcms|PA|Ultramid A27 E,Bayreuth (Bartnick),PA66,4,19,evoh
+separate products,pe_soil_pygcms|PA|Ultramid A27 E,Bayreuth (Bartnick),PA66,4,19,PP
+both,pe_soil_pygcms|PA|Ultramid A27 E,Bayreuth (Bartnick),PA66,4,19,evoh
+sum of the run,pe_soil_pygcms|PLA|Ingeo 7001D,Bayreuth (Bartnick),PLA,3,19,evoh
+separate products,pe_soil_pygcms|PLA|Ingeo 7001D,Bayreuth (Bartnick),PLA,7,19,PP
+both,pe_soil_pygcms|PLA|Ingeo 7001D,Bayreuth (Bartnick),PLA,7,19,PP
+sum of the run,pe_soil_pygcms|PMMA|PMMA granulate,Bayreuth (Bartnick),PMMA,6,19,evoh
+separate products,pe_soil_pygcms|PMMA|PMMA granulate,Bayreuth (Bartnick),PMMA,3,19,PP
+both,pe_soil_pygcms|PMMA|PMMA granulate,Bayreuth (Bartnick),PMMA,5,19,evoh
+sum of the run,pe_soil_pygcms|PP|Moplen HP526J,Bayreuth (Bartnick),PP,1,19,PP
+separate products,pe_soil_pygcms|PP|Moplen HP526J,Bayreuth (Bartnick),PP,1,19,PP
+both,pe_soil_pygcms|PP|Moplen HP526J,Bayreuth (Bartnick),PP,1,19,PP
+sum of the run,nrel_pygcms|NYLON-66|NYLON-66,NREL,PA66,2,9,pbat
+separate products,nrel_pygcms|NYLON-66|NYLON-66,NREL,PA66,2,9,PMMA
+both,nrel_pygcms|NYLON-66|NYLON-66,NREL,PA66,1,9,PA66
+sum of the run,nrel_pygcms|PE-1|PE-1,NREL,PE,1,9,PE
+separate products,nrel_pygcms|PE-1|PE-1,NREL,PE,2,9,PS
+both,nrel_pygcms|PE-1|PE-1,NREL,PE,2,9,PS
+sum of the run,nrel_pygcms|PE-10|PE-10,NREL,PE,4,9,PLA
+separate products,nrel_pygcms|PE-10|PE-10,NREL,PE,2,9,PMMA
+both,nrel_pygcms|PE-10|PE-10,NREL,PE,2,9,PMMA
+sum of the run,nrel_pygcms|PE-11|PE-11,NREL,PE,7,9,PS
+separate products,nrel_pygcms|PE-11|PE-11,NREL,PE,4,9,PMMA
+both,nrel_pygcms|PE-11|PE-11,NREL,PE,4,9,PMMA
+sum of the run,nrel_pygcms|PE-2|PE-2,NREL,PE,1,9,PE
+separate products,nrel_pygcms|PE-2|PE-2,NREL,PE,2,9,PMMA
+both,nrel_pygcms|PE-2|PE-2,NREL,PE,1,9,PE
+sum of the run,nrel_pygcms|PE-3|PE-3,NREL,PE,1,9,PE
+separate products,nrel_pygcms|PE-3|PE-3,NREL,PE,2,9,PS
+both,nrel_pygcms|PE-3|PE-3,NREL,PE,2,9,PS
+sum of the run,nrel_pygcms|PE-4|PE-4,NREL,PE,2,9,PS
+separate products,nrel_pygcms|PE-4|PE-4,NREL,PE,2,9,PMMA
+both,nrel_pygcms|PE-4|PE-4,NREL,PE,1,9,PE
+sum of the run,nrel_pygcms|PE-5|PE-5,NREL,PE,1,9,PE
+separate products,nrel_pygcms|PE-5|PE-5,NREL,PE,3,9,PS
+both,nrel_pygcms|PE-5|PE-5,NREL,PE,1,9,PE
+sum of the run,nrel_pygcms|PE-6|PE-6,NREL,PE,4,9,PLA
+separate products,nrel_pygcms|PE-6|PE-6,NREL,PE,2,9,PMMA
+both,nrel_pygcms|PE-6|PE-6,NREL,PE,2,9,PMMA
+sum of the run,nrel_pygcms|PE-7|PE-7,NREL,PE,8,9,PS
+separate products,nrel_pygcms|PE-7|PE-7,NREL,PE,7,9,PS
+both,nrel_pygcms|PE-7|PE-7,NREL,PE,8,9,PS
+sum of the run,nrel_pygcms|PE-8|PE-8,NREL,PE,5,9,PMMA
+separate products,nrel_pygcms|PE-8|PE-8,NREL,PE,3,9,PMMA
+both,nrel_pygcms|PE-8|PE-8,NREL,PE,3,9,PMMA
+sum of the run,nrel_pygcms|PE-9|PE-9,NREL,PE,6,9,PMMA
+separate products,nrel_pygcms|PE-9|PE-9,NREL,PE,6,9,PMMA
+both,nrel_pygcms|PE-9|PE-9,NREL,PE,5,9,PMMA
+sum of the run,nrel_pygcms|PE-NEW|PE-NEW,NREL,PE,2,9,PS
+separate products,nrel_pygcms|PE-NEW|PE-NEW,NREL,PE,2,9,PS
+both,nrel_pygcms|PE-NEW|PE-NEW,NREL,PE,2,9,PS
+sum of the run,nrel_pygcms|PET-1|PET-1,NREL,PET,1,9,PET
+separate products,nrel_pygcms|PET-1|PET-1,NREL,PET,6,9,PP
+both,nrel_pygcms|PET-1|PET-1,NREL,PET,3,9,pbat
+sum of the run,nrel_pygcms|PET-2|PET-2,NREL,PET,5,9,PS
+separate products,nrel_pygcms|PET-2|PET-2,NREL,PET,8,9,PP
+both,nrel_pygcms|PET-2|PET-2,NREL,PET,8,9,PA66
+sum of the run,nrel_pygcms|PET-3|PET-3,NREL,PET,2,9,PS
+separate products,nrel_pygcms|PET-3|PET-3,NREL,PET,8,9,PP
+both,nrel_pygcms|PET-3|PET-3,NREL,PET,5,9,PA66
+sum of the run,nrel_pygcms|PLA-1|PLA-1,NREL,PLA,1,9,PLA
+separate products,nrel_pygcms|PLA-1|PLA-1,NREL,PLA,1,9,PLA
+both,nrel_pygcms|PLA-1|PLA-1,NREL,PLA,1,9,PLA
+sum of the run,nrel_pygcms|PMMA-1|PMMA-1,NREL,PMMA,6,9,pbat
+separate products,nrel_pygcms|PMMA-1|PMMA-1,NREL,PMMA,3,9,PP
+both,nrel_pygcms|PMMA-1|PMMA-1,NREL,PMMA,3,9,pbat
+sum of the run,nrel_pygcms|PMMA-2|PMMA-2,NREL,PMMA,3,9,PLA
+separate products,nrel_pygcms|PMMA-2|PMMA-2,NREL,PMMA,1,9,PMMA
+both,nrel_pygcms|PMMA-2|PMMA-2,NREL,PMMA,1,9,PMMA
+sum of the run,nrel_pygcms|PMMA-3|PMMA-3,NREL,PMMA,3,9,PLA
+separate products,nrel_pygcms|PMMA-3|PMMA-3,NREL,PMMA,1,9,PMMA
+both,nrel_pygcms|PMMA-3|PMMA-3,NREL,PMMA,1,9,PMMA
+sum of the run,nrel_pygcms|PMMA-4|PMMA-4,NREL,PMMA,7,9,PS
+separate products,nrel_pygcms|PMMA-4|PMMA-4,NREL,PMMA,1,9,PMMA
+both,nrel_pygcms|PMMA-4|PMMA-4,NREL,PMMA,2,9,PS
+sum of the run,nrel_pygcms|PMMA-5|PMMA-5,NREL,PMMA,5,9,PLA
+separate products,nrel_pygcms|PMMA-5|PMMA-5,NREL,PMMA,1,9,PMMA
+both,nrel_pygcms|PMMA-5|PMMA-5,NREL,PMMA,1,9,PMMA
+sum of the run,nrel_pygcms|PMMA-6|PMMA-6,NREL,PMMA,3,9,pbat
+separate products,nrel_pygcms|PMMA-6|PMMA-6,NREL,PMMA,1,9,PMMA
+both,nrel_pygcms|PMMA-6|PMMA-6,NREL,PMMA,1,9,PMMA
+sum of the run,nrel_pygcms|PP-1|PP-1,NREL,PP,1,9,PP
+separate products,nrel_pygcms|PP-1|PP-1,NREL,PP,2,9,PE
+both,nrel_pygcms|PP-1|PP-1,NREL,PP,1,9,PP
+sum of the run,nrel_pygcms|PP-2|PP-2,NREL,PP,2,9,PE
+separate products,nrel_pygcms|PP-2|PP-2,NREL,PP,2,9,PE
+both,nrel_pygcms|PP-2|PP-2,NREL,PP,2,9,PE
+sum of the run,nrel_pygcms|PP-3|PP-3,NREL,PP,9,9,pbat
+separate products,nrel_pygcms|PP-3|PP-3,NREL,PP,1,9,PP
+both,nrel_pygcms|PP-3|PP-3,NREL,PP,2,9,PE
+sum of the run,nrel_pygcms|PP-4|PP-4,NREL,PP,8,9,pbat
+separate products,nrel_pygcms|PP-4|PP-4,NREL,PP,2,9,PE
+both,nrel_pygcms|PP-4|PP-4,NREL,PP,3,9,PLA
+sum of the run,nrel_pygcms|PP-5|PP-5,NREL,PP,8,9,pbat
+separate products,nrel_pygcms|PP-5|PP-5,NREL,PP,1,9,PP
+both,nrel_pygcms|PP-5|PP-5,NREL,PP,2,9,PE
+sum of the run,nrel_pygcms|PP-6|PP-6,NREL,PP,3,9,pbat
+separate products,nrel_pygcms|PP-6|PP-6,NREL,PP,1,9,PP
+both,nrel_pygcms|PP-6|PP-6,NREL,PP,1,9,PP
+sum of the run,nrel_pygcms|PP-7|PP-7,NREL,PP,7,9,pbat
+separate products,nrel_pygcms|PP-7|PP-7,NREL,PP,1,9,PP
+both,nrel_pygcms|PP-7|PP-7,NREL,PP,2,9,PE
+sum of the run,nrel_pygcms|PS-1|PS-1,NREL,PS,1,9,PS
+separate products,nrel_pygcms|PS-1|PS-1,NREL,PS,1,9,PS
+both,nrel_pygcms|PS-1|PS-1,NREL,PS,1,9,PS
+sum of the run,nrel_pygcms|PS-2|PS-2,NREL,PS,1,9,PS
+separate products,nrel_pygcms|PS-2|PS-2,NREL,PS,1,9,PS
+both,nrel_pygcms|PS-2|PS-2,NREL,PS,1,9,PS
+sum of the run,nrel_pygcms|PS-3|PS-3,NREL,PS,2,9,PVC
+separate products,nrel_pygcms|PS-3|PS-3,NREL,PS,2,9,PA66
+both,nrel_pygcms|PS-3|PS-3,NREL,PS,1,9,PS
+sum of the run,nrel_pygcms|PS-4|PS-4,NREL,PS,1,9,PS
+separate products,nrel_pygcms|PS-4|PS-4,NREL,PS,1,9,PS
+both,nrel_pygcms|PS-4|PS-4,NREL,PS,1,9,PS
+sum of the run,nrel_pygcms|PS-5|PS-5,NREL,PS,1,9,PS
+separate products,nrel_pygcms|PS-5|PS-5,NREL,PS,1,9,PS
+both,nrel_pygcms|PS-5|PS-5,NREL,PS,1,9,PS
+sum of the run,nrel_pygcms|PVC-1|PVC-1,NREL,PVC,2,9,PS
+separate products,nrel_pygcms|PVC-1|PVC-1,NREL,PVC,1,9,PVC
+both,nrel_pygcms|PVC-1|PVC-1,NREL,PVC,1,9,PVC
+sum of the run,nrel_pygcms|PVC-2|PVC-2,NREL,PVC,2,9,PS
+separate products,nrel_pygcms|PVC-2|PVC-2,NREL,PVC,2,9,PS
+both,nrel_pygcms|PVC-2|PVC-2,NREL,PVC,1,9,PVC
+sum of the run,alm_pygcms|0_0_bsPVC_25_0-1-DCM_50_1_p2_py_21_240121|PVC (code bsPVC),Université Laval (Gigault),PVC,16,20,PET
+separate products,alm_pygcms|0_0_bsPVC_25_0-1-DCM_50_1_p2_py_21_240121|PVC (code bsPVC),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|0_0_bsPVC_25_0-1-DCM_50_1_p2_py_21_240121|PVC (code bsPVC),Université Laval (Gigault),PVC,3,20,ABS
+sum of the run,alm_pygcms|0_0_bsPVC_25_0-1-DCM_50_2_p2_py_21_240121|PVC (code bsPVC),Université Laval (Gigault),PVC,13,20,PS
+separate products,alm_pygcms|0_0_bsPVC_25_0-1-DCM_50_2_p2_py_21_240121|PVC (code bsPVC),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|0_0_bsPVC_25_0-1-DCM_50_2_p2_py_21_240121|PVC (code bsPVC),Université Laval (Gigault),PVC,2,20,ABS
+sum of the run,alm_pygcms|PS_1_50_25_1_p2-250-600_py_R1_240522|polystyrene,Université Laval (Gigault),PS,12,20,PP
+separate products,alm_pygcms|PS_1_50_25_1_p2-250-600_py_R1_240522|polystyrene,Université Laval (Gigault),PS,3,20,PP
+both,alm_pygcms|PS_1_50_25_1_p2-250-600_py_R1_240522|polystyrene,Université Laval (Gigault),PS,4,20,PP
+sum of the run,alm_pygcms|PS_1_50_25_1_p2-250-600_py_R2_240522|polystyrene,Université Laval (Gigault),PS,3,20,eva
+separate products,alm_pygcms|PS_1_50_25_1_p2-250-600_py_R2_240522|polystyrene,Université Laval (Gigault),PS,2,20,PVC
+both,alm_pygcms|PS_1_50_25_1_p2-250-600_py_R2_240522|polystyrene,Université Laval (Gigault),PS,2,20,ABS
+sum of the run,alm_pygcms|PS_1_50_25_1_p2-300-600_py_R1_240528|polystyrene,Université Laval (Gigault),PS,1,20,PS
+separate products,alm_pygcms|PS_1_50_25_1_p2-300-600_py_R1_240528|polystyrene,Université Laval (Gigault),PS,2,20,san
+both,alm_pygcms|PS_1_50_25_1_p2-300-600_py_R1_240528|polystyrene,Université Laval (Gigault),PS,1,20,PS
+sum of the run,alm_pygcms|PS_1_50_25_1_p2-325-600_py_R1_240623|polystyrene,Université Laval (Gigault),PS,1,20,PS
+separate products,alm_pygcms|PS_1_50_25_1_p2-325-600_py_R1_240623|polystyrene,Université Laval (Gigault),PS,2,20,san
+both,alm_pygcms|PS_1_50_25_1_p2-325-600_py_R1_240623|polystyrene,Université Laval (Gigault),PS,1,20,PS
+sum of the run,alm_pygcms|PS_1_50_25_1_p2-350-600_py_R1_240623|polystyrene,Université Laval (Gigault),PS,1,20,PS
+separate products,alm_pygcms|PS_1_50_25_1_p2-350-600_py_R1_240623|polystyrene,Université Laval (Gigault),PS,2,20,san
+both,alm_pygcms|PS_1_50_25_1_p2-350-600_py_R1_240623|polystyrene,Université Laval (Gigault),PS,2,20,san
+sum of the run,alm_pygcms|PVCj_20_pyQ_200_R1_20240807_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,11,20,PS
+separate products,alm_pygcms|PVCj_20_pyQ_200_R1_20240807_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|PVCj_20_pyQ_200_R1_20240807_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,4,20,PS
+sum of the run,alm_pygcms|PVCj_20_pyQ_250_R1_20240808_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,10,20,PS
+separate products,alm_pygcms|PVCj_20_pyQ_250_R1_20240808_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|PVCj_20_pyQ_250_R1_20240808_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+sum of the run,alm_pygcms|PVCj_20_pyQ_300_R1_20240808_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,9,20,PS
+separate products,alm_pygcms|PVCj_20_pyQ_300_R1_20240808_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|PVCj_20_pyQ_300_R1_20240808_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,2,20,PS
+sum of the run,alm_pygcms|PVCj_20_pyQ_350_R1_20240809_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,10,20,PS
+separate products,alm_pygcms|PVCj_20_pyQ_350_R1_20240809_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|PVCj_20_pyQ_350_R1_20240809_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+sum of the run,alm_pygcms|PVCj_20_pyQ_400_R1_20240809_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,11,20,ABS
+separate products,alm_pygcms|PVCj_20_pyQ_400_R1_20240809_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|PVCj_20_pyQ_400_R1_20240809_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,2,20,ABS
+sum of the run,alm_pygcms|PVCj_50_pyQ_600_R1_20240806_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,10,20,PS
+separate products,alm_pygcms|PVCj_50_pyQ_600_R1_20240806_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC
+both,alm_pygcms|PVCj_50_pyQ_600_R1_20240806_2shot|PVC (code PVCj),Université Laval (Gigault),PVC,1,20,PVC

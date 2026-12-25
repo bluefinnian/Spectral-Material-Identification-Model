@@ -175,6 +175,29 @@ def techniques():
     return out | dict(wx_all=len(w), wx_named=int(n.sum()), wx_right=int((n & (w.rank_elements == 1)).sum()), wx_first=int((w["rank"] == 1).sum()), wx_bare=int((w.answer != "ABSTAIN").sum()))
 
 
+def more_numbers():
+    """Density and CHNS as a second measurement, whole pyrolysis runs, and near-infrared from laboratories the tool had never seen."""
+    v = pd.read_csv(ROOT / "results/values_second.csv")
+    v = v[~v.mixed]
+    g = v.groupby(["channel", "second", "plastic"]).agg(spectra=("spectra", "first"), a=("alone_first", "mean"), b=("both_first", "mean"), a3=("alone_three", "mean"), b3=("both_three", "mean")).reset_index()
+    m = g.groupby(["channel", "second"]).agg(plastics=("plastic", lambda p: ", ".join(p)), spectra=("spectra", "sum"), a=("a", "mean"), b=("b", "mean"), a3=("a3", "mean"), b3=("b3", "mean")).reset_index()
+    head = ["Right one first: alone", "with the number", "In the first three: alone", "with the number"]
+    out = dict(nu_table=md([(r.channel, r.second, r.plastics, f"{r.spectra:,}", P(r.a), f"**{P(r.b)}**", P(r.a3), P(r.b3)) for r in m.itertuples()], ["Spectrum", "Number", "Plastics", "Held-out spectra"] + head))
+    k = g[(g.channel == "raman") & (g.second == "density")].set_index("plastic")
+    out |= {f"nu_{c}_{w}": P(k.loc[c, w]) for c in ("PET", "PP", "PVC") for w in "ab"}
+    t, u = (pd.read_csv(ROOT / f"results/pyrolysis_runs{s}.csv") for s in ("", "_uncleaned"))
+    row = lambda n, r: (n, len(r), int(r.compared.median()), f"**{P((r['rank'] == 1).mean())}**", P((r["rank"] <= 5).mean()), P((r["rank"] <= 10).mean()))
+    out["py_runs"] = md([row(w, t[t.way == w]) for w in ("sum of the run", "separate products", "both")] + [row("both, impurities of the set-up left in", u[u.way == "both"])], ["What is compared", "Runs", "Plastics to choose from", "Right one first", "In the first five", "In the first ten"])
+    s = pd.read_csv(ROOT / "results/pyrolysis_second.csv")
+    s = s.assign(a=s.alone == 1, b=s.both == 1, a5=s.alone <= 5, b5=s.both <= 5).groupby(["second", "run"])[["a", "b", "a5", "b5"]].mean().reset_index().groupby("second")
+    out["py_second"] = md([(k, len(r), P(r.a.mean()), f"**{P(r.b.mean())}**", P(r.a5.mean()), P(r.b5.mean())) for k, r in s], ["Number", "Runs", "Right one first: run alone", "with the number", "In the first five: run alone", "with the number"])
+    n = pd.read_csv(ROOT / "results/near_infrared.csv")
+    n["named"] = n.answer != "ABSTAIN"
+    h, f = n[(n.source == "nir_hsi_types") & n.taught], n[(n.source == "nir_farm_film") & n.taught]
+    x = n[~n.taught]
+    return out | dict(nir_n=len(h), nir_first=int((h["rank"] == 1).sum()), nir_named=int(h.named.sum()), nir_right=int((h.answer == h.plastic).sum()), nir_film=len(f), nir_film_first=int((f["rank"] == 1).sum()), nir_film_named=int(f.named.sum()), nir_x=len(x), nir_x_named=int(x.named.sum()))
+
+
 def molecules(seed):
     from .molecules import interval
     lab = {"EI": "Mass spectrum, GC-MS type (EI)", "MS/MS": "Mass spectrum, MS/MS", "13C": "13C NMR", "1H": "1H NMR"}
@@ -263,7 +286,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= techniques() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= techniques() | more_numbers() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

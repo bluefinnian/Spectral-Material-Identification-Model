@@ -1,0 +1,72 @@
+record_id,source,specimen,plastic,sample,taught,answer,best,search,rank,with_density_first,with_density_three,compared
+nir_farm_film-00024,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,iron oxide,PE,3.0,0.0,1.0,11.0
+nir_farm_film-00025,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+nir_farm_film-00026,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,iron oxide,PE,5.0,0.0,1.0,11.0
+nir_farm_film-00027,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,quartz,PE,2.0,1.0,1.0,11.0
+nir_farm_film-00028,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,iron oxide,iron oxide,4.0,0.0,1.0,11.0
+nir_farm_film-00029,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,iron oxide,PE,4.0,0.1,1.0,11.0
+nir_farm_film-00030,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,iron oxide,PE,3.0,0.0,1.0,11.0
+nir_farm_film-00031,nir_farm_film,LDPE1,PE,"black film 1, 20 µm",True,ABSTAIN,iron oxide,iron oxide,2.0,0.0,1.0,11.0
+nir_farm_film-00032,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,iron oxide,5.0,0.0,1.0,11.0
+nir_farm_film-00033,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,talc,5.0,0.0,1.0,11.0
+nir_farm_film-00034,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,PE,5.0,0.0,1.0,11.0
+nir_farm_film-00035,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,talc,3.0,0.0,1.0,11.0
+nir_farm_film-00036,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,iron oxide,4.0,0.0,1.0,11.0
+nir_farm_film-00037,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,iron oxide,2.0,0.0,1.0,11.0
+nir_farm_film-00038,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,iron oxide,5.0,0.0,1.0,11.0
+nir_farm_film-00039,nir_farm_film,LDPE2,PE,"black film 2, 20 µm",True,ABSTAIN,iron oxide,iron oxide,3.0,0.0,1.0,11.0
+nir_hsi_types-00000,nir_hsi_types,PC standard,PC,PC standard,False,ABSTAIN,silicate glass,,,,,
+nir_hsi_types-00001,nir_hsi_types,HDPE standard,PE,HDPE standard,True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00002,nir_hsi_types,LDPE standard,PE,LDPE standard,True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00003,nir_hsi_types,UHMWPE standard,PE,UHMWPE standard,True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00004,nir_hsi_types,PP standard,PP,PP standard,True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00005,nir_hsi_types,PET standard,PET,PET standard,True,PET,PET,PET,1.0,1.0,1.0,11.0
+nir_hsi_types-00006,nir_hsi_types,scene 2 PP 1,PP,"scene 2, PP, piece 1",True,PP,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00007,nir_hsi_types,scene 2 PP 2,PP,"scene 2, PP, piece 2",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00008,nir_hsi_types,scene 2 PP 3,PP,"scene 2, PP, piece 3",True,PP,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00013,nir_hsi_types,scene 2 PVC 1,PVC,"scene 2, PVC, piece 1",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00014,nir_hsi_types,scene 2 PVC 2,PVC,"scene 2, PVC, piece 2",True,ABSTAIN,PVC,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00015,nir_hsi_types,scene 2 PET 1,PET,"scene 2, PET, piece 1",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+nir_hsi_types-00016,nir_hsi_types,scene 2 ABS 1,ABS,"scene 2, ABS, piece 1",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00017,nir_hsi_types,scene 2 PE 1,PE,"scene 2, PE, piece 1",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00018,nir_hsi_types,scene 2 PE 2,PE,"scene 2, PE, piece 2",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00019,nir_hsi_types,scene 3 PP 1,PP,"scene 3, PP, piece 1",True,PP,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00020,nir_hsi_types,scene 3 PP 2,PP,"scene 3, PP, piece 2",True,PP,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00021,nir_hsi_types,scene 3 PP 3,PP,"scene 3, PP, piece 3",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00026,nir_hsi_types,scene 3 PVC 1,PVC,"scene 3, PVC, piece 1",True,ABSTAIN,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00027,nir_hsi_types,scene 3 PVC 2,PVC,"scene 3, PVC, piece 2",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00028,nir_hsi_types,scene 3 PET 1,PET,"scene 3, PET, piece 1",True,PET,PET,PET,1.0,1.0,1.0,11.0
+nir_hsi_types-00029,nir_hsi_types,scene 3 PET 2,PET,"scene 3, PET, piece 2",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+nir_hsi_types-00030,nir_hsi_types,scene 3 ABS 1,ABS,"scene 3, ABS, piece 1",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00031,nir_hsi_types,scene 3 PE 1,PE,"scene 3, PE, piece 1",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00032,nir_hsi_types,scene 3 PE 2,PE,"scene 3, PE, piece 2",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00033,nir_hsi_types,scene 3 PE 3,PE,"scene 3, PE, piece 3",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00034,nir_hsi_types,scene 3 PE 4,PE,"scene 3, PE, piece 4",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00035,nir_hsi_types,mixed scene PP 1,PP,"mixed scene, PP, piece 1",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00036,nir_hsi_types,mixed scene PP 2,PP,"mixed scene, PP, piece 2",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00037,nir_hsi_types,mixed scene PP 3,PP,"mixed scene, PP, piece 3",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+nir_hsi_types-00038,nir_hsi_types,mixed scene PP 4,PP,"mixed scene, PP, piece 4",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00039,nir_hsi_types,mixed scene PP 5,PP,"mixed scene, PP, piece 5",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00040,nir_hsi_types,mixed scene PP 6,PP,"mixed scene, PP, piece 6",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+nir_hsi_types-00047,nir_hsi_types,mixed scene PVC 1,PVC,"mixed scene, PVC, piece 1",True,ABSTAIN,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00048,nir_hsi_types,mixed scene PVC 2,PVC,"mixed scene, PVC, piece 2",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00049,nir_hsi_types,mixed scene PVC 3,PVC,"mixed scene, PVC, piece 3",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00050,nir_hsi_types,mixed scene PVC 4,PVC,"mixed scene, PVC, piece 4",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00051,nir_hsi_types,mixed scene PVC 5,PVC,"mixed scene, PVC, piece 5",True,ABSTAIN,PVC,PVC,1.0,1.0,1.0,11.0
+nir_hsi_types-00052,nir_hsi_types,mixed scene PET 1,PET,"mixed scene, PET, piece 1",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+nir_hsi_types-00053,nir_hsi_types,mixed scene ABS 1,ABS,"mixed scene, ABS, piece 1",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00054,nir_hsi_types,mixed scene ABS 2,ABS,"mixed scene, ABS, piece 2",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00055,nir_hsi_types,mixed scene ABS 3,ABS,"mixed scene, ABS, piece 3",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00056,nir_hsi_types,mixed scene ABS 4,ABS,"mixed scene, ABS, piece 4",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00057,nir_hsi_types,mixed scene ABS 5,ABS,"mixed scene, ABS, piece 5",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00058,nir_hsi_types,mixed scene ABS 6,ABS,"mixed scene, ABS, piece 6",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00059,nir_hsi_types,mixed scene ABS 7,ABS,"mixed scene, ABS, piece 7",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00060,nir_hsi_types,mixed scene ABS 8,ABS,"mixed scene, ABS, piece 8",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00061,nir_hsi_types,mixed scene ABS 9,ABS,"mixed scene, ABS, piece 9",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00062,nir_hsi_types,mixed scene ABS 10,ABS,"mixed scene, ABS, piece 10",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00063,nir_hsi_types,mixed scene ABS 11,ABS,"mixed scene, ABS, piece 11",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00064,nir_hsi_types,mixed scene ABS 12,ABS,"mixed scene, ABS, piece 12",False,ABSTAIN,PS,,,,,
+nir_hsi_types-00065,nir_hsi_types,mixed scene PE 1,PE,"mixed scene, PE, piece 1",True,PE,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00066,nir_hsi_types,mixed scene PE 2,PE,"mixed scene, PE, piece 2",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00067,nir_hsi_types,mixed scene PE 3,PE,"mixed scene, PE, piece 3",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+nir_hsi_types-00068,nir_hsi_types,mixed scene PE 4,PE,"mixed scene, PE, piece 4",True,PE,PE,PE,1.0,1.0,1.0,11.0

@@ -432,7 +432,7 @@ Infrared's first-five figure is low because of one source of particles on a filt
 - **Pairs with a GC-MS type spectrum have about 50 test pairs each, too few to trust.** They have no trained model and never give a name. A first version did train one, on development pairs in which the GC-MS library mostly lacked the molecule. It fell from 80 to 57 % with 1H and rose from 81 to 90 % with 13C. I then applied the rule already used for GC-MS alone, that the laboratory holding most of the library asks no questions. It leaves about 25 usable development pairs, so the plain sum is used instead. That is a second look at these test pairs. The two pairs with 13C were also run again under that rule, because one contributor holds over half of the 13C library.
 - The plastics numbers reuse held-out records that were already scored above, with nothing changed in the method.
 
-## More techniques: refractive index, EELS, WAXS, pyrolysis averages
+## More techniques: refractive index, EELS, DMA, evolved gases, WAXS
 
 These were added for a second measurement, not for a name. Each record is compared with the records of all other laboratories. Nothing is trained.
 
@@ -445,11 +445,14 @@ These were added for a second measurement, not for a name. Each record is compar
 | EELS, core loss | the curve | 56 / 12 | 31 | **25 %** (14 to 39) | 57 % | 62 % |  |
 | EELS, core loss | the curve and the elements | 16 / 5 | 2 | **44 %** (0 to 71) | 100 % | 100 % | 38 % |
 | EELS, low loss | the curve | 37 / 10 | 46 | **30 %** (11 to 52) | 51 % | 59 % |  |
-| Py-GC-MS, average of the run | the curve | 6 / 1 | 60 | **50 %** | 83 % | 100 % |  |
+| Py-GC-MS, average of the run | the curve | 57 / 8 | 61 | **21 %** (5 to 42) | 60 % | 86 % |  |
+| DMA | the curve | 20 / 3 | 24 | **70 %** (0 to 100) | 80 % | 80 % |  |
+| Evolved gas, infrared | the curve | 38 / 5 | 14 | **68 %** (45 to 84) | 95 % | 97 % |  |
 
 - **The elements plus one refractive index value are a strong pair for inorganic solids.** The table's rows with elements count only materials that share their elements with another material on the list. Where no other material has the same elements, the elements have already settled it. The elements were taken from the formula, so this assumes that EDS or XRF found exactly the right ones, which it often doesn't (see the EDS section). A single value from a refractometer does as well here as the whole curve.
 - **EELS alone gives a shortlist.** The records share few materials, so its rows are thin.
-- **Pyrolysis averages can be tested on polystyrene only.** It is the one plastic that two laboratories measured, 6 runs in all. One of the two overloaded its detector in about a quarter of the scans, so this row is shaky.
+- **DMA and evolved gases are thin.** The DMA records that can be tested are nearly all PLA. The evolved gas spectra come from one laboratory, so other samples stand in for other laboratories and the row is optimistic.
+- The pyrolysis row is the plain comparison of summed spectra. A better way is in the next section.
 
 **Refractive index beside an infrared or Raman spectrum.** Four plastics have an index at 589 nm from two or more laboratories. The index of one laboratory is weighed against the others' values. The filter source is left out, because there the spectrum shows the filter.
 
@@ -467,6 +470,45 @@ This says little yet. The spectra alone were already right on most of these. The
 **WAXS goes through the diffraction search.** On 102 gypsum board patterns of one laboratory, with the elements given, the tool named 97 and was right on 97. Without the elements it ranked the right phase first on 102 and named 0. The right phase here is gypsum or the hemihydrate, read from the pattern's own first line, because many of the deposit's names contradict the pattern. So this checks that the search agrees with that line. It covers one mineral system and is a demonstration.
 
 Atomic emission (LIBS, glow discharge) gives elements, which go in with `--elements`. UV-Vis, MALDI-TOF and GPC describe a sample and have no route here. Auger, atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no usable open data, or describe one specimen and not a material.
+
+## A second number: density and CHNS
+
+A density or an elemental analysis cannot name a plastic, but it can settle a shortlist. Here each held-out spectrum is joined with the number that yet another laboratory measured on the same plastic. Densities are compared with the values of the other laboratories, analyses with the composition calculated from the repeat unit. The rows average over plastics, so a plastic with many spectra doesn't dominate.
+
+| Spectrum | Number | Plastics | Held-out spectra | Right one first: alone | with the number | In the first three: alone | with the number |
+|---|---|---|---|---|---|---|---|
+| infrared | CHNS | PE, PP, PS | 2,131 | 99 % | **99 %** | 99 % | 99 % |
+| infrared | density | ABS, PA, PC, PE, PET, PP, PS, PVC | 2,283 | 88 % | **89 %** | 99 % | 99 % |
+| raman | CHNS | PE, PP, PS | 264 | 80 % | **85 %** | 93 % | 99 % |
+| raman | density | ABS, PA, PC, PE, PET, PP, PS, PVC | 383 | 84 % | **89 %** | 92 % | 99 % |
+| reflectance | CHNS | PE, PP, PS | 27 | 85 % | **91 %** | 92 % | 92 % |
+| reflectance | density | PE, PET, PP, PS, PVC | 41 | 78 % | **80 %** | 91 % | 91 % |
+
+- **A density helps Raman most.** With it, PET rises from 49 % to 78 % and PP from 58 % to 72 %. Infrared is already right on most of these plastics.
+- **It can also mislead.** PVC falls from 86 % to 71 %, because its density depends on the recipe and only two laboratories gave one. Glass fibre, plasticiser and foam shift a density too, and those samples are left out of the table.
+- **These plastics are the easy ones, because they have a reference value.** PLA, PTFE and silicone have no usable density in the library and get an average chance. So a wrong candidate without a value is pushed down, and that flatters the scores.
+- CHNS cannot separate PE from PP, nor PA6 from PA66, because they have the same composition. It was measured on PE, PP and PS only, among the plastics tested here.
+- The least spread assumed for a density (0.02 g/cm3) was chosen before the first run and not changed after it.
+
+**Whole pyrolysis runs.** Instead of naming each product, the tool can compare a run with whole runs of other laboratories:
+
+| What is compared | Runs | Plastics to choose from | Right one first | In the first five | In the first ten |
+|---|---|---|---|---|---|
+| sum of the run | 57 | 9 | **26 %** | 65 % | 91 % |
+| separate products | 57 | 9 | **44 %** | 88 % | 100 % |
+| both | 57 | 9 | **46 %** | 93 % | 100 % |
+| both, impurities of the set-up left in | 57 | 9 | **37 %** | 91 % | 100 % |
+
+Matching the separate products beats matching the sum. With only 9 to 20 plastics to choose from, a place in the first ten says little. The last row shows what happens when nobody removes the peaks that also turn up in runs of other plastics. With a number from another laboratory:
+
+| Number | Runs | Right one first: run alone | with the number | In the first five: run alone | with the number |
+|---|---|---|---|---|---|
+| CHNS | 32 | 44 % | **74 %** | 94 % | 99 % |
+| density | 48 | 44 % | **85 %** | 94 % | 100 % |
+
+A run with a density is the strongest new pair, but it rests on three laboratories and a few plastics, and the caution about reference values applies here as well.
+
+**Near-infrared on two new sets, one look.** The reflectance identifier was run as built, on spectra it had never seen. On 40 pieces from a sorting laboratory it ranked the right plastic first on 39, named 21 and was right on 21 of those. It also met 15 spectra of plastics it was never taught (ABS and PC) and named 0 of them. Thin black farm film defeated it: right first on 1 of 16, and named 0.
 
 ### Ruled out
 
@@ -689,7 +731,8 @@ python -m ident.identify --ir blend.csv --components PE,PP
 python -m ident.identify --xrd pattern.xy --elements Ti,O
 python -m ident.identify --gcms product.txt
 python -m ident.identify --index 2.61 --elements Ti,O
-python -m ident.identify --raman film.txt --index 1.49
+python -m ident.identify --raman film.txt --density 1.19 --index 1.49
+python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --chns C=60,H=8.1,N=0
 python -m ident.identify --msms scan.txt --precursor 279.159
 python -m ident.identify --c13 "171.1 60.4 21.0 14.2" --solvent CDCl3
 python -m ident.identify --dsc run.csv --mass 5.2 --rate 10 --exo down

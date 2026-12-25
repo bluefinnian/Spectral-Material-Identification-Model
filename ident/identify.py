@@ -234,9 +234,9 @@ def show_molecules(r):
 def techniques(a):
     """Refractive index, EELS and pyrolysis averages: a shortlist each, narrowed by the elements when they are given."""
     known, out = a.elements.split(",") if a.elements else None, {}
-    if not (a.index or a.eels or a.eels_low or a.pygcms):
+    if not (a.index or a.eels or a.eels_low or a.pygcms or a.pyproducts or a.dma or a.gas or a.density or a.chns):
         return out
-    from . import molecules as M, techniques as T
+    from . import molecules as M, pyrolysis_runs as R, techniques as T
     find = T.Finder()
     if a.index:
         try:
@@ -244,20 +244,45 @@ def techniques(a):
             out["index"] = find("Optical constants (n, k)", float(n), float(w), known) | dict(value=float(n))
         except ValueError:
             out["index"] = find("Optical constants (n, k)", *read_file(a.index), known)
-    for k, t in (("eels", "EELS, core loss"), ("eels_low", "EELS, low loss")):
+    for k, t in (("eels", "EELS, core loss"), ("eels_low", "EELS, low loss"), ("dma", "DMA"), ("gas", "Evolved gas, infrared")):
         if getattr(a, k):
-            out[k] = find(t, *read_file(getattr(a, k)), known)
-    if a.pygcms:
-        out["pygcms"] = find("Py-GC-MS, average of the run", *M.read_peaks(a.pygcms))
+            out[k] = find(t, *read_file(getattr(a, k)), known if k.startswith("eels") else None)
+    if a.pygcms or a.pyproducts:
+        lists = [M.read_peaks(v + "\n") for v in re.split(r"\n\s*\n", Path(a.pyproducts).read_text(errors="replace").strip())] if a.pyproducts else None
+        out["pygcms"] = dict(answer="ABSTAIN", reason="a pyrolysis run narrows the list and does not name", ranked=R.find(find.b["runs"], M.read_peaks(a.pygcms) if a.pygcms else None, lists))
+    n = numbers(a)
+    if n:
+        if out.get("pygcms"):
+            out["pygcms"]["with_numbers"] = with_numbers([(c["name"], c["share"]) for c in out["pygcms"]["ranked"]], n)
+        elif not (a.ir or a.raman or a.reflectance or a.dsc or a.tga) and set(n) - {"refractive index"}:
+            every = sorted({*find.b["densities"].cls, *find.b["compositions"].cls})
+            out["numbers"] = dict(answer="ABSTAIN", reason=" and ".join(n) + " cannot name a plastic; only plastics with a published value can be told apart", ranked=[dict(name=c, share=p) for c, p in with_numbers([(c, 1.) for c in every], n)[:10]])
     return out
 
 
-def with_index(ranked, n):
-    """The ranked plastics of the spectra, weighed again by one refractive index. Only the order changes: it does not make an answer."""
-    from . import techniques as T
-    names, p = [c for c, _ in ranked], np.array([v for _, v in ranked])
-    L, _ = T.weigh(n, T.Finder().b["plastics"], names)
-    p = p * L
+def numbers(a):
+    """The single values given: {name: value}."""
+    out = {}
+    try:
+        out["refractive index"] = float((a.index or "").split("@")[0])
+    except ValueError:
+        pass
+    if a.density:
+        out["density"] = a.density
+    if a.chns:
+        v = {e: float(x) for e, x in re.findall(r"([CHNSO])\s*[=:]?\s*(\d+\.?\d*)", a.chns)}
+        if not set(v) & set("CHN"):
+            raise ValueError(f"{a.chns}: give at least one of C, H and N in weight per cent, for example C=85.6,H=14.4")
+        out["CHNS"] = v
+    return out
+
+
+def with_numbers(ranked, n):
+    """Ranked plastics, weighed again by a refractive index, a density or an elemental analysis. Only the order changes: it does not make an answer."""
+    from . import techniques as T, values as V
+    b, names, p = T.Finder().b, [c for c, _ in ranked], np.array([v for _, v in ranked], float)
+    for k, v in n.items():
+        p = p * (T.weigh(v, b["plastics"], names)[0] if k == "refractive index" else V.density_likelihood(v, b["densities"], names) if k == "density" else V.chns_likelihood(v, b["compositions"], b["chns_spread"], names))
     return [(names[i], round(float(p[i] / p.sum()), 3)) for i in np.argsort(-p)]
 
 
@@ -266,7 +291,12 @@ def show_techniques(r):
     for k, a in r.items():
         L.append(f"{k}: no name ({a['reason']})" + (f"; the {len(a['ranked'])} closest:" if a["ranked"] else ""))
         for c in a["ranked"]:
+            if "likeness" not in c:
+                L.append(f"  {c['name']} {c['share']:.0%}")
+                continue
             L.append(f"  {c['name']}" + (f" {c['formula']}" if c["formula"] and c["formula"] != c["name"] else "") + f"  likeness {c['likeness']}  [{str(c['publication'] or c['authors'])[:90]}, {c['source']} ({c['licence']})]")
+        if "with_numbers" in a:
+            L.append("  with the numbers given: " + ", ".join(f"{c} {p:.0%}" for c, p in a["with_numbers"][:5]) + " (order only)")
     return "\n".join(L)
 
 
@@ -279,8 +309,8 @@ def show(r):
         L.append("  " + "; ".join(f"{k} says {' or '.join(v)}" for k, v in c["say"].items()) + f". Repeat the {c['repeat']} measurement.")
     if r["ranked"]:
         L.append(("  most likely: " if r["status"] == "ABSTAIN" else "  ranked: ") + ", ".join(f"{a} {p:.0%}" for a, p in r["ranked"]))
-    if "with_index" in r:
-        L.append("  with the refractive index: " + ", ".join(f"{a} {p:.0%}" for a, p in r["with_index"]) + " (order only, it does not make an answer)")
+    if "with_numbers" in r:
+        L.append("  with the " + " and ".join(r["numbers"]) + ": " + ", ".join(f"{a} {p:.0%}" for a, p in r["with_numbers"]) + " (order only, it does not make an answer)")
     if "mixture" in r:
         L.append("  mixture: " + ", ".join(f"{c['component']} {c['signal_share']:.0%} ({c['interval_90'][0]:.0%} to {c['interval_90'][1]:.0%})" for c in r["mixture"]["components"]) + " of the signal, not weight")
     for k, a in r["per_channel"].items():
@@ -329,6 +359,9 @@ def main(argv=None):
     p.add_argument("--c13", metavar="LIST", help="13C shifts in ppm: a file with one per line, or \"128.4 127.9 40.4\""); p.add_argument("--h1", metavar="LIST", help="1H shifts in ppm, one per multiplet")
     p.add_argument("--index", metavar="N", help="refractive index: one value such as 1.49 (at 589 nm, or give 1.49@633), or a file with wavelength and n"); p.add_argument("--eels", metavar="FILE", help="EELS core-loss spectrum: eV and counts")
     p.add_argument("--eels-low", metavar="FILE", help="EELS low-loss spectrum"); p.add_argument("--pygcms", metavar="LIST", help="mass spectrum summed over a whole pyrolysis GC-MS run")
+    p.add_argument("--pyproducts", metavar="FILE", help="mass spectra of the single peaks of that run, best with --pygcms: one peak list after the other, a blank line between them")
+    p.add_argument("--dma", metavar="FILE", help="DMA: temperature in C and storage modulus in MPa"); p.add_argument("--gas", metavar="FILE", help="infrared spectrum of the gas given off on heating: cm-1 and absorbance")
+    p.add_argument("--density", type=float, help="g/cm3; weighs the shortlist of a plastic again"); p.add_argument("--chns", metavar="LIST", help="elemental analysis in weight per cent, for example C=85.6,H=14.4,N=0; also weighs the shortlist again")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
     a = p.parse_args(argv)
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
@@ -347,8 +380,9 @@ def main(argv=None):
         r["molecules"] = mol
     if more:
         r["techniques"] = more
-        if isinstance(more.get("index", {}).get("value"), float) and r["ranked"]:
-            r["with_index"] = with_index(r["ranked"], more["index"]["value"])
+    n = numbers(a)
+    if n and r["ranked"]:
+        r["numbers"], r["with_numbers"] = n, with_numbers(r["ranked"], n)
     print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show(r), show_techniques(more), show_molecules(mol)) if v))
     return 0
 
