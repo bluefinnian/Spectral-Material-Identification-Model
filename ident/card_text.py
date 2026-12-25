@@ -248,6 +248,26 @@ Infrared's first-five figure is low because of one source of particles on a filt
 - **Pairs with a GC-MS type spectrum have about 50 test pairs each, too few to trust.** They have no trained model and never give a name. A first version did train one, on development pairs in which the GC-MS library mostly lacked the molecule. It fell from 80 to 57 % with 1H and rose from 81 to 90 % with 13C. I then applied the rule already used for GC-MS alone, that the laboratory holding most of the library asks no questions. It leaves about 25 usable development pairs, so the plain sum is used instead. That is a second look at these test pairs. The two pairs with 13C were also run again under that rule, because one contributor holds over half of the 13C library.
 - The plastics numbers reuse held-out records that were already scored above, with nothing changed in the method.
 
+## More techniques: refractive index, EELS, WAXS, pyrolysis averages
+
+These were added for a second measurement, not for a name. Each record is compared with the records of all other laboratories. Nothing is trained.
+
+{{tech}}
+
+- **The elements plus one refractive index value are a strong pair for inorganic solids.** The table's rows with elements count only materials that share their elements with another material on the list. Where no other material has the same elements, the elements have already settled it. The elements were taken from the formula, so this assumes that EDS or XRF found exactly the right ones, which it often doesn't (see the EDS section). A single value from a refractometer does as well here as the whole curve.
+- **EELS alone gives a shortlist.** The records share few materials, so its rows are thin.
+- **Pyrolysis averages can be tested on polystyrene only.** It is the one plastic that two laboratories measured, 6 runs in all. The products of a second laboratory's pure plastics could not be used, because their spectra are overloaded.
+
+**Refractive index beside an infrared or Raman spectrum.** Four plastics have an index at 589 nm from two or more laboratories. The index of one laboratory is weighed against the others' values. The filter source is left out, because there the spectrum shows the filter.
+
+{{tech_index}}
+
+This says little yet. The spectra alone were already right on most of these. The library has no index at 589 nm for PE, PP, PA, ABS or PTFE, so for those an index changes nothing. PS and PC lie within 0.01 of each other, so it cannot separate them. The tool shows the re-weighed order beside the answer and never turns it into an answer. The least spread assumed for a plastic (0.01) was set after a first run was too sure of silicone.
+
+**WAXS goes through the diffraction search.** On {{wx_all}} gypsum board patterns of one laboratory, {{wx}} have the first line that their label calls for. With the elements given, the tool named {{wx_named}} of these and was right on {{wx_right}}. Without the elements it ranked the right phase first on {{wx_first}} and named {{wx_bare}}. The other {{wx_rest}} show the other calcium sulfate, so their labels are in doubt and they are not scored. This is one mineral system and a demonstration.
+
+Atomic emission (LIBS, glow discharge) gives elements, which go in with `--elements`. UV-Vis, MALDI-TOF and GPC describe a sample and have no route here. Auger, atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no usable open data, or describe one specimen and not a material.
+
 ### Ruled out
 
 XRF (1,310 spectra) and XPS (406) are in the corpus now, but hardly any material in them comes from a second source, so an identifier could not be tested. X-ray absorption has 116 spectra. Micrographs were dropped as a category. Near-infrared and metal DSC come from too few sources to test.
@@ -350,6 +370,8 @@ python -m ident.identify --ir film.csv --raman film.txt
 python -m ident.identify --ir blend.csv --components PE,PP
 python -m ident.identify --xrd pattern.xy --elements Ti,O
 python -m ident.identify --gcms product.txt
+python -m ident.identify --index 2.61 --elements Ti,O
+python -m ident.identify --raman film.txt --index 1.49
 python -m ident.identify --msms scan.txt --precursor 279.159
 python -m ident.identify --c13 "171.1 60.4 21.0 14.2" --solvent CDCl3
 python -m ident.identify --dsc run.csv --mass 5.2 --rate 10 --exo down

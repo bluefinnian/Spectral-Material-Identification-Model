@@ -35,7 +35,7 @@ def verdict(products, L):
 
 def main():
     d = pd.read_parquet(DATA / "ms.parquet")
-    e = d.merge(pd.read_csv(DATA / "molecules_ms.csv"), on="record_id")
+    e = d.merge(pd.read_csv(ROOT / "splits/molecules_ms.csv"), on="record_id")
     e = e[(e.family == "EI") & (e.inchikey14.fillna("") != "")]
     p = d[(d.source_id == "alm_pygcms") & ~d.accession.str.endswith(":run")].assign(part="query")
     S = Spectra("EI", pd.concat([e[~too_heavy(e)], p], ignore_index=True))

@@ -11,9 +11,10 @@ python -m ident.identify --ir film.csv --dsc run.csv --mass 5.2 --rate 10 --exo 
 python -m ident.identify --xrd pattern.xy --elements Ti,O
 python -m ident.identify --msms peaks.txt --precursor 195.0877     # mass spectra and NMR name a molecule
 python -m ident.identify --gcms peaks.txt --c13 "128.4 129.4 130.2 133.7 172.7" --h1 "8.12 7.62 7.48"
+python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS: a shortlist
 ```
 
-It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl` and `models/molecules.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
+It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum or the average of a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten it. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
 
 ```
 jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
@@ -27,6 +28,7 @@ python -m agents.eds_measured && python -m ident.eds_corpus
 python -m ident.miller miller_2022.parquet       # one look at a Raman library nothing was trained on
 for f in EI MS/MS 13C 1H; do python -m ident.molecules $f; done
 for p in 13C+1H MS/MS+13C MS/MS+1H EI+13C EI+1H EI+MS/MS materials; do python -m ident.pairs $p; done     # one technique against two
+python -m ident.techniques; python -m ident.techniques build      # refractive index, EELS, WAXS, pyrolysis averages
 python -m ident.molecules build && python -m ident.pyrolysis
 python -m ident.build && python -m ident.figures && python -m ident.card
 ```

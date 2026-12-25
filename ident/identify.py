@@ -231,6 +231,45 @@ def show_molecules(r):
     return "\n".join(L)
 
 
+def techniques(a):
+    """Refractive index, EELS and pyrolysis averages: a shortlist each, narrowed by the elements when they are given."""
+    known, out = a.elements.split(",") if a.elements else None, {}
+    if not (a.index or a.eels or a.eels_low or a.pygcms):
+        return out
+    from . import molecules as M, techniques as T
+    find = T.Finder()
+    if a.index:
+        try:
+            n, w = (a.index.split("@") + ["589.3"])[:2]
+            out["index"] = find("Optical constants (n, k)", float(n), float(w), known) | dict(value=float(n))
+        except ValueError:
+            out["index"] = find("Optical constants (n, k)", *read_file(a.index), known)
+    for k, t in (("eels", "EELS, core loss"), ("eels_low", "EELS, low loss")):
+        if getattr(a, k):
+            out[k] = find(t, *read_file(getattr(a, k)), known)
+    if a.pygcms:
+        out["pygcms"] = find("Py-GC-MS, average of the run", *M.read_peaks(a.pygcms))
+    return out
+
+
+def with_index(ranked, n):
+    """The ranked plastics of the spectra, weighed again by one refractive index. Only the order changes: it does not make an answer."""
+    from . import techniques as T
+    names, p = [c for c, _ in ranked], np.array([v for _, v in ranked])
+    L, _ = T.weigh(n, T.Finder().b["plastics"], names)
+    p = p * L
+    return [(names[i], round(float(p[i] / p.sum()), 3)) for i in np.argsort(-p)]
+
+
+def show_techniques(r):
+    L = []
+    for k, a in r.items():
+        L.append(f"{k}: no name ({a['reason']})" + (f"; the {len(a['ranked'])} closest:" if a["ranked"] else ""))
+        for c in a["ranked"]:
+            L.append(f"  {c['name']}" + (f" {c['formula']}" if c["formula"] and c["formula"] != c["name"] else "") + f"  likeness {c['likeness']}  [{str(c['publication'] or c['authors'])[:90]}, {c['source']} ({c['licence']})]")
+    return "\n".join(L)
+
+
 def show(r):
     L = [f"{r['answer']}" + (f"  ({r['ranked'][0][1]:.0%}{', weak: below even odds' if r['ranked'][0][1] < .5 else ''})" if r["status"] == "ANSWER" and r["ranked"] else "")]
     if "reason" in r:
@@ -240,6 +279,8 @@ def show(r):
         L.append("  " + "; ".join(f"{k} says {' or '.join(v)}" for k, v in c["say"].items()) + f". Repeat the {c['repeat']} measurement.")
     if r["ranked"]:
         L.append(("  most likely: " if r["status"] == "ABSTAIN" else "  ranked: ") + ", ".join(f"{a} {p:.0%}" for a, p in r["ranked"]))
+    if "with_index" in r:
+        L.append("  with the refractive index: " + ", ".join(f"{a} {p:.0%}" for a, p in r["with_index"]) + " (order only, it does not make an answer)")
     if "mixture" in r:
         L.append("  mixture: " + ", ".join(f"{c['component']} {c['signal_share']:.0%} ({c['interval_90'][0]:.0%} to {c['interval_90'][1]:.0%})" for c in r["mixture"]["components"]) + " of the signal, not weight")
     for k, a in r["per_channel"].items():
@@ -278,7 +319,7 @@ def main(argv=None):
         p.add_argument("--" + f, metavar="FILE")
     p.add_argument("--ir-kind", choices=("auto", "absorbance", "transmittance"), default="auto")
     p.add_argument("--components", help="materials known to be in the sample, for example PE,PP; the infrared shares are then fitted for these alone")
-    p.add_argument("--elements", help="the main elements of a diffraction sample, for example Ti,O (from EDS or XRF); without them a pattern gives candidates and no name")
+    p.add_argument("--elements", help="the main elements of the sample, for example Ti,O (from EDS or XRF); without them a diffraction pattern gives candidates and no name")
     p.add_argument("--wavelength", type=float, help="of the diffraction pattern in angstrom; Cu K-alpha if left out")
     p.add_argument("--mass", type=float, help="DSC sample mass, mg"); p.add_argument("--rate", type=float, help="DSC heating or cooling rate, K/min")
     p.add_argument("--exo", choices=("up", "down"), help="which way exotherms point in the DSC file"); p.add_argument("--segment", choices=("heating", "cooling"))
@@ -286,13 +327,16 @@ def main(argv=None):
     p.add_argument("--gcms", metavar="LIST", help="electron-impact mass spectrum (GC-MS): a file with m/z and height per line")
     p.add_argument("--msms", metavar="LIST", help="MS/MS spectrum, same format; give --precursor"); p.add_argument("--precursor", type=float, help="precursor m/z of the MS/MS spectrum"); p.add_argument("--negative", action="store_true", help="MS/MS in negative mode")
     p.add_argument("--c13", metavar="LIST", help="13C shifts in ppm: a file with one per line, or \"128.4 127.9 40.4\""); p.add_argument("--h1", metavar="LIST", help="1H shifts in ppm, one per multiplet")
+    p.add_argument("--index", metavar="N", help="refractive index: one value such as 1.49 (at 589 nm, or give 1.49@633), or a file with wavelength and n"); p.add_argument("--eels", metavar="FILE", help="EELS core-loss spectrum: eV and counts")
+    p.add_argument("--eels-low", metavar="FILE", help="EELS low-loss spectrum"); p.add_argument("--pygcms", metavar="LIST", help="mass spectrum summed over a whole pyrolysis GC-MS run")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
     a = p.parse_args(argv)
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
     files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga, xrd=a.xrd).items() if v}
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
-    if mol and not files:
-        print(json.dumps(dict(molecules=mol), indent=1, default=str) if a.json else show_molecules(mol))
+    more = techniques(a)
+    if (mol or more) and not files:
+        print(json.dumps(dict(molecules=mol, techniques=more), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_techniques(more), show_molecules(mol)) if v))
         return 0
     if not files:
         p.error("give at least one measurement")
@@ -301,7 +345,11 @@ def main(argv=None):
                                  xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None))
     if mol:
         r["molecules"] = mol
-    print(json.dumps(r, indent=1, default=str) if a.json else show(r) + ("\n\n" + show_molecules(mol) if mol else ""))
+    if more:
+        r["techniques"] = more
+        if isinstance(more.get("index", {}).get("value"), float) and r["ranked"]:
+            r["with_index"] = with_index(r["ranked"], more["index"]["value"])
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show(r), show_techniques(more), show_molecules(mol)) if v))
     return 0
 
 

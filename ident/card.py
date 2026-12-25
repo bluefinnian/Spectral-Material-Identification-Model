@@ -162,6 +162,20 @@ def pairs(seed):
     return out
 
 
+def techniques():
+    """The added techniques, alone and with a second measurement."""
+    t = pd.read_csv(ROOT / "results/techniques_narrowing.csv")
+    rows = [(a.technique.replace("Optical constants (n, k)", "Refractive index"), a.used, f"{a.records} / {a.materials}", int(a.compared), f"**{P(a['first'])}**" + (CI([a.first_lo, a.first_hi]) if a.materials > 1 else ""), P(a.five), P(a.ten), "" if a.elements_alone != a.elements_alone else P(a.elements_alone)) for _, a in t.iterrows()]
+    out = dict(tech=md(rows, ["Technique", "Used", "Records / materials", "Materials to choose from", "Right one first (95 % interval)", "In the first five", "In the first ten", "By the elements alone"]))
+    s = pd.read_csv(ROOT / "results/techniques_index_second.csv")
+    s = s.groupby(["channel", "plastic"]).agg(labs=("laboratory", "size"), spectra=("spectra", "first"), alone=("alone_first", "mean"), both=("both_first", "mean"), three=("alone_three", "mean"), both3=("both_three", "mean")).reset_index()
+    out["tech_index"] = md([(a.channel, a.plastic, a.spectra, a.labs, P(a.alone), P(a.both), P(a.three), P(a.both3)) for a in s.itertuples()], ["Spectrum", "Plastic", "Held-out spectra", "Laboratories for the index", "Spectrum alone, first", "With the index, first", "Spectrum alone, first three", "With the index, first three"])
+    w = pd.read_csv(ROOT / "results/techniques_waxs.csv")
+    a = w[w.formula == w.lines]
+    n = a.answer_elements != "ABSTAIN"
+    return out | dict(wx_all=len(w), wx=len(a), wx_named=int(n.sum()), wx_right=int((n & (a.rank_elements == 1)).sum()), wx_rest=len(w) - len(a), wx_first=int((a["rank"] == 1).sum()), wx_bare=int((a.answer != "ABSTAIN").sum()))
+
+
 def molecules(seed):
     from .molecules import interval
     lab = {"EI": "Mass spectrum, GC-MS type (EI)", "MS/MS": "Mass spectrum, MS/MS", "13C": "13C NMR", "1H": "1H NMR"}
@@ -248,7 +262,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= techniques() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

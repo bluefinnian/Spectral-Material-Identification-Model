@@ -297,3 +297,15 @@ def test_a_tie_or_an_absent_molecule_is_not_a_hit():
     t = pd.DataFrame(dict(query=[0, 0, 1], molecule=["right", "x", "x"], right=[True, False, False]))
     z = p.place(t, [.5, .5, .9])
     assert z.place[0] == 1 and z.place[1] == 999
+
+
+def test_an_index_does_not_judge_a_plastic_it_has_no_value_for():
+    from ident import techniques as t
+    table = pd.DataFrame(dict(cls=["PMMA", "PMMA", "PS", "PS"], laboratory=list("abab"), n=[1.490, 1.492, 1.590, 1.591]))
+    L, _ = t.weigh(1.491, table, ["PMMA", "PS", "PE"])
+    assert L[0] > L[2] > L[1]
+
+
+def test_elements_ignore_what_xray_spectra_cannot_see():
+    from ident import techniques as t
+    assert t.elements("CaSO4.2H2O") == {"Ca", "S", "O"} and t.elements("(C8H8)n") == {"C"}
