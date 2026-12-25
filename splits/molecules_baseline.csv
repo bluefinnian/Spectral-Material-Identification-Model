@@ -1,0 +1,9 @@
+spectra,split,test spectra,molecules in the library,"best match is the right molecule, %"
+EI,grouped,778,8510,57.3
+EI,random (leaked),868,7558,65.4
+MS/MS,grouped,1000,7230,49.5
+MS/MS,random (leaked),1000,9575,63.5
+13C,grouped,1000,27694,85.1
+13C,random (leaked),1000,23645,85.1
+1H,grouped,1000,14274,71.0
+1H,random (leaked),1000,12880,72.8

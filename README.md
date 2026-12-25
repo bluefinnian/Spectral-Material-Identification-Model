@@ -62,6 +62,8 @@ python -m agents.alloys         # composition ranges, one citation per grade
 python -m agents.cod_snapshot   # measured crystal structures, about 2.5 GB over the network
 python -m agents.xrd_library    # SIMULATED diffraction library, about 35 minutes on four cores
 python -m agents.known_values   # published values, one row each
+python -m agents.molecules      # mass and NMR spectra of molecules, separate tables
+python -m agents.molecule_report
 python -m agents.document       # data/SOURCES.md, schema, label lists
 python -m agents.eda && python -m agents.splits && python -m agents.census
 python -m pytest -q
@@ -85,6 +87,10 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 | `data/alloys.csv` | 40 alloy grades |
 | `data/srm_anchors.csv` | certified NIST values to check instruments against, never training data |
 | `reports/unmapped_labels.csv` | every source label that fits no class |
+
+## Mass spectra and NMR spectra
+
+These identify molecules, not solid plastics, so they have their own tables: `corpus/molecules/ms.parquet`, `nmr.parquet`, `molecules.parquet` (with PubChem numbers) and `links.parquet` (which class goes with which monomer, additive or breakdown product). Every spectrum keeps its source, authors, licence and link. [reports/molecule_census.md](reports/molecule_census.md) says what there is and what is missing, `data/molecules/SOURCES.md` lists the licences, and `splits/molecules_*.csv` hold the splits. The spectra are not in git. nmrshiftdb2's licence asks that software relying on its data be open source.
 
 ## Records from papers
 

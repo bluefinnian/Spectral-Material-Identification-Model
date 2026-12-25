@@ -1,0 +1,343 @@
+match_on,material,relation,molecule
+raw name,^1-2-3-Trimethylbenzene,is the substance,"1,2,3-trimethylbenzene"
+raw name,^2-4-Diaminopyrimidine,is the substance,"2,4-diaminopyrimidine"
+raw name,^2-4Diamino6hydroxypyrim,is the substance,"2,4-diamino-6-hydroxypyrimidine"
+raw name,^2-6-Diaminopurine,is the substance,"2,6-diaminopurine"
+raw name,^2-Aminopurine,is the substance,2-aminopurine
+raw name,^2-Methylnaptha,is the substance,2-methylnaphthalene
+raw name,^4-3H-Pyrimidi,is the substance,4(3H)-pyrimidinone
+raw name,^5-Aminoorotic,is the substance,5-aminoorotic acid
+raw name,^5-Aminouracil,is the substance,5-aminouracil
+raw name,^5-Hydroxymethyluracil,is the substance,5-hydroxymethyluracil
+raw name,^5-Phenyl-1H-Tetr,is the substance,5-phenyl-1H-tetrazole
+raw name,^6-Cyanopurine,is the substance,6-cyanopurine
+raw name,^7-8-Benzoquino,is the substance,"7,8-benzoquinoline"
+raw name,^9-?Anthronitrile,is the substance,9-anthracenecarbonitrile
+raw name,^Acetylene_,is the substance,acetylene
+raw name,^Acridine,is the substance,acridine
+raw name,^Adenine,is the substance,adenine
+raw name,^Alizarin (?!crimson),is the substance,alizarin
+raw name,^Allylbenzene,is the substance,allylbenzene
+raw name,^Anthracene_,is the substance,anthracene
+raw name,^Anthrone,is the substance,anthrone
+raw name,^Antipyrine,is the substance,antipyrine
+raw name,%_?Dimethylformamide,is the substance,"N,N-dimethylformamide"
+raw name,%_?Propionitrile,is the substance,propionitrile
+raw name,%_1-CNbnzcyclo,is the substance,1-cyanobenzocyclobutene
+raw name,%_1-Decene,is the substance,1-decene
+raw name,%_1-Decyne,is the substance,1-decyne
+raw name,%_1-Heptene,is the substance,1-heptene
+raw name,%_1-Heptyne,is the substance,1-heptyne
+raw name,%_1-Hexene,is the substance,1-hexene
+raw name,%_1-Hexyne,is the substance,1-hexyne
+raw name,%_1-Nonene,is the substance,1-nonene
+raw name,%_1-Nonyne,is the substance,1-nonyne
+raw name,%_1-Octene,is the substance,1-octene
+raw name,%_1-Octyne,is the substance,1-octyne
+raw name,%_1-Pentene,is the substance,1-pentene
+raw name,%_2-Propanol,is the substance,2-propanol
+raw name,%_3-Hexyne,is the substance,3-hexyne
+raw name,%_4-Octyne,is the substance,4-octyne
+raw name,%_5-Decyne,is the substance,5-decyne
+raw name,%_Acetone,is the substance,acetone
+raw name,%_Acetonitrile,is the substance,acetonitrile
+raw name,%_Acrylonitril,is the substance,acrylonitrile
+raw name,%_Benzene|^Benzene_,is the substance,benzene
+raw name,%_BenzylAlcohol,is the substance,benzyl alcohol
+raw name,%_Benzylamine,is the substance,benzylamine
+raw name,%_Chloroform,is the substance,chloroform
+raw name,%_Cyclohexane,is the substance,cyclohexane
+raw name,%_Cyclopentane,is the substance,cyclopentane
+raw name,%_Decalin,is the substance,decalin
+raw name,%_Decane|^Decane_,is the substance,decane
+raw name,%_Ethanol,is the substance,ethanol
+raw name,%_Formaldehyde,is the substance,formaldehyde
+raw name,%_Heptane|^Heptane_,is the substance,heptane
+raw name,%_Methanol,is the substance,methanol
+raw name,%_Nonane|^Nonane_,is the substance,nonane
+raw name,%_Octane|^Octane_,is the substance,octane
+raw name,%_Pentane|^Pentane_,is the substance,pentane
+raw name,^Hexane_,is the substance,hexane
+raw name,%_Pyridine|^Pyridine_,is the substance,pyridine
+raw name,%_Pyrrole,is the substance,pyrrole
+raw name,%_cis-2-Heptene,is the substance,cis-2-heptene
+raw name,%_tran(s)?-2-Octene,is the substance,trans-2-octene
+raw name,%_tr(a)?ns?-5-Decene,is the substance,trans-5-decene
+raw name,%_Nitrobenzene|^Nitrobenzene_,is the substance,nitrobenzene
+raw name,^Benzopyrene,is the substance,benzo[a]pyrene
+raw name,^Biphenyl,is the substance,biphenyl
+raw name,^Butane_,is the substance,butane
+raw name,^Camphene,is the substance,camphene
+raw name,^Coronene,is the substance,coronene
+raw name,^Cytosine,is the substance,cytosine
+raw name,^Isocytosine,is the substance,isocytosine
+raw name,^DL-Alanine,is the substance,DL-alanine
+raw name,^L-Alanine,is the substance,L-alanine
+raw name,^Dibenzothioph,is the substance,dibenzothiophene
+raw name,^Dihydrouracil,is the substance,dihydrouracil
+raw name,^Dotriacontane,is the substance,dotriacontane
+raw name,^Hexatriacontane,is the substance,hexatriacontane
+raw name,^Ellagic,is the substance,ellagic acid
+raw name,^Ethane_,is the substance,ethane
+raw name,^Ethylbenzene,is the substance,ethylbenzene
+raw name,^Ethylene_MTG,is the substance,ethylene
+raw name,^Flavone,is the substance,flavone
+raw name,^Fl[uo]+ranthene,is the substance,fluoranthene
+raw name,^Fluorene,is the substance,fluorene
+raw name,^Gallic,is the substance,gallic acid
+raw name,^Glucose_|^D-Glucose$,is the substance,D-glucose
+raw name,^D-Galactose$,is the substance,D-galactose
+raw name,^2-Deoxy-D-glucose$,is the substance,2-deoxy-D-glucose
+raw name,^Glycine,is the substance,glycine
+raw name,^Guanine,is the substance,guanine
+raw name,^Hypoxanthine,is the substance,hypoxanthine
+raw name,^Indole,is the substance,indole
+raw name,^L-Cysteine,is the substance,L-cysteine
+raw name,^L-Glutamine,is the substance,L-glutamine
+raw name,^L-Histidine,is the substance,L-histidine
+raw name,^L-Lysine,is the substance,L-lysine
+raw name,^L-Proline,is the substance,L-proline
+raw name,^L-Tyrosine,is the substance,L-tyrosine
+raw name,^Methane_,is the substance,methane
+raw name,^Naphthalene,is the substance,naphthalene
+raw name,^Naringenin,is the substance,naringenin
+raw name,^Nonadecane,is the substance,nonadecane
+raw name,^Pentacene,is the substance,pentacene
+raw name,^Perylene,is the substance,perylene
+raw name,^Phenanthraquin,is the substance,"9,10-phenanthrenequinone"
+raw name,^Phenanthrene,is the substance,phenanthrene
+raw name,^Phenazine,is the substance,phenazine
+raw name,^Phenol_,is the substance,phenol
+raw name,^Phenylacetylen,is the substance,phenylacetylene
+raw name,^Propane_,is the substance,propane
+raw name,^Propene_,is the substance,propene
+raw name,^Propyne_,is the substance,propyne
+raw name,^Purine,is the substance,purine
+raw name,^Pyrazine,is the substance,pyrazine
+raw name,^Pyridazine,is the substance,pyridazine
+raw name,^Pyrimidine,is the substance,pyrimidine
+raw name,^Pyrene,is the substance,pyrene
+raw name,^Pyrogallol,is the substance,pyrogallol
+raw name,^Quercetin,is the substance,quercetin
+raw name,^Styrene_SA,is the substance,styrene
+raw name,^Toluene,is the substance,toluene
+raw name,^trans-beta-Methylstyrene,is the substance,trans-beta-methylstyrene
+raw name,^Thymine,is the substance,thymine
+raw name,^[Uu]racil,is the substance,uracil
+raw name,^Xanthine,is the substance,xanthine
+raw name,^Triphenylene,is the substance,triphenylene
+raw name,^bisphenol-F,is the substance,bisphenol F
+raw name,^Indigo,is the substance,indigo
+raw name,^oxalic acid,is the substance,oxalic acid
+raw name,^catechol,is the substance,catechol
+raw name,^terephthalic acid$,is the substance,terephthalic acid
+raw name,^D-Glucuronic,is the substance,D-glucuronic acid
+raw name,^linoleic,is the substance,linoleic acid
+raw name,^Oleylamine,is the substance,oleylamine
+raw name,^Cellobiose$,is the substance,cellobiose
+raw name,^2-3-Benzanthracene,is the substance,tetracene
+class,PET,monomer,terephthalic acid
+class,PET,monomer,ethylene glycol
+class,PET,monomer,dimethyl terephthalate
+class,PET,degradation product,bis(2-hydroxyethyl) terephthalate
+class,PET,degradation product,mono(2-hydroxyethyl) terephthalate
+class,PET,degradation product,PET cyclic trimer
+class,PET,pyrolysis product,benzoic acid
+class,PET,pyrolysis product,vinyl benzoate
+class,PET,pyrolysis product,divinyl terephthalate
+class,PET,pyrolysis product,biphenyl
+class,PS,monomer,styrene
+class,PS,pyrolysis product,styrene
+class,PS,pyrolysis product,alpha-methylstyrene
+class,PS,pyrolysis product,toluene
+class,PS,pyrolysis product,ethylbenzene
+class,PS,pyrolysis product,bibenzyl
+class,PS,pyrolysis product,"styrene dimer (2,4-diphenyl-1-butene)"
+class,PS,pyrolysis product,"styrene trimer (2,4,6-triphenyl-1-hexene)"
+class,PS,additive,"1,2,5,6,9,10-hexabromocyclododecane"
+class,PP,monomer,propene
+class,PP,pyrolysis product,"2,4-dimethyl-1-heptene"
+class,PP,pyrolysis product,2-methyl-1-pentene
+class,HDPE,monomer,ethylene
+class,LDPE,monomer,ethylene
+class,PE (grade not stated),monomer,ethylene
+class,PE (grade not stated),pyrolysis product,1-hexene
+class,PE (grade not stated),pyrolysis product,1-heptene
+class,PE (grade not stated),pyrolysis product,1-octene
+class,PE (grade not stated),pyrolysis product,1-nonene
+class,PE (grade not stated),pyrolysis product,1-decene
+class,PE (grade not stated),pyrolysis product,1-undecene
+class,PE (grade not stated),pyrolysis product,1-dodecene
+class,PE (grade not stated),pyrolysis product,1-tetradecene
+class,PE (grade not stated),pyrolysis product,1-hexadecene
+class,PE (grade not stated),pyrolysis product,1-octadecene
+class,PE (grade not stated),pyrolysis product,"1,9-decadiene"
+class,PE (grade not stated),repeat-unit model,hexatriacontane
+class,PE (grade not stated),repeat-unit model,dotriacontane
+class,PE (grade not stated),repeat-unit model,eicosane
+class,PE (grade not stated),repeat-unit model,nonadecane
+class,PVC,monomer,vinyl chloride
+class,PVC,pyrolysis product,benzene
+class,PVC,pyrolysis product,naphthalene
+class,PVC,pyrolysis product,toluene
+class,PVC,pyrolysis product,anthracene
+class,PVC,additive,bis(2-ethylhexyl) phthalate
+class,PVC,additive,dibutyl phthalate
+class,PVC,additive,benzyl butyl phthalate
+class,PVC,additive,diisononyl phthalate
+class,PVC,additive,diisodecyl phthalate
+class,PVC,additive,di-n-octyl phthalate
+class,PVC,additive,bis(2-ethylhexyl) adipate
+class,PVC,additive,tributyl acetylcitrate
+class,PVC,additive,diethyl phthalate
+class,PVC,additive,dimethyl phthalate
+class,PVC,additive,diisobutyl phthalate
+class,PVC,additive,tris(2-ethylhexyl) trimellitate
+class,PVC,additive,bis(2-ethylhexyl) terephthalate
+class,PMMA,monomer,methyl methacrylate
+class,PMMA,pyrolysis product,methyl acrylate
+class,PC,monomer,bisphenol A
+class,PC,monomer,diphenyl carbonate
+class,PC,pyrolysis product,phenol
+class,PC,pyrolysis product,4-isopropenylphenol
+class,PC,pyrolysis product,p-cresol
+class,PC,pyrolysis product,4-ethylphenol
+class,ABS,monomer,styrene
+class,ABS,monomer,acrylonitrile
+class,ABS,monomer,"1,3-butadiene"
+class,ABS,pyrolysis product,4-phenylbutyronitrile
+class,ABS,pyrolysis product,4-vinylcyclohexene
+class,PA6,monomer,caprolactam
+class,PA6,monomer,6-aminocaproic acid
+class,PA6,degradation product,PA6 cyclic dimer
+class,PA66,monomer,adipic acid
+class,PA66,monomer,hexamethylenediamine
+class,PA66,pyrolysis product,cyclopentanone
+class,PA66,degradation product,PA66 cyclic monomer
+class,PA (type not stated),monomer,caprolactam
+class,PA (type not stated),monomer,laurolactam
+class,PA (type not stated),monomer,11-aminoundecanoic acid
+class,PA (type not stated),monomer,sebacic acid
+class,POM,monomer,formaldehyde
+class,POM,monomer,"1,3,5-trioxane"
+class,POM,pyrolysis product,formaldehyde
+class,PTFE,monomer,tetrafluoroethylene
+class,PTFE,pyrolysis product,hexafluoropropylene
+class,PTFE,pyrolysis product,octafluorocyclobutane
+class,PTFE,additive,perfluorooctanoic acid
+class,PU,monomer,"4,4'-MDI"
+class,PU,monomer,"2,4-TDI"
+class,PU,monomer,"2,6-TDI"
+class,PU,monomer,isophorone diisocyanate
+class,PU,monomer,hexamethylene diisocyanate
+class,PU,monomer,"1,4-butanediol"
+class,PU,degradation product,"4,4'-methylenedianiline"
+class,PU,degradation product,"2,4-diaminotoluene"
+class,PU,degradation product,"2,6-diaminotoluene"
+class,PU,degradation product,isophoronediamine
+class,PLA,monomer,lactic acid
+class,PLA,monomer,lactide
+class,PLA,pyrolysis product,lactide
+class,PLA,pyrolysis product,acetaldehyde
+class,epoxy,monomer,bisphenol A diglycidyl ether
+class,epoxy,monomer,epichlorohydrin
+class,epoxy,monomer,bisphenol A
+class,epoxy,monomer,bisphenol F diglycidyl ether
+class,epoxy,monomer,isophoronediamine
+class,epoxy,monomer,"4,4'-methylenedianiline"
+class,epoxy,degradation product,"BADGE bis(2,3-dihydroxypropyl) ether"
+class,silicone,monomer,octamethylcyclotetrasiloxane
+class,silicone,pyrolysis product,hexamethylcyclotrisiloxane
+class,silicone,pyrolysis product,octamethylcyclotetrasiloxane
+class,silicone,pyrolysis product,decamethylcyclopentasiloxane
+class,silicone,pyrolysis product,dodecamethylcyclohexasiloxane
+class,cellulose,monomer,D-glucose
+class,cellulose,degradation product,cellobiose
+class,cellulose,degradation product,5-hydroxymethylfurfural
+class,cellulose,pyrolysis product,levoglucosan
+class,cellulose,pyrolysis product,furfural
+class,other polymer: PBAT,monomer,adipic acid
+class,other polymer: PBAT,monomer,"1,4-butanediol"
+class,other polymer: PBAT,monomer,terephthalic acid
+class,other polymer: PBS,monomer,succinic acid
+class,other polymer: PBS,monomer,"1,4-butanediol"
+class,other polymer: PBT,monomer,terephthalic acid
+class,other polymer: PBT,monomer,"1,4-butanediol"
+class,other polymer: PCL,monomer,epsilon-caprolactone
+class,other polymer: PCL,monomer,6-hydroxyhexanoic acid
+class,other polymer: PHB,monomer,3-hydroxybutyric acid
+class,other polymer: PHB,pyrolysis product,crotonic acid
+class,other polymer: PVA,repeat-unit model,2-propanol
+class,other polymer: EVA,monomer,vinyl acetate
+class,other polymer: EVA,monomer,ethylene
+class,other polymer: EVA,pyrolysis product,acetic acid
+class,other polymer: PVDF,monomer,vinylidene fluoride
+class,other polymer: PAN,monomer,acrylonitrile
+class,other polymer: PEEK,monomer,hydroquinone
+class,other polymer: PEEK,monomer,"4,4'-difluorobenzophenone"
+class,other polymer: PES/PSU,monomer,bisphenol S
+class,other polymer: PES/PSU,monomer,"4,4'-dichlorodiphenyl sulfone"
+class,other polymer: PEG/PEO,monomer,ethylene oxide
+class,other polymer: PEG/PEO,monomer,ethylene glycol
+class,other polymer: PEG/PEO,monomer,tetraethylene glycol
+class,other polymer: PEG/PEO,monomer,triethylene glycol
+class,other polymer: natural rubber,monomer,isoprene
+class,other polymer: natural rubber,pyrolysis product,limonene
+class,other polymer: synthetic rubber,monomer,"1,3-butadiene"
+class,other polymer: synthetic rubber,monomer,styrene
+class,other polymer: synthetic rubber,monomer,chloroprene
+class,other polymer: synthetic rubber,monomer,isobutylene
+class,other polymer: synthetic rubber,additive,6PPD
+class,other polymer: synthetic rubber,additive,6PPD-quinone
+class,other polymer: synthetic rubber,additive,"1,3-diphenylguanidine"
+class,other polymer: synthetic rubber,additive,benzothiazole
+class,other polymer: synthetic rubber,additive,2-mercaptobenzothiazole
+class,other polymer: aramid,monomer,p-phenylenediamine
+class,other polymer: aramid,monomer,terephthalic acid
+class,other polymer: melamine-formaldehyde,monomer,melamine
+class,other polymer: melamine-formaldehyde,monomer,formaldehyde
+class,other polymer: polyimide,monomer,pyromellitic dianhydride
+class,other polymer: polyimide,monomer,"4,4'-oxydianiline"
+class,other polymer: chitin/chitosan,monomer,N-acetyl-D-glucosamine
+class,other polymer: chitin/chitosan,monomer,D-glucosamine
+class,other polymer: silk,monomer,glycine
+class,other polymer: silk,monomer,L-alanine
+class,other polymer: silk,monomer,L-serine
+class,other polymer: silk,monomer,L-tyrosine
+class,other polymer: lignin,pyrolysis product,guaiacol
+class,other polymer: lignin,pyrolysis product,vanillin
+class,other polymer: lignin,pyrolysis product,syringol
+class,other polymer: lignin,pyrolysis product,4-vinylguaiacol
+class,other polymer: PVP,monomer,N-vinylpyrrolidone
+class,other polymer: acrylics,monomer,acrylic acid
+class,other polymer: acrylics,monomer,acrylamide
+class,other polymer: acrylics,monomer,butyl acrylate
+class,other polymer: acrylics,monomer,ethyl acrylate
+class,other polymer: acrylics,monomer,2-hydroxyethyl methacrylate
+class,other polymer: acrylics,monomer,methacrylic acid
+class,other polymer: polydopamine,monomer,dopamine
+class,any plastic,additive,BHT
+class,any plastic,additive,Irganox 1010
+class,any plastic,additive,Irganox 1076
+class,any plastic,additive,Irgafos 168
+class,any plastic,additive,"2,4-di-tert-butylphenol"
+class,any plastic,additive,erucamide
+class,any plastic,additive,oleamide
+class,any plastic,additive,stearic acid
+class,any plastic,additive,palmitic acid
+class,any plastic,additive,UV-328
+class,any plastic,additive,UV-326
+class,any plastic,additive,UV-P
+class,any plastic,additive,UV-329
+class,any plastic,additive,UV-234
+class,any plastic,additive,benzophenone
+class,any plastic,additive,benzophenone-3
+class,any plastic,additive,octabenzone
+class,any plastic,additive,triphenyl phosphate
+class,any plastic,additive,tris(2-chloroethyl) phosphate
+class,any plastic,additive,tris(1-chloro-2-propyl) phosphate
+class,any plastic,additive,tricresyl phosphate
+class,any plastic,additive,tetrabromobisphenol A
+class,any plastic,additive,4-tert-octylphenol
+class,any plastic,additive,triphenylphosphine oxide
+class,any plastic,additive,Tinuvin 770
