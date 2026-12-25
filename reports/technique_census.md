@@ -2,27 +2,32 @@
 
 Written by `python -m agents.technique_report`.
 
-**7,363 spectra and curves** from 22 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
+**14,356 spectra and curves** from 41 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
 
 Nothing usable was found for Auger electron spectra. Atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.
 
 ## Use of each technique
 
-`use` is our judgement from what the technique measures; the ranking test further down covers only four of them.
+`use` is our judgement from what the technique measures; the ranking test further down covers only some of them. Density and CHNS analysis give single values; they have their own table below.
 
 | technique | records | materials | laboratories | testable | use | why |
 |---|---|---|---|---|---|---|
 | Atomic emission, LIBS | 2272 | 8 | 4 | 0 | gives elements | Good for minerals, metals and fillers. PE, PP and PS look alike; PVC shows weak chlorine. |
 | Atomic emission, glow discharge | 41 | 11 | 1 | 0 | gives elements | Alloy family and, with calibration, the grade. The records have certified compositions. |
+| DMA | 71 | 25 | 10 | 20 | narrows | Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead. |
 | EELS, core loss | 188 | 93 | 33 | 62 | narrows | Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences. |
 | EELS, low loss | 80 | 47 | 20 | 38 | narrows | Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences. |
+| Evolved gas, infrared | 55 | 14 | 1 | 0 | names some plastics | Names the gas a plastic gives off, such as hydrogen chloride from PVC and acetic acid from EVA. PE and PP both give plain hydrocarbons. |
+| Evolved gas, weight curve | 27 | 14 | 1 | 0 | narrows | An ordinary TGA curve, taken together with the gas. |
 | GPC | 24 | 2 | 2 | 0 | describes the sample | Molar mass distribution. Tells grades or degradation apart, not materials. |
 | MALDI-TOF MS | 8 | 2 | 2 | 0 | supports | Repeat-unit mass of polyesters and polyurethanes that dissolve. Two materials here. |
 | NMR of a plastic, 13C | 8 | 3 | 2 | 0 | names a plastic | Carbon shifts give the repeat unit directly. Only ABS, PP and one polyurethane here. |
+| Near-infrared reflectance | 1985 | 12 | 6 | 1894 | narrows | Fast and needs no contact, the method of recycling plants. Carbon black can hide the bands; the black pieces here were recognised about as often as the others, but one laboratory supplied most of them. |
+| Near-infrared, raw counts | 2995 | 5 | 1 | 0 | training only | Real recycling plant, but without a white reference, so it can't be compared with other instruments. |
 | Optical constants (n, k) | 1689 | 462 | 355 | 1213 | narrows | The refractive index rules most materials out, but several share any one value. |
-| Py-GC-MS, average of the run | 115 | 61 | 3 | 6 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
-| Py-GC-MS, one pyrolysis product | 572 | 102 | 3 | 91 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
-| Py-GC-MS, total ion curve | 90 | 11 | 3 | 18 | names a plastic | The chromatogram alone, without masses. |
+| Py-GC-MS, average of the run | 173 | 72 | 4 | 57 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
+| Py-GC-MS, one pyrolysis product | 2316 | 113 | 4 | 1344 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
+| Py-GC-MS, total ion curve | 148 | 22 | 4 | 80 | names a plastic | The chromatogram alone, without masses. |
 | Pyrolysis-DART MS | 70 | 4 | 1 | 0 | names a plastic | Same idea without the chromatograph. One laboratory so far, so it can't be tested yet. |
 | UV-Vis transmittance | 11 | 2 | 2 | 0 | supports | Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness. |
 | WAXS | 2174 | 18 | 4 | 0 | names a crystalline material | The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump. |
@@ -36,33 +41,68 @@ Each measured record was compared with all records of the other laboratories, an
 
 | technique | records | materials_tested | materials_compared | first | in_first_5 | in_first_10 |
 |---|---|---|---|---|---|---|
+| CHNS analysis, against calculated compositions | 21 | 4 | 33.0 | 24 % | 95 % | 95 % |
+| DMA | 20 | 3 | 24.0 | 70 % | 80 % | 80 % |
+| Density | 24 | 10 | 25.0 | 33 % | 96 % | 100 % |
 | EELS, core loss | 56 | 12 | 31.0 | 25 % | 57 % | 62 % |
 | EELS, low loss | 37 | 10 | 46.0 | 30 % | 51 % | 59 % |
+| Evolved gas, infrared | 38 | 5 | 14.0 | 68 % | 95 % | 97 % |
+| Near-infrared reflectance | 1894 | 6 | 12.0 | 73 % | 99 % | 100 % |
 | Optical constants (n, k) | 613 | 111 | 342.0 | 48 % | 71 % | 78 % |
-| Py-GC-MS, average of the run | 6 | 1 | 60.0 | 50 % | 83 % | 100 % |
+| Py-GC-MS, average of the run | 57 | 8 | 61.0 | 21 % | 60 % | 86 % |
 
-Pyrolysis: polystyrene is the only plastic that two laboratories measured with full masses, so that line says little about other plastics. EELS: only records whose energy ranges overlap are compared, so the operator's choice of range already gives away part of the answer, and the number of materials compared is small.
+Near-infrared by laboratory and colour:
+
+| laboratory | black | records | first | in_first_3 |
+|---|---|---|---|---|
+| Helmholtz Institute Freiberg (Arbash) | other colours | 54 | 69 % | 74 % |
+| Universität Augsburg (Fabrizi) | black | 16 | 38 % | 100 % |
+| refl_mixtures | other colours | 4 | 100 % | 100 % |
+| refl_soil_mp | other colours | 12 | 100 % | 100 % |
+| refl_vnir_mp | black | 120 | 75 % | 98 % |
+| refl_vnir_mp | other colours | 1662 | 73 % | 100 % |
+| usgs_splib07 | black | 4 | 75 % | 100 % |
+| usgs_splib07 | other colours | 22 | 95 % | 100 % |
+
+Read the first columns with the number of materials compared: among 10 materials, a place in the first 10 says nothing. PE of any grade counts as one material, except for density. Evolved gas comes from one laboratory only; there, other samples of the same plastic stand in for other laboratories, so that line is optimistic. CHNS analyses are compared with compositions calculated from the formula. EELS: only records whose energy ranges overlap are compared, so the operator's choice of range already gives away part of the answer, and the number of materials compared is small.
+
+## Single values
+
+| technique | source_id | measured | values | laboratories |
+|---|---|---|---|---|
+| CHNS analysis | ea_ps_pe | True | 4 | 1 |
+| CHNS analysis | hand_values | True | 18 | 5 |
+| CHNS analysis | repeat_unit | False | 34 | 1 |
+| Density | glass_density | False | 133 | 1 |
+| Density | glass_density | True | 1893 | 1 |
+| Density | hand_values | True | 40 | 3 |
+| Density | polymer_density | True | 321 | 1 |
+
+Calculated values are marked `measured = false`. Densities of 77,934 crystal structures, all calculated, are in the simulated diffraction library.
 
 ## Plastics
 
-| material_label | Atomic emission, LIBS | EELS, core loss | GPC | MALDI-TOF MS | NMR of a plastic, 13C | Optical constants (n, k) | Py-GC-MS, average of the run | Py-GC-MS, one pyrolysis product | Py-GC-MS, total ion curve | Pyrolysis-DART MS | UV-Vis transmittance | WAXS |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ABS | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| HDPE | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LDPE | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 23 | 1 | 0 | 0 | 0 |
-| PA66 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 19 | 1 | 0 | 0 | 0 |
-| PC | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| PE (grade not stated) | 19 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 21 | 10 | 0 | 0 |
-| PET | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 28 | 1 | 0 | 0 | 0 |
-| PLA | 0 | 1 | 12 | 0 | 0 | 1 | 1 | 26 | 1 | 0 | 8 | 0 |
-| PMMA | 0 | 0 | 0 | 0 | 0 | 10 | 1 | 34 | 1 | 0 | 3 | 0 |
-| PP | 0 | 1 | 0 | 0 | 3 | 0 | 1 | 26 | 18 | 10 | 0 | 0 |
-| PS | 17 | 0 | 0 | 0 | 0 | 5 | 6 | 91 | 1 | 10 | 0 | 0 |
-| PU | 0 | 0 | 0 | 4 | 4 | 0 | 0 | 0 | 12 | 0 | 0 | 4 |
-| PVC | 17 | 0 | 0 | 0 | 0 | 1 | 8 | 96 | 0 | 10 | 0 | 0 |
-| cellulose | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| other polymer | 0 | 3 | 12 | 4 | 0 | 63 | 3 | 27 | 15 | 0 | 0 | 249 |
-| silicone | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| material_label | Atomic emission, LIBS | DMA | EELS, core loss | Evolved gas, infrared | Evolved gas, weight curve | GPC | MALDI-TOF MS | NMR of a plastic, 13C | Near-infrared reflectance | Near-infrared, raw counts | Optical constants (n, k) | Py-GC-MS, average of the run | Py-GC-MS, one pyrolysis product | Py-GC-MS, total ion curve | Pyrolysis-DART MS | UV-Vis transmittance | WAXS |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ABS | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 15 | 0 | 0 | 3 | 118 | 3 | 0 | 0 | 0 |
+| HDPE | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 225 | 0 | 0 | 3 | 33 | 3 | 0 | 0 | 0 |
+| LDPE | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 222 | 0 | 0 | 5 | 74 | 5 | 0 | 0 | 0 |
+| PA (type not stated) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| PA6 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 33 | 1 | 0 | 0 | 0 |
+| PA66 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 57 | 2 | 0 | 0 | 0 |
+| PC | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 2 | 1 | 21 | 1 | 0 | 0 | 0 |
+| PE (grade not stated) | 19 | 0 | 0 | 2 | 1 | 0 | 0 | 0 | 14 | 637 | 2 | 5 | 63 | 26 | 10 | 0 | 0 |
+| PET | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 217 | 581 | 1 | 4 | 145 | 4 | 0 | 0 | 0 |
+| PLA | 0 | 14 | 1 | 0 | 0 | 12 | 0 | 0 | 1 | 0 | 1 | 2 | 65 | 2 | 0 | 8 | 0 |
+| PMMA | 0 | 2 | 0 | 10 | 5 | 0 | 0 | 0 | 0 | 0 | 10 | 7 | 224 | 7 | 0 | 3 | 0 |
+| PP | 0 | 2 | 1 | 0 | 0 | 0 | 0 | 3 | 321 | 545 | 0 | 8 | 306 | 25 | 10 | 0 | 0 |
+| PS | 17 | 1 | 0 | 2 | 1 | 0 | 0 | 0 | 303 | 589 | 5 | 11 | 232 | 6 | 10 | 0 | 0 |
+| PU | 0 | 0 | 0 | 2 | 1 | 0 | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 12 | 0 | 0 | 4 |
+| PVC | 17 | 0 | 0 | 5 | 2 | 0 | 0 | 0 | 577 | 643 | 1 | 10 | 145 | 2 | 10 | 0 | 0 |
+| cellulose | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| epoxy | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| other polymer | 0 | 43 | 3 | 32 | 15 | 12 | 4 | 0 | 7 | 0 | 63 | 19 | 598 | 31 | 0 | 0 | 249 |
+| silicone | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Sources
 
@@ -74,8 +114,20 @@ Pyrolysis: polystyrene is the only plastic that two laboratories measured with f
 | Atomic emission, LIBS | libs_pe_tissue | CC-BY-4.0 | 2 |
 | Atomic emission, LIBS | libs_steel | CC-BY-4.0 | 21 |
 | Atomic emission, glow discharge | gdoes_alloys | CC-BY-4.0 | 41 |
+| DMA | dma_ep5089 | CC-BY-4.0 | 1 |
+| DMA | dma_extrusion | CC-BY-4.0 | 17 |
+| DMA | dma_irradiated | CC0-1.0 | 4 |
+| DMA | dma_pa66_ps | CC-BY-4.0 | 2 |
+| DMA | dma_pc_pcabs | CC-BY-4.0 | 4 |
+| DMA | dma_petpc | CC-BY-4.0 | 21 |
+| DMA | dma_pla_chitin | CC0-1.0 | 8 |
+| DMA | dma_pla_fbg | CC-BY-4.0 | 1 |
+| DMA | dma_pla_phsq | CC-BY-4.0 | 5 |
+| DMA | dma_pmma_ldpe2 | none stated | 8 |
 | EELS, core loss | eelsdb | ODbL-1.0 | 188 |
 | EELS, low loss | eelsdb | ODbL-1.0 | 80 |
+| Evolved gas, infrared | nrel_ega | none stated | 55 |
+| Evolved gas, weight curve | nrel_ega | none stated | 27 |
 | GPC | agri_plastics | CC-BY-4.0 | 12 |
 | GPC | gpc_pdlla | CC-BY-4.0 | 1 |
 | GPC | gpc_pla | CC-BY-4.0 | 11 |
@@ -83,14 +135,24 @@ Pyrolysis: polystyrene is the only plastic that two laboratories measured with f
 | MALDI-TOF MS | pu_foam | CC-BY-4.0 | 4 |
 | NMR of a plastic, 13C | polymer_nmr | CC-BY-4.0 | 4 |
 | NMR of a plastic, 13C | pu_foam | CC-BY-4.0 | 4 |
+| Near-infrared reflectance | nir_farm_film | CC-BY-4.0 | 74 |
+| Near-infrared reflectance | nir_hsi_types | CC-BY-4.0 | 69 |
+| Near-infrared reflectance | refl_mixtures | CC-BY-4.0 | 6 |
+| Near-infrared reflectance | refl_soil_mp | CC-BY-4.0 | 12 |
+| Near-infrared reflectance | refl_vnir_mp | CC-BY-4.0 | 1782 |
+| Near-infrared reflectance | usgs_splib07 | CC0-1.0 | 42 |
+| Near-infrared, raw counts | nir_recycling_plant | CC-BY-4.0 | 2995 |
 | Optical constants (n, k) | refractiveindex | CC0-1.0 | 1689 |
 | Py-GC-MS, average of the run | alm_pygcms | CC-BY-4.0 | 18 |
+| Py-GC-MS, average of the run | nrel_pygcms | none stated | 58 |
 | Py-GC-MS, average of the run | pe_soil_pygcms | none stated | 25 |
 | Py-GC-MS, average of the run | tattoo_pigment_ms | CC0-1.0 | 72 |
 | Py-GC-MS, one pyrolysis product | alm_pygcms | CC-BY-4.0 | 192 |
+| Py-GC-MS, one pyrolysis product | nrel_pygcms | none stated | 1744 |
 | Py-GC-MS, one pyrolysis product | pe_soil_pygcms | none stated | 244 |
 | Py-GC-MS, one pyrolysis product | tattoo_pigment_ms | CC0-1.0 | 136 |
 | Py-GC-MS, total ion curve | agri_plastics | CC-BY-4.0 | 53 |
+| Py-GC-MS, total ion curve | nrel_pygcms | none stated | 58 |
 | Py-GC-MS, total ion curve | pe_soil_pygcms | none stated | 25 |
 | Py-GC-MS, total ion curve | pu_foam | CC-BY-4.0 | 12 |
 | Pyrolysis-DART MS | purdue_dart | CC0-1.0 | 70 |

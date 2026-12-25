@@ -5,6 +5,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | source | what | by | licence | shared publicly allowed |
 |---|---|---|---|---|
 | [pe_soil_pygcms](https://zenodo.org/records/12697969) | Pyrolysis GC-MS of eight plastics, for microplastics in soil. The record states no licence. For training here only (Finn, 25 December 2026), never shared. The detector was overloaded in about a quarter of the scans; single products are read on the clean flank of their peak. | Bartnick, Rodionov, Oster, Löder, Lehndorff | none stated | no |
+| [nrel_pygcms](https://figshare.com/articles/dataset/24463669) | Pyrolysis GC-MS of 58 research plastics. The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067. | National Renewable Energy Laboratory (deposit author: Material Characterization) | none stated | no |
 | [agri_plastics](https://zenodo.org/records/13980629) | Plastic films and nets used in farming: pyrolysis GC-MS, MALDI-TOF, GPC. Total ion curves only: the deposit leaves out the masses. | Institute of Polymers, Composites and Biomaterials | CC-BY-4.0 | yes |
 | [pu_foam](https://zenodo.org/records/23689334) | Aliphatic polyurethane foam aged 0 to 8 years: pyrolysis GC-MS, MALDI-TOF, solid-state NMR, WAXS.  | Sklenickova, Abbrent, Kockova, Mahun, Kobera, Pokorný, Hodan, Medeiros, Bala, Oga, Kubatova, Beneš | CC-BY-4.0 | yes |
 | [purdue_dart](https://purr.purdue.edu/publications/3127) | Pyrolysis-DART mass spectra of PE, PP, PS, PVC and three waste plastics (10.4231/h8nn-ca98).  | Halpern, Laskin | CC0-1.0 | yes |
@@ -24,6 +25,24 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [gpc_pla](https://zenodo.org/records/17306416) | GPC of poly(lactic acid) in THF and DMF.  | Bacova, Asenjo-Sanz, Maturi, Molina | CC-BY-4.0 | yes |
 | [gpc_pdlla](https://zenodo.org/records/17294879) | GPC of poly(D,L-lactide).  | Bacova, García Laynez, Vlassopoulos, Molina | CC-BY-4.0 | yes |
 | [polymer_nmr](https://zenodo.org/records/11393067) | 13C NMR of ABS and polypropylene grafted with maleic anhydride.  | Lorber, Slapnik, Pulko, Nardin, Pušnik Črešnar, Glamočak, Slatinek, Petrič | CC-BY-4.0 | yes |
+| [nir_recycling_plant](https://data.mendeley.com/datasets/jg2z4g6pdh/1) | Near-infrared reflection spectrum of plastics, from a camera in a working recycling plant. Raw detector counts. The deposit has no white reference, so the lamp and the detector are still in the curves: compare them with each other only. The high-noise test set isn't used. | Jeon, Yoo, Um | CC-BY-4.0 | yes |
+| [nir_farm_film](https://zenodo.org/records/21062866) | Reflectance of farm films on two soils, outdoors.  | Fabrizi, Fiener, Van Oost, Wilken | CC-BY-4.0 | yes |
+| [nir_hsi_types](https://zenodo.org/records/21237043) | Hyperspectral images of plastics. The scene HSI_im is left out: its classes 7 and 8 aren't explained. | Arbash, de Lima Ribeiro, Rizaldy, Fuchs, Ghamisi, Scheunders, Gloaguen | CC-BY-4.0 | yes |
+| [dma_petpc](https://zenodo.org/records/19372767) | DMA of PET, PBT, PC and their blends.  | Andrzejewski, Gosławska, Salamaga, Zgoła, Barczewski | CC-BY-4.0 | yes |
+| [dma_pla_phsq](https://zenodo.org/records/18939740) | DMA of PLA with phenyl silsesquioxane.  | Barczewski, Paszkiewicz, Cañavate, Aniśko, Hejna, Piasecki, Dudziec | CC-BY-4.0 | yes |
+| [dma_pa66_ps](https://zenodo.org/records/7257481) | DMA of PA66 and PS over frequency and temperature.  | Chrysochoos, Arnould | CC-BY-4.0 | yes |
+| [dma_pla_chitin](https://zenodo.org/records/6584923) | DMA of PLA with starch and chitin.  | Olaiya, Obaseki, Mersal, Ibrahim, Hessien, Olaiya, Afzal, Khanam, Rashedi | CC0-1.0 | yes |
+| [dma_irradiated](https://zenodo.org/records/4574259) | Storage modulus of PP and HDPE before and after electron irradiation.  | Svoboda, Trivedi, Stoklasa, Svobodova, Ougizawa | CC0-1.0 | yes |
+| [dma_pmma_ldpe2](https://zenodo.org/records/25598987) | DMA of PMMA, LDPE and their blends, with and without carbon nanotubes. The record states no licence. For training here only, never shared. | Roman, Garcia Morales, Olariu, McNally | none stated | no |
+| [dma_extrusion](https://zenodo.org/records/11386754) | DMA of PP and ABS vitrimers. The deposit doesn't say how the numbered samples differ. Vitrimers are crosslinked, so they aren't filed as PP or ABS. | named in the record | CC-BY-4.0 | yes |
+| [dma_pla_fbg](https://zenodo.org/records/17475652) | DMA of printed PLA.  | Mieloszyk | CC-BY-4.0 | yes |
+| [dma_ep5089](https://data.mendeley.com/datasets/k6pggf8zxw/1) | DMA of the epoxy adhesive Teroson EP 5089.  | Agha | CC-BY-4.0 | yes |
+| [dma_pc_pcabs](https://data.mendeley.com/datasets/k2m7mjb8mc/1) | DMA of PC and PC/ABS.  | Mu | CC-BY-4.0 | yes |
+| [nrel_ega](https://figshare.com/articles/dataset/24595695) | Infrared spectra of the gas given off by 28 heated plastics, with weight curves. The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067. | National Renewable Energy Laboratory (deposit author: Material Characterization) | none stated | no |
+| [polymer_density](https://data.mendeley.com/datasets/mpx684tzm6/1) | Measured densities of 305 polymers by chemical formula, collected from handbooks. The structures are pictures, so a polymer is named only where its formula belongs to one common plastic. | Shahrousvand, Keshavarz | CC-BY-4.0 | yes |
+| [glass_density](https://zenodo.org/records/17387446) | Composition and density of silicate glasses. Values from molecular dynamics are marked as calculated. | Gong, Olivetti | CC-BY-4.0 | yes |
+| [ea_ps_pe](https://zenodo.org/records/14860269) | Carbon content of PS and PE microplastics.  | Medina Faull, Taylor, Beaupré | CC-BY-4.0 | yes |
+| [hand_values]() | Densities and CHNS analyses read from tables in papers and application notes.  | named per row | see each row | no |
 
 The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copied from the mass spectrum table; see data/molecules/SOURCES.md.
 
@@ -40,3 +59,11 @@ The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copie
 - **Atomic absorption (AAS)**: Published as concentrations, not as spectra. An elemental analysis can be compared with the known compositions of alloys and fillers instead.
 - **Small-angle X-ray and neutron scattering, micro-CT**: Open sets are about shape and structure of one sample, not a library of named materials.
 - **EBSD**: Open sets are large and cover a handful of phases (nickel, silicon, aluminium, steel, zirconium hydrides, quartz). EBSD names a phase by matching a pattern to a crystal structure, for which the structure library is there.
+- **ToF-SIMS**: No open set of plastics was found. The reference collection (Surface Science Spectra 26, 025003) isn't open; the open deposits are cells, fossils, inks and thin films.
+- **Zenodo 11392841**: DMA of samples known only by number.
+- **Zenodo 25599402**: Melt rheology, not DMA.
+- **Zenodo 18864159**: Elemental analysis of sulfonated plastics, which are no longer the plastic itself.
+- **Zenodo 13377060**: River plastics whose number codes couldn't be matched to a material.
+- **Zenodo 23040141**: DMA of an epoxy resin; access to the files is restricted.
+- **NREL thermal analysis (figshare 24462004, 24593118, 24595626)**: Files of the instrument maker's own format (.tri).
+- **MDPI Polymers 18, 2628**: Its table gives PVC 68.5 % carbon and PP 73.7 %, which doesn't fit the formulas (38.4 and 85.6 %).

@@ -12,7 +12,10 @@ reports/technique_census.md, data/techniques/SOURCES.md
 import numpy as np, pandas as pd
 
 from .harvest import ROOT
-from .techniques import DEST, FILES, NOT_USED, SOURCES
+from . import six_techniques as six, techniques
+from .techniques import DEST
+
+FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) for k in ("FILES", "SOURCES", "NOT_USED"))
 
 ROLE = {  # technique: (role, why)
     "Py-GC-MS": ("names a plastic", "Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons."),
@@ -26,16 +29,24 @@ ROLE = {  # technique: (role, why)
     "Atomic emission, glow discharge": ("gives elements", "Alloy family and, with calibration, the grade. The records have certified compositions."),
     "Optical constants (n, k)": ("narrows", "The refractive index rules most materials out, but several share any one value."),
     "UV-Vis transmittance": ("supports", "Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness."),
+    "Near-infrared reflectance": ("narrows", "Fast and needs no contact, the method of recycling plants. Carbon black can hide the bands; the black pieces here were recognised about as often as the others, but one laboratory supplied most of them."),
+    "Near-infrared, raw counts": ("training only", "Real recycling plant, but without a white reference, so it can't be compared with other instruments."),
+    "DMA": ("narrows", "Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead."),
+    "Evolved gas, infrared": ("names some plastics", "Names the gas a plastic gives off, such as hydrogen chloride from PVC and acetic acid from EVA. PE and PP both give plain hydrocarbons."),
+    "Evolved gas, weight curve": ("narrows", "An ordinary TGA curve, taken together with the gas."),
+    "Density": ("narrows", "One number, so it rules materials out: PP floats, PET sinks, PTFE is far off. Fillers, foam and crystallinity move it."),
+    "CHNS analysis": ("narrows", "Nitrogen and oxygen split nylons, polyesters and hydrocarbons. PE and PP have the same composition, and so do PA6 and PA66. Fillers lower every value."),
     "GPC": ("describes the sample", "Molar mass distribution. Tells grades or degradation apart, not materials."),
 }
 
 
 def key(d):
     """What counts as the same material: the plastic's class for pyrolysis, the formula for the others (the name where there is none)."""
-    pyro = d.technique.str.startswith("Py") | d.technique.str.startswith("MALDI") | d.technique.str.startswith("GPC") | d.technique.str.startswith("NMR") | d.technique.str.startswith("UV") | d.technique.str.contains("LIBS")
+    pyro = d.technique.str.startswith("Py") | d.technique.str.startswith("MALDI") | d.technique.str.startswith("GPC") | d.technique.str.startswith("NMR") | d.technique.str.startswith("UV") | d.technique.str.contains("^Near-inf|^DMA|^Evolved") | d.technique.str.contains("LIBS")
     name = d.formula.where(d.formula != "", d.material.str.lower())
     pool = d.material_label.str.startswith("other") | (d.material_label == "pigment or paint") | (d.material_label == "")  # pooled classes are not a material
-    return d.material_label.where(pyro & ~pool, name).where(~d.material.isin(["blank", "mixture", "rock or mineral powder", "unknown waste plastic", "alloy steel, grade not stated"]), "")
+    label = d.material_label.replace({"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE"})  # none of these techniques is asked for the grade
+    return label.where(pyro & ~pool, name).where(~d.material.isin(["blank", "mixture", "rock or mineral powder", "unknown waste plastic", "soil", "farm film, plastic not stated", "biodegradable film, plastic not stated", "black plastic, kind not stated", "alloy steel, grade not stated"]), "")
 
 
 def rank(sim, keys, labs, i, wanted):
@@ -91,15 +102,61 @@ def sim_optical(d):
     return S
 
 
-def baselines(t):
+def sim_near_infrared(d):
+    """Likeness of the slopes of log(1/reflectance), outside the band where water in the air absorbs."""
+    grid = np.arange(1000, 1700, 5.0)
+    Y = np.gradient(-np.log10(np.clip(on_grid(d, grid), 1e-3, None)), axis=1)[:, (grid < 1340) | (grid > 1460)]
+    Y -= Y.mean(1, keepdims=True)
+    Y /= np.linalg.norm(Y, axis=1, keepdims=True) + 1e-12
+    return Y @ Y.T
+
+
+def sim_dma(d):
+    """Likeness of the slopes of log(storage modulus) over the temperatures that two curves share, at least 40 degrees."""
+    return sim_curve(np.log10(on_grid(d, np.arange(-150, 251, 1.0))), 40, slope=True)
+
+
+def value_baselines():
+    """Density: nearest value of another laboratory. CHNS: nearest calculated composition; where carbon alone was measured, carbon alone counts."""
     rows = []
+    d = pd.read_parquet(DEST / "density.parquet")
+    d = d[d.measured & (d.source_id != "glass_density") & (d.material != "polymer known by formula only")].reset_index(drop=True)
+    v = d.density.fillna((d.low + d.high) / 2).to_numpy()
+    names, labs = d.material.replace({"LLDPE": "LDPE", "ULDPE": "LDPE"}).to_numpy(), d.laboratory.to_numpy()
+    for i in range(len(d)):
+        r = rank(-abs(v - v[i]), names, labs, i, names[i])
+        if r and np.isfinite(d.density[i]):  # float or sink ranges serve as reference only
+            rows.append(("Density", d.record_id[i], names[i], *r))
+    d = pd.read_parquet(DEST / "chns.parquet")
+    ref, d = d[~d.measured], d[d.measured]
+    names = ref.material.replace({"HDPE": "PE", "LDPE": "PE"}).to_numpy()
+    for r in d.itertuples():
+        m = {"HDPE": "PE", "LDPE": "PE"}.get(r.material, r.material)
+        if m in names:
+            use = [e for e in "CHN" if np.isfinite(getattr(r, e))]
+            far = np.sqrt(((ref[use] - [getattr(r, e) for e in use]) ** 2).sum(axis=1)).to_numpy()
+            best = pd.Series(far).groupby(names).min()
+            rows.append(("CHNS analysis, against calculated compositions", r.record_id, m, int((best <= best[m] + 1e-9).sum()), len(best)))
+    return rows
+
+
+def baselines(t):
+    rows = value_baselines()
     ev = {"EELS, core loss": np.arange(0, 3000, 0.5), "EELS, low loss": np.arange(3, 100, 0.2)}
-    for name in ("Py-GC-MS, average of the run", "EELS, core loss", "EELS, low loss", "Optical constants (n, k)"):
+    for name in ("Py-GC-MS, average of the run", "EELS, core loss", "EELS, low loss", "Optical constants (n, k)", "Near-infrared reflectance", "DMA", "Evolved gas, infrared"):
         d = t[(t.technique == name) & t.measured].reset_index(drop=True)
         d["key"] = key(d)
         if name.startswith("Optical"):
             d = d[[x[0] <= 0.45 and x[-1] >= 0.75 and np.isfinite(np.interp([.45, .75], x, y)).all() for x, y in zip(d.x, d.y)]].reset_index(drop=True)
             S = sim_optical(d)
+        elif name.startswith("Near"):
+            d = d[[x[0] <= 1000 and x[-1] >= 1695 for x in d.x]].reset_index(drop=True)
+            S = sim_near_infrared(d)
+        elif name == "DMA":
+            S = sim_dma(d)
+        elif name.startswith("Evolved"):  # one laboratory only: other samples stand in for other laboratories
+            S = sim_curve(on_grid(d, np.arange(650, 3999, 2.0)), 40)
+            d["laboratory"] = d.specimen
         else:
             S = sim_pyrolysis(d) if name.startswith("Py") else sim_curve(on_grid(d, ev[name]), 40, slope=name.endswith("core loss"))
         keys, labs = d.key.to_numpy(), d.laboratory.to_numpy()
@@ -136,7 +193,7 @@ def main():
     L = ["# More techniques: what there is and what it can be used for", "", "Written by `python -m agents.technique_report`.", "",
          f"**{len(t):,} spectra and curves** from {t.source_id.nunique()} sources. {(~t.measured).sum()} optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.", "",
          "Nothing usable was found for Auger electron spectra. Atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.", "",
-         "## Use of each technique", "", "`use` is our judgement from what the technique measures; the ranking test further down covers only four of them.", ""]
+         "## Use of each technique", "", "`use` is our judgement from what the technique measures; the ranking test further down covers only some of them. Density and CHNS analysis give single values; they have their own table below.", ""]
     g = t.groupby("technique").agg(records=("record_id", "size"), materials=("key", lambda v: v[v != ""].nunique()), laboratories=("laboratory", "nunique"), testable=("testable", "sum")).reset_index()
     role = [next(v for k, v in ROLE.items() if q.startswith(k)) for q in g.technique]
     g["use"], g["why"] = [v[0] for v in role], [v[1] for v in role]
@@ -147,9 +204,16 @@ def main():
     s = b.groupby("technique").agg(records=("rank", "size"), materials_tested=("material", "nunique"), materials_compared=("materials_compared", "median"), first=("rank", lambda v: f"{100 * (v == 1).mean():.0f} %"),
                                    in_first_5=("rank", lambda v: f"{100 * (v <= 5).mean():.0f} %"), in_first_10=("rank", lambda v: f"{100 * (v <= 10).mean():.0f} %"))
     L += table(s)
-    L += ["", "Pyrolysis: polystyrene is the only plastic that two laboratories measured with full masses, so that line says little about other plastics. "
+    nir = b[b.technique.str.startswith("Near")].merge(t[["record_id", "laboratory", "conditions", "sample"]], on="record_id")
+    nir["black"] = np.where((nir.conditions + nir["sample"]).str.contains("black|blk", case=False), "black", "other colours")
+    L += ["", "Near-infrared by laboratory and colour:", ""] + table(nir.groupby(["laboratory", "black"])["rank"].agg(records="size", first=lambda v: f"{100 * (v == 1).mean():.0f} %", in_first_3=lambda v: f"{100 * (v <= 3).mean():.0f} %").reset_index())
+    L += ["", "Read the first columns with the number of materials compared: among 10 materials, a place in the first 10 says nothing. PE of any grade counts as one material, except for density. "
+          "Evolved gas comes from one laboratory only; there, other samples of the same plastic stand in for other laboratories, so that line is optimistic. CHNS analyses are compared with compositions calculated from the formula. "
           "EELS: only records whose energy ranges overlap are compared, so the operator's choice of range already gives away part of the answer, and the number of materials compared is small.", "",
           "## Plastics", ""]
+    single = pd.concat([pd.read_parquet(DEST / f"{f}.parquet") for f in ("density", "chns")])
+    single = table(single.groupby(["technique", "source_id", "measured"]).agg(values=("record_id", "size"), laboratories=("laboratory", "nunique")).reset_index())
+    L[-2:] = ["## Single values", ""] + single + ["", "Calculated values are marked `measured = false`. Densities of 77,934 crystal structures, all calculated, are in the simulated diffraction library.", "", "## Plastics", ""]
     p = t[t.material_family == "polymer"]
     L += table(p.pivot_table(index="material_label", columns="technique", values="record_id", aggfunc="size", fill_value=0))
     L += ["", "## Sources", ""] + table(t.groupby(["technique", "source_id", "licence_id"]).size().rename("records").reset_index())
@@ -157,7 +221,6 @@ def main():
     (ROOT / "data/techniques").mkdir(exist_ok=True)
     (ROOT / "data/techniques/SOURCES.md").write_text("\n".join(sources()) + "\n")
     print("\n".join(L))
-    print(b[b.technique.str.startswith("Py")].to_string())
 
 
 if __name__ == "__main__":

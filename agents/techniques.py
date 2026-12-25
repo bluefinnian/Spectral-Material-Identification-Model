@@ -26,6 +26,8 @@ DEST = OUT / "techniques"
 SOURCES = {
     "pe_soil_pygcms": _z(12697969, "Pyrolysis GC-MS of eight plastics, for microplastics in soil", "Bartnick, Rodionov, Oster, Löder, Lehndorff", "none stated", files=[r"Data\.zip$"], public=False,
                          note="The record states no licence. For training here only (Finn, 25 December 2026), never shared. The detector was overloaded in about a quarter of the scans; single products are read on the clean flank of their peak."),
+    "nrel_pygcms": dict(kind="figshare", rec=24463669, url="https://figshare.com/articles/dataset/24463669", licence_id="none stated", public=False, by="National Renewable Energy Laboratory (deposit author: Material Characterization)",
+                        title="Pyrolysis GC-MS of 58 research plastics", note="The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067."),
     "agri_plastics": _z(13980629, "Plastic films and nets used in farming: pyrolysis GC-MS, MALDI-TOF, GPC", "Institute of Polymers, Composites and Biomaterials", files=[r"MS RAW|MALDI|GPC"],
                         note="Total ion curves only: the deposit leaves out the masses."),
     "pu_foam": _z(23689334, "Aliphatic polyurethane foam aged 0 to 8 years: pyrolysis GC-MS, MALDI-TOF, solid-state NMR, WAXS",
@@ -164,35 +166,62 @@ def shared_products(rows):
     return rows
 
 
+def agilent_run(b, base, run, products=None):
+    """Average and total ion curve of one pyrolysis run; its single products, read on the clean flank of overloaded peaks, go into `products`."""
+    t, mz, M = chemstation(b)
+    dt = float(np.median(np.diff(t)))
+    step = lambda minutes: max(2, round(minutes / dt))
+    wide, near = step(0.22) | 1, step(0.08)
+    (_, x, y), *peaks = pyrolysis_spectra(t, mz, M, block=1, wide=wide, near=near, top=40)
+    B = M - maximum_filter1d(minimum_filter1d(M, wide, axis=0), wide, axis=0)
+    over = int((M.max(1) >= CEILING).sum())
+    distorted = f"; the detector was overloaded in {over} of {len(t)} scans, so strong ions are too low against weak ones" if over else ""
+    base = dict(base, x_unit="m/z", y_unit="counts")
+    yield dict(base, technique="Py-GC-MS, average of the run", conditions=f"run {run}", x=x, y=y, notes=(base["notes"] + distorted).lstrip("; "))
+    yield dict(base, technique="Py-GC-MS, total ion curve", conditions=f"run {run}", x_unit="min", x=t, y=M.sum(1), notes=(base["notes"] + distorted).lstrip("; "))
+    seen = []
+    for tr, _, _ in [] if products is None else peaks:
+        clean = unsaturated(t, M, B, int(np.argmin(abs(t - tr))), step(0.4))
+        if clean:
+            y, how = clean
+            if int(mz[np.argmax(y)]) in SILOXANES or any(np.array_equal(y, v) for v in seen):  # two tops can share a flank
+                continue
+            seen.append(y)
+            k = y > 0.002 * y.max()
+            products.append(dict(base, eluted=tr, technique="Py-GC-MS, one pyrolysis product", conditions=f"run {run}; eluted at {tr:.2f} min; {how}", x=mz[k], y=y[k]))
+
+
 def pe_soil_pygcms():
     products = []
     for n, b in members("pe_soil_pygcms", r"Scan[^/]*\.D/DATA\.MS$|/Scan/(blanks/)?[^/]+\.D/DATA\.MS$"):
         run = n.split("/")[-2][:-2]
         blank = "/blanks/" in n
         material, grade = SOIL[re.sub(r"[ _](Scan)?_?(blank\d)?$", "", run)]
-        t, mz, M = chemstation(b)
-        dt = float(np.median(np.diff(t)))
-        step = lambda minutes: max(2, round(minutes / dt))
-        wide, near = step(0.22) | 1, step(0.08)
-        (_, x, y), *peaks = pyrolysis_spectra(t, mz, M, block=1, wide=wide, near=near, top=40)
-        B = M - maximum_filter1d(minimum_filter1d(M, wide, axis=0), wide, axis=0)
-        over = int((M.max(1) >= CEILING).sum())
-        base = dict(material="blank" if blank else material, sample=f"empty run after {material}" if blank else grade, specimen=run, x_unit="m/z", y_unit="counts",
+        base = dict(material="blank" if blank else material, sample=f"empty run after {material}" if blank else grade, specimen=run,
                     instrument="Agilent GC-MS with thermal desorption, unit masses", laboratory="Bayreuth (Bartnick)",
                     notes="" if blank else "straight-chain hydrocarbons (m/z 57, 71, 85) show in every run of this set, also where the plastic can't give them")
-        distorted = f"; the detector was overloaded in {over} of {len(t)} scans, so strong ions are too low against weak ones" if over else ""
-        yield dict(base, technique="Py-GC-MS, average of the run", conditions=f"run {run}", x=x, y=y, notes=(base["notes"] + distorted).lstrip("; "))
-        yield dict(base, technique="Py-GC-MS, total ion curve", conditions=f"run {run}", x_unit="min", x=t, y=M.sum(1), notes=(base["notes"] + distorted).lstrip("; "))
-        seen = []
-        for tr, _, _ in [] if blank else peaks:
-            clean = unsaturated(t, M, B, int(np.argmin(abs(t - tr))), step(0.4))
-            if clean:
-                y, how = clean
-                if int(mz[np.argmax(y)]) in SILOXANES or any(np.array_equal(y, v) for v in seen):  # two tops can share a flank
-                    continue
-                seen.append(y)
-                k = y > 0.002 * y.max()
-                products.append(dict(base, eluted=tr, technique="Py-GC-MS, one pyrolysis product", conditions=f"run {run}; eluted at {tr:.2f} min; {how}", x=mz[k], y=y[k]))
+        yield from agilent_run(b, base, run, None if blank else products)
+    yield from shared_products(products)
+
+
+NREL = {"EVA": ("EVA", "other polymer"), "EVOH": ("EVOH", "other polymer"), "NYLON6": ("PA6", "PA6"), "NYLON66": ("PA66", "PA66"), "PAN": ("PAN", "other polymer"), "PHB": ("PHB", "other polymer"),
+        "PBT": ("PBT", "other polymer"), "PU": ("PU", "PU"), "PVAC": ("PVAc", "other polymer"), "PVOH": ("PVOH", "other polymer"), "SAN": ("SAN", "other polymer"), "PE": ("PE", "PE (grade not stated)"),
+        "PE4": ("LDPE", "LDPE"), "PE5": ("LDPE", "LDPE"), "PE8": ("LDPE", "LDPE"), "PE9": ("LDPE", "LDPE"), "PE6": ("HDPE", "HDPE"), "PE10": ("HDPE", "HDPE"), "PE11": ("HDPE", "HDPE")}  # grades as in the headers of its infrared files
+
+
+def nrel(name):
+    """(material, label) of a sample code of the NREL plastics library, such as PE-10 or NYLON-66."""
+    code = re.sub(r"[^A-Z0-9]", "", name.upper())
+    kind = re.sub(r"(?<!NYLON)(?<!NYLON6)\d+$", "", code).removesuffix("NEW")
+    return NREL.get(code) or NREL.get(kind) or (kind, kind)
+
+
+def nrel_pygcms():
+    products = []
+    for n, b in members("nrel_pygcms", r"(?i)/data\.ms$"):
+        code = re.sub(r"(?i)\.d$", "", n.split("/")[-2])
+        material, label = nrel(code)
+        yield from agilent_run(b, dict(material=material, material_label=label, sample=code, specimen=code, instrument="Agilent GC-MS, unit masses", laboratory="NREL", notes=""), code, products)
     yield from shared_products(products)
 
 
@@ -569,14 +598,14 @@ def polymer_nmr():
         yield dict(technique="NMR of a plastic, 13C", material=GRAFTED[code][0], material_label=GRAFTED[code][1], sample=code, specimen=code, laboratory="FTPO Slovenj Gradec", conditions="sample state and solvent not stated", x_unit="ppm", y_unit="relative", x=x, y=y)
 
 
-READERS = [pe_soil_pygcms, earlier_pygcms, agri_plastics, pu_foam, purdue_dart, eelsdb, libs_aged_mp, libs_pe_tissue, libs_steel, libs_lithium, libs_mhc, gdoes_alloys, refractiveindex, uvvis_pla, uvvis_pmma,
+READERS = [pe_soil_pygcms, nrel_pygcms, earlier_pygcms, agri_plastics, pu_foam, purdue_dart, eelsdb, libs_aged_mp, libs_pe_tissue, libs_steel, libs_lithium, libs_mhc, gdoes_alloys, refractiveindex, uvvis_pla, uvvis_pmma,
            furanoate, waxs_pla_pe, waxs_gypsum, gpc_pla, gpc_pdlla, polymer_nmr]
 FILES = {"pyrolysis": "Py-GC-MS|DART", "maldi": "MALDI", "eels": "EELS", "atomic_emission": "Atomic", "optical": "Optical|UV-Vis", "waxs": "WAXS", "gpc": "GPC", "nmr_plastics": "NMR"}
 
 
-def rows_of(read):
+def rows_of(read, sources=SOURCES):
     sid = read.__name__
-    s = SOURCES.get(sid, {})
+    s = sources.get(sid, {})
     for i, r in enumerate(read()):
         r = dict(record_id=f"{sid}-{i:05d}", source_id=sid, licence_id=s.get("licence_id"), public_ok=s.get("public", True), measured=True) | r
         r["url"], r["authors"] = r.get("url") or s["url"], r.get("authors") or s["by"]
@@ -592,11 +621,11 @@ def rows_of(read):
         yield r
 
 
-def build():
+def build(readers=None, sources=SOURCES, files=None):
     from .vocab import POLYMERS
     parts = []
-    for read in READERS:
-        d = pd.DataFrame(list(rows_of(read)))
+    for read in readers or READERS:
+        d = pd.DataFrame(list(rows_of(read, sources)))
         print(f"{read.__name__}: {len(d)}", flush=True)
         parts.append(d)
     d = pd.concat(parts, ignore_index=True)
@@ -608,14 +637,14 @@ def build():
     d["material_family"] = ["" if not v else "polymer" if v in POLYMERS else "crystalline" for v in d.material_label]
     d = d[COLUMNS]
     DEST.mkdir(parents=True, exist_ok=True)
-    for name, rx in FILES.items():
+    for name, rx in (files or FILES).items():
         d[d.technique.str.contains(rx) | ((name == "eels") & d.technique.str.startswith("X-ray abs"))].to_parquet(DEST / f"{name}.parquet", compression="zstd", index=False)
     return d
 
 
-def fetch():
-    for sid, s in SOURCES.items():
-        if s["kind"] == "zenodo":
+def fetch(sources=SOURCES):
+    for sid, s in sources.items():
+        if s["kind"] in ("zenodo", "figshare") or s.get("files"):
             for f in plan(sid, s):
                 print(sid, f[0], fetch_file(sid, *f))
 
