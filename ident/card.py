@@ -220,15 +220,17 @@ def split_source(c, source, seed):
 def main(seed=0):
     R, f = load(seed), json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())
     d = pd.read_csv(ROOT / f"results/ir_lod_SYNTHETIC_seed{seed}.csv")
-    x = pd.read_csv(ROOT / f"results/xrd_lod_SIMULATED_seed{seed}.csv")
+    x = pd.read_csv(ROOT / "results/xrd_lod_SIMULATED.csv")
     iv = json.loads((ROOT / f"results/ir_interval_SYNTHETIC_seed{seed}.json").read_text())
     B = {c: band_table(c) for c in ("infrared", "raman")}
     fa, fg = fusion_tables(f)
-    xt = md([(a.major, a.minor, *("> 50" if v != v else f"{100 * v:g}" for v in (a[3:]))) for a in
-             x.assign(k=x.method).pivot(index=["major", "minor"], columns="k", values="limit_of_detection").reset_index()[["major", "minor", "full-pattern least squares", "curve resolution (MCR-ALS)", "matrix factorisation (NMF)"]].itertuples()],
+    pct = lambda v: "> 50" if not v <= .5 else f"{100 * v:g}"
+    x["cell"] = [pct(v) + ("" if a == b else f" ({pct(a)} to {pct(b)})") for v, a, b in zip(x.limit_of_detection, x.low, x.high)]
+    xt = md([(a.major, a.minor, *a[3:]) for a in
+             x.assign(k=x.method).pivot(index=["major", "minor"], columns="k", values="cell").reset_index()[["major", "minor", "full-pattern least squares", "curve resolution (MCR-ALS)", "matrix factorisation (NMF)"]].itertuples()],
             ["major", "minor", "full pattern fit", "MCR-ALS", "NMF"])
     blocks = dict(corpus=R["infrared"]["corpus"], scores=scores(R), operating=operating(R), fusion=fa, gains=fg, fusion_real=T.real_cases(pd.read_csv(ROOT / f"results/fusion_real_seed{seed}.csv")),
-                  methods=methods_table(d), xrd=xt, real=real_table(), xrd_series=int(x.series.iloc[0]), ir_series=int(d.series.iloc[0]),
+                  methods=methods_table(d), xrd=xt, real=real_table(), xrd_series=f"{x.series.iloc[0]:,}", xrd_seeds=int(x.seeds.iloc[0]), ir_series=int(d.series.iloc[0]),
                   iv_unknown=f"{100 * iv['unknown']['median_width_synthetic']:.0f}", iv_known=f"{100 * iv['known']['median_width_synthetic']:.0f}", iv_cov=P(iv["unknown"]["coverage_synthetic"]), iv_cov_known=P(iv["known"]["coverage_synthetic"]))
     for kind, tag in (("polymer pair", "pairs"), ("mineral filler", "fillers")):
         L = lod_ir(d[d.kind == kind], (ONE, SERIES))

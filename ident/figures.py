@@ -111,14 +111,14 @@ def lod(seed=0):
             matrix(a, L[m], t, lev, "minor component", "major component")
         f.suptitle(f"Smallest share found in 95 % of SYNTHETIC infrared mixtures, % of signal ({g.series.iloc[0]} series per cell and instrument)", x=.01, ha="left", fontsize=10.5)
         f.tight_layout(); f.savefig(OUT / f"{name}.png"); plt.close(f)
-    x = pd.read_csv(ROOT / f"results/xrd_lod_SIMULATED_seed{seed}.csv")
+    x = pd.read_csv(ROOT / "results/xrd_lod_SIMULATED.csv")
     lev = [.005, .01, .02, .05, .1, .2, .3, .4, .5]
     x["pair"] = x.minor + " in " + x.major
     W = x.pivot(index="pair", columns="method", values="limit_of_detection").astype(object)
     W = W[["full-pattern least squares", "curve resolution (MCR-ALS)", "matrix factorisation (NMF)"]]
     W.columns = ["full pattern fit", "MCR-ALS", "NMF"]
     f, a = plt.subplots(figsize=(6.6, 4.2))
-    matrix(a, W, f"Smallest weight % found in 95 % of SIMULATED alloy patterns\n({x.series.iloc[0]} series per cell, no measured alloy pattern exists)", lev, "", "")
+    matrix(a, W, f"Smallest weight % found in 95 % of SIMULATED alloy patterns\n({x.series.iloc[0]:,} series per cell, no measured alloy pattern exists)", lev, "", "")
     f.tight_layout(); f.savefig(OUT / "lod_alloys_SIMULATED.png"); plt.close(f)
 
 

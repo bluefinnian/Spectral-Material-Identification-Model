@@ -2,7 +2,7 @@
 
 **Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 72 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 95 % of the held-out cases. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
 
-Corpus: version 3 of 2026-12-25 (29421 split records, 9c545164c330). All tables below are written by `ident/card.py` from the files in `results/`. Every number is one run with seed 0 on one 4-core machine. No number here comes from a cluster yet. The SYNTHETIC infrared limits and the SIMULATED alloy limits were made with corpus version 2, whose reference spectra are nearly the same, and the cluster will redo them with more series.
+Corpus: version 3 of 2026-12-25 (29421 split records, 9c545164c330). All tables below are written by `ident/card.py` from the files in `results/`. Every number is one run with seed 0 on one 4-core machine, except the SIMULATED alloy limits, which come from a computing cluster (three seeds). The SYNTHETIC infrared limits were made with corpus version 2, whose reference spectra are nearly the same, and the cluster will redo them with more series.
 
 ## Old corpus against new
 
@@ -532,22 +532,22 @@ A series, both known:
 
 ### Two-phase alloys by diffraction, SIMULATED
 
-Weight per cent, 60 series per pair. No measured alloy pattern exists in the corpus. Al2Cu has one structure in the database, so there the fit had the exact answer available and its row is optimistic.
+Smallest weight per cent of the minor phase that is found in 95 % of the series. 1,500 series per pair, 3 seeds together. Where the seeds alone give different limits, their range is in brackets. No measured alloy pattern exists in the corpus. Al2Cu has one structure in the database, so there the fit had the exact answer available and its row is optimistic.
 
 | major | minor | full pattern fit | MCR-ALS | NMF |
 |---|---|---|---|---|
 | Al (fcc) | Al2Cu | 2 | 5 | 5 |
-| Al (fcc) | Mg2Si | 2 | 5 | 5 |
+| Al (fcc) | Mg2Si | 5 (2 to 5) | 5 | 10 (5 to 10) |
 | Al2Cu | Al (fcc) | 10 | 2 | 2 |
-| Mg2Si | Al (fcc) | 5 | 5 | 5 |
+| Mg2Si | Al (fcc) | 5 | 5 | 10 (5 to 10) |
 | alpha-Ti | beta-Ti | 20 | 10 | 10 |
 | austenite | ferrite | 5 | 5 | 5 |
 | beta-Ti | alpha-Ti | 5 | 10 | 20 |
-| cementite | ferrite | 20 | 10 | 10 |
-| ferrite | austenite | 5 | 5 | 20 |
-| ferrite | cementite | 20 | 40 | > 50 |
+| cementite | ferrite | 20 | 10 (5 to 10) | 5 |
+| ferrite | austenite | 5 | 5 (5 to 10) | 20 (10 to 20) |
+| ferrite | cementite | 20 | 50 (30 to 50) | > 50 |
 
-A full-pattern fit and MCR-ALS are about level here, and NMF is worst for the two steels. Cementite in ferrite is the weak case at 20 wt %, because its lines crowd around the strongest ferrite line near 45 degrees.
+The limits can only fall on the tested steps (0.5, 1, 2, 5, 10, 20, 30, 40 and 50 %), so a one-step difference says little. The full-pattern fit has the lower limit in three pairs, MCR-ALS in three, and they are level in four. NMF is worse than both in five. Cementite in ferrite is the weak case: its lines crowd around the strongest ferrite line near 45 degrees, so the full-pattern fit needs 20 wt %, MCR-ALS needs 50 and NMF fails. An earlier run with 60 series gave the same picture.
 
 ### Which method wins
 

@@ -4,8 +4,13 @@ Each pattern is built from one crystal structure per phase and fitted with a dif
 it differ from a clean sum: line intensities disturbed line by line (texture and coarse grains, log-normal 20 %), a weight-scale error between the
 phases (microabsorption, 12 %), a different line width per phase, solute strain in the cell, zero error, fluorescence background, counting noise.
 """
-import numpy as np, pandas as pd
+import sys
 from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np, pandas as pd
+
+from agents.harvest import ROOT
 
 from . import mix, xrd
 
@@ -76,3 +81,16 @@ def summary(d):
         r |= {f"rmse_at_{f:g}": round(float(np.sqrt(((W[f] - f) ** 2).mean())), 4) for f in fr}
         rows.append(r)
     return pd.DataFrame(rows)
+
+
+def pool(folder):
+    """All seeds in a folder as one table: python -m ident.xrd_benchmark FOLDER. The limit uses every series; low and high are the limits of the single seeds."""
+    D = [pd.read_csv(f) for f in sorted(Path(folder).glob("xrd_mixtures_SIMULATED_seed*.csv"))]
+    key = ["major", "minor", "method"]
+    each = pd.concat([summary(d).set_index(key).limit_of_detection for d in D], axis=1).fillna(np.inf)
+    t = summary(pd.concat(D)).set_index(key)
+    return t.assign(seeds=len(D), low=each.min(axis=1), high=each.max(axis=1)).reset_index()
+
+
+if __name__ == "__main__":
+    pool(sys.argv[1]).to_csv(ROOT / "results/xrd_lod_SIMULATED.csv", index=False)

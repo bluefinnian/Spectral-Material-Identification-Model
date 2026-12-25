@@ -20,6 +20,7 @@ It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction fi
 jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
 jobs/submit.sh jobs/configs/mixtures.yaml 0      # synthetic infrared mixtures
 jobs/submit.sh jobs/configs/xrd.yaml 0           # simulated two-phase alloys
+python -m ident.xrd_benchmark results            # all seeds of the alloy runs as one table
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
 python -m ident.versions                         # training data of corpus version 2 against version 3
