@@ -42,7 +42,7 @@ The tool gives one of three answers:
 | first 40 grades, old ranking; an unseen test | 5 | right grade ranked first 14 of 17, always listed | | | 24 compositions: 10 without an answer, 14 given a neighbour |
 | 209 grades with the three answers; not an unseen test | 10 | 29 of 37 (the only one that fits: 14) | 4 | 4 | 45NiCrMo16, 4 compositions: none said to fit |
 
-The second row is not a fair test: the residuals steel may hold and the three answers were set after the first row was known, and the added grades include those these alloys needed. Three of the four wrong answers come from the portable X-ray instrument, which read 6.2 % magnesium where the others read 4.1 to 5.0; the fourth puts 4130 before 4140. Rows: `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
+The second row is not a fair test: the residuals steel may hold and the three answers were set after the first row was known, and the added grades include those these alloys needed. Three of the four wrong answers come from the portable X-ray instrument (in 5083, for example, it read 6.2 % magnesium where the others read 4.1 to 5.0); the fourth puts 4130 before 4140. Rows: `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
 
 **SIMULATED** compositions, 40 per grade, drawn inside the limits with 5 % error and without carbon: the right grade is among those that fit in 98 %, and is the only one in 59 %. With the grade taken out of the table, the tool wrongly says that another one fits in 39 %. These are mostly twins such as 304 and 303 or 6082 and 6351, so "fits" means "this or a near twin that may not be in the table".
 
