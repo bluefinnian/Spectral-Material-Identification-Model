@@ -171,9 +171,8 @@ def techniques():
     s = s.groupby(["channel", "plastic"]).agg(labs=("laboratory", "size"), spectra=("spectra", "first"), alone=("alone_first", "mean"), both=("both_first", "mean"), three=("alone_three", "mean"), both3=("both_three", "mean")).reset_index()
     out["tech_index"] = md([(a.channel, a.plastic, a.spectra, a.labs, P(a.alone), P(a.both), P(a.three), P(a.both3)) for a in s.itertuples()], ["Spectrum", "Plastic", "Held-out spectra", "Laboratories for the index", "Spectrum alone, first", "With the index, first", "Spectrum alone, first three", "With the index, first three"])
     w = pd.read_csv(ROOT / "results/techniques_waxs.csv")
-    a = w[w.formula == w.lines]
-    n = a.answer_elements != "ABSTAIN"
-    return out | dict(wx_all=len(w), wx=len(a), wx_named=int(n.sum()), wx_right=int((n & (a.rank_elements == 1)).sum()), wx_rest=len(w) - len(a), wx_first=int((a["rank"] == 1).sum()), wx_bare=int((a.answer != "ABSTAIN").sum()))
+    n = w.answer_elements != "ABSTAIN"
+    return out | dict(wx_all=len(w), wx_named=int(n.sum()), wx_right=int((n & (w.rank_elements == 1)).sum()), wx_first=int((w["rank"] == 1).sum()), wx_bare=int((w.answer != "ABSTAIN").sum()))
 
 
 def molecules(seed):
@@ -193,8 +192,8 @@ def molecules(seed):
     who = pd.read_parquet(ROOT / "corpus/molecules/nmr.parquet", columns=["authors"]).authors
     out["mo_authors"] = f"{int(who.str.startswith('authors of the paper').sum()):,} of the {len(who):,} NMR spectra name the paper by its DOI, because no author list was found for it."
     t = pd.read_csv(ROOT / "results/pyrolysis.csv")
-    py = md([(g.true.iloc[0], g.specimen.iloc[0], len(g), int((g["first"] == g.true).sum()), int((g["first"] == "tie").sum()), int((~g["first"].isin(["tie", "none"]) & (g["first"] != g.true)).sum()), int((g["first"] == "none").sum())) for _, g in t.groupby(["true", "specimen"])],
-            ["Plastic", "Specimen", "Runs", "Right one ranked first", "Tie", "Wrong one first", "Nothing recognised"])
+    py = md([({"alm_pygcms": "first", "pe_soil_pygcms": "second"}[g.laboratory.iloc[0]], g.true.iloc[0], g.specimen.iloc[0], len(g), int((g["first"] == g.true).sum()), int((g["first"] == "tie").sum()), int((~g["first"].isin(["tie", "none"]) & (g["first"] != g.true)).sum()), int((g["first"] == "none").sum())) for _, g in t.groupby(["laboratory", "true", "specimen"])],
+            ["Laboratory", "Plastic", "Specimen", "Runs", "Right one ranked first", "Tie", "Wrong one first", "Nothing recognised"])
     return out | dict(molecules=md(rows, ["Spectrum", "Method", "Spectra / molecules / laboratories or papers", "Right molecule (95 % interval)", "In the first five", "Right formula", "Answers", "Right when it answers", "Abstains when the molecule is not in the library", "Right, all answers"]), pyrolysis=py)
 
 

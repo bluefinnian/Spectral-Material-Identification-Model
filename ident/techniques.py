@@ -147,20 +147,13 @@ def waxs(per=6, seed=0):
     g = g.sample(frac=1, random_state=seed).groupby("material").head(per)
     with mp.get_context("fork").Pool(4) as pool:
         t = pd.DataFrame(pool.map(_waxs, g.to_dict("records")))
-    return t.assign(lines=[_which(a, b) for a, b in zip(t.pop("x"), t.pop("y"))])
-
-
-def _which(x, y):
-    """Gypsum's first line is at 11.6 degrees and the hemihydrate's at 14.7. A check on the label, because stucco sets to gypsum when it is mixed with water."""
-    x, y = np.asarray(x, float), np.asarray(y, float)
-    h = [y[abs(x - c) < .35].max() - np.median(y[(abs(x - c) > .6) & (abs(x - c) < 1.2)]) for c in (11.6, 14.7)]
-    return "CaSO4.2H2O" if h[0] > h[1] else "CaSO4.0.5H2O"
+    return t
 
 
 def _waxs(r):
     from . import phase
     lib, want = phase.library(), phase.composition(r["formula"].replace(".2H2O", "H4O2").replace(".0.5H2O", "HO0.5"))
-    out = dict(record_id=r["record_id"], material=r["material"], formula=r["formula"], x=r["x"], y=r["y"])
+    out = dict(record_id=r["record_id"], material=r["material"], formula=r["formula"])
     for name, el in (("", None), ("_elements", ["Ca", "S", "O", "H"])):
         m = phase.identify(np.asarray(r["x"], float), np.asarray(r["y"], float), lib, el)
         c = m["candidates"]

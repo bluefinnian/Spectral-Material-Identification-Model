@@ -347,16 +347,25 @@ The library search compares the peak list with every library spectrum. The train
 - **Every match names its source, authors and licence**, as the spectrum's record gives them. 19,873 of the 114,565 NMR spectra name the paper by its DOI, because no author list was found for it.
 - MS/MS needs the precursor mass (`--precursor`).
 
-**From molecule back to plastic, tried on real heated samples.** One laboratory's Py-GC-MS runs were looked up product by product, and each recognised product gave a point to the plastics it is known to come from:
+**From molecule back to plastic, tried on real heated samples.** The Py-GC-MS runs of two laboratories were looked up product by product, and each recognised product gave a point to the plastics it is known to come from:
 
-| Plastic | Specimen | Runs | Right one ranked first | Tie | Wrong one first | Nothing recognised |
-|---|---|---|---|---|---|---|
-| PS | polystyrene | 5 | 3 | 1 | 1 | 0 |
-| PVC | PVC (code PVCj) | 6 | 3 | 2 | 1 | 0 |
-| PVC | PVC (code bsPVC) | 2 | 2 | 0 | 0 | 0 |
-| mixture | PP 100 ng + PS 20 ng | 3 | 0 | 0 | 0 | 3 |
+| Laboratory | Plastic | Specimen | Runs | Right one ranked first | Tie | Wrong one first | Nothing recognised |
+|---|---|---|---|---|---|---|---|
+| first | PS | polystyrene | 5 | 3 | 1 | 1 | 0 |
+| first | PVC | PVC (code PVCj) | 6 | 3 | 2 | 1 | 0 |
+| first | PVC | PVC (code bsPVC) | 2 | 2 | 0 | 0 | 0 |
+| first | mixture | PP 100 ng + PS 20 ng | 3 | 0 | 0 | 0 | 3 |
+| second | PA | PA66 | 1 | 0 | 0 | 0 | 1 |
+| second | PBAT | PBAT | 1 | 0 | 0 | 0 | 1 |
+| second | PE | LDPE | 1 | 0 | 0 | 0 | 1 |
+| second | PET | PET | 1 | 0 | 0 | 0 | 1 |
+| second | PLA | PLA | 1 | 0 | 0 | 0 | 1 |
+| second | PMMA | PMMA | 1 | 0 | 0 | 0 | 1 |
+| second | PP | PP | 1 | 0 | 0 | 0 | 1 |
+| second | PS | PS | 1 | 0 | 0 | 0 | 1 |
+| second | mixture | mixture | 1 | 0 | 0 | 0 | 1 |
 
-The products themselves are recognised well: benzene, toluene, naphthalene, ethylbenzene, alpha-methylstyrene and bibenzyl all match at 0.9 or better. **Naming the plastic from them is not reliable yet.** Polystyrene and PVC both give benzene, toluene and naphthalene. The library has no GC-MS spectrum of styrene from any other source, and styrene is the product that would settle it. The second PVC specimen (code PVCj) also gives styrene as its largest peak, so it isn't clean PVC, and the mistakes on it say little about the method. I did not tune the rule on these runs. The local tool now knows styrene from these same runs, named from its ions without a standard, so it cannot be scored on them. The tool prints which plastics a molecule belongs to and leaves the conclusion to you.
+The first laboratory's products are recognised well: benzene, toluene, naphthalene, ethylbenzene, alpha-methylstyrene and bibenzyl all match at 0.9 or better. **Naming the plastic from them is not reliable yet.** Polystyrene and PVC both give benzene, toluene and naphthalene. The library has no GC-MS spectrum of styrene from any other source, and styrene is the product that would settle it. The second PVC specimen (code PVCj) also gives styrene as its largest peak, so it isn't clean PVC, and the mistakes on it say little about the method. **At the second laboratory no product that counts was recognised, for any of its eight plastics or its mixture.** Two causes are likely. The library has no spectrum of styrene, methyl methacrylate or lactide from another source, and it probably lacks the larger fragments in these runs too. The detector was also overloaded, so each product had to be read from the flank of its peak. I did not tune the rule on any of these runs. The local tool now knows styrene from the first laboratory's runs, named from its ions without a standard, so it cannot be scored on them. The tool prints which plastics a molecule belongs to and leaves the conclusion to you.
 
 ## One spectrum for a shortlist, two for a name
 
@@ -440,7 +449,7 @@ These were added for a second measurement, not for a name. Each record is compar
 
 - **The elements plus one refractive index value are a strong pair for inorganic solids.** The table's rows with elements count only materials that share their elements with another material on the list. Where no other material has the same elements, the elements have already settled it. The elements were taken from the formula, so this assumes that EDS or XRF found exactly the right ones, which it often doesn't (see the EDS section). A single value from a refractometer does as well here as the whole curve.
 - **EELS alone gives a shortlist.** The records share few materials, so its rows are thin.
-- **Pyrolysis averages can be tested on polystyrene only.** It is the one plastic that two laboratories measured, 6 runs in all. The products of a second laboratory's pure plastics could not be used, because their spectra are overloaded. Its run averages come from the same overloaded scans, so the polystyrene row above is shaky too.
+- **Pyrolysis averages can be tested on polystyrene only.** It is the one plastic that two laboratories measured, 6 runs in all. One of the two overloaded its detector in about a quarter of the scans, so this row is shaky.
 
 **Refractive index beside an infrared or Raman spectrum.** Four plastics have an index at 589 nm from two or more laboratories. The index of one laboratory is weighed against the others' values. The filter source is left out, because there the spectrum shows the filter.
 
@@ -455,7 +464,7 @@ These were added for a second measurement, not for a name. Each record is compar
 
 This says little yet. The spectra alone were already right on most of these. The library has no index at 589 nm for PE, PP, PA, ABS or PTFE, so for those an index changes nothing. PS and PC lie within 0.01 of each other, so it cannot separate them. The tool shows the re-weighed order beside the answer and never turns it into an answer. The least spread assumed for a plastic (0.01) was set after a first run was too sure of silicone.
 
-**WAXS goes through the diffraction search.** On 102 gypsum board patterns of one laboratory, 86 have the first line that their label calls for. With the elements given, the tool named 82 of these and was right on 82. Without the elements it ranked the right phase first on 86 and named 0. The other 16 show the other calcium sulfate, so their labels are in doubt and they are not scored. This is one mineral system and a demonstration.
+**WAXS goes through the diffraction search.** On 102 gypsum board patterns of one laboratory, with the elements given, the tool named 97 and was right on 97. Without the elements it ranked the right phase first on 102 and named 0. The right phase here is gypsum or the hemihydrate, read from the pattern's own first line, because many of the deposit's names contradict the pattern. So this checks that the search agrees with that line. It covers one mineral system and is a demonstration.
 
 Atomic emission (LIBS, glow discharge) gives elements, which go in with `--elements`. UV-Vis, MALDI-TOF and GPC describe a sample and have no route here. Auger, atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no usable open data, or describe one specimen and not a material.
 
