@@ -1,0 +1,52 @@
+{
+ "pair": "EI+MS/MS",
+ "same_sample": "different samples",
+ "dev_pairs": 146,
+ "dev_pairs_in_both": 26,
+ "pairs": 168,
+ "molecules": 144,
+ "fill": 0.0,
+ "limits": {
+  "search": Infinity,
+  "model": Infinity
+ },
+ "scores": {
+  "a": {
+   "first": 0.803921568627451,
+   "first_ci": [
+    0.6799811320754717,
+    0.9167008196721311
+   ],
+   "five": 0.8823529411764706,
+   "ten": 0.9215686274509803
+  },
+  "b": {
+   "first": 0.7058823529411765,
+   "first_ci": [
+    0.5848663522012578,
+    0.8182272727272727
+   ],
+   "five": 0.803921568627451,
+   "ten": 0.803921568627451
+  },
+  "search": {
+   "first": 0.9411764705882353,
+   "first_ci": [
+    0.863614081996435,
+    1.0
+   ],
+   "five": 0.9607843137254902,
+   "ten": 1.0,
+   "answered": 0.0,
+   "right_when_answered": null,
+   "none_n": 22,
+   "none_abstained": 1.0
+  }
+ },
+ "both_n": 51,
+ "both_molecules": 40,
+ "gain_ci": [
+  0.038461538461538464,
+  0.2501329787234041
+ ]
+}

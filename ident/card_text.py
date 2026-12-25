@@ -47,7 +47,7 @@ FEW = "Too few specimens to say"
 
 CARD = """# Identification card
 
-**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
+**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in {{pair_irra}} of the held-out cases. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
 
 Corpus: version 3 of 2026-12-25 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Every number is one run with seed 0 on one 4-core machine. No number here comes from a cluster yet. The SYNTHETIC infrared limits and the SIMULATED alloy limits were made with corpus version 2, whose reference spectra are nearly the same, and the cluster will redo them with more series.
 
@@ -227,6 +227,26 @@ The library search compares the peak list with every library spectrum. The train
 {{pyrolysis}}
 
 The products themselves are recognised well: benzene, toluene, naphthalene, ethylbenzene, alpha-methylstyrene and bibenzyl all match at 0.9 or better. **Naming the plastic from them is not reliable yet.** Polystyrene and PVC both give benzene, toluene and naphthalene. The library has no GC-MS spectrum of styrene from any other source, and styrene is the product that would settle it. The second PVC specimen (code PVCj) also gives styrene as its largest peak, so it isn't clean PVC, and the mistakes on it say little about the method. I did not tune the rule on these runs. The local tool now knows styrene from these same runs, named from its ions without a standard, so it cannot be scored on them. The tool prints which plastics a molecule belongs to and leaves the conclusion to you.
+
+## One spectrum for a shortlist, two for a name
+
+The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and infrared with DSC gained little.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
+
+**Plastics.** Only cases with both measurements are counted, so the numbers differ from the fusion table further down. The two records are from different specimens of the same material, because very few samples were measured both ways. There are at most 20 materials to choose from, so a place in the first five is easier here than for molecules.
+
+{{pair_mat}}
+
+Infrared's first-five figure is low because of one source of particles on a filter, where the filter is what the spectrum shows. A shortlist cannot repair that. Without it and the deep-ultraviolet Raman source:
+
+{{pair_mat_clean}}
+
+**Molecules.** The library holds thousands of them. Carbon and proton NMR were taken from the same paper, so usually the same sample. The other pairs join spectra of different samples. Only pairs whose molecule is in both libraries count, except in the last column.
+
+{{pair_mol}}
+
+- **Two techniques seem to help most when they see different things.** This is my reading, not a separate test. MS/MS gives the mass and pieces, and NMR gives the skeleton. Carbon and proton NMR of one sample overlap more, so the gain is smaller.
+- **Pairs with a GC-MS type spectrum have about 50 test pairs each, too few to trust.** They have no trained model and never give a name. A first version did train one, on development pairs in which the GC-MS library mostly lacked the molecule. It fell from 80 to 57 % with 1H and rose from 81 to 90 % with 13C. I then applied the rule already used for GC-MS alone, that the laboratory holding most of the library asks no questions. It leaves about 25 usable development pairs, so the plain sum is used instead. That is a second look at these test pairs. The two pairs with 13C were also run again under that rule, because one contributor holds over half of the 13C library.
+- The plastics numbers reuse held-out records that were already scored above, with nothing changed in the method.
 
 ### Ruled out
 

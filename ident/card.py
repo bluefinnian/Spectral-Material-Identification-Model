@@ -141,6 +141,27 @@ def miller():
     return dict(miller=table, mi_n=q["shown"].spectra, mi_lo=f"{100 * .025 ** (1 / q['shown'].specimens):.0f}", mi_u=int(u.answered), mi_un=u.spectra)
 
 
+def pairs(seed):
+    """One technique against two."""
+    from .pairs import PAIRS, tag
+    d = pd.read_csv(ROOT / f"results/pairs_materials_seed{seed}.csv")
+    row = lambda a: (a.pair if a.used.count("+") == 0 and a.used == a.pair.split(" + ")[0] else "", a.used if "+" not in a.used else "**both**", int(a.materials), f"**{P(a['first'])}** ({P(a.first_lo)[:-2]} to {P(a.first_hi)})", P(a.three), P(a.five), P(a.answered), P(a.right_when_answered), P(a.conflicts))
+    head = ["Pair", "Used", "Materials", "Right one first (95 % interval)", "In the first three", "In the first five", "Named", "Right when named", "Conflict"]
+    out = {"pair_mat": md([row(a) for _, a in d[d.sources == "all"].iterrows()], head), "pair_mat_clean": md([row(a) for _, a in d[(d.sources != "all") & (d.pair == "infrared + raman")].iterrows()], head)}
+    out["pair_irra"] = P(d[(d.sources == "all") & (d.used == "infrared + raman")]["first"].iloc[0])
+    rows = []
+    for p in PAIRS:
+        r = json.loads((ROOT / f"results/pairs_{tag(p)}_seed{seed}.json").read_text())
+        a, b = p.split("+")
+        for i, (k, n) in enumerate((("a", a + " search"), ("b", b + " search"), ("search", "both, scores added"), ("model", "both, trained model"))):
+            if k not in r["scores"]:
+                continue
+            s = r["scores"][k]
+            rows.append((p.replace("+", " + ") if not i else "", n.replace("EI", "GC-MS type"), f"{r['both_n']:,} / {r['both_molecules']:,}" if not i else "", f"**{P(s['first'])}**{CI(s['first_ci'])}", P(s["five"]), P(s["ten"]), P(s["answered"]) if "answered" in s else "", ("n/a" if s["right_when_answered"] is None else P(s["right_when_answered"])) if "answered" in s else "", f"{P(s['none_abstained'])} of {s['none_n']}" if "answered" in s else ""))
+    out["pair_mol"] = md(rows, ["Pair", "Used", "Pairs of spectra / molecules", "Right one first (95 % interval)", "In the first five", "In the first ten", "Named", "Right when named", "Abstains when neither library has it"])
+    return out
+
+
 def molecules(seed):
     from .molecules import interval
     lab = {"EI": "Mass spectrum, GC-MS type (EI)", "MS/MS": "Mass spectrum, MS/MS", "13C": "13C NMR", "1H": "1H NMR"}
@@ -227,7 +248,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

@@ -282,3 +282,18 @@ def test_pyrolysis_products_share_their_points():
     L = {"a": {"PS": "monomer"}, "b": {"PS": "monomer", "PVC": "pyrolysis product"}}
     pts, seen = verdict([("a", "x", .95), ("b", "y", .99), ("b", "y", .91), ("a", "x", .5), ("c", "z", 1.)], L)
     assert pts == {"PS": 1.5, "PVC": .5} and len(seen) == 2
+
+
+def test_two_techniques_rank_the_shared_molecule_first():
+    """The right molecule is second best in each technique, behind a different wrong one, and the sum puts it first."""
+    from ident import pairs as p
+    t = pd.DataFrame(dict(query=0, molecule=["right", "x", "y"], right=[True, False, False], a=[.90, .95, .20], b=[.90, .10, .95]))
+    assert p.place(t, t.a).place[0] == 1 and p.place(t, t.b).place[0] == 1
+    assert p.place(t, t.a + t.b).place[0] == 0
+
+
+def test_a_tie_or_an_absent_molecule_is_not_a_hit():
+    from ident import pairs as p
+    t = pd.DataFrame(dict(query=[0, 0, 1], molecule=["right", "x", "x"], right=[True, False, False]))
+    z = p.place(t, [.5, .5, .9])
+    assert z.place[0] == 1 and z.place[1] == 999

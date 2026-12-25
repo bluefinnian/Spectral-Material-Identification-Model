@@ -207,17 +207,26 @@ def molecules(lists, precursor=None, negative=False, solvent=None):
     """Peak lists of mass spectra and NMR: a molecule each, listed beside the material answer and never combined with it."""
     from . import molecules as M
     find = M.Finder()
-    return {k: find(MOLECULES[k], *M.read_peaks(v), precursor=precursor, negative=negative, solvent=solvent) for k, v in lists.items()}
+    peaks = {k: M.read_peaks(v) for k, v in lists.items()}
+    out = {k: find(MOLECULES[k], *v, precursor=precursor, negative=negative, solvent=solvent) for k, v in peaks.items()}
+    for a, b in find.pairs(peaks, MOLECULES):
+        out[f"{a} + {b}"] = find.two(MOLECULES[a], peaks[a], MOLECULES[b], peaks[b], precursor=precursor, negative=negative, solvent=solvent)
+    return out
 
 
 def show_molecules(r):
     L = []
     for k, a in r.items():
-        L.append(f"{k} ({MOLECULES[k]}): {a['answer']}" + (f" ({a['reason']})" if a["reason"] else ""))
-        for c in a["ranked"][:5]:
-            L.append(f"  {c['name']}" + (f" {c['formula']}" if c["formula"] else "") + f"  similarity {c['similarity']}" + (f"  belongs to: {', '.join(c['evidence_for'][:4])}" if c["evidence_for"] else ""))
-            who = str(c["authors"] or "").split("; ")
-            L.append(f"    {who[0] or 'authors not given'}{' and others' if len(who) > 1 else ''}, {c['source']} ({c['licence']})" + (f"; {c['notes']}" if c["notes"] else ""))
+        if len(r) > 1 and k in MOLECULES and any("+" in j and k in j.split(" + ") for j in r):
+            L.append(f"{k} ({MOLECULES[k]}) alone: {a['answer']}; best matches: " + "; ".join(c["name"] for c in a["ranked"][:3]))
+            continue
+        L.append(f"{k}: {a['answer']}" + (f" ({a['reason']})" if a["reason"] else "") + (f"; the {min(len(a['ranked']), 10)} most likely:" if a["answer"] == "ABSTAIN" and a["ranked"] else ""))
+        for c in a["ranked"][:10]:
+            L.append(f"  {c['name']}" + (f" {c['formula']}" if c["formula"] else "") + (f"  similarity {c['similarity']}" if "fits" not in c else "  " + ", ".join(f"{f} {'not in its library' if v is None else v['similarity']}" for f, v in c["fits"].items())) + (f"  belongs to: {', '.join(c['evidence_for'][:4])}" if c["evidence_for"] else ""))
+            for f, v in c.get("fits", {"": c}).items():
+                if v:
+                    who = str(v["authors"] or "").split("; ")
+                    L.append(f"    {f + ': ' if f else ''}{who[0] or 'authors not given'}{' and others' if len(who) > 1 else ''}, {v['source']} ({v['licence']})" + (f"; {v['notes']}" if v["notes"] else ""))
         L.append("  " + a["note"])
     return "\n".join(L)
 
@@ -230,7 +239,7 @@ def show(r):
         c = r["conflict"]
         L.append("  " + "; ".join(f"{k} says {' or '.join(v)}" for k, v in c["say"].items()) + f". Repeat the {c['repeat']} measurement.")
     if r["ranked"]:
-        L.append("  ranked: " + ", ".join(f"{a} {p:.0%}" for a, p in r["ranked"]))
+        L.append(("  most likely: " if r["status"] == "ABSTAIN" else "  ranked: ") + ", ".join(f"{a} {p:.0%}" for a, p in r["ranked"]))
     if "mixture" in r:
         L.append("  mixture: " + ", ".join(f"{c['component']} {c['signal_share']:.0%} ({c['interval_90'][0]:.0%} to {c['interval_90'][1]:.0%})" for c in r["mixture"]["components"]) + " of the signal, not weight")
     for k, a in r["per_channel"].items():

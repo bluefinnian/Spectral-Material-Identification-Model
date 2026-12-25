@@ -280,7 +280,7 @@ def folds(S, dev, seed=0):
 
 
 def features(t):
-    return t.drop(columns=["molecule", "row", "query", "right", "score"], errors="ignore")
+    return t.drop(columns=["molecule", "row", "query", "right", "score", "row a", "row b"], errors="ignore")
 
 
 def fit(t, seed=0):
@@ -391,6 +391,7 @@ def main(family, nmrexp_only=False, seed=0, n_dev=6000, n_test=6000):
 
 
 MODEL = ROOT / "models/molecules.pkl"
+NOTE = "Names a molecule. A monomer, additive or breakdown product is a clue to a plastic and not proof of one."
 SOLVENTS = {"CDCl3": (77.16, 7.26), "DMSO": (39.52, 2.50), "D2O": (None, 4.79), "CD3OD": (49.00, 3.31), "acetone": (29.84, 2.05), "C6D6": (128.06, 7.16)}  # residual solvent line, 13C and 1H in ppm
 
 
@@ -411,6 +412,11 @@ def build():
         with open(ROOT / f"cache/molecules_{f.replace('/', '')}.pkl", "rb") as h:
             out["families"][f] = dict(spectra=S, **pickle.load(h))
         print(f, len(S.d), "spectra", len(set(S.key)), "molecules", out["families"][f]["limits"], flush=True)
+    from .pairs import PAIRS, tag
+    out["pairs"] = {}
+    for pair in PAIRS:
+        with open(ROOT / f"cache/pairs_{tag(pair)}.pkl", "rb") as h:
+            out["pairs"][pair] = pickle.load(h)
     with open(MODEL, "wb") as h:
         pickle.dump(out, h)
 
@@ -438,18 +444,29 @@ class Finder:
         with open(path, "rb") as h:     # written by this file on this machine; do not load one from a stranger
             self.b = pickle.load(h)
 
-    def __call__(self, family, x, y=None, precursor=None, negative=False, solvent=None):
-        o = self.b["families"][family]
-        S = o["spectra"]
+    def query(self, family, x, y=None, precursor=None, negative=False, solvent=None):
+        """A peak list in the form the library search wants, and the search score of this technique."""
+        S = self.b["families"][family]["spectra"]
         if S.nmr:
             line = SOLVENTS.get(solvent, (None, None))[family == "1H"]
             x = np.asarray(x, float)
             x = x[np.abs(x - line) > (.5 if family == "13C" else .02)] if line else x
-            q = clean_nmr(x)
-        else:
-            x, y = clean_ms(x, y)
-            decimals = np.abs(x * 10 - np.round(x * 10)).max() > 1e-6 if len(x) else False     # unit-resolution lists carry at most one decimal
-            q = (x, y, float(precursor or -1), family == "EI" or not decimals, negative)
+            return clean_nmr(x)
+        x, y = clean_ms(x, y)
+        decimals = np.abs(x * 10 - np.round(x * 10)).max() > 1e-6 if len(x) else False     # unit-resolution lists carry at most one decimal
+        return x, y, float(precursor or -1), family == "EI" or not decimals, negative
+
+    def entry(self, S, row, score, similarity):
+        a = S.d.iloc[int(row)]
+        return dict(name=str(a["name"]), formula=a.formula, score=round(float(score), 3), similarity=round(float(similarity), 3), record=a.record_id, source=a.url, authors=a.authors,
+                    licence=a.licence_id, notes=re.sub(r"\s+nan$", "", a.notes or ""), evidence_for=self.b["links"].get(a.inchikey14, []))
+
+    def result(self, ranked, ok):
+        return dict(answer=ranked[0]["name"] if ok else "ABSTAIN", reason="" if ok else "no molecule stands out enough to be named", ranked=ranked, note=NOTE)
+
+    def __call__(self, family, x, y=None, precursor=None, negative=False, solvent=None):
+        o = self.b["families"][family]
+        S, q = o["spectra"], self.query(family, x, y, precursor, negative, solvent)
         if len(q[0]) < 1:
             return dict(answer="ABSTAIN", reason="no peaks left", ranked=[], note="")
         t = shortlist(S, q, np.arange(len(S.d)), o["by"])
@@ -457,12 +474,34 @@ class Finder:
             return dict(answer="ABSTAIN", reason="no library spectrum has this precursor mass", ranked=[], note="")
         t["p"] = o["model"].predict_proba(features(t))[:, 1]
         t = t.sort_values("p", ascending=False).reset_index(drop=True)
-        ok = t.p[0] >= o["limits"]["model"]
-        d = S.d.iloc[t.row[:5]]
-        ranked = [dict(name=str(a.name_), formula=a.formula, score=round(float(p), 3), similarity=round(float(s), 3), record=a.record_id, source=a.url, authors=a.authors, licence=a.licence_id, notes=re.sub(r"\s+nan$", "", a.notes or ""), evidence_for=self.b["links"].get(k, []))
-                  for a, p, s, k in zip(d.rename(columns=dict(name="name_")).itertuples(), t.p, t[S.names[o["by"]]], t.molecule)]
-        return dict(answer=ranked[0]["name"] if ok else "ABSTAIN", reason="" if ok else "no molecule stands out enough; the best matches are listed", ranked=ranked,
-                    note="Names a molecule. A monomer, additive or breakdown product is a clue to a plastic and not proof of one.")
+        return self.result([self.entry(S, r, p, s) for r, p, s in zip(t.row[:10], t.p, t[S.names[o["by"]]])], t.p[0] >= o["limits"]["model"])
+
+    def pairs(self, given, families):
+        """The pairs of the given techniques that a combined model was trained for."""
+        has = {families[k]: k for k in given}
+        return [(has[a], has[b]) for a, b in (p.split("+") for p in self.b["pairs"]) if a in has and b in has]
+
+    def two(self, fa, a, fb, b, **options):
+        """Two techniques on one sample: one list, ranked by how well each molecule fits both."""
+        from .pairs import candidates, scores
+        o = self.b["pairs"][f"{fa}+{fb}"]
+        A, B = (self.b["families"][f]["spectra"] for f in (fa, fb))
+        qa, qb = self.query(fa, *a, **options), self.query(fb, *b, **options)
+        if not len(qa[0]) or not len(qb[0]):
+            return dict(answer="ABSTAIN", reason="no peaks left in one of the two", ranked=[], note="")
+        t = candidates(A, qa, np.arange(len(A.d)), o["by"][0], B, qb, np.arange(len(B.d)), o["by"][1])
+        if not len(t):
+            return dict(answer="ABSTAIN", reason="no candidates", ranked=[], note="")
+        p, lowest = scores(o, t, A, B)
+        t["p"] = p
+        t = t.sort_values("p", ascending=False).reset_index(drop=True)
+        ranked = []
+        for r in t[:10].itertuples(index=False):
+            r = dict(zip(t.columns, r))
+            both = {f: self.entry(S, r["row " + s], r["p"], r[f"{s} {S.names[by]}"]) if r["row " + s] == r["row " + s] else None for f, s, S, by in ((fa, "a", A, o["by"][0]), (fb, "b", B, o["by"][1]))}
+            e = dict(next(v for v in both.values() if v))
+            ranked.append(e | dict(formula=max((v["formula"] for v in both.values() if v), key=len), fits=both))      # each technique keeps its own spectrum, authors and licence
+        return self.result(ranked, t.p[0] >= lowest)
 
 
 if __name__ == "__main__":
