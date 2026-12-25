@@ -27,7 +27,16 @@ One laboratory each, every specimen predicted from the others, so this describes
 
 ## Grade
 
-A grade needs the composition; diffraction can't tell 304 from 316. Our table has 40 grades. Only 4 of the 41 certified specimens fall inside one of them; the spectrum gave the right grade first for 3. Of the 37 that fit none, 4 got a grade anyway: brasses within a few per cent zinc of one. **There is no fair test of grades yet**: that needs the Rodare set of commercial alloys (records 957 and 958), which this environment can't reach.
+A grade needs the composition; diffraction can't tell 304 from 316. Our table has 40 grades. Only 4 of the 41 certified specimens fall inside one of them; the spectrum gave the right grade first for 3. Of the 37 that fit none, 4 got a grade anyway: brasses within a few per cent zinc of one. 
+
+The fair test came last: 11 commercial alloys whose compositions another laboratory measured with up to four kinds of instrument (Seidel et al. 2021, Rodare record 957, CC BY 4.0). The table and the settings were fixed before the deposit was opened.
+
+| | Measured compositions | Result |
+|---|---|---|
+| 5 alloys our table has (5083, 6082, 304, 4140, Zamak 5) | 17 | right grade first 14 times, always in the list; all 3 misses put 4130 ahead of 4140 |
+| 6 alloys it lacks | 24 | no grade 10 times; a neighbour 14 times (1100 for Al 99.5, C36000 for CuZn39Pb3, C51000 for CuSn8) |
+
+Only right grades came out at misfit 0, inside every limit. All neighbours had a misfit above 0, but so did 11 of the 17 answers for alloys in the table, so read a misfit above 0 as "this or something close". 4130 and 4140 differ mainly in carbon, which these instruments don't report. Every row is in `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
 
 ## XPS and Auger
 
