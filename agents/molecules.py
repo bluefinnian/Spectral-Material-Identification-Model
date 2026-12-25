@@ -29,7 +29,7 @@ def _z(rec, title, by, lic="CC-BY-4.0", quote=None, files=None, **kw):
 
 SOURCES = {
     "massbank": _z(24082491, "MassBank, release 2026.11", "MassBank consortium; every record names its own authors", "per record",
-                   note="Licence is per record: CC BY, CC0, CC BY-SA, CC BY-NC, CC BY-NC-SA, dl-de/by-2-0. The CC BY-NC-ND records are left out."),
+                   note="Licence is per record: CC BY, CC0, CC BY-SA, CC BY-NC, CC BY-NC-SA, dl-de/by-2-0. CC BY-NC-ND: for training only, never shared in any changed form."),
     "massbank_pubchem": _z(24100740, "MassBank to PubChem deposition files", "LCSB-ECI, PubChem and the MassBank consortium", files=[r"MSMS_20261109\.csv$"], role="index",
                            note="The list from which MassBank spectra are put into PubChem. Used to check that a spectrum here is one PubChem shows."),
     "pubchemlite": _z(24777699, "PubChemLite for Exposomics, 27 November 2026", "LCSB-ECI and PubChem", role="index",
@@ -53,21 +53,25 @@ SOURCES = {
     "nmrexp": _z(17296666, "NMRexp, experimental NMR data read from supporting information, 2010 to 2024", "Wang, Zhu; the paper is named on every spectrum", files=[r"_1004\.parquet$"],
                  note="Peak lists that software read out of papers. The authors checked samples of it and report 98 % of the structures right, so about 1 in 50 is on the wrong molecule."),
 }
+SOURCES["mona"] = dict(kind="by hand", rec="", patterns=[], licence_id="CC-BY-4.0", url="https://mona.fiehnlab.ucdavis.edu", title="MoNA, seven electron-impact spectra", by="named per spectrum", quote=None,
+                       note="Read in a browser on 25 December 2026 for molecules that no other source had. Peaks below 0.5 % of the largest were dropped and m/z is rounded to 0.1. PubChem gives the licence as CC BY 4.0. "
+                            "MoNA's computed spectra were not taken, although PubChem lists some of them as experimental.")
+SOURCES["hmdb"] = dict(kind="by hand", rec="", patterns=[], licence_id="HMDB terms (non-commercial)", url="https://hmdb.ca", title="Human Metabolome Database, NMR line lists as PubChem shows them", by="Human Metabolome Database (no person named)", quote=None,
+                       note="Read in a browser on 25 December 2026 for molecules without a 1H or 13C spectrum. Free to use; commercial use needs permission. For training only, not for sharing: the instruments suggest that most came from SDBS. "
+                            "1H lists hold every line of a multiplet, not its centre. Lines below 2 % were dropped.")
+
 HELD = {
-    "SpectraBase (Wiley)": "PubChem shows pictures of and links to its spectra. A commercial collection.",
+    "SpectraBase (Wiley)": "PubChem shows pictures of and links to its spectra. Its agreement (section 4e) forbids machine learning use, so it is out even for private training.",
     "SDBS": "Terms cap downloads per day and forbid bulk collection. View only.",
-    "NIST WebBook and NIST mass spectral library": "Standard Reference Data, copyright claimed. The copy on Zenodo (12786324) is not used either.",
-    "HMDB": "Not taken. Its terms were not checked for this project.",
-    "MoNA (MassBank of North America)": "PubChem holds descriptions and links. Not taken: it gathers other libraries, MassBank among them, so it would count spectra twice, and its records do not share one licence.",
+    "NIST WebBook and NIST mass spectral library": "Standard Reference Data. NIST's notice forbids storing it in a retrieval system without permission, so it is out even for private training. The copy on Zenodo (12786324) is not used either.",
     "BMRB metabolomics": "The data policy says free of charge, but gives no licence.",
     "NP-MRD": "CC BY-NC 4.0 and usable, but a natural-products collection. Not taken.",
     "Zenodo 18386647 (pyrolysis GC-MS of pristine and aged polymers)": "CC BY-NC-SA 4.0, but the deposit holds one small PDF and no spectra.",
     "Zenodo 12697969 (pyrolysis of plastics in soil)": "No licence in the record.",
 }
-SKIP_LICENCE = re.compile(r"ND\b")
 MS_COLUMNS = ["record_id", "source_id", "accession", "inchikey", "name", "smiles", "formula", "pubchem_cid", "material_label", "sample", "technique", "ms_level", "ion_mode", "ionisation",
               "collision_energy", "precursor_mz", "adduct", "instrument", "instrument_type", "chromatography", "retention_time", "retention_index", "splash",
-              "contributor", "authors", "publication", "licence_id", "url", "measured", "notes", "mz", "intensity"]
+              "contributor", "authors", "publication", "licence_id", "url", "measured", "derivative", "notes", "mz", "intensity"]
 
 
 def text(v):
@@ -111,8 +115,6 @@ def massbank():
                 if k in ("AC$MASS_SPECTROMETRY", "AC$CHROMATOGRAPHY", "MS$FOCUSED_ION", "CH$LINK"):
                     a, _, b = v.partition(" ")
                     sub.setdefault(a, b)
-            if SKIP_LICENCE.search(f["LICENSE"]):
-                continue
             p = np.array([[float(x) for x in l.split()[:2]] for l in peaks.splitlines()[1:] if l.startswith("  ")])
             if not len(p):
                 continue
@@ -244,7 +246,64 @@ def alm_pygcms(top=12):
             if p.max() <= 0:
                 continue
             k = p > 0.002 * p.max()
-            yield dict(base, accession=f"alm_pygcms:{run}:{tb[i]:.2f}", technique="Py-GC-MS (EI), one pyrolysis product", retention_time=f"{tb[i]:.2f} min", notes=note, mz=mz[k], intensity=p[k])
+            product, smi = pyrolysis_product(mz[k], p[k]) if lab in ("PS", "PVC") else ("", "")
+            yield dict(base | ({"name": product, "smiles": smi} if product else {}), accession=f"alm_pygcms:{run}:{tb[i]:.2f}", technique="Py-GC-MS (EI), one pyrolysis product", retention_time=f"{tb[i]:.2f} min", notes=note + (f"; {product} named by us from its ions, not checked against a standard" if product else ""), mz=mz[k], intensity=p[k])
+
+
+# Molecules that show plainly in the pyrolysis runs of PS and PVC: largest ion, then the least and most that other ions may have relative to it. Our reading, no standard was run.
+PYROLYSIS = [("styrene", "C=Cc1ccccc1", 104, {103: (.3, .7), 78: (.25, .7), 118: (0, .02)}),
+             ("toluene", "Cc1ccccc1", 91, {92: (.5, .8), 104: (0, .03), 106: (0, .03)}),
+             ("benzene", "c1ccccc1", 78, {52: (.08, .3), 77: (.1, .35), 104: (0, .02), 91: (0, .03)}),
+             ("ethylbenzene", "CCc1ccccc1", 91, {106: (.2, .5), 105: (0, .12), 120: (0, .02)}),
+             ("alpha-methylstyrene", "CC(=C)c1ccccc1", 118, {117: (.5, 1), 103: (.3, .8), 132: (0, .05)}),
+             ("cumene", "CC(C)c1ccccc1", 105, {120: (.15, .4), 104: (0, .1)}),
+             ("bibenzyl", "c1ccc(CCc2ccccc2)cc1", 91, {182: (.2, .5), 104: (0, .1)}),
+             ("styrene dimer (2,4-diphenyl-1-butene)", "C=C(CCc1ccccc1)c1ccccc1", 91, {104: (.2, .7), 130: (.15, .6), 208: (.1, .5)}),
+             ("naphthalene", "c1ccc2ccccc2c1", 128, {127: (.05, .25), 129: (.05, .2), 102: (.02, .15), 142: (0, .03)}),
+             ("biphenyl", "c1ccc(-c2ccccc2)cc1", 154, {153: (.2, .6), 152: (.1, .45), 168: (0, .05)})]
+
+
+def pyrolysis_product(mz, y):
+    v = dict(zip(np.rint(mz).astype(int), y / y.max()))
+    hit = [(n, s) for n, s, top, rest in PYROLYSIS if v.get(top, 0) > 0.98 and all(lo <= v.get(k, 0) <= hi for k, (lo, hi) in rest.items())]
+    return hit[0] if len(hit) == 1 else ("", "")
+
+
+def mona():
+    """Spectra copied from MoNA by hand: InChIKey | id | authors | instrument | m/z:height ..."""
+    p, mol = RAW / "mona/lines.txt", pd.read_csv(DATA / "molecules.csv").set_index("inchikey")
+    for l in p.read_text().splitlines() if p.exists() else []:
+        key, acc, who, inst, peaks = l.split("|")
+        known = dict(name=mol.molecule[key], smiles=mol.smiles[key]) if key in mol.index else {}
+        p = np.array([x.split(":") for x in peaks.split()], float)
+        p = p[np.argsort(p[:, 0])]
+        yield dict(known, accession=acc, inchikey=key, technique="GC-MS (EI)", ms_level="MS", ion_mode="positive", ionisation="EI", instrument=inst, contributor="MoNA", authors=who,
+                   url=f"https://mona.fiehnlab.ucdavis.edu/spectra/display/{acc}", mz=p[:, 0], intensity=p[:, 1])
+
+
+def hmdb():
+    """NMR line lists copied from PubChem by hand: PubChem number | nucleus | spectrum | HMDB id | instrument | frequency | solvent | ppm:height ..."""
+    if not (RAW / "hmdb/lines.txt").exists():
+        return
+    mol = pd.read_parquet(DEST / "molecules.parquet").dropna(subset="pubchem_cid").set_index("pubchem_cid")
+    for l in (RAW / "hmdb/lines.txt").read_text().splitlines():
+        cid, nuc, num, hid, inst, mhz, solvent, peaks = l.split("|")
+        m, x = mol.loc[int(cid)], sorted(float(q.split(":")[0]) for q in peaks.split())
+        yield dict(accession=f"{hid}_nmr_one_{num}", inchikey=m.inchikey, name=m.molecule, smiles=m.smiles, nucleus=nuc, frequency_mhz=float(mhz.split()[0]) if mhz else None,
+                   solvent=solvent, contributor="HMDB", publication="", url=f"https://pubchem.ncbi.nlm.nih.gov/compound/{cid}", shift_ppm=x, multiplicity=[""] * len(x), coupling_hz=[""] * len(x), atoms=[""] * len(x),
+                   notes="instrument " + inst + "; every line listed" + ("" if inst == "Bruker" else "; the instrument suggests that it came from SDBS"))
+
+
+def derivatives(d):
+    """Electron-impact spectra with a strong ion heavier than the molecule: the molecule was measured as a silylated or similar derivative but filed under its own structure."""
+    from rdkit import Chem
+    from rdkit.Chem.Descriptors import ExactMolWt
+    ei = d.technique.str.contains("(EI", regex=False) | d.technique.str.startswith("EI-MS")
+    w = {}
+    for s in d[ei].smiles.unique():
+        m = Chem.MolFromSmiles(s) if s else None
+        w[s] = ExactMolWt(m) if m else np.inf
+    return [bool(e) and bool((y[x > w[s] + 12] >= 0.1 * y.max()).any()) for e, s, x, y in zip(ei, d.smiles, d.mz, d.intensity)]
 
 
 def finish(d, sid):
@@ -281,18 +340,22 @@ def structures(d):
 def build_ms():
     parts = []
     for sid, rows in (("massbank", massbank()), ("recetox_exposome", recetox("recetox_exposome")), ("recetox_metabolome", recetox("recetox_metabolome")), ("plastic_migrants", plastic_migrants()),
-                      ("polymer_oligomer_ms", polymer_oligomer_ms()), ("tattoo_pigment_ms", tattoo_pigment_ms()), ("alm_pygcms", alm_pygcms())):
-        parts.append(finish(pd.DataFrame(rows), sid))
+                      ("polymer_oligomer_ms", polymer_oligomer_ms()), ("tattoo_pigment_ms", tattoo_pigment_ms()), ("alm_pygcms", alm_pygcms()), ("mona", mona())):
+        rows = pd.DataFrame(rows)
+        if sid == "massbank":  # the no-derivatives records last, so that record ids of the others stay as they were
+            rows = rows.iloc[np.argsort(rows.licence_id.str.contains(r"ND\b"), kind="stable")].reset_index(drop=True)
+        parts.append(finish(rows, sid))
         print(sid, len(parts[-1]), flush=True)
     d = pd.concat(parts, ignore_index=True)
     d = structures(d.assign(inchi=d.get("inchi")))
     for c in MS_COLUMNS:
         if c not in d:
             d[c] = None
-        if d[c].dtype == object and c not in ("mz", "intensity"):
+        if not pd.api.types.is_numeric_dtype(d[c]) and c not in ("mz", "intensity"):
             d[c] = d[c].fillna("") if c not in ("pubchem_cid", "material_label") else d[c]
     d["mz"], d["intensity"] = [np.asarray(v, "f4") for v in d.mz], [np.asarray(v, "f4") for v in d.intensity]
     d["pubchem_cid"] = d.pubchem_cid.astype("Int64")
+    d["derivative"] = derivatives(d)
     d = d[MS_COLUMNS].assign(inchikey14=d.inchikey.str[:14])
     DEST.mkdir(parents=True, exist_ok=True)
     d.to_parquet(DEST / "ms.parquet", compression="zstd", index=False)
@@ -433,7 +496,7 @@ def build_nmr(ms):
     who = pd.read_csv(p).set_index("doi").authors if p.exists() else pd.Series(dtype=object)
     b["authors"] = b.publication.str.lower().map(who).fillna("authors of the paper named in publication")
     print("nmrexp", len(b), flush=True)
-    d = pd.concat([a, b], ignore_index=True)
+    d = pd.concat([a, b, finish(pd.DataFrame(hmdb()), "hmdb")], ignore_index=True)
     d["inchikey14"] = d.inchikey.str[:14]
     ok = [all(RANGE.get(n, (-1e9, 1e9))[0] <= x <= RANGE.get(n, (-1e9, 1e9))[1] for x in s) for n, s in zip(d.nucleus, d.shift_ppm)]
     print("shifts outside the possible range, left out:", len(d) - sum(ok))
@@ -451,6 +514,7 @@ def build_nmr(ms):
 def build_links(ms, nmr):
     mol = pd.read_csv(DATA / "molecules.csv")
     mol["inchikey14"] = mol.inchikey.str[:14]
+    ms = ms[~ms.derivative]
     cid = ms.dropna(subset="pubchem_cid").groupby("inchikey14").pubchem_cid.agg(lambda v: v.mode()[0])
     lite = pd.read_csv(next((RAW / "pubchemlite").glob("*.csv")), usecols=["Identifier", "Related_CIDs", "InChIKey", "CompoundName"], dtype=str)
     exact = lite.drop_duplicates("InChIKey").set_index("InChIKey")
@@ -479,6 +543,8 @@ def build_links(ms, nmr):
 
 def fetch():
     for sid, s in SOURCES.items():
+        if s["kind"] == "by hand":
+            continue
         for f in plan(sid, s):
             print(sid, f[0], fetch_file(sid, *f))
 
@@ -487,7 +553,7 @@ if __name__ == "__main__":
     step = sys.argv[1] if len(sys.argv) > 1 else "all"
     if step in ("fetch", "all"):
         fetch()
-    ms = build_ms() if step in ("ms", "all") else pd.read_parquet(DEST / "ms.parquet", columns=["record_id", "inchikey14", "pubchem_cid", "technique"])
+    ms = build_ms() if step in ("ms", "all") else pd.read_parquet(DEST / "ms.parquet", columns=["record_id", "inchikey14", "pubchem_cid", "technique", "derivative"])
     nmr = build_nmr(ms) if step in ("nmr", "all") else None
     if step in ("links", "all"):
         nmr = nmr if nmr is not None else pd.read_parquet(DEST / "nmr.parquet", columns=["record_id", "inchikey14", "nucleus", "duplicate_of"])

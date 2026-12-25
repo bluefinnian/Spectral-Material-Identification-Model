@@ -13,7 +13,7 @@ import re, zlib
 import numpy as np, pandas as pd, scipy.sparse as sp
 
 from .harvest import RAW, ROOT
-from .molecules import DEST, HELD, SOURCES
+from .molecules import DATA, DEST, HELD, SOURCES
 
 SPLITS, FAMILY = ROOT / "splits", {"GC-MS (EI)": "EI", "EI-MS (direct inlet)": "EI", "LC-MS/MS": "MS/MS", "MS/MS (direct infusion)": "MS/MS", "GC-MS/MS (soft ionisation)": "MS/MS"}
 SHARE = {"test": 0.15, "validation": 0.10}
@@ -27,13 +27,15 @@ def laboratory(c):
     return c
 
 
-def split(d, seed=0):
+def split(d, table, seed=0):
     """Give whole groups to test and validation, in random order, until each family has its share; no group may hold more than 40 % of a family there."""
     rng = np.random.default_rng(seed)
     size = d.groupby(["family", "group"]).size().unstack(0, fill_value=0)
     order = rng.permutation(size.index)
-    placed = {}
-    for name, share in SHARE.items():
+    p = DATA / "split_groups.csv"  # groups that were placed before stay where they are; new ones go to training
+    old = pd.read_csv(p).query("table == @table") if p.exists() else pd.DataFrame(columns=["group", "part"])
+    placed = {g: w for g, w in zip(old.group, old.part) if w != "train"}
+    for name, share in ({} if len(old) else SHARE).items():
         have = pd.Series(0, size.columns)
         for g in order:
             if g in placed:
@@ -83,12 +85,12 @@ def table(df):
 def main():
     ms, nmr = pd.read_parquet(DEST / "ms.parquet"), pd.read_parquet(DEST / "nmr.parquet")
     mol, link = pd.read_parquet(DEST / "molecules.parquet"), pd.read_parquet(DEST / "links.parquet")
-    a = ms[(ms.inchikey14 != "") & ms.technique.isin(FAMILY)].reset_index(drop=True)
+    a = ms[(ms.inchikey14 != "") & ~ms.derivative & ms.technique.isin(FAMILY)].reset_index(drop=True)
     a = a[~a.duplicated(["inchikey14", "splash"]) | (a.splash == "")].reset_index(drop=True)
-    a = split(a.assign(family=a.technique.map(FAMILY), group=a.contributor.map(laboratory)))
+    a = split(a.assign(family=a.technique.map(FAMILY), group=a.contributor.map(laboratory)), "ms")
     b = nmr[nmr.nucleus.isin(["1H", "13C"]) & (nmr.duplicate_of == "")].reset_index(drop=True)
     ref = np.where((b.source_id == "nmrshiftdb2") & (b.publication != ""), "nmrshiftdb2/" + b.publication, b.contributor)
-    b = split(b.assign(family=b.nucleus, group=[r if len(r) < 60 else f"{r[:40]}~{zlib.crc32(r.encode()):08x}" for r in ref]))
+    b = split(b.assign(family=b.nucleus, group=[r if len(r) < 60 else f"{r[:40]}~{zlib.crc32(r.encode()):08x}" for r in ref]), "nmr")
     SPLITS.mkdir(exist_ok=True)
     for n, d in (("ms", a), ("nmr", b)):
         d[["record_id", "family", "group", "part", "random_part", "known"]].to_csv(SPLITS / f"molecules_{n}.csv", index=False)
@@ -112,6 +114,8 @@ def main():
           f"({(nmr.duplicate_of != '').sum():,} of the NMR rows repeat another row's peak list for the same molecule and are marked).", "",
           "These identify molecules: monomers, additives, solvents, breakdown and pyrolysis products. They do not identify a plastic directly, because a solid polymer has to be dissolved, "
           "extracted or pyrolysed first. The table of polymer spectra below shows how few spectra were taken on a polymer itself.", ""]
+    L += [f"{ms.derivative.sum():,} electron-impact spectra are marked `derivative`: they show a strong ion heavier than the molecule they are filed under, because the sample was silylated or similar first. They are left out of the splits, the search and the counts per molecule.", "",
+          "Spectra from HMDB, MoNA and the no-derivatives part of MassBank, like all others here, are for private training and are not in the public repository.", ""]
     L += ["## By technique", ""] + table(ms.groupby("technique").agg(spectra=("record_id", "size"), molecules=("inchikey14", lambda v: v[v != ""].nunique()), laboratories=("contributor", "nunique")).sort_values("spectra", ascending=False))
     L += [""] + table(nmr.groupby("nucleus").agg(spectra=("record_id", "size"), molecules=("inchikey14", "nunique"), sources=("contributor", "nunique")).sort_values("spectra", ascending=False))
     pol = ms[ms.material_label.notna() & (ms.material_label != "")]

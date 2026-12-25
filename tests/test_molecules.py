@@ -25,8 +25,15 @@ def test_every_spectrum_names_its_source_and_authors(ms, nmr):
         assert d.source_id.isin(M.SOURCES).all()
 
 
-def test_no_licence_that_forbids_changes(ms, nmr):
-    assert not pd.concat([ms.licence_id, nmr.licence_id]).str.contains(r"ND\b").any()
+def test_only_massbank_has_no_derivatives_records(ms, nmr):
+    assert set(ms.source_id[ms.licence_id.str.contains(r"ND\b")]) == {"massbank"} and not nmr.licence_id.str.contains(r"ND\b").any()
+
+
+def test_derivatives_are_marked(ms):
+    ei = ms[ms.technique.str.contains("EI")]
+    assert ei.derivative.any() and not ms.derivative[~ms.index.isin(ei.index)].any()
+    split = pd.read_csv(ROOT / "splits/molecules_ms.csv")
+    assert not split.record_id.isin(ms.record_id[ms.derivative]).any()
 
 
 def test_no_sdbs_and_no_computed_nmr(nmr):
@@ -54,7 +61,7 @@ def test_known_spectra(ms, nmr):
     c = nmr[(nmr.inchikey14 == keys["benzene"]) & (nmr.nucleus == "13C")]
     assert abs(np.median([np.mean(s) for s in c.shift_ppm]) - 128.4) < 0.5
     ps = ms[(ms.source_id == "alm_pygcms") & (ms.material_label == "PS") & ms.technique.str.contains("one pyrolysis")]
-    for _, run in ps.groupby("notes"):  # polystyrene breaks down to styrene, m/z 104
+    for _, run in ps.groupby(ps.accession.str.split(":").str[1]):  # polystyrene breaks down to styrene, m/z 104
         assert any(round(x[np.argmax(y)]) == 104 for x, y in zip(run.mz, run.intensity))
 
 
