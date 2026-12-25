@@ -1,0 +1,70 @@
+# Metals and alloys: what the tool can name, 25 December 2026
+
+Every score here is on measured data. The settings were chosen on 6 sources ("tuning"); the other 21 were scored once, afterwards. Rows per pattern: `results/metals_xrd.csv`; per source: `results/metals_xrd_by_source.csv`.
+
+## Diffraction
+
+| | patterns | sources | answered | main structure right | nothing wrong listed |
+|---|---|---|---|---|---|
+| Alloys and pure metals, not seen before | 65 | 20 | 54 | 53 | 51 |
+| Metal films from opXRD, not seen before | 304 | 1 | 167 | 164 | 164 |
+| Tuning sources | 89 | 6 | 85 | 85 | 83 |
+
+"Structure" is fcc, bcc or hcp. The route the tool had before, a lookup of fixed cells, named 10 of the 65 even with the elements given: an alloy's cell isn't the pure metal's.
+
+- **Family.** With the elements known (we used the nominal ones, as EDS or XRF would give them), the right alloy family was first in the list for 46 of 51 patterns not seen before. The misses: 3 patterns where a nitride layer outweighs the steel, and 2 with a doubtful label (below).
+- **Without the elements** structure and cell leave several families open. Austenitic steel, nickel superalloy and mixed fcc alloys share cells of 3.57 to 3.62 A; aluminium, silver and gold share 4.03 to 4.09 A.
+- **Cell size.** opXRD films: median 0.007 A from the published cell, 122 of 164 within 0.01 A. Noble-metal films, 47 of 103 answered: all within 1 % of the cell expected from their measured composition, median 0.1 %.
+- **Two phases.** In 18Ni-300 steel (tuning source) the austenite that forms on ageing shows up in all 6 samples aged at 550 or 600 C. In nitrided rebar steel the nitride's fcc metal lattice was seen next to ferrite in 6 of 8 patterns.
+- **Small amounts of compounds**, with elements given, searched in the SIMULATED library: Al2Cu and Al3Zr found in 6 of 8 Al-Cu castings (tuning source). On sources not seen before it is weak: silicon in AlSi10Mg missed in all 4, Fe4N named in 1 of 8. Treat it as a hint.
+- It answers nothing for a quasicrystal alloy (5 of 5), which is right; with the elements given it called one of them bcc.
+
+## Emission
+
+One laboratory each, every specimen predicted from the others, so this describes a calibrated instrument.
+- Glow discharge, 41 certified specimens: base metal right 41 of 41. Median error in wt %: aluminium alloys Si 0.31 (range 0 to 13.3), Cu 0.11, Mg 0.14, Fe 0.04; copper alloys Zn 0.82 (0 to 40), Sn 0.07, Pb 0.03.
+- Laser sparks, 11 iron-cobalt samples in steps of 10 %: median error 1.0 and 1.1 wt % on two instruments.
+
+## Grade
+
+A grade needs the composition; diffraction can't tell 304 from 316. The table has 209 grades: carbon, alloy, stainless and tool steels, aluminium, copper, nickel, cobalt, titanium, magnesium and zinc alloys, each with the sheet it comes from. Limits were read from those sheets through a page reader.
+
+**Second source**: 120 of the 209 grades, 618 limits, were compared with another published table (`python -m agents.alloys_check`, `data/alloys_check.csv`). 562 matched. Two were misreadings and are fixed: titanium in Inconel X-750 (2.75, not 3.75) and manganese in tool steel M2 (0.40, not 0.88). The other 54 are small differences between editions or makers, such as nickel in 304 up to 12 or 10.5, and one error in the second table (manganese of 1117). Duplex 2205 and magnesium AZ61A and AZ80A now have published limits instead of widened nominal figures. The other 89 grades have one source only; among them are the cobalt and titanium alloys, the cast bronzes and nickel silvers, and the die casting aluminium alloys.
+
+The tool gives one of three answers:
+
+- **fits**: inside the limits, give or take the measuring error. All grades that fit are listed, because many overlap.
+- **close to**: the nearest grade, but the sample is outside its limits. Not a name.
+- **no answer**: nothing in the table is near.
+
+**Measured by another laboratory**: 11 commercial alloys on up to four kinds of instrument, 41 compositions (Seidel et al. 2021, Rodare record 957, CC BY 4.0).
+
+| Table | Alloys in it | Right grade among those that fit | Right, but only "close to" | Wrong | Alloys not in it |
+|---|---|---|---|---|---|
+| first 40 grades, old ranking; an unseen test | 5 | right grade ranked first 14 of 17, always listed | | | 24 compositions: 10 without an answer, 14 given a neighbour |
+| 209 grades with the three answers; not an unseen test | 10 | 29 of 37 (the only one that fits: 14) | 4 | 4 | 45NiCrMo16, 4 compositions: none said to fit |
+
+The second row is not a fair test: the residuals steel may hold and the three answers were set after the first row was known, and the added grades include those these alloys needed. Three of the four wrong answers come from the portable X-ray instrument (in 5083, for example, it read 6.2 % magnesium where the others read 4.1 to 5.0); the fourth puts 4130 before 4140. Rows: `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
+
+**SIMULATED** compositions, 40 per grade, drawn inside the limits with 5 % error and without carbon: the right grade is among those that fit in 98 %, and is the only one in 59 %. With the grade taken out of the table, the tool wrongly says that another one fits in 39 %. These are mostly twins such as 304 and 303 or 6082 and 6351, so "fits" means "this or a near twin that may not be in the table".
+
+**Glow discharge** specimens (41, one laboratory): the certificate fits a grade for 13, and the spectrum gave one of those first for 8. Of the 28 that fit none, 7 were said to fit one anyway.
+
+4130 and 4140 differ mainly in carbon, which X-ray instruments don't report; the tool says so when carbon is missing.
+
+## XPS and Auger
+
+Surveys not seen before: main metal found in 13 of 14 (4 sources; three of them are pure metals or a simple alloy from similar experiments), but 6 of 14 also got an element that isn't there, all small peaks. XPS sees the outer few nanometres: fresh Inconel 718 powder showed oxygen, carbon and niobium, and no nickel. It supports the other techniques and never names a grade. The Auger lines inside the survey give the X-ray source away: some 316L files that state aluminium radiation only make sense with magnesium radiation. No open set of Auger spectra of metals was found.
+
+## Atomic absorption
+
+No open spectra found, only concentrations. Those can go straight into `--composition`.
+
+## Watch out
+
+- Give the X-ray tube. For 7 sources it isn't stated and was read from the strongest line; see `agents/metals.py`.
+- Heights are ignored because rolled, printed and cast metal has preferred orientation. Phase shares are peak-height shares, not weight per cent.
+- Tetragonal martensite, omega phase and other structures outside fcc, bcc, hcp and B2 are not fitted.
+- Two patterns that the corpus files as Au and Cu (`pmc_13176337`) both show a cell of 3.53 A, which is nickel. Probably a coating on nickel; the label needs a check.
+- After the scores were known, one line was changed: solid hydrogen no longer appears among the compounds. No other setting was touched.
+- The label of the duplex steel was corrected after scoring: its deposit names ferrite only, and we had first expected austenite as well.

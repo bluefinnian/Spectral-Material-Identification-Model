@@ -1,0 +1,1199 @@
+{
+ "xps": {
+  "summary": {
+   "held out": {
+    "surveys": 14,
+    "sources": 4,
+    "main_metal_found": 13,
+    "surveys_with_a_wrong_element": 6
+   },
+   "tuning": {
+    "surveys": 14,
+    "sources": 2,
+    "main_metal_found": 13,
+    "surveys_with_a_wrong_element": 4
+   }
+  },
+  "rows": [
+   {
+    "part": "tuning",
+    "source": "xps_metals_he",
+    "sample": "Ag",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_metals_he",
+    "sample": "Ag",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_metals_he",
+    "sample": "Au",
+    "main": "Au",
+    "main_found": true,
+    "metals_found": [
+     "Au"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_metals_he",
+    "sample": "Au",
+    "main": "Au",
+    "main_found": true,
+    "metals_found": [
+     "Au"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_metals_he",
+    "sample": "Cu",
+    "main": "Cu",
+    "main_found": true,
+    "metals_found": [
+     "Cu"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_metals_he",
+    "sample": "Cu",
+    "main": "Cu",
+    "main_found": true,
+    "metals_found": [
+     "Cu"
+    ],
+    "not_in_the_alloy": [
+     "Sb"
+    ],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Ag",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag"
+    ],
+    "not_in_the_alloy": [
+     "Nd"
+    ],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Ag",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Ag",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag"
+    ],
+    "not_in_the_alloy": [
+     "Sb"
+    ],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Au",
+    "main": "Au",
+    "main_found": true,
+    "metals_found": [
+     "Au"
+    ],
+    "not_in_the_alloy": [
+     "Ag"
+    ],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Au",
+    "main": "Au",
+    "main_found": true,
+    "metals_found": [
+     "Au"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Cu",
+    "main": "Cu",
+    "main_found": true,
+    "metals_found": [
+     "Cu"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Cu",
+    "main": "Cu",
+    "main_found": true,
+    "metals_found": [
+     "Cu"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Cu",
+    "main": "Cu",
+    "main_found": true,
+    "metals_found": [
+     "Cu"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_metals_o2",
+    "sample": "Cu",
+    "main": "Cu",
+    "main_found": true,
+    "metals_found": [
+     "Cu"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_agpd",
+    "sample": "Ag0.95Pd0.05",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag",
+     "Pd"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_agpd",
+    "sample": "Ag0.98Pd0.02",
+    "main": "Ag",
+    "main_found": true,
+    "metals_found": [
+     "Ag"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_pdo",
+    "sample": "PdO",
+    "main": "Pd",
+    "main_found": true,
+    "metals_found": [
+     "Pd"
+    ],
+    "not_in_the_alloy": [
+     "Ta"
+    ],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, polished",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Mn"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, polished",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Ni"
+    ],
+    "not_in_the_alloy": [
+     "Co",
+     "Cu"
+    ],
+    "source_eV": 1253.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, laser textured in air",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Mn"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, laser textured in air",
+    "main": "Fe",
+    "main_found": false,
+    "metals_found": [
+     "Cr",
+     "Ni",
+     "Mn"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1253.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, laser textured in air",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Mn"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1486.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, laser textured in argon",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Ni",
+     "Mn"
+    ],
+    "not_in_the_alloy": [
+     "Co",
+     "F"
+    ],
+    "source_eV": 1253.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, laser textured in argon",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Ni"
+    ],
+    "not_in_the_alloy": [],
+    "source_eV": 1253.6
+   },
+   {
+    "part": "tuning",
+    "source": "xps_316l",
+    "sample": "316L, laser textured in argon",
+    "main": "Fe",
+    "main_found": true,
+    "metals_found": [
+     "Fe",
+     "Cr",
+     "Ni"
+    ],
+    "not_in_the_alloy": [
+     "Ba"
+    ],
+    "source_eV": 1253.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_in718",
+    "sample": "Inconel 718, powder, fresh",
+    "main": "Ni",
+    "main_found": false,
+    "metals_found": [
+     "Nb"
+    ],
+    "not_in_the_alloy": [
+     "Cd"
+    ],
+    "source_eV": 1253.6
+   },
+   {
+    "part": "held out",
+    "source": "xps_in718",
+    "sample": "Inconel 718, powder, used seven times",
+    "main": "Ni",
+    "main_found": true,
+    "metals_found": [
+     "Ni",
+     "Cr",
+     "Nb"
+    ],
+    "not_in_the_alloy": [
+     "Cd"
+    ],
+    "source_eV": 1253.6
+   }
+  ]
+ },
+ "glow_discharge": {
+  "specimens": 41,
+  "base_metal_right": 41,
+  "errors": {
+   "Al": {
+    "Cu": {
+     "range_wt": [
+      0.0,
+      5.05
+     ],
+     "median_error": 0.11,
+     "error_if_guessing_the_mean": 1.17
+    },
+    "Zn": {
+     "range_wt": [
+      0.0,
+      0.89
+     ],
+     "median_error": 0.08,
+     "error_if_guessing_the_mean": 0.08
+    },
+    "Si": {
+     "range_wt": [
+      0.0,
+      13.3
+     ],
+     "median_error": 0.31,
+     "error_if_guessing_the_mean": 4.0
+    },
+    "Fe": {
+     "range_wt": [
+      0.0,
+      1.14
+     ],
+     "median_error": 0.04,
+     "error_if_guessing_the_mean": 0.22
+    },
+    "Mn": {
+     "range_wt": [
+      0.0,
+      0.76
+     ],
+     "median_error": 0.03,
+     "error_if_guessing_the_mean": 0.13
+    },
+    "Mg": {
+     "range_wt": [
+      0.0,
+      1.82
+     ],
+     "median_error": 0.14,
+     "error_if_guessing_the_mean": 0.34
+    },
+    "Ni": {
+     "range_wt": [
+      0.0,
+      1.45
+     ],
+     "median_error": 0.05,
+     "error_if_guessing_the_mean": 0.37
+    }
+   },
+   "Cu": {
+    "Al": {
+     "range_wt": [
+      0.0,
+      2.8
+     ],
+     "median_error": 0.0,
+     "error_if_guessing_the_mean": 0.25
+    },
+    "Zn": {
+     "range_wt": [
+      0.0,
+      40.08
+     ],
+     "median_error": 0.82,
+     "error_if_guessing_the_mean": 12.28
+    },
+    "Sn": {
+     "range_wt": [
+      0.0,
+      7.6
+     ],
+     "median_error": 0.07,
+     "error_if_guessing_the_mean": 0.82
+    },
+    "Pb": {
+     "range_wt": [
+      0.0,
+      3.73
+     ],
+     "median_error": 0.03,
+     "error_if_guessing_the_mean": 0.44
+    }
+   }
+  },
+  "certificate_fits_a_grade_of_our_table": 13,
+  "of_those_right_grade_first": 8,
+  "certificate_fits_none": 28,
+  "of_those_given_a_grade_anyway": 7,
+  "rows": [
+   {
+    "specimen": "3 315",
+    "sold_as": "Al99,98R",
+    "grade_by_certificate": [
+     "1050",
+     "1060",
+     "1350",
+     "1100"
+    ],
+    "grade_by_spectrum": []
+   },
+   {
+    "specimen": "431 01",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "4032",
+      2.07
+     ]
+    ]
+   },
+   {
+    "specimen": "433 01",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.17
+     ]
+    ]
+   },
+   {
+    "specimen": "434 01",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.81
+     ]
+    ]
+   },
+   {
+    "specimen": "616 01",
+    "sold_as": "AlMgSi0,8",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "6016",
+      2.72
+     ]
+    ]
+   },
+   {
+    "specimen": "8 222",
+    "sold_as": "AlCuSiMn",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "2011",
+      2.73
+     ]
+    ]
+   },
+   {
+    "specimen": "8463",
+    "sold_as": "AlSi12(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.86
+     ],
+     [
+      "360.0",
+      2.94
+     ]
+    ]
+   },
+   {
+    "specimen": "8466",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "4032",
+      1.6
+     ]
+    ]
+   },
+   {
+    "specimen": "8471",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": []
+   },
+   {
+    "specimen": "8753",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": []
+   },
+   {
+    "specimen": "8756",
+    "sold_as": "AlSiCuNi",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "319.0",
+      2.8
+     ]
+    ]
+   },
+   {
+    "specimen": "BAM-306",
+    "sold_as": "AlSi8Cu3",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "332.0",
+      1.02
+     ],
+     [
+      "A380",
+      2.0
+     ],
+     [
+      "383",
+      2.13
+     ]
+    ]
+   },
+   {
+    "specimen": "BAM-309",
+    "sold_as": "AlSi12",
+    "grade_by_certificate": [
+     "4047",
+     "A413"
+    ],
+    "grade_by_spectrum": [
+     [
+      "A413",
+      0.0
+     ],
+     [
+      "4047",
+      0.22
+     ]
+    ]
+   },
+   {
+    "specimen": "BAM318",
+    "sold_as": "AlSi1,2Mg0,4",
+    "grade_by_certificate": [
+     "6016"
+    ],
+    "grade_by_spectrum": [
+     [
+      "6016",
+      2.93
+     ]
+    ]
+   },
+   {
+    "specimen": "BCS 501 1",
+    "sold_as": "AlSi10Mg(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "360.0",
+      0.65
+     ],
+     [
+      "356.0",
+      2.76
+     ]
+    ]
+   },
+   {
+    "specimen": "BCS 502 1",
+    "sold_as": "AlSi10Mg(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "360.0",
+      1.54
+     ],
+     [
+      "356.0",
+      2.94
+     ]
+    ]
+   },
+   {
+    "specimen": "BCS 503 1",
+    "sold_as": "AlSi10Mg(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "360.0",
+      2.55
+     ],
+     [
+      "A413",
+      2.96
+     ]
+    ]
+   },
+   {
+    "specimen": "BCS 504 1",
+    "sold_as": "AlSi12(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "A413",
+      1.1
+     ],
+     [
+      "4047",
+      1.82
+     ],
+     [
+      "360.0",
+      1.99
+     ]
+    ]
+   },
+   {
+    "specimen": "BCS 505 1",
+    "sold_as": "AlSi12(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "A413",
+      0.59
+     ],
+     [
+      "4047",
+      2.08
+     ]
+    ]
+   },
+   {
+    "specimen": "BCS 506 1",
+    "sold_as": "AlSi12(Cu)",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "A413",
+      1.19
+     ],
+     [
+      "4047",
+      1.75
+     ],
+     [
+      "360.0",
+      2.77
+     ]
+    ]
+   },
+   {
+    "specimen": "ERM-EB312a",
+    "sold_as": "AlMgSi0,5",
+    "grade_by_certificate": [
+     "6060",
+     "6101"
+    ],
+    "grade_by_spectrum": [
+     [
+      "5005",
+      0.97
+     ],
+     [
+      "3105",
+      2.14
+     ],
+     [
+      "6063",
+      2.47
+     ],
+     [
+      "6060",
+      2.99
+     ]
+    ]
+   },
+   {
+    "specimen": "ERM-EB374",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C52100"
+    ],
+    "grade_by_spectrum": []
+   },
+   {
+    "specimen": "ERM-EB378",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C51000",
+     "C51900"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C51900",
+      0.0
+     ],
+     [
+      "C52100",
+      0.58
+     ],
+     [
+      "C51000",
+      1.29
+     ],
+     [
+      "C52400",
+      2.91
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1100",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C27000"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C33000",
+      0.2
+     ],
+     [
+      "C27000",
+      2.13
+     ],
+     [
+      "C26000",
+      2.31
+     ],
+     [
+      "C28000",
+      2.33
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1101",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C26000"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C26000",
+      0.09
+     ],
+     [
+      "C27000",
+      0.27
+     ],
+     [
+      "C27200",
+      0.89
+     ],
+     [
+      "C28000",
+      1.23
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1102",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C26000",
+      0.25
+     ],
+     [
+      "C27000",
+      0.76
+     ],
+     [
+      "C24000",
+      0.86
+     ],
+     [
+      "C27200",
+      1.34
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1103",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C48500",
+      2.49
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1104",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C48500",
+      1.33
+     ],
+     [
+      "C38000",
+      1.47
+     ],
+     [
+      "C36000",
+      2.47
+     ],
+     [
+      "C35300",
+      2.5
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1105",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C35300",
+      0.26
+     ],
+     [
+      "C37700",
+      0.64
+     ],
+     [
+      "C38000",
+      0.83
+     ],
+     [
+      "C36000",
+      1.19
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1106",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C46400"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C46400",
+      0.0
+     ],
+     [
+      "C44300",
+      1.69
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1107",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C46400"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C48500",
+      2.91
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1108",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C46400",
+      0.71
+     ],
+     [
+      "C44300",
+      2.25
+     ],
+     [
+      "C33000",
+      2.62
+     ],
+     [
+      "C27000",
+      2.74
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1109",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C24000",
+      1.56
+     ],
+     [
+      "C23000",
+      1.64
+     ],
+     [
+      "C22000",
+      1.94
+     ],
+     [
+      "C26000",
+      1.99
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1110",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C23000"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C23000",
+      0.05
+     ],
+     [
+      "C24000",
+      0.31
+     ],
+     [
+      "C22000",
+      0.74
+     ],
+     [
+      "C21000",
+      1.36
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1111",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C23000",
+      0.06
+     ],
+     [
+      "C22000",
+      0.36
+     ],
+     [
+      "C24000",
+      0.7
+     ],
+     [
+      "C21000",
+      0.99
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1112",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C21000",
+      1.12
+     ],
+     [
+      "C22000",
+      1.17
+     ],
+     [
+      "C23000",
+      1.5
+     ],
+     [
+      "C24000",
+      1.94
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1113",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C21000"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C21000",
+      0.1
+     ],
+     [
+      "C22000",
+      0.71
+     ],
+     [
+      "C23000",
+      1.35
+     ],
+     [
+      "C24000",
+      1.93
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1115",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": [
+     [
+      "C23000",
+      0.22
+     ],
+     [
+      "C22000",
+      0.43
+     ],
+     [
+      "C24000",
+      0.72
+     ],
+     [
+      "C21000",
+      1.03
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1116",
+    "sold_as": "brass",
+    "grade_by_certificate": [
+     "C22000"
+    ],
+    "grade_by_spectrum": [
+     [
+      "C22000",
+      0.61
+     ],
+     [
+      "C23000",
+      0.76
+     ],
+     [
+      "C21000",
+      0.87
+     ],
+     [
+      "C24000",
+      1.24
+     ]
+    ]
+   },
+   {
+    "specimen": "NBS SRM 1118",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": []
+   },
+   {
+    "specimen": "NBS SRM 1119",
+    "sold_as": "brass",
+    "grade_by_certificate": [],
+    "grade_by_spectrum": []
+   }
+  ]
+ },
+ "libs_iron_cobalt": {
+  "firefly_avantes_multi_20mJ": {
+   "samples": 11,
+   "median_error_wt": 1.1,
+   "largest_error_between_the_ends": 4.1
+  },
+  "labtrace_avantes_7mJ": {
+   "samples": 11,
+   "median_error_wt": 1.0,
+   "largest_error_between_the_ends": 2.5
+  }
+ }
+}

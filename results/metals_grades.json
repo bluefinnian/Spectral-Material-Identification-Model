@@ -1,0 +1,196 @@
+{
+ "commercial": {
+  "in_table": 37,
+  "alloys_in_table": 10,
+  "right_grade_fits": 29,
+  "only_that_grade": 14,
+  "right_grade_only_close": 4,
+  "wrong_or_none": 4,
+  "not_in_table": 4,
+  "of_those_declined": 4
+ },
+ "reference_materials": [
+  {
+   "material": "ZRM (D) 192-1",
+   "certificate": "none",
+   "certificate_grades": [],
+   "measured": 1,
+   "same_answer": 1
+  },
+  {
+   "material": "ZRM (D) 284-3",
+   "certificate": "fits",
+   "certificate_grades": [
+    "316"
+   ],
+   "measured": 1,
+   "same_answer": 1
+  },
+  {
+   "material": "ZRM (D) 297-1",
+   "certificate": "none",
+   "certificate_grades": [],
+   "measured": 1,
+   "same_answer": 0
+  },
+  {
+   "material": "EB313",
+   "certificate": "fits",
+   "certificate_grades": [
+    "5754",
+    "5086"
+   ],
+   "measured": 1,
+   "same_answer": 1
+  },
+  {
+   "material": "BAM-311",
+   "certificate": "fits",
+   "certificate_grades": [
+    "2024",
+    "2124"
+   ],
+   "measured": 1,
+   "same_answer": 1
+  },
+  {
+   "material": "EB315a",
+   "certificate": "fits",
+   "certificate_grades": [
+    "332.0"
+   ],
+   "measured": 1,
+   "same_answer": 1
+  },
+  {
+   "material": "BAM-367",
+   "certificate": "fits",
+   "certificate_grades": [
+    "C70600"
+   ],
+   "measured": 2,
+   "same_answer": 2
+  },
+  {
+   "material": "BAM-378",
+   "certificate": "fits",
+   "certificate_grades": [
+    "C51000",
+    "C51900"
+   ],
+   "measured": 2,
+   "same_answer": 2
+  },
+  {
+   "material": "BAM-M394a",
+   "certificate": "fits",
+   "certificate_grades": [
+    "C38000",
+    "C37700",
+    "C35300"
+   ],
+   "measured": 1,
+   "same_answer": 1
+  }
+ ],
+ "simulated": {
+  "label": "SIMULATED",
+  "compositions": 8360,
+  "grades": 209,
+  "grade_in_table": {
+   "right grade among those that fit": 8174,
+   "close to": 131,
+   "fits others only": 55
+  },
+  "only_the_right_grade_fits": 4954,
+  "grades_that_fit_median": 1.0,
+  "grade_taken_out": {
+   "close to": 2184,
+   "fits": 3275,
+   "none": 2901
+  },
+  "grades_with_a_twin": [
+   "1008",
+   "1010",
+   "1018",
+   "1020",
+   "1045",
+   "1050",
+   "1060",
+   "1080",
+   "1095",
+   "1117",
+   "1144",
+   "1215",
+   "1340",
+   "1350",
+   "15-5 PH",
+   "1541",
+   "2014",
+   "2017",
+   "2124",
+   "303",
+   "304",
+   "4043",
+   "4047",
+   "410",
+   "4140",
+   "4150",
+   "416",
+   "420",
+   "430",
+   "440C",
+   "5052",
+   "5083",
+   "5086",
+   "5120",
+   "5140",
+   "5154",
+   "5160",
+   "5182",
+   "5456",
+   "5754",
+   "6005A",
+   "6060",
+   "6063",
+   "6082",
+   "6101",
+   "6150",
+   "6351",
+   "7175",
+   "7475",
+   "8011",
+   "8620",
+   "8640",
+   "8740",
+   "A356.0",
+   "A357.0",
+   "AZ80A",
+   "AZ91D",
+   "C21000",
+   "C22000",
+   "C23000",
+   "C24000",
+   "C26000",
+   "C27000",
+   "C27200",
+   "C28000",
+   "C35300",
+   "C36000",
+   "C37700",
+   "C38500",
+   "C51000",
+   "C51900",
+   "C52100",
+   "C63200",
+   "C95200",
+   "C95800",
+   "SAE 1060",
+   "Ti grade 1",
+   "Ti grade 2",
+   "Ti grade 4",
+   "Zamak 3",
+   "Zamak 7"
+  ]
+ }
+}
