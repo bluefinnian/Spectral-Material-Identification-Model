@@ -27,7 +27,9 @@ One laboratory each, every specimen predicted from the others, so this describes
 
 ## Grade
 
-A grade needs the composition; diffraction can't tell 304 from 316. The table has 209 grades: carbon, alloy, stainless and tool steels, aluminium, copper, nickel, cobalt, titanium, magnesium and zinc alloys, each with the sheet it comes from. Limits were read from those sheets through a page reader and checked for plausibility, not against a second source.
+A grade needs the composition; diffraction can't tell 304 from 316. The table has 209 grades: carbon, alloy, stainless and tool steels, aluminium, copper, nickel, cobalt, titanium, magnesium and zinc alloys, each with the sheet it comes from. Limits were read from those sheets through a page reader.
+
+**Second source**: 120 of the 209 grades, 618 limits, were compared with another published table (`python -m agents.alloys_check`, `data/alloys_check.csv`). 562 matched. Two were misreadings and are fixed: titanium in Inconel X-750 (2.75, not 3.75) and manganese in tool steel M2 (0.40, not 0.88). The other 54 are small differences between editions or makers, such as nickel in 304 up to 12 or 10.5, and one error in the second table (manganese of 1117). Duplex 2205 and magnesium AZ61A and AZ80A now have published limits instead of widened nominal figures. The other 89 grades have one source only; among them are the cobalt and titanium alloys, the cast bronzes and nickel silvers, and the die casting aluminium alloys.
 
 The tool gives one of three answers:
 

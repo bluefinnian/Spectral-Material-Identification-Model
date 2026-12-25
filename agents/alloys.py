@@ -3,7 +3,7 @@
 (lo, hi) is a stated range, (0, hi) a stated maximum, "bal" the balance element. Where a sheet prints a single figure instead of a
 range the entry is marked nominal=True and gets the stated value plus or minus 10 % (at least 0.1 wt %), which is this file's own
 widening and not a published limit. The grades in BLOCKS were read from the cited sheets through a page reader and
-checked for plausibility, not against a second source.
+checked for plausibility; agents/alloys_check.py compares about half of the table with a second source.
 """
 import csv, re
 from pathlib import Path
@@ -44,7 +44,7 @@ GRADES = {  # grade: (family, balance element, ranges, citation, nominal)
     "430": ("stainless", "Fe", dict(C=(0, .12), Mn=(0, 1), P=(0, .04), S=(0, .03), Si=(0, 1), Cr=(16, 18), Ni=(0, .75)),
             "https://www.clevelandcliffs.com/_assets/_799e54d4b8d0adcdcf958072b7e97a72/clevelandcliffs/db/1190/11606/file/CLF_ProductData_Ferritic+Automotive+Trim_022025.pdf"),
     "17-4 PH": ("stainless", "Fe", dict(C=(0, .07), Mn=(0, 1), P=(0, .04), S=(0, .03), Si=(0, 1), Cr=(15, 17.5), Ni=(3, 5), Cu=(3, 5), Nb=(.15, .45)), CLF + "10503/file/CLF_ProductData_17-4-PHSS_052021.pdf"),
-    "2205": ("stainless", "Fe", dict(Mn=(0, 2), Si=(0, 1), P=(0, .03), S=(0, .02), Cr=(22, 22), Ni=(6, 6), Mo=(3.1, 3.1), N=(.17, .17)), CLF + "10508/file/CLF_ProductData_2205Duplex_052021.pdf", True),
+    "2205": ("stainless", "Fe", dict(C=(0, .03), Mn=(0, 2), Si=(0, 1), Cr=(21, 23), Ni=(4.5, 6.5), Mo=(2.5, 3.5), N=(.1, .22)), "https://en.wikipedia.org/wiki/Duplex_stainless_steel"),
     "C23000": ("copper", "Zn", dict(Cu=(84, 86), Pb=(0, .05), Fe=(0, .05)), BRASS),
     "C26000": ("copper", "Zn", dict(Cu=(68.5, 71.5), Pb=(0, .07), Fe=(0, .05)), BRASS),
     "C28000": ("copper", "Zn", dict(Cu=(59, 63), Pb=(0, .09), Fe=(0, .07)), BRASS),
@@ -84,6 +84,7 @@ TI = "https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-
 TMS = "https://archive.tms.org/Communities/FTAttachments/"
 
 # family, balance, citation, extra limits for the whole block (a grade's own figure wins), then one grade per line; "~" marks sheets with nominal figures.
+# Upper manganese limits of AZ61A, AZ80A, upper sulphur of 303, 416 and upper zirconium of ZK60A are ours, the sheets give a minimum only.
 # Limits that are a formula in the sheet are written as figures: 321 Ti at least 5 x (C+N), 347 Nb at least 10 x C, 409 Ti at least 6 x (C+N), 6150 V at least .15.
 BLOCKS = [
     ("Al", "Al", TEAL, "", """
@@ -182,7 +183,7 @@ SAE 1060: C.55-.65 Mn.6-.9
 A2: C.95-1.05 Mn<1 Si<.5 Cr4.75-5.5 Mo.9-1.4 V.15-.5
 A6: C.65-.75 Mn1.8-2.5 Si<.5 Cr.9-1.2 Mo.9-1.4
 D2: C1.4-1.6 Mn<.6 Si<.6 Cr11-13 Mo.7-1.2 V<1.1 Co<1
-M2: C.78-.88 Mn.15-.88 Si.2-.45 Cr3.75-4.5 Mo4.5-5.5 V1.75-2.2 W5.5-6.75
+M2: C.78-.88 Mn.15-.4 Si.2-.45 Cr3.75-4.5 Mo4.5-5.5 V1.75-2.2 W5.5-6.75
 O1: C.85-1 Mn1-1.4 Si<.5 Cr.4-.6 W.4-.6 V<.3
 S7: C.45-.55 Mn.2-.8 Si.2-1 Cr3-3.5 Mo1.3-1.8 V<.3"""),
     ("tool steel", "Fe", HOG, "", """
@@ -239,7 +240,7 @@ Nickel 200: Cu<.25 Fe<.4 Mn<.35 C<.15 Si<.35 S<.01
 Monel K-500: Cu27-33 Al2.3-3.15 Ti.35-.85 Fe<2 Mn<1.5 C<.25 Si<.5 S<.01
 Inconel 617: Cr20-24 Co10-15 Mo8-10 Al.8-1.5 Fe<3 Ti<.6 Mn<1 Si<1 Cu<.5 C.05-.15
 Inconel 690: Cr27-31 Fe7-11 Mn<.5 Si<.5 Cu<.5 C<.05
-Inconel X-750: Cr14-17 Fe5-9 Ti2.25-3.75 Al.4-1 Nb.7-1.2 Mn<1 Si<.5 Cu<.5 Co<1 C<.08
+Inconel X-750: Cr14-17 Fe5-9 Ti2.25-2.75 Al.4-1 Nb.7-1.2 Mn<1 Si<.5 Cu<.5 Co<1 C<.08
 Alloy C-276: Mo15-17 Cr14.5-16.5 Fe4-7 W3-4.5 Co<2.5 V<.35 Mn<1 Si<.08 C<.01"""),
     ("nickel", "Fe", SMC, "", """
 Inconel 601: Ni58-63 Cr21-25 Al1-1.7 Mn<1 Si<.5 Cu<1 C<.1
@@ -274,10 +275,11 @@ ZA-8: Al8-8.8 Cu.8-1.3 Mg.015-.03 Fe<.075
 ACuZinc5: Al2.8-3.3 Cu5-6 Mg.025-.05 Fe<.075"""),
     ("magnesium", "Mg", TMS + "SheetandPlateCompositionsREV.pdf", "", """
 AZ31B: Al2.5-3.5 Zn.7-1.3 Mn.2-1"""),
-    ("magnesium", "Mg", TMS + "ExtrusionCompositionsREV.pdf", "~", """
-AZ61A: Al6 Zn1 Mn.3
-AZ80A: Al8.5 Zn.5 Mn.12-.5
+    ("magnesium", "Mg", TMS + "ExtrusionCompositionsREV.pdf", "", """
 ZK60A: Zn4.8-6.2 Zr.45-1"""),
+    ("magnesium", "Mg", "https://www.azom.com/article.aspx?ArticleID=6741", "Si<.1 Cu<.05", """
+AZ61A: Al5.8-7.2 Zn.4-1.5 Mn.15-.5
+AZ80A: Al7.8-9.2 Zn.2-.8 Mn.12-.5"""),
     ("magnesium", "Mg", TMS + "DiecastingCompositionsREV.pdf", "", """
 AM50A: Al4.5-5.3 Zn<.2 Mn.28-.5 Si<.05
 AM60B: Al5.6-6.4 Zn<.2 Mn.26-.5 Si<.05

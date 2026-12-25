@@ -100,6 +100,7 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 | `data/known_values.csv` | published melting points, glass transitions, enthalpies, decomposition temperatures, band positions and lattice constants, one row per value with its source and how it was read |
 | `corpus/tables/xrd_library_SIMULATED.parquet` | calculated diffraction lines of measured and computed crystal structures; not in git |
 | `data/alloys.csv` | composition limits of 209 alloy grades, one citation each |
+| `data/alloys_check.csv` | 618 of those limits beside a second published source |
 | `data/srm_anchors.csv` | certified NIST values to check instruments against, never training data |
 | `reports/unmapped_labels.csv` | every source label that fits no class |
 

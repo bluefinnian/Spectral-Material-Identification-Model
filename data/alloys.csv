@@ -185,15 +185,14 @@ A380,Al,Al,,,balance,https://www.dynacast.com/die-cast-metal-properties
 17-4 PH,stainless,Cu,3,5,published limit,https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10503/file/CLF_ProductData_17-4-PHSS_052021.pdf
 17-4 PH,stainless,Nb,0.15,0.45,published limit,https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10503/file/CLF_ProductData_17-4-PHSS_052021.pdf
 17-4 PH,stainless,Fe,,,balance,https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10503/file/CLF_ProductData_17-4-PHSS_052021.pdf
-2205,stainless,Mn,0,2,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,Si,0,1,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,P,0,0.03,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,S,0,0.02,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,Cr,19.8,24.2,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,Ni,5.4,6.6,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,Mo,2.79,3.41,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,N,0.07,0.27,"nominal figure, widened here",https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
-2205,stainless,Fe,,,balance,https://d1io3yog0oux5.cloudfront.net/_7ce3a04c09e74bf31ff5f89fc888db25/clevelandcliffs/db/1190/10508/file/CLF_ProductData_2205Duplex_052021.pdf
+2205,stainless,C,0,0.03,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,Mn,0,2,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,Si,0,1,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,Cr,21,23,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,Ni,4.5,6.5,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,Mo,2.5,3.5,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,N,0.1,0.22,published limit,https://en.wikipedia.org/wiki/Duplex_stainless_steel
+2205,stainless,Fe,,,balance,https://en.wikipedia.org/wiki/Duplex_stainless_steel
 C23000,copper,Cu,84,86,published limit,https://datasheets.copper.org/wrought-brasses.pdf
 C23000,copper,Pb,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
 C23000,copper,Fe,0,0.05,published limit,https://datasheets.copper.org/wrought-brasses.pdf
@@ -997,7 +996,7 @@ D2,tool steel,Co,0,1.0,published limit,https://www.alro.com/dataCatalog/ToolDieS
 D2,tool steel,Fe,,,balance,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
 M2,tool steel,Ni,0,0.3,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
 M2,tool steel,C,0.78,0.88,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
-M2,tool steel,Mn,0.15,0.88,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
+M2,tool steel,Mn,0.15,0.4,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
 M2,tool steel,Si,0.2,0.45,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
 M2,tool steel,Cr,3.75,4.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
 M2,tool steel,Mo,4.5,5.5,published limit,https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf
@@ -1294,7 +1293,7 @@ Inconel 690,nickel,C,0,0.05,published limit,https://www.specialmetals.com/docume
 Inconel 690,nickel,Ni,,,balance,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
 Inconel X-750,nickel,Cr,14.0,17.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
 Inconel X-750,nickel,Fe,5.0,9.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
-Inconel X-750,nickel,Ti,2.25,3.75,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
+Inconel X-750,nickel,Ti,2.25,2.75,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
 Inconel X-750,nickel,Al,0.4,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
 Inconel X-750,nickel,Nb,0.7,1.2,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
 Inconel X-750,nickel,Mn,0,1.0,published limit,https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf
@@ -1506,17 +1505,21 @@ AZ31B,magnesium,Al,2.5,3.5,published limit,https://archive.tms.org/Communities/F
 AZ31B,magnesium,Zn,0.7,1.3,published limit,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
 AZ31B,magnesium,Mn,0.2,1.0,published limit,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
 AZ31B,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/SheetandPlateCompositionsREV.pdf
-AZ61A,magnesium,Al,5.4,6.6,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ61A,magnesium,Zn,0.9,1.1,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ61A,magnesium,Mn,0.2,0.4,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ61A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ80A,magnesium,Al,7.65,9.35,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ80A,magnesium,Zn,0.4,0.6,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ80A,magnesium,Mn,0.12,0.5,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-AZ80A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-ZK60A,magnesium,Zn,4.8,6.2,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
-ZK60A,magnesium,Zr,0.45,1.0,"nominal figure, widened here",https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+ZK60A,magnesium,Zn,4.8,6.2,published limit,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+ZK60A,magnesium,Zr,0.45,1.0,published limit,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
 ZK60A,magnesium,Mg,,,balance,https://archive.tms.org/Communities/FTAttachments/ExtrusionCompositionsREV.pdf
+AZ61A,magnesium,Si,0,0.1,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ61A,magnesium,Cu,0,0.05,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ61A,magnesium,Al,5.8,7.2,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ61A,magnesium,Zn,0.4,1.5,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ61A,magnesium,Mn,0.15,0.5,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ61A,magnesium,Mg,,,balance,https://www.azom.com/article.aspx?ArticleID=6741
+AZ80A,magnesium,Si,0,0.1,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ80A,magnesium,Cu,0,0.05,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ80A,magnesium,Al,7.8,9.2,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ80A,magnesium,Zn,0.2,0.8,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ80A,magnesium,Mn,0.12,0.5,published limit,https://www.azom.com/article.aspx?ArticleID=6741
+AZ80A,magnesium,Mg,,,balance,https://www.azom.com/article.aspx?ArticleID=6741
 AM50A,magnesium,Al,4.5,5.3,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
 AM50A,magnesium,Zn,0,0.2,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf
 AM50A,magnesium,Mn,0.28,0.5,published limit,https://archive.tms.org/Communities/FTAttachments/DiecastingCompositionsREV.pdf

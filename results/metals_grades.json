@@ -98,16 +98,16 @@
   "compositions": 8360,
   "grades": 209,
   "grade_in_table": {
-   "right grade among those that fit": 8175,
+   "right grade among those that fit": 8174,
    "close to": 131,
-   "fits others only": 54
+   "fits others only": 55
   },
-  "only_the_right_grade_fits": 4957,
+  "only_the_right_grade_fits": 4954,
   "grades_that_fit_median": 1.0,
   "grade_taken_out": {
-   "close to": 2170,
-   "fits": 3272,
-   "none": 2918
+   "close to": 2184,
+   "fits": 3275,
+   "none": 2901
   },
   "grades_with_a_twin": [
    "1008",
