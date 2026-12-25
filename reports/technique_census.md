@@ -2,7 +2,7 @@
 
 Written by `python -m agents.technique_report`.
 
-**7,227 spectra and curves** from 22 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
+**7,363 spectra and curves** from 22 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
 
 Nothing usable was found for Auger electron spectra. Atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.
 
@@ -21,11 +21,11 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, small-an
 | NMR of a plastic, 13C | 8 | 3 | 2 | 0 | names a plastic | Carbon shifts give the repeat unit directly. Only ABS, PP and one polyurethane here. |
 | Optical constants (n, k) | 1689 | 462 | 355 | 1213 | narrows | The refractive index rules most materials out, but several share any one value. |
 | Py-GC-MS, average of the run | 115 | 61 | 3 | 6 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
-| Py-GC-MS, one pyrolysis product | 436 | 102 | 3 | 72 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
+| Py-GC-MS, one pyrolysis product | 572 | 102 | 3 | 91 | names a plastic | Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons. |
 | Py-GC-MS, total ion curve | 90 | 11 | 3 | 18 | names a plastic | The chromatogram alone, without masses. |
 | Pyrolysis-DART MS | 70 | 4 | 1 | 0 | names a plastic | Same idea without the chromatograph. One laboratory so far, so it can't be tested yet. |
 | UV-Vis transmittance | 11 | 2 | 2 | 0 | supports | Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness. |
-| WAXS | 2174 | 14 | 4 | 0 | names a crystalline material | The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump. |
+| WAXS | 2174 | 18 | 4 | 0 | names a crystalline material | The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump. |
 | X-ray absorption (EELS Data Base) | 21 | 15 | 3 | 0 | narrows | Same edges as EELS. |
 
 `testable` counts the records of materials that at least two laboratories measured. Without that, a test would only show that a laboratory can be recognised.
@@ -49,19 +49,19 @@ Pyrolysis: polystyrene is the only plastic that two laboratories measured with f
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ABS | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | HDPE | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LDPE | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 12 | 1 | 0 | 0 | 0 |
-| PA66 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 12 | 1 | 0 | 0 | 0 |
+| LDPE | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 23 | 1 | 0 | 0 | 0 |
+| PA66 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 19 | 1 | 0 | 0 | 0 |
 | PC | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | PE (grade not stated) | 19 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 21 | 10 | 0 | 0 |
-| PET | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 12 | 1 | 0 | 0 | 0 |
-| PLA | 0 | 1 | 12 | 0 | 0 | 1 | 1 | 12 | 1 | 0 | 8 | 0 |
-| PMMA | 0 | 0 | 0 | 0 | 0 | 10 | 1 | 12 | 1 | 0 | 3 | 0 |
-| PP | 0 | 1 | 0 | 0 | 3 | 0 | 1 | 12 | 18 | 10 | 0 | 0 |
-| PS | 17 | 0 | 0 | 0 | 0 | 5 | 6 | 72 | 1 | 10 | 0 | 0 |
+| PET | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 28 | 1 | 0 | 0 | 0 |
+| PLA | 0 | 1 | 12 | 0 | 0 | 1 | 1 | 26 | 1 | 0 | 8 | 0 |
+| PMMA | 0 | 0 | 0 | 0 | 0 | 10 | 1 | 34 | 1 | 0 | 3 | 0 |
+| PP | 0 | 1 | 0 | 0 | 3 | 0 | 1 | 26 | 18 | 10 | 0 | 0 |
+| PS | 17 | 0 | 0 | 0 | 0 | 5 | 6 | 91 | 1 | 10 | 0 | 0 |
 | PU | 0 | 0 | 0 | 4 | 4 | 0 | 0 | 0 | 12 | 0 | 0 | 4 |
 | PVC | 17 | 0 | 0 | 0 | 0 | 1 | 8 | 96 | 0 | 10 | 0 | 0 |
 | cellulose | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| other polymer | 0 | 3 | 12 | 4 | 0 | 63 | 3 | 12 | 15 | 0 | 0 | 249 |
+| other polymer | 0 | 3 | 12 | 4 | 0 | 63 | 3 | 27 | 15 | 0 | 0 | 249 |
 | silicone | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Sources
@@ -88,7 +88,7 @@ Pyrolysis: polystyrene is the only plastic that two laboratories measured with f
 | Py-GC-MS, average of the run | pe_soil_pygcms | none stated | 25 |
 | Py-GC-MS, average of the run | tattoo_pigment_ms | CC0-1.0 | 72 |
 | Py-GC-MS, one pyrolysis product | alm_pygcms | CC-BY-4.0 | 192 |
-| Py-GC-MS, one pyrolysis product | pe_soil_pygcms | none stated | 108 |
+| Py-GC-MS, one pyrolysis product | pe_soil_pygcms | none stated | 244 |
 | Py-GC-MS, one pyrolysis product | tattoo_pigment_ms | CC0-1.0 | 136 |
 | Py-GC-MS, total ion curve | agri_plastics | CC-BY-4.0 | 53 |
 | Py-GC-MS, total ion curve | pe_soil_pygcms | none stated | 25 |

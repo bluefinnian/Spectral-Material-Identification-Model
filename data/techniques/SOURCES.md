@@ -4,7 +4,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 
 | source | what | by | licence | shared publicly allowed |
 |---|---|---|---|---|
-| [pe_soil_pygcms](https://zenodo.org/records/12697969) | Pyrolysis GC-MS of eight plastics, for microplastics in soil. The record states no licence. For training here only (Finn, 25 December 2026), never shared. | Bartnick, Rodionov, Oster, Löder, Lehndorff | none stated | no |
+| [pe_soil_pygcms](https://zenodo.org/records/12697969) | Pyrolysis GC-MS of eight plastics, for microplastics in soil. The record states no licence. For training here only (Finn, 25 December 2026), never shared. The detector was overloaded in about a quarter of the scans; single products are read on the clean flank of their peak. | Bartnick, Rodionov, Oster, Löder, Lehndorff | none stated | no |
 | [agri_plastics](https://zenodo.org/records/13980629) | Plastic films and nets used in farming: pyrolysis GC-MS, MALDI-TOF, GPC. Total ion curves only: the deposit leaves out the masses. | Institute of Polymers, Composites and Biomaterials | CC-BY-4.0 | yes |
 | [pu_foam](https://zenodo.org/records/23689334) | Aliphatic polyurethane foam aged 0 to 8 years: pyrolysis GC-MS, MALDI-TOF, solid-state NMR, WAXS.  | Sklenickova, Abbrent, Kockova, Mahun, Kobera, Pokorný, Hodan, Medeiros, Bala, Oga, Kubatova, Beneš | CC-BY-4.0 | yes |
 | [purdue_dart](https://purr.purdue.edu/publications/3127) | Pyrolysis-DART mass spectra of PE, PP, PS, PVC and three waste plastics (10.4231/h8nn-ca98).  | Halpern, Laskin | CC0-1.0 | yes |
@@ -20,7 +20,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [uvvis_pmma](https://zenodo.org/records/17435008) | UV-Vis transmittance of PMMA and PMMA with palladium.  | Cutroneo | CC-BY-4.0 | yes |
 | [furanoate](https://zenodo.org/records/19743408) | WAXS of furanoate polyesters and copolyesters.  | Olsen, Rutledge | CC-BY-4.0 | yes |
 | [waxs_pla_pe](https://zenodo.org/records/20466241) | WAXS of PLA/PE blend films. The deposit doesn't give the blend ratios. | Impéror-Clerc, Rouzière, Bodin, Ilavsky | CC-BY-4.0 | yes |
-| [waxs_gypsum](https://zenodo.org/records/21849209) | WAXS of gypsum, stucco and contaminants such as asbestos. The wavelength isn't stated; gypsum's lines fall at 11.6, 20.7 and 29.1 degrees, which is copper K-alpha. | Wilhelm, Lotter, Engelmann | CC-BY-4.0 | yes |
+| [waxs_gypsum](https://zenodo.org/records/21849209) | WAXS of gypsum, stucco and contaminants such as asbestos. The name is the deposit's; the formula follows the lines in each pattern, because many samples called stucco show gypsum and some called gypsum show the hemihydrate. The wavelength isn't stated; gypsum's lines fall at 11.6, 20.7 and 29.1 degrees, which is copper K-alpha. | Wilhelm, Lotter, Engelmann | CC-BY-4.0 | yes |
 | [gpc_pla](https://zenodo.org/records/17306416) | GPC of poly(lactic acid) in THF and DMF.  | Bacova, Asenjo-Sanz, Maturi, Molina | CC-BY-4.0 | yes |
 | [gpc_pdlla](https://zenodo.org/records/17294879) | GPC of poly(D,L-lactide).  | Bacova, García Laynez, Vlassopoulos, Molina | CC-BY-4.0 | yes |
 | [polymer_nmr](https://zenodo.org/records/11393067) | 13C NMR of ABS and polypropylene grafted with maleic anhydride.  | Lorber, Slapnik, Pulko, Nardin, Pušnik Črešnar, Glamočak, Slatinek, Petrič | CC-BY-4.0 | yes |

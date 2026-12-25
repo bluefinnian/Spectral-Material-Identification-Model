@@ -15,6 +15,7 @@ Raw files are read from the deposits' own zip files in data/raw and never change
 """
 import csv, html, io, json, re, sys, zipfile
 import numpy as np, pandas as pd, yaml
+from scipy.ndimage import maximum_filter1d, minimum_filter1d
 
 from .fetch import fetch_file, plan
 from .harvest import OUT, RAW
@@ -24,7 +25,7 @@ from .vocab import classify
 DEST = OUT / "techniques"
 SOURCES = {
     "pe_soil_pygcms": _z(12697969, "Pyrolysis GC-MS of eight plastics, for microplastics in soil", "Bartnick, Rodionov, Oster, Löder, Lehndorff", "none stated", files=[r"Data\.zip$"], public=False,
-                         note="The record states no licence. For training here only (Finn, 25 December 2026), never shared."),
+                         note="The record states no licence. For training here only (Finn, 25 December 2026), never shared. The detector was overloaded in about a quarter of the scans; single products are read on the clean flank of their peak."),
     "agri_plastics": _z(13980629, "Plastic films and nets used in farming: pyrolysis GC-MS, MALDI-TOF, GPC", "Institute of Polymers, Composites and Biomaterials", files=[r"MS RAW|MALDI|GPC"],
                         note="Total ion curves only: the deposit leaves out the masses."),
     "pu_foam": _z(23689334, "Aliphatic polyurethane foam aged 0 to 8 years: pyrolysis GC-MS, MALDI-TOF, solid-state NMR, WAXS",
@@ -45,7 +46,7 @@ SOURCES = {
     "furanoate": _z(19743408, "WAXS of furanoate polyesters and copolyesters", "Olsen, Rutledge", files=[r"XTAL|SIDataSet1"]),
     "waxs_pla_pe": _z(20466241, "WAXS of PLA/PE blend films", "Impéror-Clerc, Rouzière, Bodin, Ilavsky", files=[r"WAXS_films"], note="The deposit doesn't give the blend ratios."),
     "waxs_gypsum": _z(21849209, "WAXS of gypsum, stucco and contaminants such as asbestos", "Wilhelm, Lotter, Engelmann",
-                      note="The wavelength isn't stated; gypsum's lines fall at 11.6, 20.7 and 29.1 degrees, which is copper K-alpha."),
+                      note="The name is the deposit's; the formula follows the lines in each pattern, because many samples called stucco show gypsum and some called gypsum show the hemihydrate. The wavelength isn't stated; gypsum's lines fall at 11.6, 20.7 and 29.1 degrees, which is copper K-alpha."),
     "gpc_pla": _z(17306416, "GPC of poly(lactic acid) in THF and DMF", "Bacova, Asenjo-Sanz, Maturi, Molina", files=[r"GPC_DMF"]),
     "gpc_pdlla": _z(17294879, "GPC of poly(D,L-lactide)", "Bacova, García Laynez, Vlassopoulos, Molina"),
     "polymer_nmr": _z(11393067, "13C NMR of ABS and polypropylene grafted with maleic anhydride", "Lorber, Slapnik, Pulko, Nardin, Pušnik Črešnar, Glamočak, Slatinek, Petrič", files=[r"\.csv$"]),
@@ -123,7 +124,48 @@ SOIL = {"PE": ("LDPE", "Lupolen 1800P-1"), "PS": ("PS", "PS 158 N-L"), "PET": ("
         "PMMA": ("PMMA", "PMMA granulate"), "PLA": ("PLA", "Ingeo 7001D"), "PBAT": ("PBAT", "M-VERA B5026"), "50 ug": ("mixture", "mixture of the plastics, 50 ug")}
 
 
+SILOXANES = {73, 147, 207, 221, 267, 281, 327, 341, 355, 415, 429}  # from the column and the septum, not from the plastic
+CEILING = 2e6  # counts. Up to here the ratios of neighbouring ions hold (styrene 78 to 104, PET 149 to 150); above it strong ions stop at about 3.4 million and the weaker ones catch up
+
+
+def unsaturated(t, M, B, apex, reach, limit=CEILING, scans=3):
+    """Spectrum of one product from the flank of its peak, as (y, how), or None when no scan there is clean.
+
+    A strongly overloaded product can stay at the ceiling for half a minute, so the flank may lie up to `reach` scans away. M holds the raw counts and B the same without the slow background. A flank is the nearest run of scans beside the top whose largest ion stays below the limit.
+    Its largest ion must be a strong one at the top too; otherwise the flank already belongs to a neighbour."""
+    if M[apex].max() < limit:
+        return B[apex], "top of the peak"
+    best = None
+    for step in (-1, 1):
+        i = apex
+        while 0 <= i < len(M) and abs(i - apex) <= reach and M[i].max() >= limit:
+            i += step
+        k = [j for j in range(i, i + scans * step, step) if 0 <= j < len(M) and abs(j - apex) <= reach and M[j].max() < limit]
+        if not k:
+            continue
+        y = B[k].sum(0)
+        c = int(np.argmax(y))
+        if B[k].max() >= 0.1 * limit and M[apex, c] >= 0.5 * M[apex].max() and (best is None or y.sum() > best[0].sum()):
+            best = y, f"{len(k)} scan(s) on the {'leading' if step < 0 else 'trailing'} flank, {min(abs(t[j] - t[apex]) for j in k) * 60:.1f} s from the top, because the top is overloaded"
+    return best
+
+
+def shared_products(rows):
+    """Say in the notes when a product turns up at the same time, with a like spectrum, in the runs of three or more other plastics: it doesn't tell plastics apart."""
+    X = np.zeros((len(rows), 1000))
+    for i, r in enumerate(rows):
+        X[i, r["x"].astype(int)] = np.sqrt(r["y"])
+    X /= np.linalg.norm(X, axis=1, keepdims=True)
+    tr = np.array([r["eluted"] for r in rows])
+    for i, r in enumerate(rows):
+        others = {rows[j]["material"] for j in np.flatnonzero((abs(tr - tr[i]) < 0.05) & (X @ X[i] > 0.8))} - {r["material"], "mixture"}
+        r["notes"] = f"also in the runs of {len(others)} other plastics (" + ", ".join(sorted(others)) + "), so probably an impurity of the set-up" if len(others) >= 3 else ""
+        del r["eluted"]
+    return rows
+
+
 def pe_soil_pygcms():
+    products = []
     for n, b in members("pe_soil_pygcms", r"Scan[^/]*\.D/DATA\.MS$|/Scan/(blanks/)?[^/]+\.D/DATA\.MS$"):
         run = n.split("/")[-2][:-2]
         blank = "/blanks/" in n
@@ -131,14 +173,27 @@ def pe_soil_pygcms():
         t, mz, M = chemstation(b)
         dt = float(np.median(np.diff(t)))
         step = lambda minutes: max(2, round(minutes / dt))
-        (_, x, y), *peaks = pyrolysis_spectra(t, mz, M, block=1, wide=step(0.22) | 1, near=step(0.08))
+        wide, near = step(0.22) | 1, step(0.08)
+        (_, x, y), *peaks = pyrolysis_spectra(t, mz, M, block=1, wide=wide, near=near, top=40)
+        B = M - maximum_filter1d(minimum_filter1d(M, wide, axis=0), wide, axis=0)
+        over = int((M.max(1) >= CEILING).sum())
         base = dict(material="blank" if blank else material, sample=f"empty run after {material}" if blank else grade, specimen=run, x_unit="m/z", y_unit="counts",
                     instrument="Agilent GC-MS with thermal desorption, unit masses", laboratory="Bayreuth (Bartnick)",
                     notes="" if blank else "straight-chain hydrocarbons (m/z 57, 71, 85) show in every run of this set, also where the plastic can't give them")
-        yield dict(base, technique="Py-GC-MS, average of the run", conditions=f"run {run}", x=x, y=y)
-        yield dict(base, technique="Py-GC-MS, total ion curve", conditions=f"run {run}", x_unit="min", x=t, y=M.sum(1))
-        for tr, x, y in [] if blank else peaks:
-            yield dict(base, technique="Py-GC-MS, one pyrolysis product", conditions=f"run {run}; eluted at {tr:.2f} min", x=x, y=y)
+        distorted = f"; the detector was overloaded in {over} of {len(t)} scans, so strong ions are too low against weak ones" if over else ""
+        yield dict(base, technique="Py-GC-MS, average of the run", conditions=f"run {run}", x=x, y=y, notes=(base["notes"] + distorted).lstrip("; "))
+        yield dict(base, technique="Py-GC-MS, total ion curve", conditions=f"run {run}", x_unit="min", x=t, y=M.sum(1), notes=(base["notes"] + distorted).lstrip("; "))
+        seen = []
+        for tr, _, _ in [] if blank else peaks:
+            clean = unsaturated(t, M, B, int(np.argmin(abs(t - tr))), step(0.4))
+            if clean:
+                y, how = clean
+                if int(mz[np.argmax(y)]) in SILOXANES or any(np.array_equal(y, v) for v in seen):  # two tops can share a flank
+                    continue
+                seen.append(y)
+                k = y > 0.002 * y.max()
+                products.append(dict(base, eluted=tr, technique="Py-GC-MS, one pyrolysis product", conditions=f"run {run}; eluted at {tr:.2f} min; {how}", x=mz[k], y=y[k]))
+    yield from shared_products(products)
 
 
 def earlier_pygcms():
@@ -446,7 +501,21 @@ def waxs_pla_pe():
         yield dict(technique="WAXS", material="PLA/PE blend", sample=stem(n), specimen=stem(n).split("_")[0], laboratory="Laboratoire de Physique des Solides, Orsay", conditions="wavelength 1.541 A; blend ratio not stated", x_unit="q (1/A)", y_unit="counts", x=x, y=y)
 
 
-GYPSUM = {"natural_gypsum": "gypsum", "rc_gypsum": "gypsum, recycled", "fdg_gypsum": "gypsum, from flue gas", "stucco": "stucco (calcium sulfate hemihydrate)", "rc_stucco": "stucco, recycled"}
+GYPSUM = {"natural_gypsum": "gypsum", "rc_gypsum": "gypsum, recycled", "fdg_gypsum": "gypsum, from flue gas", "stucco": "stucco", "rc_stucco": "stucco, recycled"}
+
+
+def sulfate_phase(x, y):
+    """Formula of the calcium sulfate that a pattern shows: gypsum's line at 11.6 degrees against the hemihydrate's at 14.7. Blank when both or neither are there."""
+    def height(c):
+        away = abs(x - c)
+        return y[away < 0.45].max() - np.median(y[(away > 0.65) & (away < 1.25)])
+    g, h = height(11.6), height(14.75)
+    top = y[(x > 8) & (x < 60)].max()
+    if max(g, h) < 0.05 * top:
+        return "", "neither gypsum's nor the hemihydrate's first line"
+    if min(g, h) > 0.1 * max(g, h):
+        return "", "both gypsum and the hemihydrate"
+    return ("CaSO4.2H2O", "gypsum") if g > h else ("CaSO4.0.5H2O", "calcium sulfate hemihydrate")
 
 
 def waxs_gypsum():
@@ -460,7 +529,9 @@ def waxs_gypsum():
         x, y = numbers(b)
         pure = extra in (None, "None") or not share
         m = GYPSUM.get(base.lower(), base.lower().replace("_", " "))
-        yield dict(technique="WAXS", material=m if pure else f"{m} + {extra.replace('_', ' ').lower()}", material_label="other crystalline" if re.search("gypsum|stucco|amosite|crocidolite|chrysotile|siderite", m) else "", formula="CaSO4.2H2O" if "gypsum" in m else "CaSO4.0.5H2O" if "stucco" in m else "",
+        formula, shows = sulfate_phase(x, y) if re.search("gypsum|stucco", m) else ("", "")
+        expected = "CaSO4.2H2O" if "gypsum" in m else "CaSO4.0.5H2O"
+        yield dict(technique="WAXS", material=m if pure else f"{m} + {extra.replace('_', ' ').lower()}", material_label="other crystalline" if re.search("gypsum|stucco|amosite|crocidolite|chrysotile|siderite", m) else "", formula=formula, notes=f"pattern shows {shows}" + ("" if formula == expected else ", not what the name says; the deposit gives no reason") if shows else "",
                    sample=stem(n), specimen=f"{base}|{extra}|{share}", composition="" if pure else json.dumps({extra: share}), laboratory="Würzburg-Schweinfurt (Engelmann)", x_unit="2theta (deg)", y_unit="counts", x=x, y=y,
                    conditions="wavelength not stated, copper K-alpha by its gypsum lines")
 

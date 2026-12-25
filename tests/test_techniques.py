@@ -34,6 +34,21 @@ def test_dispersion_formula_gives_the_index_of_fused_silica():
     assert abs(T.dispersion(1, c, np.array([0.5876]))[0] - 1.4585) < 1e-4
 
 
+def test_overloaded_peak_is_read_on_its_flank():
+    shape = np.exp(-0.5 * (np.arange(-10, 11) / 2.5) ** 2)
+    M = np.minimum(np.outer(shape, [9e6, 4.5e6, 1e3]), 3.4e6)  # true ratio 2 to 1, cut off at the top
+    y, how = T.unsaturated(np.arange(21) / 100, M, M, 10, 8)
+    assert M[10, 0] == M[10, 1] and abs(y[0] / y[1] - 2) < 0.01 and "flank" in how
+    assert T.unsaturated(np.arange(21) / 100, np.full((21, 3), 3.4e6), np.full((21, 3), 3.4e6), 10, 8) is None
+
+
+def test_calcium_sulfate_is_named_from_its_lines():
+    x = np.linspace(5, 60, 1000)
+    line = lambda c, h: h * np.exp(-0.5 * ((x - c) / 0.1) ** 2)
+    assert T.sulfate_phase(x, 1 + line(11.6, 90))[0] == "CaSO4.2H2O" and T.sulfate_phase(x, 1 + line(14.75, 90))[0] == "CaSO4.0.5H2O"
+    assert T.sulfate_phase(x, 1 + line(11.6, 90) + line(14.75, 50))[0] == ""
+
+
 @tables
 def test_every_record_names_its_source_and_can_be_plotted():
     d = pd.concat([load(f) for f in T.FILES])
