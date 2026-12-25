@@ -16,7 +16,7 @@ python -m ident.identify --raman film.txt --density 1.38   # a density or --chns
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
-It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
+It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
 
 ```
 jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
@@ -33,6 +33,7 @@ for f in EI MS/MS 13C 1H; do python -m ident.molecules $f; done
 for p in 13C+1H MS/MS+13C MS/MS+1H EI+13C EI+1H EI+MS/MS materials; do python -m ident.pairs $p; done     # one technique against two
 python -m ident.techniques; python -m ident.techniques build      # refractive index, EELS, DMA, evolved gas, WAXS
 python -m ident.values; python -m ident.pyrolysis_runs            # density and CHNS as a second measurement; whole pyrolysis runs
+python -m ident.new_laboratory; python -m ident.near_infrared     # laboratories the tool has never seen, one look each
 python -m ident.molecules build && python -m ident.pyrolysis
 python -m ident.build && python -m ident.near_infrared && python -m ident.figures && python -m ident.card
 ```

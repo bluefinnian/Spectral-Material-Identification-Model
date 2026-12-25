@@ -70,3 +70,396 @@ nir_hsi_types-00065,nir_hsi_types,mixed scene PE 1,PE,"mixed scene, PE, piece 1"
 nir_hsi_types-00066,nir_hsi_types,mixed scene PE 2,PE,"mixed scene, PE, piece 2",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
 nir_hsi_types-00067,nir_hsi_types,mixed scene PE 3,PE,"mixed scene, PE, piece 3",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
 nir_hsi_types-00068,nir_hsi_types,mixed scene PE 4,PE,"mixed scene, PE, piece 4",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00000,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 1",False,ABSTAIN,PE,,,,,
+madlib-00001,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 2",False,ABSTAIN,PE,,,,,
+madlib-00002,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 3",False,ABSTAIN,PE,,,,,
+madlib-00003,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 4",False,ABSTAIN,PE,,,,,
+madlib-00004,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 5",False,ABSTAIN,PE,,,,,
+madlib-00005,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 6",False,ABSTAIN,PE,,,,,
+madlib-00006,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 7",False,ABSTAIN,PE,,,,,
+madlib-00007,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 8",False,PE,PE,,,,,
+madlib-00008,"madlib, Palermo (Corbari)","set 1, EVA, Pellet, white",other polymer,"set 1, sample 9",False,PE,PE,,,,,
+madlib-00015,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 17",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00016,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 18",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00017,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 19",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00018,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 20",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00019,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 21",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00020,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 22",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00021,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 23",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00022,"madlib, Palermo (Corbari)","set 1, HDPE, Pellet, white",PE,"set 1, sample 24",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00031,"madlib, Palermo (Corbari)","set 1, PET, Pellet, white",PET,"set 1, sample 34",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-00032,"madlib, Palermo (Corbari)","set 1, PET, Pellet, white",PET,"set 1, sample 35",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00033,"madlib, Palermo (Corbari)","set 1, PET, Pellet, white",PET,"set 1, sample 36",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00034,"madlib, Palermo (Corbari)","set 1, PET, Pellet, white",PET,"set 1, sample 37",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00035,"madlib, Palermo (Corbari)","set 1, PET, Pellet, white",PET,"set 1, sample 38",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00036,"madlib, Palermo (Corbari)","set 1, PET, Pellet, white",PET,"set 1, sample 39",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00037,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 40",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00038,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 41",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00039,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 42",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00040,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 43",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00041,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 44",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00042,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 45",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00043,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 46",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00044,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 47",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00045,"madlib, Palermo (Corbari)","set 1, PP, Pellet, white",PP,"set 1, sample 48",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-00053,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 57",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-00054,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 58",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-00055,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 59",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00056,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 60",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00057,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 61",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00058,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 62",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00059,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 63",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00060,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 64",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00061,"madlib, Palermo (Corbari)","set 1, PS, Pellet, white",PS,"set 1, sample 65",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00062,"madlib, Oldenburg (Garaba)","set 2, HDPE, ManufacturedPlate, gray",PE,"set 2, sample 3",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00083,"madlib, Oldenburg (Garaba)","set 2, HDPE, ManufacturedPlate, gray",PE,"set 2, sample 24",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00104,"madlib, Oldenburg (Garaba)","set 2, HDPE, ManufacturedPlate, gray",PE,"set 2, sample 45",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00126,"madlib, Oldenburg (Garaba)","set 2, PP, ManufacturedPlate, gray",PP,"set 2, sample 67",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00147,"madlib, Oldenburg (Garaba)","set 2, PP, ManufacturedPlate, gray",PP,"set 2, sample 88",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00168,"madlib, Oldenburg (Garaba)","set 2, PP, ManufacturedPlate, gray",PP,"set 2, sample 109",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00210,"madlib, Oldenburg (Garaba)","set 2, PS, ManufacturedPlate, gray",PS,"set 2, sample 151",True,ABSTAIN,quartz,quartz,5.0,0.0,1.0,11.0
+madlib-00231,"madlib, Oldenburg (Garaba)","set 2, PS, ManufacturedPlate, gray",PS,"set 2, sample 172",True,ABSTAIN,calcite,quartz,5.0,0.0,1.0,11.0
+madlib-00253,"madlib, Oldenburg (Garaba)","set 2, PS, ManufacturedPlate, gray",PS,"set 2, sample 194",True,ABSTAIN,calcite,PE,4.0,1.0,1.0,11.0
+madlib-00276,"madlib, Oldenburg (Garaba)","set 2, PET, ManufacturedPlate, gray",PET,"set 2, sample 217",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00298,"madlib, Oldenburg (Garaba)","set 2, PET, ManufacturedPlate, gray",PET,"set 2, sample 242",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00299,"madlib, Oldenburg (Garaba)","set 2, PET, ManufacturedPlate, gray",PET,"set 2, sample 243",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-00340,"madlib, Oldenburg (Garaba)","set 2, PVC, ManufacturedPlate, gray",PVC,"set 2, sample 284",True,ABSTAIN,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-00341,"madlib, Oldenburg (Garaba)","set 2, PVC, ManufacturedPlate, gray",PVC,"set 2, sample 285",True,ABSTAIN,PE,PVC,2.0,0.5,1.0,11.0
+madlib-00342,"madlib, Oldenburg (Garaba)","set 2, PVC, ManufacturedPlate, gray",PVC,"set 2, sample 286",True,ABSTAIN,PE,PVC,2.0,0.5,1.0,11.0
+madlib-00404,"madlib, Oldenburg (Garaba)","set 2, PA6, ManufacturedPlate, gray",PA,"set 2, sample 348",True,ABSTAIN,PE,PE,3.0,1.0,1.0,11.0
+madlib-00405,"madlib, Oldenburg (Garaba)","set 2, PA6, ManufacturedPlate, gray",PA,"set 2, sample 349",True,ABSTAIN,PE,PP,4.0,1.0,1.0,11.0
+madlib-00406,"madlib, Oldenburg (Garaba)","set 2, PA6, ManufacturedPlate, gray",PA,"set 2, sample 350",True,ABSTAIN,PA,PA,1.0,1.0,1.0,11.0
+madlib-00468,"madlib, Oldenburg (Garaba)","set 2, HDPE, Fragment, blue",PE,"set 2, sample 412",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00471,"madlib, Oldenburg (Garaba)","set 2, HDPE, Rope, white",PE,"set 2, sample 415",True,ABSTAIN,calcite,iron oxide,3.0,1.0,1.0,11.0
+madlib-00472,"madlib, Oldenburg (Garaba)","set 2, HDPE, Net, green",PE,"set 2, sample 416",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00474,"madlib, Oldenburg (Garaba)","set 2, PS, Foam, blue",PS,"set 2, sample 418",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-00475,"madlib, Oldenburg (Garaba)","set 2, PE, Sail, white",PE,"set 2, sample 419",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00477,"madlib, Oldenburg (Garaba)","set 2, PE, Sail, brown",PE,"set 2, sample 421",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00479,"madlib, Oldenburg (Garaba)","set 2, PE, Sail, green",PE,"set 2, sample 423",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00480,"madlib, Oldenburg (Garaba)","set 2, PE, Sail, green",PE,"set 2, sample 424",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-00481,"madlib, Oldenburg (Garaba)","set 2, PE, Sail, green",PE,"set 2, sample 425",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00686,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 177",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00687,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 179",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-00688,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 181",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00689,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 182",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-00690,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 183",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-00691,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 184",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00692,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 185",True,ABSTAIN,iron oxide,PE,5.0,0.8,1.0,11.0
+madlib-00693,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 186",True,ABSTAIN,iron oxide,iron oxide,4.0,0.0,1.0,11.0
+madlib-00702,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 199",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00703,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 201",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00704,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 203",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00705,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 204",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-00706,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 205",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-00707,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 206",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00708,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 207",True,ABSTAIN,PA,PA,3.0,1.0,1.0,11.0
+madlib-00716,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 221",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00717,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 223",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00718,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 225",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00719,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 226",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00720,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 227",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00721,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 228",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00722,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 229",True,ABSTAIN,PA,PE,2.0,1.0,1.0,11.0
+madlib-00723,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 230",True,ABSTAIN,iron oxide,iron oxide,4.0,0.0,1.0,11.0
+madlib-00724,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 231",True,ABSTAIN,iron oxide,iron oxide,3.0,0.0,1.0,11.0
+madlib-00732,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 243",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00733,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 245",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00734,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 247",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-00735,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 248",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00736,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 249",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00737,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 250",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00738,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 251",True,ABSTAIN,PA,PE,3.0,1.0,1.0,11.0
+madlib-00739,"madlib, Oldenburg (Garaba)","set 5, HDPE, , multi",PE,"set 5, sample 252",True,ABSTAIN,iron oxide,iron oxide,3.0,0.0,1.0,11.0
+madlib-00769,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 353",True,ABSTAIN,PE,PVC,1.0,1.0,1.0,11.0
+madlib-00770,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 355",True,ABSTAIN,iron oxide,PVC,2.0,0.0,1.0,11.0
+madlib-00771,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 357",True,ABSTAIN,iron oxide,PVC,2.0,0.0,1.0,11.0
+madlib-00772,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 358",True,ABSTAIN,iron oxide,quartz,2.0,0.0,1.0,11.0
+madlib-00773,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 359",True,ABSTAIN,iron oxide,PVC,3.0,0.0,1.0,11.0
+madlib-00774,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 360",True,ABSTAIN,iron oxide,talc,3.0,0.0,1.0,11.0
+madlib-00775,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 361",True,ABSTAIN,calcite,PE,4.0,0.0,1.0,11.0
+madlib-00783,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 375",True,ABSTAIN,PE,PVC,1.0,1.0,1.0,11.0
+madlib-00784,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 377",True,ABSTAIN,iron oxide,PVC,3.0,0.0,1.0,11.0
+madlib-00785,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 379",True,ABSTAIN,iron oxide,PVC,2.0,0.0,1.0,11.0
+madlib-00786,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 380",True,ABSTAIN,iron oxide,talc,4.0,0.0,1.0,11.0
+madlib-00787,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 381",True,ABSTAIN,iron oxide,quartz,2.0,0.0,1.0,11.0
+madlib-00788,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 382",True,ABSTAIN,iron oxide,iron oxide,6.0,0.0,1.0,11.0
+madlib-00789,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 383",True,ABSTAIN,iron oxide,iron oxide,2.0,0.8,1.0,11.0
+madlib-00797,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 397",True,ABSTAIN,PE,PVC,1.0,1.0,1.0,11.0
+madlib-00798,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 399",True,ABSTAIN,iron oxide,PVC,4.0,0.0,1.0,11.0
+madlib-00799,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 401",True,ABSTAIN,iron oxide,PVC,4.0,0.0,1.0,11.0
+madlib-00800,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 402",True,ABSTAIN,iron oxide,quartz,3.0,0.0,1.0,11.0
+madlib-00801,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 403",True,ABSTAIN,iron oxide,PVC,6.0,0.0,1.0,11.0
+madlib-00802,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 404",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00803,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 405",True,ABSTAIN,iron oxide,PA,3.0,0.0,1.0,11.0
+madlib-00811,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 419",True,ABSTAIN,iron oxide,PVC,2.0,1.0,1.0,11.0
+madlib-00812,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 421",True,ABSTAIN,iron oxide,PVC,3.0,0.0,1.0,11.0
+madlib-00813,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 423",True,ABSTAIN,iron oxide,PVC,2.0,0.0,1.0,11.0
+madlib-00814,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 424",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-00815,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 425",True,ABSTAIN,iron oxide,iron oxide,3.0,0.0,1.0,11.0
+madlib-00816,"madlib, Oldenburg (Garaba)","set 5, LDPE, , transparent",PE,"set 5, sample 426",True,ABSTAIN,iron oxide,talc,2.0,1.0,1.0,11.0
+madlib-00824,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 441",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00825,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 443",True,ABSTAIN,PVC,PVC,2.0,1.0,1.0,11.0
+madlib-00826,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 445",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00827,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 446",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00828,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 447",True,ABSTAIN,PP,PVC,1.0,1.0,1.0,11.0
+madlib-00829,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 448",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00830,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 449",True,ABSTAIN,iron oxide,PVC,3.0,1.0,1.0,11.0
+madlib-00831,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 450",True,ABSTAIN,iron oxide,PVC,10.0,0.0,1.0,11.0
+madlib-00840,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 463",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00841,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 465",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00842,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 467",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00843,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 468",True,ABSTAIN,PVC,iron oxide,2.0,1.0,1.0,11.0
+madlib-00844,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 469",True,ABSTAIN,PP,PVC,1.0,1.0,1.0,11.0
+madlib-00845,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 470",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00846,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 471",True,ABSTAIN,PVC,PVC,2.0,1.0,1.0,11.0
+madlib-00847,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 472",True,ABSTAIN,silicate glass,PVC,8.0,0.0,1.0,11.0
+madlib-00848,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 473",True,ABSTAIN,iron oxide,iron oxide,11.0,0.0,1.0,11.0
+madlib-00857,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 485",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00858,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 487",True,ABSTAIN,PVC,PVC,2.0,1.0,1.0,11.0
+madlib-00859,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 489",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00860,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 490",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00861,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 491",True,ABSTAIN,PP,PVC,1.0,1.0,1.0,11.0
+madlib-00862,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 492",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00863,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 493",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-00864,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 494",True,ABSTAIN,iron oxide,PA,9.0,0.0,1.0,11.0
+madlib-00873,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 507",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00874,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 509",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00875,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 511",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00876,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 512",True,ABSTAIN,PVC,PP,2.0,1.0,1.0,11.0
+madlib-00877,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 513",True,ABSTAIN,PVC,PVC,3.0,1.0,1.0,11.0
+madlib-00878,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 514",True,ABSTAIN,iron oxide,PP,4.0,1.0,1.0,11.0
+madlib-00879,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 515",True,ABSTAIN,PA,PVC,5.0,1.0,1.0,11.0
+madlib-00880,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 516",True,ABSTAIN,iron oxide,iron oxide,10.0,0.0,0.0,11.0
+madlib-00881,"madlib, Oldenburg (Garaba)","set 5, PP, , yellow",PP,"set 5, sample 517",True,ABSTAIN,iron oxide,iron oxide,10.0,0.0,1.0,11.0
+madlib-00889,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 529",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00890,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 531",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00891,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 533",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00892,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 534",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00893,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 535",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00894,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 536",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00895,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 537",True,ABSTAIN,iron oxide,iron oxide,3.0,1.0,1.0,11.0
+madlib-00896,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 538",True,ABSTAIN,iron oxide,iron oxide,8.0,0.0,1.0,11.0
+madlib-00903,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 551",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00904,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 553",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00905,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 555",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00906,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 556",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00907,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 557",True,ABSTAIN,iron oxide,PS,2.0,1.0,1.0,11.0
+madlib-00908,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 558",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00909,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 559",True,ABSTAIN,iron oxide,quartz,4.0,1.0,1.0,11.0
+madlib-00910,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 560",True,ABSTAIN,iron oxide,iron oxide,7.0,0.0,1.0,11.0
+madlib-00918,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 573",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00919,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 575",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00920,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 577",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00921,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 578",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00922,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 579",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00923,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 580",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00924,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 581",True,ABSTAIN,iron oxide,iron oxide,3.0,0.0,1.0,11.0
+madlib-00925,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 582",True,ABSTAIN,iron oxide,PA,7.0,0.0,1.0,11.0
+madlib-00933,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 595",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00934,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 597",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00935,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 599",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00936,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 600",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00937,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 601",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00938,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 602",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-00939,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 603",True,ABSTAIN,iron oxide,iron oxide,4.0,0.0,1.0,11.0
+madlib-00940,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 604",True,ABSTAIN,iron oxide,iron oxide,6.0,0.0,1.0,11.0
+madlib-00941,"madlib, Oldenburg (Garaba)","set 5, PS, , white",PS,"set 5, sample 605",True,ABSTAIN,iron oxide,iron oxide,7.0,0.0,1.0,11.0
+madlib-01001,"madlib, Oldenburg (Garaba)","set 5, HDPE, , white",PE,"set 5, sample 793",True,ABSTAIN,PVC,PE,2.0,1.0,1.0,11.0
+madlib-01002,"madlib, VITO and VLIZ (Knaeps, Leone)","set 6, PP, Rope, blue",PP,"set 6, sample 1",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01010,"madlib, VITO and VLIZ (Knaeps, Leone)","set 6, PP, Rope, orange",PP,"set 6, sample 9",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01026,"madlib, VITO and VLIZ (Knaeps, Leone)","set 6, PP, Rope, transparent",PP,"set 6, sample 25",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01070,"madlib, Oldenburg (Garaba)","set 7, PVC, Pellet, white",PVC,"set 7, sample 1",True,ABSTAIN,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-01071,"madlib, Oldenburg (Garaba)","set 7, PA66, Pellet, white",PA,"set 7, sample 2",True,ABSTAIN,PE,PE,3.0,1.0,1.0,11.0
+madlib-01072,"madlib, Oldenburg (Garaba)","set 7, PA6, Pellet, white",PA,"set 7, sample 3",True,ABSTAIN,PE,PE,3.0,1.0,1.0,11.0
+madlib-01073,"madlib, Oldenburg (Garaba)","set 7, LDPE, Pellet, white",PE,"set 7, sample 4",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01074,"madlib, Oldenburg (Garaba)","set 7, PET, Pellet, white",PET,"set 7, sample 5",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01075,"madlib, Oldenburg (Garaba)","set 7, PP, Pellet, white",PP,"set 7, sample 6",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01076,"madlib, Oldenburg (Garaba)","set 7, PS, Pellet, white",PS,"set 7, sample 7",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01077,"madlib, Oldenburg (Garaba)","set 7, FEP, Pellet, white",other polymer,"set 7, sample 8",False,ABSTAIN,iron oxide,,,,,
+madlib-01078,"madlib, Oldenburg (Garaba)","set 7, ABS, Pellet, white",ABS,"set 7, sample 9",False,ABSTAIN,PS,,,,,
+madlib-01079,"madlib, Oldenburg (Garaba)","set 7, PC, Pellet, white",PC,"set 7, sample 10",False,ABSTAIN,PET,,,,,
+madlib-01080,"madlib, Oldenburg (Garaba)","set 7, PMMA, Pellet, white",PMMA,"set 7, sample 11",False,ABSTAIN,PP,,,,,
+madlib-01115,"madlib, VITO and VLIZ (Knaeps, Leone)","set 11, LDPE, Bag, blue",PE,"set 11, sample 4",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01116,"madlib, VITO and VLIZ (Knaeps, Leone)","set 11, LDPE, Bag, blue",PE,"set 11, sample 5",True,ABSTAIN,PE,iron oxide,1.0,1.0,1.0,11.0
+madlib-01119,"madlib, VITO and VLIZ (Knaeps, Leone)","set 11, PET, Bottle, white",PET,"set 11, sample 8",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01161,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 43",True,ABSTAIN,quartz,PE,4.0,1.0,1.0,11.0
+madlib-01219,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PA6, Sheet, colour not stated",PA,"set 12, sample 101",True,ABSTAIN,PE,PP,3.0,1.0,1.0,11.0
+madlib-01220,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 102",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01221,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 103",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01222,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 104",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01223,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 105",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01224,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 106",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01225,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 107",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01226,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 108",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01227,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 109",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01228,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 110",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01229,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 111",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01230,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 112",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01231,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 113",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01232,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 114",True,ABSTAIN,PP,PVC,2.0,1.0,1.0,11.0
+madlib-01233,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 115",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01234,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 116",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01235,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 117",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01236,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 118",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01237,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 119",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01238,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 120",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01239,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 121",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01240,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 122",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01241,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 123",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01242,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 124",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01243,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 125",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01244,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 126",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01245,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 127",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01246,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 128",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01247,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 129",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01248,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 130",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01249,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 131",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01250,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 132",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01395,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 277",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01396,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 278",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01397,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 279",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01398,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 280",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01399,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 281",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01400,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 282",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01401,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 283",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01402,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 284",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01403,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 285",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01404,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 286",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01405,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 287",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01406,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 288",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01407,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 289",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01408,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 290",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01409,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 291",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01410,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 292",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01411,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 293",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01412,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 294",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01413,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 295",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01414,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 296",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01415,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 297",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01416,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 298",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01417,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 299",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01418,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 300",True,ABSTAIN,PET,PET,1.0,1.0,1.0,11.0
+madlib-01419,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 301",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01420,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 302",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01421,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PET, Sheet, colour not stated",PET,"set 12, sample 303",True,PET,PET,PET,1.0,1.0,1.0,11.0
+madlib-01562,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 444",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01563,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 445",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01564,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 446",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01565,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 447",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01566,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 448",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01567,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 449",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01568,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 450",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01569,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 451",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01570,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 452",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01571,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 453",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01572,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 454",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01573,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 455",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01574,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 456",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01575,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 457",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01576,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 458",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01577,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 459",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01578,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 460",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01579,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 461",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01580,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 462",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01581,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 463",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01582,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 464",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01583,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 465",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01584,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 466",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01585,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 467",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01586,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 468",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01587,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 469",True,PE,PE,PE,1.0,1.0,1.0,11.0
+madlib-01588,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 470",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01589,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 471",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01590,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PE, Sheet, colour not stated",PE,"set 12, sample 472",True,ABSTAIN,PE,PE,1.0,1.0,1.0,11.0
+madlib-01730,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 612",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01731,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 613",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01732,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 614",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01733,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 615",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01734,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 616",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01735,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 617",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01736,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 618",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01737,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 619",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01738,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 620",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01739,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 621",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01740,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 622",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01741,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 623",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01742,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 624",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01743,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 625",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01744,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 626",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01745,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 627",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01746,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 628",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01747,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 629",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01748,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 630",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01749,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 631",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01750,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 632",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01751,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 633",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01752,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 634",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01753,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 635",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01754,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 636",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01755,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 637",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01756,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 638",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01757,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 639",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01758,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 640",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01759,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 641",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01760,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 642",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01761,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 643",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01762,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 644",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01763,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 645",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01764,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 646",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01765,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 647",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01766,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 648",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01767,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 649",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01768,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 650",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01769,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 651",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01770,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 652",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01771,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 653",True,PP,PP,PP,1.0,1.0,1.0,11.0
+madlib-01772,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PP, Sheet, colour not stated",PP,"set 12, sample 654",True,ABSTAIN,PP,PP,1.0,1.0,1.0,11.0
+madlib-01939,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 821",True,ABSTAIN,PE,PP,6.0,1.0,1.0,11.0
+madlib-01940,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 822",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01941,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 823",True,ABSTAIN,PET,PS,4.0,1.0,1.0,11.0
+madlib-01942,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 824",True,ABSTAIN,iron oxide,PS,6.0,1.0,1.0,11.0
+madlib-01943,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 825",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01944,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 826",True,ABSTAIN,silicate glass,PS,5.0,1.0,1.0,11.0
+madlib-01945,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 827",True,ABSTAIN,iron oxide,PP,6.0,1.0,1.0,11.0
+madlib-01946,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 828",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01947,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 829",True,ABSTAIN,silicate glass,PS,5.0,1.0,1.0,11.0
+madlib-01948,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 830",True,ABSTAIN,PET,PS,4.0,1.0,1.0,11.0
+madlib-01949,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 831",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01950,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 832",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01951,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 833",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01952,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 834",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01953,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 835",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01954,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 836",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01955,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 837",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01956,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 838",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01957,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 839",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01958,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 840",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01959,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 841",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01960,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 842",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01961,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 843",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01962,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 844",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-01963,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 845",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-01964,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 846",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-01965,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 847",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01966,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 848",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01967,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 849",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01968,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 850",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01969,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 851",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01970,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 852",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01971,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 853",True,PS,PS,PS,1.0,1.0,1.0,11.0
+madlib-01972,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 854",True,ABSTAIN,PE,PS,5.0,1.0,1.0,11.0
+madlib-01973,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 855",True,ABSTAIN,PS,PS,1.0,1.0,1.0,11.0
+madlib-01974,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 856",True,ABSTAIN,silicate glass,PS,5.0,1.0,1.0,11.0
+madlib-01975,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 857",True,ABSTAIN,PS,silicate glass,1.0,1.0,1.0,11.0
+madlib-01976,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PS, Sheet, colour not stated",PS,"set 12, sample 858",True,ABSTAIN,PS,silicate glass,1.0,1.0,1.0,11.0
+madlib-02117,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 999",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02118,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1000",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02119,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1001",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02120,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1002",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02121,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1003",True,ABSTAIN,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02122,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1004",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02123,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1005",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02124,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1006",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02125,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1007",True,PVC,PVC,PVC,1.0,1.0,1.0,11.0
+madlib-02126,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, PVC, Sheet, colour not stated",PVC,"set 12, sample 1008",True,ABSTAIN,PVC,PVC,1.0,0.5,1.0,11.0
+madlib-02133,"madlib, VITO and VLIZ (Knaeps, Leone)","set 12, TPE, Sheet, colour not stated",other polymer,"set 12, sample 1015",False,ABSTAIN,PE,,,,,

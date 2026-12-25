@@ -9,7 +9,7 @@ import numpy as np, pandas as pd
 from scipy.stats import t as student
 
 from agents.harvest import ROOT
-from agents.technique_report import key, on_grid, rank, sim_curve, sim_dma, sim_optical, sim_pyrolysis
+from agents.technique_report import key, on_grid, rank, sim_curve, sim_dma, sim_optical, sim_pyrolysis, sim_sims
 
 from . import pyrolysis_runs, values
 
@@ -27,7 +27,7 @@ def elements(formula):
 
 
 def load(technique):
-    f = "optical" if technique.startswith("Optical") else "eels" if technique.startswith("EELS") else "evolved_gas" if technique.startswith("Evolved") else "dma" if technique == "DMA" else "pyrolysis"
+    f = "optical" if technique.startswith("Optical") else "eels" if technique.startswith("EELS") else "evolved_gas" if technique.startswith("Evolved") else "dma" if technique == "DMA" else "sims" if technique.startswith("ToF") else "pyrolysis"
     d = pd.read_parquet(DATA / f"{f}.parquet")
     d = d[(d.technique == technique) & d.measured].reset_index(drop=True)
     d = d.assign(laboratory=d.specimen) if technique.startswith("Evolved") else d       # one laboratory only: other samples stand in for others
@@ -63,6 +63,8 @@ def likeness(technique, d):
         return d, sim_pyrolysis(d)
     if technique == "DMA":
         return d, sim_dma(d)
+    if technique.startswith("ToF"):
+        return d, sim_sims(d)
     return d, sim_curve(on_grid(d, GRID[technique]), 40, slope=technique.endswith("core loss"))
 
 
@@ -85,7 +87,7 @@ def line(name, used, t):
 
 def narrowing():
     out = []
-    for name in ("Optical constants (n, k)", "EELS, core loss", "EELS, low loss", "Py-GC-MS, average of the run", "DMA", "Evolved gas, infrared"):
+    for name in ("Optical constants (n, k)", "EELS, core loss", "EELS, low loss", "Py-GC-MS, average of the run", "DMA", "Evolved gas, infrared", "ToF-SIMS, positive ions"):
         d, S = likeness(name, optical() if name.startswith("Optical") else load(name))
         sets = [("the curve", d, S)]
         if name.startswith("Optical"):
@@ -189,6 +191,8 @@ class Finder:
                     s = -np.sqrt(np.mean((N - n)[:, np.isfinite(n)] ** 2, 1)) if np.isfinite(n).sum() > 3 else np.full(len(d), np.nan)
             else:
                 e = pd.concat([q, d[["x", "y"]]], ignore_index=True)
+                if technique.startswith("ToF"):
+                    return self.ranked(d, sim_sims(e)[0, 1:])
                 Y = on_grid(e, GRID[technique])
                 with np.errstate(all="ignore"):
                     Y = np.log10(Y) if technique == "DMA" else Y
@@ -196,6 +200,9 @@ class Finder:
                 s = np.array([_corr(Y[0], v) for v in Y[1:]])
         if known:
             s = np.where([elements(f) == frozenset(known) - UNSEEN for f in d.formula], s, np.nan)
+        return self.ranked(d, s)
+
+    def ranked(self, d, s):
         o = [i for i in np.argsort(-np.nan_to_num(s, nan=-np.inf)) if np.isfinite(s[i]) and d.key[i]]
         seen, out = set(), []
         for i in o:
@@ -212,7 +219,7 @@ def _corr(a, b, least=40):
 
 
 def build():
-    out = {"Optical constants (n, k)": optical()} | {t: load(t) for t in ("EELS, core loss", "EELS, low loss", "DMA", "Evolved gas, infrared")}
+    out = {"Optical constants (n, k)": optical()} | {t: load(t) for t in ("EELS, core loss", "EELS, low loss", "DMA", "Evolved gas, infrared", "ToF-SIMS, positive ions")}
     out["plastics"] = plastics_index()
     out["runs"] = pyrolysis_runs.library()
     out["densities"], (ref, m) = values.densities(), values.compositions()

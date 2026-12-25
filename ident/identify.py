@@ -15,7 +15,7 @@ import numpy as np
 
 from . import bands, crystal, fusion, mix, phase, readout, thermal, xrd
 from .channels import softmax
-from .preprocess import process
+from .preprocess import absorption_index, process
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = ROOT / "models/identify.pkl"
@@ -45,6 +45,8 @@ def infrared_kind(y, kind="auto"):
     if kind == "auto":
         hi, mid, lo = np.percentile(y, [98, 50, 2])
         kind = "transmittance" if hi > 20 or (.3 < hi <= 1.2 and hi - mid < mid - lo and mid > .4) else "absorbance"
+    if kind == "reflectance":       # already turned into an absorption index
+        return y, "reflectance, converted"
     if kind == "transmittance":
         return (y if np.percentile(y, 98) > 3 else 100 * y), "transmittance %"
     return y, "absorbance"
@@ -77,6 +79,8 @@ class Identifier:
                     nearest_correlation=round(float(r["top"][0]), 3)), ev
 
     def infrared(self, x, y, kind="auto", components=None):
+        if kind == "reflectance":
+            y = absorption_index(np.asarray(x, float), np.asarray(y, float) / (100 if np.percentile(y, 98) > 2 else 1))
         y, k = infrared_kind(y, kind)
         X, M = process(x, y, "infrared", k)
         out, ev = self.channel("infrared", X, M)
@@ -234,7 +238,7 @@ def show_molecules(r):
 def techniques(a):
     """Refractive index, EELS and pyrolysis averages: a shortlist each, narrowed by the elements when they are given."""
     known, out = a.elements.split(",") if a.elements else None, {}
-    if not (a.index or a.eels or a.eels_low or a.pygcms or a.pyproducts or a.dma or a.gas or a.density or a.chns):
+    if not (a.index or a.eels or a.eels_low or a.pygcms or a.pyproducts or a.dma or a.gas or a.sims or a.density or a.chns):
         return out
     from . import molecules as M, pyrolysis_runs as R, techniques as T
     find = T.Finder()
@@ -247,6 +251,8 @@ def techniques(a):
     for k, t in (("eels", "EELS, core loss"), ("eels_low", "EELS, low loss"), ("dma", "DMA"), ("gas", "Evolved gas, infrared")):
         if getattr(a, k):
             out[k] = find(t, *read_file(getattr(a, k)), known if k.startswith("eels") else None)
+    if a.sims:
+        out["sims"] = find("ToF-SIMS, positive ions", *M.read_peaks(a.sims))
     if a.pygcms or a.pyproducts:
         lists = [M.read_peaks(v + "\n") for v in re.split(r"\n\s*\n", Path(a.pyproducts).read_text(errors="replace").strip())] if a.pyproducts else None
         out["pygcms"] = dict(answer="ABSTAIN", reason="a pyrolysis run narrows the list and does not name", ranked=R.find(find.b["runs"], M.read_peaks(a.pygcms) if a.pygcms else None, lists))
@@ -347,7 +353,7 @@ def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for f in ("ir", "raman", "reflectance", "dsc", "tga", "xrd"):
         p.add_argument("--" + f, metavar="FILE")
-    p.add_argument("--ir-kind", choices=("auto", "absorbance", "transmittance"), default="auto")
+    p.add_argument("--ir-kind", choices=("auto", "absorbance", "transmittance", "reflectance"), default="auto", help="reflectance: light mirrored off a surface; it is converted first (Kramers-Kronig)")
     p.add_argument("--components", help="materials known to be in the sample, for example PE,PP; the infrared shares are then fitted for these alone")
     p.add_argument("--elements", help="the main elements of the sample, for example Ti,O (from EDS or XRF); without them a diffraction pattern gives candidates and no name")
     p.add_argument("--wavelength", type=float, help="of the diffraction pattern in angstrom; Cu K-alpha if left out")
@@ -361,6 +367,7 @@ def main(argv=None):
     p.add_argument("--eels-low", metavar="FILE", help="EELS low-loss spectrum"); p.add_argument("--pygcms", metavar="LIST", help="mass spectrum summed over a whole pyrolysis GC-MS run")
     p.add_argument("--pyproducts", metavar="FILE", help="mass spectra of the single peaks of that run, best with --pygcms: one peak list after the other, a blank line between them")
     p.add_argument("--dma", metavar="FILE", help="DMA: temperature in C and storage modulus in MPa"); p.add_argument("--gas", metavar="FILE", help="infrared spectrum of the gas given off on heating: cm-1 and absorbance")
+    p.add_argument("--sims", metavar="LIST", help="ToF-SIMS spectrum of positive ions: nominal mass and height")
     p.add_argument("--density", type=float, help="g/cm3; weighs the shortlist of a plastic again"); p.add_argument("--chns", metavar="LIST", help="elemental analysis in weight per cent, for example C=85.6,H=14.4,N=0; also weighs the shortlist again")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
     a = p.parse_args(argv)
