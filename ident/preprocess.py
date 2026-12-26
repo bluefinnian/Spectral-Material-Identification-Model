@@ -82,6 +82,8 @@ def resample(x, y, spec):
         raise ValueError("fewer than 10 usable points")
     o = np.argsort(x, kind="stable")
     x, y = x[o], y[o]
+    if np.median(np.diff(x)) == 0:
+        raise ValueError("most axis values repeat, so this looks like several spectra in one list (a map); give one spectrum, or their average")
     g = spec.grid
     native = max(float(np.median(np.diff(x))), 1e-6)
     if spec.spikes:

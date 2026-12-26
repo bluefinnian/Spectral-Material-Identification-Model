@@ -1,0 +1,15 @@
+sources,cases,measurements,n,right,wrong,conflict,abstain,right_before,wrong_before,first,odd_named
+development,all of one material,2,3180,0.7009,0.0154,0.023,0.2607,0.7009,0.0154,0.9088,
+development,all of one material,3,1980,0.8338,0.0015,0.0333,0.1313,0.8056,0.0015,0.9778,
+development,all of one material,4,720,0.95,0.0,0.0167,0.0333,0.8681,0.0,0.9986,
+development,all of one material,5,120,0.9917,0.0,0.0083,0.0,0.8583,0.0,1.0,
+development,one swapped (SIMULATED),2,3180,0.2104,0.2252,0.2984,0.266,0.2104,0.2252,0.4531,0.6890881913303438
+development,one swapped (SIMULATED),3,1980,0.5298,0.0899,0.2379,0.1424,0.3753,0.0793,0.7864,0.7950428979980935
+development,one swapped (SIMULATED),4,720,0.7708,0.0264,0.1556,0.0472,0.5,0.0194,0.9333,0.781981981981982
+development,one swapped (SIMULATED),5,120,0.8583,0.0,0.1417,0.0,0.5417,0.0,0.9917,0.7669902912621359
+held out,all of one material,2,2580,0.8593,0.012,0.0093,0.1194,0.8593,0.012,0.9574,
+held out,all of one material,3,1140,0.9368,0.0061,0.0096,0.0474,0.936,0.0061,0.9877,
+held out,all of one material,4,180,0.9833,0.0056,0.0,0.0111,0.9833,0.0056,0.9944,
+held out,one swapped (SIMULATED),2,2580,0.2926,0.2647,0.2791,0.1636,0.2926,0.2647,0.5287,0.8158940397350993
+held out,one swapped (SIMULATED),3,1140,0.7044,0.1026,0.1404,0.0526,0.4456,0.0991,0.836,0.887920298879203
+held out,one swapped (SIMULATED),4,180,0.7889,0.0167,0.1556,0.0389,0.4667,0.0111,0.9389,0.852112676056338

@@ -1,7 +1,7 @@
 channel,part,y,records,sources,line_seen,model_without,model_with,search_without,search_with,named_right_without,named_right_with,named_wrong_without,named_wrong_with
-raman,"dev, one left out in turn",PS,366,10,365,0.877,0.9235,0.8852,0.9781,279,297,0,1
-raman,"dev, one left out in turn",ABS,333,8,330,0.4505,0.6216,0.7568,0.7538,100,177,21,34
-raman,held out,PS,233,7,22,0.97,0.97,0.8369,0.8412,142,143,0,0
+raman,"dev, one left out in turn",PS,366,10,365,0.8825,0.9044,0.8852,0.9781,270,288,0,1
+raman,"dev, one left out in turn",ABS,333,8,330,0.4775,0.6186,0.7568,0.7538,90,177,20,36
+raman,held out,PS,233,7,22,0.9485,0.9485,0.8369,0.8412,127,128,1,1
 raman,held out,ABS,13,2,6,0.8462,1.0,0.8462,1.0,7,9,1,0
 infrared,"dev, one left out in turn",ABS,382,5,343,0.8455,0.8665,0.267,0.7277,94,271,20,16
 infrared,"dev, one left out in turn",PS,876,10,815,0.871,0.8824,0.863,0.9212,699,750,37,26

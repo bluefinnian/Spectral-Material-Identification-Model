@@ -1,31 +1,31 @@
 {
  "tuning": {
   "patterns": 89,
-  "named": 85,
-  "right_main": 85,
-  "nothing_wrong_listed": 83,
+  "named": 87,
+  "right_main": 87,
+  "nothing_wrong_listed": 85,
   "family_asked": 76,
-  "family_first": 70,
+  "family_first": 69,
   "family_in_list": 73,
   "old_route_named": 1,
   "sources": 6
  },
  "held out, alloys and metals": {
   "patterns": 65,
-  "named": 54,
-  "right_main": 53,
-  "nothing_wrong_listed": 51,
-  "family_asked": 51,
-  "family_first": 46,
-  "family_in_list": 46,
+  "named": 59,
+  "right_main": 59,
+  "nothing_wrong_listed": 54,
+  "family_asked": 56,
+  "family_first": 50,
+  "family_in_list": 50,
   "old_route_named": 10,
   "sources": 20
  },
  "held out, opXRD metal films": {
   "patterns": 304,
-  "named": 167,
-  "right_main": 164,
-  "nothing_wrong_listed": 164,
+  "named": 250,
+  "right_main": 246,
+  "nothing_wrong_listed": 246,
   "family_asked": 0,
   "family_first": 0,
   "family_in_list": 0,
@@ -34,9 +34,9 @@
  },
  "held out, later": {
   "patterns": 59,
-  "named": 27,
-  "right_main": 24,
-  "nothing_wrong_listed": 21,
+  "named": 28,
+  "right_main": 25,
+  "nothing_wrong_listed": 22,
   "family_asked": 26,
   "family_first": 26,
   "family_in_list": 26,
@@ -46,8 +46,8 @@
  "held out, second search": {
   "patterns": 80,
   "named": 72,
-  "right_main": 66,
-  "nothing_wrong_listed": 66,
+  "right_main": 71,
+  "nothing_wrong_listed": 71,
   "family_asked": 38,
   "family_first": 37,
   "family_in_list": 38,
@@ -55,9 +55,9 @@
   "sources": 18
  },
  "opXRD films: cell against the published one": {
-  "patterns": 164,
-  "median_difference_A": 0.0066,
-  "within_0_01_A": 122
+  "patterns": 246,
+  "median_difference_A": 0.0063,
+  "within_0_01_A": 191
  },
  "noble-metal films: cell against the one expected from the measured composition": {
   "films": 103,

@@ -303,7 +303,7 @@ def test_an_index_does_not_judge_a_plastic_it_has_no_value_for():
     from ident import techniques as t
     table = pd.DataFrame(dict(cls=["PMMA", "PMMA", "PS", "PS"], laboratory=list("abab"), n=[1.490, 1.492, 1.590, 1.591]))
     L, _ = t.weigh(1.491, table, ["PMMA", "PS", "PE"])
-    assert L[0] > L[2] > L[1]
+    assert L[0] > L[1] and np.isnan(L[2])
 
 
 def test_elements_ignore_what_xray_spectra_cannot_see():
@@ -315,7 +315,7 @@ def test_a_density_does_not_judge_a_plastic_without_a_value():
     from ident import values as v
     t = pd.DataFrame(dict(cls=["PE", "PE", "PET", "PET"], laboratory=list("abab"), value=[.93, .94, 1.40, 1.39], mixed=False, range=False, low=np.nan, high=np.nan))
     L = v.density_likelihood(.935, t, ["PE", "PTFE", "PET"])
-    assert L[0] > L[1] > L[2]
+    assert L[0] > L[2] and np.isnan(L[1])
 
 
 def test_elemental_analysis_cannot_split_pe_from_pp():

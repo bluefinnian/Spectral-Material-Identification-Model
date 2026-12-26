@@ -1127,11 +1127,11 @@ os_slopp:258fb143fd4c0eb71ce8,test,os_slopp,"not stated (SLoPP, via Open Specy)"
 os_slopp:c61702d2b6205c5ed54b,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4708,other polymer,False,,other polymer,os_slopp/column 4708,os_slopp,False,PET,PET,False,True
 os_slopp:f758cfdef01f396db0e0,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4709,other polymer,False,,other polymer,os_slopp/column 4709,os_slopp,False,PET,PET,False,True
 os_slopp:b110f62e955d6559ecb8,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4710,other polymer,False,,other polymer,os_slopp/column 4710,os_slopp,False,PET,PET,False,True
-os_slopp:2b736be99386d31c3ae0,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4711,other polymer,False,EVA,EVA,os_slopp/column 4711,os_slopp,False,ABSTAIN,PS,False,False
-os_slopp:916204e7608d09ec7576,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4712,other polymer,False,EVA,EVA,os_slopp/column 4712,os_slopp,False,ABSTAIN,PE,False,False
-os_slopp:51e8517aaefedf94bce8,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4713,other polymer,False,EVA,EVA,os_slopp/column 4713,os_slopp,False,ABSTAIN,PE,False,False
-os_slopp:e57215355815d3c0e120,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4714,other polymer,False,EVA,EVA,os_slopp/column 4714,os_slopp,False,ABSTAIN,PE,False,False
-os_slopp:9356d5edce4ddfe50cff,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4715,other polymer,False,EVA,EVA,os_slopp/column 4715,os_slopp,False,ABSTAIN,PE,False,False
+os_slopp:2b736be99386d31c3ae0,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4711,other polymer,False,EVA,other polymer,os_slopp/column 4711,os_slopp,False,ABSTAIN,PS,False,True
+os_slopp:916204e7608d09ec7576,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4712,other polymer,False,EVA,other polymer,os_slopp/column 4712,os_slopp,False,ABSTAIN,PE,False,True
+os_slopp:51e8517aaefedf94bce8,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4713,other polymer,False,EVA,other polymer,os_slopp/column 4713,os_slopp,False,ABSTAIN,PE,False,True
+os_slopp:e57215355815d3c0e120,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4714,other polymer,False,EVA,other polymer,os_slopp/column 4714,os_slopp,False,ABSTAIN,PE,False,True
+os_slopp:9356d5edce4ddfe50cff,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4715,other polymer,False,EVA,other polymer,os_slopp/column 4715,os_slopp,False,ABSTAIN,PE,False,True
 os_slopp:f5beaea9dcf469ee35fe,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4716,PU,False,,PU,os_slopp/column 4716,os_slopp,False,PET,PET,True,False
 os_slopp:018bad2d5ce292096d00,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4717,PU,False,,PU,os_slopp/column 4717,os_slopp,False,ABSTAIN,PET,True,False
 os_slopp:3e905f80d093d3bd8e88,test,os_slopp,"not stated (SLoPP, via Open Specy)",os_slopp/column 4718,PU,False,,PU,os_slopp/column 4718,os_slopp,False,PET,PET,True,False

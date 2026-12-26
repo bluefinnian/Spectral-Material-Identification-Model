@@ -71,7 +71,7 @@ class Identifier:
         with open(path, "rb") as h:         # written by ident.build on this machine; do not load one from a stranger
             self.b = pickle.load(h)
 
-    def channel(self, name, X, M, Z=None, line=None):
+    def channel(self, name, X, M, Z=None, line=None, elements=None):
         """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN. line: strength of the nitrile line, see ident/nitrile.py."""
         c = self.b["channels"][name]
         f, cal = c["fitted"], c["cal"]
@@ -86,19 +86,25 @@ class Identifier:
         second = str(f.classes[int(S.argmax())])
         differ = name in SECOND_OPINION and ans[0] and second != f.classes[best[0]]
         ans[0] &= not differ
+        names = self.b.get("names", {}).get(name)
+        nearer = str(names.closer(X[None], M[None], [str(f.classes[best[0]])], r["top"])[0]) if names and ans[0] else ""
+        ans[0] &= not nearer
         ev.alone = bool(ans[0])     # what this channel would have said by itself, second opinion included
-        why = "" if ans[0] else f"it looks most like {f.classes[best[0]]}, which the tool knows from too few laboratories to name" if thin(f.classes, best)[0] and size[0] == 1 and not new[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
-        return dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(P[0][i]), 3)) for i in o[:5]],
+        why = "" if ans[0] else f"it looks most like {f.classes[best[0]]} among the taught materials, but {nearer}, which is on file and not taught, is closer still" if nearer else f"it looks most like {f.classes[best[0]]}, which the tool knows from too few laboratories to name" if thin(f.classes, best)[0] and size[0] == 1 and not new[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
+        more = {}
+        if names and (elements or not ans[0]):
+            more["on_file"] = names.find(X, M, elements, crystals=bool(elements))
+        return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(P[0][i]), 3)) for i in o[:5]],
                     library_search=[(str(f.classes[i]), round(float(r["search"][0][i]), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
                     nearest_correlation=round(float(r["top"][0]), 3)), ev
 
-    def infrared(self, x, y, kind="auto", components=None):
+    def infrared(self, x, y, kind="auto", components=None, elements=None):
         if kind == "reflectance":
             y = absorption_index(np.asarray(x, float), np.asarray(y, float) / (100 if np.percentile(y, 98) > 2 else 1))
         y, k = infrared_kind(y, kind)
         X, M = process(x, y, "infrared", k)
         z = nitrile.strength(x, y, k) if kind != "reflectance" else None
-        out, ev = self.channel("infrared", X, M, line=z)
+        out, ev = self.channel("infrared", X, M, line=z, elements=elements)
         self.styrene(out, "infrared", z)
         if out["ranked"][0][0] == "PE" and "grade" in self.b:
             p = float(self.b["grade"]["PE"].predict_proba(grades.features(X[None], M[None]))[0, 1])
@@ -142,10 +148,10 @@ class Identifier:
             seen = z > nitrile.RATE[name][0]
             out["nitrile_line"] = "seen near 2237 cm-1: ABS or SAN rather than PS" if seen else "not seen near 2237 cm-1: PS rather than ABS" + (", though about a quarter of ABS infrared spectra don't show it" if name == "infrared" else "")
 
-    def spectrum(self, name, x, y):
+    def spectrum(self, name, x, y, elements=None):
         X, M = process(x, y, name)
         z = nitrile.strength(x, y) if name == "raman" else None
-        out, ev = self.channel(name, X, M, line=z)
+        out, ev = self.channel(name, X, M, line=z, elements=elements)
         if name == "raman":
             self.styrene(out, name, z)
         if name in bands.TABLE:
@@ -182,14 +188,14 @@ class Identifier:
         out["notes"] = "Thin method: see the record count in the card."
         return out, ev
 
-    def diffraction(self, x, y, wavelength=None, elements=None):
+    def diffraction(self, x, y, wavelength=None, elements=None, maybe=(), systems=None):
         """Phase from the search over simulated line lists, the full-pattern fit of prompt 1's small library beside it, and the crystal system from the peak positions alone."""
         x, y = np.asarray(x, float), np.asarray(y, float)
         if wavelength:          # everything here works in degrees for Cu K-alpha
             q = np.sin(np.radians(x / 2)) * xrd.LAM / wavelength
             x, y = 2 * np.degrees(np.arcsin(q[(q > 0) & (q < 1)])), y[(q > 0) & (q < 1)]
         lib = phase.library()
-        out = phase.identify(x, y, lib, elements) if lib else dict(answer="ABSTAIN", reason="the library of SIMULATED patterns is not here: build the corpus", candidates=[], possible=[])
+        out = phase.identify(x, y, lib, elements, maybe, systems) if lib else dict(answer="ABSTAIN", reason="the library of SIMULATED patterns is not here: build the corpus", candidates=[], possible=[])
         c = crystal.from_pattern(x, y)
         b = c["candidates"][0] if c["candidates"] else {}
         out["crystal_system"] = dict(answer=c["answer"], reason=c["reason"], cell_angstrom=b.get("cell") if c["answer"] != "ABSTAIN" else None, centring=b.get("centring") if c["answer"] != "ABSTAIN" else None,
@@ -210,12 +216,12 @@ class Identifier:
 
     def case(self, files, **o):
         """files: {channel: (axis, values)}. Returns the per-channel answers and the combined one."""
-        res, ev = {}, []
+        res, ev, seen = {}, [], [*(o.get("xrd", {}).get("elements") or ()), *o.get("xrd", {}).get("maybe", ())] or None
         for k, (x, y) in files.items():
             try:
                 if k == "xrd":
                     res[k] = self.diffraction(x, y, **o.get("xrd", {})); continue
-                a, e = self.infrared(x, y, o.get("ir_kind", "auto"), o.get("components")) if k == "infrared" else self.dsc(x, y, **o.get("dsc", {})) if k == "dsc" else self.tga(x, y) if k == "tga" else self.spectrum(k, x, y)
+                a, e = self.infrared(x, y, o.get("ir_kind", "auto"), o.get("components"), seen) if k == "infrared" else self.dsc(x, y, **o.get("dsc", {})) if k == "dsc" else self.tga(x, y) if k == "tga" else self.spectrum(k, x, y, seen)
                 res[k] = a; ev.append(e)
             except ValueError as err:
                 res[k] = dict(answer="ABSTAIN", reason=f"could not be read: {err}")
@@ -231,12 +237,17 @@ class Identifier:
             out["ranked"] = [(u[i], round(float(d["p"][i]), 3)) for i in np.argsort(-d["p"])[:5]]
             if d["status"] == "ABSTAIN" and not any(e.alone for e in ev):
                 out["reason"] = "no single measurement names a material, so the combination does not either"
+            if d.get("set_aside"):
+                out["set_aside"] = d["set_aside"]
             if d["conflict"]:
                 out["conflict"] = d["conflict"]
                 out["ranked"] = []      # no blended ranking when the measurements contradict each other
         else:
             out["status"] = out["answer"] = res["xrd"]["answer"] if "xrd" in res else "ABSTAIN"
             out["ranked"] = []
+        if ev:
+            best = out["answer"] if out["status"] == "ANSWER" else d["best"] if len(ev) > 1 else out["ranked"][0][0]
+            out["leading"], out["stance"] = best, fusion.stance(ev, best)
         g = self.grade(out["answer"], res, o.get("density"))
         if g:
             out["grade"] = g
@@ -301,8 +312,8 @@ def read_composition(text):
     return {e: x for e, x in v.items() if x > 0}
 
 
-def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None):
-    """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey.
+def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None):
+    """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey, graphite shape of a cast iron from an image (ident/graphite.py).
     Takes the pattern out of `files` unless no simple metal structure explains it; then the search over fixed cells goes on with it."""
     out = {}; elements = elements or (sorted(composition) if composition else None)
     metal = metal or bool(elements) and is_metal(elements, composition)
@@ -321,6 +332,9 @@ def metals(files, elements=None, composition=None, metal=False, wavelength=None,
     if xps:
         from . import xps_elements
         out["xps"] = xps_elements.identify(*read_file(xps), xps_source) | dict(note="XPS sees the outer few nanometres and sometimes lists a small element that is not there. It supports the other measurements and never names a grade; its elements are not passed on to them.")
+    if graphite_image:
+        from . import graphite
+        out["graphite"] = graphite.identify(graphite_image, composition)
     return out
 
 
@@ -332,6 +346,8 @@ def show_metals(r):
         for f in a["phases"] if a["answer"] != "ABSTAIN" else []:
             L.append(f"  {f['structure']}, a = {f['a']:.3f}" + (f", c = {f['c']:.3f}" if f["c"] else "") + f" angstrom, {f['lines']} lines, {f['share']:.0%} of the peak height (not weight)")
             L.append("    could be: " + ("; ".join(f["families"][:10]) or "no alloy family in the table has this cell"))
+        if a.get("ebsd"):
+            L.append(f"  EBSD {a['ebsd']}")
         c = a.get("extras", {}).get("compounds", [])
         if c:
             L.append("  hint, small amounts of: " + ", ".join(f"{q['formula']} ({q['reference']})" for q in c))
@@ -348,6 +364,9 @@ def show_metals(r):
         x = r["xps"]
         L.append("xps, surface: " + (", ".join(e for e, *_ in x["elements"]) or "no element found") + (f"; doubtful: {', '.join(x['doubtful'])}" if x["doubtful"] else ""))
         L.append("  " + x["note"])
+    if "graphite" in r:
+        from . import graphite
+        L.append(graphite.show(r["graphite"]))
     return "\n".join(L)
 
 
@@ -399,12 +418,19 @@ def numbers(a):
     return out
 
 
+def likelihoods(n, names, b):
+    """{number given: (its chance under each plastic, the plastics)}, NaN for a plastic without a reference value."""
+    from . import techniques as T, values as V
+    f = {"refractive index": lambda v: T.weigh(v, b["plastics"], names)[0], "density": lambda v: V.density_likelihood(v, b["densities"], names), "CHNS": lambda v: V.chns_likelihood(v, b["compositions"], b["chns_spread"], names)}
+    return {k: (f[k](v), names) for k, v in n.items()}
+
+
 def with_numbers(ranked, n):
     """Ranked plastics, weighed again by a refractive index, a density or an elemental analysis. Only the order changes: it does not make an answer."""
     from . import techniques as T, values as V
-    b, names, p = T.Finder().b, [c for c, _ in ranked], np.array([v for _, v in ranked], float)
-    for k, v in n.items():
-        p = p * (T.weigh(v, b["plastics"], names)[0] if k == "refractive index" else V.density_likelihood(v, b["densities"], names) if k == "density" else V.chns_likelihood(v, b["compositions"], b["chns_spread"], names))
+    names, p = [c for c, _ in ranked], np.array([v for _, v in ranked], float)
+    for L, _ in likelihoods(n, names, T.Finder().b).values():
+        p = V.weigh(p, L)[0]
     return [(names[i], round(float(p[i] / p.sum()), 3)) for i in np.argsort(-p)]
 
 
@@ -429,6 +455,11 @@ def show(r):
         L.append(f"  grade: {g['grade']}, from the {g['read_from']}" + ("" if g["read_from"] != "infrared" else " (a lean, right about 5 times in 6)") + (f"; {g['note']}: " + ", ".join(f"{k} says {v}" for k, v in g["others"].items()) if g["note"] else ""))
     if "reason" in r:
         L.append("  " + r["reason"])
+    if "set_aside" in r:
+        L.append(f"  set aside: the {r['set_aside']['channel']}, which says {' or '.join(r['set_aside']['says'])} while the others agree. Repeat it, or check that it was the same sample.")
+    if len(r.get("agreement", [])) > 1 and r["status"] != "CONFLICT":
+        from . import together
+        L += ["  " + v for v in together.show(r["agreement"], r["leading"], r["status"] == "ANSWER")]
     if "conflict" in r:
         c = r["conflict"]
         L.append("  " + "; ".join(f"{k} says {' or '.join(v)}" for k, v in c["say"].items()) + f". Repeat the {c['repeat']} measurement.")
@@ -445,6 +476,8 @@ def show(r):
         if a.get("ranked"):
             L.append("  model:  " + ", ".join(f"{c} {p:.0%}" for c, p in a["ranked"][:3]))
             L.append("  search: " + ", ".join(f"{c} r={p}" for c, p in a["library_search"]))
+        if a.get("on_file"):
+            L.append("  closest spectra on file that are not taught (minerals, pigments, rubbers, rarer plastics; a shortlist, never a name): " + ", ".join(f"{c['name']} r={c['likeness']}" for c in a["on_file"]))
         for b in a.get("bands", [])[:5]:
             L.append(f"  {b['found_cm1']:.0f} cm-1  {b['assignment']}  [{', '.join(b['points_to'])}]")
         for t in a.get("read", []):
@@ -462,6 +495,8 @@ def show(r):
             L.append(f"  published bands: {q['answer']}" + (f" (closest: {q['best']})" if q["answer"] == "ABSTAIN" else ""))
         for c in a.get("candidates", [])[:3]:
             L.append(f"  {c['phase']} ({c['formula']}, space group {c['space_group']}): log odds {c['log_odds']}, reference {c['reference']}")
+        if a.get("ebsd"):
+            L.append(f"  EBSD {a['ebsd']}")
         if len(a.get("possible", [])) > 1:
             L.append(f"  cannot tell apart from the line positions: {', '.join(a['possible'])}")
         if "crystal_system" in a:
@@ -472,6 +507,52 @@ def show(r):
         if k == "xrd":
             L.append("  " + a.get("note", ""))
     return "\n".join(L)
+
+
+def shape(image, result, composition, **known):
+    """An electron micrograph as a tie-breaker between lookalikes (ident/lookalike.py), after everything else has answered."""
+    if image:
+        from . import lookalike
+        return lookalike.identify(image, result, composition, **known)
+
+
+def microscope(a, typed):
+    """EDS and EBSD, read before the rest because they narrow it. Returns what they say and the elements a phase must and may hold. Elements the user typed win over EDS."""
+    out, need, maybe = {}, typed, ()
+    if a.eds:
+        from . import eds_file
+        e = out["eds"] = eds_file.identify(a.eds, a.eds_kv)
+        if typed:
+            e["ignored"] = "the elements you typed are used instead"
+        elif e["sure"]:
+            need, maybe = e["sure"], (*e["maybe"], *eds_file.LIGHT)
+    if a.ebsd:
+        from . import ebsd
+        out["ebsd"] = ebsd.read(a.ebsd)
+        if need and not a.xrd and (s := ebsd.shortlist(out["ebsd"], need, maybe)):
+            out["ebsd"]["shortlist"] = s
+    return out, need, maybe
+
+
+def ebsd_systems(scope):
+    return {p["system"] for p in scope.get("ebsd", {}).get("phases", [])}
+
+
+def show_microscope(r):
+    L = []
+    if "eds" in r:
+        from . import eds_file
+        L.append(eds_file.show(r["eds"]))
+    if "ebsd" in r:
+        from . import ebsd
+        L.append(ebsd.show(r["ebsd"]))
+    return "\n".join(L)
+
+
+def show_shape(r):
+    if r:
+        from . import lookalike
+        return lookalike.show(r)
 
 
 def main(argv=None):
@@ -500,27 +581,43 @@ def main(argv=None):
     p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --powder")
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
+    p.add_argument("--graphite-image", metavar="IMAGE", help="cast iron only: optical micrograph, polished and not etched, without scale bar or labels; tells ductile iron from grey or compacted iron. Best with --composition, carbon included")
+    p.add_argument("--sem", metavar="IMAGE", help="electron micrograph that shows the single particles or fibres; read only when the other measurements leave halloysite or kaolinite, cotton or flax, hemp, jute (with --natural-fibre), or nanotubes, graphite or carbon black. It never names a material by itself")
+    p.add_argument("--natural-fibre", action="store_true", help="you know that the sample is a natural plant fibre and not viscose, which --sem cannot tell")
+    p.add_argument("--eds", metavar="FILE", help="EDS spectrum, .msa or energy and counts; its elements go to --powder, --ebsd and --sem unless you give --elements"); p.add_argument("--eds-kv", type=float, help="beam voltage in kV, if the file doesn't say")
+    p.add_argument("--ebsd", metavar="MAP", help="EBSD map (.ctf), or the crystal system or space group your EBSD software gives, such as cubic or 225; chooses between phases that fit --powder equally well, or lists phases with the right --elements")
     a = p.parse_args(argv)
     if a.tube and not a.wavelength:
         from .alloy import TUBES
         a.wavelength = TUBES[a.tube]
     composition = read_composition(a.composition) if a.composition else None
     a.elements = a.elements or (",".join(sorted(composition)) if composition else None)
+    scope, need, maybe = microscope(a, a.elements.split(",") if a.elements else None)
+    a.elements = ",".join(need) if need else None
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
     files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga).items() if v}
     if a.xrd:
         files["xrd"] = read_powder(a.xrd)
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
-    met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source))
-    if (mol or more or met) and not files:
-        print(json.dumps(dict(metals=met, molecules=mol, techniques=more), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show_techniques(more), show_molecules(mol)) if v))
+    # EDS does not judge oxygen, so iron alone may be rust: its elements do not make the sample a metal unless --metal says so
+    met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
+    main = met.get("xrd", {}).get("phases") if met.get("xrd", {}).get("answer") != "ABSTAIN" else None
+    if main and ebsd_systems(scope):
+        s = "hexagonal" if main[0]["structure"] == "hcp" else "cubic"
+        met["xrd"]["ebsd"] = f"agrees: {s}" if s in ebsd_systems(scope) else f"disagrees: the pattern's main structure is {s}, the map says {' and '.join(sorted(ebsd_systems(scope)))}. Repeat one of them"
+    known = dict(raman=files.get("raman"), natural=a.natural_fibre, elements=need); weights = composition or scope.get("eds", {}).get("weight_percent")
+    if (mol or more or met or a.sem or scope) and not files:
+        sem = shape(a.sem, None, weights, **known)
+        print(json.dumps(dict(metals=met, molecules=mol, techniques=more, **({"microscope": scope} if scope else {}), **({"lookalike": sem} if sem else {})), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
         return 0
     if not files:
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
-                                 xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None), density=a.density)
+                                 xrd=dict(wavelength=a.wavelength, elements=need, maybe=maybe, systems=sorted(ebsd_systems(scope)) or None), density=a.density)
+    if scope:
+        r["microscope"] = scope
     if met:
         r["metals"] = met
     if mol:
@@ -530,7 +627,18 @@ def main(argv=None):
     n = numbers(a)
     if n and r["ranked"]:
         r["numbers"], r["with_numbers"] = n, with_numbers(r["ranked"], n)
-    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show(r), show_techniques(more), show_molecules(mol)) if v))
+    if "stance" in r:
+        from . import together
+        k = {}
+        if n:
+            from . import techniques as T
+            b = T.Finder().b
+            k = likelihoods(n, sorted({r["leading"], *b["densities"].cls, *b["compositions"].cls, *b["plastics"].cls}), b)
+        r["agreement"] = together.agreement(r["leading"], r.pop("stance"), {q: [c["name"] for c in v["ranked"]] for q, v in more.items() if q not in ("index", "numbers")}, k, need, maybe)
+    sem = shape(a.sem, r, weights, **known)
+    if sem:
+        r["lookalike"] = sem
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
     return 0
 
 

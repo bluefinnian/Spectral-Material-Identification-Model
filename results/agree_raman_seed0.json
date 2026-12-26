@@ -3,56 +3,82 @@
   {
    "sources": "dev, one left out in turn",
    "rule": "search",
-   "known_records": 3893,
-   "answers_known": 0.579,
-   "right_when_answered": 0.9277,
-   "unfamiliar_records": 186,
-   "abstains_unfamiliar": 0.4946
+   "known_records": 3878,
+   "answers_known": 0.6472,
+   "right_when_answered": 0.9355,
+   "unfamiliar_records": 201,
+   "abstains_unfamiliar": 0.4826,
+   "no_wrong_name_unfamiliar": 0.6866
   },
   {
    "sources": "dev, one left out in turn",
    "rule": "model",
-   "known_records": 3893,
-   "answers_known": 0.8181,
-   "right_when_answered": 0.9042,
-   "unfamiliar_records": 186,
-   "abstains_unfamiliar": 0.7366
+   "known_records": 3878,
+   "answers_known": 0.8069,
+   "right_when_answered": 0.9067,
+   "unfamiliar_records": 201,
+   "abstains_unfamiliar": 0.7562,
+   "no_wrong_name_unfamiliar": 0.9204
   },
   {
    "sources": "dev, one left out in turn",
    "rule": "agree",
-   "known_records": 3893,
-   "answers_known": 0.7858,
-   "right_when_answered": 0.9248,
-   "unfamiliar_records": 186,
-   "abstains_unfamiliar": 0.7581
+   "known_records": 3878,
+   "answers_known": 0.7798,
+   "right_when_answered": 0.9226,
+   "unfamiliar_records": 201,
+   "abstains_unfamiliar": 0.7811,
+   "no_wrong_name_unfamiliar": 0.9453
+  },
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "agree, nothing untaught closer",
+   "known_records": 3878,
+   "answers_known": 0.7775,
+   "right_when_answered": 0.9224,
+   "unfamiliar_records": 201,
+   "abstains_unfamiliar": 0.801,
+   "no_wrong_name_unfamiliar": 0.9602
   },
   {
    "sources": "held out",
    "rule": "search",
-   "known_records": 1533,
-   "answers_known": 0.6021,
-   "right_when_answered": 0.9718,
-   "unfamiliar_records": 1170,
-   "abstains_unfamiliar": 0.541
+   "known_records": 1528,
+   "answers_known": 0.6937,
+   "right_when_answered": 0.9726,
+   "unfamiliar_records": 1175,
+   "abstains_unfamiliar": 0.526,
+   "no_wrong_name_unfamiliar": 0.5481
   },
   {
    "sources": "held out",
    "rule": "model",
-   "known_records": 1533,
-   "answers_known": 0.651,
-   "right_when_answered": 0.987,
-   "unfamiliar_records": 1170,
-   "abstains_unfamiliar": 0.8376
+   "known_records": 1528,
+   "answers_known": 0.6623,
+   "right_when_answered": 0.9931,
+   "unfamiliar_records": 1175,
+   "abstains_unfamiliar": 0.8426,
+   "no_wrong_name_unfamiliar": 0.8672
   },
   {
    "sources": "held out",
    "rule": "agree",
-   "known_records": 1533,
-   "answers_known": 0.6243,
-   "right_when_answered": 0.9969,
-   "unfamiliar_records": 1170,
-   "abstains_unfamiliar": 0.9171
+   "known_records": 1528,
+   "answers_known": 0.6473,
+   "right_when_answered": 0.9949,
+   "unfamiliar_records": 1175,
+   "abstains_unfamiliar": 0.9191,
+   "no_wrong_name_unfamiliar": 0.9404
+  },
+  {
+   "sources": "held out",
+   "rule": "agree, nothing untaught closer",
+   "known_records": 1528,
+   "answers_known": 0.6453,
+   "right_when_answered": 0.9949,
+   "unfamiliar_records": 1175,
+   "abstains_unfamiliar": 0.9336,
+   "no_wrong_name_unfamiliar": 0.9515
   }
  ],
  "removed_class_abstained": [
@@ -62,79 +88,80 @@
    "specimens": 13,
    "search": 0.538,
    "model": 0.615,
-   "agree": 0.615
-  },
-  {
-   "removed": "EVA",
-   "records": 5,
-   "specimens": 5,
-   "search": 0.2,
-   "model": 0.2,
-   "agree": 0.2
+   "agree": 0.615,
+   "agree, nothing untaught closer": 0.615
   },
   {
    "removed": "PA",
    "records": 17,
    "specimens": 17,
-   "search": 0.412,
+   "search": 0.059,
    "model": 0.882,
-   "agree": 0.882
+   "agree": 0.882,
+   "agree, nothing untaught closer": 0.882
   },
   {
    "removed": "PC",
    "records": 11,
    "specimens": 11,
    "search": 0.182,
-   "model": 0.909,
-   "agree": 1.0
+   "model": 1.0,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PE",
    "records": 325,
    "specimens": 286,
-   "search": 0.378,
-   "model": 0.572,
-   "agree": 0.575
+   "search": 0.203,
+   "model": 0.708,
+   "agree": 0.711,
+   "agree, nothing untaught closer": 0.997
   },
   {
    "removed": "PET",
    "records": 91,
    "specimens": 51,
-   "search": 0.769,
+   "search": 0.736,
    "model": 1.0,
-   "agree": 1.0
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PLA",
    "records": 19,
    "specimens": 19,
    "search": 0.158,
-   "model": 0.947,
-   "agree": 0.947
+   "model": 1.0,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PMMA",
    "records": 206,
    "specimens": 206,
    "search": 0.049,
-   "model": 0.146,
-   "agree": 0.16
+   "model": 0.073,
+   "agree": 0.087,
+   "agree, nothing untaught closer": 0.087
   },
   {
    "removed": "PP",
    "records": 135,
    "specimens": 69,
-   "search": 0.867,
-   "model": 0.807,
-   "agree": 0.896
+   "search": 0.859,
+   "model": 0.874,
+   "agree": 0.926,
+   "agree, nothing untaught closer": 0.926
   },
   {
    "removed": "PS",
    "records": 233,
    "specimens": 233,
-   "search": 0.644,
-   "model": 0.026,
-   "agree": 0.03
+   "search": 0.609,
+   "model": 0.052,
+   "agree": 0.052,
+   "agree, nothing untaught closer": 0.056
   },
   {
    "removed": "PTFE",
@@ -142,39 +169,44 @@
    "specimens": 202,
    "search": 1.0,
    "model": 1.0,
-   "agree": 1.0
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PU",
    "records": 12,
    "specimens": 12,
-   "search": 0.417,
-   "model": 0.917,
-   "agree": 0.917
+   "search": 0.333,
+   "model": 1.0,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PVC",
    "records": 221,
    "specimens": 221,
-   "search": 0.846,
-   "model": 0.964,
-   "agree": 0.982
+   "search": 0.765,
+   "model": 0.973,
+   "agree": 0.982,
+   "agree, nothing untaught closer": 0.991
   },
   {
    "removed": "calcite",
    "records": 17,
    "specimens": 17,
-   "search": 0.471,
+   "search": 0.529,
    "model": 1.0,
-   "agree": 1.0
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "cellulose",
    "records": 26,
    "specimens": 26,
    "search": 0.385,
-   "model": 0.538,
-   "agree": 0.577
+   "model": 0.769,
+   "agree": 0.769,
+   "agree, nothing untaught closer": 0.923
   }
  ]
 }

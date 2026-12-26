@@ -79,7 +79,7 @@ The laboratories have since been used as the corpus split says: some train the t
 
 - **{{doubts}} infrared labels were wrong or doubtful.** {{doubt_text}} The rules are band assignments and not a model (`ident/label_check.py`), and only development sources were checked. {{rl_new}} have a new label now, and the other {{rl_out}} are left out. A label was changed only when the identifier, trained without that laboratory, named the material as it would for a user, and the lines of that material are there: {{rl_text}}. The label of the source is kept in [label_proposals.csv](../data/label_proposals.csv). On version 4 the new labels changed next to nothing in laboratories left out in turn: the model was right on {{rl_b}} instead of {{rl_a}} of the spectra nobody doubts.
 - **More plastics by name.** EVA is a class of its own. Ten more in infrared (EVOH, PAN, PBAT, PBT, PEI, PHB, PVA, PVDF, SAN, wool, and silk beside them), PBT and PEG in Raman and PCL in DSC are taught too, but on version 4 each was recognised in at most a tenth of the spectra from a laboratory left out, or could be tested on one spectrum at most. The tool may put them on a shortlist and never names them. In the tables they count as materials it may not name.
-- **EVA is recognised in infrared and not in Raman.** All 16 held-out infrared spectra are read as EVA, from three laboratories. Raman has only 15 training spectra from three laboratories, and it still reads all 5 held-out ones as PE.
+- **EVA is taught in infrared and not in Raman.** All 16 held-out infrared spectra are read as EVA, from three laboratories. In Raman it was taught at first and did harm, see "Channel by channel".
 
 ### How the answering threshold is set
 
@@ -133,7 +133,13 @@ So the tool uses a second-opinion rule: it answers only when the model is sure *
 
 (This was a separate training run, so the model rows differ from the operating-point table by a point or two.)
 
-It helps in both ways and cures neither. On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still gives most PP and all EVA the name of something else in infrared when they were never taught. In Raman nothing here rejects polystyrene, PMMA or EVA once they are missing from training.
+**The last row of each block is what the tool does.** The corpus holds spectra of many materials the identifier isn't taught: minerals, pigments, rubbers and rarer plastics. If one of those is closer to the sample than any taught material, the tool gives no name and says which one it is. Close varieties don't count, such as oxidized polyethylene against PE. The rule has no setting. It can only work for a material whose spectrum is on file, so it does little in the table of removed classes, where the removed plastic is on file nowhere.
+
+Agreement helps in both ways and cures neither. **Many of the remaining names for unfamiliar materials are a close relative**, such as an unnamed polyester called PET or a propylene copolymer called PP. The last column doesn't count those as mistakes. The rest are wrong, mostly rubbers called PE and some minerals called a plastic. I tried a stricter limit on how closely the best library spectrum must match. On the development sources, before the rule about untaught materials, asking for 0.60 where the limit is now 0.51 raised the last column of the infrared by 3 points, and in an average laboratory the share of known plastics it names fell from 82 to 74 %. I left the limit where it was. More spectra of rubbers in the training will do more.
+
+On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still gives most PP the name of something else in infrared when it was never taught, and about a third of the EVA. In Raman nothing here rejects polystyrene or PMMA once they are missing from training.
+
+{{names}}
 
 ### Five random starts
 
@@ -191,7 +197,7 @@ Classes ({{n_dev_raman}} training records): {{classes_raman}}.
 
 {{conf_raman}}
 
-**Teaching EVA did harm here.** EVA is mostly ethylene and its Raman spectrum is nearly that of PE, so the model now calls 74 polyethylene spectra EVA, and still misses all 5 held-out EVA. The search gets nearly all of the 74 right, so the tool gives no name there and no spectrum was named EVA wrongly. I saw this on held-out sources, so I have left it as it is. The next version should settle it on development sources, by listing EVA in Raman and never naming it. The rows from `raman_duv` are another matter: that the laser wavelength is their cause is my reading and was not tested. I did test the usual suspect, fluorescence: background height hardly separates the misread spectra from the others (AUC {{bg_auc}}, where 0.5 is chance; {{bg_n}}). So it is not the main cause in this set. Band table, {{n_bands_raman}} bands: [bands_raman.csv](bands_raman.csv). Without `raman_duv` the most common confusions are these:
+**EVA is looked up here and not taught.** It is mostly ethylene, so its Raman spectrum is nearly that of PE. When it was taught, from 15 spectra, the model called 74 held-out polyethylene spectra EVA. I decided on development sources: there the trained model knew 6 of 15 EVA spectra and called 8 of PE EVA. Its spectra are now among the untaught materials that can hold a name back (see "Calibration"), and there the plain comparison found 11 of the 15. The held-out rows below are a second look at those sources. That the laser wavelength causes the misread rows from `raman_duv` is my reading and was not tested. I did test the usual suspect, fluorescence: background height hardly separates the misread spectra from the others (AUC {{bg_auc}}, where 0.5 is chance; {{bg_n}}). So it is not the main cause in this set. Band table, {{n_bands_raman}} bands: [bands_raman.csv](bands_raman.csv). Without `raman_duv` the most common confusions are these:
 
 {{conf_raman_rest}}
 
@@ -318,13 +324,13 @@ The first laboratory's products are recognised well: benzene, toluene, naphthale
 
 ## One spectrum for a shortlist, two for a name
 
-The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and EVA stays a problem, because Raman takes it for PE.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
+The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and EVA stays a problem, because Raman can't tell it from PE.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
 
 **Plastics.** Only cases with both measurements are counted, so the numbers differ from the fusion table further down. The two records are from different specimens of the same material, because very few samples were measured both ways. There are at most 20 materials to choose from, so a place in the first five is easier here than for molecules.
 
 {{pair_mat}}
 
-**EVA pulls infrared with Raman down.** It counts as one of 15 materials here, although its test rests on 16 infrared and 5 Raman spectra, and Raman reads all 5 as PE. Without it the pair puts the right one first in {{pair_noeva}} of the cases, names {{pair_noeva_named}} and is right on {{pair_noeva_right}} of those.
+**EVA.** It is no longer taught in Raman, so where it appears here Raman knows nothing of it. Without it the pair puts the right one first in {{pair_noeva}} of the cases, names {{pair_noeva_named}} and is right on {{pair_noeva_right}} of those.
 
 Infrared's first-five figure is low because of one source of particles on a filter, where the filter is what the spectrum shows. A shortlist cannot repair that. Without it and the deep-ultraviolet Raman source:
 
@@ -367,7 +373,7 @@ A density or an elemental analysis cannot name a plastic, but it can settle a sh
 
 - **A density helps Raman most.** With it, PET rises from {{nu_PET_a}} to {{nu_PET_b}} and PP from {{nu_PP_a}} to {{nu_PP_b}}. Infrared is already right on most of these plastics.
 - **It can also mislead.** PVC falls from {{nu_PVC_a}} to {{nu_PVC_b}}, because its density depends on the recipe and only two laboratories gave one. Glass fibre, plasticiser and foam shift a density too, and those samples are left out of the table.
-- **These plastics are the easy ones, because they have a reference value.** PLA, PTFE and silicone have no usable density in the library and get an average chance. So a wrong candidate without a value is pushed down, and that flatters the scores.
+- **A plastic without a reference value keeps the chance it had.** PLA, PTFE and silicone have no usable density in the library. Until version 5 they got an average chance, which pushed them down when they were wrong and flattered these scores. Now a number says nothing about them.
 - CHNS cannot separate PE from PP, nor PA6 from PA66, because they have the same composition.
 - The least spread assumed for a density (0.02 g/cm3) was chosen before the first run and not changed after it.
 
@@ -478,17 +484,28 @@ Skip PA6 with PA66 unless you have the time: 45 real curves exist already.
 
 ## Fusion
 
-Any subset of channels can be combined. Each contributes calibrated probabilities. If two channels each rule out what the other still allows, at 95 %, the answer is CONFLICT and the tool names the measurement to repeat. The answering limit is set per combination on dev cases. I changed it from one shared limit after the first run answered too readily from DSC with TGA. A combination also needs at least one measurement that names a material by itself. When I added that rule, on version 2's dev cases, combinations without one were right 80 % of the time when they answered, and the others 99 %. The rule was prompted by one wrong case from a held-out source, so the held-out numbers below are a second look.
+Any subset of channels can be combined. Each contributes calibrated probabilities. If two channels each rule out what the other still allows, at 95 %, the answer is CONFLICT and the tool names the measurement to repeat. With three or more, one that contradicts the rest is set aside and named, see below. The answering limit is set per combination on dev cases. I changed it from one shared limit after the first run answered too readily from DSC with TGA. A combination also needs at least one measurement that names a material by itself. When I added that rule, on version 2's dev cases, combinations without one were right 80 % of the time when they answered, and the others 99 %. The rule was prompted by one wrong case from a held-out source, so the held-out numbers below are a second look.
 
 These cases are **assembled**: one record per channel, same material, different physical samples, all from held-out sources.
 
 {{fusion}}
 
+### Several measurements, one of them odd
+
+One measurement that contradicts the others used to turn the whole answer into CONFLICT, however many agreed. Now it is set aside when it is the only one that contradicts, at least two of the others put the same material first by themselves, and those others would give an answer without it. The tool then says which measurement it set aside and what that one points to. The test swaps one measurement for that of another material, as if a sample had been mixed up. **The swaps are SIMULATED, the spectra are measured.** The rule was chosen on the development sources, out of four versions of it.
+
+{{odd}}
+
+- **Two measurements can't settle a contradiction.** With one of two swapped, the tool often still gives a name, because a weak technique rarely contradicts openly. A third measurement is what makes a mix-up visible.
+- **Two against two stays a CONFLICT.**
+- The last column counts the swapped technique as named when the tool lists it as pointing elsewhere or against the answer.
+- Everything that isn't combined is held against the answer instead (`ident/together.py`): density, refractive index, elemental analysis, elements from EDS or XRF, DMA, evolved gas, ToF-SIMS, pyrolysis and EELS. The tool prints how many measurements back the answer and which speak against it, for example PVC without chlorine. That list never changes the answer, and it was checked in unit tests only.
+
 What each channel adds to the other three:
 
 {{gains}}
 
-**Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. Most of its remaining mistakes are EVA called PE and ABS called PS. The nitrile check was not part of this table, and the ABS cases called PS are the ones it is meant for. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
+**Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. {{fusion_wrong}} The nitrile check was not part of this table, and the ABS cases called PS are the ones it is meant for. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
 
 Samples that really were measured by two or more methods, each predicted without its own source:
 

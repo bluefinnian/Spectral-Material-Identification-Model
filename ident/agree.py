@@ -10,57 +10,81 @@ import numpy as np, pandas as pd
 
 from agents.harvest import ROOT
 
+from . import names
 from .channels import Calibration, Channel, Fitted, cross, named
 from .data import THIN, UNSEEN
 
-RULES = ("search", "model", "agree")
+RULES = ("search", "model", "agree", "agree, nothing untaught closer")
 
 
-def decide(cal, r, classes):
-    """{rule: (label index, answered)}"""
+def decide(cal, r, classes, closer=None):
+    """{rule: (label index, answered)}. closer(labels, top correlations): the untaught material that is closer than any taught one, or "" (ident/names.py)."""
     out = {m: cal.decide(r, m, classes=classes)[1:3] for m in ("search", "model")}
     b, a = out["model"]
-    return out | {"agree": (b, a & (out["search"][0] == b))}
+    a = a & (out["search"][0] == b)
+    return out | {"agree": (b, a), RULES[3]: (b, a & (closer(classes[b], r["top"]) == "") if closer else a)}
 
 
-def tally(rows, where, y, classes, d):
+def own_names(ch):
+    """The name each record of the channel goes by in the corpus, more exact than its class."""
+    from .data import grades
+    g = grades().reindex(ch.d.record_id).to_numpy()
+    raw = names.raw(ch.name).reindex(ch.d.record_id).to_numpy()
+    return np.where(pd.notna(g), g, raw).astype(str)
+
+
+def foreign(own, answers):
+    """False where the name given is one the material is a variety of: an unnamed polyester called PET, a propylene copolymer called PP."""
+    return np.array([not names.variety([o], a)[0] for o, a in zip(own, answers)], bool)
+
+
+def tally(rows, where, y, classes, d, own):
     known = named(y, classes)
     for m, (b, a) in d.items():
         hit = classes[b] == y
         k = known & a
         rows.append(dict(sources=where, rule=m, known_records=int(known.sum()), answers_known=a[known].mean(), right_when_answered=hit[k].mean() if k.any() else np.nan,
-                         unfamiliar_records=int((~known).sum()), abstains_unfamiliar=(~a[~known]).mean() if (~known).any() else np.nan))
+                         unfamiliar_records=int((~known).sum()), abstains_unfamiliar=(~a[~known]).mean() if (~known).any() else np.nan,
+                         no_wrong_name_unfamiliar=(~(a & foreign(own, classes[b])))[~known].mean() if (~known).any() else np.nan))
 
 
-def main(name, seed=0):
+def main(name, seed=0, removed=True):
     ch, rows, gone = Channel(name), [], []
     _, g = ch.folds()
     y = ch.d.y.to_numpy()
     cal = Calibration.fit(cross(ch, ch.dev, g, seed=seed))
-    parts = []
+    parts, own = [], own_names(ch)
+    far = names.of(name, ch)[0] if name in ("infrared", "raman") else None
+    if far:
+        home = far.t.record_id.map(dict(zip(ch.d.record_id.iloc[ch.dev], g)))      # the development fold an untaught spectrum is in, none for held-out sources
+
+    def brake(i, use):
+        return (lambda labels, top: far.closer(ch.X[i], ch.M[i], labels, top, (home.notna() & use).to_numpy())) if far else None
     for v in pd.unique(g):       # each dev source predicted by a model that did not see it, unfamiliar materials included
         te, f = ch.dev[g == v], Fitted(ch, ch.dev[g != v], seed)
-        d = decide(cal, f.raw(ch.X[te], ch.M[te], ch.z(te)), f.classes)
-        parts.append((y[te], named(y[te], f.classes), {m: (f.classes[b], a) for m, (b, a) in d.items()}))
+        d = decide(cal, f.raw(ch.X[te], ch.M[te], ch.z(te)), f.classes, brake(te, home != v) if far else None)
+        parts.append((y[te], own[te], named(y[te], f.classes), {m: (f.classes[b], a) for m, (b, a) in d.items()}))
     for m in RULES:
-        Y, K = (np.concatenate([p[i] for p in parts]) for i in (0, 1))
-        L, A = (np.concatenate([p[2][m][i] for p in parts]) for i in (0, 1))
+        Y, O, K = (np.concatenate([p[i] for p in parts]) for i in (0, 1, 2))
+        L, A = (np.concatenate([p[3][m][i] for p in parts]) for i in (0, 1))
         U = np.isin(Y, list(UNSEEN | THIN))
         rows.append(dict(sources="dev, one left out in turn", rule=m, known_records=int(K.sum()), answers_known=A[K].mean(), right_when_answered=(L == Y)[K & A].mean(),
-                         unfamiliar_records=int(U.sum()), abstains_unfamiliar=(~A[U]).mean() if U.any() else np.nan))
+                         unfamiliar_records=int(U.sum()), abstains_unfamiliar=(~A[U]).mean() if U.any() else np.nan, no_wrong_name_unfamiliar=(~(A & foreign(O, L)))[U].mean() if U.any() else np.nan))
     f = Fitted(ch, ch.dev, seed)
-    tally(rows, "held out", y[ch.test], f.classes, decide(cal, f.raw(ch.X[ch.test], ch.M[ch.test], ch.z(ch.test)), f.classes))
-    for c in sorted(set(y[ch.dev]) - UNSEEN - THIN):
+    tally(rows, "held out", y[ch.test], f.classes, decide(cal, f.raw(ch.X[ch.test], ch.M[ch.test], ch.z(ch.test)), f.classes, brake(ch.test, True)), own[ch.test])
+    for c in sorted(set(y[ch.dev]) - UNSEEN - THIN) if removed else ():
         te = ch.test[y[ch.test] == c]
         if len(te) >= 5:
             f = Fitted(ch, ch.dev[y[ch.dev] != c], seed)
-            gone.append(dict(removed=c, records=len(te), specimens=ch.d.specimen.iloc[te].nunique(), **{m: round(float((~a).mean()), 3) for m, (_, a) in decide(cal, f.raw(ch.X[te], ch.M[te], ch.z(te)), f.classes).items()}))
+            gone.append(dict(removed=c, records=len(te), specimens=ch.d.specimen.iloc[te].nunique(), **{m: round(float((~a).mean()), 3) for m, (_, a) in decide(cal, f.raw(ch.X[te], ch.M[te], ch.z(te)), f.classes, brake(te, True)).items()}))
+    if not removed:         # the slow part: keep what an earlier run found
+        gone = json.loads((ROOT / f"results/agree_{name}_seed{seed}.json").read_text())["removed_class_abstained"]
     out = dict(rules=json.loads(pd.DataFrame(rows).round(4).to_json(orient="records")), removed_class_abstained=gone)
     (ROOT / f"results/agree_{name}_seed{seed}.json").write_text(json.dumps(out, indent=1))
     print(pd.DataFrame(rows).round(3).to_string()); print(pd.DataFrame(gone).to_string())
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("channel"); a.add_argument("--seed", type=int, default=0)
+    a = argparse.ArgumentParser(); a.add_argument("channel"); a.add_argument("--seed", type=int, default=0); a.add_argument("--keep-removed", action="store_true")
     a = a.parse_args()
-    main(a.channel, a.seed)
+    main(a.channel, a.seed, not a.keep_removed)

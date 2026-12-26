@@ -3,8 +3,9 @@
 Each channel contributes log p(class) - log(uniform), so a channel that says nothing changes nothing. A material a channel was never taught gets the
 probability that channel leaves over. Weights and the answering limit come from cases built out of dev predictions.
 
-Conflict: two channels each rule out every material the other still considers, at 95 % confidence, and neither calls the sample unfamiliar. The answer is
-then CONFLICT with the measurement to repeat: the one whose channel is less reliable on instruments it has not seen, or whose own evidence is weaker.
+Conflict: two channels each rule out every material the other still considers, at 95 % confidence, and neither calls the sample unfamiliar. With two
+measurements, or when the others don't settle it, the answer is CONFLICT with the measurement to repeat: the one whose channel is less reliable on
+instruments it has not seen, or whose own evidence is weaker. With three or more, one measurement that contradicts the rest is set aside and named.
 
 Diffraction and morphology are refused. Diffraction has no calibrated probability, and an image does not carry chemical identity.
 """
@@ -70,6 +71,33 @@ def find_conflict(ev, reliability):
     return None
 
 
+def top(e):
+    return e.classes[int(np.argmax(e.p))]
+
+
+def odd_one(ev, universe, limits, reliability, weight=None):
+    """(channel, its materials, decision of the others) when exactly one measurement contradicts the rest: without it no conflict is left, at least two familiar
+    measurements each put the same material first by themselves, and together they pass the limit for an answer. None otherwise."""
+    good = []
+    for e in ev if len(ev) > 2 else []:
+        rest = [x for x in ev if x is not e]
+        if e.novel or find_conflict(rest, reliability):
+            continue
+        d = decide(rest, universe, limits, reliability, weight)
+        if d["status"] == "ANSWER" and sum(top(x) == d["answer"] for x in rest if not x.novel) >= 2:
+            good.append((e.channel, e.kept, d))
+    return good[0] if len(good) == 1 else None
+
+
+def stance(ev, answer):
+    """{channel: (what it says about the answer, its own first choice)}. "contradicts": it rules the answer out at 95 % confidence."""
+    out = {}
+    for e in ev:
+        t = top(e)
+        out[e.channel] = ("does not recognise the sample" if e.novel else "supports" if t == answer else "was never taught it" if answer not in e.classes else "leans elsewhere" if answer in e.kept else "contradicts", t)
+    return out
+
+
 def decide(ev, universe, limits, reliability, weight=None):
     """dict(status, answer, probabilities, conflict). status is ANSWER, ABSTAIN or CONFLICT. limits: the answering limit of each set of channels, because
     the same fused probability means less from DSC and TGA than from infrared and Raman. A set without a limit abstains.
@@ -80,6 +108,9 @@ def decide(ev, universe, limits, reliability, weight=None):
     c = find_conflict(ev, reliability)
     best = universe[int(P.argmax())]
     if c:
+        o = odd_one(ev, universe, limits, reliability, weight)
+        if o:
+            return o[2] | dict(set_aside=dict(channel=o[0], says=o[1]))
         return dict(status="CONFLICT", answer=None, p=P, conflict=c, best=best)
     ok = P.max() >= limit and best not in THIN and not all(e.novel for e in ev) and (len(ev) == 1 or any(e.alone for e in ev))
     return dict(status="ANSWER" if ok else "ABSTAIN", answer=best if ok else None, p=P, conflict=None, best=best)
@@ -198,8 +229,40 @@ def experiment(results, seed=0, channels=("infrared", "raman", "reflectance", "d
     for k in channels:      # only the cases that have this channel
         d = lambda X, Y: (lambda q: (X.hit[q].astype(float) - Y.hit[q]).mean())(Y.status != "NONE")
         versus[k] = dict(difference=d(R[full], R[(k,)]), ci=ci([d(x, y) for x, y in zip(B[full], B[(k,)])]))
+    odd = pd.concat([odd_table(odd_cases(p, np.random.default_rng(seed + 3)), universe, limits, rel, weight, w) for w, p in (("development", dev), ("held out", test))])
+    odd.round(4).to_csv(ROOT / f"results/fusion_odd_seed{seed}.csv", index=False)
     return dict(universe=universe, weight=weight, limit=limits, reliability=rel, best_single_on_dev=single, fusion_minus_single=versus, table=rows, gains=gains,
                 note="Cases are assembled from different specimens of the same material, one record per channel, all from held-out sources.")
+
+
+def odd_cases(pools, rng, per_class=60):
+    """Cases with two or more channels as (material, channels, what was done, evidence, odd channel). For each clean case there is one in which one channel's
+    record was swapped for that of another material: the SIMULATED mix-up of a sample, or a measurement that went wrong."""
+    cl, out = sorted({c for p in pools.values() for c in p} - THIN), []
+    for y, c in build_cases(pools, rng, per_class):
+        for n in range(2, len(c) + 1):
+            for s in combinations(c, n):
+                clean = {k: c[k] for k in s}
+                k = s[rng.integers(n)]
+                other = [v for v in cl if v in pools[k] and v != y]
+                w = pools[k][other[rng.integers(len(other))]]
+                w = w[list(w)[rng.integers(len(w))]]
+                out += [(y, n, "all of one material", clean, None), (y, n, "one swapped (SIMULATED)", {**clean, k: w[rng.integers(len(w))]}, k)]
+    return out
+
+
+def odd_table(cases, universe, limits, rel, weight, where):
+    """With and without setting the odd one aside."""
+    rows = []
+    for y, n, kind, c, k in cases:
+        ev = list(c.values())
+        d = decide(ev, universe, limits, rel, weight)
+        before = "CONFLICT" if find_conflict(ev, rel) else d["status"]
+        said = [q for q, (v, t) in stance(ev, d["answer"]).items() if t != d["answer"] and v != "does not recognise the sample"] if d["answer"] else []
+        rows.append(dict(sources=where, measurements=n, cases=kind, right=d["answer"] == y, wrong=d["answer"] not in (None, y), conflict=d["status"] == "CONFLICT", abstain=d["status"] == "ABSTAIN",
+                         right_before=before == "ANSWER" and d["answer"] == y, wrong_before=before == "ANSWER" and d["answer"] != y, first=d["best"] == y, odd_named=(k in said) if k and d["answer"] == y else np.nan))
+    t = pd.DataFrame(rows)
+    return t.groupby(["sources", "cases", "measurements"]).agg(n=("right", "size"), **{c: (c, "mean") for c in ("right", "wrong", "conflict", "abstain", "right_before", "wrong_before", "first", "odd_named")}).reset_index()
 
 
 REAL = ("dsc_biolldpe", "dsc_blacktea", "dsc_ldpefill", "dsc_ppcf", "dsc_rpp", "dsc_cups", "dsc_pepp_env", "dsc_plaphsq")
