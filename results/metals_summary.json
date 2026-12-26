@@ -33,15 +33,26 @@
   "sources": 1
  },
  "held out, later": {
-  "patterns": 9,
-  "named": 9,
-  "right_main": 9,
-  "nothing_wrong_listed": 9,
-  "family_asked": 9,
-  "family_first": 9,
-  "family_in_list": 9,
-  "old_route_named": 0,
-  "sources": 2
+  "patterns": 59,
+  "named": 27,
+  "right_main": 24,
+  "nothing_wrong_listed": 21,
+  "family_asked": 26,
+  "family_first": 26,
+  "family_in_list": 26,
+  "old_route_named": 8,
+  "sources": 8
+ },
+ "held out, second search": {
+  "patterns": 80,
+  "named": 72,
+  "right_main": 66,
+  "nothing_wrong_listed": 66,
+  "family_asked": 38,
+  "family_first": 37,
+  "family_in_list": 38,
+  "old_route_named": 2,
+  "sources": 18
  },
  "opXRD films: cell against the published one": {
   "patterns": 164,

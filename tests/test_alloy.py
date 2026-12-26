@@ -75,3 +75,45 @@ def test_russian_steel_names_reach_their_grade():
     from ident.grade import verdict
     v = verdict({"Fe": 84.6, "Cr": 13., "C": .2, "Mn": .6, "Si": .6, "Ni": .6, "P": .03, "S": .025})      # 20X13
     assert v["answer"] == "fits" and v["grades"][0][0] == "420"
+
+
+def test_bruker_raw_version_4_and_decimal_commas(tmp_path):
+    import struct
+    from agents.metals import comma, raw4
+    y = np.arange(200, dtype="<f4")
+    p = tmp_path / "a.raw"; p.write_bytes(b"RAW4.00" + b"\0" * 90 + b"Locked Coupled".ljust(36, b"\0") + struct.pack("<ddI", 10., .02, 200) + b"\1" * 50 + y.tobytes())
+    x, z = raw4(p)
+    assert np.isclose(x[-1], 10 + .02 * 199) and (z == y).all()
+    q = tmp_path / "b.txt"; q.write_text("2T\tI\n20,00\t1,5\n20,02\t2,5\n", "latin1")
+    assert comma(q).tolist() == [[20.0, 20.02], [1.5, 2.5]]
+
+
+def test_nickel_titanium_shape_memory_family():
+    b2 = dict(structure="B2", a=3.012, c=None); name = "nickel-titanium shape-memory alloy"
+    assert alloy.families(b2, elements=["Ni", "Ti"])[0] == name and alloy.families(b2, dict(Ni=55.8, Ti=44.2))[0] == name
+    assert name in alloy.families(b2)                                                          # listed from the cell alone, beside the refractory metals
+    for el in (["Ti", "V"], ["Ni", "Cr"], ["Al", "Co", "Cr", "Fe", "Ni"]):                     # both nickel and titanium have to be there
+        assert name not in alloy.families(b2, elements=el)
+    assert name not in alloy.families(b2, dict(Ti=90, Al=6, V=4)) and name not in alloy.families(dict(structure="B2", a=2.88, c=None), elements=["Ni", "Ti"])
+
+
+def _simulated(lib, shares, seed=0):
+    """SIMULATED pattern of library structures, {library_id: share}, with their cells stretched by 0.1 % and noise added."""
+    x = np.arange(20, 100, .02); y = np.full(len(x), 100.); n = {q["library_id"]: j for j, q in enumerate(lib.info)}
+    for k, s in shares.items():
+        for t, i in zip(lib.t[n[k]], lib.i[n[k]]):
+            p = 2 * np.degrees(np.arcsin(np.sin(np.radians(t / 2)) / 1.001)); y += 3000 * s * i * np.exp(-((x - p) / .12) ** 2)
+    return x, np.random.default_rng(seed).poisson(y).astype(float)
+
+
+def test_nickel_titanium_martensite_on_simulated_patterns():
+    from ident import phase
+    lib = phase.library()
+    if lib is None:
+        import pytest; pytest.skip("the corpus has not been built")
+    m, r, b2 = "cod_snapshot:9015813", "cod_snapshot:9014315", "cod_snapshot:1100132"
+    f = lambda q, el: [k for k, _ in alloy.identify(*_simulated(lib, q), elements=el, library=lib)["shape_memory"]]
+    assert f({m: 1}, ["Ni", "Ti"]) == [alloy.MARTENSITE[11]]
+    assert f({b2: 1}, ["Ni", "Ti"]) == ["austenite (cubic, B2)"]
+    assert f({b2: 1, m: .5}, ["Ni", "Ti"])[0].startswith("austenite") and alloy.MARTENSITE[11] in f({b2: 1, m: .5}, ["Ni", "Ti"])
+    assert f({m: 1}, ["Fe", "Cr"]) == [] and f({"cod_snapshot:2310267": 1}, ["Ni", "Ti"]) == []      # Ti2Ni isn't a shape-memory phase

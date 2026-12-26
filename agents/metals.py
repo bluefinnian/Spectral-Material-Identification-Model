@@ -1,4 +1,4 @@
-"""Measured diffraction patterns of metals and alloys, from open deposits on Zenodo and Mendeley Data and from the corpus.
+"""Measured diffraction patterns of metals and alloys, from open deposits on Zenodo, Figshare and Mendeley Data and from the corpus.
 
 usage: python -m agents.metals [fetch|build]      (no argument = both)
 
@@ -13,7 +13,8 @@ corpus/metals/xps.parquet    XPS spectra of alloys: x is the binding energy in e
 corpus/metals/census.csv
 Everything here is measured. Nothing in corpus/ goes in the public repository.
 """
-import csv, io, json, re, sys, urllib.request, zipfile
+import csv, io, json, re, struct, sys, urllib.request, zipfile
+from xml.etree import ElementTree
 import numpy as np, pandas as pd
 
 from .harvest import RAW, ROOT
@@ -49,6 +50,29 @@ SOURCES = {
     "noble_films": (17525327, "Ir-Pd-Pt-Rh-Ru, Ag-Au-Pd-Pt-Ru and Ag-Au-Cu-Pd-Pt films", r"."),
     "ti64_anodised": (7155318, "Anodised Ti-6Al-4V", r"."),
 }
+# Second search, 26 December: more laboratories for metals that were thin. The labels below were written before the identifier saw a pattern.
+# The tube is not stated for martensitic_powder, tc6_polished, al_cu_li, al_ti_weld, zn_mg, ti5553_mo and hea_eutectic_mn (copper) nor for ti15mo and cr_nb_ti_zr_2 (molybdenum): read from the strongest line.
+MORE = {
+    "ss304l_h2": (21398969, "304L stainless steel, wrought and printed", r"/XRD/.*\.xy$"),
+    "h13_printed": (19551684, "H13 tool steel, printed on a heated plate", r"^XRD.*\.txt$"),
+    "steel_40kh": (23077867, "40Kh steel (5140), untreated and laser hardened", r"^01_XRD/(\d|Initial)\.TXT$"),
+    "martensitic_powder": (5070929, "Martensitic stainless steel powder, five sieve sizes", r"^xrd_\d"),
+    "tc6_polished": (21991150, "TC6 titanium alloy after plasma polishing", r"^TC6_XRD/.*\.xy$"),
+    "ti5553_mo": (10457934, "Ti-5553 printed with 0 to 5 % added molybdenum", r"Fig\._5B\.xlsx$"),
+    "ti15mo": (14653251, "Ti-15Mo, solution treated and held at 550 C", r"^XRD_pattern"),
+    "zn_mg": (10371468, "Zinc and Zn-Mg-Si, powders and compacts", r"Diffractograms.*\.xlsx$"),
+    "al_cu_li": (17847594, "Al-Cu-Li, powder compacts and severely deformed", r"^XRD/1\d+\.ASC$"),
+    "al_ti_weld": (19471500, "Al-Mg sheet, Ti-6Al-4V and their spot welds", r"Conventional XRD/.*001_exported\.xy$"),
+    "ni_foam": (13884418, "Nickel foam", r"^XRD_Ni Foam_exported\.xy$"),
+    "hea_co_free": (15259664, "CoCrFeNi, CoCrFeMnNi and two V-Cr-Fe-Mn-Ni alloys", r"^XRD_\d\.txt$"),
+    "hea_eutectic_mn": (17851234, "Eutectic Al0.75Mn0.25CoCrFeNi, printed and annealed", r"XRD.*\.txt$"),
+    "heaf_b2": (4623002, "AlCoCrFeNi films", r"-bb\.raw$"),
+    "al_mo_nb_ti_zr": (15480835, "Al-Mo-Nb-Ti-Zr alloys, quenched", r"quenched\.asc$"),
+    "cr_nb_ti_zr": (16343902, "Cr-Nb-Ti-Zr, printed, copper tube", r"^Fig\.7_XRD"),
+    "cr_nb_ti_zr_2": (15424511, "Cr-Nb-Ti-Zr, printed, second set", r"^XRD_patterns"),
+    "niti_hvaf": (21101822, "NiTi coatings, sprayed", r"(Fig 2/.*\.(dat|txt)|Tables\.docx)$"),
+}
+FIGSHARE = {"al_heat_resistant": (31553704, "Printed heat-resistant aluminium alloy", r"\.xlsx$")}
 XPS = {
     "xps_316l": (20493900, "316L polished and laser textured in air and argon", r"."),
     "xps_in718": (24399683, "Inconel 718 powder, fresh and used seven times", r"xps_|eds_|README|\.zip$"),
@@ -58,9 +82,59 @@ XPS = {
 HAND = {
     "aa2024_chips": ("https://doi.org/10.17632/zx3nwcmd8h.1", "Aluminium 2024: chips and the powders milled from them"),
     "b319_ce": ("https://doi.org/10.17632/cvxgw3mm9w.1", "Aluminium casting alloy B319 with 0 to 1 % cerium"),
+    "alcocrfeni_mo": ("https://doi.org/10.18150/OAK1NJ", "High-entropy alloy AlCoCrFeNi with 0 to 5 % molybdenum"),
+    "niti_etched": ("https://doi.org/10.18150/68SKRY", "NiTi, etched in four baths for 15, 30 and 60 minutes"),
+    "cofeni_coating": ("https://doi.org/10.18150/SIOWH6", "Cobalt-iron-nickel coating on copper"),
+    "cu_mg": ("https://doi.org/10.18150/NRVM7R", "Copper-magnesium compounds Cu2Mg and CuMg2"),
+    "ag_ti": ("https://doi.org/10.18150/6RMDSQ", "Silver with 57 % titanium, straight after synthesis"),
+    "pd_os": ("https://doi.org/10.18150/WZO3HE", "Palladium-osmium films, in helium and in hydrogen"),
+    "cu_porous": ("https://doi.org/10.18150/CUO29S", "Porous copper films on silicon"),
+    "high_mn_steel": ("https://doi.org/10.18150/WBWRXJ", "Two high-manganese austenitic steels"),
 }
 # Iron-cobalt samples for laser sparks: figshare 21984989, put by hand into data/raw/metals_libs_feco (the record's interface gives no licence value: training only, not shared).
 dec = lambda s: float(str(s).replace(",", "."))
+
+
+class Remote(io.RawIOBase):
+    """A file on a server that is read in pieces, so that a few patterns can be taken out of a large archive."""
+    def __init__(self, url, size):
+        self.url, self.size, self.at = url, size, 0
+    def seekable(self): return True
+    def readable(self): return True
+    def tell(self): return self.at
+    def seek(self, n, whence=0):
+        self.at = n + (0, self.at, self.size)[whence]; return self.at
+    def readinto(self, b):
+        k = min(len(b), self.size - self.at)
+        if k <= 0:
+            return 0
+        q = urllib.request.urlopen(urllib.request.Request(self.url, headers={"Range": f"bytes={self.at}-{self.at + k - 1}"}), timeout=60)
+        if q.status != 206:
+            raise OSError("the server doesn't send parts of a file")
+        d = q.read(); b[:len(d)] = d; self.at += len(d); return len(d)
+
+
+def fetch_more():
+    """MORE and FIGSHARE: only the diffraction files, also out of archives."""
+    for name, (rec, _, want) in (MORE | FIGSHARE).items():
+        d = RAW / f"metals_{name}"; d.mkdir(parents=True, exist_ok=True); j = d / "_record.json"; fig = name in FIGSHARE
+        if not j.exists():
+            b = urllib.request.urlopen(f"https://api.figshare.com/v2/articles/{rec}" if fig else f"https://zenodo.org/api/records/{rec}", timeout=60).read()
+            if fig:                    # brought into the shape of a Zenodo record
+                q = json.loads(b)
+                b = json.dumps(dict(metadata=dict(title=q["title"], license=dict(id=q["license"]["name"].lower().replace(" ", "-")), creators=[dict(name=a["full_name"]) for a in q["authors"]]),
+                                    files=[dict(key=f["name"], size=f["size"], links=dict(self=f["download_url"])) for f in q["files"]])).encode()
+            j.write_bytes(b)
+        for f in json.loads(j.read_text())["files"]:
+            u = f["links"]["self"]
+            if f["key"].lower().endswith(".zip"):
+                with zipfile.ZipFile(io.BufferedReader(Remote(u, f["size"]), 1 << 18)) as z:
+                    for n in z.namelist():
+                        q = (d / n).resolve()
+                        if re.search(want, n) and d.resolve() in q.parents and not q.exists():
+                            q.parent.mkdir(parents=True, exist_ok=True); q.write_bytes(z.read(n))
+            elif re.search(want, f["key"]) and not (d / f["key"]).exists():
+                (d / f["key"]).write_bytes(urllib.request.urlopen(u, timeout=300).read())
 
 
 def fetch():
@@ -98,6 +172,28 @@ def rigaku(p):
     if not (0 < a < z < 180 and abs(x[-1] - z) < 2 * s and np.isfinite(y).all()):
         raise ValueError(f"not a Rigaku FI file: {p.name}")
     return x, y
+
+
+def raw4(p):
+    """Bruker .raw, version 4, one range: after the scan's name come the start and the step as doubles and the number of points; the counts are the last numbers in the file."""
+    b = p.read_bytes(); o = b.index(b"Locked Coupled")
+    for k in range(o + 14, o + 80):
+        a, s, n = struct.unpack_from("<ddI", b, k)
+        if 0 < a < 170 and .001 < s < .2 and 100 < n < 20000 and a + s * n < 181 and len(b) > 4 * n:
+            return a + s * np.arange(n), np.frombuffer(b, "<f4", n, len(b) - 4 * n).astype(float)
+    raise ValueError(f"no range found: {p.name}")
+
+
+def comma(p, cols=(0, 1)):
+    """Columns separated by tabs, numbers with a decimal comma."""
+    d = pd.read_csv(p, sep="\t", decimal=",", header=None, skiprows=1, usecols=cols, encoding="latin1")
+    return d.apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float).T
+
+
+def beside(d):
+    """Pairs of columns, angle and counts, in a table without gaps between the pairs' order."""
+    d = d.apply(pd.to_numeric, errors="coerce").dropna(axis=1, how="all")
+    return [d.iloc[:, [j, j + 1]].dropna().to_numpy(float).T for j in range(0, d.shape[1] - 1, 2)]
 
 
 def two(p, cols=(0, 1)):
@@ -248,6 +344,109 @@ def rows(name):
         for p, ce in zip(F(r"Figure 7-[a-d]\.xlsx$"), (0, .1, .3, 1.)):
             q = pd.read_excel(p, header=None).iloc[3:, :2].apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float)
             yield r(*q.T, CU, f"B319 + {ce} % Ce", "B319", {"Al": 90 - ce, "Si": 6, "Cu": 3.5, "Mg": .3} | ({"Ce": ce} if ce else {}), "fcc", state="cast", other_phases="Si and Al2Cu, normal for this alloy")
+    elif name == "alcocrfeni_mo":      # structure as in the paper (10.12913/22998624/208491), amounts by EDS (its Table 2)
+        d_, e = pd.read_excel(F(r"data_fig_4\.xlsx$")[0]), pd.read_excel(F(r"Table 2\.xlsx$")[0])
+        for i, c in enumerate(d_.columns[1:]):
+            # Ref+1Mo lacks bcc's strongest line, near 44.6 degrees, so its structure isn't counted. From 2 % Mo on, the lines at 38.4 and 78.2 degrees are those of aluminium metal: probably the holder.
+            yield r(d_.iloc[:, 0].to_numpy(float), d_[c].to_numpy(float), CU, c, "AlCoCrFeNi" + (f" + {i} % Mo" if i else ""), {k: float(v) for k, v in e.iloc[i, 1:].items() if v}, "" if i == 1 else "bcc", "" if i == 1 else "source",
+                    comp_unit="at %", composition_basis="measured by EDS", state="arc melted", other_phases="" if i < 2 else "aluminium metal, probably the holder; sigma, says the paper" + (", and mu" if i > 3 else ""))
+    elif name == "niti_etched":        # grazing incidence at 1 degree. The deposit's text doesn't name the structure: B2 is ours, austenite being the normal form of superelastic NiTi, and the lines fit it
+        for p in F(r"\.xrdml$"):
+            t = {e.tag.split("}")[1]: e for e in ElementTree.parse(p).getroot().iter()}      # one scan a file
+            a = next(e for e in ElementTree.parse(p).getroot().iter() if e.tag.endswith("positions") and e.get("axis") == "2Theta"); y = np.array((t["counts"] if "counts" in t else t["intensities"]).text.split(), float)
+            c = p.stem.replace("GIXD_", ""); q = re.match(r"CE_(\d)_(\d+)", c)
+            yield r(np.linspace(float(a[0].text), float(a[1].text), len(y)), y, CO, c, "NiTi", {"Ni": 50, "Ti": 50}, "B2", comp_unit="at %", surface=bool(q), state=f"etched, bath {q[1]}, {q[2]} min" if q else "not etched", other_phases="products of etching, not named" if q else "")
+    elif name == "cofeni_coating":     # amounts: third area of the deposit's EDX.docx, copper being the plate below
+        a = np.array([ln.split()[:2] for ln in F(r"XRD\.dat$")[0].read_text(errors="replace").splitlines() if re.match(r"\s*\d", ln)], float)
+        yield r(*a.T, CO, "coating on copper", "CoFeNi", {"Co": 35.4, "Ni": 30.5, "Fe": 25.1, "Cu": 8.9}, "fcc", "source", comp_unit="at %", composition_basis="measured by EDX", state="electrodeposited", other_phases="copper plate (fcc)")
+
+    # Tube not stated for niti_hvaf: copper fits the B2 lines. The labels of the next six were written before the identifier saw a pattern.
+    elif name == "niti_hvaf":          # weight shares: Table 2 of the deposit. Its files c and d are taken as samples 3 and 4, in the order of the figure
+        for p, i in zip(F(r"Fig\. 2.*\.(dat|txt)$"), (2, 3, 4, 1)):
+            m, o = {1: (7.7, 0), 2: (10.57, 0), 3: (15.1, 3.5), 4: (15.8, 3.7)}[i]
+            yield r(*two(p), CU, f"coating {i}", "NiTi", {"Ni": 50.2, "Ti": 49.1}, "B2", "source", comp_unit="at %", composition_basis="measured by EDX", lattice_A=3.010 if i < 3 else 3.009, state="sprayed",
+                    other_phases=f"{m} wt % martensite (P21/m)" + (f", {o} wt % Ni4Ti3" if o else ""))
+    elif name == "cu_mg":              # compounds: none of the simple metal structures
+        for p in F(r"\.xy$"):
+            f = "Cu2Mg" if "Cu2Mg" in p.stem else "CuMg2"
+            yield r(*two(p), CO if f == "Cu2Mg" else CU, p.stem, f, parse(f), "none", "source", comp_unit="at %", state="annealed" if "annealing" in p.stem else "powder", other_phases=f)
+    elif name == "ag_ti":              # the source names no phase, so the structure isn't counted
+        for p in F(r"XRD.*\.xy$"):
+            yield r(*two(p), CU, p.stem, "Ag0.43Ti0.57", {"Ag": 43, "Ti": 57}, comp_unit="at %", state="as synthesised")
+    elif name == "pd_os":              # the strongest lines, at 44.2 and 98 degrees, are those of gold: probably the electrode below. Tube not stated: copper fits these lines. Palladium is fcc too, so an answer "fcc" says nothing about the film: not counted
+        for p in F(r"XRD_PdOs.*\.xlsx$"):
+            q = re.match(r"XRD_PdOs(\d+)_(He?)_(\d)", p.stem); k = pd.read_excel(p).iloc[:, :2].apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float); o = int(q[1]) / 10
+            yield r(*k.T, CU, p.stem, "Pd-Os", {"Pd": o, "Os": round(100 - o, 1)}, comp_unit="at %", state=f"electrodeposited, in {'helium' if q[2] == 'He' else 'hydrogen'}", other_phases="gold (fcc), probably the electrode")
+    elif name == "cu_porous":          # the silicon wafer gives the strongest line, near 69 degrees
+        for p in F(r"_2h\.xy$"):
+            yield r(*two(p), CU, p.stem.split("-")[0], "porous copper film", {"Cu": 100}, "fcc", "source", state="sputtered", other_phases="silicon wafer", surface=True)
+    elif name == "high_mn_steel":      # the deposit holds the patterns as vector drawings only: x and y were read from the curve, one value for each 0.063 degrees. Cobalt tube: the marked lines fit it
+        for k, (n, comp, other) in {"S1": ("21Mn-1.5Si-4Al-Nb-Ti", {"Fe": 73.5, "Mn": 21, "Si": 1.5, "Al": 4}, "ferrite (bcc), marked in the source's figure"), "S2": ("23Mn-1.5Si-1Al-Nb-Ti", {"Fe": 74.5, "Mn": 23, "Si": 1.5, "Al": 1}, "")}.items():
+            for p in F(rf"^{k}\.csv$"):
+                yield r(*two(p), CO, n, n, comp, "fcc", "source", state="rolled; pattern read from a drawing", other_phases=other)
+
+    elif name == "ss304l_h2":          # 1.4307, equivalent to AISI 304L, says the deposit
+        for p in F(r"\.xy$"):
+            yield r(*two(p), CU, p.stem.replace("_exported", ""), "304L", {"Fe": 70, "Cr": 18.5, "Ni": 9, "Mn": 1.5}, "fcc", state="wrought, solution annealed" if "Wrought" in p.stem else "printed, solution annealed" if "SA" in p.stem else "as printed")
+    elif name == "h13_printed":
+        for p in F(r"^XRD"):
+            yield r(*two(p), CO, p.stem, "H13 tool steel", {"Fe": 90.5, "Cr": 5.2, "Mo": 1.4, "V": 1, "Si": 1, "C": .4}, "bcc", other_phases="austenite (fcc) possible", state="printed on a plate at " + re.search(r"\d+", p.stem)[0] + " C")
+    elif name == "steel_40kh":
+        for p in F(r"01_XRD/(\d|Initial)\.TXT$"):
+            yield r(*comma(p, (1, 2)), CU, p.stem, "5140", {"Fe": 97.7, "C": .4, "Cr": .95, "Mn": .7, "Si": .25}, "bcc", other_phases="austenite (fcc) possible", state="untreated" if p.stem == "Initial" else f"laser hardened, {p.stem} passes")
+    elif name == "martensitic_powder":  # the deposit measures the share of martensite; the grade isn't given
+        for p in F(r"^xrd_\d"):
+            yield r(*two(p), CU, p.stem.replace("_exported", ""), "martensitic stainless steel", {}, "fcc+bcc", "source", state="powder")
+    elif name == "tc6_polished":
+        for p in F(r"\.xy$"):
+            yield r(*two(p), CU, p.stem, "TC6", {"Ti": 89.2, "Al": 6, "Mo": 2.5, "Cr": 1.5, "Fe": .5, "Si": .3}, "hcp", other_phases="beta titanium (bcc)", state="plasma polished")
+    elif name == "ti5553_mo":
+        for mo, (x, y) in zip((0, 2.5, 5), beside(pd.read_excel(F(r"5B\.xlsx$")[0], header=None))):
+            yield r(x, y, CU, f"Ti-5553 + {mo} Mo", "Ti-5553", {"Ti": 82 - mo, "Al": 5, "V": 5, "Mo": 5 + mo, "Cr": 3}, "bcc", other_phases="alpha titanium (hcp) possible", state="as printed")
+    elif name == "ti15mo":             # the intensities are logarithms. Held at 550 C the alloy may hold alpha and omega, so only the solution-treated sample gets a structure
+        for p in F(r"^XRD_pattern"):
+            x, y = comma(p); s = p.stem[12:]
+            yield r(x, 10 ** y, MO, s, "Ti-15Mo", {"Ti": 85, "Mo": 15}, "bcc" if s == "ST" else "", state="solution treated" if s == "ST" else s.replace("_", ", "))
+    elif name == "zn_mg":
+        for p in F(r"\.xlsx$"):
+            for n, s in pd.read_excel(p, sheet_name=None, header=None).items():
+                if len(s) > 200:
+                    mg, si = ("Mg" in n) * 1, ("Si" in n) * 1
+                    yield r(*beside(s)[0], CU, n, "zinc" if not mg else "Zn-1Mg-1Si" if si else "Zn-1Mg", {k: v for k, v in dict(Zn=100 - mg - si, Mg=mg, Si=si).items() if v}, "hcp", state="powder" if "powder" in p.stem else "sintered", other_phases="Mg2Zn11 or Mg2Si possible" if mg else "")
+    elif name == "al_cu_li":           # two of the six files are missing from the deposit's list
+        what = {"1801202301": "compacted powder", "1801202302": "high-pressure torsion, 2 GPa", "1801202303": "high-pressure torsion, 5 GPa", "1309202404": "friction consolidated"}
+        for p in F(r"\.ASC$"):
+            yield r(*two(p), CU, p.stem, "Al-4.4Cu-1.6Li", {"Al": 94, "Cu": 4.4, "Li": 1.6}, "fcc", state=what.get(p.stem, "not said"))
+    elif name == "al_ti_weld":         # the weld scans look at a joint of two metals: no structure entered
+        for p in F(r"\.xy$"):
+            al, ti = "1. Al" in str(p), "2. Ti" in str(p)
+            q = ("Al-1Mg", {"Al": 99, "Mg": 1}, "fcc") if al else TI["Ti64"] if ti else ("Al-Mg-Si on Ti-6Al-4V", {}, "")
+            yield r(*two(p), CU, p.stem.replace("001_exported", ""), *q, state="sheet" if al or ti else "spot weld")
+    elif name == "ni_foam":
+        for p in F(r"\.xy$"):
+            yield r(*two(p), CU, "nickel foam", "Ni", {"Ni": 100}, "fcc", state="foam")
+    elif name == "hea_co_free":        # compositions, phases and cells from the paper, arXiv 2504.15652
+        for p, f, a in zip(F(r"^XRD"), ("Co25Cr25Fe25Ni25", "Co20Cr20Fe20Mn20Ni20", "V10Co10Cr15Fe35Mn5Ni25", "V10Cr20Fe30Mn10Ni30"), (3.576, 3.596, 3.606, 3.613)):
+            yield r(*two(p), CU, "HEA_" + p.stem[-1], f, parse(f), "fcc", "source", comp_unit="at %", lattice_A=a, other_phases="a little bcc" if a == 3.613 else "")
+    elif name == "hea_eutectic_mn":
+        for p in F(r"\.txt$"):
+            t = p.stem.split("-")[-1]
+            yield r(*two(p), CU, p.stem, "Al0.75Mn0.25CoCrFeNi", parse("Al0.75Mn0.25CoCrFeNi"), "fcc+B2", comp_unit="at ratio", state="as printed" if t == "0" else f"annealed at {t} C")
+    elif name == "heaf_b2":            # structures and cells from the deposit's own table; the cell is that of the main phase
+        for p in F(r"\.raw$"):
+            q = {"_-600c5m": ("bcc+fcc", 2.8640), "_800c5m": ("bcc+fcc", 2.8640), "_1000C5m": ("bcc+fcc", 2.8616), "ign": ("B2", 2.8798)}
+            m, a = next((v for k, v in q.items() if k in p.stem), ("", None))
+            yield r(*raw4(p), CU, p.stem[9:-3], "AlCoCrFeNi", parse("AlCoCrFeNi"), m, "source", comp_unit="at ratio", state="film", **(dict(lattice_A=a) if a else {}))
+    elif name == "al_mo_nb_ti_zr":
+        for p in F(r"\.asc$"):
+            yield r(*rasc(p), MO, p.stem, "Al-Mo-Nb-Ti-Zr", {}, "bcc", "source", state="quenched", other_phases="Al-Zr compounds in some")
+    elif name in ("cr_nb_ti_zr", "cr_nb_ti_zr_2"):      # bcc and cubic Laves phase, says the paper of the first set (10.3390/ma18153653)
+        one = name == "cr_nb_ti_zr"
+        for part, (x, y) in zip(("bottom", "middle", "top"), beside(pd.read_csv(F(r"\.csv$")[0], header=None, skiprows=2))):
+            yield r(x, y if one else 10 ** y, CU if one else MO, part, "Cr-Nb-Ti-Zr", {}, "bcc", "source", state="as printed", other_phases="cubic Laves phase Cr2Zr", **(dict(lattice_A=3.381) if one else {}))
+    elif name == "al_heat_resistant":
+        d_ = pd.read_excel(F(r"\.xlsx$")[0], sheet_name="Fig. 1e", header=None)
+        yield r(*beside(d_)[0], CU, "Fig. 1e", "heat-resistant aluminium alloy", {}, "fcc", state="as printed")
 
 
 def corpus_rows():
@@ -306,7 +505,7 @@ def build_xps():
 
 def build():
     out = []
-    for name, url in [(k, f"https://zenodo.org/records/{v[0]}") for k, v in SOURCES.items()] + [(k, v[0]) for k, v in HAND.items()]:
+    for name, url in [(k, f"https://zenodo.org/records/{v[0]}") for k, v in (SOURCES | MORE).items()] + [(k, f"https://doi.org/10.6084/m9.figshare.{v[0]}") for k, v in FIGSHARE.items()] + [(k, v[0]) for k, v in HAND.items()]:
         j = json.loads((RAW / f"metals_{name}/_record.json").read_text())["metadata"]
         got = list(rows(name))
         for q in got:
@@ -333,6 +532,6 @@ def build():
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else "both"
     if a in ("both", "fetch"):
-        fetch()
+        fetch(); fetch_more()
     if a in ("both", "build"):
         build(); build_xps()

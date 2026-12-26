@@ -7,7 +7,8 @@ cobalt alloy,fcc,3.54,3.61,,,Co,,COD cells of fcc Co and Co-Cr
 cobalt alloy,hcp,2.49,2.57,1.59,1.64,Co,,COD cells of hcp Co and its solid solutions
 copper or lean copper alloy,fcc,3.608,3.635,,,Cu,,COD cells of Cu
 brass or bronze (alpha),fcc,3.62,3.71,,,Cu,Zn Sn Al Si Ni,"COD cells of Cu-Zn, Cu-Sn, Cu-Al solid solutions"
-brass (beta) or copper-aluminium (beta),B2,2.9,2.98,,,Cu Zn,,COD cells of CuZn and Cu-Al
+beta brass or copper shape-memory alloy,B2,2.9,2.98,,,Cu Zn,,"COD cells of CuZn and Cu-Al; Cu-Al-Ni and Cu-Zn-Al shape-memory alloys are this phase, so the cell can't separate them from beta brass"
+nickel-titanium shape-memory alloy,B2,2.995,3.035,,,Ni Ti,Ni+Ti,"COD cells of austenitic TiNi: 1100132 (3.015 A), 9014019 (3.009), 9016227 (3.013), 9015581 (3.019), widened by half a percent for composition and temperature"
 aluminium alloy,fcc,4.03,4.075,,,Al,,COD cells of Al and Al-Mg
 gold or silver alloy,fcc,3.98,4.095,,,Au Ag,,"COD cells of Au, Ag and their alloys"
 platinum-group alloy,fcc,3.79,3.98,,,Pt Pd Ir Rh,,"COD cells of Pt, Pd, Rh, Ir"

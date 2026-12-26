@@ -10,17 +10,21 @@ from multiprocessing import Pool
 import numpy as np, pandas as pd
 
 from agents.harvest import ROOT
+from agents.metals import FIGSHARE, MORE
 
 from . import alloy, phase
 
 DEV = ["in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged"]
-LATER = ["aa2024_chips", "b319_ce"]      # came in after the card was written; scored once, with nothing changed
+LATER = ["aa2024_chips", "b319_ce", "alcocrfeni_mo", "niti_etched", "cofeni_coating", "cu_mg", "ag_ti", "pd_os", "cu_porous", "high_mn_steel", "niti_hvaf"]      # came in after the card was written; scored once, with nothing changed
+SECOND = list(MORE | FIGSHARE)           # the second search, scored once, with nothing changed
+ELEMENTS = {"w_hea": "Al Fe Co Cr Ni W", "femnsicu": "Fe Mn Si Cu", "martensitic_powder": "Fe Cr", "al_mo_nb_ti_zr": "Al Mo Nb Ti Zr", "cr_nb_ti_zr": "Cr Nb Ti Zr", "cr_nb_ti_zr_2": "Cr Nb Ti Zr"}    # known, but not their amounts
 TRUE_FAMILY = {  # what each alloy is, in the words of data/metal_families.csv
     "Inconel 718": "nickel superalloy", "316L": "austenitic stainless or high-manganese steel", "18Ni-300 maraging steel": "ferritic or martensitic steel", "maraging steel": "ferritic or martensitic steel",
     "CA-60 steel": "ferritic or martensitic steel", "FeCrAl with yttria": "ferritic or martensitic steel", "Ti grade 1": "titanium alloy (alpha)", "Ti grade 2": "titanium alloy (alpha)", "Ti-6Al-4V": "titanium alloy (alpha)",
-    "Timetal 834": "titanium alloy (alpha)", "Ti-5553": "titanium alloy (beta)", "Al-5Cu-0.8Mn": "aluminium alloy", "AlSi10Mg": "aluminium alloy", "AA2024": "aluminium alloy", "B319": "aluminium alloy", "copper powder": "copper or lean copper alloy", "Cu": "copper or lean copper alloy",
+    "Timetal 834": "titanium alloy (alpha)", "Ti-5553": "titanium alloy (beta)", "Al-5Cu-0.8Mn": "aluminium alloy", "AlSi10Mg": "aluminium alloy", "AA2024": "aluminium alloy", "Al-4.4Cu-1.6Li": "aluminium alloy", "Al-1Mg": "aluminium alloy", "304L": "austenitic stainless or high-manganese steel", "H13 tool steel": "ferritic or martensitic steel", "5140": "ferritic or martensitic steel", "TC6": "titanium alloy (alpha)", "Ti-15Mo": "titanium alloy (beta)", "zinc": "zinc alloy", "Zn-1Mg": "zinc alloy", "Zn-1Mg-1Si": "zinc alloy", "B319": "aluminium alloy", "copper powder": "copper or lean copper alloy", "Cu": "copper or lean copper alloy",
     "Ni": "nickel or nickel-copper", "Ag": "gold or silver alloy", "Au": "gold or silver alloy", "Pt": "platinum-group alloy", "Pd": "platinum-group alloy", "Rh": "platinum-group alloy", "Ru": "ruthenium or rhenium alloy", "Ti": "titanium alloy (alpha)",
-    "super duplex stainless steel": "ferritic or martensitic steel"}
+    "super duplex stainless steel": "ferritic or martensitic steel", "NiTi": "nickel-titanium shape-memory alloy", "21Mn-1.5Si-4Al-Nb-Ti": "austenitic stainless or high-manganese steel", "23Mn-1.5Si-1Al-Nb-Ti": "austenitic stainless or high-manganese steel",
+    "porous copper film": "copper or lean copper alloy"}
 LIB = None
 
 
@@ -31,10 +35,7 @@ def one(q):
         el.append("Zr")                                            # added through the flux, says the deposit; EDS would show it
     if "nitr" in q["state"]:
         el.append("N")
-    if q["source_id"] == "w_hea":
-        el = ["Al", "Fe", "Co", "Cr", "Ni", "W"]
-    if q["source_id"] == "femnsicu":
-        el = ["Fe", "Mn", "Si", "Cu"]
+    el = ELEMENTS[q["source_id"]].split() if q["source_id"] in ELEMENTS else el
     e = alloy.identify(q["x"], q["y"], q["wavelength_A"], elements=el, probe=q["probe"], library=LIB) if el else None
     m = r["phases"][0] if r["phases"] else {}; n = (e or {}).get("phases") or [{}]
     old = ""
@@ -43,7 +44,7 @@ def one(q):
         o = phase.identify(cu, q["y"], LIB, el); old = o["answer"]
     return dict(answer=r["answer"], reason=r["reason"], structure=m.get("structure", ""), a=m.get("a"), c=m.get("c"), a_error=m.get("a_error"), shift=r.get("shift"), margin=r.get("margin"), explained=r.get("explained"), lines=m.get("lines"),
                 families="; ".join(m.get("families", [])), answer_with_elements=(e or {}).get("answer", ""), families_with_elements="; ".join(n[0].get("families", [])), a_with_elements=n[0].get("a"),
-                compounds="; ".join(c["formula"] for c in (e or {}).get("extras", {}).get("compounds", [])), hints="; ".join(f"{h['structure']} {h['a']:.3f}" for h in r.get("hints", [])), old_route=old)
+                compounds="; ".join(c["formula"] for c in (e or {}).get("extras", {}).get("compounds", [])), shape_memory="; ".join(f for f, _ in (e or {}).get("shape_memory", [])), hints="; ".join(f"{h['structure']} {h['a']:.3f}" for h in r.get("hints", [])), old_route=old)
 
 
 def main(only=()):
@@ -55,7 +56,7 @@ def main(only=()):
     with Pool(os.cpu_count()) as p:
         r = p.map(one, d.to_dict("records"), chunksize=4)
     out = pd.concat([d[["source_id", "sample", "alloy", "base", "composition", "comp_unit", "matrix", "matrix_basis", "other_phases", "lattice_A", "state", "surface", "wavelength_A"]].reset_index(drop=True), pd.DataFrame(r)], axis=1)
-    out.insert(0, "part", np.select([out.source_id.isin(DEV), out.source_id.isin(LATER)], ["tuning", "held out, later"], "held out")); out["true_family"] = out.alloy.map(TRUE_FAMILY).fillna("")
+    out.insert(0, "part", np.select([out.source_id.isin(DEV), out.source_id.isin(LATER), out.source_id.isin(SECOND)], ["tuning", "held out, later", "held out, second search"], "held out")); out["true_family"] = out.alloy.map(TRUE_FAMILY).fillna("")
     f = ROOT / "results/metals_xrd.csv"
     if only:
         old = pd.read_csv(f, keep_default_na=False); out = pd.concat([old[~old.source_id.isin(only)], out])
@@ -90,7 +91,7 @@ def score(d):
 def summary():
     d = pd.read_csv(ROOT / "results/metals_xrd.csv", keep_default_na=False); s = score(d); s.to_csv(ROOT / "results/metals_xrd_by_source.csv", index=False)
     n = ["patterns", "named", "right_main", "nothing_wrong_listed", "family_asked", "family_first", "family_in_list", "old_route_named"]
-    h = s[s.part == "held out"]; al = h[h.source_id != "opxrd_usc"]; out = {k: q[n].sum().astype(int).to_dict() | dict(sources=len(q)) for k, q in (("tuning", s[s.part == "tuning"]), ("held out, alloys and metals", al), ("held out, opXRD metal films", h[h.source_id == "opxrd_usc"]), ("held out, later", s[s.part == "held out, later"]))}
+    h = s[s.part == "held out"]; al = h[h.source_id != "opxrd_usc"]; out = {k: q[n].sum().astype(int).to_dict() | dict(sources=len(q)) for k, q in (("tuning", s[s.part == "tuning"]), ("held out, alloys and metals", al), ("held out, opXRD metal films", h[h.source_id == "opxrd_usc"]), ("held out, later", s[s.part == "held out, later"]), ("held out, second search", s[s.part == "held out, second search"]))}
     u = d[(d.source_id == "opxrd_usc") & (d.answer == "fcc")]; e = (u.a.astype(float) - u.lattice_A.astype(float)).abs()
     out["opXRD films: cell against the published one"] = dict(patterns=len(u), median_difference_A=round(float(e.median()), 4), within_0_01_A=int((e < .01).sum()))
     f = d[(d.source_id == "noble_films") & d.answer.str.startswith("fcc")]

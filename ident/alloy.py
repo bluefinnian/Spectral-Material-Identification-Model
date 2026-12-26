@@ -339,14 +339,15 @@ def families(phase, composition=None, elements=None, slack=.0025):
             continue
         if f["ca_min"] and not float(f["ca_min"]) - .005 <= phase["c"] / a <= float(f["ca_max"]) + .005:
             continue
-        main, needs = set(f["main"].split()), set(f["needs"].split())
+        main, needs = set(f["main"].split()), set(f["needs"].split())      # any one of needs will do, but Ni+Ti asks for both
+        both = {e for q in needs if "+" in q for e in q.split("+")}; needs = {q for q in needs if "+" not in q}
         if at:
             metals = {e: v for e, v in at.items() if e not in ("C", "N", "O", "H")}; top = max(metals, key=metals.get); mixed = sum(v > .1 for v in metals.values()) >= 4 and metals[top] < .5
             if main and (top not in main or mixed) or not main and not mixed:
                 continue
-            if needs and sum(at.get(e, 0) for e in needs) < .02:
+            if needs and sum(at.get(e, 0) for e in needs) < .02 or any(at.get(e, 0) < .3 for e in both):
                 continue
-        elif elements and (main and not main & set(elements) or needs and not needs & set(elements) or not main and len(set(elements) - {"C", "N", "O", "H", "Si"}) < 4):
+        elif elements and (main and not main & set(elements) or both - set(elements) or needs and not needs & set(elements) or not main and len(set(elements) - {"C", "N", "O", "H", "Si"}) < 4):
             continue
         lo, hi = float(f["a_min"]), float(f["a_max"])
         out.append((abs(a - (lo + hi) / 2) / (hi - lo) + .3 * (not main), f["family"]))
@@ -374,12 +375,42 @@ def extras(P, phases, shift, lam, elements, library, top=5):
             continue
         metal = {225: "fcc", 229: "bcc", 194: "hcp"}.get(int(q["space_group"]))
         if not (len(q["comp"]) == 1 and metal in {f["structure"] for f in phases}) and not any(ph.same(q, c["_"]) for c in out):
-            out.append(dict(phase=q["phase"], formula=q["formula"], structure=q["structure_basis"], reference=f"SIMULATED {q['library_id']}", log_odds=round(L, 1), _=q))
+            out.append(dict(phase=q["phase"], formula=q["formula"], structure=q["structure_basis"], reference=f"SIMULATED {q['library_id']}", log_odds=round(L, 1), space_group=int(q["space_group"]), _=q))
         if len(out) == top:
             break
     for c in out:
         c.pop("_")
     return dict(left_over=left, compounds=out)
+
+
+MARTENSITE = {11: "martensite (monoclinic, B19')", 147: "R phase (trigonal)", 157: "R phase (trigonal)", 143: "R phase (trigonal)"}
+
+
+def shape_memory(P, out, lam, elements, library):
+    """The forms of nickel-titanium shape-memory alloy in a pattern, once nickel and titanium are known: [(form, reference)].
+    Austenite is cubic and comes from the free cell. Martensite and the R phase aren't cubic, so the whole pattern is searched in the library of SIMULATED patterns:
+    one of them must be the best match, and ahead of everything that isn't nickel-titanium by the usual margin."""
+    from . import phase as ph
+    if not {"Ni", "Ti"} <= set(elements or ()):
+        return []
+    def form(q):
+        ti = q["comp"].get("Ti", 0)
+        return MARTENSITE.get(int(q["space_group"])) if set(q["comp"]) == {"Ni", "Ti"} and .44 < ti < .56 else None
+    out_ = []
+    if out["answer"] != "ABSTAIN":
+        out_ = [("austenite (cubic, B2)", f"cell {f['a']:.3f} A") for f in out["phases"] if any(n.startswith("nickel-titanium") for n in f["families"])][:1]
+        for c in out.get("extras", {}).get("compounds", []) if out_ else []:      # beside austenite: what explains the peaks it leaves over
+            k = form(dict(space_group=c["space_group"], comp=ph.composition(c["formula"])))
+            if k and k not in [f for f, _ in out_]:
+                out_.append((k, c["reference"]))
+    if out_ or library is None:
+        return out_
+    cu = lambda t: 2 * np.degrees(np.arcsin(np.clip(np.sin(np.radians(t / 2)) * 1.5418 / lam, 0, 1)))
+    r, n = library.search(cu(P["T"]), P["h"], max(cu(P["lo"]), 5), min(cu(P["hi"]), 90), set(elements))
+    if not r or not form(library.info[r[0][1]]) or r[0][0] < max(np.log(max(n, 1)), ph.MIN_EVIDENCE):
+        return []
+    other = max((L for L, j, _ in r if not form(library.info[j])), default=-np.inf); q = library.info[r[0][1]]
+    return [(form(q), f"SIMULATED {q['library_id']}")] if r[0][0] - other > MARGIN else []
 
 
 def identify(x, y, lam=1.5418, elements=None, probe="X-ray", composition=None, library=None):
@@ -411,6 +442,7 @@ def identify(x, y, lam=1.5418, elements=None, probe="X-ray", composition=None, l
         out["answer"] = "+".join(dict.fromkeys(f["structure"] for f in sure))
         if elements and library is not None:
             out["extras"] = extras(peaks(x, y, lam, probe, WEAK), sure, z, lam, elements, library)
+    out["shape_memory"] = shape_memory(P, out, lam, elements, library)
     return out
 
 
@@ -432,6 +464,8 @@ def main(argv=None):
         print(f"Structure: {r['answer']}" + (f" ({r['reason']})" if r["reason"] else ""))
         for f in r["phases"]:
             print(f"  {f['structure']}  a = {f['a']:.4f} A" + (f", c = {f['c']:.4f} A" if f["c"] else "") + f", {f['lines']} lines, {100 * f['share']:.0f} % of the peak height\n    could be: " + ("; ".join(f["families"]) or "no family in the table has this cell"))
+        for form, ref in r.get("shape_memory", []):
+            print(f"  nickel-titanium shape-memory alloy: {form}, against {ref}" if ref.startswith("SIM") else f"  nickel-titanium shape-memory alloy: {form}, {ref}")
         for c in r.get("extras", {}).get("compounds", []):
             print(f"  small amounts, against {c['reference']}: {c['formula']}")
     if comp:
