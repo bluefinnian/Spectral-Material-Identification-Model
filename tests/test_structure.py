@@ -44,6 +44,14 @@ def test_isomers_keep_the_formula():
     assert set(S.alternatives(Chem.MolFromSmiles("COC(=O)c1ccc(Cl)cc1"))) == {"COC(=O)c1cccc(Cl)c1", "COC(=O)c1ccccc1Cl", "CC(=O)Oc1ccc(Cl)cc1"}
 
 
+def test_double_bond_from_the_coupling(checker):
+    c13 = "166.9, 144.5, 134.4, 130.2, 128.8, 128.0, 118.2, 60.5, 14.3"
+    h1 = "7.68 (d, J = 16.0 Hz, 1H), 7.52 (m, 2H), 7.38 (m, 3H), 6.43 (d, J = 16.0 Hz, 1H), 4.26 (q, J = 7.1 Hz, 2H), 1.33 (t, J = 7.1 Hz, 3H)"
+    assert S.couplings("1.29 (m, 15H), 6.43 (dd, J = 16.0, 7.1 Hz, 1H)") == [(1.29, []), (6.43, [16., 7.1])]
+    e, z = (S.check(s, c13, h1, checker=checker) for s in ("CCOC(=O)/C=C/c1ccccc1", "CCOC(=O)/C=C\\c1ccccc1"))
+    assert e["verdict"] == "CONSISTENT" and z["verdict"] == "ANOTHER FITS BETTER" and z["fit_better"][0]["structure"] == "CCOC(=O)/C=C/c1ccccc1"
+
+
 def test_masses():
     m = Chem.MolFromSmiles(ESTER)
     assert S.adduct_mass(m, "[M+H]+") == pytest.approx(137.0597, abs=2e-4) and S.adduct_mass(m, "[M+Na]+") == pytest.approx(159.0417, abs=2e-4)

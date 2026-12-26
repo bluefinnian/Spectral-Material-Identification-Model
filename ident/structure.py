@@ -16,7 +16,7 @@ from numba import njit
 
 from agents.harvest import ROOT
 
-HERE = ROOT / "data/structure"          # shifts.npz (network weights) and judge.json (limits); neither holds a spectrum
+HERE = ROOT / "data/structure"          # shifts.npz (network weights), judge_*.txt (small tree models) and judge.json (limits); none holds a spectrum
 GAP = {"13C": (4., 5.), "1H": (3., 4.)}         # cost of a predicted signal that was not measured, and of a measured one that was not predicted
 UNIT = {"13C": 1., "1H": .05}
 ELECTRON, PROTON = .000548580, 1.007276467
@@ -57,6 +57,25 @@ def signals(text, nucleus):
     if not out:
         raise ValueError(f"no {nucleus} signals found in the text")
     return sorted(out)
+
+
+def couplings(text):
+    """[(shift, [J in Hz, ...]), ...] of a written 1H list."""
+    out = []
+    for m in re.finditer(r"(-?\d+\.\d+)(?:\s*-\s*(\d+\.\d+))?\s*\(((?:[^()]|\([^()]*\))*)\)", re.sub(r"[‐-―−]", "-", text)):
+        j = re.search(r"\bJ\b[^=]*=\s*([\d.,\s;andHz&]+)", re.sub(r"\d+\s*H\b", "", m[3]))
+        out.append(((float(m[1]) + float(m[2] or m[1])) / 2, [float(v) for v in re.findall(r"\d+\.?\d*", j[1])] if j else []))
+    return out
+
+
+def double_bond(mol, J):
+    """E or Z from the H-H coupling across a CH=CH outside a ring: about 16 Hz against 10 Hz. None where the structure has no single such bond or the list doesn't show it."""
+    from rdkit import Chem
+    b = [b for b in mol.GetBonds() if b.GetBondType() == Chem.BondType.DOUBLE and not b.IsInRing() and all(a.GetAtomicNum() == 6 and a.GetTotalNumHs() == 1 for a in (b.GetBeginAtom(), b.GetEndAtom()))]
+    if len(b) != 1 or not J:
+        return None
+    near = [j for x, js in J if 4.8 <= x <= 8.6 for j in js]
+    return "E" if any(14 <= j <= 18.5 for j in near) else "Z" if any(9.6 <= j <= 13 for j in near) else None
 
 
 def coded(sig):
@@ -126,7 +145,7 @@ def pair(mu, s, w, free, x, v, gp, gx, unit):
     return p
 
 
-FEATURES = ["mean misfit", "largest misfit", "second misfit", "not measured", "not predicted", "expected scale", "multiplicity", "few signals"]
+FEATURES = ["mean misfit", "largest misfit", "second misfit", "not measured", "not predicted", "expected scale", "multiplicity", "few signals", "hydrogens off"]
 
 
 def fit(P, sig, nucleus):
@@ -155,7 +174,10 @@ def fit(P, sig, nucleus):
     scale = float((np.log(P[hit, 1] / UNIT[nucleus]) * w).sum() / max(w.sum(), 1e-9)) if hit.any() else 3.
     top = np.sort(z)[::-1] if not k else np.sort([z[P[hit, 2] == a].mean() for a in np.unique(P[hit, 2])])[::-1]
     top = np.r_[top, 0, 0]
-    f = [float((z * w).sum() / max(w.sum(), 1e-9)), np.log1p(top[0]), np.log1p(top[1]), lost / total ** .5, extra / total ** .5, scale, split, 1 / total]
+    f = [float((z * w).sum() / max(w.sum(), 1e-9)), np.log1p(top[0]), np.log1p(top[1]), lost / total ** .5, extra / total ** .5, scale, split, 1 / total, 0.]
+    if k:       # hydrogens measured beyond all the structure has, or short of those on carbon
+        n, there = float(np.maximum(sig[:, 1], 1).sum()), P[:, 4] == 0
+        f[-1] = max(n - len(P), there.sum() - n, 0.) / max(there.sum(), 1) ** .5
     cost = float((z * w).sum() + (np.log(P[hit, 1] / UNIT[nucleus]) * w).sum() + gp * lost + gx * extra)
     return dict(features=f, cost=cost, split=float((lm * w[q]).sum()) if q.any() else 0., pairs=[(int(i), int(own[p[i]])) if p[i] >= 0 else (int(i), -1) for i in range(len(P))], extra=sorted(set(own[np.setdiff1d(np.arange(len(x)), p[hit])].tolist())))
 
@@ -360,10 +382,15 @@ def sigmoid(v):
     return 1 / (1 + np.exp(-np.clip(v, -30, 30)))
 
 
+def judge_file(key):
+    return HERE / f"judge_{key.replace('+', '_')}.txt"
+
+
 class Checker:
     def __init__(self, weights=None, judge=None):
         self.predict = Predictor(weights)
         self.j = judge or json.loads((HERE / "judge.json").read_text())
+        self.trees = {}
 
     def stray(self, sig, extra, nucleus, solvent):
         """Unpaired signals that sit where solvent or a common impurity does: {index: name}"""
@@ -385,9 +412,14 @@ class Checker:
         key = "+".join(n for n in ("13C", "1H") if fits.get(n))
         if not key:
             return None, key
-        m = self.j["fit"][key]
         f = np.concatenate([fits[n]["features"] for n in key.split("+")])
-        return float(sigmoid(((f - m["mean"]) / m["sd"]) @ np.array(m["w"]) + m["b"])), key
+        return float(self.fit_chance(key, f[None])[0]), key
+
+    def fit_chance(self, key, X):
+        if key not in self.trees:
+            import lightgbm as lgb
+            self.trees[key] = lgb.Booster(model_file=str(judge_file(key)))
+        return self.trees[key].predict(X)
 
     def against(self, a, b, key):
         """Chance that structure a and not b made the spectra, when it is one of the two."""
@@ -396,8 +428,8 @@ class Checker:
             v += [b[n]["cost"] - a[n]["cost"], a[n]["split"] - b[n]["split"]]
         return float(sigmoid(squash(v) @ np.array(m["w"])))
 
-    def __call__(self, smiles, data, solvent="CDCl3", instead=(), rivals=True):
-        """data: {"13C": signals, "1H": signals} as arrays from coded()."""
+    def __call__(self, smiles, data, solvent="CDCl3", instead=(), rivals=True, J=None):
+        """data: {"13C": signals, "1H": signals} as arrays from coded(). J: couplings() of the 1H list."""
         from rdkit import Chem
         mol = Chem.MolFromSmiles(smiles)
         if mol is None:
@@ -420,6 +452,14 @@ class Checker:
         out = dict(structure=Chem.MolToSmiles(mol), used=key.split("+") if key else [], chance=p, set_aside={n: {f"{data[n][i, 0]:.2f}": w for i, w in v.items()} for n, v in named.items() if v}, rivals_tried=len(other))
         out["signals"] = {n: self.table(mol, P[0][n], keep[n], f) for n, f in F[0].items() if f}
         riv = sorted((dict(structure=s, change=why[s], proposed_over_it=self.against(F[0], f, key)) for s, f in zip(other, F[1:]) if key and all(f.get(n) for n in key.split("+"))), key=lambda r: r["proposed_over_it"])
+        seen, now = double_bond(mol, J), [str(b.GetStereo())[-1] for b in mol.GetBonds() if str(b.GetStereo()) in ("STEREOE", "STEREOZ")]
+        if seen == "E" and len(now) == 1:       # a coupling near 16 Hz is an E double bond. One near 10 Hz has other causes too, so it is only mentioned
+            for r in riv:
+                if r["change"] == "the other double-bond isomer":
+                    r["proposed_over_it"], r["change"] = (.99, r["change"]) if now[0] == "E" else (.01, "the other double-bond isomer; the coupling of 14 to 18 Hz says E")
+        if seen and len(now) == 1:
+            out["double_bond"] = dict(coupling_says=seen, proposed=now[0])
+        riv.sort(key=lambda r: r["proposed_over_it"])
         lim = self.j["limits"]
         better = 1 - lim[key]["better"] if key else 0
         out["fit_better"] = [r for r in riv if r["proposed_over_it"] <= better]
@@ -497,7 +537,7 @@ def check(smiles, c13=None, h1=None, mz=None, adduct="[M+H]+", msms=None, ir=Non
     if "1H" in data and (data["1H"][:, 1] == 0).any():
         raise ValueError("every 1H signal needs its number of hydrogens, for example 3.91 (s, 3H)")
     if data:
-        out = (checker or Checker())(smiles, data, solvent, instead)
+        out = (checker or Checker())(smiles, data, solvent, instead, J=couplings(h1) if isinstance(h1, str) else None)
     if mz:
         out["mass"] = mass_check(mol, mz, adduct)
     if msms is not None:
@@ -535,6 +575,9 @@ def show(r):
     if r.get("rivals_tried"):
         L += ["", f"Isomers tried: {r['rivals_tried']}. Ruled out: {r['ruled_out']}. Fit better: {len(r['fit_better'])}. Not ruled out: {len(r['not_ruled_out'])}."]
         L += [f"  {v['structure']}  ({v['change']}; chance of the proposed one over it {v['proposed_over_it']:.0%})" for v in (r["fit_better"] + r["not_ruled_out"])[:8]]
+    if r.get("double_bond"):
+        b = r["double_bond"]
+        L += ["", f"Double bond: proposed {b['proposed']}, the H-H coupling " + ("of 14 to 18 Hz says E." if b["coupling_says"] == "E" else "of 10 to 13 Hz hints at Z, but other hydrogens couple like that too.")]
     if r.get("msms"):
         e = r["msms"]
         L += ["", "MS/MS: no fragments below the ion itself." if e["explained"] is None else f"MS/MS: pieces of the structure explain {e['explained']:.0%} of the fragment signal." + (f" Not explained: {', '.join(map(str, e['left'][:6]))}." if e["left"] else "") + " A clue only: isomers often explain as much."]

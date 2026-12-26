@@ -65,7 +65,9 @@ HELD = {
     "SDBS": "Terms cap downloads per day and forbid bulk collection. View only.",
     "NIST WebBook and NIST mass spectral library": "Standard Reference Data. NIST's notice forbids storing it in a retrieval system without permission, so it is out even for private training. The copy on Zenodo (12786324) is not used either.",
     "BMRB metabolomics": "The data policy says free of charge, but gives no licence.",
-    "NP-MRD": "CC BY-NC 4.0 and usable, but a natural-products collection. Not taken.",
+    "NP-MRD": '"Creative Commons Attribution-NonCommercial 4.0 International License" (its About page). Wanted for the structure check, for training only; its site could not be opened from here on 26 December 2026.',
+    'Chemotion infrared collection': '(10.22000/OGoEQGlsZGElrgst): "Creative Commons Attribution Share Alike 4.0 International", 4,183 measured spectra of organic compounds. Wanted to test the infrared rules of the structure check; same obstacle.',
+    'Chemotion mass spectrometry collection': '(10.35097/1663): "Creative Commons Attribution Non Commercial Share Alike 4.0 International", 599 sets. Same obstacle.',
     "Zenodo 18386647 (pyrolysis GC-MS of pristine and aged polymers)": "CC BY-NC-SA 4.0, but the deposit holds one small PDF and no spectra.",
     "Zenodo 12697969 (pyrolysis of plastics in soil)": "No licence in the record. Used for training only, in the techniques tables (agents/techniques.py), never shared.",
 }
