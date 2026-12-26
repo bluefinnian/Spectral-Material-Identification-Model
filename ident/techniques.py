@@ -115,14 +115,14 @@ def plastics_index():
 
 
 def weigh(n, table, classes, u=.002):
-    """Likelihood of a measured index for each class. The spread is the spread between laboratories, pooled over plastics. A class with no index gets the average
-    chance of any plastic, so an index can neither name nor rule out a plastic it has no value for."""
+    """Likelihood of a measured index for each class. The spread is the spread between laboratories, pooled over plastics. NaN for a class with no index: values.weigh()
+    leaves its probability as it was."""
     g = table.groupby("cls").n
     m, dev = g.mean(), (table.n - g.transform("mean"))
     df = len(table) - len(m)
     sd = max(np.sqrt((dev ** 2).sum() / max(df, 1) * 1.5 + u ** 2), FLOOR)       # 1.5: the class mean itself rests on one or two laboratories
     f = {c: float(student.pdf((n - v) / sd, max(df, 1)) / sd) for c, v in m.items()}
-    return np.array([f.get(c, 1 / .35) for c in classes]), float(sd)      # plastics lie between about 1.35 and 1.70
+    return np.array([f.get(c, np.nan) for c in classes]), float(sd)
 
 
 def second(seed=0):
