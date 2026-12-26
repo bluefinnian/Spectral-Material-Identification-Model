@@ -165,4 +165,4 @@ def test_mass_curves_start_near_100(d):
 def test_every_diffraction_record_has_a_type():
     d, t = corpus(), pd.read_csv(ROOT / "data/diffraction_type.csv")
     assert set(t.record_id) == set(d.record_id[d.measurement_type == "xrd"]) and t.record_id.is_unique
-    assert set(t.method) <= {"powder", "single crystal", "not stated"}
+    assert set(t.method) <= {"powder", "grazing incidence", "single crystal", "not stated"}

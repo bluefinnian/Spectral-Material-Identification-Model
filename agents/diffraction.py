@@ -2,7 +2,8 @@
 
 usage: python -m agents.diffraction      writes data/diffraction_type.csv, one row per diffraction record
 
-method    powder: the source calls it powder diffraction, or says the specimen was a powder.
+method    powder: the source calls it powder diffraction, or says the specimen was a powder, or names the Bragg-Brentano geometry that powder diffraction uses.
+          grazing incidence: the beam skims the surface, so a thin surface layer gives the pattern.
           single crystal: the source says so. No record of the corpus is one: such an experiment gives spots in three dimensions and a structure, not a curve.
           not stated: the source gives a curve of intensity against angle, as powder diffraction does, but does not name the method.
 specimen  powder, or solid (a piece, film or fibre: grains can lie in preferred directions, which changes peak heights), or not stated.
@@ -40,7 +41,12 @@ def table():
     named = d.source_id.map(DATABASE).fillna(d.source_id.isin(PAPERS).map({True: "the paper says powder diffraction"}))
     d.loc[named.notna(), "method"] = "powder"
     d["basis"] = named.fillna(d.basis)
+    d.loc[d.source_id.isin(GRAZING), "method"] = "grazing incidence"
     d["basis"] = d.source_id.map(GRAZING).fillna(d.basis)
+    metals = pd.read_csv(ROOT / "data/diffraction_type_metals.csv").set_index("record_id")  # read from the deposits' own descriptions
+    d = d.set_index("record_id")
+    d.update(metals[["method", "specimen", "basis"]])
+    d = d.reset_index()
     sim = d.simulated_flag.astype(bool)
     d.loc[sim, ["method", "specimen", "basis"]] = ["powder", "not stated", "SIMULATED powder pattern"]
     return d[["record_id", "source_id", "method", "specimen", "basis"]].sort_values("record_id")

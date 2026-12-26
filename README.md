@@ -120,7 +120,7 @@ In two sources, `ftir_plastics` and `ftir_platereader`, some spectra show anothe
 
 ## Powder and single-crystal diffraction
 
-`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder diffraction, single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 3,006 measured patterns 2,466 are powder diffraction and 540 do not name the method. None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
+`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder, grazing-incidence or single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 3,006 measured patterns 2,485 are powder diffraction, 5 are grazing-incidence scans of surfaces and 516 do not name the method. None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
 
 ## Mass spectra and NMR spectra
 
