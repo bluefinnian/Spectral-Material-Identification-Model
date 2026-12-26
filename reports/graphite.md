@@ -2,7 +2,7 @@
 
 **An optical image of the polished metal told grey from ductile iron in 51 of 51 cases, from 22 papers and 18 laboratories. These were clean images picked by hand, so expect less from your own. It can't tell compacted iron from grey, and it can't tell whether the sample is cast iron at all.**
 
-This is the only kind of micrograph in the tool. The two irons hold nearly the same elements (Fe-3.2C-2.5Si, and in ductile iron [0.05 % magnesium](https://www.phase-trans.msm.cam.ac.uk/2001/adi/cast.iron.html) besides), and what differs is the shape of the graphite. That spectra miss this is taken from those compositions. It was not tested, because the corpus holds no cast iron.
+The other images the tool reads are electron micrographs of two lookalike pairs: [lookalike.md](lookalike.md). The two irons hold nearly the same elements (Fe-3.2C-2.5Si, and in ductile iron [0.05 % magnesium](https://www.phase-trans.msm.cam.ac.uk/2001/adi/cast.iron.html) besides), and what differs is the shape of the graphite. That spectra miss this is taken from those compositions. It was not tested, because the corpus holds no cast iron.
 
 ## How it works
 

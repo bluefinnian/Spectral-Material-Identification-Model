@@ -480,6 +480,19 @@ def show(r):
     return "\n".join(L)
 
 
+def shape(image, result, composition):
+    """An electron micrograph as a tie-breaker between two lookalikes (ident/lookalike.py), after everything else has answered."""
+    if image:
+        from . import lookalike
+        return lookalike.identify(image, result, composition)
+
+
+def show_shape(r):
+    if r:
+        from . import lookalike
+        return lookalike.show(r)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for f in ("ir", "raman", "reflectance", "dsc", "tga"):
@@ -507,6 +520,7 @@ def main(argv=None):
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
     p.add_argument("--graphite-image", metavar="IMAGE", help="cast iron only: optical micrograph, polished and not etched, without scale bar or labels; tells ductile iron from grey or compacted iron. Best with --composition, carbon included")
+    p.add_argument("--sem", metavar="IMAGE", help="electron micrograph that shows the single particles or fibres; read only when the other measurements leave halloysite or kaolinite, or cotton or flax, hemp, jute. It never names a material by itself")
     a = p.parse_args(argv)
     if a.tube and not a.wavelength:
         from .alloy import TUBES
@@ -520,8 +534,9 @@ def main(argv=None):
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
     met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
-    if (mol or more or met) and not files:
-        print(json.dumps(dict(metals=met, molecules=mol, techniques=more), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show_techniques(more), show_molecules(mol)) if v))
+    if (mol or more or met or a.sem) and not files:
+        sem = shape(a.sem, None, composition)
+        print(json.dumps(dict(metals=met, molecules=mol, techniques=more, **({"lookalike": sem} if sem else {})), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
         return 0
     if not files:
         p.error("give at least one measurement")
@@ -537,7 +552,10 @@ def main(argv=None):
     n = numbers(a)
     if n and r["ranked"]:
         r["numbers"], r["with_numbers"] = n, with_numbers(r["ranked"], n)
-    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show(r), show_techniques(more), show_molecules(mol)) if v))
+    sem = shape(a.sem, r, composition)
+    if sem:
+        r["lookalike"] = sem
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show(r), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
     return 0
 
 

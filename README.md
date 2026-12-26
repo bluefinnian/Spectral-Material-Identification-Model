@@ -15,6 +15,7 @@ python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EE
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
 python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
 python -m ident.identify --graphite-image polished.png --composition Fe=93.6,C=3.5,Si=2.5     # cast iron only: ductile, or grey/compacted
+python -m ident.identify --ir fibre.txt --sem fibre.png     # only once the spectrum says cellulose: cotton, or flax/hemp/jute
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
@@ -137,6 +138,8 @@ These identify molecules, not solid plastics, so they have their own tables: `co
 `agents/metals.py` fetches 1,536 measured diffraction patterns and 103 XPS scans of metals from open deposits; none of them is in this repository. `ident/alloy.py` fits the cell freely instead of looking up a fixed one, because an alloy's cell moves with its composition. Scores on sources it had not seen, and what it can't do: [reports/metals_card.md](reports/metals_card.md).
 
 Grey and ductile cast iron differ in the shape of their graphite and hardly in their elements, so this one question is answered from an optical image (`ident/graphite.py`). The trial and its limits: [reports/graphite.md](reports/graphite.md).
+
+An electron micrograph settles two more pairs, cotton or bast fibre and halloysite or kaolinite, and is read only when another measurement has already narrowed the sample to one of them (`ident/lookalike.py`). It never names a material by itself, and the main identifiers are not trained on images. Scores, and two pairs that failed: [reports/lookalike.md](reports/lookalike.md).
 
 ## Records from papers
 
