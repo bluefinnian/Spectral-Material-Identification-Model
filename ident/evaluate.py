@@ -6,8 +6,8 @@ import json
 
 import numpy as np, pandas as pd
 
-from .channels import ALPHA_NOVEL, ALPHA_SET, Calibration, Channel, Fitted, balanced_weights, cluster_ci, cross, dev_predictions, ece, softmax, weighted_quantile
-from .data import UNSEEN
+from .channels import ALPHA_NOVEL, ALPHA_SET, Calibration, Channel, Fitted, balanced_weights, cluster_ci, cross, dev_predictions, ece, named, softmax, weighted_quantile
+from .data import THIN, UNSEEN
 
 METHODS = ("search", "model")
 
@@ -52,13 +52,13 @@ def evaluate(ch, seed=0):
     # ---- the held-out sources, once
     f = Fitted(ch, ch.dev, seed)
     r = f.raw(ch.X[ch.test], ch.M[ch.test], ch.z(ch.test))
-    known = np.isin(y[ch.test], f.classes)
+    known = named(y[ch.test], f.classes)
     cal_c = [int(np.searchsorted(cal.classes, c)) for c in f.classes]
     yt, st, sr = y[ch.test], spec[ch.test], d.source.to_numpy()[ch.test]
     pred = pd.DataFrame(dict(record_id=d.record_id.to_numpy()[ch.test], y=yt, known=known, source=sr, specimen=st, nearest=f.lib.ids[r["hit"]], top=r["top"]))
     res["held_out"], res["classes"] = {}, f.classes.tolist()
     for m in METHODS:
-        P, best, ans, size, new = cal.decide(r, m)
+        P, best, ans, size, new = cal.decide(r, m, classes=f.classes)
         lab, p = f.classes[best], P.max(1)
         pred[f"{m}_label"], pred[f"{m}_p"], pred[f"{m}_answered"], pred["novel"] = lab, p, ans, new
         if m == "model":
@@ -80,7 +80,7 @@ def evaluate(ch, seed=0):
     rp = d.random_part.to_numpy()
     tr, te = np.flatnonzero(ch.pure & np.isin(rp, ["train", "validation"])), np.flatnonzero(ch.pure & (rp == "test"))
     fl = Fitted(ch, tr, seed)
-    k = te[np.isin(y[te], fl.classes)]
+    k = te[named(y[te], fl.classes)]
     rl = fl.raw(ch.X[k], ch.M[k], ch.z(k))
     res["leaked"] = {m: score(y[k], fl.classes[rl[m].argmax(1)], spec[k], d.source.to_numpy()[k]) for m in METHODS}
     return res, pred, (f, cal, o)
@@ -105,7 +105,7 @@ def curve(cal, o, r, m, f, y, known):
     out = []
     for a in (.01, .02, .05, .1, .15, .2, .3):
         q = float(weighted_quantile(s, w, min(1, (1 - a) * (1 + 1 / len(s)))))
-        _, b, ans, _, _ = cal.decide(r, m, q=q)
+        _, b, ans, _, _ = cal.decide(r, m, q=q, classes=f.classes)
         k = known & ans
         out.append(dict(alpha=a, answered=ans[known].mean(), right=(f.classes[b][k] == y[k]).mean() if k.any() else np.nan, unseen_abstained=(~ans[~known]).mean() if (~known).any() else np.nan))
     return out
@@ -117,14 +117,14 @@ def withheld(ch, seed=0, min_records=5, cal=None):
     _, g = ch.folds()
     y = d.y.to_numpy()
     cal = cal or Calibration.fit(cross(ch, ch.dev, g, seed=seed))
-    for c in sorted(set(y[ch.dev]) - UNSEEN):
+    for c in sorted(set(y[ch.dev]) - UNSEEN - THIN):
         te = ch.test[y[ch.test] == c]
         if len(te) < min_records:
             continue
         f = Fitted(ch, ch.dev[y[ch.dev] != c], seed)
         r = f.raw(ch.X[te], ch.M[te], ch.z(te))
         for m in METHODS:
-            _, b, ans, _, new = cal.decide(r, m)
+            _, b, ans, _, new = cal.decide(r, m, classes=f.classes)
             rows.append(dict(channel=ch.name, withheld=c, method=m, records=len(te), specimens=d.specimen.iloc[te].nunique(), abstained=round(float((~ans).mean()), 3),
                              most_often_called=pd.Series(f.classes[b][ans]).mode().iloc[0] if ans.any() else ""))
     return pd.DataFrame(rows)

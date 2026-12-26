@@ -4,7 +4,7 @@ import numpy as np, pandas as pd, pytest
 
 from agents.common import corpus, with_channels
 from agents.harvest import OUT, ROOT, SCHEMA, Sink, xy
-from agents.version4 import SOURCES  # the registry with the sources of version 4
+from agents.version5 import SOURCES  # the registry with the sources of versions 4 and 5
 from agents.vocab import PHASES, POLYMERS, classify
 
 
@@ -87,7 +87,7 @@ def test_state_columns(d):
 
 
 def test_earlier_sources_keep_their_part():
-    v1 = pd.read_csv(ROOT / "data/version3_parts.csv")
+    v1 = pd.read_csv(ROOT / "data/version4_parts.csv")
     for ch, q in v1.groupby("channel"):
         s = pd.read_csv(ROOT / f"splits/grouped_{ch}.csv").drop_duplicates("source_id").merge(q, on="source_id")
         assert len(s) and (s.part_x == s.part_y).all()
@@ -160,3 +160,9 @@ def test_mass_curves_start_near_100(d):
     t = corpus(["measurement_type", "values", "source_id"])
     first = t[(t.measurement_type == "tga") & t.source_id.isin(["dsc_pepp_env", "dsc_cups"])]["values"].map(lambda v: v[0])
     assert first.between(95, 105).all()
+
+
+def test_every_diffraction_record_has_a_type():
+    d, t = corpus(), pd.read_csv(ROOT / "data/diffraction_type.csv")
+    assert set(t.record_id) == set(d.record_id[d.measurement_type == "xrd"]) and t.record_id.is_unique
+    assert set(t.method) <= {"powder", "grazing incidence", "single crystal", "not stated"}

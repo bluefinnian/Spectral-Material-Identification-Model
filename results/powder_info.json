@@ -1,0 +1,57 @@
+{
+ "classes": [
+  "Al (fcc)",
+  "Cu",
+  "HDPE",
+  "Ni superalloy",
+  "PLA",
+  "PP",
+  "PU",
+  "alpha-Ti",
+  "austenite",
+  "beta-Ti",
+  "cellulose",
+  "iron oxide",
+  "martensite/bainite"
+ ],
+ "dev_records": 159,
+ "dev_sources": 20,
+ "records": [
+  {
+   "method": "grazing incidence",
+   "specimen": "not stated",
+   "n": 1
+  },
+  {
+   "method": "grazing incidence",
+   "specimen": "solid",
+   "n": 4
+  },
+  {
+   "method": "not stated",
+   "specimen": "not stated",
+   "n": 193
+  },
+  {
+   "method": "not stated",
+   "specimen": "solid",
+   "n": 323
+  },
+  {
+   "method": "powder",
+   "specimen": "not stated",
+   "n": 28
+  },
+  {
+   "method": "powder",
+   "specimen": "powder",
+   "n": 1362
+  },
+  {
+   "method": "powder",
+   "specimen": "solid",
+   "n": 1095
+  }
+ ],
+ "single_crystal_records": 0
+}

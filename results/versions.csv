@@ -1,11 +1,25 @@
-channel,tested_on,records,sources,method,trained_on_old,trained_on_new,gain,gain_lo,gain_hi,train_records_old,train_records_new,train_sources_old,train_sources_new
-dsc,held-out sources of version 2,97,11,search,0.5979,0.5979,0.0,0.0,0.0,557,629,35,36
-dsc,held-out sources of version 2,97,11,model,0.7629,0.7526,-0.0103,-0.033,0.0,557,629,35,36
-dsc,all,97,11,search,0.5979,0.5979,0.0,0.0,0.0,557,629,35,36
-dsc,all,97,11,model,0.7629,0.7526,-0.0103,-0.033,0.0,557,629,35,36
-infrared,held-out sources of version 2,3279,39,search,0.8158,0.8185,0.0027,0.0009,0.0066,13328,13410,60,63
-infrared,held-out sources of version 2,3279,39,model,0.7621,0.76,-0.0021,-0.0057,0.0042,13328,13410,60,63
-infrared,held-out sources added in version 3,25,2,search,0.44,0.4,-0.04,-0.12,0.0,13328,13410,60,63
-infrared,held-out sources added in version 3,25,2,model,0.32,0.28,-0.04,-0.12,0.0,13328,13410,60,63
-infrared,all,3304,41,search,0.813,0.8154,0.0024,0.0006,0.0061,13328,13410,60,63
-infrared,all,3304,41,model,0.7588,0.7564,-0.0024,-0.006,0.0037,13328,13410,60,63
+channel,what,records,sources,old,new,gain_lo,gain_hi
+infrared,search,3335,47,0.8192,0.821,0.0006,0.0045
+infrared,model,3335,47,0.758,0.776,-0.0005,0.0566
+infrared,answers,3335,47,0.7493,0.752,,
+infrared,right when it answers,3335,47,0.9852,0.9896,,
+infrared,wrong names,3335,47,37.0,26.0,,
+infrared,materials it may not name: names one anyway,932,40,0.2639,0.279,,
+raman,search,490,8,0.6918,0.6755,-0.0327,0.0
+raman,model,490,8,0.751,0.7673,-0.0077,0.0393
+raman,answers,490,8,0.5041,0.502,,
+raman,right when it answers,490,8,0.9798,0.9878,,
+raman,wrong names,490,8,5.0,3.0,,
+raman,materials it may not name: names one anyway,1168,8,0.1053,0.083,,
+reflectance,search,42,3,0.7619,0.7619,0.0,0.0
+reflectance,model,42,3,0.6905,0.6905,0.0,0.0
+reflectance,answers,42,3,0.4048,0.4048,,
+reflectance,right when it answers,42,3,0.9412,0.9412,,
+reflectance,wrong names,42,3,1.0,1.0,,
+reflectance,materials it may not name: names one anyway,1357,2,0.0228,0.0228,,
+dsc,search,120,16,0.625,0.625,0.0,0.0
+dsc,model,120,16,0.775,0.7917,-0.0323,0.0684
+dsc,answers,120,16,0.0333,0.0417,,
+dsc,right when it answers,120,16,1.0,1.0,,
+dsc,wrong names,120,16,0.0,0.0,,
+dsc,materials it may not name: names one anyway,57,14,0.0,0.0,,

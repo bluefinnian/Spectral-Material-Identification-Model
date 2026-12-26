@@ -1,0 +1,174 @@
+{
+ "papers": {
+  "stated": 175,
+  "groups": 93,
+  "named": 99,
+  "same": 86,
+  "agreement": 0.8686868686868687,
+  "interval_95": [
+   0.7789181286549708,
+   0.9444444444444444
+  ],
+  "cannot_tell": 76,
+  "cannot_tell_share": 0.4342857142857143,
+  "cannot_tell_interval_95": [
+   0.34103093438353554,
+   0.5202027500437906
+  ],
+  "plastics": {
+   "stated": 55,
+   "groups": 35,
+   "named": 28,
+   "same": 17,
+   "agreement": 0.6071428571428571,
+   "interval_95": [
+    0.41379310344827586,
+    0.8260869565217391
+   ],
+   "cannot_tell": 27,
+   "cannot_tell_share": 0.4909090909090909,
+   "cannot_tell_interval_95": [
+    0.32,
+    0.6558336239972095
+   ]
+  },
+  "metals": {
+   "stated": 120,
+   "groups": 58,
+   "named": 71,
+   "same": 69,
+   "agreement": 0.971830985915493,
+   "interval_95": [
+    0.9193439407149084,
+    1.0
+   ],
+   "cannot_tell": 49,
+   "cannot_tell_share": 0.4083333333333333,
+   "cannot_tell_interval_95": [
+    0.29726486486486486,
+    0.5164002732240437
+   ]
+  },
+  "by_class": {
+   "cleavage": {
+    "stated": 10,
+    "groups": 4,
+    "named": 6,
+    "same": 6,
+    "agreement": 1.0,
+    "interval_95": [
+     1.0,
+     1.0
+    ],
+    "cannot_tell": 4,
+    "cannot_tell_share": 0.4,
+    "cannot_tell_interval_95": [
+     0.14285714285714285,
+     0.6666666666666666
+    ]
+   },
+   "dimple": {
+    "stated": 27,
+    "groups": 19,
+    "named": 17,
+    "same": 16,
+    "agreement": 0.9411764705882353,
+    "interval_95": [
+     0.8,
+     1.0
+    ],
+    "cannot_tell": 10,
+    "cannot_tell_share": 0.37037037037037035,
+    "cannot_tell_interval_95": [
+     0.16,
+     0.5626041666666666
+    ]
+   },
+   "fatigue": {
+    "stated": 61,
+    "groups": 29,
+    "named": 37,
+    "same": 37,
+    "agreement": 1.0,
+    "interval_95": [
+     1.0,
+     1.0
+    ],
+    "cannot_tell": 24,
+    "cannot_tell_share": 0.39344262295081966,
+    "cannot_tell_interval_95": [
+     0.2221813725490196,
+     0.5798007246376811
+    ]
+   },
+   "intergranular": {
+    "stated": 22,
+    "groups": 13,
+    "named": 11,
+    "same": 10,
+    "agreement": 0.9090909090909091,
+    "interval_95": [
+     0.7,
+     1.0
+    ],
+    "cannot_tell": 11,
+    "cannot_tell_share": 0.5,
+    "cannot_tell_interval_95": [
+     0.23529411764705882,
+     0.7368421052631579
+    ]
+   },
+   "polymer_brittle": {
+    "stated": 31,
+    "groups": 25,
+    "named": 16,
+    "same": 11,
+    "agreement": 0.6875,
+    "interval_95": [
+     0.43727678571428574,
+     0.9333333333333333
+    ],
+    "cannot_tell": 15,
+    "cannot_tell_share": 0.4838709677419355,
+    "cannot_tell_interval_95": [
+     0.2962418300653595,
+     0.6668918918918917
+    ]
+   },
+   "polymer_ductile": {
+    "stated": 24,
+    "groups": 16,
+    "named": 12,
+    "same": 6,
+    "agreement": 0.5,
+    "interval_95": [
+     0.16666666666666666,
+     0.8181818181818182
+    ],
+    "cannot_tell": 12,
+    "cannot_tell_share": 0.5,
+    "cannot_tell_interval_95": [
+     0.24975000000000003,
+     0.7409722222222219
+    ]
+   }
+  }
+ },
+ "steel deposit": {
+  "stated": 182,
+  "groups": 10,
+  "named": 148,
+  "same": 148,
+  "agreement": 1.0,
+  "interval_95": [
+   1.0,
+   1.0
+  ],
+  "cannot_tell": 34,
+  "cannot_tell_share": 0.18681318681318682,
+  "cannot_tell_interval_95": [
+   0.0697375415282392,
+   0.3112827283650487
+  ]
+ }
+}

@@ -15,6 +15,8 @@ from .vocab import classify, grade
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW, OUT = ROOT / "data/raw", ROOT / "corpus"
+_fix = pd.read_csv(ROOT / "data/label_proposals.csv")  # {record: (new label or None, reason)}, worked out by ident/label_check.py
+LABEL_FIXES = {r.record_id: (r.new_label if r.action == "relabel" else None, r.reason) for r in _fix.itertuples()}
 MAX_POINTS = 8192  # longer curves are thinned by an integer stride; n_points_raw records the original length
 
 F = pa.field
@@ -25,7 +27,7 @@ SCHEMA = pa.schema([
     F("simulated_flag", pa.bool_()), F("retrieved_at", pa.string()),
     # beyond the requested columns: what is needed to read the numbers and to group splits honestly
     F("material_raw", pa.string()),       # label exactly as the source gives it
-    F("label_basis", pa.string()),        # known_material | library_match | expert_assignment
+    F("label_basis", pa.string()),        # known_material | library_match | expert_assignment | relabelled | doubtful
     F("components", pa.string()),         # JSON {component: weight %} for real mixtures, else null
     F("mixture_kind", pa.string()),       # polymer_blend | filled_polymer | plastic_in_substrate | null
     F("axis_unit", pa.string()), F("value_kind", pa.string()),
@@ -253,6 +255,13 @@ class Sink:
                 lab, fam = better, "polymer"
         rid = f"{self.sid}:{h}"
         self.seen[h] = rid
+        if rid in LABEL_FIXES:  # the spectrum shows another plastic than the source's name; that name stays in material_raw
+            new, reason = LABEL_FIXES[rid]
+            if new:
+                lab, basis, g = classify(new)[0], "relabelled", None
+            else:
+                basis = "doubtful"
+            cond = {**(cond or {}), "label_of_source_contradicted": reason}
         cond = {a: (None if isinstance(b, float) and b != b else b) for a, b in (cond or {}).items()}
         if mtype == "dsc":
             cond = {**dict.fromkeys(DSC_FIELDS), **cond}
@@ -294,7 +303,7 @@ def build(sid, force=False):
 
 
 def main(argv):
-    from . import adapters, deposits, literature, papers, simulate, version4  # noqa: F401  registers every adapter
+    from . import adapters, deposits, literature, papers, simulate, version4, version5  # noqa: F401  registers every adapter
     if (ROOT / "agents/private.py").exists():  # sources that stay out of the public repo
         from . import private  # noqa: F401
     force, ids = "--force" in argv, [a for a in argv if not a.startswith("-")]

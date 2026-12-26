@@ -1,0 +1,202 @@
+record_id,source_id,material_raw,method,specimen,lines_rank,lines_answer,lines_best,elements_rank,elements_answer,elements_best
+feldspar_vtir:e138595a685f469475e5,feldspar_vtir,oligoclase,powder,powder,2,ABSTAIN,Tsaregorodtsevite,1,ABSTAIN,Albite
+feldspar_vtir:5dce8f24b077db1282bf,feldspar_vtir,quartz,powder,powder,0,ABSTAIN,Berlinite,1,ABSTAIN,Si O2
+feldspar_vtir:e28be1dc7ec564cd0171,feldspar_vtir,oligoclase,powder,powder,1,ABSTAIN,Oligoclase,1,Oligoclase,Oligoclase
+feldspar_vtir:64d9fc5eff307292df31,feldspar_vtir,microcline,powder,powder,1,ABSTAIN,K (Al Si3 O8),1,ABSTAIN,K (Al Si3 O8)
+feldspar_vtir:c4d8ac5de158f1a313ee,feldspar_vtir,albite,powder,powder,1,ABSTAIN,Albite,1,Albite,Albite
+feldspar_vtir:cbe97fac1e55977647e7,feldspar_vtir,labradorite,powder,powder,1,ABSTAIN,Albite,1,ABSTAIN,Albite
+feldspar_vtir:a80b01b4550938b4eea9,feldspar_vtir,bytownite,powder,powder,1,ABSTAIN,Bytownite,1,Bytownite,Bytownite
+feldspar_vtir:6ac409e2b121da17dbde,feldspar_vtir,albite,powder,powder,1,ABSTAIN,Albite,1,Albite,Albite
+mnhn:a81f0b3bd5b113d2daf2,mnhn,Actinolite,powder,powder,1,ABSTAIN,Tremolite,1,ABSTAIN,Tremolite
+mnhn:250bcfba7b06c745f91f,mnhn,Actinolite,powder,powder,1,ABSTAIN,Tremolite,1,ABSTAIN,Tremolite
+mnhn:5187e54dca177634f389,mnhn,Aegirine,powder,powder,0,ABSTAIN,FePH5CO4,0,ABSTAIN,Plombierite
+mnhn:78dbdbdcf389d34e6247,mnhn,Albite,powder,powder,1,ABSTAIN,Albite,1,Albite,Albite
+mnhn:f8a1be0d59ea7160957a,mnhn,Albite,powder,powder,1,ABSTAIN,Albite,1,Albite,Albite
+mnhn:d4dde4e0160e093abee5,mnhn,Almandine,powder,powder,7,ABSTAIN,MgSiO3,1,Almandine,Almandine
+mnhn:a532ca0d4d1f36df568b,mnhn,Alunite,powder,powder,2,ABSTAIN,Gorceixite,1,Alunite,Alunite
+mnhn:07248a3d1a87f24087b6,mnhn,Analcime,powder,powder,0,ABSTAIN,Chabazite-Ca,2,Chabazite-Na,Chabazite-Na
+mnhn:94dbc916cd7b7775a1d0,mnhn,Anatase,powder,powder,1,ABSTAIN,TiO2 anatase,1,TiO2 anatase,TiO2 anatase
+mnhn:bdcde7656a1625417411,mnhn,Andalusite,powder,powder,1,ABSTAIN,Andalusite,1,Andalusite,Andalusite
+mnhn:eea3818e4d0ef2d42adc,mnhn,Andradite,powder,powder,1,ABSTAIN,Ca3 (Al1.3325 Fe.6675) Si3 O12,1,ABSTAIN,Andradite
+mnhn:a29ac98c01d02b178f32,mnhn,Anglesite,powder,powder,1,ABSTAIN,Anglesite,1,Anglesite,Anglesite
+mnhn:4c36e57728001a81baad,mnhn,Anglesite,powder,powder,1,ABSTAIN,Anglesite,1,Anglesite,Anglesite
+mnhn:f659d3c8499bad6f9f18,mnhn,Anhydrite,powder,powder,1,ABSTAIN,Anhydrite,1,Anhydrite,Anhydrite
+mnhn:7534de2531c40654e075,mnhn,Anhydrite,powder,powder,1,ABSTAIN,Anhydrite,1,Anhydrite,Anhydrite
+mnhn:e30e7977d34d1d43582d,mnhn,Anhydrite,powder,powder,0,ABSTAIN,Ag3.5 S I,1,ABSTAIN,Anhydrite
+mnhn:7f9ee222eeefd6542e96,mnhn,Anorthite,powder,powder,1,ABSTAIN,Anorhtite sodian,1,ABSTAIN,Anorthite
+mnhn:940a9710fc2b1eba5066,mnhn,Anorthoclase,powder,powder,1,ABSTAIN,Anorthoclase,1,Anorthoclase,Anorthoclase
+mnhn:cd11181714a56338276a,mnhn,Anthophyllite,powder,powder,0,ABSTAIN,Na2.01Ru3O6,0,ABSTAIN,Magadiite
+mnhn:d149f6d58deee4b19b1a,mnhn,Apatite,powder,powder,0,ABSTAIN,Britholite-(Gd),0,ABSTAIN,La5Si4
+mnhn:f0084f4132b0be2eaa45,mnhn,Apatite,powder,powder,0,ABSTAIN,Britholite-(Gd),0,ABSTAIN,Si O2
+mnhn:640f87a93d74c8934558,mnhn,Apatite,powder,powder,0,ABSTAIN,Britholite-(Gd),0,ABSTAIN,La5Si4
+mnhn:70ca4cea28d09d3e4bf5,mnhn,Apatite,powder,powder,0,ABSTAIN,Britholite-(Gd),0,ABSTAIN,La5Si4
+mnhn:cbc0573c4e78ce901f2f,mnhn,Apophyllite,powder,powder,0,ABSTAIN,Ba (Al Si O4)2,0,ABSTAIN,Si O2
+mnhn:d532b764da45c4404961,mnhn,Aragonite,powder,powder,1,ABSTAIN,Aragonite,1,Aragonite,Aragonite
+mnhn:625404a59786518b8ebd,mnhn,Aragonite,powder,powder,1,ABSTAIN,CaCO3,1,CaCO3,CaCO3
+mnhn:bd99f990f2c6a281471a,mnhn,Aragonite,powder,powder,1,ABSTAIN,Aragonite,1,Aragonite,Aragonite
+mnhn:ef0b31c00e3c1f57495d,mnhn,Aragonite,powder,powder,1,ABSTAIN,CaCO3,1,CaCO3,CaCO3
+mnhn:6ca01ed0ddac4343fc58,mnhn,Augite,powder,powder,1,ABSTAIN,Ca.89 Mg1.11 Si1.98 O6,1,ABSTAIN,Ca.89 Mg1.11 Si1.98 O6
+mnhn:4d44e46922037c46dfb9,mnhn,Autunite,powder,powder,0,ABSTAIN,potassium tetracyano-octa-μ3-seleno-di-seleno-octahedro-hexarhenate(III),0,ABSTAIN,Cs4 (O2)3
+mnhn:bd358d42cd011a565b30,mnhn,Beryl,powder,powder,1,ABSTAIN,Beryl,1,Beryl,Beryl
+mnhn:8842eacbcfc08fbbf6fb,mnhn,Biotite,powder,powder,4,ABSTAIN,Cs2Na2V2W4O25,1,ABSTAIN,Biotite
+mnhn:7086df976248acfcdc46,mnhn,Boracite,powder,powder,1,ABSTAIN,Boracite,1,ABSTAIN,Boracite
+mnhn:1057dc30d33703bef85a,mnhn,Brookite,powder,powder,1,ABSTAIN,Brookite,1,Brookite,Brookite
+mnhn:b2aa0f9b9ccc954cd884,mnhn,Brucite,powder,powder,0,ABSTAIN,C,1,ABSTAIN,Brucite
+mnhn:d4b82aa3a2cdb67d1c58,mnhn,Brucite,powder,powder,0,ABSTAIN,Sr1.32 (Mn0.677) (Mn0.149 Cu0.174) O3,1,ABSTAIN,Brucite
+mnhn:31243e64cadb5b7eaefc,mnhn,Calcite,powder,powder,3,ABSTAIN,Ca (C O3),2,ABSTAIN,Ca (C O3)
+mnhn:ca49e96d47307d7cd2a9,mnhn,Calcite,powder,powder,0,ABSTAIN,Ba3 W O6,7,ABSTAIN,Supercubane
+mnhn:520d45ec0f15014d7214,mnhn,Calcite,powder,powder,1,ABSTAIN,Calcite,1,Calcite,Calcite
+mnhn:6f316d543d0f6622a769,mnhn,Cassiterite,powder,powder,1,ABSTAIN,Cassiterite,1,ABSTAIN,Cassiterite
+mnhn:80d10a2aa97f8b34cc59,mnhn,Celestine,powder,powder,1,ABSTAIN,Celestine,1,Celestine,Celestine
+mnhn:ad4f6febe5705b1d5cf0,mnhn,Celsian,powder,powder,1,ABSTAIN,celsian,1,ABSTAIN,celsian
+mnhn:69eb5816ab95c99d69eb,mnhn,Cerussite,powder,powder,1,ABSTAIN,Cerussite,1,Cerussite,Cerussite
+mnhn:0b43ecc0678497061372,mnhn,Cerussite,powder,powder,1,ABSTAIN,Cerussite,1,Cerussite,Cerussite
+mnhn:406cd87cf603e25e65e7,mnhn,Cerussite,powder,powder,1,ABSTAIN,Cerussite,1,Cerussite,Cerussite
+mnhn:80505910c084964ef69f,mnhn,Cerussite,powder,powder,1,ABSTAIN,Cerussite,1,Cerussite,Cerussite
+mnhn:f36d7705f0b337a19342,mnhn,Chalcopyrite,powder,powder,0,ABSTAIN,Sinnerite,1,ABSTAIN,Chalcopyrite
+mnhn:738f86144813061544b3,mnhn,Chromite,powder,powder,0,ABSTAIN,Magnesiosadanagaite,0,ABSTAIN,NiH2O2
+mnhn:4406b8a42cde0f8313cf,mnhn,Chrysoberyl,powder,powder,1,ABSTAIN,Chrysoberyl,1,Chrysoberyl,Chrysoberyl
+mnhn:b2003ba894b0278c17e4,mnhn,Chrysoberyl,powder,powder,0,ABSTAIN,Beryl,0,ABSTAIN,Beryllium
+mnhn:6632f31974ee0d7cedeb,mnhn,Clinochlore,powder,powder,0,ABSTAIN,Rhomboclase,10,ABSTAIN,Si O2
+mnhn:bfeeb7e9e3c9d2582762,mnhn,Colemanite,powder,powder,1,ABSTAIN,Colemanite,1,Colemanite,Colemanite
+mnhn:b851e186a812e13433fa,mnhn,Columbite,powder,powder,2,ABSTAIN,Manganotantalite,1,ABSTAIN,Nb2FeO6
+mnhn:e2d83be9f0e7bd02bd59,mnhn,Cordierite,powder,powder,1,ABSTAIN,Cordierite,1,ABSTAIN,Cordierite
+mnhn:faa45b7c66c5657ea59e,mnhn,Covellite,powder,powder,1,ABSTAIN,Covellite,1,Covellite,Covellite
+mnhn:ef510826ef98e5af4658,mnhn,Crandallite,powder,powder,0,ABSTAIN,Wavellite,0,ABSTAIN,Wavellite
+mnhn:b4637ca7ad89749b77e4,mnhn,Cristobalite,powder,powder,3,ABSTAIN,AlPO4,2,ABSTAIN,SiO2
+mnhn:9c612873e7c6d39438b7,mnhn,Cryolite,powder,powder,1,ABSTAIN,Cryolite,1,Cryolite,Cryolite
+mnhn:29898c5d807e99836b26,mnhn,Cryptomelane,powder,powder,1,ABSTAIN,Coronadite,7,ABSTAIN,Potassium manganese oxide (1.33/8/16)
+mnhn:04751a80d7b58f37def6,mnhn,Cuprite,powder,powder,0,ABSTAIN,NbO,1,ABSTAIN,Cuprite
+mnhn:0901ad283bcac2e0bd26,mnhn,Danburite,powder,powder,1,ABSTAIN,Danburite,1,Danburite,Danburite
+mnhn:43ff18507413eef539cd,mnhn,Diaspore,powder,powder,1,ABSTAIN,Diaspore,1,Diaspore,Diaspore
+mnhn:1f688c6cc95c68b051e1,mnhn,Dickite,powder,powder,0,ABSTAIN,Na0.364 Mn O2 (H2 O)0.544,0,ABSTAIN,Magadiite
+mnhn:0dc3e08a7e5c5cacf545,mnhn,Dioptase,powder,powder,1,ABSTAIN,Dioptase,1,Dioptase,Dioptase
+mnhn:3c5fbfac6dffbbab16c5,mnhn,Dolomite,powder,powder,1,ABSTAIN,CaMgC2O6,1,ABSTAIN,CaMgC2O6
+mnhn:73299c58754e3197d542,mnhn,Enstatite,powder,powder,0,ABSTAIN,B2O,0,ABSTAIN,Si O2
+mnhn:8fd3997b1e23311811c6,mnhn,Enstatite,powder,powder,1,ABSTAIN,Orthopyroxene,1,Enstatite,Enstatite
+mnhn:fa0075d6450481e0239c,mnhn,Epidote,powder,powder,1,ABSTAIN,Ca2 Al2 Fe (Si O4)3 (O H),1,Ca2 Al2 Fe (Si O4)3 (O H),Ca2 Al2 Fe (Si O4)3 (O H)
+mnhn:ecc8862fa72f47abd7ad,mnhn,Fluorite,powder,powder,6,ABSTAIN,Ce11O20,1,ABSTAIN,Fluorite
+mnhn:27ae60984fa94ffc82ae,mnhn,Fluorite,powder,powder,7,ABSTAIN,Ce11O20,1,ABSTAIN,Fluorite
+mnhn:e2fdf846c2e33862d4fc,mnhn,Franklinite,powder,powder,0,ABSTAIN,Fe3O4,4,ABSTAIN,Fe3O4
+mnhn:6fb1dbd4d3d4ca30dfd3,mnhn,Galena,powder,powder,6,ABSTAIN,Ba2 Y (Re O6),1,Galena,Galena
+mnhn:a67fa3ee1979936973ef,mnhn,Gibbsite,powder,powder,1,ABSTAIN,Gibbsite,1,ABSTAIN,Gibbsite
+mnhn:b0060e7b7b81696a5126,mnhn,Glauconite,powder,powder,1,ABSTAIN,Glauconite,1,Glauconite,Glauconite
+mnhn:3d1caeb5a657d1265a58,mnhn,Glauconite,powder,powder,0,ABSTAIN,Quartz low,0,ABSTAIN,Quartz low
+mnhn:9a17c6e2d29c1d9f2121,mnhn,Goethite,powder,powder,1,ABSTAIN,Goethite,1,ABSTAIN,Goethite
+mnhn:29b27efed1b2cff083b3,mnhn,Goethite,powder,powder,1,ABSTAIN,Goethite,1,Goethite,Goethite
+mnhn:7367c2a7b27ff7bf5dd9,mnhn,Grossular,powder,powder,2,ABSTAIN,Hydroxyapophyllite,0,ABSTAIN,Si O2
+mnhn:174ae291950bca9f9fc9,mnhn,Gypsum,powder,powder,1,ABSTAIN,Gypsum,1,ABSTAIN,Gypsum
+mnhn:3eba3969bef67f64b6a3,mnhn,Gypsum,powder,powder,1,ABSTAIN,Gypsum (deuterated),1,Gypsum (deuterated),Gypsum (deuterated)
+mnhn:7e751d80a86d0f5b554a,mnhn,Halloysite,powder,powder,0,ABSTAIN,Grossular,5,ABSTAIN,Magadiite
+mnhn:19383999ed95e817c760,mnhn,Hambergite,powder,powder,1,ABSTAIN,Hambergite,1,Hambergite,Hambergite
+mnhn:e6c6f077d3e318f48745,mnhn,Hematite,powder,powder,1,ABSTAIN,Hematite,1,ABSTAIN,Hematite
+mnhn:a2bf5a8e03979a3871d0,mnhn,Herderite,powder,powder,1,ABSTAIN,Hydroxyl-herderite,1,ABSTAIN,Hydroxyl-herderite
+mnhn:72e8abb52ef0eba70009,mnhn,Heulandite,powder,powder,1,ABSTAIN,Na8 (Al6 Si30 O72) (H2 O)9.04,1,ABSTAIN,Na8 (Al6 Si30 O72) (H2 O)9.04
+mnhn:c57c8d35631402428525,mnhn,Hyalophane,powder,powder,0,ABSTAIN,Hydrogen titanium niobium oxide,1,ABSTAIN,Stilbite-Na
+mnhn:700f97212eb62b4e1dca,mnhn,Hypersthene,powder,powder,1,ABSTAIN,Enstatite,1,ABSTAIN,Enstatite
+mnhn:d8bf01f6e70d573c9196,mnhn,Illite,powder,powder,1,ABSTAIN,Sanidine,2,ABSTAIN,K (Al Si3 O8)
+mnhn:0dd9ace47285f93a0d9e,mnhn,Ilmenite,powder,powder,6,ABSTAIN,Hematite,4,ABSTAIN,Hematite
+mnhn:c41050a1a484c2403e07,mnhn,Jadeite,powder,powder,0,ABSTAIN,Tremolite,0,ABSTAIN,Makatite
+mnhn:600d63cd1bada42e4a24,mnhn,Kaolinite,powder,powder,0,ABSTAIN,Na0.364 Mn O2 (H2 O)0.544,0,ABSTAIN,Si O2
+mnhn:539145cf02ae0da20fa2,mnhn,Kaolinite,powder,powder,0,ABSTAIN,Na0.364 Mn O2 (H2 O)0.544,5,ABSTAIN,Magadiite
+mnhn:2d7a3990398b50f36299,mnhn,Kyanite,powder,powder,0,ABSTAIN,Staurolite,0,ABSTAIN,(Li0.55 Na0.45) Mn4 (Si5 O14 (O H))
+mnhn:0dcda9c24be012cf8e15,mnhn,Labradorite,powder,powder,0,ABSTAIN,Uvarovite,0,ABSTAIN,Hibschite
+mnhn:baf3a5aec5612a215113,mnhn,Laumontite,powder,powder,1,ABSTAIN,Laumontite,1,Laumontite,Laumontite
+mnhn:4b3456689383083b3cab,mnhn,Lazulite,powder,powder,1,ABSTAIN,Lazulite,1,Lazulite,Lazulite
+mnhn:1010baaed109ac77b390,mnhn,Lazurite,powder,powder,0,ABSTAIN,Lazulite,0,ABSTAIN,NaS
+mnhn:7122109d61d371eee67d,mnhn,Lepidocrocite,powder,powder,1,ABSTAIN,Lepidocrocite,1,ABSTAIN,Lepidocrocite
+mnhn:69c9ef71adf2857e42b4,mnhn,Leucite,powder,powder,0,ABSTAIN,Hemimorphite,0,ABSTAIN,SiO2
+mnhn:fd65643d08d49ce68d9e,mnhn,Linarite,powder,powder,1,ABSTAIN,Pb Cu (S O4) (O H)2,1,Pb Cu (S O4) (O H)2,Pb Cu (S O4) (O H)2
+mnhn:2bd842dcc8e652753375,mnhn,Maghemite,powder,powder,0,ABSTAIN,Hematite,5,ABSTAIN,Hematite
+mnhn:0b4d2bb2c54388ee566a,mnhn,Magnetite,powder,powder,0,ABSTAIN,Fe3O4,3,Fe3O4,Fe3O4
+mnhn:e412f68a8b32022e0147,mnhn,Magnetite,powder,powder,0,ABSTAIN,Fe3O4,3,Fe3O4,Fe3O4
+mnhn:4a531648598d2e016bd0,mnhn,Manganite,powder,powder,2,ABSTAIN,Grossular,1,Manganite,Manganite
+mnhn:7fe157cdf1491da37fe4,mnhn,Microcline,powder,powder,1,ABSTAIN,K (Al Si3 O8),1,ABSTAIN,K (Al Si3 O8)
+mnhn:340575175a138f565f84,mnhn,Mimetite,powder,powder,2,ABSTAIN,Clinomimetite,2,Clinomimetite,Clinomimetite
+mnhn:639cae8ec5d307757b18,mnhn,Monazite,powder,powder,3,ABSTAIN,NdPO4,1,Monazite,Monazite
+mnhn:dc2d760870d482748c7b,mnhn,Montmorillonite,powder,powder,0,ABSTAIN,Cs2Na2V2W4O25,2,ABSTAIN,Ca6Al12O71.04
+mnhn:5bcb4ed421439693e3f9,mnhn,Muscovite,powder,powder,0,ABSTAIN,Na0.3 Ni O2 (D2 O)1.3,3,ABSTAIN,Si O2
+mnhn:841baf09db96bb6b6a6d,mnhn,Oligoclase,powder,powder,2,ABSTAIN,Tsaregorodtsevite,1,ABSTAIN,Albite
+mnhn:87f2d04fb96d4bddad71,mnhn,Olivine,powder,powder,1,ABSTAIN,Olivine,1,ABSTAIN,Forsterite
+mnhn:cfd6b5b1e9b3f284b8cd,mnhn,Orthoclase,powder,powder,1,ABSTAIN,Orthoclase,1,Orthoclase,Orthoclase
+mnhn:0b5ab26ce521f0bd9550,mnhn,Orthoclase,powder,powder,1,ABSTAIN,(K0.93 Na0.07) (Al Si3 O8),1,ABSTAIN,K (Al Si3 O8)
+mnhn:a3b566759e6a6dee9e06,mnhn,Petalite,powder,powder,2,ABSTAIN,Li (Al Si4 O10),2,ABSTAIN,Li (Al Si4 O10)
+mnhn:574ded558fa8b335ddbf,mnhn,Phillipsite,powder,powder,1,ABSTAIN,Na0.52Al6Si10H19.04N4.76O41.28,3,ABSTAIN,Chabazite-Ca
+mnhn:f216d8b18ce4bb08afdc,mnhn,Phosgenite,powder,powder,1,ABSTAIN,Phosgenite,1,Phosgenite,Phosgenite
+mnhn:dddcb69b58cc0cab7b99,mnhn,Phosphosiderite,powder,powder,1,ABSTAIN,Strengite,1,Strengite,Strengite
+mnhn:c6802fd719916bc1edd9,mnhn,Portlandite,powder,powder,0,ABSTAIN,C,1,ABSTAIN,Portlandite
+mnhn:f2dffc9c074c7c87e968,mnhn,Prehnite,powder,powder,1,ABSTAIN,Prehnite,1,Prehnite,Prehnite
+mnhn:fc775c7259568bbb42a5,mnhn,Pyrite,powder,powder,1,ABSTAIN,Pyrite,1,ABSTAIN,Pyrite
+mnhn:b820e0205489428106c6,mnhn,Pyrolusite,powder,powder,0,ABSTAIN,Sc Mn4.6 Al7.4,1,ABSTAIN,Pyrolusite
+mnhn:c642817770851e50924a,mnhn,Pyromorphite,powder,powder,3,ABSTAIN,Germanate electrolyte Apatite,1,Pyromorphite,Pyromorphite
+mnhn:a4064092e00feefb051f,mnhn,Pyromorphite,powder,powder,2,ABSTAIN,Germanate electrolyte Apatite,1,Pyromorphite,Pyromorphite
+mnhn:c412b9880fee361de788,mnhn,Pyromorphite,powder,powder,2,ABSTAIN,Germanate electrolyte Apatite,1,Pyromorphite,Pyromorphite
+mnhn:3137df2f505a62961ab3,mnhn,Pyrope,powder,powder,2,ABSTAIN,MgSiO3,2,ABSTAIN,MgSiO3
+mnhn:f25058aad0b428c2c926,mnhn,Pyrophyllite,powder,powder,1,ABSTAIN,Pyrophyllite,1,ABSTAIN,Pyrophyllite
+mnhn:e4c82f4ef5e17e06046a,mnhn,Pyrrhotite,powder,powder,2,ABSTAIN,Pyrrhotite 5C,2,ABSTAIN,Pyrrhotite 5C
+mnhn:af77029614a85cd58b74,mnhn,Quartz,powder,powder,1,ABSTAIN,Si O2,1,ABSTAIN,Si O2
+mnhn:a1bd49f1a67551ea03db,mnhn,Quartz,powder,powder,1,ABSTAIN,Quartz low,1,ABSTAIN,Quartz low
+mnhn:bbe9cb2d589e7f4b64f9,mnhn,Rhodochrosite,powder,powder,3,ABSTAIN,Otavite,1,Rhodochrosite,Rhodochrosite
+mnhn:79a0bacc101fb4559d70,mnhn,Romanechite,powder,powder,1,ABSTAIN,Romanechite,1,Romanechite,Romanechite
+mnhn:707770fb77773946ad7b,mnhn,Sanidine,powder,powder,1,ABSTAIN,Sanidine,1,Sanidine,Sanidine
+mnhn:f6f75323af5ad0a19862,mnhn,Scheelite,powder,powder,1,ABSTAIN,Scheelite,1,Scheelite,Scheelite
+mnhn:2035e9c772ba2b48430a,mnhn,Senarmontite,powder,powder,8,ABSTAIN,FeTeBr7,1,Senarmontite,Senarmontite
+mnhn:82a6494b428097f0d805,mnhn,Siderite,powder,powder,1,ABSTAIN,Siderite,1,Siderite,Siderite
+mnhn:d7fbac70edcf9525d52e,mnhn,Smithsonite,powder,powder,3,ABSTAIN,Siderite,1,Smithsonite,Smithsonite
+mnhn:0990e2b7f12fa1974362,mnhn,Spessartine,powder,powder,8,ABSTAIN,MgSiO3,1,Mn3Al2(SiO4)3,Mn3Al2(SiO4)3
+mnhn:e4e7bdc5e3e315d2470b,mnhn,Sphalerite,powder,powder,0,ABSTAIN,Cu2 Sn S3,2,ABSTAIN,Wurtzite-6H
+mnhn:6298b223c8a8199dbc7c,mnhn,Spinel,powder,powder,3,ABSTAIN,Sr2 (Mn W O6),1,ABSTAIN,Mg Fe.2 Al1.8 O4
+mnhn:9452703983d67d9249ad,mnhn,Spodumene,powder,powder,1,ABSTAIN,Spodumene,1,Spodumene,Spodumene
+mnhn:07bff5f0d4c568313daa,mnhn,Stibiotantalite,powder,powder,1,ABSTAIN,Stibiotantalite,1,Stibiotantalite,Stibiotantalite
+mnhn:4d3a1ffc422e2af9ad69,mnhn,Strontianite,powder,powder,1,ABSTAIN,Strontianite,1,Strontianite,Strontianite
+mnhn:4b49fa27177cb19101c2,mnhn,Talc,powder,powder,0,ABSTAIN,B2O,0,ABSTAIN,Si O2
+mnhn:6420183dc9f65819f974,mnhn,Todorokite,powder,powder,0,ABSTAIN,CoO2,2,ABSTAIN,Birnessite
+mnhn:dc6fc8d44955243266e8,mnhn,Tremolite,powder,powder,1,ABSTAIN,Parvo-mangano-edenite,1,Tremolite,Tremolite
+mnhn:e7eec337dd9e6404113f,mnhn,Ulexite,powder,powder,1,ABSTAIN,Ulexite,1,Ulexite,Ulexite
+mnhn:53d8629705feca3804ec,mnhn,Vanadinite,powder,powder,1,ABSTAIN,Vanadinite,1,Vanadinite,Vanadinite
+mnhn:1c1c98bbda7845c31ea5,mnhn,Variscite,powder,powder,1,ABSTAIN,Variscite,1,ABSTAIN,Variscite
+mnhn:9c026ee1e13c26101c0a,mnhn,Variscite,powder,powder,1,ABSTAIN,Variscite,1,ABSTAIN,Variscite
+mnhn:d3b4e3aae3c54d09f1bc,mnhn,Variscite,powder,powder,1,ABSTAIN,Variscite,1,ABSTAIN,Variscite
+mnhn:5b0b5e353fe69948135d,mnhn,Vermiculite,powder,powder,0,ABSTAIN,Nd2B6(H2O5)3,3,ABSTAIN,Si O2
+mnhn:c3e33620d56f0f025a52,mnhn,Vivianite,powder,powder,0,ABSTAIN,Fe2 Ru (C O)12,0,ABSTAIN,Metavivianite
+mnhn:51f0ca25e6211d165b21,mnhn,Vivianite,powder,powder,0,ABSTAIN,Metavivianite,3,ABSTAIN,Metavivianite
+mnhn:1aea4121baa3fca8a215,mnhn,Wagnerite,powder,powder,1,ABSTAIN,Wagnerite,1,ABSTAIN,Wagnerite
+mnhn:9f8b47730636394ae94a,mnhn,Wavellite,powder,powder,1,ABSTAIN,Wavellite,1,Wavellite,Wavellite
+mnhn:5bfc6f4044b056792eb5,mnhn,Witherite,powder,powder,1,ABSTAIN,Witherite,1,Witherite,Witherite
+mnhn:2e331754ff9657b98996,mnhn,Wollastonite,powder,powder,1,ABSTAIN,Wollastonite,1,Wollastonite,Wollastonite
+mnhn:93bb043e6530e4271c9c,mnhn,Wulfenite,powder,powder,4,ABSTAIN,GdAgS2,1,ABSTAIN,Wulfenite
+mnhn:90253135bef057e4c044,mnhn,Zincite,powder,powder,0,ABSTAIN,Barium lanthanum nickel hexaoxoruthenate(V),1,Zincite,Zincite
+mnhn:918e85ad34c60e909fff,mnhn,Zircon,powder,powder,1,ABSTAIN,Zr (Si0.993 V0.007) O4,1,Zircon,Zircon
+nb_minerals:3399dc0c80e3262cdf4a,nb_minerals,NaNbO3,powder,powder,1,ABSTAIN,NaNbO3,1,ABSTAIN,NaNbO3
+nb_minerals:1b7e501ff2d06a8f3231,nb_minerals,Nb2O5,powder,powder,1,ABSTAIN,Nb12O29,1,Nb12O29,Nb12O29
+nb_minerals:47e2de753c3314e5ed55,nb_minerals,"anatase, Nb-doped",powder,powder,1,ABSTAIN,Li0.026 Ti O2,1,from D:/DATA/Gsas/Acidexp/finalsite/24FSITE-016A.EXP,from D:/DATA/Gsas/Acidexp/finalsite/24FSITE-016A.EXP
+nb_minerals:16e07b70deaaf44abeb7,nb_minerals,"anatase, Nb-doped",powder,powder,1,ABSTAIN,Li0.026 Ti O2,1,Ti O2,Ti O2
+nb_minerals:055f5bec8f2142c19944,nb_minerals,"anatase, Nb-doped",powder,powder,1,ABSTAIN,TiO2 anatase,1,TiO2 anatase,TiO2 anatase
+nb_minerals:ef6be6cfe3d4d80f11ab,nb_minerals,"cerianite, Nb-doped",powder,powder,0,ABSTAIN,(Lu3 S4).75,1,Cerianite,Cerianite
+nb_minerals:84726d561e75f498ac05,nb_minerals,"goethite, Nb-doped",powder,powder,1,ABSTAIN,Goethite,1,Goethite,Goethite
+nb_minerals:ebea101f8879179f9f74,nb_minerals,"hematite, Nb-doped",powder,powder,2,ABSTAIN,TiNiO3,1,Hematite,Hematite
+nb_minerals:df4a848133a4b991fa5a,nb_minerals,"rutile, Nb-doped",powder,powder,1,ABSTAIN,Ti O2,1,Ti O2,Ti O2
+pmc_10113222:bb8fec717eebf33cbfda,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,Sr2LiSi3,0,ABSTAIN,Cesium
+pmc_10113222:cde32399bf4e647c4184,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,FeSbPt,0,ABSTAIN,Cesium
+pmc_10113222:b82b894b9471dd9e9ff2,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,RbTlCl2,0,ABSTAIN,Cesium
+pmc_10113222:cceb52d28926468c6ea0,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,RbTlCl2,0,ABSTAIN,Cesium
+pmc_10113222:9653a2cb51e02ca3496d,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,K2RbBiI6,0,ABSTAIN,Cesium
+pmc_10113222:4b4f05d4e34fd7d99c62,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,HF,0,ABSTAIN,CsI
+pmc_10113222:a9e8d10e800e56593d59,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,Ga5Ag13,0,ABSTAIN,CsI
+pmc_10113222:f17e98f4b9dd23a967e2,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,NaPrF4,0,ABSTAIN,Cesium
+pmc_10113222:dece62ee3f865ac50275,pmc_10113222,CsPbI3,not stated,not stated,0,ABSTAIN,CdPS3,0,ABSTAIN,H
+pmc_10345010:9ed5405fc6190f46a3a1,pmc_10345010,Bi2WO6,not stated,not stated,0,ABSTAIN,Ce11O20,0,ABSTAIN,Bi2O3
+pmc_10345010:0ddf504a65c4d75f753e,pmc_10345010,BiOBr,not stated,not stated,1,ABSTAIN,BiBrO,1,BiBrO,BiBrO
+pmc_10345010:e2896baf0788ff760a85,pmc_10345010,BaTiO3,not stated,not stated,5,ABSTAIN,Barium lanthanum nickel hexaoxoruthenate(V),1,BaTiO3,BaTiO3
+pmc_10345010:5dfca458d23a8ac7fc22,pmc_10345010,C3N4,not stated,not stated,0,ABSTAIN,Ca12Co5.908O15.912,0,ABSTAIN,N2
+pmc_10345010:df5a2425fb28b750caad,pmc_10345010,BiVO4,not stated,not stated,1,ABSTAIN,Clinobisvanite,1,Clinobisvanite,Clinobisvanite
+pmc_10345010:957ea17ec46c49ca575f,pmc_10345010,ZnO,not stated,not stated,1,ABSTAIN,(Zn0.914 Li0.086) O0.957,1,Zn O,Zn O
+seidb:2f24c116b72fcd87332d,seidb,CH3COOLi (lithium acetate),not stated,not stated,0,ABSTAIN,Na2Th(SO6)3,0,ABSTAIN,HC
+seidb:248605c1f30ecfa04408,seidb,Li2CO3 (lithium carbonate),not stated,not stated,1,ABSTAIN,Zabuyelite,1,Zabuyelite,Zabuyelite
+seidb:901e0c25732e8979bc23,seidb,6LiF (lithium fluoride),not stated,not stated,0,ABSTAIN,Zvyagintsevite,2,ABSTAIN,LiH
+seidb:705d75f7d6ab330f2177,seidb,7LiF (lithium fluoride),not stated,not stated,8,ABSTAIN,LiH,2,ABSTAIN,LiH
+seidb:52b52d73562d0ea796d8,seidb,LiH (lithium hydride),not stated,not stated,2,ABSTAIN,CrC,1,Lithium hydride,Lithium hydride
+seidb:2253c2bada0fc92b1a98,seidb,LiPF6 (lithium hexafluoroph...),not stated,not stated,0,ABSTAIN,RbTlS2O8,0,ABSTAIN,Griceite
+seidb:e2e5b36526e43eb42a5c,seidb,Li2O (lithium oxide),not stated,not stated,0,ABSTAIN,Yb3GeO,1,Dilithium Oxide,Dilithium Oxide
+seidb:cda375d9bf291fb9141e,seidb,MnF2 (manganese(II) fluoride),not stated,not stated,1,ABSTAIN,MnF2,1,MnF2,MnF2
+seidb:55263ad8f3d78d3657e3,seidb,NiF2 (nickel fluoride),not stated,not stated,2,ABSTAIN,MgF2,1,NiF2,NiF2

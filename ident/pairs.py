@@ -178,7 +178,7 @@ def materials(seed=0):
     from .channels import Calibration, Channel, dev_predictions, softmax
     e = json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())
     U, use = e["universe"], ("infrared", "raman", "reflectance", "dsc")
-    odd = {"": (), "without the two odd sources": ("ftir_filter", "raman_duv")}
+    odd = {"": (), "without the two odd sources": ("ftir_filter", "raman_duv"), "without EVA": ()}
     pools, out = {}, []
     for k in use:
         o = dev_predictions(Channel(k), seed)
@@ -188,7 +188,7 @@ def materials(seed=0):
         cl = [c[2:] for c in t if c.startswith("P:") and t[c].notna().all()]
         ev = evidence(k, cl, t[["P:" + c for c in cl]].to_numpy(), t.novel.to_numpy(), conflict_q(o, cal, METHOD[k]), cal.q[METHOD[k]])
         for name, drop in odd.items():
-            s = (~t.source.isin(drop)).to_numpy()
+            s = (~t.source.isin(drop) & ~((t.y == "EVA") & (name == "without EVA"))).to_numpy()
             pools[name, k] = _pool(t.y.to_numpy()[s], (t.source + "|" + t.specimen).to_numpy()[s], [v for v, w in zip(ev, s) if w], U)
     def score(cases, ch):
         z = []

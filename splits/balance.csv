@@ -1,79 +1,79 @@
 channel,split,material_label,train,validation,test
-infrared,grouped,ABS,41,18,11
-infrared,grouped,HDPE,1347,71,62
-infrared,grouped,LDPE,1134,137,256
-infrared,grouped,PA (type not stated),36,98,89
-infrared,grouped,PA6,70,2,21
-infrared,grouped,PA66,54,1,0
-infrared,grouped,PC,51,10,66
-infrared,grouped,PE (grade not stated),856,95,552
-infrared,grouped,PET,2022,91,69
-infrared,grouped,PLA,94,27,130
-infrared,grouped,PMMA,20,8,120
+infrared,grouped,ABS,364,18,24
+infrared,grouped,HDPE,1347,71,75
+infrared,grouped,LDPE,1134,137,269
+infrared,grouped,PA (type not stated),69,98,89
+infrared,grouped,PA6,70,2,34
+infrared,grouped,PA66,54,1,13
+infrared,grouped,PC,74,10,76
+infrared,grouped,PE (grade not stated),913,95,563
+infrared,grouped,PET,2023,91,84
+infrared,grouped,PLA,94,27,132
+infrared,grouped,PMMA,25,8,133
 infrared,grouped,POM,28,0,60
-infrared,grouped,PP,2006,205,232
-infrared,grouped,PS,1108,132,1274
+infrared,grouped,PP,2221,205,245
+infrared,grouped,PS,748,131,1287
 infrared,grouped,PTFE,9,50,60
-infrared,grouped,PU,40,25,72
-infrared,grouped,PVC,772,128,158
+infrared,grouped,PU,40,25,85
+infrared,grouped,PVC,598,125,171
 infrared,grouped,TiO2 anatase,0,0,1
 infrared,grouped,TiO2 rutile,0,0,2
 infrared,grouped,calcite,0,24,6
-infrared,grouped,cellulose,142,16,71
+infrared,grouped,cellulose,142,16,73
 infrared,grouped,epoxy,8,0,40
 infrared,grouped,iron oxide,0,38,14
 infrared,grouped,other crystalline,20,931,312
-infrared,grouped,other polymer,1300,213,639
+infrared,grouped,other polymer,1300,213,673
 infrared,grouped,quartz,0,18,3
 infrared,grouped,silicone,20,8,5
 infrared,grouped,silk,26,0,1
 infrared,grouped,talc,0,19,2
-infrared,random,ABS,46,6,18
-infrared,random,HDPE,1049,152,279
-infrared,random,LDPE,1070,148,309
-infrared,random,PA (type not stated),153,17,53
-infrared,random,PA6,66,12,15
-infrared,random,PA66,42,5,8
-infrared,random,PC,93,11,23
-infrared,random,PE (grade not stated),1024,159,320
-infrared,random,PET,1515,214,453
-infrared,random,PLA,169,23,59
-infrared,random,PMMA,100,18,30
-infrared,random,POM,49,15,24
-infrared,random,PP,1719,237,487
-infrared,random,PS,1733,250,531
-infrared,random,PTFE,80,15,24
-infrared,random,PU,97,17,23
-infrared,random,PVC,726,96,236
+infrared,random,ABS,274,45,87
+infrared,random,HDPE,1044,156,293
+infrared,random,LDPE,1086,152,302
+infrared,random,PA (type not stated),181,28,47
+infrared,random,PA6,78,8,20
+infrared,random,PA66,47,5,16
+infrared,random,PC,106,15,39
+infrared,random,PE (grade not stated),1065,161,345
+infrared,random,PET,1519,212,467
+infrared,random,PLA,180,23,50
+infrared,random,PMMA,113,17,36
+infrared,random,POM,53,15,20
+infrared,random,PP,1893,254,524
+infrared,random,PS,1523,231,412
+infrared,random,PTFE,83,12,24
+infrared,random,PU,120,9,21
+infrared,random,PVC,607,81,206
 infrared,random,TiO2 anatase,1,0,0
-infrared,random,TiO2 rutile,0,0,2
-infrared,random,calcite,18,5,7
-infrared,random,cellulose,157,27,45
-infrared,random,epoxy,35,3,10
-infrared,random,iron oxide,36,6,10
-infrared,random,other crystalline,887,138,238
-infrared,random,other polymer,1512,221,419
-infrared,random,quartz,14,2,5
-infrared,random,silicone,25,3,5
-infrared,random,silk,23,1,3
-infrared,random,talc,17,1,3
-raman,grouped,ABS,303,16,13
-raman,grouped,HDPE,307,15,59
-raman,grouped,LDPE,301,5,6
+infrared,random,TiO2 rutile,1,1,0
+infrared,random,calcite,17,8,5
+infrared,random,cellulose,152,25,54
+infrared,random,epoxy,32,5,11
+infrared,random,iron oxide,33,6,13
+infrared,random,other crystalline,891,131,241
+infrared,random,other polymer,1502,226,458
+infrared,random,quartz,15,3,3
+infrared,random,silicone,22,2,9
+infrared,random,silk,18,1,8
+infrared,random,talc,16,2,3
+raman,grouped,ABS,316,17,13
+raman,grouped,HDPE,317,16,59
+raman,grouped,LDPE,308,6,6
 raman,grouped,PA (type not stated),21,26,17
-raman,grouped,PA6,4,7,0
-raman,grouped,PA66,1,1,0
-raman,grouped,PC,306,15,11
-raman,grouped,PE (grade not stated),27,90,57
-raman,grouped,PET,326,25,71
-raman,grouped,PLA,301,1,19
-raman,grouped,PMMA,18,22,6
+raman,grouped,PA6,15,8,0
+raman,grouped,PA66,10,1,0
+raman,grouped,PC,319,16,11
+raman,grouped,PE (grade not stated),27,90,260
+raman,grouped,PET,388,65,91
+raman,grouped,PLA,301,2,19
+raman,grouped,PMMA,29,23,206
 raman,grouped,POM,3,22,0
-raman,grouped,PP,330,65,128
-raman,grouped,PS,325,28,24
-raman,grouped,PTFE,302,42,2
-raman,grouped,PU,2,24,12
-raman,grouped,PVC,323,24,17
+raman,grouped,PP,335,66,135
+raman,grouped,PS,338,28,233
+raman,grouped,PTFE,302,42,202
+raman,grouped,PU,9,24,12
+raman,grouped,PVC,350,25,221
 raman,grouped,TiO2 anatase,0,1,11
 raman,grouped,TiO2 rutile,0,1,3
 raman,grouped,calcite,2,2,17
@@ -81,40 +81,40 @@ raman,grouped,cellulose,1,5,26
 raman,grouped,epoxy,0,2,0
 raman,grouped,iron oxide,0,0,13
 raman,grouped,other crystalline,6,16,1091
-raman,grouped,other polymer,62,118,61
+raman,grouped,other polymer,78,120,63
 raman,grouped,quartz,1,0,2
 raman,grouped,silicate glass,0,0,3
 raman,grouped,silicone,0,26,0
 raman,grouped,silk,0,1,1
-raman,random,ABS,237,36,59
-raman,random,HDPE,256,39,86
-raman,random,LDPE,223,33,56
-raman,random,PA (type not stated),44,5,15
-raman,random,PA6,9,1,1
-raman,random,PA66,1,0,1
-raman,random,PC,224,41,67
-raman,random,PE (grade not stated),119,14,41
-raman,random,PET,290,54,78
-raman,random,PLA,205,42,74
-raman,random,PMMA,32,4,10
-raman,random,POM,14,2,9
-raman,random,PP,349,68,106
-raman,random,PS,265,43,69
-raman,random,PTFE,240,36,70
-raman,random,PU,28,4,6
-raman,random,PVC,265,35,64
-raman,random,TiO2 anatase,10,0,2
-raman,random,TiO2 rutile,3,0,1
-raman,random,calcite,15,2,4
-raman,random,cellulose,21,1,10
-raman,random,epoxy,1,1,0
-raman,random,iron oxide,9,1,3
-raman,random,other crystalline,763,134,216
-raman,random,other polymer,172,22,47
-raman,random,quartz,2,0,1
+raman,random,ABS,213,53,80
+raman,random,HDPE,273,46,73
+raman,random,LDPE,223,32,65
+raman,random,PA (type not stated),50,5,9
+raman,random,PA6,19,2,2
+raman,random,PA66,7,3,1
+raman,random,PC,246,33,67
+raman,random,PE (grade not stated),267,24,86
+raman,random,PET,397,54,93
+raman,random,PLA,214,40,68
+raman,random,PMMA,182,35,41
+raman,random,POM,18,3,4
+raman,random,PP,348,67,121
+raman,random,PS,410,59,130
+raman,random,PTFE,367,72,107
+raman,random,PU,29,6,10
+raman,random,PVC,413,71,112
+raman,random,TiO2 anatase,8,1,3
+raman,random,TiO2 rutile,1,1,2
+raman,random,calcite,16,3,2
+raman,random,cellulose,21,3,8
+raman,random,epoxy,2,0,0
+raman,random,iron oxide,11,1,1
+raman,random,other crystalline,793,108,212
+raman,random,other polymer,182,28,51
+raman,random,quartz,2,1,0
 raman,random,silicate glass,3,0,0
-raman,random,silicone,15,5,6
-raman,random,silk,1,0,1
+raman,random,silicone,19,2,5
+raman,random,silk,2,0,0
 reflectance,grouped,ABS,3,0,1
 reflectance,grouped,HDPE,214,0,13
 reflectance,grouped,LDPE,201,0,5
@@ -159,47 +159,47 @@ reflectance,random,other polymer,6,1,0
 reflectance,random,quartz,3,0,5
 reflectance,random,silicate glass,4,1,0
 reflectance,random,talc,10,2,3
-"DSC/TGA, polymer",grouped,HDPE,9,0,10
+"DSC/TGA, polymer",grouped,HDPE,27,8,10
 "DSC/TGA, polymer",grouped,LDPE,135,0,20
 "DSC/TGA, polymer",grouped,PA (type not stated),0,0,1
-"DSC/TGA, polymer",grouped,PA6,5,1,0
+"DSC/TGA, polymer",grouped,PA6,5,1,1
 "DSC/TGA, polymer",grouped,PA66,3,0,0
 "DSC/TGA, polymer",grouped,PC,30,0,2
-"DSC/TGA, polymer",grouped,PE (grade not stated),12,0,3
-"DSC/TGA, polymer",grouped,PET,33,18,8
-"DSC/TGA, polymer",grouped,PLA,138,7,37
+"DSC/TGA, polymer",grouped,PE (grade not stated),17,0,3
+"DSC/TGA, polymer",grouped,PET,33,18,9
+"DSC/TGA, polymer",grouped,PLA,158,7,38
 "DSC/TGA, polymer",grouped,PMMA,149,0,2
-"DSC/TGA, polymer",grouped,PP,43,24,51
+"DSC/TGA, polymer",grouped,PP,43,24,55
 "DSC/TGA, polymer",grouped,PS,0,24,0
 "DSC/TGA, polymer",grouped,PU,1,2,11
 "DSC/TGA, polymer",grouped,PVC,0,0,25
 "DSC/TGA, polymer",grouped,cellulose,4,0,4
 "DSC/TGA, polymer",grouped,epoxy,1,61,0
-"DSC/TGA, polymer",grouped,other polymer,199,12,51
+"DSC/TGA, polymer",grouped,other polymer,298,12,51
 "DSC/TGA, polymer",grouped,silicone,0,19,0
-"DSC/TGA, polymer",random,HDPE,14,3,2
-"DSC/TGA, polymer",random,LDPE,113,7,35
+"DSC/TGA, polymer",random,HDPE,34,5,6
+"DSC/TGA, polymer",random,LDPE,113,5,37
 "DSC/TGA, polymer",random,PA (type not stated),1,0,0
-"DSC/TGA, polymer",random,PA6,3,0,3
+"DSC/TGA, polymer",random,PA6,4,0,3
 "DSC/TGA, polymer",random,PA66,2,0,1
-"DSC/TGA, polymer",random,PC,22,4,6
-"DSC/TGA, polymer",random,PE (grade not stated),10,3,2
-"DSC/TGA, polymer",random,PET,39,9,11
-"DSC/TGA, polymer",random,PLA,129,14,39
-"DSC/TGA, polymer",random,PMMA,106,12,33
-"DSC/TGA, polymer",random,PP,83,9,26
-"DSC/TGA, polymer",random,PS,20,2,2
-"DSC/TGA, polymer",random,PU,9,1,4
-"DSC/TGA, polymer",random,PVC,16,4,5
-"DSC/TGA, polymer",random,cellulose,5,1,2
+"DSC/TGA, polymer",random,PC,20,4,8
+"DSC/TGA, polymer",random,PE (grade not stated),14,3,3
+"DSC/TGA, polymer",random,PET,44,3,13
+"DSC/TGA, polymer",random,PLA,145,20,38
+"DSC/TGA, polymer",random,PMMA,105,10,36
+"DSC/TGA, polymer",random,PP,86,10,26
+"DSC/TGA, polymer",random,PS,15,4,5
+"DSC/TGA, polymer",random,PU,10,2,2
+"DSC/TGA, polymer",random,PVC,19,2,4
+"DSC/TGA, polymer",random,cellulose,6,0,2
 "DSC/TGA, polymer",random,epoxy,42,9,11
-"DSC/TGA, polymer",random,other polymer,172,22,68
-"DSC/TGA, polymer",random,silicone,12,2,5
-xrd,grouped,Al (fcc),8,0,14
+"DSC/TGA, polymer",random,other polymer,243,39,79
+"DSC/TGA, polymer",random,silicone,12,0,7
+xrd,grouped,Al (fcc),8,0,22
 xrd,grouped,Cu,1,3,5
 xrd,grouped,HDPE,2,0,0
-xrd,grouped,Ni superalloy,9,0,0
-xrd,grouped,PLA,39,17,5
+xrd,grouped,Ni superalloy,9,0,1
+xrd,grouped,PLA,42,17,5
 xrd,grouped,POM,0,0,4
 xrd,grouped,PP,5,0,3
 xrd,grouped,PS,0,0,2
@@ -207,41 +207,41 @@ xrd,grouped,PU,1,0,1
 xrd,grouped,PVC,0,0,2
 xrd,grouped,TiO2 anatase,0,0,4
 xrd,grouped,TiO2 rutile,0,0,1
-xrd,grouped,alpha-Ti,6,0,5
-xrd,grouped,austenite,3,0,0
-xrd,grouped,beta-Ti,6,0,4
+xrd,grouped,alpha-Ti,6,0,11
+xrd,grouped,austenite,3,0,5
+xrd,grouped,beta-Ti,6,0,8
 xrd,grouped,calcite,0,0,6
 xrd,grouped,cellulose,2,1,1
 xrd,grouped,epoxy,0,0,1
-xrd,grouped,ferrite,0,0,11
+xrd,grouped,ferrite,0,0,18
 xrd,grouped,iron oxide,1,0,13
 xrd,grouped,martensite/bainite,52,0,7
-xrd,grouped,other crystalline,1749,15,276
-xrd,grouped,other polymer,26,6,12
+xrd,grouped,other crystalline,1749,15,333
+xrd,grouped,other polymer,36,6,12
 xrd,grouped,quartz,0,0,3
 xrd,grouped,talc,0,0,1
-xrd,random,Al (fcc),16,2,4
-xrd,random,Cu,7,2,0
+xrd,random,Al (fcc),20,3,7
+xrd,random,Cu,6,1,2
 xrd,random,HDPE,2,0,0
-xrd,random,Ni superalloy,6,2,1
-xrd,random,PLA,50,1,10
-xrd,random,POM,4,0,0
+xrd,random,Ni superalloy,5,1,4
+xrd,random,PLA,47,2,15
+xrd,random,POM,3,0,1
 xrd,random,PP,5,1,2
-xrd,random,PS,2,0,0
-xrd,random,PU,2,0,0
+xrd,random,PS,1,0,1
+xrd,random,PU,1,0,1
 xrd,random,PVC,2,0,0
-xrd,random,TiO2 anatase,3,0,1
-xrd,random,TiO2 rutile,0,0,1
-xrd,random,alpha-Ti,7,1,3
-xrd,random,austenite,3,0,0
-xrd,random,beta-Ti,6,1,3
-xrd,random,calcite,4,0,2
-xrd,random,cellulose,3,0,1
-xrd,random,epoxy,0,0,1
-xrd,random,ferrite,8,0,3
-xrd,random,iron oxide,10,2,2
-xrd,random,martensite/bainite,46,2,11
-xrd,random,other crystalline,1429,212,399
-xrd,random,other polymer,32,5,7
+xrd,random,TiO2 anatase,3,1,0
+xrd,random,TiO2 rutile,1,0,0
+xrd,random,alpha-Ti,12,4,1
+xrd,random,austenite,7,0,1
+xrd,random,beta-Ti,10,2,2
+xrd,random,calcite,5,1,0
+xrd,random,cellulose,2,1,1
+xrd,random,epoxy,1,0,0
+xrd,random,ferrite,10,4,4
+xrd,random,iron oxide,10,0,4
+xrd,random,martensite/bainite,43,5,11
+xrd,random,other crystalline,1481,210,406
+xrd,random,other polymer,40,7,7
 xrd,random,quartz,2,1,0
-xrd,random,talc,1,0,0
+xrd,random,talc,0,0,1

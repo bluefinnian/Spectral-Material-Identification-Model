@@ -8,6 +8,7 @@ import pandas as pd
 from .harvest import OUT, RAW, ROOT, SCHEMA
 from .registry import SOURCES
 from .version4 import NOT_STATED  # also adds the sources of version 4
+from . import version5  # noqa: F401  adds the sources of version 5
 
 LIC = ROOT / "data/licences"
 COD_QUOTE = "All data in the {} and the database itself are dedicated to the public domain and licensed under the CC0 License ."
@@ -16,6 +17,10 @@ COD_QUOTE = "All data in the {} and the database itself are dedicated to the pub
 def quote(sid, s):
     """(licence words exactly as the source gives them, where they were read)"""
     k = s["kind"]
+    if s["licence_id"] == NOT_STATED:
+        return "none found; used for training only, under the project owner's decision of 2026-12-25, and never shared", "record page"
+    if k == "figshare" and (doi := LIC / f"figshare_{s['rec']}_datacite.json").exists():  # the figshare API gives no licence for these
+        return '"rightsIdentifier": ' + json.dumps(json.loads(doi.read_text())["rightsList"][0]["rightsIdentifier"]), "DataCite record of the DOI"
     if k == "zenodo":
         m = json.loads((LIC / f"zenodo_{s['rec']}.json").read_text())["metadata"]
         q = '"license": ' + json.dumps(m["license"])
@@ -32,8 +37,6 @@ def quote(sid, s):
     if k == "dspace":
         m = json.loads((LIC / f"{sid}.json").read_text())["metadata"]
         return "; ".join(f"{a}: {v[0]['value']}" for a, v in m.items() if "rights" in a), "repository record"
-    if s["licence_id"] == NOT_STATED:
-        return "none found; used for training only, under the project owner's decision of 2026-12-25, and never shared", "record page"
     if sid.startswith("metal_"):
         return "as copied into the metals table from the deposit's record", "agents/metals.py"
     if k in ("cod", "rod"):
@@ -97,7 +100,7 @@ DESC = {
     "axis": "wavenumber, wavelength, angle, energy, temperature or time", "values": "signal", "instrument": "as the source states it",
     "sample_id": "source_id/sample: repeats of one specimen share it", "source_id": "row in data/SOURCES.md", "licence_id": "licence of this record",
     "simulated_flag": "true when no instrument measured it", "retrieved_at": "UTC time of download", "material_raw": "label exactly as the source gives it",
-    "label_basis": "known_material, library_match or expert_assignment", "components": "JSON {component: weight %}; % null when the source names the parts only",
+    "label_basis": "known_material, library_match, expert_assignment, relabelled (the spectrum contradicts the source's name and a second reading agrees on another; the name of the source stays in material_raw) or doubtful (the spectrum contradicts the name and nothing better is known)", "components": "JSON {component: weight %}; % null when the source names the parts only",
     "mixture_kind": "polymer_blend, filled_polymer, plastic_in_substrate, textile_blend", "axis_unit": "cm-1, nm, deg 2theta, keV or eV, 1/angstrom, degC, min; the xps axis says whether it is binding or kinetic energy in conditions",
     "value_kind": "what the values are, e.g. absorbance, transmittance %, absolute reflectance, heat flow W/g",
     "conditions": "JSON. For DSC it always carries heating_rate_K_min, cooling_rate_K_min, sample_mass_mg, atmosphere, gas_flow_ml_min, pan_type, segment, "

@@ -143,7 +143,7 @@ def fetch_file(sid, name, url, md5):
 
 
 def main(ids):
-    from . import version4  # noqa: F401  adds the sources of version 4
+    from . import version4, version5  # noqa: F401  adds their sources
     jobs = []
     for sid in ids or SOURCES:
         s = SOURCES[sid]

@@ -2,7 +2,9 @@
 
 **Forced to choose, it is right on 75 % of 661 crops from specimens it has never seen (71 to 79 %). When it names a mode it is right 90 % of the time (81 to 96 %). It names one for 38 % of the crops that show one. It stays silent on 95 % of 1,681 pictures that aren't fracture surfaces.**
 
-Kappa with a second person: **pending. Nobody has labelled the 50 crops yet, so every score here measures agreement with one labeller**. Label 1 was made by Claude, an AI model, by looking at the crops twice (the unclear nylon crops added later only once). For some doubtful crops from papers it also read the caption, so label 1 is not fully independent of the authors' own wording.
+Kappa with a second person: **none. No second person has labelled the crops, so every score here measures agreement with one labeller**. Label 1 was made by Claude, an AI model, by looking at the crops twice (the unclear nylon crops added later only once). For some doubtful crops from papers it also read the caption, so label 1 is not fully independent of the authors' own wording.
+
+**Against the authors' own words:** Where a source paper states a mode and the label names one, they are the same for 86 of 99 crops: 69 of 71 for the metal modes, but only 17 of 28 for brittle against ductile plastic. For 43 % of the 175 crops with a stated mode, the label says cannot tell. This is not a kappa: [author_check.md](author_check.md) has the rules, every disagreement and why the figure is flattered.
 
 **On a new laboratory it does much worse.** Before the irradiated nylon 12 set was added, the earlier model (621 crops) was tried on it: 36 crops, 12 specimens, half of them fibre-filled, from a laboratory and a microscope it had never seen. Forced to choose, it was right on 33 %. It named a mode for 6 crops and was right on 3. The set is small and I chose its crops, but this is the better guess for a part from your bench. Those crops have since been added to the training set, so there is no untouched laboratory left until the blind test.
 

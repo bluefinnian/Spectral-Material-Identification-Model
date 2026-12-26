@@ -1,0 +1,83 @@
+record_id,source_id,material_label,method,specimen,search,search_rank,model,model_rank
+metal_aa2024_chips:20a8738f52119ec1c032,metal_aa2024_chips,Al (fcc),powder,powder,Al (fcc),1,Al (fcc),1
+metal_aa2024_chips:b8bd4cd9c7fb4fd6b087,metal_aa2024_chips,Al (fcc),powder,powder,Al (fcc),1,Al (fcc),1
+metal_aa2024_chips:511a8865a7a4a4f2eab5,metal_aa2024_chips,Al (fcc),powder,powder,Al (fcc),1,Al (fcc),1
+metal_aa2024_chips:d4192a277bb36b9e45a3,metal_aa2024_chips,Al (fcc),powder,powder,Al (fcc),1,Al (fcc),1
+metal_aa2024_chips:a4c66e5807aa2338b011,metal_aa2024_chips,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_al_cu_li:78a30f039a31f9cb9dfd,metal_al_cu_li,Al (fcc),not stated,not stated,Al (fcc),1,Al (fcc),1
+metal_al_cu_li:5d14756f6d7c1388c575,metal_al_cu_li,Al (fcc),not stated,not stated,Al (fcc),1,Al (fcc),1
+metal_al_cu_li:865b700f0cd524d3d9b3,metal_al_cu_li,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_al_cu_li:d47b06e09ef4c58ec226,metal_al_cu_li,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_al_cu_li:6e2d2b220943aeafd13e,metal_al_cu_li,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_al_cu_li:a9419b39d77eb49f8f88,metal_al_cu_li,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_al_ti_weld:e18599ebe49295a23e38,metal_al_ti_weld,Al (fcc),not stated,solid,martensite/bainite,2,martensite/bainite,7
+metal_al_ti_weld:d5af2951966384d0ff43,metal_al_ti_weld,Al (fcc),not stated,solid,martensite/bainite,2,martensite/bainite,3
+metal_al_ti_weld:34f528c03eac02fe3af7,metal_al_ti_weld,alpha-Ti,not stated,solid,alpha-Ti,1,alpha-Ti,1
+metal_alsi10mg:aaeab82a1206bd19d81d,metal_alsi10mg,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_alsi10mg:90e9b42a8705940a022e,metal_alsi10mg,Al (fcc),not stated,solid,martensite/bainite,2,Al (fcc),1
+metal_alsi10mg:cd34d587005ee0f3b25d,metal_alsi10mg,Al (fcc),not stated,solid,martensite/bainite,2,martensite/bainite,2
+metal_alsi10mg:fa98d33648a6ccc1e0ce,metal_alsi10mg,Al (fcc),not stated,solid,martensite/bainite,2,Al (fcc),1
+metal_b319_ce:5589fa0766b7f0dad51d,metal_b319_ce,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_b319_ce:09d231aac9f67b4d3841,metal_b319_ce,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_b319_ce:0ee64866cb08a071a44c,metal_b319_ce,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_b319_ce:79d157ef6a21a85ddeca,metal_b319_ce,Al (fcc),not stated,solid,Al (fcc),1,Al (fcc),1
+metal_hea_co_free:81a0aa8c0bc688ed60ba,metal_hea_co_free,austenite,not stated,not stated,Cu,3,Cu,2
+metal_hea_co_free:c77249bf877d7aa6a243,metal_hea_co_free,austenite,not stated,not stated,Cu,3,Cu,6
+metal_maraging_powder:9341fa182fc331fd591c,metal_maraging_powder,martensite/bainite,powder,powder,martensite/bainite,1,martensite/bainite,1
+metal_maraging_powder:6d6665ecd93025493a31,metal_maraging_powder,martensite/bainite,not stated,solid,martensite/bainite,1,martensite/bainite,1
+metal_maraging_powder:57cf55f6f8d4a5108e17,metal_maraging_powder,martensite/bainite,powder,powder,martensite/bainite,1,martensite/bainite,1
+metal_maraging_powder:94c169ba62543989589f,metal_maraging_powder,martensite/bainite,not stated,solid,martensite/bainite,1,martensite/bainite,1
+metal_maraging_powder:d480f648a3ea89186cab,metal_maraging_powder,martensite/bainite,powder,powder,martensite/bainite,1,martensite/bainite,1
+metal_maraging_powder:008e013dc43917c848ed,metal_maraging_powder,martensite/bainite,not stated,solid,martensite/bainite,1,martensite/bainite,1
+metal_maraging_powder:a253b6dfa7bcac515044,metal_maraging_powder,martensite/bainite,not stated,solid,martensite/bainite,1,martensite/bainite,1
+metal_ni_foam:91e5fe7e907d3fa22422,metal_ni_foam,Ni superalloy,not stated,solid,martensite/bainite,5,martensite/bainite,4
+metal_ss304l_h2:e0d690a6df4d755afaed,metal_ss304l_h2,austenite,not stated,solid,Ni superalloy,2,martensite/bainite,2
+metal_ss304l_h2:aebae0a670ef4747248b,metal_ss304l_h2,austenite,not stated,solid,Ni superalloy,2,martensite/bainite,2
+metal_ss304l_h2:2b7a47be753797c6072b,metal_ss304l_h2,austenite,not stated,solid,Ni superalloy,2,austenite,1
+metal_tc6_polished:66cfcee9ed807a766055,metal_tc6_polished,alpha-Ti,not stated,solid,alpha-Ti,1,Ni superalloy,3
+metal_tc6_polished:f0ee9aac2b742a89b57e,metal_tc6_polished,alpha-Ti,not stated,solid,alpha-Ti,1,Ni superalloy,4
+metal_tc6_polished:05a8739430cce6c5f6bf,metal_tc6_polished,alpha-Ti,not stated,solid,alpha-Ti,1,PLA,3
+metal_tc6_polished:08d74e9954ca0fa3e6af,metal_tc6_polished,alpha-Ti,not stated,solid,alpha-Ti,1,PLA,3
+metal_tc6_polished:71b29aaf31f9e9687fcf,metal_tc6_polished,alpha-Ti,not stated,solid,alpha-Ti,1,Ni superalloy,4
+metal_ti15mo:3fdcba278173312ebdbc,metal_ti15mo,beta-Ti,not stated,solid,Al (fcc),11,beta-Ti,1
+metal_ti5553_mo:22d4af8a4e6862c86a3c,metal_ti5553_mo,beta-Ti,not stated,solid,beta-Ti,1,beta-Ti,1
+metal_ti5553_mo:ed9df3082a706647afee,metal_ti5553_mo,beta-Ti,not stated,solid,beta-Ti,1,beta-Ti,1
+metal_ti5553_mo:c6c528d91e610b3a02b8,metal_ti5553_mo,beta-Ti,not stated,solid,beta-Ti,1,beta-Ti,1
+metal_ti834_laser:625077e8d9a2de529f59,metal_ti834_laser,alpha-Ti,not stated,solid,alpha-Ti,1,alpha-Ti,1
+metal_ti834_laser:a347da6ed0a086d900b6,metal_ti834_laser,alpha-Ti,not stated,solid,alpha-Ti,1,alpha-Ti,1
+metal_ti834_laser:37d303da9a8d100bc33f,metal_ti834_laser,alpha-Ti,not stated,solid,alpha-Ti,1,alpha-Ti,1
+metal_ti834_laser:706db09bc5b0ef2af415,metal_ti834_laser,alpha-Ti,not stated,solid,alpha-Ti,1,alpha-Ti,1
+metal_ti834_laser:a79298a2e3c5748635f4,metal_ti834_laser,alpha-Ti,not stated,solid,alpha-Ti,1,alpha-Ti,1
+metal_ti_nb_fe_sn:8199f3990f90ea1b472e,metal_ti_nb_fe_sn,beta-Ti,not stated,solid,Al (fcc),3,beta-Ti,1
+metal_ti_nb_fe_sn:0cb0df4a998972f8a94c,metal_ti_nb_fe_sn,beta-Ti,not stated,solid,Al (fcc),3,beta-Ti,1
+metal_ti_nb_fe_sn:ef13111cac2f5b1fbdda,metal_ti_nb_fe_sn,beta-Ti,not stated,solid,Al (fcc),8,beta-Ti,1
+metal_ti_nb_fe_sn:19a6f0028e8f8c0acf5d,metal_ti_nb_fe_sn,beta-Ti,not stated,solid,Al (fcc),11,beta-Ti,1
+mnhn:9a17c6e2d29c1d9f2121,mnhn,iron oxide,powder,powder,Cu,10,PLA,9
+mnhn:29b27efed1b2cff083b3,mnhn,iron oxide,powder,powder,PLA,11,PLA,8
+mnhn:e6c6f077d3e318f48745,mnhn,iron oxide,powder,powder,martensite/bainite,2,PLA,4
+mnhn:7122109d61d371eee67d,mnhn,iron oxide,powder,powder,Cu,10,PLA,13
+mnhn:2bd842dcc8e652753375,mnhn,iron oxide,powder,powder,beta-Ti,5,PLA,2
+mnhn:0b4d2bb2c54388ee566a,mnhn,iron oxide,powder,powder,iron oxide,1,iron oxide,1
+mnhn:e412f68a8b32022e0147,mnhn,iron oxide,powder,powder,iron oxide,1,iron oxide,1
+nb_minerals:84726d561e75f498ac05,nb_minerals,iron oxide,powder,powder,beta-Ti,11,Ni superalloy,6
+nb_minerals:ebea101f8879179f9f74,nb_minerals,iron oxide,powder,powder,iron oxide,1,iron oxide,1
+pla_ldh:1a563e427f54fdcf7f0f,pla_ldh,PLA,not stated,not stated,PLA,1,PLA,1
+pla_ldh:c47082f68f5c1fae15c0,pla_ldh,PLA,not stated,not stated,PLA,1,PLA,1
+pla_ldh:b20d949dbf5cbef1c141,pla_ldh,PLA,not stated,not stated,PLA,1,PLA,1
+pmc_10275897:77544c81dbfc8647a6a2,pmc_10275897,Cu,not stated,not stated,austenite,3,Cu,1
+pmc_10344865:8b30c7c3c2244af55c9d,pmc_10344865,Cu,powder,not stated,Cu,1,Cu,1
+pmc_10354103:9777b467a3136ad346eb,pmc_10354103,Al (fcc),not stated,not stated,Al (fcc),1,martensite/bainite,5
+pmc_10556094:f78dde4c902f1fa92b1e,pmc_10556094,Cu,grazing incidence,not stated,Cu,1,Ni superalloy,3
+pmc_10560245:3542bfc15ad81b341a2f,pmc_10560245,iron oxide,not stated,not stated,iron oxide,1,iron oxide,1
+pmc_11076626:f668696fd4b6dfe1e320,pmc_11076626,PP,not stated,solid,PLA,13,PLA,3
+pmc_12343928:a8473419eb2332d812fb,pmc_12343928,iron oxide,not stated,not stated,iron oxide,1,iron oxide,1
+pmc_13324026:5b49dd0da12ea1c79c92,pmc_13324026,PU,powder,powder,PU,1,PU,1
+pmc_6488602:37348bef7f4000f57d9a,pmc_6488602,cellulose,powder,solid,cellulose,1,cellulose,1
+pmc_8280122:b227fc2c93dc26f6857a,pmc_8280122,iron oxide,not stated,not stated,Cu,8,Cu,5
+pmc_9329472:735759eb0be287c35d9e,pmc_9329472,iron oxide,not stated,not stated,iron oxide,1,iron oxide,1
+pmc_9633801:0d378e3c1282a6a536c4,pmc_9633801,Cu,not stated,not stated,Cu,1,austenite,2
+pmc_9755215:a7ce4648e719a6f17ffd,pmc_9755215,Cu,powder,not stated,Cu,1,Cu,1
+pp_grid:00dca816d32a12bacfe1,pp_grid,PP,not stated,solid,PLA,13,PLA,2
+pp_grid:6b4565d4d3434c273370,pp_grid,PP,not stated,solid,PLA,13,PLA,2
+xrd_plalignin:b4e6019d452dc143dadc,xrd_plalignin,PLA,not stated,solid,PLA,1,PLA,1
+xrd_plalignin:9c020c27c9568f9c14a2,xrd_plalignin,PLA,not stated,solid,PLA,1,PLA,1

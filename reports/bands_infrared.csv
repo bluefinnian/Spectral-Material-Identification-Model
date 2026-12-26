@@ -1,39 +1,39 @@
 cm1,assignment,classes,position_from,shown_by_class,shown_by_others,also_in,records
-717,CH2 rocking of long chains; split 717/730 when crystalline,PE,Jung 2018,0.92,0.2,"PET, epoxy",3629
-1462,CH2 bending,PE,Jung 2018,0.94,0.34,"PA, PLA, PP",3629
-2845,CH2 symmetric stretch,PE,Jung 2018,0.85,0.17,"PP, PS",3629
-2915,CH2 asymmetric stretch,PE,Jung 2018,0.87,0.27,"ABS, PP, PS, PVC",3629
-840,CH2 rocking and C-CH3 stretch of the isotactic helix,PP,Jung 2018,0.83,0.27,"PC, epoxy",2198
-972,CH3 rocking and C-C stretch,PP,Jung 2018,0.8,0.19,"ABS, PVC",2198
-997,"CH3 rocking, isotactic helix",PP,Jung 2018,0.86,0.1,talc,2198
-1166,CH bending and CH3 rocking,PP,Jung 2018,0.78,0.34,"PC, PMMA, POM, calcite, cellulose",2198
-1377,CH3 symmetric bending,PP,Jung 2018,0.97,0.23,"PA, PMMA, PS",2198
-2950,CH3 asymmetric stretch,PP,Jung 2018,0.83,0.23,iron oxide,2198
-694,"aromatic ring bending, one substituent","PS, ABS",Jung 2018,0.68,0.19,"PLA, PVC, silicone",1281
-1492,aromatic ring stretch,"PS, ABS",Jung 2018,0.8,0.12,PC,1281
-1601,aromatic ring stretch,"PS, ABS",Jung 2018,0.76,0.23,"PC, PU, epoxy, quartz",1281
-3024,aromatic C-H stretch,PS,Jung 2018,0.73,0.06,ABS,1225
-966,trans C=C-H bending of butadiene,ABS,Jung 2018,0.69,0.23,"PP, PVC",56
-720,aromatic ring C-H bending with the ester,PET,Jung 2018,0.81,0.21,"PE, epoxy",2128
-1094,C-O stretch,PET,Jung 2018,0.74,0.3,"PC, PLA, PVC, cellulose",2128
-1241,aromatic ester C-O stretch,PET,Jung 2018,0.72,0.19,"PMMA, POM, PVC",2128
-1713,conjugated ester C=O stretch,PET,Jung 2018,0.74,0.12,PU,2128
-1255,CH bending next to chlorine,PVC,Jung 2018,0.43,0.24,"PET, POM, silicone",898
-1427,CH2 bending next to chlorine,PVC,Jung 2018,0.57,0.12,cellulose,898
-690,"C-Cl stretch, a broad group from 600 to 700",PVC,standard,0.56,0.24,"ABS, PA, PS, silicone",898
-1538,amide II: N-H bending and C-N stretch,PA,Jung 2018,0.71,0.18,"PMMA, PU, talc",298
-1634,amide I: C=O stretch,PA,Jung 2018,0.75,0.16,"cellulose, iron oxide",298
-3298,N-H stretch,PA,Jung 2018,0.76,0.06,,298
-1141,ester C-O-C stretch,PMMA,Jung 2018,0.22,0.14,"PLA, PTFE",22
-1721,ester C=O stretch,PMMA,Jung 2018,0.39,0.19,"ABS, PET, PU, PVC",22
-1503,aromatic ring stretch,PC,Jung 2018,0.87,0.21,"ABS, PET, PMMA, epoxy",60
-1768,carbonate C=O stretch,PC,Jung 2018,0.59,0.05,,60
-1186,C-O stretch of the carbonate,PC,Jung 2018,0.62,0.21,PLA,60
-1750,lactide ester C=O stretch,PLA,standard,0.84,0.17,"PMMA, epoxy",108
-1083,C-O-C stretch,PLA,standard,0.81,0.2,"PC, PET",108
-1147,CF2 symmetric stretch,PTFE,Jung 2018,0.8,0.12,,59
-1201,CF2 asymmetric stretch,PTFE,Jung 2018,0.75,0.21,"PA, PC, PMMA",59
-1731,urethane and ester C=O stretch,PU,Jung 2018,0.38,0.3,"ABS, PMMA, PS, PVC, epoxy",64
-873,carbonate out-of-plane bending,calcite,standard,0.79,0.19,"PC, PET, PLA",24
-1010,Si-O stretch of the talc sheet,talc,standard,0.11,0.31,"PC, PET, PP, calcite, silicone",19
-1030,C-O stretch of the sugar ring,cellulose,standard,0.67,0.25,"ABS, PS, quartz",154
+717,CH2 rocking of long chains; split 717/730 when crystalline,PE,Jung 2018,0.94,0.19,"EVA, PBT, PET, epoxy",3697
+1462,CH2 bending,PE,Jung 2018,0.95,0.37,"EVA, PA, PBAT, PBT, PET, PHB, PLA, POM, PP",3697
+2845,CH2 symmetric stretch,PE,Jung 2018,0.89,0.16,"PP, PS",3697
+2915,CH2 asymmetric stretch,PE,Jung 2018,0.9,0.3,"ABS, EVA, PP, PS, PVC, SAN",3697
+840,CH2 rocking and C-CH3 stretch of the isotactic helix,PP,Jung 2018,0.87,0.23,"PC, PMMA, PVDF, epoxy",2426
+972,CH3 rocking and C-C stretch,PP,Jung 2018,0.84,0.22,"ABS, PET, PHB, PVC",2426
+997,"CH3 rocking, isotactic helix",PP,Jung 2018,0.84,0.08,talc,2426
+1166,CH bending and CH3 rocking,PP,Jung 2018,0.83,0.31,"PA, PC, PHB, PVDF, calcite, cellulose, silk",2426
+1377,CH3 symmetric bending,PP,Jung 2018,0.97,0.24,"EVA, PA, PEI, PHB, PMMA, PS",2426
+2950,CH3 asymmetric stretch,PP,Jung 2018,0.87,0.21,"PBT, PEI, PMMA, iron oxide",2426
+694,"aromatic ring bending, one substituent","PS, ABS",Jung 2018,0.84,0.18,"PLA, PVC, SAN, silicone",1258
+1492,aromatic ring stretch,"PS, ABS",Jung 2018,0.89,0.15,"PC, SAN",1258
+1601,aromatic ring stretch,"PS, ABS",Jung 2018,0.78,0.19,"SAN, epoxy, quartz",1258
+3024,aromatic C-H stretch,PS,Jung 2018,0.88,0.08,"ABS, SAN",876
+966,trans C=C-H bending of butadiene,ABS,Jung 2018,0.72,0.2,"PP, PVC",382
+720,aromatic ring C-H bending with the ester,PET,Jung 2018,0.88,0.19,"EVA, PBT, PE, epoxy",2110
+1094,C-O stretch,PET,Jung 2018,0.83,0.29,"PBT, PC, PHB, PLA, POM, PU, PVC, cellulose",2110
+1241,aromatic ester C-O stretch,PET,Jung 2018,0.82,0.28,"EVA, PAN, PBT, PEI, PMMA, POM, PVC, silk, wool",2110
+1713,conjugated ester C=O stretch,PET,Jung 2018,0.84,0.18,"PBT, PHB, PMMA, PU",2110
+1255,CH bending next to chlorine,PVC,Jung 2018,0.52,0.23,"PA, PBT, PEI, silicone",723
+1427,CH2 bending next to chlorine,PVC,Jung 2018,0.65,0.11,cellulose,723
+690,"C-Cl stretch, a broad group from 600 to 700",PVC,standard,0.54,0.19,"ABS, PA, PLA, PS, SAN, silicone",723
+1538,amide II: N-H bending and C-N stretch,PA,Jung 2018,0.84,0.13,"PU, talc",326
+1634,amide I: C=O stretch,PA,Jung 2018,0.86,0.17,"cellulose, iron oxide, silk, wool",326
+3298,N-H stretch,PA,Jung 2018,0.77,0.06,,326
+1141,ester C-O-C stretch,PMMA,Jung 2018,0.53,0.16,"PHB, PLA, PTFE",33
+1721,ester C=O stretch,PMMA,Jung 2018,0.63,0.21,"PBT, PET, PHB, PU, PVC",33
+1503,aromatic ring stretch,PC,Jung 2018,0.85,0.2,"ABS, PEI, PET, SAN, epoxy",84
+1768,carbonate C=O stretch,PC,Jung 2018,0.79,0.06,,84
+1186,C-O stretch of the carbonate,PC,Jung 2018,0.81,0.22,"PEI, PHB, PLA",84
+1750,lactide ester C=O stretch,PLA,standard,0.87,0.16,"PEI, epoxy",109
+1083,C-O-C stretch,PLA,standard,0.84,0.19,"PC, PET, POM",109
+1147,CF2 symmetric stretch,PTFE,Jung 2018,0.8,0.12,PMMA,59
+1201,CF2 asymmetric stretch,PTFE,Jung 2018,0.75,0.15,"PA, PC",59
+1731,urethane and ester C=O stretch,PU,Jung 2018,0.32,0.3,"ABS, EVA, PAN, PEI, PHB, PMMA, PVC, epoxy",65
+873,carbonate out-of-plane bending,calcite,standard,0.79,0.2,"PBT, PC, PET, PLA, PVDF",24
+1010,Si-O stretch of the talc sheet,talc,standard,0.11,0.29,"PBT, PC, PET, PP, calcite, silicone",19
+1030,C-O stretch of the sugar ring,cellulose,standard,0.65,0.27,"ABS, EVA, PBAT, PS, SAN, quartz",158

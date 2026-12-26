@@ -8,16 +8,16 @@ Start with [reports/data_census.md](reports/data_census.md): what there is, what
 
 ```
 python -m ident.identify --ir film.csv --dsc run.csv --mass 5.2 --rate 10 --exo down
-python -m ident.identify --xrd pattern.xy --elements Ti,O
+python -m ident.identify --powder pattern.xy --elements Ti,O
 python -m ident.identify --msms peaks.txt --precursor 195.0877     # mass spectra and NMR name a molecule
 python -m ident.identify --gcms peaks.txt --c13 "128.4 129.4 130.2 133.7 172.7" --h1 "8.12 7.62 7.48"
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
-python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
+python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
-It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
+It takes any subset of infrared, Raman, reflectance, DSC, TGA and powder diffraction files. Single-crystal diffraction is a separate technique, which the corpus has no measurements of and the tool doesn't read. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. When a sample stays open, the tool says what to measure next. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
 
 ```
 jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
@@ -27,7 +27,13 @@ python -m ident.xrd_benchmark results            # all seeds of the alloy runs a
 python -m ident.seeds results                    # several seeds of training, sweep and infrared mixtures as tables
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
-python -m ident.versions                         # training data of corpus version 2 against version 3
+python -m ident.versions                         # the tool on corpus version 4 against version 5, same held-out records
+python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
+python -m ident.relabel                         # new labels proposed for some of them
+python -m ident.advice                           # which measurement to take next, checked on held-out cases
+python -m ident.grades && python -m ident.nitrile                 # HDPE or LDPE, PA6 or PA66, PET or PBT; the nitrile line of ABS
+python -m ident.version4 models/identify_v4.pkl 5   # laboratories new in version 5, scored once with the version 4 model
+python -m ident.powder                           # powder diffraction beside the other techniques: minerals, metals, named classes
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured
 python -m agents.eds_measured && python -m ident.eds_corpus
 python -m ident.miller miller_2022.parquet       # one look at a Raman library nothing was trained on
@@ -56,7 +62,7 @@ Start with [reports/summary.md](reports/summary.md). `fa/` holds the application
 | Path | What |
 |---|---|
 | `reports/labelling_rule.pdf` | one page, one example image for each fracture class |
-| `data/fracture/` | the labelled crops, and the page a second person labels 50 of them with |
+| `data/fracture/` | the labelled crops, what the source papers state about them (`author_statements.csv`), and an optional page for a trained second labeller |
 | `reports/fracture_card.md` | recall, confusion matrix, calibration, off-topic test |
 | `fa/rules.csv` | the root cause rules, each with its source and a quote. The 17 PubMed Central quotes were compared with the article text. The quotes of R01, R03, R04 and R14 were read through a web page reader and not compared with the original file. Edit it in a spreadsheet |
 | `cases/` | three demonstration cases. `case.json` says what the submitter told us, `analysis/trace.csv` ties every claim to a file |
@@ -64,7 +70,7 @@ Start with [reports/summary.md](reports/summary.md). `fa/` holds the application
 | `blind/PROTOCOL.md` | the blind test. Read it before measuring anything |
 
 Train the classifier: put the NFFA-EUROPE images in a folder, then `python -m fa.train --offtopic FOLDER` (about 7 minutes on 4 cores) and `python -m fa.train --final --holdout PMC12525770,PMC9459718`. `models/` is not in git. The spectra of cases C1 and C3 are in the corpus, so their reports use an identifier built without those two studies: `python -m ident.build --without pc_fibres,pmc_13280842 --out models/identify_demo.pkl`. After new identifiers, run `python -m fa.ident_facts`, `fa.score`, `fa.report` for each case and `fa.summary`, all before the blind test is frozen.
-After the second labeller is done: save the file as `data/fracture/second_labels.csv`, then `python -m fa.labelling kappa && python -m fa.score && python -m fa.summary`.
+The labels have no second labeller. `python -m fa.author_check` compares them with what the source papers state ([result](reports/author_check.md)), which is not a kappa. If someone trained in fractography ever labels the 50 kit crops: save the file as `data/fracture/second_labels.csv`, then `python -m fa.labelling kappa && python -m fa.score && python -m fa.summary`.
 `tools/fracture_harvest/` holds the scripts that found and cut the images, as they were run, with paths of that machine.
 
 ## Rebuild the corpus
@@ -108,6 +114,14 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 ## Lookalikes and blends
 
 `material_label` is the class that one spectrum can support. The `grade` column keeps the exact name where the source gives it (HDPE, LLDPE, PA6, PA66, PBT, PETG, HIPS, SAN and others). [reports/lookalikes_and_blends.md](reports/lookalikes_and_blends.md) counts them by technique and laboratory, gives their melting peaks, and lists every blend with stated weight fractions.
+
+## Corrected labels
+
+In two sources, `ftir_plastics` and `ftir_platereader`, some spectra show another plastic than their name says. `label_basis` is `relabelled` for the 498 where the lines, a search and a trained model all agreed on the other plastic, and `doubtful` for the 108 where they did not: those stay in the corpus but are not used for training or testing. `material_raw` keeps the source's own name, `conditions` gives the reason, and `data/label_proposals.csv` is the full list. The model that helped to choose was trained on this corpus, so scores on relabelled records are not evidence; none is in a held-out part.
+
+## Powder and single-crystal diffraction
+
+`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder, grazing-incidence or single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 3,006 measured patterns 2,485 are powder diffraction, 5 are grazing-incidence scans of surfaces and 516 do not name the method. None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
 
 ## Mass spectra and NMR spectra
 

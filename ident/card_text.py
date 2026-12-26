@@ -2,7 +2,7 @@
 import pandas as pd
 
 NITRATE = "The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I"
-STYRENE = "ABS is about half styrene, so the ring lines are the same (Raman 1002, 1032, 1603; infrared 694, 1492, 1601 cm-1). The nitrile band at 2237 that separates them lies in the 1850 to 2700 gap that preprocessing cuts out"
+STYRENE = "ABS is about half styrene, so the ring lines are the same (Raman 1002, 1032, 1603; infrared 694, 1492, 1601 cm-1). The nitrile line at 2237 that separates them is read on its own, after this step (see \"The nitrile line\")"
 COOL = "Cooling ramps. PE crystallises at 117 degC here and PP between 108 and 126, so the peaks overlap. On heating they melt 40 degC apart"
 CAUSES = {
     ("infrared", "ABS", "PS"): STYRENE, ("raman", "ABS", "PS"): STYRENE, ("raman", "PS", "ABS"): STYRENE,
@@ -11,6 +11,7 @@ CAUSES = {
     ("raman", "cellulose", "PLA"): "Both are cellulose acetate, an ester with a C=O line near 1735, which PLA has at 1771. The corpus files it under cellulose",
     ("raman", "cellulose", "silicone"): "One cotton, one cellulose acetate, both weak scatterers. The broad skeletal group below 500 is close to the Si-O-Si line at 490",
     ("raman", "PP", "PC"): "No shared line explains it. The search names PP for one of the two, so I suspect the model",
+    ("raman", "PE", "EVA"): "EVA is mostly ethylene, so the main Raman lines are those of PE",
     ("infrared", "PE", "PP"): "Shared C-H bands near 2850 to 2920 and 1460 cm-1; a weak methyl band at 1377 decides",
     ("dsc", "PE", "PP"): COOL, ("dsc", "PP", "PE"): COOL,
     ("dsc", "PET", "PA"): "Cooling ramps. PET crystallises near 200 degC, inside the range of the polyamides, and both melt near 250",
@@ -23,12 +24,12 @@ CAUSES = {
 }
 
 
-def cause(channel, true, called, sources):
+def cause(channel, true, called, sources, specimens=0):
     if channel == "infrared" and "ftir_filter" in sources:
         return NITRATE if called == "PA" else "The same membrane bands"
     if channel == "raman" and sources == "`raman_duv`":
         return DUV
-    return CAUSES.get((channel, true, called), FEW)
+    return CAUSES.get((channel, true, called), FEW if specimens < 10 else "Not looked into")
 
 
 def real_cases(t):
@@ -47,19 +48,42 @@ FEW = "Too few specimens to say"
 
 CARD = """# Identification card
 
-**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in {{pair_irra}} of the held-out cases. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
+**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is often sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in {{pair_irra}} of the held-out cases, and in {{pair_noeva}} without EVA, which Raman takes for PE. Corpus version 5 changed the accuracy of single spectra little, and wrong infrared names fell from {{old_ir_wrong}} to {{new_ir_wrong}}. Powder diffraction is scored beside the other techniques now: on {{pw_min_lin_patterns}} patterns of minerals and compounds it had never seen, the pattern alone puts the right one in the first ten {{pw_min_lin_in_10}} of the time, and with the elements the tool named {{pw_min_ele_named}} and was right on {{pw_min_ele_named_right}}.**
 
-Corpus: version 3 of 2026-12-25 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster.
+Corpus: version 5 of 2026-12-26 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster and used version 3.
 
 ## Old corpus against new
 
-Version 3 added mostly other measurement types: diffraction, EDS, XRF and XPS. For the channels that are scored here it changed little. Same method and same held-out records, trained once on version 2's sources and once on all of version 3's:
+The identifier as delivered on version 4 against this one, on the same held-out records. An answer means that model and search agree.
 
 {{versions}}
 
-Training records: {{train_growth}}. Raman and reflectance got no new record, so their scores can only change through the answering threshold.
+**On the same held-out records version 5 is a small step.** In infrared the tool names as many spectra as before and makes fewer mistakes, {{new_ir_wrong}} instead of {{old_ir_wrong}}. The model's gain there, and every change in Raman and DSC, is within the error. The random start alone moves the model by 2 to 5 points. Infrared with Raman puts the right one first in 96 % of the cases, against 90 % on version 4. Those cases are assembled again for each version and now include the new held-out laboratories, so I can't say how much of that gain is the training. The scores further down hold more laboratories than this table, so don't compare them with the version 4 card.
 
-**What changed is how fragile the answering threshold was.** It was set so that 90 % of the material in unseen sources is covered, with every development source counting equally. There are only 9 such sources in infrared, so the threshold hung on the worst one. Adding one clean source of 60 records lowered it, and the model then answered 86 % of the held-out infrared records and was right on 86 % of those, against 68 % and 99 % before. The accuracy had not changed at all. The threshold must now hold with any one development source left out, which is the more cautious choice. The model then answers {{ir_ans}} and is right on {{ir_right}} of those. Of its {{ir_wrong}} wrong answers, {{ir_wrong_f}} come from one source, described below, and without it the figure is {{ir_right_rest}}. I made this change after seeing the held-out result, so the answer columns below are a second look. **Read "right when it answers" as a figure that one odd laboratory can move by ten points.**
+### New laboratories, looked at once
+
+This is the cleanest test in this card. Before any training on them, the version 4 tool was given every new polymer source of version 5, with its own thresholds. Nobody had scored these laboratories before, and the tool had never been changed because of them.
+
+{{look}}
+
+- **Raman named {{ra5_named}} of {{ra5_n}} spectra, and {{ra5_right}} of those names were right.** They come from {{ra5_src}} laboratories, but {{nano_n}} of the spectra are one study of nanoplastics.
+- **Infrared named {{ir5_named}} of {{ir5_n}} spectra, and {{ir5_right}} were right.** {{ir5_src}} laboratories, most of the spectra from one of them. The table's `asr_ftir` is left out of this count: its spectra were kept because they show the plastic's own bands, and still the tool did worst there, on black car parts. It named none of the 66 ABS parts correctly.
+- **The search had the right one first more often than the model in Raman**, {{ra5_s}} against {{ra5_m}}. Both must agree for a name, so the model mostly costs answers here and not mistakes.
+- **The melting point told HDPE from LDPE in {{hd5_right}} of {{hd5}} heating ramps**, all HDPE, from {{hd5_src}} new laboratories. The infrared lean spoke on {{le5_said}} of {{le5}} spectra of HDPE and LDPE and was right on {{le5_right}}, all from one laboratory.
+- **It gave {{un5_named}} of {{un5}} infrared and Raman spectra of plastics it did not know a wrong name.** 13 of them are nylon 12 called PA, which is right as far as it goes. Since this look nylons 11, 12, 69 and 612 belong to the class PA.
+- The same kind of look one version earlier, version 3's tool on version 4's laboratories, gave {{lk_named}} names on {{lk_n}} infrared spectra, all {{lk_right}} right.
+
+The laboratories have since been used as the corpus split says: some train the tool, the rest are held out in the tables below.
+
+### What changed in the training
+
+- **{{doubts}} infrared labels were wrong or doubtful.** {{doubt_text}} The rules are band assignments and not a model (`ident/label_check.py`), and only development sources were checked. {{rl_new}} have a new label now, and the other {{rl_out}} are left out. A label was changed only when the identifier, trained without that laboratory, named the material as it would for a user, and the lines of that material are there: {{rl_text}}. The label of the source is kept in [label_proposals.csv](../data/label_proposals.csv). On version 4 the new labels changed next to nothing in laboratories left out in turn: the model was right on {{rl_b}} instead of {{rl_a}} of the spectra nobody doubts.
+- **More plastics by name.** EVA is a class of its own. Ten more in infrared (EVOH, PAN, PBAT, PBT, PEI, PHB, PVA, PVDF, SAN, wool, and silk beside them), PBT and PEG in Raman and PCL in DSC are taught too, but on version 4 each was recognised in at most a tenth of the spectra from a laboratory left out, or could be tested on one spectrum at most. The tool may put them on a shortlist and never names them. In the tables they count as materials it may not name.
+- **EVA is recognised in infrared and not in Raman.** All 16 held-out infrared spectra are read as EVA, from three laboratories. Raman has only 15 training spectra from three laboratories, and it still reads all 5 held-out ones as PE.
+
+### How the answering threshold is set
+
+It is set so that 90 % of the material in unseen sources is covered, with every development source counting equally. There are only about ten such sources in infrared, so the threshold hangs on the worst one: on version 3, one added source of 60 clean records made the model answer 86 % of the held-out infrared records and be right on 86 % of those, against 68 % and 99 % before. Since then the threshold must also hold with any one development source left out. I made that change after seeing the held-out result, so the answer columns below are a second look. The model alone now answers {{ir_ans}} and is right on {{ir_right}} of those. Of its {{ir_wrong}} wrong answers, {{ir_wrong_f}} come from one source, described below, and without it the figure is {{ir_right_rest}}. **Read "right when it answers" as a figure that one odd laboratory can move by ten points.**
 
 ## The score table
 
@@ -71,6 +95,8 @@ Three ways of scoring the same identifier. Quote the bold column.
 
 {{scores}}
 
+Powder diffraction can't be scored this way for most solids, because nearly every one comes from a single source. Its three tests are under "Powder diffraction".
+
 Intervals are bootstrapped over specimens, because repeat scans of one piece are not independent. They do not cover the choice of laboratories, which is the larger unknown: {{few_src}} hold fewer than 25 records, and reflectance has 3 sources in all. TGA has {{n_tga}} pure curves in the scored set, so each source was left out in turn and neither of the other two scores exists.
 
 **The infrared number is really two numbers.** One source, `ftir_filter`, makes up {{filter_n}} of the {{ir_n}} held-out records, on 13 materials, and it was recorded with a filter membrane in the beam. On it the search gets {{filter_s}} and the model {{filter_m}}. On the other {{rest_src}} sources together the search gets {{rest_s}} and the model {{rest_m}}. The headline keeps the bad source in, because it was in the test from the start.
@@ -79,7 +105,7 @@ Infrared, sources with 20 records or more:
 
 {{src_infrared}}
 
-**So is the Raman number.** `raman_duv` was excited at 248.6 nm, and every other source used visible or near-infrared light where it is stated. On its {{duv_n}} records the search gets {{duv_s}} and the model {{duv_m}}. On the other 6 sources they get {{vis_s}} and {{vis_m}}. **Don't use this tool on deep-ultraviolet Raman spectra.**
+**So is the Raman number.** `raman_duv` was excited at 248.6 nm, and every other source used visible or near-infrared light where it is stated. On its {{duv_n}} records the search gets {{duv_s}} and the model {{duv_m}}. On the other 11 sources they get {{vis_s}} and {{vis_m}}. **Don't use this tool on deep-ultraviolet Raman spectra.**
 
 {{src_raman}}
 
@@ -107,11 +133,11 @@ So the tool uses a second-opinion rule: it answers only when the model is sure *
 
 (This was a separate training run, so the model rows differ from the operating-point table by a point or two.)
 
-It helps in both ways and cures neither. On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still names ABS as something else when ABS was never taught, and often PP too. In Raman nothing here rejects polystyrene, ABS or PMMA well once they are missing from training.
+It helps in both ways and cures neither. On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still gives most PP and all EVA the name of something else in infrared when they were never taught. In Raman nothing here rejects polystyrene, PMMA or EVA once they are missing from training.
 
 ### Five random starts
 
-The same training repeated with five seeds on the held-out sources, lowest to highest. The library search has no random part.
+The same training repeated with five seeds on the held-out sources, lowest to highest. This was run on corpus version 3 and not repeated, so compare it with itself and not with the tables above. The library search has no random part.
 
 {{seed_table}}
 
@@ -138,7 +164,26 @@ Nearly all of these come from the one filter source. Those spectra are mostly th
 
 {{conf_infrared_rest}}
 
-HDPE and LDPE are one class here, and so are PA6 and PA66: their spectra differ by less than two instruments do. The band table has {{n_bands_infrared}} bands with assignments and how often each is really seen: [bands_infrared.csv](bands_infrared.csv).
+HDPE and LDPE are one class here, and so are PA6 and PA66; the next section tells them apart. The band table has {{n_bands_infrared}} bands with assignments and how often each is really seen: [bands_infrared.csv](bands_infrared.csv).
+
+#### The second step: which grade?
+
+Once a sample is named PE, nylon or PET, a second step looks for the grade. "Says" is how often it commits itself.
+
+{{grades}}
+
+- **The melting point is the way to do it.** All {{gr_pe}} heating ramps of polyethylene came out right, among them all 29 of HDPE from laboratories that were not looked at when the limits (126 and 129 degC) were set. The two nylons have 3 ramps from one laboratory. PET that has degraded badly melts as low as 223 degC and then reads as PBT, which happened once.
+- **Infrared only leans.** Between HDPE and LDPE it is right about 5 times in 6 in a laboratory left out, and it fails on the filter source, where it called all 60 LDPE spectra HDPE. The tool prints it as a lean. Without the filter source it made no mistake on the held-out records it spoke on, but these are nearly all one LDPE study.
+- **Raman does not separate HDPE from LDPE between laboratories,** and neither infrared nor Raman has enough laboratories for PA6 against PA66, so the tool says nothing there. The held-out nylon spectra that came out right are one yarn study and one polymer library.
+- A density settles PE as well: from 0.941 g/cm3 it is HDPE, up to 0.925 LDPE or LLDPE. These are the usual classes for unfilled material, and this step was not tested.
+
+#### The nitrile line
+
+ABS and SAN hold acrylonitrile, polystyrene does not, and the rest of their spectra is nearly the same. The line near 2237 cm-1 sits in the region that preprocessing removes, so it is read separately, from the raw file, and only shifts the weight between PS, ABS and SAN.
+
+{{nitrile}}
+
+"Search and model agree" is counted before and after. A clear line rules polystyrene out. Its absence means little in infrared, where about a quarter of the development spectra of ABS and SAN do not show it, and much in Raman, where 4 % do not. The limits were set on development sources. **The development rows for infrared ABS flatter the line since version 5:** 257 of those spectra got the label ABS because they show it. The held-out rows are free of that. The line also appears in some PU and PVC infrared spectra, so it is not used outside these three. In Raman the check also has a cost: of the ABS spectra it now names more, but 34 of 211 wrongly instead of 21 of 121, nearly all from one laboratory whose nitrile line is weak or missing.
 
 ### Raman
 
@@ -146,7 +191,7 @@ Classes ({{n_dev_raman}} training records): {{classes_raman}}.
 
 {{conf_raman}}
 
-All five come from the deep-ultraviolet source. That the laser wavelength is the cause is my reading and was not tested. I did test the usual suspect, fluorescence: background height hardly separates the misread spectra from the others (AUC {{bg_auc}}, where 0.5 is chance; {{bg_n}}). So it is not the main cause in this set. Band table, {{n_bands_raman}} bands: [bands_raman.csv](bands_raman.csv). Without `raman_duv` the most common confusions are these:
+**Teaching EVA did harm here.** EVA is mostly ethylene and its Raman spectrum is nearly that of PE, so the model now calls 74 polyethylene spectra EVA, and still misses all 5 held-out EVA. The search gets nearly all of the 74 right, so the tool gives no name there and no spectrum was named EVA wrongly. I saw this on held-out sources, so I have left it as it is. The next version should settle it on development sources, by listing EVA in Raman and never naming it. The rows from `raman_duv` are another matter: that the laser wavelength is their cause is my reading and was not tested. I did test the usual suspect, fluorescence: background height hardly separates the misread spectra from the others (AUC {{bg_auc}}, where 0.5 is chance; {{bg_n}}). So it is not the main cause in this set. Band table, {{n_bands_raman}} bands: [bands_raman.csv](bands_raman.csv). Without `raman_duv` the most common confusions are these:
 
 {{conf_raman_rest}}
 
@@ -154,7 +199,7 @@ All five come from the deep-ultraviolet source. That the laser wavelength is the
 
 {{miller}}
 
-Where the spectrum shows the material it is labelled as, both methods named every one of the {{mi_n}} spectra correctly. That is a small set of clear spectra ({{mi_lo}} to 100 % at 95 % confidence for a set this size). Most of the other labels are not what the spectrum shows, so the lower score on them says as much about the labels as about the tool. The weak point is the last row: {{mi_u}} of {{mi_un}} spectra of materials the tool was never taught still got a name.
+Where the spectrum shows the material it is labelled as, both methods named every one of the {{mi_n}} spectra correctly. That is a small set of clear spectra ({{mi_lo}} to 100 % at 95 % confidence for a set this size). Most of the other labels are not what the spectrum shows, so the lower score on them says as much about the labels as about the tool. This was measured with version 3. Miller 2022 is part of the training set now, so the test cannot be repeated. The weak point is the last row: {{mi_u}} of {{mi_un}} spectra of materials the tool was never taught still got a name.
 
 ### Reflectance ({{n_refl}} held-out records)
 
@@ -168,9 +213,9 @@ Classes: {{classes_dsc}}.
 
 {{conf_dsc}}
 
-- **It narrows a family and does not name a grade.** Its 90 % set always held more than one material, so it abstained every time. Forced to guess, the model is right {{dsc_m}} of the time and the curve search {{dsc_s}}.
-- **Run heating ramps.** The forced guess is right on 32 of 39 heating ramps and 33 of 51 cooling ramps. The other 8, one PP study, do not state a direction, and all are right.
-- **Where it does reach a grade:** a melting point separates HDPE from LDPE (about 130 against 110 degC) and PA6 from PA66 (about 220 against 260 degC). The tool prints that as a hint and not as an identification, because the corpus has too few of each to score.
+- **It narrows a family and does not name a grade.** Its 90 % set nearly always held more than one material, so it abstained {{dsc_abs}} of the time. Forced to guess, the model is right {{dsc_m}} of the time and the curve search {{dsc_s}}.
+- **Run heating ramps.** {{dsc_ramps}}
+- **Where it does reach a grade:** a melting point separates HDPE from LDPE (about 130 against 110 degC) and PA6 from PA66 (about 220 against 260 degC). The scores are in the section on grades above.
 - Tg is always read as the midpoint at half step height (ISO 11357-2), and Tm and Tc as peak temperatures (ISO 11357-3). The code refuses to subtract two values read by different conventions. How few published values that leaves is said below.
 - Per cent crystallinity uses literature melting enthalpies: [TA Instruments TN048](https://www.tainstruments.com/pdf/literature/TN048.pdf), and 93 J/g for PLA (Fischer 1973). The 5 % standard uncertainty on them is my allowance for the spread in the literature.
 
@@ -182,17 +227,30 @@ Classes: {{classes_tga}}.
 
 {{conf_tga}}
 
-Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With {{tga_c}} classes and {{tga_src}} sources the task is harder and the score is {{tga_s}} for the search and {{tga_m}} for the model. Eleven of the records are one study of weathered PE and PP, where both methods are right on 4. It never answers now, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
+Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With {{tga_c}} classes and {{tga_src}} sources the task is harder and the score is {{tga_s}} for the search and {{tga_m}} for the model. It almost never answers, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
 
-### Diffraction ({{xrd_n}} measured patterns, not a trained channel)
+## Powder diffraction
 
-Nothing is trained or calibrated here, and diffraction never enters the fusion. The patterns come from many papers with a few each. The tool does three things with a pattern:
+A powder pattern is intensity against angle from many small crystals at once. It is its own technique here, apart from single-crystal diffraction (next section). The corpus has {{pw_n}} measured patterns: {{pw_powder}} are powder diffraction by the source's own words or because the specimen was a powder, {{pw_not}} come from sources that don't name the method, and {{pw_graz}} are grazing-incidence scans of a surface. Diffraction never enters the fusion, and its answer stands beside the others.
+
+{{pw_all}}
+
+- **Minerals and compounds: this is a clean test.** Most of the patterns are the mineral collection of the Paris natural history museum (MNHN), new in version 5, and the search was not changed for them. It compares with {{lib_n}} SIMULATED patterns, and any of them may win. The pattern alone gives a shortlist and never a name, because compounds of one structure type look alike. With the elements it names. Of its {{pw_min_ele_wrong}} other names, two are magnetite given a distorted form of the same Fe3O4, one is mimetite called clinomimetite, its close variant, and one is analcime called a chabazite.
+- **The elements were taken from the ideal formula.** EDS or XRF will sometimes miss one or add one, so expect less. 60 patterns whose mineral or compound has no entry of that name in the library are not counted.
+- **Metals: not an unseen test any more.** These are {{pw_met_lin_patterns}} patterns from {{pw_met_lin_sources}} sources that were not used for tuning, but most were scored once before. "Right" is the main structure (fcc, bcc or hcp), not the alloy. Six of the wrong names are one Cr-Nb-Ti-Zr alloy system from one laboratory.
+- **Named classes: the measured patterns of other laboratories are not enough to learn from.** Library search and trained model were tried here exactly as for infrared, on 13 classes ({{pw_classes}}), and they are right {{pw_cls_sea_first}} and {{pw_cls_mod_first}} of the time. Even when both agree, {{pw_cls_sea_named_right}} of {{pw_cls_sea_named}} names are right. **So the tool doesn't use them.** Many of the mistakes are between metals that share a line: the second line of aluminium and the first of iron both lie near 44.7 degrees. The fitted cell answers a simpler question, which structure it is, and is right far more often.
+
+By what the source says about the method and the specimen (in a solid piece or a film the grains can line up and change the peak heights):
+
+{{pw_split}}
+
+### How the search does it, and older tests
 
 1. **Crystal system from the peak positions alone, with no library.** It looks for a unit cell that explains the lines, as instrument software does. It never answers for monoclinic or triclinic cells, and says nothing about most of them.
-2. **Phase search against {{lib_n}} SIMULATED patterns.** They are calculated from published crystal structures (Crystallography Open Database, measured cells) and from computed ones (JARVIS). Line positions cannot tell one compound from another with the same structure type, so the tool names a phase only when you give the elements with `--elements`, which EDS or XRF provides. The named phase must hold all of them. Without elements it lists candidates.
-3. **Full-pattern fit** with SIMULATED references, reported as R_wp and the Smith-Snyder figure F_N. It named {{fit_n}} of the {{xrd_n}} patterns. Some of those names are wrong, for silver, gold and similar metals taken for aluminium or austenite, because the right phase was not in the library.
+2. **Phase search against the SIMULATED patterns.** They are calculated from published crystal structures (Crystallography Open Database, measured cells) and from computed ones (JARVIS). The named phase must hold all the elements given with `--elements`.
+3. **Full-pattern fit** with SIMULATED references, reported as R_wp and the Smith-Snyder figure F_N. It named {{fit_n}} of {{xrd_n}} patterns from papers. Some of those names are wrong, for silver, gold and similar metals taken for aluminium or austenite, because the right phase was not in its small library.
 
-Both were scored on [opXRD](https://zenodo.org/records/15298026)'s measured patterns, whose phases the depositors state:
+The first two were scored on [opXRD](https://zenodo.org/records/15298026)'s measured patterns, whose phases the depositors state:
 
 {{phase}}
 
@@ -200,6 +258,10 @@ Both were scored on [opXRD](https://zenodo.org/records/15298026)'s measured patt
 - The limits were set on a fifth of the patterns, which are not in this table. The first limits, set by hand on 76 patterns from papers, had looked better than they were: on opXRD about 4 in 10 crystal systems named were wrong. With the new ones it is still {{xs_wrong}} of {{xs_ans}}, all of them on the CNRS compounds. **Treat a crystal system from lines alone as a hint, except for simple solids.**
 - When the true phase is not in the library, the tool should name nothing. It named one for 50 of 700, and half of those were near relatives: the same structure with one metal partly replaced.
 - The computed polymer cells are 10 to 17 % too dense, so they are left out of the search. Polyethylene is in, with its measured cell. **Plastics are better named by infrared.**
+
+### Single-crystal X-ray diffraction
+
+This is a separate technique: one crystal is turned in the beam, and the result is a list of reflections and a solved structure, not a curve. **The corpus holds no measured single-crystal data, so there is no score, and the tool doesn't read it.** `--powder` refuses the usual single-crystal files (.cif, .hkl and others). The published crystal structures behind the SIMULATED powder patterns were mostly solved from single crystals, but here they serve only to calculate powder patterns.
 
 ## Reading values and comparing them with a table
 
@@ -256,11 +318,13 @@ The first laboratory's products are recognised well: benzene, toluene, naphthale
 
 ## One spectrum for a shortlist, two for a name
 
-The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and infrared with DSC gained little.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
+The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and EVA stays a problem, because Raman takes it for PE.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
 
 **Plastics.** Only cases with both measurements are counted, so the numbers differ from the fusion table further down. The two records are from different specimens of the same material, because very few samples were measured both ways. There are at most 20 materials to choose from, so a place in the first five is easier here than for molecules.
 
 {{pair_mat}}
+
+**EVA pulls infrared with Raman down.** It counts as one of 15 materials here, although its test rests on 16 infrared and 5 Raman spectra, and Raman reads all 5 as PE. Without it the pair puts the right one first in {{pair_noeva}} of the cases, names {{pair_noeva_named}} and is right on {{pair_noeva_right}} of those.
 
 Infrared's first-five figure is low because of one source of particles on a filter, where the filter is what the spectrum shows. A shortlist cannot repair that. Without it and the deep-ultraviolet Raman source:
 
@@ -291,7 +355,7 @@ These were added for a second measurement, not for a name. Each record is compar
 
 This says little yet. The spectra alone were already right on most of these. The library has no index at 589 nm for PE, PP, PA, ABS or PTFE, so for those an index changes nothing. PS and PC lie within 0.01 of each other, so it cannot separate them. The tool shows the re-weighed order beside the answer and never turns it into an answer. The least spread assumed for a plastic (0.01) was set after a first run was too sure of silicone.
 
-**WAXS goes through the diffraction search.** On {{wx_all}} gypsum board patterns of one laboratory, with the elements given, the tool named {{wx_named}} and was right on {{wx_right}}. Without the elements it ranked the right phase first on {{wx_first}} and named {{wx_bare}}. The right phase here is gypsum or the hemihydrate, read from the pattern's own first line, because many of the deposit's names contradict the pattern. So this checks that the search agrees with that line. It covers one mineral system and is a demonstration.
+**WAXS is powder diffraction and goes through that search.** On {{wx_all}} gypsum board patterns of one laboratory, with the elements given, the tool named {{wx_named}} and was right on {{wx_right}}. Without the elements it ranked the right phase first on {{wx_first}} and named {{wx_bare}}. The right phase here is gypsum or the hemihydrate, read from the pattern's own first line, because many of the deposit's names contradict the pattern. So this checks that the search agrees with that line. It covers one mineral system and is a demonstration.
 
 Atomic emission (LIBS, glow discharge) gives elements, which go in with `--elements`. UV-Vis, MALDI-TOF and GPC describe a sample and have no route here. Auger, atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no usable open data, or describe one specimen and not a material.
 
@@ -424,21 +488,32 @@ What each channel adds to the other three:
 
 {{gains}}
 
-**Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
+**Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. Most of its remaining mistakes are EVA called PE and ABS called PS. The nitrile check was not part of this table, and the ABS cases called PS are the ones it is meant for. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
 
 Samples that really were measured by two or more methods, each predicted without its own source:
 
 {{fusion_real}}
 
-This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum doesn't pay**: its best guess was right on 19 of 24, while TGA alone was right on 20. In version 1 the same pair answered all 24 and was wrong on 9. Until a larger test shows it is safe, the tool abstains on that pair and prints both opinions. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
+This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum is still not safe to answer from**: its best guess was right on 23 of 24, with DSC alone right on 22 and TGA alone on 20, but on version 3 the same samples gave 19. In version 1 the same pair answered all 24 and was wrong on 9. Until a larger test shows it is safe, the tool abstains on that pair and prints both opinions, unless DSC names the material by itself, which it did once, rightly. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
+
+## What to measure next
+
+When the tool can't name a sample, it now says which measurement would help most. For each one not taken yet it works out how often the right material would then come first, from the current ranking and from what that technique said about each candidate in laboratories it had not seen. Tested on held-out cases that one measurement had left open, with at least two others to choose from:
+
+{{advice}}
+
+- **The advice is worth following after an infrared or a Raman spectrum.** After DSC or near-infrared any spectrum helps about as much, and the advice was no better than taking either.
+- The tool's own estimate is cautious: the right material came first more often than it said, in every row.
+- These cases are assembled from different specimens, like those under "Fusion", and there are only 6 to 8 materials in each row.
+- A few fixed rules cover what a ranking can't show, and they were not tested: DSC for the grade of PE, nylon or PET, infrared when Raman says PE (EVA looks the same there), DSC when the infrared reads as a mixture, Raman to settle ABS against polystyrene, and pyrolysis GC-MS or EDS with diffraction for a sample unlike anything known.
 
 ## Using it
 
 ```
 python -m ident.identify --ir film.csv --raman film.txt
 python -m ident.identify --ir blend.csv --components PE,PP
-python -m ident.identify --xrd pattern.xy --elements Ti,O
-python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5
+python -m ident.identify --powder pattern.xy --elements Ti,O
+python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5
 python -m ident.identify --gcms product.txt
 python -m ident.identify --index 2.61 --elements Ti,O
 python -m ident.identify --raman film.txt --density 1.19 --index 1.49
@@ -455,7 +530,8 @@ The shipped model is trained on every source, held-out ones included. The accura
 ## Limits of this card
 
 - The model in the tool is one random start (seed 0). "Five random starts" shows how far others differ.
-- Preprocessing cuts 1850 to 2700 cm-1 to remove CO2, and the nitrile band at 2237 goes with it. That band is what separates ABS from PS.
+- The mixture, older diffraction, EDS, pyrolysis and molecule sections were scored on version 3 and not repeated: versions 4 and 5 added no pure material to them that would change the result, apart from powder diffraction, which has new tests.
+- 80 held-out infrared records are labelled "PET or polyester" and count as an unfamiliar material. The tool calls most of them PET, so its rate of false names is overstated by about that much.
 - The corpus labels cellulose acetate as cellulose, and one PS and PVC blend as PS. Both show up as "errors" in Raman.
 - Search or model was chosen on dev sources, where the model looked slightly better. On the held-out sources the search leads in infrared, reflectance and TGA and the model in Raman and DSC. I have not switched, because choosing on the test set would spoil it.
 

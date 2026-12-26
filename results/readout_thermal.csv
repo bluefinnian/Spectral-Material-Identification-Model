@@ -44,7 +44,36 @@ dsc_sodis_pp:94ea9ba9b27aeb2d89e2,dsc_sodis_pp,"dsc_sodis_pp/(2, 0)",PP,ABSTAIN,
 dsc_sodis_pp:3781e4f7a4892a08bcc9,dsc_sodis_pp,"dsc_sodis_pp/(2, 3)",PP,ABSTAIN,PVDF,other polymer,,148.0,
 dsc_sodis_pp:5cbecf762b281531f6ab,dsc_sodis_pp,"dsc_sodis_pp/(2, 6)",PP,ABSTAIN,PVDF,other polymer,,142.0,
 dsc_sodis_pp:a50571662bbcc42ae050,dsc_sodis_pp,"dsc_sodis_pp/(2, 12)",PP,ABSTAIN,PVDF,other polymer,,141.0,
+fdm_space:d53170474bfdf541312d,fdm_space,fdm_space/PA6,PA,ABSTAIN,ABS,ABS,,240.0,Tg
+pcl_peo_peg:c59f6b7bb6030aad34c0,pcl_peo_peg,pcl_peo_peg/PCL BME,PCL,ABSTAIN,PCL,other polymer,,62.0,
+pcl_peo_peg:e3261b2728621680e543,pcl_peo_peg,pcl_peo_peg/PEG BME,other polymer,ABSTAIN,PCL,other polymer,,69.0,Tg+Tm
+pcl_peo_peg:4556bd81761dd544ded3,pcl_peo_peg,pcl_peo_peg/PEO BME,other polymer,ABSTAIN,PCL,other polymer,,69.0,Tg+Tm
+pcl_peo_peg:a97a85cb541f4274eb7b,pcl_peo_peg,pcl_peo_peg/PCL AME,PCL,ABSTAIN,PCL,other polymer,42.73321211084925,61.0,
 peo_pvdfhfp:49379eab9904b9809831,peo_pvdfhfp,peo_pvdfhfp/PVDF-HFP,other polymer,ABSTAIN,PVDF,other polymer,,138.0,Tg+Tm
+pet_textile_dsc:9c9b6ad03b294a7b8b5b,pet_textile_dsc,pet_textile_dsc/PET textile,PET,ABSTAIN,ABS,ABS,,254.0,
+phbv_eva:50337c9e90030202b811,phbv_eva,phbv_eva/E,other polymer,ABSTAIN,EVA,other polymer,,85.0,Tg+Tm
+phbv_eva:52b6d5d5763c090a5215,phbv_eva,phbv_eva/E,other polymer,ABSTAIN,EVA,other polymer,,85.0,Tg+Tm
+phbv_eva:32828eaf768317197810,phbv_eva,phbv_eva/E,other polymer,ABSTAIN,EVA,other polymer,,85.0,Tg+Tm
+phbv_eva:1325c8741f99e643ea2c,phbv_eva,phbv_eva/P,other polymer,ABSTAIN,PVDF,other polymer,,159.0,Tg+Tm
+phbv_eva:83d5375859a7111e1459,phbv_eva,phbv_eva/P,other polymer,ABSTAIN,PVDF,other polymer,-1.7915842976376521,156.0,Tg+Tm
+phbv_eva:89df0c99721c3808926e,phbv_eva,phbv_eva/P,other polymer,ABSTAIN,PVDF,other polymer,-5.197225827925331,149.0,Tg+Tm
+pla_dsc_rates:9db3137a56238bb50468,pla_dsc_rates,pla_dsc_rates/PLA 5 K/min,PLA,ABSTAIN,PHBV,other polymer,,172.0,Tg
+pla_dsc_rates:39b81469943e11041227,pla_dsc_rates,pla_dsc_rates/PLA 7.5 K/min,PLA,PCL,PCL,other polymer,,66.0,Tg
+pla_dsc_rates:6b77e71fc1cf012bf022,pla_dsc_rates,pla_dsc_rates/PLA 10 K/min,PLA,ABSTAIN,PHBV,other polymer,,174.0,Tg
+pla_dsc_rates:fbc778387c725d8eea37,pla_dsc_rates,pla_dsc_rates/PLA 12.5 K/min,PLA,ABSTAIN,PCL,other polymer,,71.0,Tg
+pla_peg_smp:3975b96d70fc6c7d38da,pla_peg_smp,pla_peg_smp/PLA,PLA,ABSTAIN,PLA,PLA,60.032867687316354,184.0,Tg
+pla_printed_waxs:2d0d8f7b2dfaf65eb9d8,pla_printed_waxs,pla_printed_waxs/PLA0,PLA,ABSTAIN,PLA,PLA,58.43252154889885,167.0,Tg
+pla_printed_waxs:f2d567217a593978511c,pla_printed_waxs,pla_printed_waxs/PLA30,PLA,ABSTAIN,PHBV,other polymer,,169.0,Tg
+pla_printed_waxs:ae0705d04ee4b41cafb6,pla_printed_waxs,pla_printed_waxs/PLA60,PLA,ABSTAIN,PHBV,other polymer,,170.0,Tg
+pla_printed_waxs:0d5a04a6ea47344e655f,pla_printed_waxs,pla_printed_waxs/PLA90,PLA,ABSTAIN,PLA,PLA,60.884653489662064,171.0,Tg
+pla_printed_waxs:39f6f1c7e0e1d337f312,pla_printed_waxs,pla_printed_waxs/PLA120,PLA,ABSTAIN,PHBV,other polymer,,170.0,Tg
+pla_printed_waxs:bd31e60a7af22f112b0b,pla_printed_waxs,pla_printed_waxs/PLA150,PLA,ABSTAIN,PLA,PLA,60.5454928155323,170.0,Tg
+pla_printed_waxs:60a5d012838926dcfa91,pla_printed_waxs,pla_printed_waxs/PLA180,PLA,ABSTAIN,PHBV,other polymer,,169.0,Tg
+pla_printed_waxs:b73f2cd0bf911c6ecef5,pla_printed_waxs,pla_printed_waxs/PLA210,PLA,ABSTAIN,PHBV,other polymer,,170.0,Tg
+pla_printed_waxs:d17e245a3da61ad0c132,pla_printed_waxs,pla_printed_waxs/PLA240,PLA,ABSTAIN,PHBV,other polymer,,170.0,Tg
+pla_printed_waxs:65b24ff61bf991ba549d,pla_printed_waxs,pla_printed_waxs/PLA270,PLA,ABSTAIN,PHBV,other polymer,,170.0,Tg
+pla_printed_waxs:b64229cae04bb60a4146,pla_printed_waxs,pla_printed_waxs/PLA720,PLA,ABSTAIN,PHBV,other polymer,,167.0,Tg
+pla_printed_waxs:27e2b39f874058e19733,pla_printed_waxs,pla_printed_waxs/PLA1440,PLA,ABSTAIN,PHBV,other polymer,,171.0,Tg
 pmc_10881973:6194c15e27ae1d8e0ad6,pmc_10881973,"pmc_10881973/PU, photocurable | DTPU-0.25-1k",PU,ABSTAIN,PA11,other polymer,,18.0,
 pmc_10881973:3452021ff481b4dabb43,pmc_10881973,"pmc_10881973/PU, photocurable | DTPU-0.5-1k",PU,ABSTAIN,PA11,other polymer,,25.0,
 pmc_10881973:4d2aced49bf99b99601c,pmc_10881973,"pmc_10881973/PU, photocurable | DTPU-0.25-2k",PU,ABSTAIN,PA11,other polymer,,,
@@ -65,8 +94,10 @@ pmc_13740254:5158e362cefaefd7d19d,pmc_13740254,pmc_13740254/CMC | CMC,other poly
 pmc_13740254:24542f0f8e53ebaa2cee,pmc_13740254,pmc_13740254/PVDF | PVDF,other polymer,ABSTAIN,PVDF,other polymer,,152.0,Tg+Tm
 pmc_13740254:5bf5e1cbba339e66b65d,pmc_13740254,pmc_13740254/PAA | PAA,other polymer,ABSTAIN,LDPE,PE,,127.0,Tg+Tm
 pmc_13740254:71d5591a025ccae72946,pmc_13740254,pmc_13740254/CMC | CMC,other polymer,ABSTAIN,PCL,other polymer,,75.0,Tg+Tm
-pmc_5367279:be99c9a101c2ccdc2d71,pmc_5367279,pmc_5367279/PCL | Neat PCL,other polymer,ABSTAIN,PCL,other polymer,,56.0,Tg+Tm
+pmc_5367279:be99c9a101c2ccdc2d71,pmc_5367279,pmc_5367279/PCL | Neat PCL,PCL,ABSTAIN,PCL,other polymer,,56.0,
 pmc_6689608:2c529142dc6239885289,pmc_6689608,pmc_6689608/CMC (carboxymethyl cellulose) | CMC,other polymer,ABSTAIN,ABS,ABS,,,Tg+Tm
+pp_labware:dba3995b7b3e29bdddc7,pp_labware,pp_labware/PP_REG,PP,ABSTAIN,PVDF,other polymer,,157.0,
+pp_labware:19c7470382a71a11e302,pp_labware,pp_labware/PP_VIRnak,PP,ABSTAIN,PVDF,other polymer,,162.0,
 pvc_waste:28d97fa8bb687481ddc2,pvc_waste,pvc_waste/waste-red,PVC,ABSTAIN,EVA,other polymer,,82.0,Tg
 pvc_waste:9835a0ca23595e5f8a77,pvc_waste,pvc_waste/waste-orange,PVC,ABSTAIN,EVA,other polymer,,78.0,Tg
 pvc_waste:33c0f8c925ecc3eca119,pvc_waste,pvc_waste/waste-blue,PVC,ABSTAIN,EVA,other polymer,,79.0,Tg

@@ -1,0 +1,5 @@
+first,cases,materials,right_now,advised,expected,average,best,advice,with_infrared,with_raman,with_reflectance,with_dsc
+dsc,692,7,0.279,0.922,0.702,0.938,1.0,{'raman': 1.0},0.958,0.922,0.9,
+infrared,132,8,0.273,0.879,0.64,0.679,0.977,"{'raman': 0.77, 'reflectance': 0.16, 'dsc': 0.07}",,0.894,0.506,0.493
+raman,209,7,0.34,0.947,0.637,0.802,0.986,"{'infrared': 1.0, 'dsc': 0.0}",0.943,,0.699,0.76
+reflectance,1200,6,0.656,0.92,0.693,0.927,0.997,{'raman': 1.0},0.932,0.92,,0.948

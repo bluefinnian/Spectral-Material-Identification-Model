@@ -387,6 +387,48 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | metal_ti_nb_fe_sn | https://zenodo.org/records/21993514 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
 | metal_ti_nitride | https://zenodo.org/records/18504063 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 18 | `-` |
 | metal_w_hea | https://zenodo.org/records/16916478 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 5 | `-` |
+| treat_polymers | https://zenodo.org/records/4568684 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 13,071,821 | 334 | `9106755e27ad4e645a6282fa296a07bd4899da9f0caa00db1c69168935787da1` |
+| asr_ftir | https://data.mendeley.com/datasets/9639ptm44g/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-26 | 1 | 115,505,795 | 637 | `61a39d343ceafa071484350751c7736431bc9203b5bf192638c68a8eafd9c752` |
+| plastictrace_fraunhofer | https://zenodo.org/records/17079480 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | 2026-12-26 | 1 | 3,596,179 | 49 | `f00935f286b9e3c579fd4ff1c224392bf0239b794472e1683dc5e39411ee4b3b` |
+| plastictrace_parma | https://zenodo.org/records/17079480 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | 2026-12-26 | 1 | 3,596,179 | 51 | `f00935f286b9e3c579fd4ff1c224392bf0239b794472e1683dc5e39411ee4b3b` |
+| plastictrace_inrim | https://zenodo.org/records/17079480 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | 2026-12-26 | 1 | 3,596,179 | 40 | `f00935f286b9e3c579fd4ff1c224392bf0239b794472e1683dc5e39411ee4b3b` |
+| nanoplastics_raman | https://doi.org/10.6084/m9.figshare.22682512 | CC-BY-4.0 | "rightsIdentifier": "cc-by-4.0" | DataCite record of the DOI | 2026-12-26 | 1 | 2,044,145 | 997 | `18ac79df4f16c4be0fa2900f32553ac3500fc21cad84cae956d96a6df786e80f` |
+| ps_electro | https://zenodo.org/records/18306167 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 154,838 | 4 | `328d2e19081b7beafc91b73ce36c633c2347936b9a2e56001ee3ea77baf7b5fb` |
+| hdpe_keto | https://zenodo.org/records/16736507 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 5,362,680 | 8 | `e8e440744061eec9892f8adc152db6178f81b203e4baa8cb557655e94f09a098` |
+| hdpe_annealed | https://doi.org/10.6084/m9.figshare.30316660 | CC-BY-4.0 | "rightsIdentifier": "cc-by-4.0" | DataCite record of the DOI | 2026-12-26 | 1 | 9,336,376 | 18 | `7f75bed7a0a91b617df59de35ba5cb2df55eacff1ca5dabbed33612d2b13bc14` |
+| pp_labware | https://zenodo.org/records/19370161 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 733,167 | 4 | `a0b008b1986bbae97bafd8ff9b16a5beca149d28f5744b966ec10d905a7ba80a` |
+| pet_textile_dsc | https://zenodo.org/records/19218215 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 2 | 41,544 | 1 | `6212706b4ce89aebd5e4f0602cb756bdb056770aeaa49d4d07238bdbb0dea91a` |
+| petg_recycled | https://zenodo.org/records/17095619 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 67,193,509 | 63 | `e34a41cafae2441963c4a7d24d0ded9ff7dc0b54e38ecca786e13e33606849e9` |
+| pa6_tio2 | https://zenodo.org/records/16983100 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 871,862 | 4 | `0784968cd164475f194ae38e7f5c378b872f6d57d4eea6debd35779043522f73` |
+| plla_peo | https://zenodo.org/records/15056467 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 1,884,211 | 75 | `b2f3bf5e0434152ae2eaf0272270cf9324766757ab35456e038e698bdedfd328` |
+| pla_cu | https://zenodo.org/records/20645239 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 11 | 6,828,574 | 11 | `84fd453af9b17b318a9b200ce7f2f8e64ed6d2ac95cc6b9f0cb2aab3a80c2d91` |
+| pla_pbs_nfc | https://zenodo.org/records/15181676 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 3 | 892,735 | 25 | `b5338e20204791988fddbcdb19e3419c28fae88f9b8fc0551ae554c933e594cd` |
+| pla_peaz | https://zenodo.org/records/15235199 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 4 | 2,033,201 | 52 | `4c65c770b36ccc82e3e07f1bb0bbb7146be8a65c7120b98a3e609d05c84dfe51` |
+| plla_pcl_cha | https://zenodo.org/records/20824751 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 8 | 900,076 | 8 | `8692dc4b04e1b8918c4fcbec329d66d246e29d8bb016392a38b338433b860703` |
+| pe_weathered_film | https://zenodo.org/records/6907026 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 5 | 442,086 | 12 | `94dd69caef1bd2cdd4cb176d20cbcb39567b550884d5adaf087bf8ed89ecaa62` |
+| pe_tire | https://zenodo.org/records/7385328 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 2 | 137,823 | 8 | `d7052e3aba7ef1b5e884b4745b0419ba953d963b758585c19511f8bab27d00e9` |
+| mulch_slovenia | https://zenodo.org/records/21530733 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 40 | 2,168,035 | 18 | `1b37b20fbea3a4e13d3f884f5f65d6e83faa5d0d75eaa465dafa856ff9a2968c` |
+| pet_mp_aged | https://zenodo.org/records/19238518 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 1,524,916 | 2 | `360144593aba8017550f2f4b85efc6c984e03c3238ad71cba4afb29827b040a0` |
+| baby_bottles | https://zenodo.org/records/18471282 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | 2026-12-26 | 1 | 42,361 | 4 | `499dcbfd02be56174c53b675d7d159343bae950f998032b5163cbeb5a6ced4e9` |
+| mp_sorption | https://zenodo.org/records/13364659 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-26 | 1 | 249,490 | 3 | `3a16dd3e06fccd06422529eadfdecd827fa2414d05d48ed876ee82dfb81b8e32` |
+| metal_al_cu_li | https://zenodo.org/records/17847594 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 6 | `-` |
+| metal_al_heat_resistant | https://doi.org/10.6084/m9.figshare.31553704 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 1 | `-` |
+| metal_al_mo_nb_ti_zr | https://zenodo.org/records/15480835 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_al_ti_weld | https://zenodo.org/records/19471500 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 7 | `-` |
+| metal_cr_nb_ti_zr | https://zenodo.org/records/16343902 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_cr_nb_ti_zr_2 | https://zenodo.org/records/15424511 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_h13_printed | https://zenodo.org/records/19551684 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_hea_co_free | https://zenodo.org/records/15259664 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_hea_eutectic_mn | https://zenodo.org/records/17851234 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 7 | `-` |
+| metal_heaf_b2 | https://zenodo.org/records/4623002 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 6 | `-` |
+| metal_martensitic_powder | https://zenodo.org/records/5070929 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 15 | `-` |
+| metal_ni_foam | https://zenodo.org/records/13884418 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 1 | `-` |
+| metal_ss304l_h2 | https://zenodo.org/records/21398969 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_steel_40kh | https://zenodo.org/records/23077867 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_tc6_polished | https://zenodo.org/records/21991150 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 5 | `-` |
+| metal_ti15mo | https://zenodo.org/records/14653251 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_ti5553_mo | https://zenodo.org/records/10457934 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_zn_mg | https://zenodo.org/records/10371468 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 9 | `-` |
 
 ## Papers read for the table of known values
 

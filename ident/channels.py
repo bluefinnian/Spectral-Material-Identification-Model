@@ -11,7 +11,7 @@ import numpy as np, pandas as pd
 from scipy.optimize import minimize_scalar
 
 from . import thermal
-from .data import UNSEEN, load
+from .data import THIN, UNSEEN, load
 from .models import MODELS, THREADS, Boosting, weights
 from .preprocess import SPECS
 from .search import Library
@@ -144,7 +144,7 @@ def cross(ch, idx, group, kind="source", seed=0, **kw):
     for g in pd.unique(group):
         te = group == g
         f = Fitted(ch, idx[~te], seed=seed, **kw)
-        q = np.flatnonzero(te & np.isin(y, f.classes))
+        q = np.flatnonzero(te & named(y, f.classes))
         if not len(q):
             continue
         r = f.raw(ch.X[idx[q]], ch.M[idx[q]], ch.z(idx[q]))
@@ -159,7 +159,7 @@ def dev_predictions(ch, seed=0):
 
     from agents.harvest import ROOT
     kind, g = ch.folds()
-    tag = hashlib.sha256("|".join([*ch.d.record_id.iloc[ch.dev], *map(str, g), str(MODEL[ch.name]), str(SEARCH[ch.name])]).encode()).hexdigest()[:10]
+    tag = hashlib.sha256("|".join([*ch.d.record_id.iloc[ch.dev], *ch.d.y.iloc[ch.dev], *sorted(THIN), *map(str, g), str(MODEL[ch.name]), str(SEARCH[ch.name])]).encode()).hexdigest()[:10]
     f = ROOT / f"cache/dev_{ch.name}_{seed}_{tag}.pkl"
     if f.exists():
         return pickle.loads(f.read_bytes())
@@ -174,6 +174,16 @@ def softmax(L, t):
     L = L - L.max(1, keepdims=True)
     P = np.exp(L)
     return P / P.sum(1, keepdims=True)
+
+
+def thin(classes, best):
+    """Is the best class one that may be on the shortlist and is never named (data.THIN)?"""
+    return np.isin(np.asarray(classes)[best], list(THIN))
+
+
+def named(y, classes):
+    """Records of a material that is taught and may be named."""
+    return np.isin(y, classes) & ~np.isin(y, list(THIN))
 
 
 def weighted_quantile(v, w, q):
@@ -213,12 +223,14 @@ class Calibration:
     def proba(self, r, method="model"):
         return softmax(r[method], getattr(self, "t_" + method))
 
-    def decide(self, r, method="model", q=None, novel=None):
-        """(probabilities, best label index, answered?, set size, novel?)"""
+    def decide(self, r, method="model", q=None, novel=None, classes=None):
+        """(probabilities, best label index, answered?, set size, novel?). classes: the names of the columns, if they are not the calibration's own."""
+        classes = self.classes if classes is None else classes
         P = self.proba(r, method)
         size = (1 - P <= (self.q[method] if q is None else q)).sum(1)
         new = r["top"] < (self.novel if novel is None else novel)
-        return P, P.argmax(1), (size == 1) & ~new, size, new
+        best = P.argmax(1)
+        return P, best, (size == 1) & ~new & ~thin(classes, best), size, new
 
 
 def ece(p, hit, bins=10):

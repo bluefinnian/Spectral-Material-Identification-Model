@@ -1,0 +1,607 @@
+record_id,source,specimen,source_label,reason,model,model_p,search,identifier_names_it,lines_there,new_label,action
+ftir_plastics:863f535a5c082361dac0,ftir_plastics,ftir_plastics/PVC-3,PVC,shows a nitrile line near 2237 cm-1,ABS,0.915,ABS,True,True,ABS,relabel
+ftir_plastics:e33479de89d3f5c43913,ftir_plastics,ftir_plastics/PVC-5,PVC,shows a nitrile line near 2237 cm-1,ABS,0.915,ABS,True,True,ABS,relabel
+ftir_plastics:8e6732d565e85ebb3c5b,ftir_plastics,ftir_plastics/PVC-8,PVC,shows a nitrile line near 2237 cm-1,ABS,0.618,ABS,True,True,ABS,relabel
+ftir_plastics:f2ccca83f0f0f6f11b4c,ftir_plastics,ftir_plastics/PVC-11,PVC,shows a nitrile line near 2237 cm-1,ABS,0.744,ABS,True,True,ABS,relabel
+ftir_plastics:bba84345168f585fe3c3,ftir_plastics,ftir_plastics/PVC-18,PVC,shows a nitrile line near 2237 cm-1,ABS,0.755,ABS,True,True,ABS,relabel
+ftir_plastics:6cdfdd05add377ef526e,ftir_plastics,ftir_plastics/PVC-23,PVC,shows a nitrile line near 2237 cm-1,ABS,0.777,ABS,True,True,ABS,relabel
+ftir_plastics:bd3fdf1277ac1cb8046d,ftir_plastics,ftir_plastics/PVC-27,PVC,shows a nitrile line near 2237 cm-1,ABS,0.483,ABS,True,True,ABS,relabel
+ftir_plastics:388522ec6f869056fadc,ftir_plastics,ftir_plastics/PVC-29,PVC,shows a nitrile line near 2237 cm-1,ABS,0.762,ABS,True,True,ABS,relabel
+ftir_plastics:fab3f71d92fb8fbeed20,ftir_plastics,ftir_plastics/PVC-31,PVC,shows a nitrile line near 2237 cm-1,ABS,0.839,ABS,True,True,ABS,relabel
+ftir_plastics:f23758888526b8d1f3d3,ftir_plastics,ftir_plastics/PVC-33,PVC,shows a nitrile line near 2237 cm-1,ABS,0.895,ABS,True,True,ABS,relabel
+ftir_plastics:cd60e49913022d5348ab,ftir_plastics,ftir_plastics/PVC-34,PVC,shows a nitrile line near 2237 cm-1,ABS,0.508,ABS,True,True,ABS,relabel
+ftir_plastics:fc8722c933f09d0c6c4a,ftir_plastics,ftir_plastics/PVC-38,PVC,shows a nitrile line near 2237 cm-1,ABS,0.921,ABS,True,True,ABS,relabel
+ftir_plastics:bdbe3ff888d07525bb29,ftir_plastics,ftir_plastics/PVC-39,PVC,shows a nitrile line near 2237 cm-1,ABS,0.492,ABS,True,True,ABS,relabel
+ftir_plastics:dac4941f526ac00777a2,ftir_plastics,ftir_plastics/PVC-41,PVC,shows a nitrile line near 2237 cm-1,ABS,0.523,ABS,True,True,ABS,relabel
+ftir_plastics:0d9c903a67546c6476a8,ftir_plastics,ftir_plastics/PVC-44,PVC,shows a nitrile line near 2237 cm-1,ABS,0.768,ABS,True,True,ABS,relabel
+ftir_plastics:60b2db1cd141321ec5c0,ftir_plastics,ftir_plastics/PVC-45,PVC,shows a nitrile line near 2237 cm-1,ABS,0.769,ABS,True,True,ABS,relabel
+ftir_plastics:96a1cf774dcb1754c39c,ftir_plastics,ftir_plastics/PVC-48,PVC,shows a nitrile line near 2237 cm-1,ABS,0.897,ABS,True,True,ABS,relabel
+ftir_plastics:e3b79ca15c47b6bb0259,ftir_plastics,ftir_plastics/PVC-54,PVC,shows a nitrile line near 2237 cm-1,ABS,0.633,ABS,True,True,ABS,relabel
+ftir_plastics:a7fac0aaa85c0c1734c6,ftir_plastics,ftir_plastics/PVC-60,PVC,shows a nitrile line near 2237 cm-1,ABS,0.707,ABS,True,True,ABS,relabel
+ftir_plastics:df3ad69fe1c084da41b7,ftir_plastics,ftir_plastics/PVC-61,PVC,shows a nitrile line near 2237 cm-1,ABS,0.513,ABS,True,True,ABS,relabel
+ftir_plastics:0ede6b47bc6ae1107ee0,ftir_plastics,ftir_plastics/PVC-62,PVC,shows a nitrile line near 2237 cm-1,ABS,0.262,ABS,False,True,,leave out
+ftir_plastics:257625587bfe2a502ece,ftir_plastics,ftir_plastics/PVC-67,PVC,shows a nitrile line near 2237 cm-1,ABS,0.781,ABS,True,True,ABS,relabel
+ftir_plastics:46c78e3d10c5fc36a6f2,ftir_plastics,ftir_plastics/PVC-68,PVC,shows a nitrile line near 2237 cm-1,ABS,0.353,ABS,True,True,ABS,relabel
+ftir_plastics:baff0ab22c6c9fc5a452,ftir_plastics,ftir_plastics/PVC-72,PVC,shows a nitrile line near 2237 cm-1,ABS,0.62,ABS,True,True,ABS,relabel
+ftir_plastics:9c28bc7fea13f960ec00,ftir_plastics,ftir_plastics/PVC-80,PVC,shows a nitrile line near 2237 cm-1,ABS,0.776,ABS,True,True,ABS,relabel
+ftir_plastics:177c289a9eef075be313,ftir_plastics,ftir_plastics/PVC-83,PVC,shows a nitrile line near 2237 cm-1,ABS,0.773,ABS,True,True,ABS,relabel
+ftir_plastics:664e8f69b1a2f367052a,ftir_plastics,ftir_plastics/PVC-87,PVC,shows a nitrile line near 2237 cm-1,ABS,0.916,ABS,True,True,ABS,relabel
+ftir_plastics:eeb0698dad862c0b9852,ftir_plastics,ftir_plastics/PVC-88,PVC,shows a nitrile line near 2237 cm-1,ABS,0.536,ABS,True,True,ABS,relabel
+ftir_plastics:3bad7d09d9e0efce40e7,ftir_plastics,ftir_plastics/PVC-89,PVC,shows a nitrile line near 2237 cm-1,ABS,0.475,ABS,True,True,ABS,relabel
+ftir_plastics:fea85131c837e22b6ab5,ftir_plastics,ftir_plastics/PVC-96,PVC,shows a nitrile line near 2237 cm-1,ABS,0.271,ABS,False,True,,leave out
+ftir_plastics:57510a8db108693dfede,ftir_plastics,ftir_plastics/PVC-97,PVC,shows a nitrile line near 2237 cm-1,ABS,0.507,ABS,True,True,ABS,relabel
+ftir_plastics:c78ec78e8e3190a889f9,ftir_plastics,ftir_plastics/PVC-99,PVC,shows a nitrile line near 2237 cm-1,ABS,0.675,ABS,True,True,ABS,relabel
+ftir_plastics:211ae920109eb1e4288a,ftir_plastics,ftir_plastics/PVC-103,PVC,shows a nitrile line near 2237 cm-1,ABS,0.257,ABS,False,True,,leave out
+ftir_plastics:827d6655476d6172d12b,ftir_plastics,ftir_plastics/PVC-109,PVC,shows a nitrile line near 2237 cm-1,ABS,0.916,ABS,True,True,ABS,relabel
+ftir_plastics:cf18b7cad46a6cc60542,ftir_plastics,ftir_plastics/PVC-111,PVC,shows a nitrile line near 2237 cm-1,ABS,0.679,ABS,True,True,ABS,relabel
+ftir_plastics:3269b17c594541cf4bce,ftir_plastics,ftir_plastics/PVC-124,PVC,shows a nitrile line near 2237 cm-1,ABS,0.833,ABS,True,True,ABS,relabel
+ftir_plastics:f7c7daef2bb37072f0b5,ftir_plastics,ftir_plastics/PVC-128,PVC,shows a nitrile line near 2237 cm-1,ABS,0.765,ABS,True,True,ABS,relabel
+ftir_plastics:c302dbb78d0f25150eb7,ftir_plastics,ftir_plastics/PVC-137,PVC,shows a nitrile line near 2237 cm-1,ABS,0.531,ABS,True,True,ABS,relabel
+ftir_plastics:065b57bb597aff5d16fb,ftir_plastics,ftir_plastics/PVC-138,PVC,shows a nitrile line near 2237 cm-1,ABS,0.754,ABS,True,True,ABS,relabel
+ftir_plastics:0368c337c1e043575b71,ftir_plastics,ftir_plastics/PVC-146,PVC,shows a nitrile line near 2237 cm-1,ABS,0.659,ABS,True,True,ABS,relabel
+ftir_plastics:c1468a33fa683628c6e2,ftir_plastics,ftir_plastics/PVC-148,PVC,shows a nitrile line near 2237 cm-1,ABS,0.763,ABS,True,True,ABS,relabel
+ftir_plastics:6ef6d360412ecbc94b76,ftir_plastics,ftir_plastics/PVC-152,PVC,shows a nitrile line near 2237 cm-1,ABS,0.789,ABS,True,True,ABS,relabel
+ftir_plastics:ca9ca05f7257a526312a,ftir_plastics,ftir_plastics/PVC-154,PVC,shows a nitrile line near 2237 cm-1,ABS,0.224,ABS,False,True,,leave out
+ftir_plastics:24de9c80abe1aafa4194,ftir_plastics,ftir_plastics/PVC-156,PVC,shows a nitrile line near 2237 cm-1,ABS,0.736,ABS,True,True,ABS,relabel
+ftir_plastics:042db64c0db52275fef1,ftir_plastics,ftir_plastics/PVC-157,PVC,shows a nitrile line near 2237 cm-1,ABS,0.716,ABS,True,True,ABS,relabel
+ftir_plastics:21e8974b6ee5418ad2df,ftir_plastics,ftir_plastics/PVC-161,PVC,shows a nitrile line near 2237 cm-1,ABS,0.901,ABS,True,True,ABS,relabel
+ftir_plastics:ec9b568a7097682fd204,ftir_plastics,ftir_plastics/PVC-163,PVC,shows a nitrile line near 2237 cm-1,ABS,0.922,ABS,True,True,ABS,relabel
+ftir_plastics:7498c18aa1ab8f286069,ftir_plastics,ftir_plastics/PVC-166,PVC,shows a nitrile line near 2237 cm-1,ABS,0.899,ABS,True,True,ABS,relabel
+ftir_plastics:0a1b751edb113fd248d8,ftir_plastics,ftir_plastics/PVC-175,PVC,shows a nitrile line near 2237 cm-1,ABS,0.782,ABS,True,True,ABS,relabel
+ftir_plastics:1a011e47a46487236ded,ftir_plastics,ftir_plastics/PVC-180,PVC,shows a nitrile line near 2237 cm-1,ABS,0.772,ABS,True,True,ABS,relabel
+ftir_plastics:05f9e6ec833451cb372d,ftir_plastics,ftir_plastics/PVC-183,PVC,shows a nitrile line near 2237 cm-1,ABS,0.915,ABS,True,True,ABS,relabel
+ftir_plastics:10890bbc08409c873228,ftir_plastics,ftir_plastics/PVC-193,PVC,shows a nitrile line near 2237 cm-1,ABS,0.262,ABS,False,True,,leave out
+ftir_plastics:b11a77e86a06324d2e32,ftir_plastics,ftir_plastics/PVC-196,PVC,shows a nitrile line near 2237 cm-1,ABS,0.9,ABS,True,True,ABS,relabel
+ftir_plastics:d60b0b499e67002facd7,ftir_plastics,ftir_plastics/PVC-197,PVC,shows a nitrile line near 2237 cm-1,ABS,0.916,ABS,True,True,ABS,relabel
+ftir_plastics:e5300023d664ed146e27,ftir_plastics,ftir_plastics/PVC-205,PVC,shows a nitrile line near 2237 cm-1,ABS,0.922,ABS,True,True,ABS,relabel
+ftir_plastics:b273eed16e8d3e1fa328,ftir_plastics,ftir_plastics/PVC-210,PVC,shows a nitrile line near 2237 cm-1,ABS,0.737,ABS,True,True,ABS,relabel
+ftir_plastics:ff163ecf5f7b2ab532aa,ftir_plastics,ftir_plastics/PVC-213,PVC,shows a nitrile line near 2237 cm-1,ABS,0.743,ABS,True,True,ABS,relabel
+ftir_plastics:042f77b9c7cae6f10059,ftir_plastics,ftir_plastics/PVC-222,PVC,shows a nitrile line near 2237 cm-1,ABS,0.772,ABS,True,True,ABS,relabel
+ftir_plastics:b6f2dfcd6aec7529c831,ftir_plastics,ftir_plastics/PVC-228,PVC,shows a nitrile line near 2237 cm-1,ABS,0.914,ABS,True,True,ABS,relabel
+ftir_plastics:19f02a1281236b3089ea,ftir_plastics,ftir_plastics/PVC-234,PVC,shows a nitrile line near 2237 cm-1,ABS,0.537,ABS,True,True,ABS,relabel
+ftir_plastics:e20940cce2e46d0aa680,ftir_plastics,ftir_plastics/PVC-235,PVC,shows a nitrile line near 2237 cm-1,ABS,0.618,ABS,True,True,ABS,relabel
+ftir_plastics:4bd9966bc81c0701871e,ftir_plastics,ftir_plastics/PVC-237,PVC,shows a nitrile line near 2237 cm-1,ABS,0.771,ABS,True,True,ABS,relabel
+ftir_plastics:8e10202fa0b5f99370ae,ftir_plastics,ftir_plastics/PVC-239,PVC,shows a nitrile line near 2237 cm-1,ABS,0.445,ABS,True,True,ABS,relabel
+ftir_plastics:a9e0ee4e4da0c72b3b7a,ftir_plastics,ftir_plastics/PVC-240,PVC,shows a nitrile line near 2237 cm-1,ABS,0.49,ABS,True,True,ABS,relabel
+ftir_plastics:eb38bce8411dd2d2b135,ftir_plastics,ftir_plastics/PVC-245,PVC,shows a nitrile line near 2237 cm-1,ABS,0.412,ABS,True,True,ABS,relabel
+ftir_plastics:1fee4545ac80768e4271,ftir_plastics,ftir_plastics/PVC-250,PVC,shows a nitrile line near 2237 cm-1,ABS,0.769,ABS,True,True,ABS,relabel
+ftir_plastics:e4c8a23c6791ed78fb30,ftir_plastics,ftir_plastics/PVC-251,PVC,shows a nitrile line near 2237 cm-1,ABS,0.748,ABS,True,True,ABS,relabel
+ftir_plastics:39b8895556182c6fec88,ftir_plastics,ftir_plastics/PVC-257,PVC,shows a nitrile line near 2237 cm-1,ABS,0.728,ABS,True,True,ABS,relabel
+ftir_plastics:2b46bcd78f4dde8704fe,ftir_plastics,ftir_plastics/PVC-263,PVC,shows a nitrile line near 2237 cm-1,ABS,0.84,ABS,True,True,ABS,relabel
+ftir_plastics:9d3cdd53f676acad0cb2,ftir_plastics,ftir_plastics/PVC-267,PVC,shows a nitrile line near 2237 cm-1,ABS,0.544,ABS,True,True,ABS,relabel
+ftir_plastics:e56b5ab703402232a50e,ftir_plastics,ftir_plastics/PVC-269,PVC,shows a nitrile line near 2237 cm-1,ABS,0.76,ABS,True,True,ABS,relabel
+ftir_plastics:2554e9fd449301bf6248,ftir_plastics,ftir_plastics/PVC-273,PVC,shows a nitrile line near 2237 cm-1,ABS,0.495,ABS,True,True,ABS,relabel
+ftir_plastics:1d8823b9105c832f8ce0,ftir_plastics,ftir_plastics/PVC-274,PVC,shows a nitrile line near 2237 cm-1,ABS,0.915,ABS,True,True,ABS,relabel
+ftir_plastics:bcb40b0a015688861dbb,ftir_plastics,ftir_plastics/PVC-280,PVC,shows a nitrile line near 2237 cm-1,ABS,0.61,ABS,True,True,ABS,relabel
+ftir_plastics:c98535c4fa5e6a018b8b,ftir_plastics,ftir_plastics/PVC-285,PVC,shows a nitrile line near 2237 cm-1,ABS,0.82,ABS,True,True,ABS,relabel
+ftir_plastics:19adb02c64ed4dddf6f1,ftir_plastics,ftir_plastics/PVC-288,PVC,shows a nitrile line near 2237 cm-1,ABS,0.628,ABS,True,True,ABS,relabel
+ftir_plastics:7c4c5f993938b21a183e,ftir_plastics,ftir_plastics/PVC-289,PVC,shows a nitrile line near 2237 cm-1,ABS,0.921,ABS,True,True,ABS,relabel
+ftir_plastics:d6ff5c0f759d26aa9d4a,ftir_plastics,ftir_plastics/PVC-294,PVC,shows a nitrile line near 2237 cm-1,ABS,0.915,ABS,True,True,ABS,relabel
+ftir_plastics:f44354f04c779c4d6635,ftir_plastics,ftir_plastics/PVC-302,PVC,shows a nitrile line near 2237 cm-1,ABS,0.247,ABS,False,True,,leave out
+ftir_plastics:24b1c812821565a5cb52,ftir_plastics,ftir_plastics/PVC-304,PVC,shows a nitrile line near 2237 cm-1,ABS,0.44,ABS,True,True,ABS,relabel
+ftir_plastics:0b3f3565b07743961cbe,ftir_plastics,ftir_plastics/PVC-317,PVC,shows a nitrile line near 2237 cm-1,ABS,0.758,ABS,True,True,ABS,relabel
+ftir_plastics:97c69029f15454373025,ftir_plastics,ftir_plastics/PVC-336,PVC,shows a nitrile line near 2237 cm-1,ABS,0.473,ABS,True,True,ABS,relabel
+ftir_plastics:e5ca443639437e914280,ftir_plastics,ftir_plastics/PVC-341,PVC,shows a nitrile line near 2237 cm-1,ABS,0.743,ABS,True,True,ABS,relabel
+ftir_plastics:d30f62bc53f1608bb425,ftir_plastics,ftir_plastics/PVC-348,PVC,shows a nitrile line near 2237 cm-1,ABS,0.244,ABS,False,True,,leave out
+ftir_plastics:db8339b1d333761f3e54,ftir_plastics,ftir_plastics/PVC-356,PVC,shows a nitrile line near 2237 cm-1,ABS,0.922,ABS,True,True,ABS,relabel
+ftir_plastics:ec01766ce0c9ddc38941,ftir_plastics,ftir_plastics/PVC-381,PVC,shows a nitrile line near 2237 cm-1,ABS,0.486,ABS,True,True,ABS,relabel
+ftir_plastics:980b7e409b1c9dc3cefa,ftir_plastics,ftir_plastics/PVC-389,PVC,shows a nitrile line near 2237 cm-1,ABS,0.495,ABS,True,True,ABS,relabel
+ftir_plastics:429d0655e919645d152d,ftir_plastics,ftir_plastics/PVC-408,PVC,shows a nitrile line near 2237 cm-1,ABS,0.744,ABS,True,True,ABS,relabel
+ftir_plastics:da9d6cc96e84bbb42f26,ftir_plastics,ftir_plastics/PVC-415,PVC,shows a nitrile line near 2237 cm-1,ABS,0.916,ABS,True,True,ABS,relabel
+ftir_plastics:f35bb9dc3fccbabbc7d3,ftir_plastics,ftir_plastics/PVC-419,PVC,shows a nitrile line near 2237 cm-1,ABS,0.836,ABS,True,True,ABS,relabel
+ftir_plastics:d1d97cd341d3e3f5b208,ftir_plastics,ftir_plastics/PVC-425,PVC,shows a nitrile line near 2237 cm-1,ABS,0.27,ABS,False,True,,leave out
+ftir_plastics:b86bcdd32b72e871262a,ftir_plastics,ftir_plastics/PVC-430,PVC,shows a nitrile line near 2237 cm-1,ABS,0.275,ABS,False,True,,leave out
+ftir_plastics:e2bd8284148bf9a80a91,ftir_plastics,ftir_plastics/PVC-442,PVC,shows a nitrile line near 2237 cm-1,ABS,0.261,ABS,False,True,,leave out
+ftir_plastics:7d2e3f57c740d803d82b,ftir_plastics,ftir_plastics/PVC-448,PVC,shows a nitrile line near 2237 cm-1,ABS,0.61,ABS,True,True,ABS,relabel
+ftir_plastics:810d00701815c962a95e,ftir_plastics,ftir_plastics/PVC-483,PVC,shows a nitrile line near 2237 cm-1,ABS,0.738,ABS,True,True,ABS,relabel
+ftir_plastics:243d227ad96bc47d9fc6,ftir_plastics,ftir_plastics/PS-2,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:794c53098761c177edb7,ftir_plastics,ftir_plastics/PS-4,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:50ca9db1f72eb1fdd7a6,ftir_plastics,ftir_plastics/PS-6,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:6afc679b8d67ced29409,ftir_plastics,ftir_plastics/PS-7,PS,no ring line at 698 cm-1,PP,0.984,PP,True,True,PP,relabel
+ftir_plastics:3947c69daf442ddb36b2,ftir_plastics,ftir_plastics/PS-8,PS,shows a nitrile line near 2237 cm-1,ABS,0.985,ABS,True,True,ABS,relabel
+ftir_plastics:ca60b2d7ae41cbd3f2bc,ftir_plastics,ftir_plastics/PS-9,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:e7606d2f33d3fdabe92b,ftir_plastics,ftir_plastics/PS-10,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:d441b1365dea1134a7b5,ftir_plastics,ftir_plastics/PS-11,PS,shows a nitrile line near 2237 cm-1,ABS,0.356,PP,False,False,,leave out
+ftir_plastics:5d2c54affe19ef530a34,ftir_plastics,ftir_plastics/PS-12,PS,shows a nitrile line near 2237 cm-1,ABS,0.662,ABS,True,True,ABS,relabel
+ftir_plastics:a5b0f8be20ec1837fcef,ftir_plastics,ftir_plastics/PS-13,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:ced9b6aaf537ce8f96af,ftir_plastics,ftir_plastics/PS-14,PS,no ring line at 698 cm-1,PP,0.982,PP,True,True,PP,relabel
+ftir_plastics:4e9311b8384ccab643fa,ftir_plastics,ftir_plastics/PS-15,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:25ef15d99f1d46ddb351,ftir_plastics,ftir_plastics/PS-16,PS,no ring line at 698 cm-1,PP,0.984,PP,True,True,PP,relabel
+ftir_plastics:82b3c7441f6b34b19bf5,ftir_plastics,ftir_plastics/PS-20,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:5088cf4f844e5fd82b3c,ftir_plastics,ftir_plastics/PS-22,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:c56233cb1d9eb3a18f78,ftir_plastics,ftir_plastics/PS-23,PS,shows a nitrile line near 2237 cm-1,ABS,0.365,PP,False,False,,leave out
+ftir_plastics:92c4da92982d974bde9f,ftir_plastics,ftir_plastics/PS-24,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:9ce128fce4abbfd32f4f,ftir_plastics,ftir_plastics/PS-25,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:e7ebce2e4d2490e682cf,ftir_plastics,ftir_plastics/PS-28,PS,shows a nitrile line near 2237 cm-1,ABS,0.984,ABS,True,True,ABS,relabel
+ftir_plastics:5412d589feb3fa99d3a5,ftir_plastics,ftir_plastics/PS-30,PS,shows a nitrile line near 2237 cm-1,ABS,0.981,ABS,True,True,ABS,relabel
+ftir_plastics:d81c82f44338551b1d5d,ftir_plastics,ftir_plastics/PS-31,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:68bd65e58264d1a35ca5,ftir_plastics,ftir_plastics/PS-32,PS,no ring line at 698 cm-1,PP,0.971,PP,True,True,PP,relabel
+ftir_plastics:dcf1cab32e99e6c045f2,ftir_plastics,ftir_plastics/PS-34,PS,shows a nitrile line near 2237 cm-1,ABS,0.347,PP,False,False,,leave out
+ftir_plastics:c2b2581f18bd83e52032,ftir_plastics,ftir_plastics/PS-37,PS,shows a nitrile line near 2237 cm-1,ABS,0.984,ABS,True,True,ABS,relabel
+ftir_plastics:f11fa0da777fac23e29b,ftir_plastics,ftir_plastics/PS-42,PS,shows a nitrile line near 2237 cm-1,ABS,0.957,ABS,True,True,ABS,relabel
+ftir_plastics:e783883b7d5bd13e9a60,ftir_plastics,ftir_plastics/PS-43,PS,no ring line at 698 cm-1,PP,0.984,PP,True,True,PP,relabel
+ftir_plastics:884db161fbcf9ba6d7fd,ftir_plastics,ftir_plastics/PS-45,PS,shows a nitrile line near 2237 cm-1,ABS,0.981,ABS,True,True,ABS,relabel
+ftir_plastics:6997ba74cb62cc73b805,ftir_plastics,ftir_plastics/PS-46,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:4dc2673e31d80d7cf994,ftir_plastics,ftir_plastics/PS-49,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:878e4a27e03718b91002,ftir_plastics,ftir_plastics/PS-51,PS,shows a nitrile line near 2237 cm-1,ABS,0.441,PP,False,False,,leave out
+ftir_plastics:a5d0aab4f0cf23f6cf0c,ftir_plastics,ftir_plastics/PS-52,PS,shows a nitrile line near 2237 cm-1,ABS,0.582,PP,False,False,,leave out
+ftir_plastics:a93fc8deb8719c22a269,ftir_plastics,ftir_plastics/PS-54,PS,shows a nitrile line near 2237 cm-1,ABS,0.567,PP,False,False,,leave out
+ftir_plastics:41d38f0cca0853b8231f,ftir_plastics,ftir_plastics/PS-55,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:74ce95f8304e1bd7552f,ftir_plastics,ftir_plastics/PS-56,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:a8ec635857246e7a6690,ftir_plastics,ftir_plastics/PS-58,PS,shows a nitrile line near 2237 cm-1,ABS,0.558,PP,False,False,,leave out
+ftir_plastics:8251f6a0414e34498db5,ftir_plastics,ftir_plastics/PS-64,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:1395127f6febd23fdf11,ftir_plastics,ftir_plastics/PS-66,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:c1977e19f5b7a2645f12,ftir_plastics,ftir_plastics/PS-67,PS,shows a nitrile line near 2237 cm-1,ABS,0.985,ABS,True,True,ABS,relabel
+ftir_plastics:493efc30f08e34ebbf81,ftir_plastics,ftir_plastics/PS-68,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:0233397f0b7b4a319513,ftir_plastics,ftir_plastics/PS-69,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:2670f61109c41c9d138b,ftir_plastics,ftir_plastics/PS-71,PS,shows a nitrile line near 2237 cm-1,ABS,0.956,ABS,True,True,ABS,relabel
+ftir_plastics:1be59edcc486bca1c950,ftir_plastics,ftir_plastics/PS-73,PS,shows a nitrile line near 2237 cm-1,ABS,0.429,PP,False,False,,leave out
+ftir_plastics:db063aa20c186f736a80,ftir_plastics,ftir_plastics/PS-76,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:ef194c6af6c7f00ea3d3,ftir_plastics,ftir_plastics/PS-77,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:7d7d3dbb0881210e50b5,ftir_plastics,ftir_plastics/PS-78,PS,shows a nitrile line near 2237 cm-1,ABS,0.442,PP,False,False,,leave out
+ftir_plastics:fa0d2f08b123534b30c4,ftir_plastics,ftir_plastics/PS-79,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:629fc51541a251376aed,ftir_plastics,ftir_plastics/PS-80,PS,shows a nitrile line near 2237 cm-1,ABS,0.982,ABS,True,True,ABS,relabel
+ftir_plastics:f5bbe7d1a7a170311c95,ftir_plastics,ftir_plastics/PS-81,PS,shows a nitrile line near 2237 cm-1,ABS,0.956,ABS,True,True,ABS,relabel
+ftir_plastics:9f6acd36284b8fe335a6,ftir_plastics,ftir_plastics/PS-82,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:2838872731f630aa635a,ftir_plastics,ftir_plastics/PS-83,PS,shows a nitrile line near 2237 cm-1,ABS,0.985,ABS,True,True,ABS,relabel
+ftir_plastics:49f7517b1283ff7be573,ftir_plastics,ftir_plastics/PS-84,PS,shows a nitrile line near 2237 cm-1,ABS,0.968,ABS,True,True,ABS,relabel
+ftir_plastics:dd1ff948d445fa13f65b,ftir_plastics,ftir_plastics/PS-85,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:89c3d6dc108f962fadba,ftir_plastics,ftir_plastics/PS-86,PS,no ring line at 698 cm-1,PP,0.976,PP,True,True,PP,relabel
+ftir_plastics:f0ecf851d452b2c0f48e,ftir_plastics,ftir_plastics/PS-90,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:258b861b2ed17174f86a,ftir_plastics,ftir_plastics/PS-91,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:cdd27f8ffd91973f4f3e,ftir_plastics,ftir_plastics/PS-94,PS,shows a nitrile line near 2237 cm-1,ABS,0.958,ABS,True,True,ABS,relabel
+ftir_plastics:807ddae8aad4cf4a11c2,ftir_plastics,ftir_plastics/PS-95,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:a9bd577d94174991f5d9,ftir_plastics,ftir_plastics/PS-101,PS,shows a nitrile line near 2237 cm-1,ABS,0.953,ABS,True,True,ABS,relabel
+ftir_plastics:10ad937a56a03504527b,ftir_plastics,ftir_plastics/PS-102,PS,shows a nitrile line near 2237 cm-1,ABS,0.443,PP,False,False,,leave out
+ftir_plastics:9c1e70c61abfc806d363,ftir_plastics,ftir_plastics/PS-107,PS,shows a nitrile line near 2237 cm-1,ABS,0.483,PP,False,False,,leave out
+ftir_plastics:745db626d9d6f5e83104,ftir_plastics,ftir_plastics/PS-109,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:16fa0f9aff8a7b894151,ftir_plastics,ftir_plastics/PS-110,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:e030aec2aef6577e2bcb,ftir_plastics,ftir_plastics/PS-112,PS,shows a nitrile line near 2237 cm-1,ABS,0.352,PP,False,False,,leave out
+ftir_plastics:4498390b8be178583452,ftir_plastics,ftir_plastics/PS-113,PS,shows a nitrile line near 2237 cm-1,ABS,0.981,ABS,True,True,ABS,relabel
+ftir_plastics:c5e729938c3cc09db457,ftir_plastics,ftir_plastics/PS-117,PS,shows a nitrile line near 2237 cm-1,ABS,0.98,ABS,True,True,ABS,relabel
+ftir_plastics:c30ced3d768f6910797d,ftir_plastics,ftir_plastics/PS-118,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:ae8f84fff2e2cbf9b7a4,ftir_plastics,ftir_plastics/PS-119,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:c33e01eb5a22c192b004,ftir_plastics,ftir_plastics/PS-120,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:a767eb63808681e8bfc4,ftir_plastics,ftir_plastics/PS-121,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:df18306821ae5b67accb,ftir_plastics,ftir_plastics/PS-123,PS,shows a nitrile line near 2237 cm-1,ABS,0.98,ABS,True,True,ABS,relabel
+ftir_plastics:e11e92625118f1297d28,ftir_plastics,ftir_plastics/PS-127,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:5c0c61224783c9ca3a23,ftir_plastics,ftir_plastics/PS-129,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:5956718979ddc92caa5d,ftir_plastics,ftir_plastics/PS-136,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:c6ed6bca6fce51fc6ea0,ftir_plastics,ftir_plastics/PS-141,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:79a06dc12519c51abe74,ftir_plastics,ftir_plastics/PS-143,PS,no ring line at 698 cm-1,PP,0.985,PP,True,True,PP,relabel
+ftir_plastics:c1b7d157efa5fe06cd9f,ftir_plastics,ftir_plastics/PS-145,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:ff417abfa61bd144a219,ftir_plastics,ftir_plastics/PS-147,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:9c1de3a73e9b84787533,ftir_plastics,ftir_plastics/PS-150,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:34519d00750f91ab1690,ftir_plastics,ftir_plastics/PS-153,PS,no ring line at 698 cm-1,PP,0.987,PP,True,True,PP,relabel
+ftir_plastics:61118a88ee7550842791,ftir_plastics,ftir_plastics/PS-155,PS,shows a nitrile line near 2237 cm-1,ABS,0.971,ABS,True,True,ABS,relabel
+ftir_plastics:965111553a74fa0dddf0,ftir_plastics,ftir_plastics/PS-158,PS,no ring line at 698 cm-1,PP,0.983,PP,True,True,PP,relabel
+ftir_plastics:b9990032f9b2791bdcb4,ftir_plastics,ftir_plastics/PS-159,PS,shows a nitrile line near 2237 cm-1,ABS,0.452,PP,False,False,,leave out
+ftir_plastics:ae8cbd9e613f9c80272c,ftir_plastics,ftir_plastics/PS-160,PS,shows a nitrile line near 2237 cm-1,ABS,0.957,ABS,True,True,ABS,relabel
+ftir_plastics:5a815988725c90ed9ba2,ftir_plastics,ftir_plastics/PS-162,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:ecb69830492ca2cf01c7,ftir_plastics,ftir_plastics/PS-166,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:924f7cfa7678289363ad,ftir_plastics,ftir_plastics/PS-170,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:54dbb7b6e0236afbc4de,ftir_plastics,ftir_plastics/PS-175,PS,shows a nitrile line near 2237 cm-1,ABS,0.985,ABS,True,True,ABS,relabel
+ftir_plastics:79bdc581753667c7955b,ftir_plastics,ftir_plastics/PS-176,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:a391ac80892070d79df0,ftir_plastics,ftir_plastics/PS-179,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:2cd5124ce9cbe73375b4,ftir_plastics,ftir_plastics/PS-180,PS,shows a nitrile line near 2237 cm-1,ABS,0.365,PP,False,False,,leave out
+ftir_plastics:bf2455650793eb304d7a,ftir_plastics,ftir_plastics/PS-181,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:1753edede8b215d26341,ftir_plastics,ftir_plastics/PS-184,PS,no ring line at 698 cm-1,PP,0.984,PP,True,True,PP,relabel
+ftir_plastics:c434493ef5a3fcf3d2a0,ftir_plastics,ftir_plastics/PS-186,PS,shows a nitrile line near 2237 cm-1,ABS,0.58,PP,False,False,,leave out
+ftir_plastics:3d92bfea914911aa23e6,ftir_plastics,ftir_plastics/PS-187,PS,no ring line at 698 cm-1,PP,0.978,PP,True,True,PP,relabel
+ftir_plastics:b032cde8932548a61e37,ftir_plastics,ftir_plastics/PS-190,PS,shows a nitrile line near 2237 cm-1,ABS,0.969,ABS,True,True,ABS,relabel
+ftir_plastics:70f2f7c25258b3054f0e,ftir_plastics,ftir_plastics/PS-191,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:bf1cf5d962dc29b47e30,ftir_plastics,ftir_plastics/PS-192,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:18bf4bec7f516338b999,ftir_plastics,ftir_plastics/PS-196,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:33626cc092512d83b48c,ftir_plastics,ftir_plastics/PS-197,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:23bd38e3c6f8f4f8479f,ftir_plastics,ftir_plastics/PS-198,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:42304ed7fb68132c0464,ftir_plastics,ftir_plastics/PS-199,PS,shows a nitrile line near 2237 cm-1,ABS,0.434,PP,False,False,,leave out
+ftir_plastics:a26f4c906254edede914,ftir_plastics,ftir_plastics/PS-202,PS,shows a nitrile line near 2237 cm-1,ABS,0.984,ABS,True,True,ABS,relabel
+ftir_plastics:725efd24a16b67fcd6ba,ftir_plastics,ftir_plastics/PS-204,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:7d0c58eb8de0931232cc,ftir_plastics,ftir_plastics/PS-206,PS,shows a nitrile line near 2237 cm-1,ABS,0.98,ABS,True,True,ABS,relabel
+ftir_plastics:104afab5518e4d53d426,ftir_plastics,ftir_plastics/PS-208,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:5c4ba1c15e5699492007,ftir_plastics,ftir_plastics/PS-209,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:08786e4d41e78976e024,ftir_plastics,ftir_plastics/PS-212,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:60c4a707601a9d4c27b6,ftir_plastics,ftir_plastics/PS-217,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:68594d709540dc1d29bf,ftir_plastics,ftir_plastics/PS-219,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:b058b2d067fa24b79d06,ftir_plastics,ftir_plastics/PS-224,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:a1731f81370ed978dc0e,ftir_plastics,ftir_plastics/PS-227,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:b8279b890655b43d3694,ftir_plastics,ftir_plastics/PS-232,PS,shows a nitrile line near 2237 cm-1,ABS,0.981,ABS,True,True,ABS,relabel
+ftir_plastics:1446ad653b59e8fd49ec,ftir_plastics,ftir_plastics/PS-235,PS,shows a nitrile line near 2237 cm-1,ABS,0.984,ABS,True,True,ABS,relabel
+ftir_plastics:5c87af2c4eb7d86fa3af,ftir_plastics,ftir_plastics/PS-236,PS,shows a nitrile line near 2237 cm-1,ABS,0.57,PP,False,True,,leave out
+ftir_plastics:fbc7ba21b5661f4bad54,ftir_plastics,ftir_plastics/PS-240,PS,shows a nitrile line near 2237 cm-1,ABS,0.549,PP,False,False,,leave out
+ftir_plastics:af8ebb850e86f71f2f1f,ftir_plastics,ftir_plastics/PS-243,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:43167c2da6c132c6a7d2,ftir_plastics,ftir_plastics/PS-244,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:6d563b880e2175abda7e,ftir_plastics,ftir_plastics/PS-246,PS,shows a nitrile line near 2237 cm-1,ABS,0.437,PP,False,False,,leave out
+ftir_plastics:490f4e7c2b945118b0ff,ftir_plastics,ftir_plastics/PS-247,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:dc632bc9c5e189176a83,ftir_plastics,ftir_plastics/PS-253,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:7ed4963ba37bd4125818,ftir_plastics,ftir_plastics/PS-256,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:cb9e3fc944d998167fd0,ftir_plastics,ftir_plastics/PS-261,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:dba7e41ead7da6e1c3ee,ftir_plastics,ftir_plastics/PS-266,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:e7fd95b6b25a5e9f3554,ftir_plastics,ftir_plastics/PS-268,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:9cab64b343d611821b70,ftir_plastics,ftir_plastics/PS-270,PS,shows a nitrile line near 2237 cm-1,ABS,0.516,PP,False,False,,leave out
+ftir_plastics:c7000f65461f99a685b9,ftir_plastics,ftir_plastics/PS-272,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:cdf2e744b739a8dd01d8,ftir_plastics,ftir_plastics/PS-276,PS,shows a nitrile line near 2237 cm-1,ABS,0.356,PP,False,False,,leave out
+ftir_plastics:52403acc907e5841cdff,ftir_plastics,ftir_plastics/PS-278,PS,shows a nitrile line near 2237 cm-1,ABS,0.425,PP,False,False,,leave out
+ftir_plastics:dde4ff0281041f304ff9,ftir_plastics,ftir_plastics/PS-279,PS,shows a nitrile line near 2237 cm-1,ABS,0.434,PP,False,False,,leave out
+ftir_plastics:02dba2f96bb07073e305,ftir_plastics,ftir_plastics/PS-286,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:a8a94b760ef7b6e4aa6c,ftir_plastics,ftir_plastics/PS-287,PS,shows a nitrile line near 2237 cm-1,ABS,0.985,ABS,True,True,ABS,relabel
+ftir_plastics:cc2792d84ece989047ef,ftir_plastics,ftir_plastics/PS-289,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:1e05482873be99204708,ftir_plastics,ftir_plastics/PS-290,PS,shows a nitrile line near 2237 cm-1,ABS,0.577,PP,False,False,,leave out
+ftir_plastics:9cd6939d8cda3f0c9244,ftir_plastics,ftir_plastics/PS-296,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:fa639129f1e04948dfb5,ftir_plastics,ftir_plastics/PS-297,PS,shows a nitrile line near 2237 cm-1,ABS,0.447,PP,False,False,,leave out
+ftir_plastics:7dfda1dc2aa10f0a417c,ftir_plastics,ftir_plastics/PS-306,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:9a299df424fb2b1830a4,ftir_plastics,ftir_plastics/PS-309,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:a23c809248bb31ed7681,ftir_plastics,ftir_plastics/PS-311,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:9544fd662018280cfd28,ftir_plastics,ftir_plastics/PS-313,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:ef9eb8005237022dcdeb,ftir_plastics,ftir_plastics/PS-318,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:fd933512d837835facef,ftir_plastics,ftir_plastics/PS-319,PS,no ring line at 698 cm-1,PP,0.984,PP,True,True,PP,relabel
+ftir_plastics:e42e17cff99c05da7232,ftir_plastics,ftir_plastics/PS-320,PS,shows a nitrile line near 2237 cm-1,ABS,0.446,PP,False,False,,leave out
+ftir_plastics:82738f4c2a8f755e70b8,ftir_plastics,ftir_plastics/PS-322,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:4c4a4144492d819bdaa8,ftir_plastics,ftir_plastics/PS-324,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:6f96f34d1d3aeadaeead,ftir_plastics,ftir_plastics/PS-327,PS,shows a nitrile line near 2237 cm-1,ABS,0.449,PP,False,False,,leave out
+ftir_plastics:da42e1964fa97a8f86b2,ftir_plastics,ftir_plastics/PS-328,PS,shows a nitrile line near 2237 cm-1,ABS,0.979,ABS,True,True,ABS,relabel
+ftir_plastics:7262d0840ae32ad6cb75,ftir_plastics,ftir_plastics/PS-334,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:0e3f98e9f4e4ac0b49c2,ftir_plastics,ftir_plastics/PS-338,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:5ad2f3176851014b3b49,ftir_plastics,ftir_plastics/PS-342,PS,no ring line at 698 cm-1,PP,0.977,PP,True,True,PP,relabel
+ftir_plastics:346b49b1c148867b81d7,ftir_plastics,ftir_plastics/PS-345,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:f08b86f35672b0f59955,ftir_plastics,ftir_plastics/PS-350,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:d15da0c6a560fe3b84e0,ftir_plastics,ftir_plastics/PS-352,PS,shows a nitrile line near 2237 cm-1,ABS,0.418,PP,False,False,,leave out
+ftir_plastics:d88584a05875bec1a046,ftir_plastics,ftir_plastics/PS-362,PS,no ring line at 698 cm-1,PP,0.984,PP,True,True,PP,relabel
+ftir_plastics:3e4da853604fe152943b,ftir_plastics,ftir_plastics/PS-363,PS,shows a nitrile line near 2237 cm-1,ABS,0.958,ABS,True,True,ABS,relabel
+ftir_plastics:6113944cc7d0fe2b3bae,ftir_plastics,ftir_plastics/PS-367,PS,shows a nitrile line near 2237 cm-1,ABS,0.449,PP,False,False,,leave out
+ftir_plastics:4550ff952777eadca556,ftir_plastics,ftir_plastics/PS-375,PS,shows a nitrile line near 2237 cm-1,ABS,0.443,PP,False,False,,leave out
+ftir_plastics:a4763a9951f393cd5a59,ftir_plastics,ftir_plastics/PS-385,PS,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:52e6372479a836917f6a,ftir_plastics,ftir_plastics/PS-397,PS,no ring line at 698 cm-1,PP,0.979,PP,True,True,PP,relabel
+ftir_plastics:f1e6b2c23595eb8dadf6,ftir_plastics,ftir_plastics/PS-398,PS,shows a nitrile line near 2237 cm-1,ABS,0.969,ABS,True,True,ABS,relabel
+ftir_plastics:989a725c9533c5585631,ftir_plastics,ftir_plastics/PS-399,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:d33fbe872ac9974ad26a,ftir_plastics,ftir_plastics/PS-402,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:1f16e4cfbd29c7d93f45,ftir_plastics,ftir_plastics/PS-404,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:a276ed2e2e6e1646e8aa,ftir_plastics,ftir_plastics/PS-409,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:6c6293dc2af0868077aa,ftir_plastics,ftir_plastics/PS-411,PS,shows a nitrile line near 2237 cm-1,ABS,0.54,PP,False,False,,leave out
+ftir_plastics:903e962d6755697a975d,ftir_plastics,ftir_plastics/PS-414,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:76edf52bfaf3cf6f01b3,ftir_plastics,ftir_plastics/PS-421,PS,shows a nitrile line near 2237 cm-1,ABS,0.448,PP,False,False,,leave out
+ftir_plastics:f3e8c2d0546ea1e5c497,ftir_plastics,ftir_plastics/PS-423,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:75b26e4d5f0013957e43,ftir_plastics,ftir_plastics/PS-426,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:bf8762c68d0364f03479,ftir_plastics,ftir_plastics/PS-431,PS,shows a nitrile line near 2237 cm-1,ABS,0.984,ABS,True,True,ABS,relabel
+ftir_plastics:530638bdccc2d46fa979,ftir_plastics,ftir_plastics/PS-435,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:b5235a36bdccd1dbb897,ftir_plastics,ftir_plastics/PS-437,PS,shows a nitrile line near 2237 cm-1,ABS,0.438,PP,False,False,,leave out
+ftir_plastics:42602d06f813e3b81679,ftir_plastics,ftir_plastics/PS-441,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:212d8fc4adf7a73628c3,ftir_plastics,ftir_plastics/PS-446,PS,shows a nitrile line near 2237 cm-1,ABS,0.955,ABS,True,True,ABS,relabel
+ftir_plastics:bf8f63bb56930a18ddff,ftir_plastics,ftir_plastics/PS-458,PS,shows a nitrile line near 2237 cm-1,ABS,0.441,PP,False,False,,leave out
+ftir_plastics:f2faa6586faad0cff0dc,ftir_plastics,ftir_plastics/PS-459,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:0e66c914006657fc5153,ftir_plastics,ftir_plastics/PS-462,PS,shows a nitrile line near 2237 cm-1,ABS,0.429,PP,False,False,,leave out
+ftir_plastics:2eee730fed608a8f37b2,ftir_plastics,ftir_plastics/PS-468,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:b7fa9a8fc0614366e277,ftir_plastics,ftir_plastics/PS-471,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:307de390a95e3b308efb,ftir_plastics,ftir_plastics/PS-475,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:6a53a4f09a5273e049e3,ftir_plastics,ftir_plastics/PS-477,PS,shows a nitrile line near 2237 cm-1,ABS,0.956,ABS,True,True,ABS,relabel
+ftir_plastics:7c4934fe545d1db155d5,ftir_plastics,ftir_plastics/PS-484,PS,no ring line at 698 cm-1,PP,0.978,PP,True,True,PP,relabel
+ftir_plastics:0784d1ec04853b3aad3d,ftir_plastics,ftir_plastics/PS-489,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:eccfed7ce336098bd0b2,ftir_plastics,ftir_plastics/PS-495,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:17b2a74ae1f925d4a243,ftir_plastics,ftir_plastics/PS-496,PS,shows a nitrile line near 2237 cm-1,ABS,0.448,PP,False,False,,leave out
+ftir_plastics:fceea9bb4ab3d4baf222,ftir_plastics,ftir_plastics/PS-500,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:b40ca3a29867a7045b60,ftir_plastics,ftir_plastics/PVC-3,PVC,shows a nitrile line near 2237 cm-1,ABS,0.952,ABS,True,True,ABS,relabel
+ftir_plastics:f63ac32d585346d3b8e2,ftir_plastics,ftir_plastics/PVC-5,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:598214546c9a45029d0f,ftir_plastics,ftir_plastics/PVC-8,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:90d36afa7ba5b3beabfd,ftir_plastics,ftir_plastics/PVC-27,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:3d004fd6b828e8b891e1,ftir_plastics,ftir_plastics/PVC-33,PVC,shows a nitrile line near 2237 cm-1,PE,0.149,PET,False,False,,leave out
+ftir_plastics:ae0d55c18868377c8a93,ftir_plastics,ftir_plastics/PVC-34,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:3264bbdc7c7578754afc,ftir_plastics,ftir_plastics/PVC-38,PVC,shows a nitrile line near 2237 cm-1,ABS,0.945,ABS,True,True,ABS,relabel
+ftir_plastics:884fef6c9bb36a5e03ce,ftir_plastics,ftir_plastics/PVC-41,PVC,shows a nitrile line near 2237 cm-1,ABS,0.968,ABS,True,True,ABS,relabel
+ftir_plastics:4bbba44280bce979b623,ftir_plastics,ftir_plastics/PVC-44,PVC,shows a nitrile line near 2237 cm-1,ABS,0.96,ABS,True,True,ABS,relabel
+ftir_plastics:d9b9dd03f466085ec6e7,ftir_plastics,ftir_plastics/PVC-45,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:ccf3179e714a6cefe393,ftir_plastics,ftir_plastics/PVC-54,PVC,shows a nitrile line near 2237 cm-1,ABS,0.959,ABS,True,True,ABS,relabel
+ftir_plastics:af2fa774c3f02a5556ee,ftir_plastics,ftir_plastics/PVC-61,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:7ef244b48bb678aa3b7c,ftir_plastics,ftir_plastics/PVC-62,PVC,shows a nitrile line near 2237 cm-1,ABS,0.962,ABS,True,True,ABS,relabel
+ftir_plastics:8a3d36b4f4ede4b55bd2,ftir_plastics,ftir_plastics/PVC-65,PVC,shows a nitrile line near 2237 cm-1,ABS,0.936,ABS,True,True,ABS,relabel
+ftir_plastics:9cf52ee64a306c4deb6d,ftir_plastics,ftir_plastics/PVC-67,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:8b25f51cde8978118fa3,ftir_plastics,ftir_plastics/PVC-72,PVC,shows a nitrile line near 2237 cm-1,ABS,0.971,ABS,True,True,ABS,relabel
+ftir_plastics:cae353ca85cc6c9ffebf,ftir_plastics,ftir_plastics/PVC-80,PVC,shows a nitrile line near 2237 cm-1,ABS,0.962,ABS,True,True,ABS,relabel
+ftir_plastics:c06e9cf9af97c4d02b3d,ftir_plastics,ftir_plastics/PVC-83,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:bcb59e82e981c628fe50,ftir_plastics,ftir_plastics/PVC-88,PVC,shows a nitrile line near 2237 cm-1,ABS,0.969,ABS,True,True,ABS,relabel
+ftir_plastics:3ec9314db85554f2fe1b,ftir_plastics,ftir_plastics/PVC-89,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:fd936ece4626133bf909,ftir_plastics,ftir_plastics/PVC-96,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:1e9ba8f5509a4527d039,ftir_plastics,ftir_plastics/PVC-103,PVC,shows a nitrile line near 2237 cm-1,ABS,0.973,ABS,True,True,ABS,relabel
+ftir_plastics:abe295f8dcfab55fac63,ftir_plastics,ftir_plastics/PVC-108,PVC,shows a nitrile line near 2237 cm-1,ABS,0.933,ABS,True,True,ABS,relabel
+ftir_plastics:a5816e601277a16047d8,ftir_plastics,ftir_plastics/PVC-128,PVC,shows a nitrile line near 2237 cm-1,ABS,0.963,ABS,True,True,ABS,relabel
+ftir_plastics:d249e4cd15fa58f5c1e2,ftir_plastics,ftir_plastics/PVC-149,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:b7624eaadadab94aa535,ftir_plastics,ftir_plastics/PVC-154,PVC,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:04acc68ec7c65b110e9e,ftir_plastics,ftir_plastics/PVC-156,PVC,shows a nitrile line near 2237 cm-1,ABS,0.967,ABS,True,True,ABS,relabel
+ftir_plastics:96782ae27bc3a08cd5cc,ftir_plastics,ftir_plastics/PVC-171,PVC,shows a nitrile line near 2237 cm-1,ABS,0.971,ABS,True,True,ABS,relabel
+ftir_plastics:2e5524fd4b4ec962cc1f,ftir_plastics,ftir_plastics/PVC-175,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:b909bef2c70c6e82b184,ftir_plastics,ftir_plastics/PVC-193,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:fbc3f149eda0b435332f,ftir_plastics,ftir_plastics/PVC-210,PVC,shows a nitrile line near 2237 cm-1,ABS,0.968,ABS,True,True,ABS,relabel
+ftir_plastics:2aad5fb7454a395b3b09,ftir_plastics,ftir_plastics/PVC-213,PVC,shows a nitrile line near 2237 cm-1,ABS,0.968,ABS,True,True,ABS,relabel
+ftir_plastics:033d729e4a0b0ccfa4b4,ftir_plastics,ftir_plastics/PVC-216,PVC,shows a nitrile line near 2237 cm-1,ABS,0.938,ABS,True,True,ABS,relabel
+ftir_plastics:76daa0767c6f7bdfb797,ftir_plastics,ftir_plastics/PVC-228,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:6f8e4c48215365c6e9bc,ftir_plastics,ftir_plastics/PVC-230,PVC,shows a nitrile line near 2237 cm-1,ABS,0.95,ABS,True,True,ABS,relabel
+ftir_plastics:48e77e0fcf151fc49e75,ftir_plastics,ftir_plastics/PVC-231,PVC,shows a nitrile line near 2237 cm-1,ABS,0.937,ABS,True,True,ABS,relabel
+ftir_plastics:b21bd6513ad06ba8e0a8,ftir_plastics,ftir_plastics/PVC-235,PVC,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:c740484b791b253024ad,ftir_plastics,ftir_plastics/PVC-250,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:f891b1786b4a284f48a3,ftir_plastics,ftir_plastics/PVC-251,PVC,shows a nitrile line near 2237 cm-1,ABS,0.967,ABS,True,True,ABS,relabel
+ftir_plastics:f75baff4303a3c7a83ae,ftir_plastics,ftir_plastics/PVC-252,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:2cdb4f594bd44b9c58d5,ftir_plastics,ftir_plastics/PVC-257,PVC,shows a nitrile line near 2237 cm-1,ABS,0.781,ABS,True,True,ABS,relabel
+ftir_plastics:2b2daf3a105c127e50e5,ftir_plastics,ftir_plastics/PVC-267,PVC,shows a nitrile line near 2237 cm-1,ABS,0.969,ABS,True,True,ABS,relabel
+ftir_plastics:51707d50fa5874b08783,ftir_plastics,ftir_plastics/PVC-271,PVC,shows a nitrile line near 2237 cm-1,ABS,0.952,ABS,True,True,ABS,relabel
+ftir_plastics:f6f7eafe1ef0623bda90,ftir_plastics,ftir_plastics/PVC-274,PVC,shows a nitrile line near 2237 cm-1,ABS,0.953,ABS,True,True,ABS,relabel
+ftir_plastics:ebc1fcfa14cd2c9b5808,ftir_plastics,ftir_plastics/PVC-280,PVC,shows a nitrile line near 2237 cm-1,ABS,0.96,ABS,True,True,ABS,relabel
+ftir_plastics:1b5e58fe02e204e5d9a0,ftir_plastics,ftir_plastics/PVC-284,PVC,shows a nitrile line near 2237 cm-1,ABS,0.959,ABS,True,True,ABS,relabel
+ftir_plastics:1d26f09cc9cf41ccc27a,ftir_plastics,ftir_plastics/PVC-291,PVC,shows a nitrile line near 2237 cm-1,PP,0.595,PP,True,False,,leave out
+ftir_plastics:9d905e973fb74994e4f1,ftir_plastics,ftir_plastics/PVC-294,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:428db52336e237f8159d,ftir_plastics,ftir_plastics/PVC-302,PVC,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:40b605e4883679021a92,ftir_plastics,ftir_plastics/PVC-304,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:5ea8d3164b53ded2f930,ftir_plastics,ftir_plastics/PVC-331,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:74945ac26c1407d2acd2,ftir_plastics,ftir_plastics/PVC-346,PVC,shows a nitrile line near 2237 cm-1,ABS,0.96,ABS,True,True,ABS,relabel
+ftir_plastics:3e2d97ef3f6d93d07c3f,ftir_plastics,ftir_plastics/PVC-347,PVC,shows a nitrile line near 2237 cm-1,ABS,0.958,ABS,True,True,ABS,relabel
+ftir_plastics:1aa3a91e92f3c9331c5b,ftir_plastics,ftir_plastics/PVC-348,PVC,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:06ab9dc0c6179cb2bc99,ftir_plastics,ftir_plastics/PVC-349,PVC,shows a nitrile line near 2237 cm-1,ABS,0.938,ABS,True,True,ABS,relabel
+ftir_plastics:0ede384c992010681b37,ftir_plastics,ftir_plastics/PVC-355,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:2c406caae77dbf8dcbcb,ftir_plastics,ftir_plastics/PVC-356,PVC,shows a nitrile line near 2237 cm-1,ABS,0.945,ABS,True,True,ABS,relabel
+ftir_plastics:821cee34f09780676be9,ftir_plastics,ftir_plastics/PVC-364,PVC,shows a nitrile line near 2237 cm-1,ABS,0.968,ABS,True,True,ABS,relabel
+ftir_plastics:f0d1320a2e352ede4c62,ftir_plastics,ftir_plastics/PVC-376,PVC,shows a nitrile line near 2237 cm-1,ABS,0.964,ABS,True,True,ABS,relabel
+ftir_plastics:c2c3bff70318c1f1b900,ftir_plastics,ftir_plastics/PVC-384,PVC,shows a nitrile line near 2237 cm-1,ABS,0.959,ABS,True,True,ABS,relabel
+ftir_plastics:8f19c91f94f932f5318e,ftir_plastics,ftir_plastics/PVC-389,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:56084966be5fc31728e0,ftir_plastics,ftir_plastics/PVC-394,PVC,shows a nitrile line near 2237 cm-1,ABS,0.965,ABS,True,True,ABS,relabel
+ftir_plastics:3243fbb850dfdae3f69b,ftir_plastics,ftir_plastics/PVC-395,PVC,shows a nitrile line near 2237 cm-1,ABS,0.948,ABS,True,True,ABS,relabel
+ftir_plastics:c89d06e57d55936cc52c,ftir_plastics,ftir_plastics/PVC-406,PVC,shows a nitrile line near 2237 cm-1,ABS,0.96,ABS,True,True,ABS,relabel
+ftir_plastics:f44aaaeafb58e92d2978,ftir_plastics,ftir_plastics/PVC-420,PVC,shows a nitrile line near 2237 cm-1,ABS,0.946,ABS,True,True,ABS,relabel
+ftir_plastics:51af3e38615c7bf9960f,ftir_plastics,ftir_plastics/PVC-425,PVC,shows a nitrile line near 2237 cm-1,ABS,0.967,ABS,True,True,ABS,relabel
+ftir_plastics:3266b58e71ef451213df,ftir_plastics,ftir_plastics/PVC-430,PVC,shows a nitrile line near 2237 cm-1,ABS,0.967,ABS,True,True,ABS,relabel
+ftir_plastics:a19e67b7bce97895dfb7,ftir_plastics,ftir_plastics/PVC-431,PVC,shows a nitrile line near 2237 cm-1,ABS,0.971,ABS,True,True,ABS,relabel
+ftir_plastics:1efb1ee32ebb07b2657d,ftir_plastics,ftir_plastics/PVC-434,PVC,shows a nitrile line near 2237 cm-1,ABS,0.955,ABS,True,True,ABS,relabel
+ftir_plastics:3ebeeccc19252f75774f,ftir_plastics,ftir_plastics/PVC-438,PVC,shows a nitrile line near 2237 cm-1,PE,0.166,PET,False,False,,leave out
+ftir_plastics:98f932978401c0049624,ftir_plastics,ftir_plastics/PVC-439,PVC,shows a nitrile line near 2237 cm-1,ABS,0.971,ABS,True,True,ABS,relabel
+ftir_plastics:03e69825fb399ab31a70,ftir_plastics,ftir_plastics/PVC-442,PVC,shows a nitrile line near 2237 cm-1,ABS,0.972,ABS,True,True,ABS,relabel
+ftir_plastics:0ec19d7d7ad3d85c0112,ftir_plastics,ftir_plastics/PVC-454,PVC,shows a nitrile line near 2237 cm-1,ABS,0.969,ABS,True,True,ABS,relabel
+ftir_plastics:728dfa26d381f90dd14e,ftir_plastics,ftir_plastics/PVC-460,PVC,shows a nitrile line near 2237 cm-1,ABS,0.958,ABS,True,True,ABS,relabel
+ftir_plastics:56598a09c0e978675521,ftir_plastics,ftir_plastics/PVC-461,PVC,shows a nitrile line near 2237 cm-1,ABS,0.957,ABS,True,True,ABS,relabel
+ftir_plastics:6328909f05b64a0a6461,ftir_plastics,ftir_plastics/PVC-467,PVC,shows a nitrile line near 2237 cm-1,ABS,0.95,ABS,True,True,ABS,relabel
+ftir_plastics:7010b8b18b72e018f42d,ftir_plastics,ftir_plastics/PVC-476,PVC,shows a nitrile line near 2237 cm-1,ABS,0.952,ABS,True,True,ABS,relabel
+ftir_plastics:9b1930b293cb7a5b9acd,ftir_plastics,ftir_plastics/PVC-488,PVC,shows a nitrile line near 2237 cm-1,ABS,0.959,ABS,True,True,ABS,relabel
+ftir_plastics:2dd4c567ed02fd11c541,ftir_plastics,ftir_plastics/PVC-492,PVC,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:2ace5481481c9f5eab29,ftir_plastics,ftir_plastics/PS-3,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:0a10b8def2c5361a4bb3,ftir_plastics,ftir_plastics/PS-4,PS,shows a nitrile line near 2237 cm-1,ABS,0.962,ABS,True,True,ABS,relabel
+ftir_plastics:3da70f87ec04df6ce5ef,ftir_plastics,ftir_plastics/PS-5,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:1a09672fb5dec8917b45,ftir_plastics,ftir_plastics/PS-6,PS,no ring line at 698 cm-1,PU,0.331,PU,True,False,,leave out
+ftir_plastics:6f8ae9c44497ab1e6e2f,ftir_plastics,ftir_plastics/PS-8,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:d88a7a11c1468ed13cb8,ftir_plastics,ftir_plastics/PS-9,PS,shows a nitrile line near 2237 cm-1,ABS,0.963,ABS,True,True,ABS,relabel
+ftir_plastics:91f2ed80eba3f31828bf,ftir_plastics,ftir_plastics/PS-10,PS,shows a nitrile line near 2237 cm-1,ABS,0.948,ABS,True,True,ABS,relabel
+ftir_plastics:d4fe607749fcfd60989a,ftir_plastics,ftir_plastics/PS-11,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:5f7079fad478d7439853,ftir_plastics,ftir_plastics/PS-12,PS,shows a nitrile line near 2237 cm-1,ABS,0.95,ABS,True,True,ABS,relabel
+ftir_plastics:c92ca697bc17c508301d,ftir_plastics,ftir_plastics/PS-13,PS,shows a nitrile line near 2237 cm-1,ABS,0.939,ABS,True,True,ABS,relabel
+ftir_plastics:3714d46a3e3d060bacf3,ftir_plastics,ftir_plastics/PS-15,PS,shows a nitrile line near 2237 cm-1,ABS,0.97,ABS,True,True,ABS,relabel
+ftir_plastics:1e68683eae785c06803c,ftir_plastics,ftir_plastics/PS-17,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:f23c7d584cdac6d1add3,ftir_plastics,ftir_plastics/PS-18,PS,no ring line at 698 cm-1,PP,0.989,PP,True,True,PP,relabel
+ftir_plastics:37493ea6e7267bb28556,ftir_plastics,ftir_plastics/PS-23,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:d34f989f1151c8c957ca,ftir_plastics,ftir_plastics/PS-24,PS,shows a nitrile line near 2237 cm-1,ABS,0.266,PP,False,False,,leave out
+ftir_plastics:68e604a88d6c9bfdb2e9,ftir_plastics,ftir_plastics/PS-27,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:fedc1c62de359f284052,ftir_plastics,ftir_plastics/PS-30,PS,no ring line at 698 cm-1,PMMA,0.17,PU,False,False,,leave out
+ftir_plastics:9e893a0cb3ef70f1f5d7,ftir_plastics,ftir_plastics/PS-31,PS,shows a nitrile line near 2237 cm-1,ABS,0.157,PU,False,False,,leave out
+ftir_plastics:e56eccf9e72dc370cddc,ftir_plastics,ftir_plastics/PS-32,PS,shows a nitrile line near 2237 cm-1,ABS,0.984,ABS,True,True,ABS,relabel
+ftir_plastics:352cf6ea97d379113d9c,ftir_plastics,ftir_plastics/PS-33,PS,no ring line at 698 cm-1,PP,0.981,PP,True,True,PP,relabel
+ftir_plastics:e7bddad37f0d7cba1be1,ftir_plastics,ftir_plastics/PS-34,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:6f4543cd69d8d968eea2,ftir_plastics,ftir_plastics/PS-37,PS,shows a nitrile line near 2237 cm-1,ABS,0.952,ABS,True,True,ABS,relabel
+ftir_plastics:59f6334587faa8fa7eb2,ftir_plastics,ftir_plastics/PS-38,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:783b9d3452b1d49e0889,ftir_plastics,ftir_plastics/PS-39,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:593c4f5ddfb1bd7b0a93,ftir_plastics,ftir_plastics/PS-40,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:d74f792322dd0d9ac047,ftir_plastics,ftir_plastics/PS-41,PS,no ring line at 698 cm-1,PP,0.989,PP,True,True,PP,relabel
+ftir_plastics:e71297cd14457d533e5d,ftir_plastics,ftir_plastics/PS-42,PS,shows a nitrile line near 2237 cm-1,ABS,0.935,ABS,True,True,ABS,relabel
+ftir_plastics:57954e011ee8e9286d89,ftir_plastics,ftir_plastics/PS-45,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:d474ca9b262382476161,ftir_plastics,ftir_plastics/PS-46,PS,shows a nitrile line near 2237 cm-1,ABS,0.944,ABS,True,True,ABS,relabel
+ftir_plastics:33f4d2fe895db42e9ded,ftir_plastics,ftir_plastics/PS-48,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:19036df0e4b0c103223f,ftir_plastics,ftir_plastics/PS-49,PS,shows a nitrile line near 2237 cm-1,ABS,0.934,ABS,True,True,ABS,relabel
+ftir_plastics:3396e7e468cd2d358172,ftir_plastics,ftir_plastics/PS-51,PS,shows a nitrile line near 2237 cm-1,ABS,0.932,ABS,True,True,ABS,relabel
+ftir_plastics:5bff8f0df7b2cd8790ce,ftir_plastics,ftir_plastics/PS-54,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:2a5aab8979222e569386,ftir_plastics,ftir_plastics/PS-56,PS,shows a nitrile line near 2237 cm-1,ABS,0.954,ABS,True,True,ABS,relabel
+ftir_plastics:6c39f55ac657ae12f3b8,ftir_plastics,ftir_plastics/PS-57,PS,no ring line at 698 cm-1,PU,0.336,PU,True,False,,leave out
+ftir_plastics:2fe13ac44bff6f0c20e0,ftir_plastics,ftir_plastics/PS-62,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:aecc56408d2aa24913d6,ftir_plastics,ftir_plastics/PS-63,PS,shows a nitrile line near 2237 cm-1,ABS,0.987,ABS,True,True,ABS,relabel
+ftir_plastics:b71cdf5ba19d54bebcbb,ftir_plastics,ftir_plastics/PS-64,PS,no ring line at 698 cm-1,PU,0.448,PU,True,False,,leave out
+ftir_plastics:59e4a53cfe0517303bc4,ftir_plastics,ftir_plastics/PS-65,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:04d5d83a0531d6b1ed61,ftir_plastics,ftir_plastics/PS-67,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:3c8dbf4ea6ff880de1e5,ftir_plastics,ftir_plastics/PS-68,PS,shows a nitrile line near 2237 cm-1,ABS,0.878,ABS,True,True,ABS,relabel
+ftir_plastics:fb8e5e26109dcbc05aaa,ftir_plastics,ftir_plastics/PS-71,PS,shows a nitrile line near 2237 cm-1,ABS,0.955,ABS,True,True,ABS,relabel
+ftir_plastics:366c0f560a1327974485,ftir_plastics,ftir_plastics/PS-72,PS,no ring line at 698 cm-1,PP,0.99,PP,True,True,PP,relabel
+ftir_plastics:46071209cefd2b208f09,ftir_plastics,ftir_plastics/PS-73,PS,shows a nitrile line near 2237 cm-1,ABS,0.939,ABS,True,True,ABS,relabel
+ftir_plastics:72b2a41640d7b6b6676e,ftir_plastics,ftir_plastics/PS-77,PS,shows a nitrile line near 2237 cm-1,ABS,0.939,ABS,True,True,ABS,relabel
+ftir_plastics:d90bf1188ac92c0259a0,ftir_plastics,ftir_plastics/PS-78,PS,shows a nitrile line near 2237 cm-1,ABS,0.934,ABS,True,True,ABS,relabel
+ftir_plastics:2bdfdc36eaaeddb03bdd,ftir_plastics,ftir_plastics/PS-80,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:a0b351ee73095c6d2a21,ftir_plastics,ftir_plastics/PS-81,PS,shows a nitrile line near 2237 cm-1,ABS,0.954,ABS,True,True,ABS,relabel
+ftir_plastics:915402e75b5adc9134f5,ftir_plastics,ftir_plastics/PS-82,PS,no ring line at 698 cm-1,PU,0.327,PU,True,False,,leave out
+ftir_plastics:7724c7cb0c291eb55f43,ftir_plastics,ftir_plastics/PS-83,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:54037c33e208212a5fe8,ftir_plastics,ftir_plastics/PS-84,PS,shows a nitrile line near 2237 cm-1,ABS,0.881,ABS,True,True,ABS,relabel
+ftir_plastics:8ad4385c5e5a63d52b9b,ftir_plastics,ftir_plastics/PS-85,PS,no ring line at 698 cm-1,PU,0.357,PU,True,False,,leave out
+ftir_plastics:e4826732a86239cd0fc1,ftir_plastics,ftir_plastics/PS-88,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:3f1be0c46973267f0fc3,ftir_plastics,ftir_plastics/PS-89,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:2ee43d6108488cc10d6a,ftir_plastics,ftir_plastics/PS-90,PS,shows a nitrile line near 2237 cm-1,ABS,0.985,ABS,True,True,ABS,relabel
+ftir_plastics:07e7fb55c6bdb91c887b,ftir_plastics,ftir_plastics/PS-91,PS,shows a nitrile line near 2237 cm-1,ABS,0.947,ABS,True,True,ABS,relabel
+ftir_plastics:b0af599ccec5c5960aa9,ftir_plastics,ftir_plastics/PS-92,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:7fb645b8ad5fcc935e07,ftir_plastics,ftir_plastics/PS-94,PS,shows a nitrile line near 2237 cm-1,ABS,0.933,ABS,True,True,ABS,relabel
+ftir_plastics:4d9cbb6913f1eb0277f9,ftir_plastics,ftir_plastics/PS-96,PS,no ring line at 698 cm-1,PP,0.989,PP,True,True,PP,relabel
+ftir_plastics:ced03cdb655eaef65c59,ftir_plastics,ftir_plastics/PS-103,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:92b2acaffe0f2f2d103f,ftir_plastics,ftir_plastics/PS-108,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:07ecae3dceae2f0b79c6,ftir_plastics,ftir_plastics/PS-112,PS,no ring line at 698 cm-1,PP,0.988,PP,True,True,PP,relabel
+ftir_plastics:e0863a24c0b7dc3a8fbd,ftir_plastics,ftir_plastics/PS-115,PS,no ring line at 698 cm-1,PP,0.99,PP,True,True,PP,relabel
+ftir_plastics:926df5e14909b565a9a9,ftir_plastics,ftir_plastics/PS-116,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:c5b70e0d6c74d0ee2ec4,ftir_plastics,ftir_plastics/PS-118,PS,shows a nitrile line near 2237 cm-1,ABS,0.213,PP,False,False,,leave out
+ftir_plastics:7f7f5ca2d861e287c6d0,ftir_plastics,ftir_plastics/PS-121,PS,shows a nitrile line near 2237 cm-1,ABS,0.96,ABS,True,True,ABS,relabel
+ftir_plastics:c195c7483377b55c46d1,ftir_plastics,ftir_plastics/PS-123,PS,no ring line at 698 cm-1,PMMA,0.166,PU,False,False,,leave out
+ftir_plastics:584d1f4a92364e0f8a30,ftir_plastics,ftir_plastics/PS-124,PS,shows a nitrile line near 2237 cm-1,ABS,0.962,ABS,True,True,ABS,relabel
+ftir_plastics:bcdbbef8ea1f144bbc76,ftir_plastics,ftir_plastics/PS-125,PS,no ring line at 698 cm-1,PU,0.336,PU,True,False,,leave out
+ftir_plastics:f6e4a45e9ac7dda55fd3,ftir_plastics,ftir_plastics/PS-128,PS,no ring line at 698 cm-1,PP,0.99,PP,True,True,PP,relabel
+ftir_plastics:a108993a6042c8c8fc48,ftir_plastics,ftir_plastics/PS-130,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:1c00ad0a1faaf39cafd9,ftir_plastics,ftir_plastics/PS-131,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:932c5baea5c9e4566d5f,ftir_plastics,ftir_plastics/PS-136,PS,shows a nitrile line near 2237 cm-1,ABS,0.94,ABS,True,True,ABS,relabel
+ftir_plastics:50b989cb4873a3c8c055,ftir_plastics,ftir_plastics/PS-137,PS,shows a nitrile line near 2237 cm-1,ABS,0.947,ABS,True,True,ABS,relabel
+ftir_plastics:f5705f328b3f65b9bddc,ftir_plastics,ftir_plastics/PS-144,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:00e569a4c32cdbb763bd,ftir_plastics,ftir_plastics/PS-147,PS,shows a nitrile line near 2237 cm-1,ABS,0.962,ABS,True,True,ABS,relabel
+ftir_plastics:22d1a156ad14b2bbbede,ftir_plastics,ftir_plastics/PS-149,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:d49e6e83e6d34e89901a,ftir_plastics,ftir_plastics/PS-153,PS,shows a nitrile line near 2237 cm-1,ABS,0.987,ABS,True,True,ABS,relabel
+ftir_plastics:204218dc54d64f6f71a4,ftir_plastics,ftir_plastics/PS-154,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:5507aa9e48d48bb99a4a,ftir_plastics,ftir_plastics/PS-156,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:74d1d08f5810d0ee43e7,ftir_plastics,ftir_plastics/PS-159,PS,shows a nitrile line near 2237 cm-1,ABS,0.936,ABS,True,True,ABS,relabel
+ftir_plastics:ec833f34d20d5ab64197,ftir_plastics,ftir_plastics/PS-160,PS,shows a nitrile line near 2237 cm-1,ABS,0.961,ABS,True,True,ABS,relabel
+ftir_plastics:bf38a227c591aa6acb39,ftir_plastics,ftir_plastics/PS-171,PS,no ring line at 698 cm-1,PP,0.989,PP,True,True,PP,relabel
+ftir_plastics:1cbfb367622764ba6f57,ftir_plastics,ftir_plastics/PS-177,PS,no ring line at 698 cm-1,PP,0.969,PP,True,True,PP,relabel
+ftir_plastics:c860c7b79ac8a7f28dfe,ftir_plastics,ftir_plastics/PS-179,PS,shows a nitrile line near 2237 cm-1,ABS,0.946,ABS,True,True,ABS,relabel
+ftir_plastics:b3f3ff8bdf6da4c90794,ftir_plastics,ftir_plastics/PS-180,PS,no ring line at 698 cm-1,PP,0.99,PP,True,True,PP,relabel
+ftir_plastics:b02c9edfebc518ac78b4,ftir_plastics,ftir_plastics/PS-182,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:e0ee06b606f84705ba39,ftir_plastics,ftir_plastics/PS-189,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:55c644523e77453c3338,ftir_plastics,ftir_plastics/PS-193,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:0e104e9347d7c0471858,ftir_plastics,ftir_plastics/PS-197,PS,shows a nitrile line near 2237 cm-1,ABS,0.971,ABS,True,True,ABS,relabel
+ftir_plastics:f628d481c59596d7dab9,ftir_plastics,ftir_plastics/PS-200,PS,shows a nitrile line near 2237 cm-1,ABS,0.917,ABS,True,True,ABS,relabel
+ftir_plastics:ec94239e9a10fd21d457,ftir_plastics,ftir_plastics/PS-201,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:4441e3912fbfafcf5e80,ftir_plastics,ftir_plastics/PS-205,PS,shows a nitrile line near 2237 cm-1,ABS,0.933,ABS,True,True,ABS,relabel
+ftir_plastics:d1734eee7038d34f4f32,ftir_plastics,ftir_plastics/PS-210,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:80c07e4594d00a7845f2,ftir_plastics,ftir_plastics/PS-212,PS,shows a nitrile line near 2237 cm-1,ABS,0.949,ABS,True,True,ABS,relabel
+ftir_plastics:d36354e455d9511303a2,ftir_plastics,ftir_plastics/PS-213,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:d81f84aeb3b49e426417,ftir_plastics,ftir_plastics/PS-214,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:51c4013f2b2a850ed668,ftir_plastics,ftir_plastics/PS-216,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:f3a5d782b27e1b56ba68,ftir_plastics,ftir_plastics/PS-219,PS,shows a nitrile line near 2237 cm-1,ABS,0.948,ABS,True,True,ABS,relabel
+ftir_plastics:dcf265060f9e91ac4cfb,ftir_plastics,ftir_plastics/PS-220,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:debb916bd400c926ec22,ftir_plastics,ftir_plastics/PS-221,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:5e497336087e3fb5d1f8,ftir_plastics,ftir_plastics/PS-224,PS,shows a nitrile line near 2237 cm-1,ABS,0.94,ABS,True,True,ABS,relabel
+ftir_plastics:969213058b91300a20c5,ftir_plastics,ftir_plastics/PS-228,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:73cf2158bbedcf4f627c,ftir_plastics,ftir_plastics/PS-230,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:6ed697469b966b74535c,ftir_plastics,ftir_plastics/PS-231,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:a90fe6b1c7f39cb50fec,ftir_plastics,ftir_plastics/PS-235,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:c57f54a9d2a4a8b7ce4c,ftir_plastics,ftir_plastics/PS-240,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:d2b1dbeea9cb8c680741,ftir_plastics,ftir_plastics/PS-243,PS,shows a nitrile line near 2237 cm-1,ABS,0.92,ABS,True,True,ABS,relabel
+ftir_plastics:4b919e6d9ef83c4ef323,ftir_plastics,ftir_plastics/PS-250,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:079f42b422cbe5d2a0d8,ftir_plastics,ftir_plastics/PS-252,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:4f4224b70c2b55656af1,ftir_plastics,ftir_plastics/PS-257,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:c39741cd452afdc906f7,ftir_plastics,ftir_plastics/PS-264,PS,shows a nitrile line near 2237 cm-1,ABS,0.939,ABS,True,True,ABS,relabel
+ftir_plastics:af26d3149f0e296b5d44,ftir_plastics,ftir_plastics/PS-267,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:6c5c328ae468b916dafc,ftir_plastics,ftir_plastics/PS-271,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:a3221ff6c59765b5346c,ftir_plastics,ftir_plastics/PS-273,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:f3b6189ff7d7b60af3ec,ftir_plastics,ftir_plastics/PS-274,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:13de890ed45b0460fbde,ftir_plastics,ftir_plastics/PS-276,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:c08b87e57437c175ffa1,ftir_plastics,ftir_plastics/PS-280,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:c962fd6d78716a38eebb,ftir_plastics,ftir_plastics/PS-284,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:edcd2eb6142c3a8fc5df,ftir_plastics,ftir_plastics/PS-291,PS,no ring line at 698 cm-1,PP,0.989,PP,True,True,PP,relabel
+ftir_plastics:413eb98ff125db672ea7,ftir_plastics,ftir_plastics/PS-293,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:6b6689ebade4e6108d3b,ftir_plastics,ftir_plastics/PS-304,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:486d87b85d2882301d02,ftir_plastics,ftir_plastics/PS-316,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:e516669818f8e0f74422,ftir_plastics,ftir_plastics/PS-331,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:b2e36becfe4a37f4c0cb,ftir_plastics,ftir_plastics/PS-341,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:df091a915cb329c80d3e,ftir_plastics,ftir_plastics/PS-347,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:193150fa0bf6db84ceda,ftir_plastics,ftir_plastics/PS-348,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:a2db5e7c461bdc976362,ftir_plastics,ftir_plastics/PS-354,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:256f1940e850fda7c18e,ftir_plastics,ftir_plastics/PS-355,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:f9284ed25e9cdd0594f4,ftir_plastics,ftir_plastics/PS-356,PS,no ring line at 698 cm-1,PP,0.99,PP,True,True,PP,relabel
+ftir_plastics:62adb974f0cad6ef3c4b,ftir_plastics,ftir_plastics/PS-364,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:ce7439c3e71c6a94067a,ftir_plastics,ftir_plastics/PS-367,PS,shows a nitrile line near 2237 cm-1,ABS,0.937,ABS,True,True,ABS,relabel
+ftir_plastics:18cd825f057ef90b9c61,ftir_plastics,ftir_plastics/PS-372,PS,no ring line at 698 cm-1,PP,0.969,PP,True,True,PP,relabel
+ftir_plastics:2cab6032a0c1a51630ec,ftir_plastics,ftir_plastics/PS-376,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:967c15823fb44e3518ae,ftir_plastics,ftir_plastics/PS-388,PS,no ring line at 698 cm-1,PP,0.969,PP,True,True,PP,relabel
+ftir_plastics:ead9e8de64ac10c776a0,ftir_plastics,ftir_plastics/PS-390,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:1a7c52bc7c04f5cfd904,ftir_plastics,ftir_plastics/PS-394,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_plastics:ecce346e893afaae8b9f,ftir_plastics,ftir_plastics/PS-396,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_plastics:9f803504229d9ac7146a,ftir_plastics,ftir_plastics/PS-406,PS,no ring line at 698 cm-1,PP,0.98,PP,True,True,PP,relabel
+ftir_plastics:d55f517c0d25869cde0b,ftir_plastics,ftir_plastics/PS-408,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:84eb8b1fcd2d880bc35c,ftir_plastics,ftir_plastics/PS-411,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:aa2d7b65888d79036fd9,ftir_plastics,ftir_plastics/PS-421,PS,shows a nitrile line near 2237 cm-1,ABS,0.96,ABS,True,True,ABS,relabel
+ftir_plastics:62c491d0b4aef63c99bc,ftir_plastics,ftir_plastics/PS-430,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:210e6284e8ce300dc57d,ftir_plastics,ftir_plastics/PS-438,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:62bb21d182e97116d365,ftir_plastics,ftir_plastics/PS-439,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:754f07539726ad17ebb6,ftir_plastics,ftir_plastics/PS-440,PS,no ring line at 698 cm-1,PP,0.969,PP,True,True,PP,relabel
+ftir_plastics:4f60e61be9649b6cfb90,ftir_plastics,ftir_plastics/PS-442,PS,no ring line at 698 cm-1,PP,0.99,PP,True,True,PP,relabel
+ftir_plastics:6f9afb021df720fca75e,ftir_plastics,ftir_plastics/PS-460,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:8d51b527c073b0cecb23,ftir_plastics,ftir_plastics/PS-461,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:cb1f1c403ec3ba945773,ftir_plastics,ftir_plastics/PS-476,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:be218b818a10c2ce35fb,ftir_plastics,ftir_plastics/PS-483,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:ee9921d5c99b5c67d585,ftir_plastics,ftir_plastics/PS-488,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_plastics:993cff7d8ecc8f013507,ftir_plastics,ftir_plastics/PS-498,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_plastics:adc921bc11e2ed40a48c,ftir_plastics,ftir_plastics/PS-500,PS,shows a nitrile line near 2237 cm-1,ABS,0.952,ABS,True,True,ABS,relabel
+ftir_platereader:dd1405dc91e5966bc1d9,ftir_platereader,ftir_platereader/particle-Lisa_C4_O_300_53_4,PS,no ring line at 698 cm-1,PE,0.983,PE,True,True,PE,relabel
+ftir_platereader:e2baa044dc47c4aefae0,ftir_platereader,ftir_platereader/particle-Lisa_C4_O_300_53_4,PS,no ring line at 698 cm-1,PE,0.983,PE,True,True,PE,relabel
+ftir_platereader:2239ea15b8ef29512a49,ftir_platereader,ftir_platereader/particle-Lisa_A1_O_300_53_6,PS,no ring line at 698 cm-1,PE,0.99,PE,True,True,PE,relabel
+ftir_platereader:f2cc4fe69ca6c812a10c,ftir_platereader,ftir_platereader/particle-Lisa_A1_O_300_53_6,PS,no ring line at 698 cm-1,PE,0.989,PE,True,True,PE,relabel
+ftir_platereader:a67d0dffc29d47ef8afb,ftir_platereader,ftir_platereader/particle-Lisa_B3_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.734,PP,True,False,,leave out
+ftir_platereader:8569ef0e37644ccfb696,ftir_platereader,ftir_platereader/particle-Lisa_B3_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.691,PP,True,False,,leave out
+ftir_platereader:ce4db786dac040685c2e,ftir_platereader,ftir_platereader/particle-Lisa_B3_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.686,PP,True,False,,leave out
+ftir_platereader:f8560d4e6d770a3945b0,ftir_platereader,ftir_platereader/particle-Lisa_C2_O_300_53_4,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_platereader:0e9d56a177125c01c417,ftir_platereader,ftir_platereader/particle-Lisa_C2_O_300_53_4,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_platereader:04e30a6ba5cd318197f0,ftir_platereader,ftir_platereader/particle-Lisa_C2_O_300_53_4,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_platereader:8c1672ba756cfebaa4c2,ftir_platereader,ftir_platereader/particle-Lisa_A4_O_300_53_4,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:6e9cf481a462af0b9851,ftir_platereader,ftir_platereader/particle-Lisa_A4_O_300_53_4,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:ecef0bd95c08f58aa515,ftir_platereader,ftir_platereader/particle-Lisa_A4_O_300_53_4,PS,no ring line at 698 cm-1,PE,0.991,PE,True,True,PE,relabel
+ftir_platereader:9e699620179796193700,ftir_platereader,ftir_platereader/particle-Lisa_A1_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.983,PE,True,True,PE,relabel
+ftir_platereader:82cfbc2d636ec79fb5d4,ftir_platereader,ftir_platereader/particle-Lisa_A1_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.982,PE,True,True,PE,relabel
+ftir_platereader:ac1c6755dc0121dc13ca,ftir_platereader,ftir_platereader/particle-Lisa_D1_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.995,PP,True,True,PP,relabel
+ftir_platereader:11e9cff4d85d391f9e87,ftir_platereader,ftir_platereader/particle-Lisa_D1_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_platereader:9834534533addde688be,ftir_platereader,ftir_platereader/particle-Lisa_D1_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.995,PP,True,True,PP,relabel
+ftir_platereader:c2b6d7064117717a2736,ftir_platereader,ftir_platereader/particle-Lisa_E1_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.873,PE,True,True,PE,relabel
+ftir_platereader:5b59f65eac34f12c84c9,ftir_platereader,ftir_platereader/particle-Lisa_E1_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.874,PE,True,True,PE,relabel
+ftir_platereader:1d8aa10629ec20b67edf,ftir_platereader,ftir_platereader/particle-Lisa_E1_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.864,PE,True,True,PE,relabel
+ftir_platereader:7dbe368ad412fbaceb5d,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.987,PE,True,True,PE,relabel
+ftir_platereader:93035fc86ddb6c0753fb,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.987,PE,True,True,PE,relabel
+ftir_platereader:9594f5027bb5ebc6cfb5,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:3bc58aab161c893c7bb1,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.987,PE,True,True,PE,relabel
+ftir_platereader:1b73fa946892282e07ed,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:625c440c896924e17a43,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:656805a704bdb016b695,ftir_platereader,ftir_platereader/particle-Lisa_D5_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_platereader:4f93c1125f099b199a35,ftir_platereader,ftir_platereader/particle-Lisa_A4_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.99,PE,True,True,PE,relabel
+ftir_platereader:60442aa5ca6a9020c1eb,ftir_platereader,ftir_platereader/particle-Lisa_D4_O_300_53_5,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:9d05d1d43bb31b584e89,ftir_platereader,ftir_platereader/particle-Lisa_B2_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_platereader:e8407b25bfd3d53e9037,ftir_platereader,ftir_platereader/particle-Lisa_B2_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_platereader:3c69a8ea4fbd2cae9b78,ftir_platereader,ftir_platereader/particle-Lisa_C2_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.995,PP,True,True,PP,relabel
+ftir_platereader:f8e0f7193c942747d2ea,ftir_platereader,ftir_platereader/particle-Lisa_C2_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_platereader:94cd57b8aa0f4656836f,ftir_platereader,ftir_platereader/particle-Lisa_C2_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.992,PP,True,True,PP,relabel
+ftir_platereader:0af35afeb1f10b813aac,ftir_platereader,ftir_platereader/particle-Lisa_D2_O_300_53_6,PS,no ring line at 698 cm-1,PP,0.991,PP,True,True,PP,relabel
+ftir_platereader:83b19dfd1c7e66c66233,ftir_platereader,ftir_platereader/particle-Lisa_F6_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_platereader:9a250f1331a4381780c3,ftir_platereader,ftir_platereader/particle-Lisa_F6_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.993,PP,True,True,PP,relabel
+ftir_platereader:db5a94a44a5e8f0f3015,ftir_platereader,ftir_platereader/particle-Lisa_F6_O_300_53_5,PS,no ring line at 698 cm-1,PP,0.994,PP,True,True,PP,relabel
+ftir_platereader:b9d40b61bb551ad753c1,ftir_platereader,ftir_platereader/particle-Lisa_D3_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.985,PE,True,True,PE,relabel
+ftir_platereader:c345d7a5368d78ef327b,ftir_platereader,ftir_platereader/particle-Lisa_D3_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.987,PE,True,True,PE,relabel
+ftir_platereader:d9eb49cb430b1e64341d,ftir_platereader,ftir_platereader/particle-Lisa_D3_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.988,PE,True,True,PE,relabel
+ftir_platereader:43a2ef5ab225496bf799,ftir_platereader,ftir_platereader/particle-Lisa_F1_O_300_53_7,PS,shows a nitrile line near 2237 cm-1,ABS,0.996,ABS,True,True,ABS,relabel
+ftir_platereader:da7b123683749c21c5f2,ftir_platereader,ftir_platereader/particle-Lisa_F1_O_300_53_7,PS,shows a nitrile line near 2237 cm-1,ABS,0.995,ABS,True,True,ABS,relabel
+ftir_platereader:8c5dc5c581ea55e3ea68,ftir_platereader,ftir_platereader/particle-Lisa_F1_O_300_53_7,PS,shows a nitrile line near 2237 cm-1,ABS,0.995,ABS,True,True,ABS,relabel
+ftir_platereader:8d0ab5b5cc4ee573f72e,ftir_platereader,ftir_platereader/particle-Lisa_D4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.986,PE,True,True,PE,relabel
+ftir_platereader:e4ca6c8737609fb75a31,ftir_platereader,ftir_platereader/particle-Lisa_D4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.987,PE,True,True,PE,relabel
+ftir_platereader:4152e9c884c80ea9159a,ftir_platereader,ftir_platereader/particle-Lisa_D4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.987,PE,True,True,PE,relabel
+ftir_platereader:bcae0552f3eab306631a,ftir_platereader,ftir_platereader/particle-Lisa_D2_O_300_53_9,PS,shows a nitrile line near 2237 cm-1; no ring line at 698 cm-1,EVA,0.991,EVA,True,False,,leave out
+ftir_platereader:9af1ae651b4e59383d30,ftir_platereader,ftir_platereader/particle-Lisa_D2_O_300_53_9,PS,shows a nitrile line near 2237 cm-1; no ring line at 698 cm-1,EVA,0.984,EVA,True,False,,leave out
+ftir_platereader:e057ba061547359a31f4,ftir_platereader,ftir_platereader/particle-Lisa_D2_O_300_53_9,PS,shows a nitrile line near 2237 cm-1; no ring line at 698 cm-1,EVA,0.992,EVA,True,False,,leave out
+ftir_platereader:d8e8a89380c522d509e4,ftir_platereader,ftir_platereader/particle-PS_Korea,PS,no ring line at 698 cm-1,PET,0.642,quartz,False,False,,leave out
+ftir_platereader:5272433d130e9db7e1ad,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,PET,0.388,iron oxide,False,False,,leave out
+ftir_platereader:77822375f49fee6c2114,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,PET,0.427,iron oxide,False,False,,leave out
+ftir_platereader:a4bb043ac8233aef51f2,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,PET,0.411,iron oxide,False,False,,leave out
+ftir_platereader:faaa12892f5d3bc8ceb1,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.619,quartz,False,False,,leave out
+ftir_platereader:56e5a68298b679d22f59,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.429,quartz,False,False,,leave out
+ftir_platereader:f018d3d3e081e4b728a0,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.688,quartz,False,False,,leave out
+ftir_platereader:ae6ede147188a60fd120,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.723,iron oxide,False,False,,leave out
+ftir_platereader:a589743e683b131b0859,ftir_platereader,ftir_platereader/particle-primpke_326,PS,no ring line at 698 cm-1,PET,0.63,quartz,False,False,,leave out
+ftir_platereader:7afbea82bcc362b70246,ftir_platereader,ftir_platereader/particle-primpke_326,PS,no ring line at 698 cm-1,PET,0.614,iron oxide,False,False,,leave out
+ftir_platereader:30652550ef31fd9148b6,ftir_platereader,ftir_platereader/particle-primpke_804-807,PS,no ring line at 698 cm-1,PS,0.989,PS,True,False,,leave out
+ftir_platereader:f89c28119c55a3e1c60e,ftir_platereader,ftir_platereader/particle-primpke_804-807,PS,no ring line at 698 cm-1,PS,0.99,PS,True,False,,leave out
+ftir_platereader:96d204e9616beccc43ba,ftir_platereader,ftir_platereader/particle-primpke_804-807,PS,no ring line at 698 cm-1,PS,0.99,PS,True,False,,leave out
+ftir_platereader:759804a4d60d1c6a802b,ftir_platereader,ftir_platereader/particle-primpke_804-807,PS,no ring line at 698 cm-1,PS,0.991,PS,True,False,,leave out
+ftir_platereader:813e4cfa66c5e2bf8e2b,ftir_platereader,ftir_platereader/particle-Lisa_B3_O_300_53_6,PS,no ring line at 698 cm-1,PE,0.424,PE,False,False,,leave out
+ftir_platereader:3f744a5f78c078e04ce4,ftir_platereader,ftir_platereader/particle-Lisa_B3_O_300_53_6,PS,no ring line at 698 cm-1,PE,0.426,PE,False,False,,leave out
+ftir_platereader:9cb903942067a0059f30,ftir_platereader,ftir_platereader/particle-Lisa_B3_O_300_53_6,PS,no ring line at 698 cm-1,PE,0.375,PE,False,False,,leave out
+ftir_platereader:f42cc132a66cbf036015,ftir_platereader,ftir_platereader/particle-Lisa_C3_O_300_53_5,PS,shows a nitrile line near 2237 cm-1,PET,0.471,PTFE,False,False,,leave out
+ftir_platereader:496b94018d5afdb2a828,ftir_platereader,ftir_platereader/particle-Lisa_E4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.324,PE,False,False,,leave out
+ftir_platereader:14bffbf1cba5431595a0,ftir_platereader,ftir_platereader/particle-Lisa_E4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.346,PE,False,False,,leave out
+ftir_platereader:2a71ab1da4bf50adfb66,ftir_platereader,ftir_platereader/particle-Lisa_E4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.365,PE,False,False,,leave out
+ftir_platereader:a98a4e9542729322a785,ftir_platereader,ftir_platereader/particle-Lisa_E4_O_300_53_7,PS,no ring line at 698 cm-1,PE,0.348,PE,False,False,,leave out
+ftir_platereader:43c0ef6f3c0269102350,ftir_platereader,ftir_platereader/particle-PS_Korea,PS,no ring line at 698 cm-1,PET,0.411,PVC,False,False,,leave out
+ftir_platereader:be66c7613a56f25680fd,ftir_platereader,ftir_platereader/particle-PS_Korea,PS,no ring line at 698 cm-1,iron oxide,0.378,PVC,False,False,,leave out
+ftir_platereader:195cee1779d93f6e9201,ftir_platereader,ftir_platereader/particle-PS_Korea,PS,no ring line at 698 cm-1,iron oxide,0.43,PVC,False,False,,leave out
+ftir_platereader:f91f95583fc5118aa466,ftir_platereader,ftir_platereader/particle-PS_Korea,PS,no ring line at 698 cm-1,iron oxide,0.389,PVC,False,False,,leave out
+ftir_platereader:924aae93a301d6d0a58e,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,iron oxide,0.345,PVC,False,False,,leave out
+ftir_platereader:166ecaa8bd92f0af4a45,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,PET,0.409,PVC,False,False,,leave out
+ftir_platereader:95dfdf3a17490c1c96dd,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,iron oxide,0.355,PVC,False,False,,leave out
+ftir_platereader:f31bb95b3ea155cb0160,ftir_platereader,ftir_platereader/particle-PS_HPU,PS,no ring line at 698 cm-1,iron oxide,0.347,PVC,False,False,,leave out
+ftir_platereader:5c8e320555d6a6baecc6,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.823,PVC,False,False,,leave out
+ftir_platereader:3d569bfea58efbd59aab,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.395,PVC,False,False,,leave out
+ftir_platereader:867d7c74352a2f272fc5,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.563,PVC,False,False,,leave out
+ftir_platereader:6047b9a09f547a60be67,ftir_platereader,ftir_platereader/particle-primpke_233,PS,no ring line at 698 cm-1,PET,0.832,PVC,False,False,,leave out
+ftir_platereader:41b20d5f3b94ed4147e4,ftir_platereader,ftir_platereader/particle-primpke_326,PS,no ring line at 698 cm-1,PET,0.773,PVC,False,False,,leave out
+ftir_platereader:1a2d85cdaf328d524158,ftir_platereader,ftir_platereader/particle-primpke_326,PS,no ring line at 698 cm-1,PET,0.708,PVC,False,False,,leave out
+ftir_platereader:2ab3a8ea13e2c9410a15,ftir_platereader,ftir_platereader/particle-primpke_326,PS,no ring line at 698 cm-1,PET,0.731,PVC,False,False,,leave out
+ftir_platereader:9ea6a040e8f1a52c5175,ftir_platereader,ftir_platereader/particle-primpke_326,PS,no ring line at 698 cm-1,PET,0.627,PVC,False,False,,leave out
+os_flopp:0ff08e1736d8859468ea,os_flopp,os_flopp/column 33326,PS,shows a nitrile line near 2237 cm-1,PS,0.482,ABS,False,False,,leave out
+os_flopp:a4e8b0044ac8757c14ea,os_flopp,os_flopp/column 33335,PVC,shows a nitrile line near 2237 cm-1,PVC,0.995,PVC,True,False,,leave out
+os_flopp:c0d4c3ccfe266efb6da6,os_flopp,os_flopp/column 33337,PVC,shows a nitrile line near 2237 cm-1,PVC,0.997,PVC,True,False,,leave out
+os_kozloski:0f54ec49b0509106ca0d,os_kozloski,os_kozloski/column 39632,PVC,shows a nitrile line near 2237 cm-1,PVC,0.997,PVC,True,False,,leave out

@@ -16,7 +16,8 @@ import numpy as np, pandas as pd
 
 from agents.harvest import ROOT
 
-from .channels import Calibration, Channel, Fitted, cluster_ci, dev_predictions, softmax, weighted_quantile, balanced_weights
+from .data import THIN
+from .channels import thin, Calibration, Channel, Fitted, cluster_ci, dev_predictions, softmax, weighted_quantile, balanced_weights
 
 FUSABLE = ("infrared", "raman", "reflectance", "dsc", "tga")
 METHOD = {"infrared": "model", "raman": "model", "reflectance": "model", "dsc": "model", "tga": "model"}
@@ -43,7 +44,7 @@ def conflict_q(o, cal, method, alpha=ALPHA_CONFLICT):
 
 
 def evidence(channel, classes, P, new, q, q_alone):
-    return [Evidence(channel, list(classes), p, [c for c, v in zip(classes, p) if 1 - v <= q] or [classes[int(p.argmax())]], bool(n), bool((1 - p <= q_alone).sum() == 1 and not n)) for p, n in zip(P, new)]
+    return [Evidence(channel, list(classes), p, [c for c, v in zip(classes, p) if 1 - v <= q] or [classes[int(p.argmax())]], bool(n), bool((1 - p <= q_alone).sum() == 1 and not n and not thin(classes, int(p.argmax())))) for p, n in zip(P, new)]
 
 
 def combine(ev, universe, weight=None):
@@ -80,7 +81,7 @@ def decide(ev, universe, limits, reliability, weight=None):
     best = universe[int(P.argmax())]
     if c:
         return dict(status="CONFLICT", answer=None, p=P, conflict=c, best=best)
-    ok = P.max() >= limit and not all(e.novel for e in ev) and (len(ev) == 1 or any(e.alone for e in ev))
+    ok = P.max() >= limit and best not in THIN and not all(e.novel for e in ev) and (len(ev) == 1 or any(e.alone for e in ev))
     return dict(status="ANSWER" if ok else "ABSTAIN", answer=best if ok else None, p=P, conflict=None, best=best)
 
 
@@ -91,7 +92,7 @@ def _pool(y, spec, ev, universe):
 
 def build_cases(pools, rng, per_class, boot=False):
     """One record per channel for each case, drawn from the channel's own specimens of that material. The records come from different physical specimens."""
-    cl = sorted({c for p in pools.values() for c in p if sum(c in q for q in pools.values()) >= 2})
+    cl = sorted({c for p in pools.values() for c in p if sum(c in q for q in pools.values()) >= 2} - THIN)
     out = []
     for c in cl:
         have = {k: p[c] for k, p in pools.items() if c in p}
@@ -180,7 +181,9 @@ def experiment(results, seed=0, channels=("infrared", "raman", "reflectance", "d
     for s in subsets:
         r = R[s]; k = r.status != "NONE"; a = r.status == "ANSWER"
         rows.append(dict(channels=" + ".join(s), cases=int(k.sum()), accuracy=r.hit[k].mean(), accuracy_ci=ci([b.hit[b.status != "NONE"].mean() for b in B[s]]), answered=a[k].mean(),
-                         right_when_answered=r.hit[a].mean(), conflicts=(r.status[k] == "CONFLICT").mean(), conflict_one_side_right=None))
+                         right_when_answered=r.hit[a].mean(), conflicts=(r.status[k] == "CONFLICT").mean(), conflict_one_side_right=None,
+                         by_material={y: dict(cases=len(g), accuracy=g.hit.mean(), answered=(g.status == "ANSWER").mean(), wrong_answers=int(((g.status == "ANSWER") & ~g.hit).sum()),
+                                              said_wrongly=g[(g.status == "ANSWER") & ~g.hit].best.value_counts().to_dict()) for y, g in r[k].groupby("y")}))
     gains, full = [], tuple(channels)
     def paired(s, t):       # same cases, only those where both sets have at least one channel
         f = lambda x, y: (lambda k: (x.hit[k].astype(float) - y.hit[k]).mean())((x.status != "NONE") & (y.status != "NONE"))

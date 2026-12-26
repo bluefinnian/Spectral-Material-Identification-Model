@@ -8,27 +8,27 @@ A grade is counted only where the source names it. Sources stand for laboratorie
 
 | grade | infrared | Raman | DSC | TGA | diffraction |
 |---|---|---|---|---|---|
-| HDPE | 1,479 (8) | 376 (7) | 17 (2) |  | 2 (1) |
-| LDPE | 1,442 (10) | 312 (6) | 141 (4) | 3 (3) |  |
-| LLDPE | 42 (2) |  | 11 (2) |  |  |
+| HDPE | 1,492 (9) | 387 (9) | 43 (4) |  | 2 (1) |
+| LDPE | 1,455 (11) | 319 (7) | 141 (4) | 3 (3) |  |
+| LLDPE | 42 (2) | 1 (1) | 11 (2) |  |  |
 | MDPE | 35 (2) |  |  |  |  |
 | ULDPE | 43 (2) |  |  |  |  |
 | UHMWPE | 1 (1) | 5 (2) | 1 (1) | 1 (1) |  |
-| PP | 2,514 (18) | 523 (14) | 100 (9) | 18 (5) | 8 (3) |
-| PA6 | 93 (4) | 11 (3) | 4 (1) | 2 (2) |  |
-| PA66 | 55 (2) | 2 (2) | 2 (1) | 1 (1) |  |
+| PP | 2,742 (18) | 536 (18) | 104 (9) | 18 (4) | 8 (3) |
+| PA6 | 106 (5) | 23 (5) | 5 (2) | 2 (2) |  |
+| PA66 | 68 (3) | 11 (3) | 2 (1) | 1 (1) |  |
 | PA11 | 8 (1) | 1 (1) |  |  |  |
-| PA12 | 8 (1) | 2 (2) |  |  |  |
-| PET | 2,182 (14) | 422 (12) | 58 (6) | 1 (1) |  |
-| PETG | 35 (1) | 2 (2) |  |  |  |
-| PBT | 36 (2) | 5 (3) | 5 (2) |  |  |
+| PA12 | 21 (2) | 12 (3) |  |  |  |
+| PET | 2,198 (17) | 544 (16) | 59 (7) | 1 (1) |  |
+| PETG | 35 (1) | 2 (2) | 63 (1) |  |  |
+| PBT | 36 (2) | 6 (4) | 5 (2) |  |  |
 | PBAT | 90 (4) | 2 (2) | 21 (1) |  |  |
-| PS | 2,253 (12) | 376 (13) |  |  | 2 (2) |
+| PS | 1,928 (15) | 598 (17) |  |  | 2 (2) |
 | HIPS | 8 (1) |  | 18 (1) | 6 (1) |  |
-| ABS | 70 (4) | 332 (8) |  |  |  |
-| SAN | 31 (2) | 1 (1) |  |  |  |
-| PC | 127 (5) | 332 (7) | 32 (2) |  |  |
-| EVA | 132 (7) | 14 (3) | 9 (2) |  | 2 (1) |
+| ABS | 406 (7) | 346 (10) |  |  |  |
+| SAN | 31 (2) | 2 (2) |  |  |  |
+| PC | 160 (7) | 346 (9) | 32 (2) |  |  |
+| EVA | 145 (8) | 20 (4) | 9 (2) |  | 2 (1) |
 
 ## Largest melting peak on heating, C
 
@@ -36,14 +36,14 @@ One value per laboratory (the median of its runs), read by a program: largest en
 
 | grade | laboratories | lowest | median | highest |
 |---|---|---|---|---|
-| HDPE | 1 | 131 | 131 | 131 |
+| HDPE | 3 | 131 | 131 | 134 |
 | LDPE | 2 | 111 | 111 | 111 |
 | LLDPE | 1 | 119 | 119 | 119 |
 | UHMWPE | 1 | 134 | 134 | 134 |
-| PP | 7 | 132 | 164 | 168 |
+| PP | 7 | 142 | 164 | 168 |
 | PA6 | 1 | 222 | 222 | 222 |
 | PA66 | 1 | 264 | 264 | 264 |
-| PET | 6 | 129 | 245 | 249 |
+| PET | 7 | 129 | 247 | 254 |
 | PBT | 2 | 222 | 224 | 226 |
 | PBAT | 1 | 85 | 85 | 85 |
 
@@ -72,10 +72,11 @@ One value per laboratory (the median of its runs), read by a program: largest en
 | PCL + PEO | 75/25 | 2 |  | 4 |  | 1 | 1 |
 | PEF + epoxidised natural rubber | 50/50, 75/25, 90/10 | 3 |  | 3 | 3 |  | 1 |
 | PEG + PLA | 10/90, 6/94, 8/92 |  |  | 3 |  |  | 1 |
+| PEO + PLLA | 10/90, 15/85, 20/80, 25/75, 30/70 |  |  | 50 |  |  | 1 |
 | PET + cellulose | 20/80 |  |  |  | 1 |  | 1 |
 | PET + wool | 58/42 | 1 |  |  | 1 |  | 2 |
 | PP + PS | 76/19, 78/19, 78/20, 79/20, 80/20 |  |  | 32 |  |  | 1 |
 | SBS + cellulose nanocrystals | 85/15, 90/10, 95/5 | 11 |  |  |  |  | 1 |
 | TPU + hydroxypropyl kraft hardwood lignin | 10/90, 15/85, 20/80, 30/70, 35/65, 40/60, 50/50 | 5 |  |  | 3 |  | 1 |
 
-255 records. Another 168 records are blends whose fractions the source does not give.
+305 records. Another 210 records are blends whose fractions the source does not give.

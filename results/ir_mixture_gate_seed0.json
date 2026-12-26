@@ -1,53 +1,53 @@
 {
- "second_share_above": 0.355,
+ "second_share_above": 0.317,
  "rates": [
   {
    "kind": "SYNTHETIC",
    "fraction": 0.0,
    "share_only": 0.038,
-   "both": 0.003,
-   "sure": 0.802,
+   "both": 0.0,
+   "sure": 0.904,
    "spectra": 768
   },
   {
    "kind": "SYNTHETIC",
    "fraction": 0.1,
-   "share_only": 0.027,
-   "both": 0.005,
-   "sure": 0.786,
+   "share_only": 0.034,
+   "both": 0.001,
+   "sure": 0.909,
    "spectra": 768
   },
   {
    "kind": "SYNTHETIC",
    "fraction": 0.2,
-   "share_only": 0.025,
-   "both": 0.008,
-   "sure": 0.724,
+   "share_only": 0.044,
+   "both": 0.013,
+   "sure": 0.858,
    "spectra": 768
   },
   {
    "kind": "SYNTHETIC",
    "fraction": 0.3,
-   "share_only": 0.02,
-   "both": 0.013,
-   "sure": 0.536,
+   "share_only": 0.091,
+   "both": 0.034,
+   "sure": 0.719,
    "spectra": 768
   },
   {
    "kind": "SYNTHETIC",
    "fraction": 0.5,
-   "share_only": 0.188,
-   "both": 0.161,
-   "sure": 0.289,
+   "share_only": 0.312,
+   "both": 0.202,
+   "sure": 0.491,
    "spectra": 768
   },
   {
    "kind": "as recorded",
    "fraction": 0.0,
-   "share_only": 0.052,
-   "both": 0.005,
-   "sure": 0.876,
-   "spectra": 443
+   "share_only": 0.042,
+   "both": 0.004,
+   "sure": 0.918,
+   "spectra": 449
   }
  ]
 }
