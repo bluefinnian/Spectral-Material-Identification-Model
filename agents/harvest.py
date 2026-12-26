@@ -303,7 +303,7 @@ def build(sid, force=False):
 
 
 def main(argv):
-    from . import adapters, deposits, literature, papers, simulate, version4, version5  # noqa: F401  registers every adapter
+    from . import adapters, deposits, literature, papers, simulate, version4, version5, version6  # noqa: F401  registers every adapter
     if (ROOT / "agents/private.py").exists():  # sources that stay out of the public repo
         from . import private  # noqa: F401
     force, ids = "--force" in argv, [a for a in argv if not a.startswith("-")]
