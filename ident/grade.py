@@ -62,6 +62,16 @@ def verdict(comp, **kw):
     return dict(answer="none", grades=[], note=say(f"none of the {len(table())} grades in the table is near; elements you didn't give count as zero"))
 
 
+def with_graphite(v, shape):
+    """A verdict without the cast iron grades that the graphite in the image rules out (shape: "ductile" or "not ductile" from ident/graphite.py). It only takes grades away: no other grade is
+    put in their place, because the image doesn't make one likelier."""
+    out = {"ductile": "grey iron", "not ductile": "ductile iron"}.get(shape); gone = [g for g, _ in v["grades"] if table()[g]["family"] == out]
+    if not gone:
+        return v
+    left = [q for q in v["grades"] if q[0] not in gone]; why = f"the image shows {'round' if shape == 'ductile' else 'no round'} graphite, which rules out {', '.join(gone)}"
+    return v | dict(grades=left, answer=v["answer"] if left else "none", note="; ".join(filter(None, [why, v["note"]])), ruled_out=gone)
+
+
 def spectrum(x, y, step=.1):
     """Emission spectrum on a coarse common grid, background taken off, total light set to one."""
     g = np.arange(np.ceil(x[0]), np.floor(x[-1]), step); i = np.clip(((np.asarray(x) - g[0]) / step).astype(int), 0, len(g) - 1)

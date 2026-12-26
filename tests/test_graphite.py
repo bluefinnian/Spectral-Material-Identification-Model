@@ -2,7 +2,7 @@ import subprocess, sys
 
 import numpy as np, pytest
 
-from ident import graphite, identify
+from ident import grade, graphite, identify
 
 IRON = dict(Fe=93.6, C=3.5, Si=2.5)
 
@@ -62,3 +62,31 @@ def test_command_line(tmp_path, capsys):
 
 def test_tool_starts_without_scikit_image():
     subprocess.run([sys.executable, "-c", "import ident.graphite, ident.identify, sys; assert 'skimage' not in sys.modules"], check=True)
+
+
+RESIST = dict(Fe=72, C=2.6, Si=2.2, Mn=1, Ni=20, Cr=2)          # fits a grey and a ductile Ni-Resist
+
+
+@pytest.mark.parametrize("shape,left", [("cannot say", {"Ni-Resist 2", "Ni-Resist D-2"}), ("ductile", {"Ni-Resist D-2"}), ("not ductile", {"Ni-Resist 2"})])
+def test_image_takes_grades_away(shape, left):
+    r = grade.with_graphite(grade.verdict(RESIST), shape)
+    assert r["answer"] == "fits" and {g for g, _ in r["grades"]} == left
+
+
+def test_no_other_grade_is_named_instead():
+    before = grade.verdict(IRON); r = grade.with_graphite(before, "not ductile")
+    assert [g for g, _ in before["grades"]] == ["60-40-18"] == r["ruled_out"]
+    assert r["answer"] == "none" and not r["grades"] and "60-40-18" in r["note"]
+
+
+def test_steel_grades_are_left_alone():
+    v = grade.verdict(dict(Fe=98, C=.4, Mn=.8))
+    assert grade.with_graphite(v, "not ductile") == v
+
+
+def test_command_line_drops_the_ductile_grade(tmp_path, capsys):
+    from PIL import Image
+    f = tmp_path / "section.png"; Image.fromarray(drawing("flakes")).save(f)
+    assert identify.main(["--graphite-image", str(f), "--composition", "Fe=93.6,C=3.5,Si=2.5"]) == 0
+    out = capsys.readouterr().out
+    assert "not ductile" in out and "grade: no answer" in out and "rules out 60-40-18" in out

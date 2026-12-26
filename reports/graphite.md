@@ -26,6 +26,10 @@ These limits were written down before any image was measured, and the trial was 
 
 Every image, its source figure, crop and licence: [graphite_trial.csv](../results/graphite_trial.csv). The images are not in this repository. Two papers show both grey and ductile iron, and two laboratories supplied both, so the rows add up to more than the totals.
 
+## What it does to the grades
+
+`--composition` lists the cast iron grades that fit. With an image that says "not ductile" the ductile grades are taken off that list, and with "ductile" the grey ones. The output names the grades it took away. If none is left, the answer is "no answer": the image rules grades out and never puts another one forward. "Cannot say" changes nothing. An etched ductile iron can read as "not ductile" (see below), and then the right grade is dropped, so use an unetched section.
+
 ## What it can't do
 
 - **Etched samples.** Of 13 crops from etched images, 7 were in line with the paper, 2 ductile irons came out as "not ductile", and 4 got no answer. Use an unetched section.

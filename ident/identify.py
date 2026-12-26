@@ -335,6 +335,9 @@ def metals(files, elements=None, composition=None, metal=False, wavelength=None,
     if graphite_image:
         from . import graphite
         out["graphite"] = graphite.identify(graphite_image, composition)
+        if "grade" in out:
+            from . import grade
+            out["grade"] = grade.with_graphite(out["grade"], out["graphite"]["answer"])
     return out
 
 
@@ -525,7 +528,7 @@ def microscope(a, typed):
         if typed:
             e["ignored"] = "the elements you typed are used instead"
         elif e["sure"]:
-            need, maybe = e["sure"], (*e["maybe"], *eds_file.LIGHT)
+            need, maybe = e["sure"], (*e["maybe"], *e["unseen"], *eds_file.LIGHT)
     if a.ebsd:
         from . import ebsd
         out["ebsd"] = ebsd.read(a.ebsd)
