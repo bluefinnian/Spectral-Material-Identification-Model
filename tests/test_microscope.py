@@ -98,6 +98,25 @@ def test_eds_overlaps_and_voltage(tmp_path):
         eds_file.read(tmp_path / "short.txt")
 
 
+def test_zinc_or_sodium_at_low_voltage():
+    pytest.importorskip("agents.eds", exc_type=ImportError)
+    from ident import eds_file
+    y = np.full(2100, 1.); y[int(round(100 * eds_file.main_line("Zn", 5.)))] += 100000
+    assert eds_file.split(dict(Zn=100.), dict(Na=700), 5., y) == ([], ["Zn", "Na"])
+    assert eds_file.split(dict(Zn=100.), dict(Na=100), 5., y) == (["Zn"], ["Na"])
+
+
+def test_low_voltage_leaves_the_metals_it_cannot_see_open(tmp_path):
+    pytest.importorskip("agents.eds", exc_type=ImportError)
+    from types import SimpleNamespace
+    from ident import eds_file
+    assert {"Ti", "Cr", "Fe", "Ni", "Cu", "Ba"} <= set(eds_file.unseen(5.)) and "Si" not in eds_file.unseen(5.) and not eds_file.unseen(20.)
+    f = spectrum(tmp_path, dict(Si=1.), kv=5.); r = eds_file.identify(f)
+    assert "Fe" in r["unseen"] and "Not judged at 5 kV" in eds_file.show(r)
+    _, need, maybe = identify.microscope(SimpleNamespace(eds=f, eds_kv=None, ebsd=None, xrd=None), None)
+    assert need == ["Si"] and "Fe" in maybe
+
+
 def test_a_heavy_weight_on_a_tiny_peak_is_not_sure():
     pytest.importorskip("agents.eds", exc_type=ImportError)
     from ident import eds_file

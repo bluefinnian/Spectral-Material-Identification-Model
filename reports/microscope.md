@@ -35,10 +35,15 @@ The file is `.msa` (EMSA) or two columns, energy and counts. The finder is the o
 
 - **sure**: at least 5 % by weight, a main peak with at least 0.5 % of all counts, and not within 70 eV of a stronger element's line. A phase must hold all of these.
 - **perhaps**: the rest, and the light elements. A phase may hold these.
+- **not judged**: metals whose usable lines need more voltage than the beam had. At 5 kV these are titanium to copper and barium, at 10 kV nickel and copper, at 15 kV and above none. A phase may hold these too, and the output names them.
 
-On 224 measured NIST spectra (one per material, detector and voltage, nearly all 5 kV) 84 % of the elements that have a usable line are among the sure ones, and 93 % are sure or perhaps. A false sure element turns up in 8 % of the spectra. The 5 % and 70 eV limits were chosen on these same spectra, so they flatter it a little.
+Rare earths, Hf, Re, Ru, Ir, Rb, Cs, I, Tl, Th and U are not looked for at any voltage. The output says so. Give `--elements` if one of them may be there. Before low voltage was handled, a phase with an element that the beam could not show was ruled out: 96 of the 224 test materials below, among them every iron and copper compound. Now none is.
 
-An element is sure only if its main peak also holds 0.5 % of all counts. That limit was set on the 104 spectra of one microscope, where false elements fell from 21 spectra to 9. On the 120 spectra of the other microscope, looked at afterwards, they fell from 20 to 9. The price is that 3 % of the elements move from sure to perhaps. What is left is mostly zinc read in sodium minerals and tantalum read in silicon compounds, whose lines overlap at 5 kV.
+On 224 measured NIST spectra (one per material, detector and voltage, nearly all 5 kV) 83 % of the elements that have a usable line are among the sure ones, and 93 % are sure or perhaps. A false sure element turns up in 6 % of the spectra. The 5 % and 70 eV limits were chosen on these same spectra, so they flatter it a little.
+
+An element is sure only if its main peak also holds 0.5 % of all counts. That limit was set on the 104 spectra of one microscope, where false elements fell from 21 spectra to 9. On the 120 spectra of the other microscope, looked at afterwards, they fell from 20 to 9. The price is that 3 % of the elements move from sure to perhaps.
+
+Below 10 kV zinc and sodium share one peak. If sodium would fill it three times over, zinc is only "perhaps". This removed the five sodium minerals that were read as zinc, and two spectra of zinc sulfide lost their "sure". The limit was chosen after seeing these seven, so it is not an independent score. What is left is mostly tantalum read in silicon compounds, again at 5 kV.
 
 Three spectra of molybdenum from another laboratory gave molybdenum and iron. Iron's peaks are really there, probably from the holder. If you give `--elements` as well, yours are used.
 

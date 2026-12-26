@@ -5,6 +5,7 @@
 The finder is agents/eds.py. On our reference spectra it finds nine elements in ten and gives about one material in five a wrong one, so its result is passed on in two parts:
   sure    at least 5 % by weight, a peak that holds at least 0.5 % of all counts, and not hidden near a stronger element's line. A phase must contain all of these.
   maybe   everything weaker, and the light elements that EDS sees badly or not at all (H, Li, Be, B, C, N, O, F). A phase may contain these.
+  unseen  metals whose usable lines need more voltage than the beam had: at 5 kV titanium to copper and barium. They are not judged, so a phase may contain these too.
 The amounts are standardless estimates and are not used to name an alloy grade: no EDS spectrum of a known alloy at a useful voltage was there to test that.
 Score: reports/microscope.md
 """
@@ -17,6 +18,7 @@ LIGHT = ("H", "Li", "Be", "B", "C", "N", "O", "F")
 SURE = 5.            # wt %. Under it, false elements are common
 NEAR = .07           # keV: two lines closer than this are one peak to the detector (its width is 70 to 130 eV)
 PEAK = .005          # share of all counts in the main peak, background taken off. Set on one laboratory instrument's spectra, tested on another's
+RIVAL = 300          # an element that would fill the same peak three times over: the two can't be told apart, sodium and zinc below 10 kV above all
 KV = 20.             # assumed when the file doesn't say
 
 
@@ -49,6 +51,17 @@ def main_line(el, kv):
     return max(q, key=lambda v: v[1] * efficiency(v[0]))[0] if q else None
 
 
+def unseen(kv):
+    """Elements the finder looks for but can't find at this voltage: what it may use of them is under 5 % of their strongest line (which lies below 0.95 keV, where it doesn't look)."""
+    from agents.eds import WIDER, efficiency, lines
+    out = []
+    for el in WIDER:
+        q = [(e, s * efficiency(e)) for e, s, _ in lines(el, kv)]
+        if max((s for e, s in q if .95 < e < .9 * kv), default=0) <= .05 * max((s for _, s in q), default=0):
+            out.append(el)
+    return out
+
+
 def peak_share(y, e):
     """Counts in the peak at e keV above the background beside it, as a share of the whole spectrum above 0.15 keV. `y` has 10 eV channels."""
     from agents.eds import EV, fwhm
@@ -62,25 +75,28 @@ def split(found, doubtful, kv, y):
     sure, maybe = [], []
     for el, w in sorted(found.items(), key=lambda q: -q[1]):
         e = main_line(el, kv)
-        near = [s for s in sure if e and abs(main_line(s, kv) - e) < NEAR]
+        near = [s for s in sure if e and abs(main_line(s, kv) - e) < NEAR] + [d for d, share in doubtful.items() if share >= RIVAL and e and abs((main_line(d, kv) or 99) - e) < NEAR]
         (maybe if w < SURE or near or not e or peak_share(y, e) < PEAK else sure).append(el)
     return sure, maybe + [e for e in doubtful if e not in maybe and e not in sure]
 
 
 def identify(path, kv=None):
-    """dict(sure, maybe, weight_percent, beam_kV, beam_assumed)."""
+    """dict(sure, maybe, unseen, weight_percent, beam_kV, beam_assumed)."""
     from agents.eds import WIDER, identify_and_quantify
     y, said = read(path); e0 = kv or said or KV
     if y.sum() < 1000:
         raise ValueError(f"{path}: only {y.sum():.0f} counts, too few to find elements in")
     found, doubtful, _ = identify_and_quantify(y, e0=e0, fit_detector=True, elements=WIDER)
     sure, maybe = split(found, doubtful, e0, y)
-    return dict(sure=sure, maybe=maybe, weight_percent={k: round(v, 1) for k, v in found.items()}, beam_kV=e0, beam_assumed=not (kv or said))
+    return dict(sure=sure, maybe=maybe, unseen=[e for e in unseen(e0) if e not in found and e not in doubtful], weight_percent={k: round(v, 1) for k, v in found.items()}, beam_kV=e0, beam_assumed=not (kv or said))
 
 
 def show(r):
     L = ["eds: " + (", ".join(r["sure"]) or "no element is sure") + (f"; perhaps {', '.join(r['maybe'])}" if r["maybe"] else "") + (f"; not used: {r['ignored']}" if r.get("ignored") else "")]
     L.append("  Light elements such as C, N and O are not judged. A phase must hold the sure elements and may hold the others. Check a surprising one by eye.")
+    if r["unseen"]:
+        L.append(f"  Not judged at {r['beam_kV']:g} kV: {', '.join(r['unseen'])}. Measure at 15 to 20 kV to see them, or give --elements.")
+    L.append("  Not looked for at any voltage: rare earths, Hf, Re, Ru, Ir, Rb, Cs, I, Tl, Th, U and other rare elements. If one may be there, give --elements.")
     if r["beam_assumed"]:
         L.append(f"  The file gives no beam voltage, so {KV:g} kV was assumed. Give --eds-kv.")
     return "\n".join(L)
