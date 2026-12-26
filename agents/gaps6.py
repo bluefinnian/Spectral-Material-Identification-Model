@@ -9,10 +9,12 @@ from scipy.signal import find_peaks
 
 from .harvest import adapter, files
 from .registry import SOURCES
-from .version4 import exo
+from .version4 import NOT_STATED, exo
 
 ZENODO = {"ilmenite_raman": 10210991, "silicate_grain_raman": 11246682, "amphibole_raman": 15783284, "pigments_qcl": 20845670, "phosphate_rock": 25135711, "hdpe_pla_fibre": 18175778, "paint_fusion": 17887460}
 SOURCES.update({sid: dict(kind="table", licence_id="CC-BY-4.0", url=f"https://zenodo.org/records/{i}", status="cleared", quote='"license": {"id": "cc-by-4.0"} in the Zenodo record') for sid, i in ZENODO.items()})
+PARADIM = "https://data.paradim.org/doi/x11r-nk70/"
+SOURCES["rpp_compatibilised"] = dict(kind="web", status="cleared", licence_id=NOT_STATED, public_ok=False, url=PARADIM, licence_url=PARADIM, licence_ext=".html", state={}, files={n: PARADIM + "FTIR/" + n.replace(" ", "%20") for n in ("All FTIR .xlsx", "FTIR second scan.xlsx")})
 BRAVO = "Bruker BRAVO (Mount Holyoke mineral library)"
 
 
@@ -160,3 +162,25 @@ def _(s):
             if not len(bands):  # only the slope of the luminescence
                 kw["basis"] = "doubtful"
             s.raman(raw, x, y, instrument=f"Raman {kind[5:] or '785'} nm (paint comparison study)" if kind != "Raman" else "Raman (paint comparison study)", kind="intensity, normalised", **kw)
+
+
+@adapter("rpp_compatibilised")
+def _(s):
+    """Recycled PP with about 45 % HDPE by the producer's figure, and the same with 10 % of a compatibiliser. The CSV files repeat the first workbook, so only the two workbooks are read."""
+    base = "PP/HDPE 55/45, commercial recyclate"
+    blend = dict(comp={"PP": None, "PE": None}, mix="polymer_blend")
+    what = {"rpp2": (base, dict(comp={"PP": 55.0, "HDPE": 45.0}, mix="polymer_blend")), "epb": ("ethylene-propylene copolymer", dict(label="other polymer")), "pema": ("PE grafted with maleic anhydride", dict(label="PE")), "ppma": ("PP grafted with maleic anhydride", dict(label="PP")),
+            "10epb": (base + ", with 10 % ethylene-propylene copolymer", blend), "10pema": (base + ", with 10 % PE grafted with maleic anhydride", blend), "10ppma": (base + ", with 10 % PP grafted with maleic anhydride", blend),
+            "soo": (base + ", with compatibilisers, recipe for yield stress", blend), "moo": (base + ", with compatibilisers, recipe for several properties", blend)}
+    for name, scan in (("All FTIR", 1), ("second scan", 2)):
+        f = one(s.sid, name)
+        d = pd.read_excel(f, header=None)
+        head = next(r for r in (0, 1) if "rPP2" in list(d.iloc[r]))
+        n = d.iloc[2:].apply(pd.to_numeric, errors="coerce")
+        for j in range(1, d.shape[1]):
+            k = re.sub(r"[ %]|_.*", "", str(d.iat[head, j])).lower()
+            raw, kw = what[{"singleobj": "soo", "multipleobj": "moo"}.get(k, k)]
+            x, y = n[[0, j]].dropna().to_numpy().T
+            if scan == 2:
+                x, y = x[1:], y[1:]  # the first point is a filler zero
+            s.ir(raw, x, y, instrument="FTIR, model not stated (compatibilised recycled polypropylene study)", sample=k, raw_file=f"{f.name}#{d.iat[head, j]}", cond=dict(scan=scan), **kw)
