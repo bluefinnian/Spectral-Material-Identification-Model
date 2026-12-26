@@ -1,4 +1,21 @@
 record_id,source_id,method,specimen,basis
+metal_aa2024_chips:20a8738f52119ec1c032,metal_aa2024_chips,powder,powder,the specimen was a powder
+metal_aa2024_chips:511a8865a7a4a4f2eab5,metal_aa2024_chips,powder,powder,the specimen was a powder
+metal_aa2024_chips:a4c66e5807aa2338b011,metal_aa2024_chips,not stated,solid,the source gives a curve but does not name the method
+metal_aa2024_chips:b8bd4cd9c7fb4fd6b087,metal_aa2024_chips,powder,powder,the specimen was a powder
+metal_aa2024_chips:d4192a277bb36b9e45a3,metal_aa2024_chips,powder,powder,the specimen was a powder
+metal_ag_ti:f74ed0a5dd1652673b7f,metal_ag_ti,not stated,not stated,the source gives a curve only
+metal_al_cu_fe_ce:0b266d8ca4ecaa86559f,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_fe_ce:775a0f5eb93e1144a8ea,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_fe_ce:870bae98e970f93ab30c,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_fe_ce:8ce6946da9324f3c6dfe,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_fe_ce:b8c4f6b34c69c79ba4b2,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_li:5d14756f6d7c1388c575,metal_al_cu_li,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_li:6e2d2b220943aeafd13e,metal_al_cu_li,not stated,solid,the source gives a curve but does not name the method
+metal_al_cu_li:78a30f039a31f9cb9dfd,metal_al_cu_li,not stated,not stated,the source gives a curve but does not name the method
+metal_al_cu_li:865b700f0cd524d3d9b3,metal_al_cu_li,not stated,solid,the source gives a curve but does not name the method
+metal_al_cu_li:a9419b39d77eb49f8f88,metal_al_cu_li,not stated,solid,the source gives a curve but does not name the method
+metal_al_cu_li:d47b06e09ef4c58ec226,metal_al_cu_li,not stated,solid,the source gives a curve but does not name the method
 metal_al_cu_mn:0960df17f9acf52fe355,metal_al_cu_mn,powder,solid,"deposit: ""Cu-Ka radiation, Bragg-Brentano theta-2theta geometry"""
 metal_al_cu_mn:4293e0813ed9b0a25cf0,metal_al_cu_mn,powder,solid,"deposit: ""Cu-Ka radiation, Bragg-Brentano theta-2theta geometry"""
 metal_al_cu_mn:480b1e9044fd1ed15eba,metal_al_cu_mn,powder,solid,"deposit: ""Cu-Ka radiation, Bragg-Brentano theta-2theta geometry"""
@@ -7,10 +24,30 @@ metal_al_cu_mn:79f9d987f88aac547608,metal_al_cu_mn,powder,solid,"deposit: ""Cu-K
 metal_al_cu_mn:c0620ed52e4fb96e41f1,metal_al_cu_mn,powder,solid,"deposit: ""Cu-Ka radiation, Bragg-Brentano theta-2theta geometry"""
 metal_al_cu_mn:d3fad410a50fb4f3d820,metal_al_cu_mn,powder,solid,"deposit: ""Cu-Ka radiation, Bragg-Brentano theta-2theta geometry"""
 metal_al_cu_mn:d4b4abfcdc2dec70c2cc,metal_al_cu_mn,powder,solid,"deposit: ""Cu-Ka radiation, Bragg-Brentano theta-2theta geometry"""
+metal_al_heat_resistant:cbdaec8eae2bb32a0209,metal_al_heat_resistant,not stated,solid,the source gives a curve but does not name the method
+metal_al_mo_nb_ti_zr:102f072d543fac26b661,metal_al_mo_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_al_mo_nb_ti_zr:464af6906b00018064e3,metal_al_mo_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_al_mo_nb_ti_zr:633128f7e0889d611988,metal_al_mo_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_al_mo_nb_ti_zr:f433b091bf141caaaf63,metal_al_mo_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:025b6a630ff4de329e58,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:34f528c03eac02fe3af7,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:36ed15c4a41bd959dcb9,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:686f524313ed8c5dfc07,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:d5af2951966384d0ff43,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:e18599ebe49295a23e38,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
+metal_al_ti_weld:e6ddc1429a9caeaefb94,metal_al_ti_weld,not stated,solid,the source gives a curve but does not name the method
 metal_alsi10mg:90e9b42a8705940a022e,metal_alsi10mg,not stated,solid,deposit title: laser shock peening of printed AlSi10Mg
 metal_alsi10mg:aaeab82a1206bd19d81d,metal_alsi10mg,not stated,solid,deposit title: laser shock peening of printed AlSi10Mg
 metal_alsi10mg:cd34d587005ee0f3b25d,metal_alsi10mg,not stated,solid,deposit title: laser shock peening of printed AlSi10Mg
 metal_alsi10mg:fa98d33648a6ccc1e0ce,metal_alsi10mg,not stated,solid,deposit title: laser shock peening of printed AlSi10Mg
+metal_b319_ce:09d231aac9f67b4d3841,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
+metal_b319_ce:0ee64866cb08a071a44c,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
+metal_b319_ce:5589fa0766b7f0dad51d,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
+metal_b319_ce:79d157ef6a21a85ddeca,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
+metal_bainitic_steel:20fec6d38d7a3f9daf7f,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_bainitic_steel:2d042ead9de738737bab,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_bainitic_steel:6cf4e11ead409ac8bcdc,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_bainitic_steel:a9e9c9e224cfa52e4ae6,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
 metal_ca60_nitrided:03ae961abfc6c7cd0457,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
 metal_ca60_nitrided:192aaee6a1d4cb78ad16,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
 metal_ca60_nitrided:438e2f2d81ec1010ec5a,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
@@ -20,6 +57,12 @@ metal_ca60_nitrided:bb840bdc34004a38152d,metal_ca60_nitrided,powder,solid,"depos
 metal_ca60_nitrided:ca30b8a8b5e4389ab9a7,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
 metal_ca60_nitrided:d3ab98e7e3957313b205,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
 metal_ca60_nitrided:f7a1f2de64f6bdca75f7,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
+metal_cr_nb_ti_zr:53f6495bdc35368715ec,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_cr_nb_ti_zr:a92a9802d74de16a61b6,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_cr_nb_ti_zr:fe0ee58270f86cd5cadd,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
+metal_cr_nb_ti_zr_2:364660ce5a222eda8a50,metal_cr_nb_ti_zr_2,not stated,solid,the source gives a curve but does not name the method
+metal_cr_nb_ti_zr_2:5fe40384666153a579d9,metal_cr_nb_ti_zr_2,not stated,solid,the source gives a curve but does not name the method
+metal_cr_nb_ti_zr_2:efcaac40f40e5ff2a34a,metal_cr_nb_ti_zr_2,not stated,solid,the source gives a curve but does not name the method
 metal_cu_al_ni:0d3c29c5ce08e7637a3c,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
 metal_cu_al_ni:1befcbce603fa7fa7b4a,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
 metal_cu_al_ni:30a8473c6484d9f2756d,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
@@ -28,18 +71,88 @@ metal_cu_al_ni:73dac5c7de45d3aa7d1b,metal_cu_al_ni,not stated,solid,"deposit: ""
 metal_cu_al_ni:7ebf1b3c726939079b19,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
 metal_cu_al_ni:d2bf8858dd0487c4cb12,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
 metal_cu_al_ni:fdad9638fc809ffce01a,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
+metal_cu_mg:9b735660fa93c901bedc,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metal_cu_mg:c36e641f35567f889504,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metal_cu_mg:ecf62784d762e9c79707,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metal_cu_porous:09dce9fe6070199c5378,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:09e2981b4838c3afc2ac,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:0a8328f4d195f8a1c97d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:0baa77644efbf2acba2f,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:12da924457e62397c8da,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:257448d57802c3c578b5,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:26681ae3045cd600beeb,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:4a9bb19503d48ff0d910,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:4bd1f6f73994d87e714d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:4f61ee6f4b0907249776,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:582949378cc81481a2fa,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:5c248f0d94a95b1191d4,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:777e66cce3d8fea73d47,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:7ffb5dd90296b516ec37,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:912251c39d614d51d9f5,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:b4349817db590ce81a09,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:bbad548b311148a099fe,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:c07dfa10e7af69c9e148,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:c73999f64d46a1a88398,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:ccd8223217649b86cdaa,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:d1e15ac3ced722d6421a,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:da6e454be6d6263fec42,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:de1dcb092e6dea6ddd1d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:f13c8b3dd336d447859d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:f16e1559ad0f3141b0d6,metal_cu_porous,not stated,solid,a film on a silicon wafer
 metal_duplex_neutron:0de941cd17ed4ba58bb7,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:430d81e54fc1d186a90f,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:506efa766be5d8bf5631,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:8d05c95b14e8e93b4c70,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:99ad7db0a96743f5e779,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:c50af0884b952daeabd7,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
+metal_feconi_bsibe:3618fdd18a226edc1599,metal_feconi_bsibe,not stated,solid,the source gives a curve but does not name the method
+metal_feconi_bsibe:be35f8f6b27aa39e088e,metal_feconi_bsibe,not stated,solid,the source gives a curve but does not name the method
+metal_fecral_ods:4aad904af07607120e04,metal_fecral_ods,powder,powder,the specimen was a powder
+metal_fecral_ods:862219068033a1792aca,metal_fecral_ods,powder,powder,the specimen was a powder
+metal_fecral_ods:c9c8940eea4bf0cedb52,metal_fecral_ods,not stated,solid,the source gives a curve but does not name the method
+metal_fecral_ods:d17cd6c590edf9def430,metal_fecral_ods,not stated,solid,the source gives a curve but does not name the method
 metal_femnsicu:0fc11ccd59edd60eda94,metal_femnsicu,not stated,solid,"deposit: homogenised ingots, then heat treated"
 metal_femnsicu:37bad8078888aa42bd07,metal_femnsicu,not stated,solid,"deposit: homogenised ingots, then heat treated"
 metal_femnsicu:44a6820caed062ee2ee8,metal_femnsicu,not stated,solid,"deposit: homogenised ingots, then heat treated"
 metal_femnsicu:51da6d4055cd9ef27fcb,metal_femnsicu,not stated,solid,"deposit: homogenised ingots, then heat treated"
 metal_femnsicu:e51f91d6b2d4a83cde47,metal_femnsicu,not stated,solid,"deposit: homogenised ingots, then heat treated"
 metal_femnsicu:ee269830dccbdda99f67,metal_femnsicu,not stated,solid,"deposit: homogenised ingots, then heat treated"
+metal_h13_printed:983c1ce82881555a430b,metal_h13_printed,not stated,solid,the source gives a curve but does not name the method
+metal_h13_printed:b9f6301a69fe8188f617,metal_h13_printed,not stated,solid,the source gives a curve but does not name the method
+metal_h13_printed:c1ec556cca122dcff3f9,metal_h13_printed,not stated,solid,the source gives a curve but does not name the method
+metal_hea_be:365855afa2f066d93f67,metal_hea_be,not stated,solid,the source gives a curve but does not name the method
+metal_hea_be:c60501af35f74f353d23,metal_hea_be,not stated,solid,the source gives a curve but does not name the method
+metal_hea_co_free:7beab2be3d571348c23f,metal_hea_co_free,not stated,not stated,the source gives a curve but does not name the method
+metal_hea_co_free:81a0aa8c0bc688ed60ba,metal_hea_co_free,not stated,not stated,the source gives a curve but does not name the method
+metal_hea_co_free:a423019ab398b2c57033,metal_hea_co_free,not stated,not stated,the source gives a curve but does not name the method
+metal_hea_co_free:c77249bf877d7aa6a243,metal_hea_co_free,not stated,not stated,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:09b0a33f8ddeaea470c7,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:0b8f7541d088ede1038b,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:1b875995604d4a58c4f9,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:219e50cfc63a12b3ef39,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:5cdf5211a7ab5b13ca68,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:8e87eabd6ecaad539adb,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_eutectic_mn:e1ac8e6fd1c71ac7308b,metal_hea_eutectic_mn,not stated,solid,the source gives a curve but does not name the method
+metal_hea_mn_al:28f2baa1be0bab0c09b7,metal_hea_mn_al,not stated,not stated,the source gives a curve but does not name the method
+metal_hea_mn_al:83e4b8444c691d0694b7,metal_hea_mn_al,not stated,not stated,the source gives a curve but does not name the method
+metal_hea_mn_al:ef63a37917136c027cf0,metal_hea_mn_al,not stated,not stated,the source gives a curve but does not name the method
+metal_heaf_b2:2bbe2a455dda9415bdab,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
+metal_heaf_b2:2d3b0a04d7b5a5927408,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
+metal_heaf_b2:a338f5e1aa5d9134ce6a,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
+metal_heaf_b2:d2ac67f2d6f6e1bb0fbf,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
+metal_heaf_b2:e989c872a2874da4971e,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
+metal_heaf_b2:f6a8f892cff448e6bd4e,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
+metal_high_mn_steel:0e95156a9361d234fb2a,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
+metal_high_mn_steel:8cdfbc8563f9b6a94a4d,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
+metal_in718_powder:0d88acbb4af990595190,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:196801256cc4045dbc46,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:1bd1e43c1bbb24f52310,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:4cf4c6c27c093db32d63,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:999352ff44b4b466506f,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:b894106bb67aaad82d3a,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:bd9f547c6fa55d1e99ac,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:cfa015f8db23ca932e5c,metal_in718_powder,powder,powder,the specimen was a powder
+metal_in718_powder:df9904d65af9a29a0d22,metal_in718_powder,powder,powder,the specimen was a powder
 metal_m300_aged:007b36b2ab224f3f0b5c,metal_m300_aged,not stated,solid,"deposit: ""for all samples subjected to different heat treatment conditions"" (printed M300 parts)"
 metal_m300_aged:063679813dcac7a819ce,metal_m300_aged,not stated,solid,"deposit: ""for all samples subjected to different heat treatment conditions"" (printed M300 parts)"
 metal_m300_aged:0b7f967761416a4d8837,metal_m300_aged,not stated,solid,"deposit: ""for all samples subjected to different heat treatment conditions"" (printed M300 parts)"
@@ -93,9 +206,41 @@ metal_m300_aged:ef91fd82b2df3414c5e8,metal_m300_aged,not stated,solid,"deposit: 
 metal_m300_aged:fb305c3af7b2e733068c,metal_m300_aged,not stated,solid,"deposit: ""for all samples subjected to different heat treatment conditions"" (printed M300 parts)"
 metal_m300_aged:fbb856f60041e80affa0,metal_m300_aged,not stated,solid,"deposit: ""for all samples subjected to different heat treatment conditions"" (printed M300 parts)"
 metal_maraging_powder:008e013dc43917c848ed,metal_maraging_powder,not stated,solid,"deposit: ""XRD of powders and compact samples""; this one is a compact"
+metal_maraging_powder:57cf55f6f8d4a5108e17,metal_maraging_powder,powder,powder,the specimen was a powder
 metal_maraging_powder:6d6665ecd93025493a31,metal_maraging_powder,not stated,solid,"deposit: ""XRD of powders and compact samples""; this one is a compact"
+metal_maraging_powder:9341fa182fc331fd591c,metal_maraging_powder,powder,powder,the specimen was a powder
 metal_maraging_powder:94c169ba62543989589f,metal_maraging_powder,not stated,solid,"deposit: ""XRD of powders and compact samples""; this one is a compact"
 metal_maraging_powder:a253b6dfa7bcac515044,metal_maraging_powder,not stated,solid,"deposit: ""XRD of powders and compact samples""; this one is a compact"
+metal_maraging_powder:d480f648a3ea89186cab,metal_maraging_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:0714ca235cd9e45619f1,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:126ad7beabc933bc4337,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:195440814f01418e953f,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:208249a0eb0ea7de599e,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:254773973160dce85c88,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:603146a01515149fa33d,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:61377fa40dd29607dd7b,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:7f153ef8d326dd4e943c,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:846bc3467cdd2ad50a51,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:88d9e50be71a7a69291a,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:a41983ecb3637c3b5716,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:ab2e6b902fc85c53f0b8,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:d7024c23307ce1f74f8d,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:e85420f858382caec9a3,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_martensitic_powder:f338f6d45506d302f838,metal_martensitic_powder,powder,powder,the specimen was a powder
+metal_ni_foam:91e5fe7e907d3fa22422,metal_ni_foam,not stated,solid,the source gives a curve but does not name the method
+metal_niti_hvaf:0bd84964d169ff769805,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_niti_hvaf:5ab6e8f5a5cdadd3abdf,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_niti_hvaf:de95da8a03024d7f1e3a,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_niti_hvaf:fe77d4c7cb123a4ae1f9,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_pd_os:4f9b6654a12a13b5ec27,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:57a934ea6299170caf26,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:5fc49272dacd842bc150,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:983e10cbabe1a599246a,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:a9fed7f3f689e047c5f9,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:fc3bc2c2d17c88bf089a,metal_pd_os,not stated,solid,an electrodeposited film
+metal_ss304l_h2:2b7a47be753797c6072b,metal_ss304l_h2,not stated,solid,the source gives a curve but does not name the method
+metal_ss304l_h2:aebae0a670ef4747248b,metal_ss304l_h2,not stated,solid,the source gives a curve but does not name the method
+metal_ss304l_h2:e0d690a6df4d755afaed,metal_ss304l_h2,not stated,solid,the source gives a curve but does not name the method
 metal_ss316l_oxid:02e075f0a11328356a37,metal_ss316l_oxid,not stated,solid,"deposit: printed pieces, as prepared, ground or polished"
 metal_ss316l_oxid:2cc549fb8f9dd5d83c88,metal_ss316l_oxid,not stated,solid,"deposit: printed pieces, as prepared, ground or polished"
 metal_ss316l_oxid:4bfcdb661dd1a0701434,metal_ss316l_oxid,not stated,solid,"deposit: printed pieces, as prepared, ground or polished"
@@ -105,6 +250,10 @@ metal_ss316l_oxid:89a4f2adbd672ddeee07,metal_ss316l_oxid,not stated,solid,"depos
 metal_ss316l_oxid:d494bbf35dd64a293721,metal_ss316l_oxid,not stated,solid,"deposit: printed pieces, as prepared, ground or polished"
 metal_ss316l_oxid:e02bb757c30bb9702f93,metal_ss316l_oxid,not stated,solid,"deposit: printed pieces, as prepared, ground or polished"
 metal_ss316l_oxid:f7a1d4742207a3ddca64,metal_ss316l_oxid,not stated,solid,"deposit: printed pieces, as prepared, ground or polished"
+metal_steel_40kh:5d7e3e11a43894d1e6db,metal_steel_40kh,not stated,solid,the source gives a curve but does not name the method
+metal_steel_40kh:77663716f4427456ea1c,metal_steel_40kh,not stated,solid,the source gives a curve but does not name the method
+metal_steel_40kh:cd5fee2834d239a6c313,metal_steel_40kh,not stated,solid,the source gives a curve but does not name the method
+metal_steel_40kh:d33a729f379bf49b09a5,metal_steel_40kh,not stated,solid,the source gives a curve but does not name the method
 metal_ta_ti_v_w:07d1dbb97f2f291a2d7c,metal_ta_ti_v_w,not stated,solid,"deposit: ""performed on unmounted, polished specimens in rotating sample mode"""
 metal_ta_ti_v_w:17947a9fdb9ae27040ae,metal_ta_ti_v_w,not stated,solid,"deposit: ""performed on unmounted, polished specimens in rotating sample mode"""
 metal_ta_ti_v_w:24be93933852413e31ad,metal_ta_ti_v_w,not stated,solid,"deposit: ""performed on unmounted, polished specimens in rotating sample mode"""
@@ -114,15 +263,72 @@ metal_ta_ti_v_w:3a48c1aac695dcbbd243,metal_ta_ti_v_w,not stated,solid,"deposit: 
 metal_ta_ti_v_w:a71ca12423b8ff071084,metal_ta_ti_v_w,not stated,solid,"deposit: ""performed on unmounted, polished specimens in rotating sample mode"""
 metal_ta_ti_v_w:c5d608a490f22d11f6ea,metal_ta_ti_v_w,not stated,solid,"deposit: ""performed on unmounted, polished specimens in rotating sample mode"""
 metal_ta_ti_v_w:fed722639bee75d0fc6b,metal_ta_ti_v_w,not stated,solid,"deposit: ""performed on unmounted, polished specimens in rotating sample mode"""
+metal_tc6_polished:05a8739430cce6c5f6bf,metal_tc6_polished,not stated,solid,the source gives a curve but does not name the method
+metal_tc6_polished:08d74e9954ca0fa3e6af,metal_tc6_polished,not stated,solid,the source gives a curve but does not name the method
+metal_tc6_polished:66cfcee9ed807a766055,metal_tc6_polished,not stated,solid,the source gives a curve but does not name the method
+metal_tc6_polished:71b29aaf31f9e9687fcf,metal_tc6_polished,not stated,solid,the source gives a curve but does not name the method
+metal_tc6_polished:f0ee9aac2b742a89b57e,metal_tc6_polished,not stated,solid,the source gives a curve but does not name the method
+metal_ti15mo:1a27f672fd795da4118d,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti15mo:3a04d10447a15c6d32b4,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti15mo:3fdcba278173312ebdbc,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti15mo:8c9ed0793fdd6afbd1db,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti5553_mo:22d4af8a4e6862c86a3c,metal_ti5553_mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti5553_mo:c6c528d91e610b3a02b8,metal_ti5553_mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti5553_mo:ed9df3082a706647afee,metal_ti5553_mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti64_anodised:43948988f7ff80695b79,metal_ti64_anodised,not stated,solid,the source gives a curve but does not name the method
+metal_ti64_anodised:bdb53f8d7b891dd33a32,metal_ti64_anodised,not stated,solid,the source gives a curve but does not name the method
 metal_ti64_cu:71c0b4b45f941d705307,metal_ti64_cu,powder,powder,"deposit: ""XRD data for Cu powder"""
 metal_ti64_cu:a77a550a91c48d290cf5,metal_ti64_cu,not stated,solid,"deposit: ""Ti6Al4V alloy and laser processed Cu@Ti6Al4V samples"""
 metal_ti64_cu:c83e7e428b39ec5682d6,metal_ti64_cu,not stated,solid,"deposit: ""Ti6Al4V alloy and laser processed Cu@Ti6Al4V samples"""
+metal_ti834_laser:37d303da9a8d100bc33f,metal_ti834_laser,not stated,solid,the source gives a curve but does not name the method
+metal_ti834_laser:625077e8d9a2de529f59,metal_ti834_laser,not stated,solid,the source gives a curve but does not name the method
+metal_ti834_laser:706db09bc5b0ef2af415,metal_ti834_laser,not stated,solid,the source gives a curve but does not name the method
+metal_ti834_laser:a347da6ed0a086d900b6,metal_ti834_laser,not stated,solid,the source gives a curve but does not name the method
+metal_ti834_laser:a79298a2e3c5748635f4,metal_ti834_laser,not stated,solid,the source gives a curve but does not name the method
+metal_ti_hydrogen:0279731ae712ac5ed219,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:0794d6d8b82c0d6cf44e,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:7c02e220c3452ffd3631,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:897a25b18773b3c30ff3,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:8b76e542c208297bb036,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:932fbcfde83ee09fb764,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:93cb73946acb02d6bb18,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:94862f92014ead25560b,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:b4c573f0e80cf90b109a,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:e0d3870b831b9c2e4c50,metal_ti_hydrogen,powder,powder,the specimen was a powder
+metal_ti_hydrogen:f616eab23f8c08cc4ae1,metal_ti_hydrogen,powder,powder,the specimen was a powder
 metal_ti_nb_fe_sn:0cb0df4a998972f8a94c,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
 metal_ti_nb_fe_sn:19a6f0028e8f8c0acf5d,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
 metal_ti_nb_fe_sn:8199f3990f90ea1b472e,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
 metal_ti_nb_fe_sn:ef13111cac2f5b1fbdda,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
+metal_ti_nitride:095c63ead70116d02e28,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:0eafd1640707a2b0a704,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:17320baf67a158472b8f,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:20997c251d9f9424f08d,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:3c10dc115902a017114e,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:5208fd4974b40f8bf5aa,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:5a4ded2398229e5ff46d,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:6f5c03dc9aada2bf5060,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:727b55e917b7c48ea859,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:8d6f56c351d92554beb0,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:9d05f665206c84e1e65b,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:9d23c776871e93897609,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:b828922862a14c1d266a,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:b8c2151f86a2e2954b5d,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:c05d8ddbee17a7935d96,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:d39b4f6edb6fc689643e,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:e2a1da59733e0de36ea9,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_nitride:ec7026aaa5c08450a437,metal_ti_nitride,powder,powder,the specimen was a powder
 metal_w_hea:01edeb1a342fb0c4eefc,metal_w_hea,not stated,solid,"deposit title: composites ""fabricated by laser direct energy deposition"""
 metal_w_hea:3c260e40224879974e26,metal_w_hea,not stated,solid,"deposit title: composites ""fabricated by laser direct energy deposition"""
 metal_w_hea:5a4e81d60b67154becd2,metal_w_hea,not stated,solid,"deposit title: composites ""fabricated by laser direct energy deposition"""
 metal_w_hea:81fe194d259ddc1d2fc8,metal_w_hea,not stated,solid,"deposit title: composites ""fabricated by laser direct energy deposition"""
 metal_w_hea:d8b9d5e4b0b46029d93a,metal_w_hea,not stated,solid,"deposit title: composites ""fabricated by laser direct energy deposition"""
+metal_zn_mg:1738082acf1719e5242f,metal_zn_mg,not stated,solid,the source gives a curve but does not name the method
+metal_zn_mg:1d17bec89df9aad4b35a,metal_zn_mg,not stated,solid,the source gives a curve but does not name the method
+metal_zn_mg:48bf6a85663a7c1b0468,metal_zn_mg,powder,powder,the specimen was a powder
+metal_zn_mg:632fe3943479fc6f5591,metal_zn_mg,powder,powder,the specimen was a powder
+metal_zn_mg:75e787ad12afe9ad8823,metal_zn_mg,not stated,solid,the source gives a curve but does not name the method
+metal_zn_mg:917bf4c47df5ab3478b0,metal_zn_mg,powder,powder,the specimen was a powder
+metal_zn_mg:9568051f6a5ff3ea5d5c,metal_zn_mg,not stated,solid,the source gives a curve but does not name the method
+metal_zn_mg:cfcaf5979f7aabd7f618,metal_zn_mg,powder,powder,the specimen was a powder
+metal_zn_mg:d720c253b45c87a9ca87,metal_zn_mg,powder,powder,the specimen was a powder

@@ -92,6 +92,24 @@ asr_ftir,infrared,polyolefin,unmapped,unmapped,67
 baby_bottles,raman,PP,PP,polymer,2
 baby_bottles,raman,polyamide bottle with aromatic ring lines,other polymer,polymer,2
 batt_alkaline_spent,xrd,"spent alkaline battery mass, MnO2 and ZnO",unmapped,unmapped,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, BrN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, CLN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SBrN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SBrN_(X = 0.45)_(0.25S)(1.0Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SBrN_(X = 0.45)_(0.75S)(0.25Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)(0.25Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)(0.25S)(0.5Cl_0.5Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)(0.5Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)(0.67Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)(0.75Br)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)(0.75S)(0.5ClBr)_1503syn",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)_(0.75S)(0.75Br0.25Cl)_2302syn",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)_(0.75S)(0.75Cl0.25Br)_200cycles",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLBrN_(X = 0.45)_0.5CL0.5Br",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLN_(X = 0.45)(0.75Cl)(0.25S)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLN_(X = 0.45)(0.75S)(0.25Cl)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLN_(X = 0.45)(1.0Cl)_1301syn",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SN005_DR_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
 batt_disordered_rocksalt,xrd,Li-excess disordered rocksalt oxide LM-AlGaNbTa-O,Li-excess disordered rocksalt oxide,crystalline,1
 batt_disordered_rocksalt,xrd,Li-excess disordered rocksalt oxide LM-AlNb-O,Li-excess disordered rocksalt oxide,crystalline,1
 batt_disordered_rocksalt,xrd,Li-excess disordered rocksalt oxide LM-AlSb-O,Li-excess disordered rocksalt oxide,crystalline,1
@@ -413,6 +431,11 @@ batt_peo_nafsi,xrd,polymer electrolyte PEO with FSI_FSI salts,polymer electrolyt
 batt_peo_nafsi,xrd,polymer electrolyte PEO with FSI_TFSI salts,polymer electrolyte (PEO with salt),polymer,1
 batt_peo_nafsi,xrd,polymer electrolyte PEO with TFSI_FSI salts,polymer electrolyte (PEO with salt),polymer,1
 batt_peo_nafsi,xrd,polymer electrolyte PEO with TFSI_TFSI salts,polymer electrolyte (PEO with salt),polymer,1
+batt_recycling_tud,xrd,LiFePO4 cathode material,lithium iron phosphate LiFePO4,crystalline,1
+batt_recycling_tud,xrd,"battery mass, black mass from spent LiFePO4 cells",unmapped,unmapped,1
+batt_recycling_tud,xrd,"iron phosphate precipitate, amorphous",iron phosphate FePO4,crystalline,1
+batt_recycling_tud,xrd,"iron phosphate precipitate, heat treated",iron phosphate FePO4,crystalline,1
+batt_recycling_tud,xrd,"leaching residue, spent batteries",unmapped,unmapped,1
 batt_sigesn,raman,"Si-Ge-Sn alloy film, composition spread, point 0",Si-Ge-Sn alloy,crystalline,1
 batt_sigesn,raman,"Si-Ge-Sn alloy film, composition spread, point 109",Si-Ge-Sn alloy,crystalline,1
 batt_sigesn,raman,"Si-Ge-Sn alloy film, composition spread, point 118",Si-Ge-Sn alloy,crystalline,1
@@ -505,6 +528,51 @@ cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_1 1,autoclaved aer
 cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_1 2,autoclaved aerated concrete,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_2 1,autoclaved aerated concrete,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_2 2,autoclaved aerated concrete,inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, 1D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, 2D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, 7D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, 8h_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_1D 0,02%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_1D 0,1%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_2D 0,02%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_2D 0,1%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_7D 0,02%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_7D 0,1%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, DEIPA_8h","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, TIPA_1D 0,02%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, TIPA_1D 0,1%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, TIPA_2D 0,02%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, TIPA_2D 0,1%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, TIPA_7D 0,02%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, C3S, TIPA_8h","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, 1D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, 2D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, 7D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, 8h_H2O","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_1D 0,02%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_1D 0,1%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_2D 0,02%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_2D 0,1%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_7D 0,02%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_7D 0,1%DEIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, DEIPA_8h","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_1D 0,02%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_1D 0,1%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_2D 0,02%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_2D 0,1%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_7D 0,02%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_7D 0,1%TIPA","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,tga,"hydrated cement paste, model cement, TIPA_8h","hydrated cement paste, mortar or concrete",inorganic,1
+cem_amines_csic,xrd,"Portland cement clinker, model",Portland cement or clinker (unhydrated),inorganic,1
+cem_amines_csic,xrd,"hydrated cement paste, C3S, 1day","hydrated cement paste, mortar or concrete",inorganic,3
+cem_amines_csic,xrd,"hydrated cement paste, C3S, 2days","hydrated cement paste, mortar or concrete",inorganic,3
+cem_amines_csic,xrd,"hydrated cement paste, C3S, 7days","hydrated cement paste, mortar or concrete",inorganic,3
+cem_amines_csic,xrd,"hydrated cement paste, C3S, 8h","hydrated cement paste, mortar or concrete",inorganic,3
+cem_amines_csic,xrd,"hydrated cement paste, model cement, 1day","hydrated cement paste, mortar or concrete",inorganic,2
+cem_amines_csic,xrd,"hydrated cement paste, model cement, 2days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_amines_csic,xrd,"hydrated cement paste, model cement, 7days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_amines_csic,xrd,"hydrated cement paste, model cement, 8h","hydrated cement paste, mortar or concrete",inorganic,2
+cem_amines_csic,xrd,"tricalcium silicate, synthetic",tricalcium silicate (alite),crystalline,1
 cem_asbestos_heat,infrared,"asbestos cement, 1300C",asbestos cement,inorganic,1
 cem_asbestos_heat,infrared,"asbestos cement, as received",asbestos cement,inorganic,1
 cem_asbestos_heat,xrd,"asbestos cement, 1000C",asbestos cement,inorganic,1
@@ -609,6 +677,28 @@ cem_c3s_zno,xrd,hydrated tricalcium silicate paste C3S_Z3_1d_25102016,"hydrated 
 cem_c3s_zno,xrd,tricalcium silicate C3S_Ref_final_1600_10_21102016,tricalcium silicate (alite),crystalline,1
 cem_c3s_zno,xrd,tricalcium silicate C3S_Z1_final_1600_10_21102016,tricalcium silicate (alite),crystalline,1
 cem_c3s_zno,xrd,tricalcium silicate C3S_Z3_final_1600_10h_21102016,tricalcium silicate (alite),crystalline,1
+cem_calcined_clay_well,xrd,"oil-well cement, class G",Portland cement or clinker (unhydrated),inorganic,1
+cem_circular_tud,infrared,"Portland cement, CEM I",Portland cement or clinker (unhydrated),inorganic,1
+cem_circular_tud,infrared,"concrete fines, recycled, sample 1","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,infrared,"concrete fines, recycled, sample 2","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,infrared,"concrete fines, recycled, sample 3","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,infrared,"hydrated cement paste, CEM I","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,infrared,"hydrated cement paste, CEM IIB-V","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,infrared,"hydrated cement paste, CEM IIIB","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,tga,"Portland cement, CEM I",Portland cement or clinker (unhydrated),inorganic,1
+cem_circular_tud,tga,"concrete fines, recycled, sample 1","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,tga,"concrete fines, recycled, sample 2","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,tga,"concrete fines, recycled, sample 3","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,tga,"hydrated cement paste, CEM I","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,tga,"hydrated cement paste, CEM II","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,tga,"hydrated cement paste, CEM IIIB","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,xrd,"Portland cement, CEM I",Portland cement or clinker (unhydrated),inorganic,1
+cem_circular_tud,xrd,"concrete fines, recycled, sample 1","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,xrd,"concrete fines, recycled, sample 2","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,xrd,"concrete fines, recycled, sample 3","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,xrd,"hydrated cement paste, CEM I","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,xrd,"hydrated cement paste, CEM II","hydrated cement paste, mortar or concrete",inorganic,1
+cem_circular_tud,xrd,"hydrated cement paste, CEM IIIB","hydrated cement paste, mortar or concrete",inorganic,1
 cem_classg_co2,xrd,"alumina, reference powder",alumina,crystalline,1
 cem_classg_co2,xrd,"hydrated class G Portland cement exposed to CO2, S1_16w_CO2sW_Cln_Bottom","hydrated cement paste, mortar or concrete",inorganic,1
 cem_classg_co2,xrd,"hydrated class G Portland cement exposed to CO2, S1_16w_CO2sW_Cln_OuterRim","hydrated cement paste, mortar or concrete",inorganic,1
@@ -774,6 +864,150 @@ cem_gypsum_tailings,xrd,"concrete of gypsum, tailings and fly ash A-3-2 对照",
 cem_gypsum_tailings,xrd,"concrete of gypsum, tailings and fly ash A-3-2，5% NaCl","hydrated cement paste, mortar or concrete",inorganic,1
 cem_gypsum_tailings,xrd,"concrete of gypsum, tailings and fly ash A-3-2，5% Na₂SO₄","hydrated cement paste, mortar or concrete",inorganic,1
 cem_gypsum_tailings,xrd,"concrete of gypsum, tailings and fly ash A-3-2，5% Na₂SO₄ + NaCl","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 120 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 14 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 2 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 29 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 5 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 69 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 6h32min","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 7 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 8h20min","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,tga,"hydrated cement paste, C3S and slag glass, 91 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, + 3% Na2S2O 3, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, + 3% Na2S2O 3, 14 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, + 3% Na2S2O 3, 2 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, + 3% Na2S2O 3, 5 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, without admixture, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, without admixture, 14 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, without admixture, 2 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"hydrated cement paste, C3S and slag glass, without admixture, 5 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_isotopic_csic,xrd,"slag glass, synthetic",blast furnace or steel slag,inorganic,1
+cem_isotopic_csic,xrd,"tricalcium silicate and slag glass blend, anhydrous, with internal standard",unmapped,unmapped,1
+cem_isotopic_csic,xrd,"tricalcium silicate, synthetic",tricalcium silicate (alite),crystalline,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-45, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-45, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-45, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-45, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-45, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-45, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, LC3-55, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC-MK, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC-MK, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC-MK, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC-MK, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC-MK, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,infrared,"hydrated cement paste, OPC-MK, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 1% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 1% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-45, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 1%CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 1%CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 1%CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 1%CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 1%CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, LC3-55, 1%CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 1% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 1% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 1% CO2, 1 day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 1% CO2, 10 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,tga,"hydrated cement paste, OPC-MK, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 0% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 1% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-45, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 0% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 1% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, LC3-55, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 0% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 1% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 0% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 0% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 0% CO2, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 0% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 0% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 0% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 1% CO2, 1 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 1% CO2, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 1% CO2, 30 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 1% CO2, 365 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_lc3_co2_csic,xrd,"hydrated cement paste, OPC-MK, 1% CO2, 90 days","hydrated cement paste, mortar or concrete",inorganic,1
 cem_lime_pozzolan,xrd,lime paste with pozzolan AIC 10,lime mortar or paste,inorganic,1
 cem_lime_pozzolan,xrd,lime paste with pozzolan AIC 20,lime mortar or paste,inorganic,1
 cem_lime_pozzolan,xrd,lime paste with pozzolan AIC 30,lime mortar or paste,inorganic,1
@@ -1889,6 +2123,27 @@ cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z2,unmapped,crystalline,1
 cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z3,ultra-high-temperature boride ceramic,crystalline,1
 cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z4,ultra-high-temperature boride ceramic,crystalline,1
 cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z5,ultra-high-temperature boride ceramic,crystalline,1
+cer_zrc_tud,raman,"oxide scale, 1000C_1500s",unmapped,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 600C_1500s",unmapped,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_1500s",unmapped,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_3000s",unmapped,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_32400s",unmapped,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_5400s",unmapped,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 800C_1500s",unmapped,unmapped,1
+cer_zrc_tud,raman,"zirconium carbide, spark plasma sintered",zirconium carbide,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 700C_10800s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 700C_3000s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 700C_32400s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 700C_3900s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 700C_5400s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 800C_10800s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconia, oxide scale grown at 800C_1500s",zirconia,crystalline,1
+cer_zrc_tud,xrd,"zirconium carbide, oxidised 1000C_10800s",zirconium carbide,crystalline,1
+cer_zrc_tud,xrd,"zirconium carbide, oxidised 1000C_1500s",zirconium carbide,crystalline,1
+cer_zrc_tud,xrd,"zirconium carbide, oxidised 600C_10800s",zirconium carbide,crystalline,1
+cer_zrc_tud,xrd,"zirconium carbide, oxidised 600C_1500s",zirconium carbide,crystalline,1
+cer_zrc_tud,xrd,"zirconium carbide, oxidised 700C_1500s",zirconium carbide,crystalline,1
+cer_zrc_tud,xrd,"zirconium carbide, spark plasma sintered",zirconium carbide,crystalline,1
 cf_lmpaek,dsc,carbon fibre reinforced LM-PAEK tape (Toray TC1225),carbon fibre composite,fibre composite,54
 coating_radical_scavenger,infrared,Beltop solvent-based wood coating on beech wood,mixture,adhesive or coating,16
 coating_radical_scavenger,infrared,Beltop solvent-based wood coating on spruce wood,mixture,adhesive or coating,10
@@ -3007,6 +3262,7 @@ metal_alcocrfeni_mo,xrd,AlCoCrFeNi + 4 % Mo,other crystalline,crystalline,1
 metal_alcocrfeni_mo,xrd,AlCoCrFeNi + 5 % Mo,other crystalline,crystalline,1
 metal_alsi10mg,xrd,AlSi10Mg,Al (fcc),crystalline,4
 metal_b319_ce,xrd,B319,Al (fcc),crystalline,4
+metal_bainitic_steel,xrd,low-carbon bainitic steel,martensite/bainite,crystalline,4
 metal_ca60_nitrided,xrd,CA-60 steel,ferrite,crystalline,1
 metal_ca60_nitrided,xrd,CA-60 steel,other crystalline,crystalline,8
 metal_cofeni_coating,xrd,CoFeNi,other crystalline,crystalline,1

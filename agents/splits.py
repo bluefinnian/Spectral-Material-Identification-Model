@@ -37,7 +37,8 @@ SAME_LAB = [("umn_hdpe_ipp", "umn_hdpe_ipp2", "umn_ipp_ps"), ("p3hb_fibres", "pc
             ("dsc_plapbsu", "tga_plapbsu", "xrd_plapbsu", "ftir_plapbsu", "pla_pbs_nfc", "pla_peaz"), ("ftir_agri", "ftir_rusanda", "mp_sorption", "mulch_slovenia"),
             # version 6
             ("recycled_blends", "pp_ps_hpt", "pbat_lignin", "pla_biopa", "ldpe_modifiers"), ("ilmenite_raman", "silicate_grain_raman", "amphibole_raman"), ("rpp_compatibilised", "pp_recycled_nzeh"),
-            ("adh_prisma", "lacquer_nitrocellulose"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma"), ("cem_malaga_mo", "cem_malaga_nist_clinker", "cem_malaga_aby", "cem_malaga_bcsa", "cem_malaga_lc3")]
+            ("adh_prisma", "lacquer_nitrocellulose"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma"), ("cem_malaga_mo", "cem_malaga_nist_clinker", "cem_malaga_aby", "cem_malaga_bcsa", "cem_malaga_lc3"),
+            ("cem_lc3_co2_csic", "cem_isotopic_csic", "cem_amines_csic", "cem_white_csic")]
 # The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory, high_mn_steel shares ti64_cu's.
 METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride", "high_mn_steel")}
 

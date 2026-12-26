@@ -1843,6 +1843,13 @@ dsc_ftpo_kneader,dsc,not stated: sample Sample 87,unmapped,1
 dsc_ftpo_kneader,dsc,not stated: sample Sample 9,unmapped,1
 dsc_ftpo_kneader,dsc,not stated: sample Sample 92,unmapped,1
 dsc_blacktea,infrared,BTW,unmapped,1
+cer_zrc_tud,raman,"oxide scale, 1000C_1500s",unmapped,1
+cer_zrc_tud,raman,"oxide scale, 600C_1500s",unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_1500s",unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_3000s",unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_32400s",unmapped,1
+cer_zrc_tud,raman,"oxide scale, 700C_5400s",unmapped,1
+cer_zrc_tud,raman,"oxide scale, 800C_1500s",unmapped,1
 cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z1,crystalline,1
 cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z2,crystalline,1
 cer_sic_pressure,raman,"silicon carbide 3C-SiC, 0 GPa, file 3C_SiC_1400K",crystalline,1
@@ -1851,11 +1858,14 @@ cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_2_Raman_Map2 spot 0
 cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_2_Raman_Map2 spot 03",crystalline,1
 cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_3_Raman_Map1 spot 02",crystalline,1
 cer_ceria_nanoshape,raman,"CeO2 ceria nanoparticles, shape B",crystalline,1
+cem_isotopic_csic,xrd,"tricalcium silicate and slag glass blend, anhydrous, with internal standard",unmapped,1
 cellulose_ma,infrared,MA,liquid,1
 cellulose_ma,tga,MA,liquid,1
 blop,infrared,Cornstarch,unmapped,1
 blop,raman,Cornstarch,unmapped,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p4Mo0p6O5",crystalline,1
+batt_recycling_tud,xrd,"battery mass, black mass from spent LiFePO4 cells",unmapped,1
+batt_recycling_tud,xrd,"leaching residue, spent batteries",unmapped,1
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-1000",crystalline,1
 batt_namnhcf,xrd,sodium manganese hexacyanoferrate,crystalline,1
 batt_mno2_biocarbon,xrd,biocarbon and manganese oxide mixture BC-MnO2-1,unmapped,1

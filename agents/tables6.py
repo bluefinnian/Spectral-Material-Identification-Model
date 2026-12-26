@@ -12,7 +12,7 @@ NEW = RAW / "handover/tables"
 
 def _src():
     """{source: how data/techniques/SOURCES.md lists it}, read from the rows themselves."""
-    t = pd.concat([pd.read_parquet(NEW / f"{n}.parquet", columns=["source_id", "url", "authors", "licence_id", "public_ok", "technique"]) for n in ("inorganics", "dma_soft", "dma_saxs")]) if NEW.exists() else None
+    t = pd.concat([pd.read_parquet(NEW / f"{n}.parquet", columns=["source_id", "url", "authors", "licence_id", "public_ok", "technique"]) for n in ("inorganics", "inorganics_2", "dma_soft", "dma_saxs", "libs")]) if NEW.exists() else None
     out = {}
     for sid, g in t.groupby("source_id") if t is not None else []:
         r = g.iloc[0]
@@ -46,7 +46,10 @@ def main():
     add(T / "waxs.parquet", r[~dma])
     add(T / "density.parquet", pd.read_parquet(NEW / "density.parquet"))
     add(M / "ms.parquet", pd.read_parquet(NEW / "ms_eliquid.parquet"))
-    i = pd.read_parquet(NEW / "inorganics.parquet")
+    libs = pd.read_parquet(NEW / "libs.parquet")
+    add(T / "atomic_emission.parquet", libs.assign(material_family="crystalline"))  # the corpus files metals and minerals under crystalline
+    i = pd.concat([pd.read_parquet(NEW / f"{n}.parquet") for n in ("inorganics", "inorganics_2")], ignore_index=True)
+    assert i.record_id.is_unique
     i["material_label"] = i.material_label.replace({PEO: "other polymer"})
     for c in ("measured", "public_ok"):
         i[c] = i[c].astype(str).eq("True")

@@ -14,7 +14,7 @@ from .version4 import METALS as METALS_4, NOT_STATED, metal
 from .version5 import METALS as METALS_5
 from .vocab import MORE, classify
 
-SETS = ["soft_materials", "inorganics"]
+SETS = ["soft_materials", "inorganics", "inorganics_2"]
 REPEATS = {"batt_graphite_mill2"}  # the same five patterns as batt_graphite_mill, deposited twice
 INFO = {}
 for _k in SETS:
@@ -76,6 +76,7 @@ METALS = {
     "ag_ti": ("CC-BY-4.0", None, OWNER), "cu_mg": ("CC-BY-4.0", None, OWNER), "cu_porous": ("CC-BY-4.0", None, OWNER), "high_mn_steel": ("CC-BY-4.0", None, OWNER), "pd_os": ("CC-BY-4.0", None, OWNER),
     "alcocrfeni_mo": ("CC-BY-4.0", None, "cc-by-4.0"), "niti_hvaf": ("CC-BY-4.0", None, "cc-by-4.0"),
     "cofeni_coating": (NOT_STATED, False, UNSEEN), "niti_etched": (NOT_STATED, False, UNSEEN),
+    "bainitic_steel": ("CC-BY-NC-3.0", False, "cc by-nc 3.0; used for training only, under the project owner's decision of 2026-12-25, and never shared"),
 }
 assert not set(METALS) & {*METALS_4, *METALS_5}
 _t = pq.read_table(RAW / "metals_xrd/xrd.parquet", columns=["source_id", "url"]).to_pandas().drop_duplicates("source_id").set_index("source_id").url

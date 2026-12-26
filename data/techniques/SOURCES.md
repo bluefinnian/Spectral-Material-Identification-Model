@@ -52,11 +52,15 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [adh_ep5089_dma](https://doi.org/10.17632/k6pggf8zxw.1) | DMA added in version 6.  | AKSHAT AGHA | CC-BY-4.0 | yes |
 | [adh_epoxy_aging_dma](https://doi.org/10.17632/b7hyvbc2t5.2) | DMA added in version 6.  | Lu Ke; Guojin Li | CC-BY-4.0 | yes |
 | [batt_si_siox](https://doi.org/10.17632/vjdbkwp3yg.1) | XPS added in version 6.  | Yue, Zhihao | CC-BY-NC-3.0 | yes |
+| [cem_amines_csic](https://doi.org/10.20350/digitalcsic/17087) | NMR of a solid, 27Al added in version 6.  | Gonzalez-Panicello, L.; Palacios, Marta | not stated | yes |
 | [cem_basalt_fibre](https://doi.org/10.5281/zenodo.22692268) | XPS added in version 6.  | Mrduljaš, Branka | CC-BY-4.0 | yes |
 | [cem_cash_nmr](https://doi.org/10.5281/zenodo.3855010) | NMR of a solid, 27Al and NMR of a solid, 29Si added in version 6.  | Kunhi Mohamed, Aslam; Moutzouri, Pinelopi; Berruyer, Pierrick; Walder, Brennan J.; Siramanont, Jirawan; Harris, Maya; Negroni, Mattia; Galmarini, Sandra C.; Parker, Stephen C.; Scrivener, Karen L.; Emsley, Lyndon; Bowen, Paul | CC-BY-4.0 | yes |
 | [cem_csh_dnp](https://doi.org/10.5281/zenodo.20716264) | NMR of a solid, 29Si added in version 6.  | Cowen, Ray; Georges, Tristan; Holmes, Jacob; Bayram, Sevgi Ekin; Testino, Andrea; Torruella Besa, Pau; Hébert, Cécile; Scrivener, Karen; Emsley, Lyndon | CC-BY-4.0 | yes |
+| [cem_isotopic_csic](https://doi.org/10.20350/digitalcsic/29125) | NMR of a solid, 27Al and NMR of a solid, 29Si and NMR of a solid, 29Si, cross-polarisation added in version 6.  | González-Panicello, Laura; D'Espinose de Lacaillerie, Jean-Baptiste; Sobrados, Isabel; Bowen, Paul; Puertas, Francisca; Lothenbach, Barbara; Flatt, Robert J.; Palacios, Marta | not stated | yes |
+| [cem_lc3_co2_csic](https://doi.org/10.20350/digitalcsic/18511) | NMR of a solid, 27Al and NMR of a solid, 29Si added in version 6.  | Pachón Montaño, Alicia; González-Panicello, Laura; Alonso, M. Cruz; Puertas, Francisca; Roig-Flores, M.; Palacios, Marta | CC-BY-4.0 | yes |
 | [cem_malaga_belite](https://doi.org/10.5281/zenodo.4117998) | NMR of a solid, 29Si added in version 6.  | Shirani, Shiva; Cuesta, Ana; Morales-Cantero, Alejandro; De la Torre, Angeles G.; Olbinado, Margie P.; Aranda, Miguel A. G. | CC-BY-4.0 | yes |
 | [cem_malaga_silica_fume](https://doi.org/10.5281/zenodo.4432088) | NMR of a solid, 29Si added in version 6.  | Cuesta, Ana; Santacruz, Isabel; De la Torre, Angeles G.; Dapiaggi, Monica; Zea-Garcia, Jesus D.; Aranda, Miguel A.G. | CC-BY-4.0 | yes |
+| [cem_white_csic](https://doi.org/10.20350/digitalcsic/16170) | UV-Vis added in version 6.  | Goracci, Guido; MIRACLE Project ID | not stated | yes |
 | [cer_ha_mxene](https://doi.org/10.6084/m9.figshare.33437620.v3) | UV-Vis and XPS added in version 6.  | Javier Zorrilla Siller | CC0-1.0 | yes |
 | [cer_kaolinite_milled](https://doi.org/10.5281/zenodo.21819986) | NMR of a solid, 27Al and NMR of a solid, 29Si added in version 6.  | Xu, Lei; Marsh, Alastair; Dhar, Mehnaz; Scrivener, Karen | CC-BY-4.0 | yes |
 | [cer_max_ti3alc2](https://doi.org/10.5281/zenodo.17120840) | EDS added in version 6.  | Wu, Bing; Lipilin, Fedor; Liu, Xiaodong; Luxa, Jan; Yu, RuiZhi; Vesely, Martin; Sarkar, Kalyan Jyoti; Oliveira, Filipa M.; Zheng, Lei; Ying, Yulong; Mehdi, B. Layla; Sofer, Zdenek | CC-BY-4.0 | yes |
@@ -65,6 +69,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [cer_srtio3_ga](https://doi.org/10.5281/zenodo.17324613) | UV-Vis added in version 6.  | Bhattacharyya, Dikshita; Shani, Baliana; Holmes-Gentle, Isaac; Martinez, Gerardo; McLachlan, Martyn; SERIANI, Nicola; Steier, Ludmilla | CC-BY-4.0 | yes |
 | [cer_yag_cr](https://doi.org/10.5281/zenodo.15790037) | UV-Vis added in version 6.  | Chaika, Mykhailo | CC-BY-4.0 | yes |
 | [ldpe_modifiers](https://doi.org/10.18150/JDUM3G) | DMA and SAXS added in version 6.  | Safandowska, Makarewicz, Rozanski | CC0-1.0 | yes |
+| [libs_coupons](https://doi.org/10.17632/m93gd27cdj.1) | Atomic emission, LIBS added in version 6.  | McMillan, Nancy | cc-by-nc-3.0 | no |
 | [myrcene_vitrimer](https://doi.org/10.5683/SP3/0ZYXDP) | DMA added in version 6.  | Maric, Milan; Chong Yang Du | CC-BY-NC-ND-4.0 | no |
 | [pbat_lignin](https://doi.org/10.18150/SE1VBI) | DMA added in version 6.  | Galeski | CC-BY-4.0 | yes |
 | [pla_biopa](https://doi.org/10.18150/UGIU0J) | DMA added in version 6.  | Hosseinnezhad, Bondarenko, Voznyak | CC-BY-4.0 | yes |

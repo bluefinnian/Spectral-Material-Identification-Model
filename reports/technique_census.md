@@ -2,7 +2,7 @@
 
 Written by `python -m agents.technique_report`.
 
-**17,230 spectra and curves** from 77 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
+**17,308 spectra and curves** from 82 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
 
 Nothing usable was found for Auger electron spectra. Atomic absorption, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.
 
@@ -12,7 +12,7 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, neutron 
 
 | technique | records | materials | laboratories | testable | use | why |
 |---|---|---|---|---|---|---|
-| Atomic emission, LIBS | 2272 | 8 | 4 | 0 | gives elements | Good for minerals, metals and fillers. PE, PP and PS look alike; PVC shows weak chlorine. |
+| Atomic emission, LIBS | 2299 | 10 | 5 | 0 | gives elements | Good for minerals, metals and fillers. PE, PP and PS look alike; PVC shows weak chlorine. |
 | Atomic emission, glow discharge | 41 | 11 | 1 | 0 | gives elements | Alloy family and, with calibration, the grade. The records have certified compositions. |
 | DMA | 131 | 34 | 19 | 69 | narrows | Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead. |
 | EDS | 1 | 1 | 1 | 0 | gives elements | One spectrum here; the others are in the main corpus. |
@@ -24,8 +24,9 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, neutron 
 | Infrared reflectance | 23 | 9 | 1 | 0 | names a plastic | The same bands as infrared absorption, with distorted shapes. Joins the main corpus with version 4. |
 | MALDI-TOF MS | 8 | 2 | 2 | 0 | supports | Repeat-unit mass of polyesters and polyurethanes that dissolve. Two materials here. |
 | NMR of a plastic, 13C | 8 | 3 | 2 | 0 | names a plastic | Carbon shifts give the repeat unit directly. Only ABS, PP and one polyurethane here. |
-| NMR of a solid, 27Al | 15 | 3 | 2 | 0 | names some materials | The silicon and aluminium shifts tell clays, calcium silicate hydrate and cement clinker apart. |
-| NMR of a solid, 29Si | 40 | 6 | 4 | 21 | names some materials | The silicon and aluminium shifts tell clays, calcium silicate hydrate and cement clinker apart. |
+| NMR of a solid, 27Al | 30 | 5 | 3 | 0 | names some materials | The silicon and aluminium shifts tell clays, calcium silicate hydrate and cement clinker apart. |
+| NMR of a solid, 29Si | 67 | 7 | 5 | 58 | names some materials | The silicon and aluminium shifts tell clays, calcium silicate hydrate and cement clinker apart. |
+| NMR of a solid, 29Si, cross-polarisation | 8 | 1 | 1 | 0 | names some materials | The silicon and aluminium shifts tell clays, calcium silicate hydrate and cement clinker apart. |
 | Near-infrared reflectance | 2777 | 25 | 10 | 2312 | narrows | Fast and needs no contact, the method of recycling plants. Carbon black can hide the bands; the black pieces here were recognised about as often as the others, but one laboratory supplied most of them. |
 | Near-infrared, raw counts | 2995 | 5 | 1 | 0 | training only | Real recycling plant, but without a white reference, so it can't be compared with other instruments. |
 | Near-infrared, wet or in water | 1708 | 8 | 3 | 1275 | training only | Water absorbs most of the light beyond 1400 nm, so the bands of the plastic fade with depth. Shows what a dry library can't recognise. |
@@ -38,7 +39,7 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, neutron 
 | SAXS | 17 | 1 | 1 | 0 | describes the sample | Spacing of the crystal layers in a plastic. Tells how it was cooled or filled, not what it is. |
 | ToF-SIMS, negative ions | 14 | 13 | 1 | 0 | names a plastic | The fragments of the outermost layers show the repeat unit. Sensitive to any film of dirt or additive; ion source and polarity change the pattern. Read off printed figures here. |
 | ToF-SIMS, positive ions | 39 | 33 | 2 | 11 | names a plastic | The fragments of the outermost layers show the repeat unit. Sensitive to any film of dirt or additive; ion source and polarity change the pattern. Read off printed figures here. |
-| UV-Vis | 82 | 9 | 10 | 4 | narrows | The absorption edge gives the band gap of a semiconductor or oxide; film thickness and particle size shift the curve. |
+| UV-Vis | 83 | 10 | 11 | 4 | narrows | The absorption edge gives the band gap of a semiconductor or oxide; film thickness and particle size shift the curve. |
 | UV-Vis transmittance | 11 | 2 | 2 | 0 | supports | Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness. |
 | WAXS | 2174 | 18 | 4 | 0 | names a crystalline material | The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump. |
 | X-ray absorption (EELS Data Base) | 21 | 15 | 3 | 0 | narrows | Same edges as EELS. |
@@ -129,6 +130,7 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | technique | source_id | licence_id | records |
 |---|---|---|---|
 | Atomic emission, LIBS | libs_aged_mp | CC-BY-4.0 | 51 |
+| Atomic emission, LIBS | libs_coupons | cc-by-nc-3.0 | 27 |
 | Atomic emission, LIBS | libs_lithium | CC-BY-4.0 | 52 |
 | Atomic emission, LIBS | libs_mhc | CC-BY-4.0 | 2146 |
 | Atomic emission, LIBS | libs_pe_tissue | CC-BY-4.0 | 2 |
@@ -166,13 +168,19 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | MALDI-TOF MS | pu_foam | CC-BY-4.0 | 4 |
 | NMR of a plastic, 13C | polymer_nmr | CC-BY-4.0 | 4 |
 | NMR of a plastic, 13C | pu_foam | CC-BY-4.0 | 4 |
+| NMR of a solid, 27Al | cem_amines_csic | not stated | 5 |
 | NMR of a solid, 27Al | cem_cash_nmr | CC-BY-4.0 | 10 |
+| NMR of a solid, 27Al | cem_isotopic_csic | not stated | 2 |
+| NMR of a solid, 27Al | cem_lc3_co2_csic | CC-BY-4.0 | 8 |
 | NMR of a solid, 27Al | cer_kaolinite_milled | CC-BY-4.0 | 5 |
 | NMR of a solid, 29Si | cem_cash_nmr | CC-BY-4.0 | 5 |
 | NMR of a solid, 29Si | cem_csh_dnp | CC-BY-4.0 | 16 |
+| NMR of a solid, 29Si | cem_isotopic_csic | not stated | 19 |
+| NMR of a solid, 29Si | cem_lc3_co2_csic | CC-BY-4.0 | 8 |
 | NMR of a solid, 29Si | cem_malaga_belite | CC-BY-4.0 | 4 |
 | NMR of a solid, 29Si | cem_malaga_silica_fume | CC-BY-4.0 | 10 |
 | NMR of a solid, 29Si | cer_kaolinite_milled | CC-BY-4.0 | 5 |
+| NMR of a solid, 29Si, cross-polarisation | cem_isotopic_csic | not stated | 8 |
 | Near-infrared reflectance | madlib | none found | 752 |
 | Near-infrared reflectance | nir_farm_film | CC-BY-4.0 | 74 |
 | Near-infrared reflectance | nir_hsi_types | CC-BY-4.0 | 69 |
@@ -202,6 +210,7 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | ToF-SIMS, negative ions | kern2019 | copyright AVS | 14 |
 | ToF-SIMS, positive ions | abmayr2006 | copyright AVS | 25 |
 | ToF-SIMS, positive ions | kern2019 | copyright AVS | 14 |
+| UV-Vis | cem_white_csic | not stated | 1 |
 | UV-Vis | cer_ha_mxene | CC0-1.0 | 1 |
 | UV-Vis | cer_mxene_ti3c2 | CC-BY-4.0 | 3 |
 | UV-Vis | cer_srtio3_ga | CC-BY-4.0 | 6 |

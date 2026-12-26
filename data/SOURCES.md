@@ -670,6 +670,14 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | semi_bdd | https://doi.org/10.5281/zenodo.14266748 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 1 | `-` |
 | semi_agins2_zns | https://doi.org/10.6084/m9.figshare.29858651.v1 | CC-BY-4.0 | figshare's own interface gives no licence; the DOI record it registered at DataCite says: "Creative Commons Attribution 4.0 International" (https://creativecommons.org/licenses/by/4.0/legalcode) | publication | - | 0 | 0 | 6 | `-` |
 | cer_mosi2 | https://doi.org/10.6084/m9.figshare.12725301.v2 | CC-BY-4.0 | figshare: "CC BY 4.0" | publication | - | 0 | 0 | 1 | `-` |
+| cer_zrc_tud | https://doi.org/10.4121/fbd28a15-c54c-4d65-a9e6-220d09b06889.v1 | CC-BY-4.0 | 4TU.ResearchData record: "CC BY 4.0" (https://creativecommons.org/licenses/by/4.0/) | publication | - | 0 | 0 | 21 | `-` |
+| cem_calcined_clay_well | https://doi.org/10.4121/927144c4-ceb0-4d70-8e80-27e1960e58c1.v1 | CC0-1.0 | 4TU.ResearchData record: "CC0" (https://creativecommons.org/publicdomain/zero/1.0/) | publication | - | 0 | 0 | 1 | `-` |
+| cem_circular_tud | https://doi.org/10.4121/c6d6a48a-4694-4978-83b1-a0dc93d87103.v1 | CC-BY-4.0 | 4TU.ResearchData record: "CC BY 4.0" (https://creativecommons.org/licenses/by/4.0/) | publication | - | 0 | 0 | 21 | `-` |
+| cem_lc3_co2_csic | https://doi.org/10.20350/digitalcsic/18511 | CC-BY-4.0 | README: "Creative Commons Attribution 4.0 International (CC BY 4.0)" | publication | - | 0 | 0 | 122 | `-` |
+| cem_isotopic_csic | https://doi.org/10.20350/digitalcsic/29125 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | - | 0 | 0 | 22 | `-` |
+| cem_amines_csic | https://doi.org/10.20350/digitalcsic/17087 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | - | 0 | 0 | 57 | `-` |
+| batt_recycling_tud | https://doi.org/10.4121/de23a97d-b0c7-475a-85fc-b922a7732a15.v1 | CC-BY-4.0 | 4TU.ResearchData record: "CC BY 4.0" (https://creativecommons.org/licenses/by/4.0/) | publication | - | 0 | 0 | 5 | `-` |
+| batt_antifluorite | https://doi.org/10.4121/fcb46e92-06cd-4241-a97b-3390d6dc1f70.v1 | APACHE-2.0 | 4TU.ResearchData record: "Apache-2.0" (https://www.apache.org/licenses/LICENSE-2.0.html) | publication | - | 0 | 0 | 18 | `-` |
 | metal_ag_ti | https://doi.org/10.18150/6RMDSQ | CC-BY-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 1 | `-` |
 | metal_cu_mg | https://doi.org/10.18150/NRVM7R | CC-BY-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
 | metal_cu_porous | https://doi.org/10.18150/CUO29S | CC-BY-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 25 | `-` |
@@ -679,6 +687,7 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | metal_niti_hvaf | https://zenodo.org/records/21101822 | CC-BY-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
 | metal_cofeni_coating | https://doi.org/10.18150/SIOWH6 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | - | 0 | 0 | 1 | `-` |
 | metal_niti_etched | https://doi.org/10.18150/68SKRY | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | - | 0 | 0 | 13 | `-` |
+| metal_bainitic_steel | https://doi.org/10.17632/7y2p3w6s5w.1 | CC-BY-NC-3.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
 | hdpe_tire_carbon | https://doi.org/10.18150/V0RYZL | CC-BY-4.0 | Creative Commons Attribution (CC BY) | publication | - | 0 | 0 | 39 | `-` |
 | pp_ps_hpt | https://doi.org/10.18150/PU2SMX | CC-BY-4.0 | no licence in the files; the project owner read the page: CC BY 4.0 | publication | - | 0 | 0 | 3 | `-` |
 | pbat_lignin | https://doi.org/10.18150/SE1VBI | CC-BY-4.0 | no licence in the files; the project owner read the pages and reports CC BY 4.0 or CC0 1.0 for this group of sets (the stricter one is recorded) | publication | - | 0 | 0 | 12 | `-` |
