@@ -14,6 +14,7 @@ corpus/metals/census.csv
 Everything here is measured. Nothing in corpus/ goes in the public repository.
 """
 import csv, io, json, re, struct, sys, urllib.request, zipfile
+from xml.etree import ElementTree
 import numpy as np, pandas as pd
 
 from .harvest import RAW, ROOT
@@ -80,6 +81,9 @@ XPS = {
 HAND = {
     "aa2024_chips": ("https://doi.org/10.17632/zx3nwcmd8h.1", "Aluminium 2024: chips and the powders milled from them"),
     "b319_ce": ("https://doi.org/10.17632/cvxgw3mm9w.1", "Aluminium casting alloy B319 with 0 to 1 % cerium"),
+    "alcocrfeni_mo": ("https://doi.org/10.18150/OAK1NJ", "High-entropy alloy AlCoCrFeNi with 0 to 5 % molybdenum"),
+    "niti_etched": ("https://doi.org/10.18150/68SKRY", "NiTi, etched in four baths for 15, 30 and 60 minutes"),
+    "cofeni_coating": ("https://doi.org/10.18150/SIOWH6", "Cobalt-iron-nickel coating on copper"),
 }
 # Iron-cobalt samples for laser sparks: figshare 21984989, put by hand into data/raw/metals_libs_feco (the record's interface gives no licence value: training only, not shared).
 dec = lambda s: float(str(s).replace(",", "."))
@@ -334,6 +338,21 @@ def rows(name):
         for p, ce in zip(F(r"Figure 7-[a-d]\.xlsx$"), (0, .1, .3, 1.)):
             q = pd.read_excel(p, header=None).iloc[3:, :2].apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float)
             yield r(*q.T, CU, f"B319 + {ce} % Ce", "B319", {"Al": 90 - ce, "Si": 6, "Cu": 3.5, "Mg": .3} | ({"Ce": ce} if ce else {}), "fcc", state="cast", other_phases="Si and Al2Cu, normal for this alloy")
+    elif name == "alcocrfeni_mo":      # structure as in the paper (10.12913/22998624/208491), amounts by EDS (its Table 2)
+        d_, e = pd.read_excel(F(r"data_fig_4\.xlsx$")[0]), pd.read_excel(F(r"Table 2\.xlsx$")[0])
+        for i, c in enumerate(d_.columns[1:]):
+            # Ref+1Mo lacks bcc's strongest line, near 44.6 degrees, so its structure isn't counted. From 2 % Mo on, the lines at 38.4 and 78.2 degrees are those of aluminium metal: probably the holder.
+            yield r(d_.iloc[:, 0].to_numpy(float), d_[c].to_numpy(float), CU, c, "AlCoCrFeNi" + (f" + {i} % Mo" if i else ""), {k: float(v) for k, v in e.iloc[i, 1:].items() if v}, "" if i == 1 else "bcc", "" if i == 1 else "source",
+                    comp_unit="at %", composition_basis="measured by EDS", state="arc melted", other_phases="" if i < 2 else "aluminium metal, probably the holder; sigma, says the paper" + (", and mu" if i > 3 else ""))
+    elif name == "niti_etched":        # grazing incidence at 1 degree. The deposit's text doesn't name the structure: B2 is ours, austenite being the normal form of superelastic NiTi, and the lines fit it
+        for p in F(r"\.xrdml$"):
+            t = {e.tag.split("}")[1]: e for e in ElementTree.parse(p).getroot().iter()}      # one scan a file
+            a = next(e for e in ElementTree.parse(p).getroot().iter() if e.tag.endswith("positions") and e.get("axis") == "2Theta"); y = np.array((t["counts"] if "counts" in t else t["intensities"]).text.split(), float)
+            c = p.stem.replace("GIXD_", ""); q = re.match(r"CE_(\d)_(\d+)", c)
+            yield r(np.linspace(float(a[0].text), float(a[1].text), len(y)), y, CO, c, "NiTi", {"Ni": 50, "Ti": 50}, "B2", comp_unit="at %", surface=bool(q), state=f"etched, bath {q[1]}, {q[2]} min" if q else "not etched", other_phases="products of etching, not named" if q else "")
+    elif name == "cofeni_coating":     # amounts: third area of the deposit's EDX.docx, copper being the plate below
+        a = np.array([ln.split()[:2] for ln in F(r"XRD\.dat$")[0].read_text(errors="replace").splitlines() if re.match(r"\s*\d", ln)], float)
+        yield r(*a.T, CO, "coating on copper", "CoFeNi", {"Co": 35.4, "Ni": 30.5, "Fe": 25.1, "Cu": 8.9}, "fcc", "source", comp_unit="at %", composition_basis="measured by EDX", state="electrodeposited", other_phases="copper plate (fcc)")
 
     elif name == "ss304l_h2":          # 1.4307, equivalent to AISI 304L, says the deposit
         for p in F(r"\.xy$"):

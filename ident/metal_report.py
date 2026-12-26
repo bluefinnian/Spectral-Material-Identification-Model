@@ -15,7 +15,7 @@ from agents.metals import FIGSHARE, MORE
 from . import alloy, phase
 
 DEV = ["in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged"]
-LATER = ["aa2024_chips", "b319_ce"]      # came in after the card was written; scored once, with nothing changed
+LATER = ["aa2024_chips", "b319_ce", "alcocrfeni_mo", "niti_etched", "cofeni_coating"]      # came in after the card was written; scored once, with nothing changed
 SECOND = list(MORE | FIGSHARE)           # the second search, scored once, with nothing changed
 ELEMENTS = {"w_hea": "Al Fe Co Cr Ni W", "femnsicu": "Fe Mn Si Cu", "martensitic_powder": "Fe Cr", "al_mo_nb_ti_zr": "Al Mo Nb Ti Zr", "cr_nb_ti_zr": "Cr Nb Ti Zr", "cr_nb_ti_zr_2": "Cr Nb Ti Zr"}    # known, but not their amounts
 TRUE_FAMILY = {  # what each alloy is, in the words of data/metal_families.csv
