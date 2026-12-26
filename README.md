@@ -11,6 +11,7 @@ python -m ident.identify --ir film.csv --dsc run.csv --mass 5.2 --rate 10 --exo 
 python -m ident.identify --powder pattern.xy --elements Ti,O
 python -m ident.identify --msms peaks.txt --precursor 195.0877     # mass spectra and NMR name a molecule
 python -m ident.identify --gcms peaks.txt --c13 "128.4 129.4 130.2 133.7 172.7" --h1 "8.12 7.62 7.48"
+python -m ident.identify --proposed "COC(=O)c1ccccc1" --c13 "167.1, 132.9, 130.2, 129.6, 128.4, 52.1" --h1 "8.04 (d, 2H), 7.55 (t, 1H), 7.43 (t, 2H), 3.91 (s, 3H)"     # does this structure agree?
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
 python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
@@ -48,6 +49,12 @@ python -m ident.build && python -m ident.near_infrared && python -m ident.figure
 ```
 
 Each job takes a config file and a seed and writes plain files to `results/`. On a cluster, set `MMI_SCHEDULER=slurm` (or `pbs`), `MMI_CPUS`, `MMI_HOURS` and `MMI_SETUP`, and give several seeds: `jobs/submit.sh jobs/configs/mixtures.yaml "0 1 2 3" --set series=500`. The scheduler lines are all in `jobs/submit.sh`.
+
+## Check a structure you made
+
+`python -m ident.structure SMILES --c13 LIST --h1 LIST --mz MASS` compares a proposed structure with measured spectra, signal by signal, for compounds that need not be in any library. It answers that the structure is consistent, that it doesn't fit, that another isomer fits better, or that it can't tell, and it names the close isomers the data don't rule out. `--instead SMILES` adds a structure to compare with, such as a side product. It works from the repository alone: `data/structure/` holds weights and limits, no spectra. How often it catches a wrong structure, and what it can't see: [reports/structure_card.md](reports/structure_card.md).
+
+To rebuild it: put the full NMRexp table and nmrshiftdb2's file in `data/raw/` (`python -m agents.molecules` reads the same two), then `python -m ident.shifts prepare`, `train` and `export`, then `python -m ident.structure_test setup`, `test`, `msms`, `double` and `card`. About two hours on four cores, most of it training.
 
 ## From a broken part to a report
 

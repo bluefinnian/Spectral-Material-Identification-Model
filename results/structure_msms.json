@@ -1,0 +1,16 @@
+{
+ "most similar real isomer": {
+  "n": 500,
+  "right_explains_more": 0.588,
+  "equal": 0.2,
+  "median_explained_right": 0.8900781511005811,
+  "median_explained_wrong": 0.7658996149681347
+ },
+ "random real isomer": {
+  "n": 500,
+  "right_explains_more": 0.722,
+  "equal": 0.096,
+  "median_explained_right": 0.8900781511005811,
+  "median_explained_wrong": 0.659787997386442
+ }
+}

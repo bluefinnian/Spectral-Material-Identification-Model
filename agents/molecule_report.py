@@ -146,7 +146,7 @@ def main():
     S = ["# Sources of the mass spectra and NMR spectra", "", "PubChem itself measured none of them: it shows what these and other contributors send in. "
          "The spectra were taken from the contributors' own open files.", "", "| source | title | by | licence | note |", "|---|---|---|---|---|"]
     S += [f"| [{k}]({s['url']}) | {s['title']} | {s['by']} | {s['licence_id']} | {s.get('note') or ''} |" for k, s in SOURCES.items()]
-    S += ["", "Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License.", "", "## Looked at, not used", ""] + [f"- **{k}**: {v}" for k, v in HELD.items()]
+    S += ["", "Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License.", "", 'The structure check (`ident/shifts.py`) learned from about half of the papers in the full NMRexp table of 3.37 million spectra; the corpus tables hold only the molecules other sources have too. No spectrum of it is in the repository.', "", "## Looked at, not used", ""] + [f"- **{k}**: {v}" for k, v in HELD.items()]
     (ROOT / "data/molecules/SOURCES.md").write_text("\n".join(S) + "\n")
     print("\n".join(L))
 

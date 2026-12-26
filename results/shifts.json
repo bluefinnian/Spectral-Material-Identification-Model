@@ -1,0 +1,21 @@
+{
+ "steps": 21528,
+ "training_samples": 707555,
+ "training_molecules": 648444,
+ "test_papers": 2421,
+ "test_molecules": 49245,
+ "13C": {
+  "signals": 438135,
+  "mean_error": 0.971998929977417,
+  "median_error": 0.3917083740234375,
+  "within_scale": 0.7129492051536627,
+  "p95": 3.052035522460937
+ },
+ "1H": {
+  "signals": 925712,
+  "mean_error": 0.09870254248380661,
+  "median_error": 0.048799991607666016,
+  "within_scale": 0.675311543979121,
+  "p95": 0.31352920532226447
+ }
+}

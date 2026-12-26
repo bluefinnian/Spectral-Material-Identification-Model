@@ -1,0 +1,979 @@
+{
+ "part": "test",
+ "cases": 4000,
+ "wrong_structures": 44794,
+ "by": {
+  "13C": {
+   "right": {
+    "doesnt_fit": 0.03025,
+    "another_better": 0.01425,
+    "cant_tell": 0.09175,
+    "not_settled": 0.37,
+    "consistent": 0.49375
+   },
+   "right_ranked_first_among_made": 0.85620743844945,
+   "made_isomers_per_case": 5.945783132530121,
+   "wrong": {
+    "a group missing": {
+     "n": 7547,
+     "doesnt_fit": 0.38863124420299455,
+     "passes_alone": 0.19597190936796077,
+     "right_one_preferred": 0.9689943023718034,
+     "clearly": 0.8371538359613091,
+     "clearly_wrong_way": 0.004902610308731946
+    },
+    "a group too many": {
+     "n": 7676,
+     "doesnt_fit": 0.25286607608129236,
+     "passes_alone": 0.1872068785825951,
+     "right_one_preferred": 0.9658676393955185,
+     "clearly": 0.758598228243877,
+     "clearly_wrong_way": 0.004689942678478374
+    },
+    "amide turned round": {
+     "n": 356,
+     "doesnt_fit": 0.39325842696629215,
+     "passes_alone": 0.16573033707865167,
+     "right_one_preferred": 0.952247191011236,
+     "clearly": 0.7893258426966292,
+     "clearly_wrong_way": 0.0
+    },
+    "ester turned round": {
+     "n": 1108,
+     "doesnt_fit": 0.5577617328519856,
+     "passes_alone": 0.05956678700361011,
+     "right_one_preferred": 0.9846570397111913,
+     "clearly": 0.927797833935018,
+     "clearly_wrong_way": 0.0036101083032490976
+    },
+    "most similar real isomer": {
+     "n": 3551,
+     "doesnt_fit": 0.7023373697549986,
+     "passes_alone": 0.07941424950718108,
+     "right_one_preferred": 0.9800056322162771,
+     "clearly": 0.9118558152633061,
+     "clearly_wrong_way": 0.005632216277105041
+    },
+    "moved on the ring": {
+     "n": 11413,
+     "doesnt_fit": 0.28896871988083767,
+     "passes_alone": 0.20625602383247174,
+     "right_one_preferred": 0.9459388416717778,
+     "clearly": 0.770524840094629,
+     "clearly_wrong_way": 0.011040042057303075
+    },
+    "moved to the next atom": {
+     "n": 9332,
+     "doesnt_fit": 0.26510930132876126,
+     "passes_alone": 0.22224603514787827,
+     "right_one_preferred": 0.9674239177025289,
+     "clearly": 0.7915773681954565,
+     "clearly_wrong_way": 0.003321903129018431
+    },
+    "random real isomer": {
+     "n": 3319,
+     "doesnt_fit": 0.9400421813799337,
+     "passes_alone": 0.010545344983428743,
+     "right_one_preferred": 0.9951792708647182,
+     "clearly": 0.9852365170231998,
+     "clearly_wrong_way": 0.0015064778547755348
+    },
+    "the other double-bond isomer": {
+     "n": 492,
+     "doesnt_fit": 0.03861788617886179,
+     "passes_alone": 0.7215447154471545,
+     "right_one_preferred": 0.8028455284552846,
+     "clearly": 0.18089430894308944,
+     "clearly_wrong_way": 0.0040650406504065045
+    }
+   }
+  },
+  "1H": {
+   "right": {
+    "doesnt_fit": 0.0245,
+    "another_better": 0.01125,
+    "cant_tell": 0.397,
+    "not_settled": 0.37075,
+    "consistent": 0.1965
+   },
+   "right_ranked_first_among_made": 0.712676794133054,
+   "made_isomers_per_case": 5.945783132530121,
+   "wrong": {
+    "a group missing": {
+     "n": 7547,
+     "doesnt_fit": 0.893467603021068,
+     "passes_alone": 0.0030475685702928317,
+     "right_one_preferred": 0.9358685570425335,
+     "clearly": 0.5844706505896383,
+     "clearly_wrong_way": 0.0071551609911223
+    },
+    "a group too many": {
+     "n": 7676,
+     "doesnt_fit": 0.9241792600312663,
+     "passes_alone": 0.0010422094841063053,
+     "right_one_preferred": 0.9342105263157895,
+     "clearly": 0.5315268368942158,
+     "clearly_wrong_way": 0.0011724856696195935
+    },
+    "amide turned round": {
+     "n": 356,
+     "doesnt_fit": 0.28651685393258425,
+     "passes_alone": 0.016853932584269662,
+     "right_one_preferred": 0.952247191011236,
+     "clearly": 0.6320224719101124,
+     "clearly_wrong_way": 0.0
+    },
+    "ester turned round": {
+     "n": 1108,
+     "doesnt_fit": 0.3628158844765343,
+     "passes_alone": 0.004512635379061372,
+     "right_one_preferred": 0.9756317689530686,
+     "clearly": 0.7617328519855595,
+     "clearly_wrong_way": 0.0009025270758122744
+    },
+    "most similar real isomer": {
+     "n": 3551,
+     "doesnt_fit": 0.5640664601520698,
+     "passes_alone": 0.046184173472261336,
+     "right_one_preferred": 0.9234018586313715,
+     "clearly": 0.7499295972965362,
+     "clearly_wrong_way": 0.008166713601802308
+    },
+    "moved on the ring": {
+     "n": 11413,
+     "doesnt_fit": 0.08306317357399456,
+     "passes_alone": 0.14045386839568913,
+     "right_one_preferred": 0.8880224305616402,
+     "clearly": 0.4458950319810742,
+     "clearly_wrong_way": 0.006133356698501708
+    },
+    "moved to the next atom": {
+     "n": 9332,
+     "doesnt_fit": 0.21624517788255465,
+     "passes_alone": 0.047363909129875696,
+     "right_one_preferred": 0.9247749678525503,
+     "clearly": 0.6454136305186455,
+     "clearly_wrong_way": 0.005679382768966995
+    },
+    "random real isomer": {
+     "n": 3319,
+     "doesnt_fit": 0.8611027417896957,
+     "passes_alone": 0.0036155468514612837,
+     "right_one_preferred": 0.9816209701717384,
+     "clearly": 0.9361253389575174,
+     "clearly_wrong_way": 0.0027116601385959627
+    },
+    "the other double-bond isomer": {
+     "n": 492,
+     "doesnt_fit": 0.046747967479674794,
+     "passes_alone": 0.27439024390243905,
+     "right_one_preferred": 0.7764227642276422,
+     "clearly": 0.2540650406504065,
+     "clearly_wrong_way": 0.0020325203252032522
+    }
+   }
+  },
+  "13C+1H": {
+   "right": {
+    "doesnt_fit": 0.022,
+    "another_better": 0.01225,
+    "cant_tell": 0.09125,
+    "not_settled": 0.27925,
+    "consistent": 0.59525
+   },
+   "right_ranked_first_among_made": 0.8902566788894709,
+   "made_isomers_per_case": 5.945783132530121,
+   "wrong": {
+    "a group missing": {
+     "n": 7547,
+     "doesnt_fit": 0.8949251358155559,
+     "passes_alone": 0.016297866702000795,
+     "right_one_preferred": 0.9825096064661455,
+     "clearly": 0.8890950046376044,
+     "clearly_wrong_way": 0.0033125745329269907
+    },
+    "a group too many": {
+     "n": 7676,
+     "doesnt_fit": 0.933559145388223,
+     "passes_alone": 0.009119332985930172,
+     "right_one_preferred": 0.9786347055758208,
+     "clearly": 0.8367639395518499,
+     "clearly_wrong_way": 0.0014330380406461698
+    },
+    "amide turned round": {
+     "n": 356,
+     "doesnt_fit": 0.38764044943820225,
+     "passes_alone": 0.10112359550561797,
+     "right_one_preferred": 0.9747191011235955,
+     "clearly": 0.8848314606741573,
+     "clearly_wrong_way": 0.0
+    },
+    "ester turned round": {
+     "n": 1108,
+     "doesnt_fit": 0.5424187725631769,
+     "passes_alone": 0.02527075812274368,
+     "right_one_preferred": 0.9864620938628159,
+     "clearly": 0.9593862815884476,
+     "clearly_wrong_way": 0.0018050541516245488
+    },
+    "most similar real isomer": {
+     "n": 3551,
+     "doesnt_fit": 0.6691072937200788,
+     "passes_alone": 0.08307519008729936,
+     "right_one_preferred": 0.9833849619825401,
+     "clearly": 0.9200225288651084,
+     "clearly_wrong_way": 0.0047873838355392846
+    },
+    "moved on the ring": {
+     "n": 11413,
+     "doesnt_fit": 0.15543678261631472,
+     "passes_alone": 0.2264084815561202,
+     "right_one_preferred": 0.9629370016647683,
+     "clearly": 0.8101288004906685,
+     "clearly_wrong_way": 0.005870498554280207
+    },
+    "moved to the next atom": {
+     "n": 9332,
+     "doesnt_fit": 0.28975567938276897,
+     "passes_alone": 0.15634376339477069,
+     "right_one_preferred": 0.9782468924132018,
+     "clearly": 0.8692670381483069,
+     "clearly_wrong_way": 0.0022503214744963567
+    },
+    "random real isomer": {
+     "n": 3319,
+     "doesnt_fit": 0.9391382946670684,
+     "passes_alone": 0.00783368484483278,
+     "right_one_preferred": 0.9966857487194938,
+     "clearly": 0.9852365170231998,
+     "clearly_wrong_way": 0.0006025911419102139
+    },
+    "the other double-bond isomer": {
+     "n": 492,
+     "doesnt_fit": 0.026422764227642278,
+     "passes_alone": 0.6788617886178862,
+     "right_one_preferred": 0.8252032520325203,
+     "clearly": 0.3313008130081301,
+     "clearly_wrong_way": 0.006097560975609756
+    }
+   }
+  }
+ },
+ "papers": 1648,
+ "subsets": {
+  "looks like a natural product": {
+   "part": "test",
+   "cases": 155,
+   "wrong_structures": 2009,
+   "by": {
+    "13C": {
+     "right": {
+      "doesnt_fit": 0.012903225806451613,
+      "another_better": 0.0064516129032258064,
+      "cant_tell": 0.08387096774193549,
+      "not_settled": 0.535483870967742,
+      "consistent": 0.36129032258064514
+     },
+     "right_ranked_first_among_made": 0.7755102040816326,
+     "made_isomers_per_case": 8.19047619047619,
+     "wrong": {
+      "a group missing": {
+       "n": 302,
+       "doesnt_fit": 0.33774834437086093,
+       "passes_alone": 0.2119205298013245,
+       "right_one_preferred": 0.9834437086092715,
+       "clearly": 0.7880794701986755,
+       "clearly_wrong_way": 0.006622516556291391
+      },
+      "a group too many": {
+       "n": 232,
+       "doesnt_fit": 0.23275862068965517,
+       "passes_alone": 0.1896551724137931,
+       "right_one_preferred": 0.9698275862068966,
+       "clearly": 0.7241379310344828,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 68,
+       "doesnt_fit": 0.23529411764705882,
+       "passes_alone": 0.2647058823529412,
+       "right_one_preferred": 0.9705882352941176,
+       "clearly": 0.8970588235294118,
+       "clearly_wrong_way": 0.014705882352941176
+      },
+      "most similar real isomer": {
+       "n": 140,
+       "doesnt_fit": 0.7785714285714286,
+       "passes_alone": 0.02142857142857143,
+       "right_one_preferred": 0.9857142857142858,
+       "clearly": 0.9642857142857143,
+       "clearly_wrong_way": 0.007142857142857143
+      },
+      "moved on the ring": {
+       "n": 131,
+       "doesnt_fit": 0.2900763358778626,
+       "passes_alone": 0.1984732824427481,
+       "right_one_preferred": 1.0,
+       "clearly": 0.9007633587786259,
+       "clearly_wrong_way": 0.0
+      },
+      "moved to the next atom": {
+       "n": 970,
+       "doesnt_fit": 0.16494845360824742,
+       "passes_alone": 0.3422680412371134,
+       "right_one_preferred": 0.9494845360824742,
+       "clearly": 0.7072164948453609,
+       "clearly_wrong_way": 0.003092783505154639
+      },
+      "random real isomer": {
+       "n": 131,
+       "doesnt_fit": 0.9847328244274809,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.9923664122137404,
+       "clearly": 0.9923664122137404,
+       "clearly_wrong_way": 0.0
+      }
+     }
+    },
+    "1H": {
+     "right": {
+      "doesnt_fit": 0.025806451612903226,
+      "another_better": 0.0,
+      "cant_tell": 0.45161290322580644,
+      "not_settled": 0.3870967741935484,
+      "consistent": 0.13548387096774195
+     },
+     "right_ranked_first_among_made": 0.6122448979591837,
+     "made_isomers_per_case": 8.19047619047619,
+     "wrong": {
+      "a group missing": {
+       "n": 302,
+       "doesnt_fit": 0.8509933774834437,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.9370860927152318,
+       "clearly": 0.5662251655629139,
+       "clearly_wrong_way": 0.009933774834437087
+      },
+      "a group too many": {
+       "n": 232,
+       "doesnt_fit": 0.7241379310344828,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.9525862068965517,
+       "clearly": 0.47413793103448276,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 68,
+       "doesnt_fit": 0.16176470588235295,
+       "passes_alone": 0.014705882352941176,
+       "right_one_preferred": 0.9852941176470589,
+       "clearly": 0.6176470588235294,
+       "clearly_wrong_way": 0.0
+      },
+      "most similar real isomer": {
+       "n": 140,
+       "doesnt_fit": 0.6714285714285714,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.9642857142857143,
+       "clearly": 0.8928571428571429,
+       "clearly_wrong_way": 0.0
+      },
+      "moved on the ring": {
+       "n": 131,
+       "doesnt_fit": 0.04580152671755725,
+       "passes_alone": 0.09923664122137404,
+       "right_one_preferred": 0.9389312977099237,
+       "clearly": 0.46564885496183206,
+       "clearly_wrong_way": 0.0
+      },
+      "moved to the next atom": {
+       "n": 970,
+       "doesnt_fit": 0.10309278350515463,
+       "passes_alone": 0.1268041237113402,
+       "right_one_preferred": 0.8597938144329897,
+       "clearly": 0.3958762886597938,
+       "clearly_wrong_way": 0.0010309278350515464
+      },
+      "random real isomer": {
+       "n": 131,
+       "doesnt_fit": 0.9312977099236641,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.9694656488549618,
+       "clearly": 0.9618320610687023,
+       "clearly_wrong_way": 0.007633587786259542
+      }
+     }
+    },
+    "13C+1H": {
+     "right": {
+      "doesnt_fit": 0.025806451612903226,
+      "another_better": 0.0,
+      "cant_tell": 0.12258064516129032,
+      "not_settled": 0.3741935483870968,
+      "consistent": 0.4774193548387097
+     },
+     "right_ranked_first_among_made": 0.8639455782312925,
+     "made_isomers_per_case": 8.19047619047619,
+     "wrong": {
+      "a group missing": {
+       "n": 302,
+       "doesnt_fit": 0.8509933774834437,
+       "passes_alone": 0.039735099337748346,
+       "right_one_preferred": 0.9933774834437086,
+       "clearly": 0.8874172185430463,
+       "clearly_wrong_way": 0.006622516556291391
+      },
+      "a group too many": {
+       "n": 232,
+       "doesnt_fit": 0.8060344827586207,
+       "passes_alone": 0.02586206896551724,
+       "right_one_preferred": 0.9741379310344828,
+       "clearly": 0.8232758620689655,
+       "clearly_wrong_way": 0.004310344827586207
+      },
+      "ester turned round": {
+       "n": 68,
+       "doesnt_fit": 0.25,
+       "passes_alone": 0.10294117647058823,
+       "right_one_preferred": 0.9852941176470589,
+       "clearly": 0.9117647058823529,
+       "clearly_wrong_way": 0.014705882352941176
+      },
+      "most similar real isomer": {
+       "n": 140,
+       "doesnt_fit": 0.8285714285714286,
+       "passes_alone": 0.007142857142857143,
+       "right_one_preferred": 0.9928571428571429,
+       "clearly": 0.9785714285714285,
+       "clearly_wrong_way": 0.0
+      },
+      "moved on the ring": {
+       "n": 131,
+       "doesnt_fit": 0.20610687022900764,
+       "passes_alone": 0.12213740458015267,
+       "right_one_preferred": 1.0,
+       "clearly": 0.9083969465648855,
+       "clearly_wrong_way": 0.0
+      },
+      "moved to the next atom": {
+       "n": 970,
+       "doesnt_fit": 0.19484536082474227,
+       "passes_alone": 0.3020618556701031,
+       "right_one_preferred": 0.9628865979381444,
+       "clearly": 0.7711340206185567,
+       "clearly_wrong_way": 0.002061855670103093
+      },
+      "random real isomer": {
+       "n": 131,
+       "doesnt_fit": 0.9770992366412213,
+       "passes_alone": 0.0,
+       "right_one_preferred": 1.0,
+       "clearly": 0.9923664122137404,
+       "clearly_wrong_way": 0.0
+      }
+     }
+    }
+   }
+  },
+  "more than 35 heavy atoms": {
+   "part": "test",
+   "cases": 310,
+   "wrong_structures": 4539,
+   "by": {
+    "13C": {
+     "right": {
+      "doesnt_fit": 0.035483870967741936,
+      "another_better": 0.04516129032258064,
+      "cant_tell": 0.24838709677419354,
+      "not_settled": 0.5064516129032258,
+      "consistent": 0.16451612903225807
+     },
+     "right_ranked_first_among_made": 0.6525974025974026,
+     "made_isomers_per_case": 10.019480519480519,
+     "wrong": {
+      "a group missing": {
+       "n": 578,
+       "doesnt_fit": 0.12629757785467127,
+       "passes_alone": 0.35813148788927335,
+       "right_one_preferred": 0.9048442906574394,
+       "clearly": 0.6747404844290658,
+       "clearly_wrong_way": 0.02768166089965398
+      },
+      "a group too many": {
+       "n": 608,
+       "doesnt_fit": 0.125,
+       "passes_alone": 0.24177631578947367,
+       "right_one_preferred": 0.9292763157894737,
+       "clearly": 0.6019736842105263,
+       "clearly_wrong_way": 0.01644736842105263
+      },
+      "amide turned round": {
+       "n": 77,
+       "doesnt_fit": 0.2077922077922078,
+       "passes_alone": 0.3246753246753247,
+       "right_one_preferred": 0.8701298701298701,
+       "clearly": 0.4935064935064935,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 155,
+       "doesnt_fit": 0.1870967741935484,
+       "passes_alone": 0.25806451612903225,
+       "right_one_preferred": 0.9419354838709677,
+       "clearly": 0.7806451612903226,
+       "clearly_wrong_way": 0.012903225806451613
+      },
+      "most similar real isomer": {
+       "n": 162,
+       "doesnt_fit": 0.5864197530864198,
+       "passes_alone": 0.1419753086419753,
+       "right_one_preferred": 0.9753086419753086,
+       "clearly": 0.7901234567901234,
+       "clearly_wrong_way": 0.0
+      },
+      "moved on the ring": {
+       "n": 1331,
+       "doesnt_fit": 0.1517655897821187,
+       "passes_alone": 0.2742299023290759,
+       "right_one_preferred": 0.8842975206611571,
+       "clearly": 0.6273478587528174,
+       "clearly_wrong_way": 0.02629601803155522
+      },
+      "moved to the next atom": {
+       "n": 1485,
+       "doesnt_fit": 0.10303030303030303,
+       "passes_alone": 0.3447811447811448,
+       "right_one_preferred": 0.938047138047138,
+       "clearly": 0.6316498316498317,
+       "clearly_wrong_way": 0.006060606060606061
+      },
+      "random real isomer": {
+       "n": 105,
+       "doesnt_fit": 0.819047619047619,
+       "passes_alone": 0.02857142857142857,
+       "right_one_preferred": 1.0,
+       "clearly": 0.9619047619047619,
+       "clearly_wrong_way": 0.0
+      }
+     }
+    },
+    "1H": {
+     "right": {
+      "doesnt_fit": 0.041935483870967745,
+      "another_better": 0.03225806451612903,
+      "cant_tell": 0.7,
+      "not_settled": 0.1774193548387097,
+      "consistent": 0.04838709677419355
+     },
+     "right_ranked_first_among_made": 0.4707792207792208,
+     "made_isomers_per_case": 10.019480519480519,
+     "wrong": {
+      "a group missing": {
+       "n": 578,
+       "doesnt_fit": 0.828719723183391,
+       "passes_alone": 0.005190311418685121,
+       "right_one_preferred": 0.8546712802768166,
+       "clearly": 0.3875432525951557,
+       "clearly_wrong_way": 0.010380622837370242
+      },
+      "a group too many": {
+       "n": 608,
+       "doesnt_fit": 0.7894736842105263,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.84375,
+       "clearly": 0.38980263157894735,
+       "clearly_wrong_way": 0.001644736842105263
+      },
+      "amide turned round": {
+       "n": 77,
+       "doesnt_fit": 0.09090909090909091,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.935064935064935,
+       "clearly": 0.4025974025974026,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 155,
+       "doesnt_fit": 0.0967741935483871,
+       "passes_alone": 0.0,
+       "right_one_preferred": 0.9225806451612903,
+       "clearly": 0.5935483870967742,
+       "clearly_wrong_way": 0.0
+      },
+      "most similar real isomer": {
+       "n": 162,
+       "doesnt_fit": 0.41975308641975306,
+       "passes_alone": 0.030864197530864196,
+       "right_one_preferred": 0.8580246913580247,
+       "clearly": 0.6851851851851852,
+       "clearly_wrong_way": 0.012345679012345678
+      },
+      "moved on the ring": {
+       "n": 1331,
+       "doesnt_fit": 0.056348610067618335,
+       "passes_alone": 0.0946656649135988,
+       "right_one_preferred": 0.850488354620586,
+       "clearly": 0.35612321562734783,
+       "clearly_wrong_way": 0.008264462809917356
+      },
+      "moved to the next atom": {
+       "n": 1485,
+       "doesnt_fit": 0.09562289562289562,
+       "passes_alone": 0.06397306397306397,
+       "right_one_preferred": 0.8538720538720539,
+       "clearly": 0.42828282828282827,
+       "clearly_wrong_way": 0.008754208754208754
+      },
+      "random real isomer": {
+       "n": 105,
+       "doesnt_fit": 0.638095238095238,
+       "passes_alone": 0.009523809523809525,
+       "right_one_preferred": 0.9047619047619048,
+       "clearly": 0.8,
+       "clearly_wrong_way": 0.0380952380952381
+      }
+     }
+    },
+    "13C+1H": {
+     "right": {
+      "doesnt_fit": 0.02258064516129032,
+      "another_better": 0.03870967741935484,
+      "cant_tell": 0.2806451612903226,
+      "not_settled": 0.432258064516129,
+      "consistent": 0.22580645161290322
+     },
+     "right_ranked_first_among_made": 0.685064935064935,
+     "made_isomers_per_case": 10.019480519480519,
+     "wrong": {
+      "a group missing": {
+       "n": 578,
+       "doesnt_fit": 0.773356401384083,
+       "passes_alone": 0.029411764705882353,
+       "right_one_preferred": 0.9446366782006921,
+       "clearly": 0.7335640138408305,
+       "clearly_wrong_way": 0.01384083044982699
+      },
+      "a group too many": {
+       "n": 608,
+       "doesnt_fit": 0.7993421052631579,
+       "passes_alone": 0.024671052631578948,
+       "right_one_preferred": 0.9407894736842105,
+       "clearly": 0.6578947368421053,
+       "clearly_wrong_way": 0.006578947368421052
+      },
+      "amide turned round": {
+       "n": 77,
+       "doesnt_fit": 0.11688311688311688,
+       "passes_alone": 0.2857142857142857,
+       "right_one_preferred": 0.922077922077922,
+       "clearly": 0.7142857142857143,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 155,
+       "doesnt_fit": 0.2064516129032258,
+       "passes_alone": 0.08387096774193549,
+       "right_one_preferred": 0.9354838709677419,
+       "clearly": 0.864516129032258,
+       "clearly_wrong_way": 0.0
+      },
+      "most similar real isomer": {
+       "n": 162,
+       "doesnt_fit": 0.6172839506172839,
+       "passes_alone": 0.14814814814814814,
+       "right_one_preferred": 0.9814814814814815,
+       "clearly": 0.8209876543209876,
+       "clearly_wrong_way": 0.0
+      },
+      "moved on the ring": {
+       "n": 1331,
+       "doesnt_fit": 0.10743801652892562,
+       "passes_alone": 0.2772351615326822,
+       "right_one_preferred": 0.9211119459053343,
+       "clearly": 0.66190833959429,
+       "clearly_wrong_way": 0.009767092411720512
+      },
+      "moved to the next atom": {
+       "n": 1485,
+       "doesnt_fit": 0.1420875420875421,
+       "passes_alone": 0.2579124579124579,
+       "right_one_preferred": 0.9441077441077441,
+       "clearly": 0.731986531986532,
+       "clearly_wrong_way": 0.0047138047138047135
+      },
+      "random real isomer": {
+       "n": 105,
+       "doesnt_fit": 0.8285714285714286,
+       "passes_alone": 0.01904761904761905,
+       "right_one_preferred": 0.9904761904761905,
+       "clearly": 0.9523809523809523,
+       "clearly_wrong_way": 0.0
+      }
+     }
+    }
+   }
+  },
+  "up to 20 heavy atoms": {
+   "part": "test",
+   "cases": 1666,
+   "wrong_structures": 16304,
+   "by": {
+    "13C": {
+     "right": {
+      "doesnt_fit": 0.027611044417767107,
+      "another_better": 0.006602641056422569,
+      "cant_tell": 0.056422569027611044,
+      "not_settled": 0.2653061224489796,
+      "consistent": 0.6440576230492197
+     },
+     "right_ranked_first_among_made": 0.9166123778501629,
+     "made_isomers_per_case": 4.526384364820847,
+     "wrong": {
+      "a group missing": {
+       "n": 3112,
+       "doesnt_fit": 0.5571979434447301,
+       "passes_alone": 0.1224293059125964,
+       "right_one_preferred": 0.9820051413881749,
+       "clearly": 0.8846401028277635,
+       "clearly_wrong_way": 0.003213367609254499
+      },
+      "a group too many": {
+       "n": 3102,
+       "doesnt_fit": 0.3787878787878788,
+       "passes_alone": 0.14184397163120568,
+       "right_one_preferred": 0.9842037395228884,
+       "clearly": 0.8272082527401676,
+       "clearly_wrong_way": 0.0006447453255963894
+      },
+      "amide turned round": {
+       "n": 96,
+       "doesnt_fit": 0.5208333333333334,
+       "passes_alone": 0.10416666666666667,
+       "right_one_preferred": 0.9895833333333334,
+       "clearly": 0.8854166666666666,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 266,
+       "doesnt_fit": 0.7744360902255639,
+       "passes_alone": 0.011278195488721804,
+       "right_one_preferred": 0.9849624060150376,
+       "clearly": 0.9624060150375939,
+       "clearly_wrong_way": 0.0037593984962406013
+      },
+      "most similar real isomer": {
+       "n": 1595,
+       "doesnt_fit": 0.7341692789968652,
+       "passes_alone": 0.05454545454545454,
+       "right_one_preferred": 0.9887147335423198,
+       "clearly": 0.9385579937304075,
+       "clearly_wrong_way": 0.0025078369905956114
+      },
+      "moved on the ring": {
+       "n": 3573,
+       "doesnt_fit": 0.44080604534005036,
+       "passes_alone": 0.13965855023789533,
+       "right_one_preferred": 0.9666946543520851,
+       "clearly": 0.8443884690736077,
+       "clearly_wrong_way": 0.005877413937867338
+      },
+      "moved to the next atom": {
+       "n": 2827,
+       "doesnt_fit": 0.38627520339582594,
+       "passes_alone": 0.14043155288291476,
+       "right_one_preferred": 0.9770074283692961,
+       "clearly": 0.8751326494517156,
+       "clearly_wrong_way": 0.003537318712415989
+      },
+      "random real isomer": {
+       "n": 1547,
+       "doesnt_fit": 0.9502262443438914,
+       "passes_alone": 0.005817711700064641,
+       "right_one_preferred": 0.9961215255332903,
+       "clearly": 0.9883645765998708,
+       "clearly_wrong_way": 0.001292824822236587
+      },
+      "the other double-bond isomer": {
+       "n": 186,
+       "doesnt_fit": 0.03763440860215054,
+       "passes_alone": 0.6935483870967742,
+       "right_one_preferred": 0.8655913978494624,
+       "clearly": 0.2849462365591398,
+       "clearly_wrong_way": 0.010752688172043012
+      }
+     }
+    },
+    "1H": {
+     "right": {
+      "doesnt_fit": 0.022809123649459785,
+      "another_better": 0.003601440576230492,
+      "cant_tell": 0.2653061224489796,
+      "not_settled": 0.40036014405762305,
+      "consistent": 0.3079231692677071
+     },
+     "right_ranked_first_among_made": 0.8058631921824104,
+     "made_isomers_per_case": 4.526384364820847,
+     "wrong": {
+      "a group missing": {
+       "n": 3112,
+       "doesnt_fit": 0.9203084832904884,
+       "passes_alone": 0.003213367609254499,
+       "right_one_preferred": 0.9611182519280206,
+       "clearly": 0.6687017994858612,
+       "clearly_wrong_way": 0.005462724935732648
+      },
+      "a group too many": {
+       "n": 3102,
+       "doesnt_fit": 0.9303675048355899,
+       "passes_alone": 0.0016118633139909735,
+       "right_one_preferred": 0.968407479045777,
+       "clearly": 0.6179883945841392,
+       "clearly_wrong_way": 0.0009671179883945841
+      },
+      "amide turned round": {
+       "n": 96,
+       "doesnt_fit": 0.4270833333333333,
+       "passes_alone": 0.041666666666666664,
+       "right_one_preferred": 0.9583333333333334,
+       "clearly": 0.6875,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 266,
+       "doesnt_fit": 0.5601503759398496,
+       "passes_alone": 0.007518796992481203,
+       "right_one_preferred": 0.981203007518797,
+       "clearly": 0.8233082706766918,
+       "clearly_wrong_way": 0.0
+      },
+      "most similar real isomer": {
+       "n": 1595,
+       "doesnt_fit": 0.5868338557993731,
+       "passes_alone": 0.05141065830721003,
+       "right_one_preferred": 0.9467084639498433,
+       "clearly": 0.7780564263322884,
+       "clearly_wrong_way": 0.0018808777429467085
+      },
+      "moved on the ring": {
+       "n": 3573,
+       "doesnt_fit": 0.12398544640358243,
+       "passes_alone": 0.14133781136300028,
+       "right_one_preferred": 0.9216344808284355,
+       "clearly": 0.5348446683459278,
+       "clearly_wrong_way": 0.0025188916876574307
+      },
+      "moved to the next atom": {
+       "n": 2827,
+       "doesnt_fit": 0.3180049522461974,
+       "passes_alone": 0.04386275203395826,
+       "right_one_preferred": 0.9554297842235585,
+       "clearly": 0.7180756986204457,
+       "clearly_wrong_way": 0.0021223912274495934
+      },
+      "random real isomer": {
+       "n": 1547,
+       "doesnt_fit": 0.8765352294764059,
+       "passes_alone": 0.005171299288946348,
+       "right_one_preferred": 0.9922430510665805,
+       "clearly": 0.9437621202327084,
+       "clearly_wrong_way": 0.0
+      },
+      "the other double-bond isomer": {
+       "n": 186,
+       "doesnt_fit": 0.06451612903225806,
+       "passes_alone": 0.26881720430107525,
+       "right_one_preferred": 0.8440860215053764,
+       "clearly": 0.3548387096774194,
+       "clearly_wrong_way": 0.0
+      }
+     }
+    },
+    "13C+1H": {
+     "right": {
+      "doesnt_fit": 0.02040816326530612,
+      "another_better": 0.005402160864345739,
+      "cant_tell": 0.04921968787515006,
+      "not_settled": 0.17346938775510204,
+      "consistent": 0.751500600240096
+     },
+     "right_ranked_first_among_made": 0.949185667752443,
+     "made_isomers_per_case": 4.526384364820847,
+     "wrong": {
+      "a group missing": {
+       "n": 3112,
+       "doesnt_fit": 0.9232005141388174,
+       "passes_alone": 0.011246786632390746,
+       "right_one_preferred": 0.9897172236503856,
+       "clearly": 0.9338046272493573,
+       "clearly_wrong_way": 0.003213367609254499
+      },
+      "a group too many": {
+       "n": 3102,
+       "doesnt_fit": 0.950354609929078,
+       "passes_alone": 0.00548033526756931,
+       "right_one_preferred": 0.9945196647324307,
+       "clearly": 0.9045776918117344,
+       "clearly_wrong_way": 0.0003223726627981947
+      },
+      "amide turned round": {
+       "n": 96,
+       "doesnt_fit": 0.5520833333333334,
+       "passes_alone": 0.052083333333333336,
+       "right_one_preferred": 0.9895833333333334,
+       "clearly": 0.9479166666666666,
+       "clearly_wrong_way": 0.0
+      },
+      "ester turned round": {
+       "n": 266,
+       "doesnt_fit": 0.7330827067669173,
+       "passes_alone": 0.011278195488721804,
+       "right_one_preferred": 0.9887218045112782,
+       "clearly": 0.9736842105263158,
+       "clearly_wrong_way": 0.0037593984962406013
+      },
+      "most similar real isomer": {
+       "n": 1595,
+       "doesnt_fit": 0.6783699059561129,
+       "passes_alone": 0.05642633228840126,
+       "right_one_preferred": 0.9937304075235109,
+       "clearly": 0.94858934169279,
+       "clearly_wrong_way": 0.0012539184952978057
+      },
+      "moved on the ring": {
+       "n": 3573,
+       "doesnt_fit": 0.21578505457598657,
+       "passes_alone": 0.1533725160929191,
+       "right_one_preferred": 0.9792891127903722,
+       "clearly": 0.887489504617968,
+       "clearly_wrong_way": 0.003918275958578225
+      },
+      "moved to the next atom": {
+       "n": 2827,
+       "doesnt_fit": 0.4357976653696498,
+       "passes_alone": 0.0926777502652989,
+       "right_one_preferred": 0.9886805801202688,
+       "clearly": 0.9243013795542978,
+       "clearly_wrong_way": 0.0010611956137247967
+      },
+      "random real isomer": {
+       "n": 1547,
+       "doesnt_fit": 0.940530058177117,
+       "passes_alone": 0.006464124111182934,
+       "right_one_preferred": 0.9980607627666451,
+       "clearly": 0.9909502262443439,
+       "clearly_wrong_way": 0.0006464124111182935
+      },
+      "the other double-bond isomer": {
+       "n": 186,
+       "doesnt_fit": 0.021505376344086023,
+       "passes_alone": 0.6720430107526881,
+       "right_one_preferred": 0.9354838709677419,
+       "clearly": 0.46236559139784944,
+       "clearly_wrong_way": 0.010752688172043012
+      }
+     }
+    }
+   }
+  }
+ }
+}
