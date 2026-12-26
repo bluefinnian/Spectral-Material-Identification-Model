@@ -7795,3 +7795,28 @@ treat_polymers:94194af95ca6954cc71f,train,treat_polymers,treat_polymers,"Raman m
 treat_polymers:5839fc4bd2b18ad79c4b,train,treat_polymers,treat_polymers,"Raman microscope, 532 nm (microplastic treatment study)",treat_polymers/TPU H2O2 Fe uncooled 3,PU,False
 treat_polymers:89823ca8f22c09d26fa3,train,treat_polymers,treat_polymers,"Raman microscope, 532 nm (microplastic treatment study)",treat_polymers/TPU KOH + NaClO 2,PU,False
 treat_polymers:2588be8306087bec1ec5,train,treat_polymers,treat_polymers,"Raman microscope, 532 nm (microplastic treatment study)",treat_polymers/TPU KOH + NaClO 3,PU,False
+wood_pine_raman:361d3ad3b782ab014d45,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 00,wood,True
+wood_pine_raman:8552c0eba1f750fd7e86,test,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 01,wood,True
+wood_pine_raman:c4e9eed0847a5114e7d4,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 02,wood,True
+wood_pine_raman:436a8ce0dab19a586a01,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 03,wood,True
+wood_pine_raman:9477c3f29ff81e2e3ccd,test,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 04,wood,True
+wood_pine_raman:7250cd51f22efbdbb887,test,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 10,wood,True
+wood_pine_raman:1e48c26efb568bff3fdb,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 11,wood,True
+wood_pine_raman:bc280c79e354f0502c34,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 12,wood,True
+wood_pine_raman:ad32266353c8f80ceacd,test,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 13,wood,True
+wood_pine_raman:664798e4edad7e764b47,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 14,wood,True
+wood_pine_raman:037e645bf2e01e7d7981,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 20,wood,True
+wood_pine_raman:42efc6098d8ab0963e3a,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 21,wood,True
+wood_pine_raman:4628188daffae347a0ad,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 22,wood,True
+wood_pine_raman:3e2dede21ff3269baa6d,test,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 23,wood,True
+wood_pine_raman:480219febd3b08780087,test,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 24,wood,True
+wood_pine_raman:40152392495d82aff4d9,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 30,wood,True
+wood_pine_raman:2a62db5ff0fe858dee67,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 31,wood,True
+wood_pine_raman:7f8ab980601e8a04cc0d,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 32,wood,True
+wood_pine_raman:d23134f62d42c9c9628e,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 33,wood,True
+wood_pine_raman:07068613c90c2cc80aa6,validation,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 34,wood,True
+wood_pine_raman:3c97ac947950105b950e,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 40,wood,True
+wood_pine_raman:6ea155d720c00e859f70,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 41,wood,True
+wood_pine_raman:9083acf801069bf85191,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 42,wood,True
+wood_pine_raman:ca346252665505edfa00,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 43,wood,True
+wood_pine_raman:367591cfa91ee274019e,validation,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 44,wood,True

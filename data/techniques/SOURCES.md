@@ -68,6 +68,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [cer_mxene_ti3c2](https://doi.org/10.5281/zenodo.22080920) | UV-Vis and XPS added in version 6.  | Rameel, Muhammad Imran; Monastyreckis, Gediminas; Oliveira, Filipa M.; Wu, Bing; Šturala, Jiří; Mazánek, Vlastimil; Sofer, Zdeněk; Zeleniakiene, Daiva | CC-BY-4.0 | yes |
 | [cer_srtio3_ga](https://doi.org/10.5281/zenodo.17324613) | UV-Vis added in version 6.  | Bhattacharyya, Dikshita; Shani, Baliana; Holmes-Gentle, Isaac; Martinez, Gerardo; McLachlan, Martyn; SERIANI, Nicola; Steier, Ludmilla | CC-BY-4.0 | yes |
 | [cer_yag_cr](https://doi.org/10.5281/zenodo.15790037) | UV-Vis added in version 6.  | Chaika, Mykhailo | CC-BY-4.0 | yes |
+| [epoxy_pes_scidb](https://doi.org/10.57760/sciencedb.j00125.00036) | DMA added in version 6.  | 武荣鹏; 张寿春 | CC-BY-NC-ND-4.0 | no |
 | [ldpe_modifiers](https://doi.org/10.18150/JDUM3G) | DMA and SAXS added in version 6.  | Safandowska, Makarewicz, Rozanski | CC0-1.0 | yes |
 | [libs_coupons](https://doi.org/10.17632/m93gd27cdj.1) | Atomic emission, LIBS added in version 6.  | McMillan, Nancy | cc-by-nc-3.0 | no |
 | [myrcene_vitrimer](https://doi.org/10.5683/SP3/0ZYXDP) | DMA added in version 6.  | Maric, Milan; Chong Yang Du | CC-BY-NC-ND-4.0 | no |

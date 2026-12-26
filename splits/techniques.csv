@@ -16857,256 +16857,261 @@ sbr_membrane_dma-00002,DMA,KFB Polska,False,train
 myrcene_vitrimer-00000,DMA,McGill University,False,train
 myrcene_vitrimer-00001,DMA,McGill University,False,train
 myrcene_vitrimer-00002,DMA,McGill University,False,test
+epoxy_pes_scidb-00000,DMA,"Wu and Zhang, toughened epoxy study (?)",True,train
+epoxy_pes_scidb-00001,DMA,"Wu and Zhang, toughened epoxy study (?)",False,train
+epoxy_pes_scidb-00002,DMA,"Wu and Zhang, toughened epoxy study (?)",False,train
+epoxy_pes_scidb-00003,DMA,"Wu and Zhang, toughened epoxy study (?)",False,train
+epoxy_pes_scidb-00004,DMA,"Wu and Zhang, toughened epoxy study (?)",False,train
 dma_pbat_lignin-00000,DMA,Lodz (Galeski),False,train
 dma_pbat_lignin-00001,DMA,Lodz (Galeski),False,train
-dma_pbat_lignin-00002,DMA,Lodz (Galeski),False,train
+dma_pbat_lignin-00002,DMA,Lodz (Galeski),False,validation
 dma_pbat_lignin-00003,DMA,Lodz (Galeski),False,train
 dma_pbat_lignin-00004,DMA,Lodz (Galeski),False,train
 dma_pbat_lignin-00005,DMA,Lodz (Galeski),False,train
-dma_ldpe_modifiers-00023,DMA,Lodz (Rozanski),True,train
-dma_ldpe_modifiers-00024,DMA,Lodz (Rozanski),True,validation
+dma_ldpe_modifiers-00023,DMA,Lodz (Rozanski),True,test
+dma_ldpe_modifiers-00024,DMA,Lodz (Rozanski),True,test
 dma_ldpe_modifiers-00025,DMA,Lodz (Rozanski),True,train
 dma_ldpe_modifiers-00026,DMA,Lodz (Rozanski),True,train
 dma_ldpe_modifiers-00027,DMA,Lodz (Rozanski),True,train
 dma_ldpe_modifiers-00028,DMA,Lodz (Rozanski),True,test
-dma_ldpe_modifiers-00029,DMA,Lodz (Rozanski),True,test
+dma_ldpe_modifiers-00029,DMA,Lodz (Rozanski),True,train
 dma_ldpe_modifiers-00030,DMA,Lodz (Rozanski),True,train
 dma_ldpe_modifiers-00031,DMA,Lodz (Rozanski),True,train
 dma_ldpe_modifiers-00032,DMA,Lodz (Rozanski),True,train
-dma_ldpe_modifiers-00033,DMA,Lodz (Rozanski),True,test
-dma_pla_biopa-00034,DMA,Lodz (Hosseinnezhad),True,train
-dma_pla_biopa-00035,DMA,Lodz (Hosseinnezhad),True,train
+dma_ldpe_modifiers-00033,DMA,Lodz (Rozanski),True,train
+dma_pla_biopa-00034,DMA,Lodz (Hosseinnezhad),True,test
+dma_pla_biopa-00035,DMA,Lodz (Hosseinnezhad),True,test
 dma_pla_biopa-00036,DMA,Lodz (Hosseinnezhad),True,train
-nrel_ega-00000,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00001,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00002,"Evolved gas, weight curve",NREL,False,test
-nrel_ega-00003,"Evolved gas, infrared",NREL,False,test
-nrel_ega-00004,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00005,"Evolved gas, weight curve",NREL,False,test
-nrel_ega-00006,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00000,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00001,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00002,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00003,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00004,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00005,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00006,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00007,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00008,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00009,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00008,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00009,"Evolved gas, infrared",NREL,False,validation
 nrel_ega-00010,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00011,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00011,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00012,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00013,"Evolved gas, weight curve",NREL,False,test
-nrel_ega-00014,"Evolved gas, infrared",NREL,False,validation
+nrel_ega-00013,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00014,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00015,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00016,"Evolved gas, weight curve",NREL,False,test
+nrel_ega-00016,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00017,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00018,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00018,"Evolved gas, weight curve",NREL,False,validation
 nrel_ega-00019,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00020,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00021,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00022,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00023,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00021,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00022,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00023,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00024,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00025,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00026,"Evolved gas, infrared",NREL,False,validation
-nrel_ega-00027,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00026,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00027,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00028,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00029,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00030,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00031,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00032,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00033,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00033,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00034,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00035,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00035,"Evolved gas, infrared",NREL,False,validation
 nrel_ega-00036,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00037,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00038,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00037,"Evolved gas, infrared",NREL,False,validation
+nrel_ega-00038,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00039,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00040,"Evolved gas, infrared",NREL,False,validation
+nrel_ega-00040,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00041,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00042,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00042,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00043,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00044,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00044,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00045,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00046,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00047,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00047,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00048,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00049,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00049,"Evolved gas, infrared",NREL,False,validation
 nrel_ega-00050,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00051,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00051,"Evolved gas, weight curve",NREL,False,validation
 nrel_ega-00052,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00053,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00054,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00054,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00055,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00056,"Evolved gas, infrared",NREL,False,validation
-nrel_ega-00057,"Evolved gas, weight curve",NREL,False,test
+nrel_ega-00056,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00057,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00058,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00059,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00060,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00059,"Evolved gas, infrared",NREL,False,validation
+nrel_ega-00060,"Evolved gas, weight curve",NREL,False,test
 nrel_ega-00061,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00062,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00063,"Evolved gas, weight curve",NREL,False,train
+nrel_ega-00063,"Evolved gas, weight curve",NREL,False,validation
 nrel_ega-00064,"Evolved gas, infrared",NREL,False,validation
-nrel_ega-00065,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00065,"Evolved gas, infrared",NREL,False,validation
 nrel_ega-00066,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00067,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00068,"Evolved gas, infrared",NREL,False,validation
+nrel_ega-00067,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00068,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00069,"Evolved gas, infrared",NREL,False,validation
-nrel_ega-00070,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00070,"Evolved gas, weight curve",NREL,False,test
 nrel_ega-00071,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00072,"Evolved gas, infrared",NREL,False,validation
-nrel_ega-00073,"Evolved gas, infrared",NREL,False,test
-nrel_ega-00074,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00072,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00073,"Evolved gas, infrared",NREL,False,train
+nrel_ega-00074,"Evolved gas, weight curve",NREL,False,train
 nrel_ega-00075,"Evolved gas, infrared",NREL,False,test
 nrel_ega-00076,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00077,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00077,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00078,"Evolved gas, infrared",NREL,False,train
-nrel_ega-00079,"Evolved gas, weight curve",NREL,False,train
-nrel_ega-00080,"Evolved gas, infrared",NREL,False,test
+nrel_ega-00079,"Evolved gas, weight curve",NREL,False,validation
+nrel_ega-00080,"Evolved gas, infrared",NREL,False,train
 nrel_ega-00081,"Evolved gas, weight curve",NREL,False,train
 kern2019-00000,"ToF-SIMS, positive ions",Giessen (Kern),False,train
 kern2019-00001,"ToF-SIMS, negative ions",Giessen (Kern),False,train
-kern2019-00002,"ToF-SIMS, positive ions",Giessen (Kern),False,validation
+kern2019-00002,"ToF-SIMS, positive ions",Giessen (Kern),False,train
 kern2019-00003,"ToF-SIMS, negative ions",Giessen (Kern),False,train
 kern2019-00004,"ToF-SIMS, positive ions",Giessen (Kern),False,train
 kern2019-00005,"ToF-SIMS, negative ions",Giessen (Kern),False,train
 kern2019-00006,"ToF-SIMS, positive ions",Giessen (Kern),False,train
 kern2019-00007,"ToF-SIMS, negative ions",Giessen (Kern),False,train
-kern2019-00008,"ToF-SIMS, positive ions",Giessen (Kern),True,train
+kern2019-00008,"ToF-SIMS, positive ions",Giessen (Kern),True,test
 kern2019-00009,"ToF-SIMS, negative ions",Giessen (Kern),False,train
-kern2019-00010,"ToF-SIMS, positive ions",Giessen (Kern),True,train
-kern2019-00011,"ToF-SIMS, negative ions",Giessen (Kern),False,train
+kern2019-00010,"ToF-SIMS, positive ions",Giessen (Kern),True,test
+kern2019-00011,"ToF-SIMS, negative ions",Giessen (Kern),False,test
 kern2019-00012,"ToF-SIMS, positive ions",Giessen (Kern),True,train
-kern2019-00013,"ToF-SIMS, negative ions",Giessen (Kern),False,test
+kern2019-00013,"ToF-SIMS, negative ions",Giessen (Kern),False,train
 kern2019-00014,"ToF-SIMS, positive ions",Giessen (Kern),False,train
-kern2019-00015,"ToF-SIMS, negative ions",Giessen (Kern),False,test
+kern2019-00015,"ToF-SIMS, negative ions",Giessen (Kern),False,train
 kern2019-00016,"ToF-SIMS, positive ions",Giessen (Kern),False,test
 kern2019-00017,"ToF-SIMS, negative ions",Giessen (Kern),False,train
-kern2019-00018,"ToF-SIMS, positive ions",Giessen (Kern),True,train
+kern2019-00018,"ToF-SIMS, positive ions",Giessen (Kern),True,validation
 kern2019-00019,"ToF-SIMS, negative ions",Giessen (Kern),False,train
 kern2019-00020,"ToF-SIMS, positive ions",Giessen (Kern),True,train
-kern2019-00021,"ToF-SIMS, negative ions",Giessen (Kern),False,test
-kern2019-00022,"ToF-SIMS, positive ions",Giessen (Kern),True,train
-kern2019-00023,"ToF-SIMS, negative ions",Giessen (Kern),False,validation
-kern2019-00024,"ToF-SIMS, positive ions",Giessen (Kern),False,train
+kern2019-00021,"ToF-SIMS, negative ions",Giessen (Kern),False,validation
+kern2019-00022,"ToF-SIMS, positive ions",Giessen (Kern),True,test
+kern2019-00023,"ToF-SIMS, negative ions",Giessen (Kern),False,train
+kern2019-00024,"ToF-SIMS, positive ions",Giessen (Kern),False,test
 kern2019-00025,"ToF-SIMS, negative ions",Giessen (Kern),False,train
-kern2019-00026,"ToF-SIMS, positive ions",Giessen (Kern),False,validation
-kern2019-00027,"ToF-SIMS, negative ions",Giessen (Kern),False,test
+kern2019-00026,"ToF-SIMS, positive ions",Giessen (Kern),False,train
+kern2019-00027,"ToF-SIMS, negative ions",Giessen (Kern),False,train
 abmayr2006-00000,"ToF-SIMS, positive ions",Abmayr,True,train
-abmayr2006-00001,"ToF-SIMS, positive ions",Abmayr,True,test
-abmayr2006-00002,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00003,"ToF-SIMS, positive ions",Abmayr,False,train
+abmayr2006-00001,"ToF-SIMS, positive ions",Abmayr,True,train
+abmayr2006-00002,"ToF-SIMS, positive ions",Abmayr,False,validation
+abmayr2006-00003,"ToF-SIMS, positive ions",Abmayr,False,test
 abmayr2006-00004,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00005,"ToF-SIMS, positive ions",Abmayr,False,train
+abmayr2006-00005,"ToF-SIMS, positive ions",Abmayr,False,test
 abmayr2006-00006,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00007,"ToF-SIMS, positive ions",Abmayr,False,validation
-abmayr2006-00008,"ToF-SIMS, positive ions",Abmayr,False,test
+abmayr2006-00007,"ToF-SIMS, positive ions",Abmayr,False,test
+abmayr2006-00008,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00009,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00010,"ToF-SIMS, positive ions",Abmayr,False,test
+abmayr2006-00010,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00011,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00012,"ToF-SIMS, positive ions",Abmayr,False,test
+abmayr2006-00012,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00013,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00014,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00015,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00016,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00017,"ToF-SIMS, positive ions",Abmayr,False,train
 abmayr2006-00018,"ToF-SIMS, positive ions",Abmayr,True,train
-abmayr2006-00019,"ToF-SIMS, positive ions",Abmayr,False,train
+abmayr2006-00019,"ToF-SIMS, positive ions",Abmayr,False,test
 abmayr2006-00020,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00021,"ToF-SIMS, positive ions",Abmayr,False,train
+abmayr2006-00021,"ToF-SIMS, positive ions",Abmayr,False,test
 abmayr2006-00022,"ToF-SIMS, positive ions",Abmayr,False,train
-abmayr2006-00023,"ToF-SIMS, positive ions",Abmayr,True,train
-abmayr2006-00024,"ToF-SIMS, positive ions",Abmayr,True,test
+abmayr2006-00023,"ToF-SIMS, positive ions",Abmayr,True,validation
+abmayr2006-00024,"ToF-SIMS, positive ions",Abmayr,True,train
 ramses-00001,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00002,Raman,Helmholtz Institute Freiberg,False,test
+ramses-00002,Raman,Helmholtz Institute Freiberg,False,validation
 ramses-00005,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00006,Raman,Helmholtz Institute Freiberg,False,validation
-ramses-00009,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00006,Raman,Helmholtz Institute Freiberg,False,test
+ramses-00009,Infrared reflectance,Helmholtz Institute Freiberg,False,test
 ramses-00010,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00013,Infrared reflectance,Helmholtz Institute Freiberg,False,validation
+ramses-00013,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00014,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00016,Infrared reflectance,Helmholtz Institute Freiberg,False,test
-ramses-00017,Raman,Helmholtz Institute Freiberg,False,test
+ramses-00016,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00017,Raman,Helmholtz Institute Freiberg,False,validation
 ramses-00020,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00021,Raman,Helmholtz Institute Freiberg,False,train
+ramses-00021,Raman,Helmholtz Institute Freiberg,False,test
 ramses-00023,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00024,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00027,Infrared reflectance,Helmholtz Institute Freiberg,False,validation
+ramses-00027,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00028,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00030,Infrared reflectance,Helmholtz Institute Freiberg,False,test
+ramses-00030,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00031,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00034,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00035,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00038,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00034,Infrared reflectance,Helmholtz Institute Freiberg,False,validation
+ramses-00035,Raman,Helmholtz Institute Freiberg,False,validation
+ramses-00038,Infrared reflectance,Helmholtz Institute Freiberg,False,validation
 ramses-00039,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00042,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00043,Raman,Helmholtz Institute Freiberg,False,validation
-ramses-00045,Infrared reflectance,Helmholtz Institute Freiberg,False,validation
-ramses-00046,Raman,Helmholtz Institute Freiberg,False,validation
+ramses-00042,Infrared reflectance,Helmholtz Institute Freiberg,False,test
+ramses-00043,Raman,Helmholtz Institute Freiberg,False,train
+ramses-00045,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00046,Raman,Helmholtz Institute Freiberg,False,train
 ramses-00048,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00049,Raman,Helmholtz Institute Freiberg,False,test
+ramses-00049,Raman,Helmholtz Institute Freiberg,False,train
 ramses-00052,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00053,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00055,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00055,Infrared reflectance,Helmholtz Institute Freiberg,False,test
 ramses-00056,Raman,Helmholtz Institute Freiberg,False,train
 ramses-00059,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00060,Raman,Helmholtz Institute Freiberg,False,train
 ramses-00063,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00064,Raman,Helmholtz Institute Freiberg,False,test
-ramses-00067,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00064,Raman,Helmholtz Institute Freiberg,False,train
+ramses-00067,Infrared reflectance,Helmholtz Institute Freiberg,False,test
 ramses-00068,Raman,Helmholtz Institute Freiberg,False,train
 ramses-00071,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00072,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00075,Infrared reflectance,Helmholtz Institute Freiberg,False,train
+ramses-00075,Infrared reflectance,Helmholtz Institute Freiberg,False,test
 ramses-00076,Raman,Helmholtz Institute Freiberg,False,test
 ramses-00079,Infrared reflectance,Helmholtz Institute Freiberg,False,train
 ramses-00080,Raman,Helmholtz Institute Freiberg,False,train
-ramses-00083,Infrared reflectance,Helmholtz Institute Freiberg,False,train
-ramses-00084,Raman,Helmholtz Institute Freiberg,False,test
-cer_kaolinite_milled-00000,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,test
+ramses-00083,Infrared reflectance,Helmholtz Institute Freiberg,False,test
+ramses-00084,Raman,Helmholtz Institute Freiberg,False,train
+cer_kaolinite_milled-00000,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,train
 cer_kaolinite_milled-00001,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,train
-cer_kaolinite_milled-00002,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,train
-cer_kaolinite_milled-00003,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,test
+cer_kaolinite_milled-00002,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,test
+cer_kaolinite_milled-00003,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,train
 cer_kaolinite_milled-00004,"NMR of a solid, 27Al",kaolinite mechanochemistry group (zen21819986),False,train
 cer_kaolinite_milled-00005,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,train
-cer_kaolinite_milled-00006,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,train
-cer_kaolinite_milled-00007,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,test
+cer_kaolinite_milled-00006,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,test
+cer_kaolinite_milled-00007,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,train
 cer_kaolinite_milled-00008,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,train
 cer_kaolinite_milled-00009,"NMR of a solid, 29Si",kaolinite mechanochemistry group (zen21819986),False,train
 cer_yag_cr-00010,UV-Vis,transparent YAG ceramics group,False,train
-cer_yag_cr-00011,UV-Vis,transparent YAG ceramics group,False,test
+cer_yag_cr-00011,UV-Vis,transparent YAG ceramics group,False,train
 cer_yag_cr-00012,UV-Vis,transparent YAG ceramics group,False,train
-cer_mxene_ti3c2-00013,UV-Vis,Ti3C2Tx MXene study (zen22080920),True,train
+cer_mxene_ti3c2-00013,UV-Vis,Ti3C2Tx MXene study (zen22080920),True,test
 cer_mxene_ti3c2-00014,UV-Vis,Ti3C2Tx MXene study (zen22080920),True,train
 cer_mxene_ti3c2-00015,UV-Vis,Ti3C2Tx MXene study (zen22080920),True,train
 cer_mxene_ti3c2-00016,XPS,Ti3C2Tx MXene study (zen22080920),True,train
-cer_max_ti3alc2-00017,EDS,Ti3AlC2 crystal study (zen17120840),False,train
-cer_mxene_mo-00018,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,test
-cer_mxene_mo-00019,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,train
+cer_max_ti3alc2-00017,EDS,Ti3AlC2 crystal study (zen17120840),False,validation
+cer_mxene_mo-00018,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,train
+cer_mxene_mo-00019,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,test
 cer_mxene_mo-00020,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,train
-cer_mxene_mo-00021,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,train
+cer_mxene_mo-00021,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,test
 cer_mxene_mo-00022,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,validation
-cer_mxene_mo-00023,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,train
-cer_mxene_mo-00024,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,test
+cer_mxene_mo-00023,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,test
+cer_mxene_mo-00024,XPS,molybdenum MXene Fischer-Tropsch study (zen20491031),True,train
 cer_srtio3_ga-00025,UV-Vis,doped strontium titanate study (zen17324613),False,train
-cer_srtio3_ga-00026,UV-Vis,doped strontium titanate study (zen17324613),False,test
+cer_srtio3_ga-00026,UV-Vis,doped strontium titanate study (zen17324613),False,validation
 cer_srtio3_ga-00027,UV-Vis,doped strontium titanate study (zen17324613),False,validation
-cer_srtio3_ga-00028,UV-Vis,doped strontium titanate study (zen17324613),False,test
+cer_srtio3_ga-00028,UV-Vis,doped strontium titanate study (zen17324613),False,train
 cer_srtio3_ga-00029,UV-Vis,doped strontium titanate study (zen17324613),False,train
 cer_srtio3_ga-00030,UV-Vis,doped strontium titanate study (zen17324613),False,train
-cem_malaga_belite-00031,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,validation
-cem_malaga_belite-00032,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,validation
+cem_malaga_belite-00031,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,test
+cem_malaga_belite-00032,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
 cem_malaga_belite-00033,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
 cem_malaga_belite-00034,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
 cem_malaga_silica_fume-00035,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",False,train
 cem_malaga_silica_fume-00036,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",False,test
-cem_malaga_silica_fume-00037,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
+cem_malaga_silica_fume-00037,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,test
 cem_malaga_silica_fume-00038,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
 cem_malaga_silica_fume-00039,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
-cem_malaga_silica_fume-00040,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
-cem_malaga_silica_fume-00041,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,test
-cem_malaga_silica_fume-00042,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,test
+cem_malaga_silica_fume-00040,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,test
+cem_malaga_silica_fume-00041,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
+cem_malaga_silica_fume-00042,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
 cem_malaga_silica_fume-00043,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
 cem_malaga_silica_fume-00044,"NMR of a solid, 29Si","Malaga cement group (Aranda), University of Malaga and ALBA synchrotron",True,train
-cem_cash_nmr-00045,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,test
+cem_cash_nmr-00045,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
 cem_cash_nmr-00046,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
 cem_cash_nmr-00047,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
-cem_cash_nmr-00048,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
+cem_cash_nmr-00048,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,test
 cem_cash_nmr-00049,"NMR of a solid, 29Si","C-A-S-H NMR study, EPFL",True,train
 cem_cash_nmr-00050,"NMR of a solid, 29Si","C-A-S-H NMR study, EPFL",True,train
 cem_cash_nmr-00051,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
@@ -17114,184 +17119,184 @@ cem_cash_nmr-00052,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
 cem_cash_nmr-00053,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,test
 cem_cash_nmr-00054,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
 cem_cash_nmr-00055,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
-cem_cash_nmr-00056,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,train
+cem_cash_nmr-00056,"NMR of a solid, 27Al","C-A-S-H NMR study, EPFL",False,test
 cem_cash_nmr-00057,"NMR of a solid, 29Si","C-A-S-H NMR study, EPFL",True,train
-cem_cash_nmr-00058,"NMR of a solid, 29Si","C-A-S-H NMR study, EPFL",True,test
+cem_cash_nmr-00058,"NMR of a solid, 29Si","C-A-S-H NMR study, EPFL",True,validation
 cem_cash_nmr-00059,"NMR of a solid, 29Si","C-A-S-H NMR study, EPFL",True,train
 cem_csh_dnp-00060,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
-cem_csh_dnp-00061,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,test
+cem_csh_dnp-00061,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00062,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
-cem_csh_dnp-00063,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,validation
+cem_csh_dnp-00063,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00064,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00065,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
-cem_csh_dnp-00066,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
+cem_csh_dnp-00066,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,test
 cem_csh_dnp-00067,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00068,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00069,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00070,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
 cem_csh_dnp-00071,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,test
-cem_csh_dnp-00072,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
+cem_csh_dnp-00072,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,test
 cem_csh_dnp-00073,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
-cem_csh_dnp-00074,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
+cem_csh_dnp-00074,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,test
 cem_csh_dnp-00075,"NMR of a solid, 29Si",C-S-H early hydration NMR study,True,train
-semi_sns_snse-00076,XPS,SnS and SnSe optical study (zen12921997),False,test
-semi_sns_snse-00077,XPS,SnS and SnSe optical study (zen12921997),False,test
+semi_sns_snse-00076,XPS,SnS and SnSe optical study (zen12921997),False,validation
+semi_sns_snse-00077,XPS,SnS and SnSe optical study (zen12921997),False,validation
 semi_ge_laser-00078,UV-Vis,laser-processed germanium study (zen18845748),False,train
 semi_ge_laser-00079,UV-Vis,laser-processed germanium study (zen18845748),False,test
 semi_ge_laser-00080,UV-Vis,laser-processed germanium study (zen18845748),False,train
-semi_ge_laser-00081,UV-Vis,laser-processed germanium study (zen18845748),False,validation
-semi_ge_laser-00082,UV-Vis,laser-processed germanium study (zen18845748),False,validation
-semi_ge_laser-00083,UV-Vis,laser-processed germanium study (zen18845748),False,train
-semi_ge_laser-00084,UV-Vis,laser-processed germanium study (zen18845748),False,test
+semi_ge_laser-00081,UV-Vis,laser-processed germanium study (zen18845748),False,train
+semi_ge_laser-00082,UV-Vis,laser-processed germanium study (zen18845748),False,train
+semi_ge_laser-00083,UV-Vis,laser-processed germanium study (zen18845748),False,validation
+semi_ge_laser-00084,UV-Vis,laser-processed germanium study (zen18845748),False,validation
 semi_ge_laser-00085,UV-Vis,laser-processed germanium study (zen18845748),False,train
 semi_ge_laser-00086,UV-Vis,laser-processed germanium study (zen18845748),False,train
-semi_ge_laser-00087,UV-Vis,laser-processed germanium study (zen18845748),False,train
-semi_ge_laser-00088,UV-Vis,laser-processed germanium study (zen18845748),False,validation
-semi_ge_laser-00089,UV-Vis,laser-processed germanium study (zen18845748),False,validation
+semi_ge_laser-00087,UV-Vis,laser-processed germanium study (zen18845748),False,validation
+semi_ge_laser-00088,UV-Vis,laser-processed germanium study (zen18845748),False,train
+semi_ge_laser-00089,UV-Vis,laser-processed germanium study (zen18845748),False,test
 semi_zno_shilajit-00090,UV-Vis,ZnO shilajit synthesis study (zen8329357),False,train
-batt_si_siox-00091,XPS,Si@SiOx anode study (Mendeley),False,train
-cer_ha_mxene-00092,UV-Vis,hydroxyapatite-MXene monolith study (figshare 33437620),True,validation
-cer_ha_mxene-00093,XPS,hydroxyapatite-MXene monolith study (figshare 33437620),True,train
-semi_czts_al-00094,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,test
+batt_si_siox-00091,XPS,Si@SiOx anode study (Mendeley),False,test
+cer_ha_mxene-00092,UV-Vis,hydroxyapatite-MXene monolith study (figshare 33437620),True,train
+cer_ha_mxene-00093,XPS,hydroxyapatite-MXene monolith study (figshare 33437620),True,validation
+semi_czts_al-00094,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00095,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
-semi_czts_al-00096,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,test
+semi_czts_al-00096,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00097,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
-semi_czts_al-00098,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,validation
-semi_czts_al-00099,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
+semi_czts_al-00098,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
+semi_czts_al-00099,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,validation
 semi_czts_al-00100,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00101,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00102,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00103,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
-semi_czts_al-00104,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,validation
+semi_czts_al-00104,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00105,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00106,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00107,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00108,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00109,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
-semi_czts_al-00110,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
+semi_czts_al-00110,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,test
 semi_czts_al-00111,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00112,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_czts_al-00113,XPS,ultrasonic-sprayed CZTS study (figshare 32516199),False,train
 semi_sno2_cr-00114,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,train
-semi_sno2_cr-00115,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,test
+semi_sno2_cr-00115,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,train
 semi_sno2_cr-00116,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,train
-semi_sno2_cr-00117,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,train
-semi_sno2_cr-00118,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,train
-semi_sno2_cr-00119,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,train
+semi_sno2_cr-00117,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,test
+semi_sno2_cr-00118,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,test
+semi_sno2_cr-00119,UV-Vis,Cr-doped SnO2 deposit (Mendeley),False,validation
 semi_moo3_film-00120,UV-Vis,"INESC Microsistemas e Nanotecnologias, Lisbon",False,train
 semi_moo3_film-00121,UV-Vis,"INESC Microsistemas e Nanotecnologias, Lisbon",False,train
-semi_zno_pt-00122,XPS,University of Chemistry and Technology Prague,False,test
+semi_zno_pt-00122,XPS,University of Chemistry and Technology Prague,False,train
 semi_zno_pt-00123,XPS,University of Chemistry and Technology Prague,False,test
 semi_zno_pt-00124,XPS,University of Chemistry and Technology Prague,False,validation
-semi_zno_pt-00125,XPS,University of Chemistry and Technology Prague,False,train
+semi_zno_pt-00125,XPS,University of Chemistry and Technology Prague,False,test
 semi_zno_pt-00126,XPS,University of Chemistry and Technology Prague,False,train
 semi_zno_pt-00127,XPS,University of Chemistry and Technology Prague,False,train
 semi_zno_pt-00128,XPS,University of Chemistry and Technology Prague,False,test
 semi_zno_pt-00129,XPS,University of Chemistry and Technology Prague,False,validation
-semi_zno_pt-00130,XPS,University of Chemistry and Technology Prague,False,test
-semi_zno_pt-00131,XPS,University of Chemistry and Technology Prague,False,train
+semi_zno_pt-00130,XPS,University of Chemistry and Technology Prague,False,train
+semi_zno_pt-00131,XPS,University of Chemistry and Technology Prague,False,validation
 semi_zno_pt-00132,XPS,University of Chemistry and Technology Prague,False,train
-semi_zno_pt-00133,XPS,University of Chemistry and Technology Prague,False,test
-semi_zno_pt-00134,XPS,University of Chemistry and Technology Prague,False,validation
+semi_zno_pt-00133,XPS,University of Chemistry and Technology Prague,False,validation
+semi_zno_pt-00134,XPS,University of Chemistry and Technology Prague,False,train
 semi_zno_pt-00135,XPS,University of Chemistry and Technology Prague,False,train
-semi_zno_pt-00136,XPS,University of Chemistry and Technology Prague,False,validation
+semi_zno_pt-00136,XPS,University of Chemistry and Technology Prague,False,test
 semi_zno_pt-00137,XPS,University of Chemistry and Technology Prague,False,train
-semi_zno_pt-00138,XPS,University of Chemistry and Technology Prague,False,validation
+semi_zno_pt-00138,XPS,University of Chemistry and Technology Prague,False,train
 semi_zno_pt-00139,XPS,University of Chemistry and Technology Prague,False,train
 cem_basalt_fibre-00140,XPS,"University of Zagreb, Faculty of Civil Engineering",False,train
-cem_basalt_fibre-00141,XPS,"University of Zagreb, Faculty of Civil Engineering",False,test
-cem_basalt_fibre-00142,XPS,"University of Zagreb, Faculty of Civil Engineering",False,train
+cem_basalt_fibre-00141,XPS,"University of Zagreb, Faculty of Civil Engineering",False,train
+cem_basalt_fibre-00142,XPS,"University of Zagreb, Faculty of Civil Engineering",False,validation
 cem_basalt_fibre-00143,XPS,"University of Zagreb, Faculty of Civil Engineering",False,train
 cem_basalt_fibre-00144,XPS,"University of Zagreb, Faculty of Civil Engineering",False,train
 semi_black_phosphorus-00145,UV-Vis,black phosphorus exfoliation study (zen3977650),False,train
 semi_gnp_bam-00146,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,train
-semi_gnp_bam-00147,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,validation
-semi_gnp_bam-00148,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,train
+semi_gnp_bam-00147,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,train
+semi_gnp_bam-00148,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,test
 semi_gnp_bam-00149,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,train
-semi_gnp_bam-00150,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,train
+semi_gnp_bam-00150,XPS,Bundesanstalt fuer Materialforschung und -pruefung (BAM),False,validation
 semi_agins2_zns-00151,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00152,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00153,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
+semi_agins2_zns-00152,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
+semi_agins2_zns-00153,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
 semi_agins2_zns-00154,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00155,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
+semi_agins2_zns-00155,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00156,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00157,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
-semi_agins2_zns-00158,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
+semi_agins2_zns-00157,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00158,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00159,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00160,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00161,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00161,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
 semi_agins2_zns-00162,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00163,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00164,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00165,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00166,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
+semi_agins2_zns-00166,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00167,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00168,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00169,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00170,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00171,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00171,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
 semi_agins2_zns-00172,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00173,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00174,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00174,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
 semi_agins2_zns-00175,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00176,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
+semi_agins2_zns-00176,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00177,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00178,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00179,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
+semi_agins2_zns-00179,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00180,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00181,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00181,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
 semi_agins2_zns-00182,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00183,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00184,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00185,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00186,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,validation
+semi_agins2_zns-00186,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00187,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00188,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00189,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00190,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00190,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
 semi_agins2_zns-00191,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00192,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00193,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
+semi_agins2_zns-00193,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
 semi_agins2_zns-00194,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-semi_agins2_zns-00195,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,test
+semi_agins2_zns-00195,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00196,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
 semi_agins2_zns-00197,UV-Vis,AgInS2-ZnS nanocrystal study (figshare 29858651),False,train
-cem_lc3_co2_csic-00000,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
+cem_lc3_co2_csic-00000,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_lc3_co2_csic-00001,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_lc3_co2_csic-00002,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
+cem_lc3_co2_csic-00002,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
 cem_lc3_co2_csic-00003,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_lc3_co2_csic-00004,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_lc3_co2_csic-00005,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_lc3_co2_csic-00006,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_lc3_co2_csic-00007,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
-cem_lc3_co2_csic-00008,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
-cem_lc3_co2_csic-00009,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
+cem_lc3_co2_csic-00007,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,validation
+cem_lc3_co2_csic-00008,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,test
+cem_lc3_co2_csic-00009,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,validation
 cem_lc3_co2_csic-00010,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
-cem_lc3_co2_csic-00011,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
-cem_lc3_co2_csic-00012,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,validation
-cem_lc3_co2_csic-00013,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,test
-cem_lc3_co2_csic-00014,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,validation
+cem_lc3_co2_csic-00011,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,validation
+cem_lc3_co2_csic-00012,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
+cem_lc3_co2_csic-00013,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
+cem_lc3_co2_csic-00014,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
 cem_lc3_co2_csic-00015,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
-cem_isotopic_csic-00016,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,validation
-cem_isotopic_csic-00017,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
+cem_isotopic_csic-00016,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
+cem_isotopic_csic-00017,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,validation
 cem_isotopic_csic-00018,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
 cem_isotopic_csic-00019,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
 cem_isotopic_csic-00020,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00021,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00022,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,validation
+cem_isotopic_csic-00021,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,validation
+cem_isotopic_csic-00022,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00023,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00024,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00025,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00026,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,validation
+cem_isotopic_csic-00025,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
+cem_isotopic_csic-00026,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00027,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00028,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00029,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00030,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
+cem_isotopic_csic-00029,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
+cem_isotopic_csic-00030,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,validation
 cem_isotopic_csic-00031,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00032,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00033,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
-cem_isotopic_csic-00034,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,test
-cem_isotopic_csic-00035,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,validation
+cem_isotopic_csic-00034,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
+cem_isotopic_csic-00035,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00036,"NMR of a solid, 29Si","Eduardo Torroja Institute (IETcc-CSIC), Madrid",True,train
 cem_isotopic_csic-00037,"NMR of a solid, 29Si, cross-polarisation","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
 cem_isotopic_csic-00038,"NMR of a solid, 29Si, cross-polarisation","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
@@ -17305,5 +17310,5 @@ cem_amines_csic-00045,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-C
 cem_amines_csic-00046,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
 cem_amines_csic-00047,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
 cem_amines_csic-00048,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
-cem_amines_csic-00049,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train
+cem_amines_csic-00049,"NMR of a solid, 27Al","Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,test
 cem_white_csic-00050,UV-Vis,"Eduardo Torroja Institute (IETcc-CSIC), Madrid",False,train

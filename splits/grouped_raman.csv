@@ -80,9 +80,9 @@ baby_bottles:ce0f962774be1888b156,test,baby_bottles,baby_bottles,"vibrational sp
 baby_bottles:20a4eb708960313bc3ec,test,baby_bottles,baby_bottles,"vibrational spectrometer, model not stated (infant bottle study)",baby_bottles/PA_MPs,other polymer,False
 baby_bottles:84ab61739e04619e2f8c,test,baby_bottles,baby_bottles,"vibrational spectrometer, model not stated (infant bottle study)",baby_bottles/PP_bottle,PP,False
 baby_bottles:d75e22446ce1467d8a9e,test,baby_bottles,baby_bottles,"vibrational spectrometer, model not stated (infant bottle study)",baby_bottles/PP_MPs,PP,False
-batt_fluorinated_carbon:60c79049e41f5fe22fb9,validation,batt_fluorinated_carbon,batt_fluorinated_carbon,fluorinated carbon study (figshare 28408406),"batt_fluorinated_carbon/doped, FC [Raman.xlsx#Sheet1]",fluorinated carbon,True
-batt_fluorinated_carbon:b489b3c2c276e44cc0a6,validation,batt_fluorinated_carbon,batt_fluorinated_carbon,fluorinated carbon study (figshare 28408406),"batt_fluorinated_carbon/doped, FCN [Raman.xlsx#Sheet1]",fluorinated carbon,True
-batt_fluorinated_carbon:7a217bc69ab7d8b83727,validation,batt_fluorinated_carbon,batt_fluorinated_carbon,fluorinated carbon study (figshare 28408406),"batt_fluorinated_carbon/doped, FCNS [Raman.xlsx#Sheet1]",fluorinated carbon,True
+batt_fluorinated_carbon:60c79049e41f5fe22fb9,train,batt_fluorinated_carbon,batt_fluorinated_carbon,fluorinated carbon study (figshare 28408406),"batt_fluorinated_carbon/doped, FC [Raman.xlsx#Sheet1]",fluorinated carbon,True
+batt_fluorinated_carbon:b489b3c2c276e44cc0a6,train,batt_fluorinated_carbon,batt_fluorinated_carbon,fluorinated carbon study (figshare 28408406),"batt_fluorinated_carbon/doped, FCN [Raman.xlsx#Sheet1]",fluorinated carbon,True
+batt_fluorinated_carbon:7a217bc69ab7d8b83727,train,batt_fluorinated_carbon,batt_fluorinated_carbon,fluorinated carbon study (figshare 28408406),"batt_fluorinated_carbon/doped, FCNS [Raman.xlsx#Sheet1]",fluorinated carbon,True
 batt_hard_carbon_micro:e80aa966b076bd49929d,validation,batt_hard_carbon_micro,batt_hard_carbon_micro,hard carbon microporosity study (Mendeley),batt_hard_carbon_micro/458 nm laser [BW@458.dat],hard carbon,True
 batt_hard_carbon_micro:59a37faddef0c0c95ce7,validation,batt_hard_carbon_micro,batt_hard_carbon_micro,hard carbon microporosity study (Mendeley),batt_hard_carbon_micro/532 nm laser [BW@532.dat],hard carbon,True
 batt_hard_carbon_micro:bf20099e3b688f51a12e,validation,batt_hard_carbon_micro,batt_hard_carbon_micro,hard carbon microporosity study (Mendeley),batt_hard_carbon_micro/633 nm laser [BW@633.dat],hard carbon,True
@@ -125,21 +125,21 @@ batt_lmo_aqueous:997138ad3fe378dcf071,train,batt_lmo_nano,batt_lmo_aqueous,IREC 
 batt_lmo_aqueous:2f8d2bd764a7f0e2e1c8,train,batt_lmo_nano,batt_lmo_aqueous,IREC Barcelona thin-film battery group,batt_lmo_aqueous/cycled L12 SOC 100% 300cycle [MacroRaman_cycledfilms.txt],Li-Mn spinel LiMn2O4,True
 batt_lmo_nano:5acdeca2b642fb9b7dce,train,batt_lmo_nano,batt_lmo_nano,IREC Barcelona thin-film battery group,batt_lmo_nano/LiMn2O4 film [Raman_LMO_200nm_Fig1b.txt],Li-Mn spinel LiMn2O4,True
 batt_mno2_graphene:b80a342bacf5c5516fcf,train,batt_mno2_graphene,batt_mno2_graphene,graphene study (zen15400523),batt_mno2_graphene/graphene oxide [Raman related to figure 2b.xlsx#GO],graphene oxide,True
-batt_sigesn:9ba4c17919934920cb96,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 0 [substrate_85_coord_raman_1_µm__0_0_X_9132-8_Y_-18382-8.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:8806eb0d9977760a3fe9,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 109 [substrate_85_coord_raman_1_µm__109_109_X_14132-8_Y_16617-2.t]",Si-Ge-Sn alloy,True
-batt_sigesn:21e0b2fd188b370300ed,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 118 [substrate_85_coord_raman_1_µm__118_118_X_-30867-2_Y_16617-2.]",Si-Ge-Sn alloy,True
-batt_sigesn:c00fe79885d0fc3c140a,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 127 [substrate_85_coord_raman_1_µm__127_127_X_19132-8_Y_21617-2.t]",Si-Ge-Sn alloy,True
-batt_sigesn:5ae2bac44db596a04297,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 136 [substrate_85_coord_raman_1_µm__136_136_X_-25867-2_Y_21617-2.]",Si-Ge-Sn alloy,True
-batt_sigesn:4e3657d6e195d49f179a,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 16 [substrate_85_coord_raman_1_µm__16_16_X_-15867-2_Y_-13382-8.t]",Si-Ge-Sn alloy,True
-batt_sigesn:7bfcecf9125673ee97fb,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 25 [substrate_85_coord_raman_1_µm__25_25_X_9132-8_Y_-8382-8.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:be338479f22127bddf1c,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 34 [substrate_85_coord_raman_1_µm__34_34_X_-35867-2_Y_-8382-8.tx]",Si-Ge-Sn alloy,True
-batt_sigesn:0f03783b2337b384e3b9,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 43 [substrate_85_coord_raman_1_µm__43_43_X_-5867-2_Y_-3382-8.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:4f16720e5dcbac660176,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 52 [substrate_85_coord_raman_1_µm__52_52_X_29132-8_Y_1617-2.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:58b20a1e9aafe6c52d71,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 61 [substrate_85_coord_raman_1_µm__61_61_X_-15867-2_Y_1617-2.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:b8532c90443a7e05923a,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 70 [substrate_85_coord_raman_1_µm__70_70_X_24132-8_Y_6617-2.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:0634d52d1aecf35eb8fc,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 7 [substrate_85_coord_raman_1_µm__7_7_X_-25867-2_Y_-18382-8.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:32004f3c2b3e755bfe1c,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 89 [substrate_85_coord_raman_1_µm__89_89_X_19132-8_Y_11617-2.txt]",Si-Ge-Sn alloy,True
-batt_sigesn:c23ce79fad570440a7c8,validation,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 98 [substrate_85_coord_raman_1_µm__98_98_X_-25867-2_Y_11617-2.tx]",Si-Ge-Sn alloy,True
+batt_sigesn:9ba4c17919934920cb96,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 0 [substrate_85_coord_raman_1_µm__0_0_X_9132-8_Y_-18382-8.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:8806eb0d9977760a3fe9,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 109 [substrate_85_coord_raman_1_µm__109_109_X_14132-8_Y_16617-2.t]",Si-Ge-Sn alloy,True
+batt_sigesn:21e0b2fd188b370300ed,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 118 [substrate_85_coord_raman_1_µm__118_118_X_-30867-2_Y_16617-2.]",Si-Ge-Sn alloy,True
+batt_sigesn:c00fe79885d0fc3c140a,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 127 [substrate_85_coord_raman_1_µm__127_127_X_19132-8_Y_21617-2.t]",Si-Ge-Sn alloy,True
+batt_sigesn:5ae2bac44db596a04297,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 136 [substrate_85_coord_raman_1_µm__136_136_X_-25867-2_Y_21617-2.]",Si-Ge-Sn alloy,True
+batt_sigesn:4e3657d6e195d49f179a,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 16 [substrate_85_coord_raman_1_µm__16_16_X_-15867-2_Y_-13382-8.t]",Si-Ge-Sn alloy,True
+batt_sigesn:7bfcecf9125673ee97fb,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 25 [substrate_85_coord_raman_1_µm__25_25_X_9132-8_Y_-8382-8.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:be338479f22127bddf1c,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 34 [substrate_85_coord_raman_1_µm__34_34_X_-35867-2_Y_-8382-8.tx]",Si-Ge-Sn alloy,True
+batt_sigesn:0f03783b2337b384e3b9,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 43 [substrate_85_coord_raman_1_µm__43_43_X_-5867-2_Y_-3382-8.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:4f16720e5dcbac660176,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 52 [substrate_85_coord_raman_1_µm__52_52_X_29132-8_Y_1617-2.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:58b20a1e9aafe6c52d71,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 61 [substrate_85_coord_raman_1_µm__61_61_X_-15867-2_Y_1617-2.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:b8532c90443a7e05923a,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 70 [substrate_85_coord_raman_1_µm__70_70_X_24132-8_Y_6617-2.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:0634d52d1aecf35eb8fc,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 7 [substrate_85_coord_raman_1_µm__7_7_X_-25867-2_Y_-18382-8.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:32004f3c2b3e755bfe1c,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 89 [substrate_85_coord_raman_1_µm__89_89_X_19132-8_Y_11617-2.txt]",Si-Ge-Sn alloy,True
+batt_sigesn:c23ce79fad570440a7c8,train,batt_sigesn,batt_sigesn,Technical University of Munich,"batt_sigesn/composition spread, point 98 [substrate_85_coord_raman_1_µm__98_98_X_-25867-2_Y_11617-2.tx]",Si-Ge-Sn alloy,True
 blop:fb0618f2a08ab00c8990,test,blop,blop,"HORIBA Raman (LabSpec 6), model not stated (BLoP library)",blop/PLA-1,PLA,False
 blop:739617f0fa1afc6dae08,test,blop,blop,"HORIBA Raman (LabSpec 6), model not stated (BLoP library)",blop/PLA-5,PLA,False
 blop:03550f8bb6ab30aa2cf0,test,blop,blop,"HORIBA Raman (LabSpec 6), model not stated (BLoP library)",blop/PLA-3,PLA,False
@@ -166,24 +166,24 @@ blop:1fbf12d800ef0c795885,test,blop,blop,"HORIBA Raman (LabSpec 6), model not st
 blop:60c9ee94a1f6f478b634,test,blop,blop,"HORIBA Raman (LabSpec 6), model not stated (BLoP library)",blop/Flaxstic-1,cellulose,False
 blop:d21db6855ab72a861e3f,test,blop,blop,"HORIBA Raman (LabSpec 6), model not stated (BLoP library)",blop/Mater-Bi-1,other polymer,False
 blop:a60826708c2151dc7d35,test,blop,blop,"HORIBA Raman (LabSpec 6), model not stated (BLoP library)",blop/Nature Flex NK-1,cellulose,False
-cem_c3s_milled:ad380fbbc74b9d64fea4,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4a Centre [Fig4a_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:50b56fd8ace41b2d9b99,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4a Edge [Fig4a_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:4a7083effcf7e595a882,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4b Centre [Fig4b_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:f4245ea07cb703fd5249,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4b Edge [Fig4b_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:1cd5d836f616d46ca0a4,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4c Centre [Fig4c_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:6a2623420c60b4cf3a20,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4c Edge [Fig4c_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:a97ea94dc7ac6db5d8fc,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4d Centre [Fig4d_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:90480876ffe879e6e7b2,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4d Edge [Fig4d_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:833261b71e944919ac5b,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e a [Fig4e_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:5ae23185439994bdcdb1,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e b [Fig4e_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:3beb48ac43ab5980078f,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e c [Fig4e_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:c9abcfe32a81bb66033e,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e d [Fig4e_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:6c5a4b3cd1f67d9a1419,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e e [Fig4e_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:b7d68667831180461734,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f a [Fig4f_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:973805f0edc7e8c56fcb,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f b [Fig4f_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:a22c6279144f870a313e,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f c [Fig4f_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:78a9e77a52c391b7a35e,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f d [Fig4f_data.csv],tricalcium silicate (alite),True
-cem_c3s_milled:35cce39b4c8807bf0a35,validation,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f e [Fig4f_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:ad380fbbc74b9d64fea4,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4a Centre [Fig4a_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:50b56fd8ace41b2d9b99,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4a Edge [Fig4a_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:4a7083effcf7e595a882,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4b Centre [Fig4b_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:f4245ea07cb703fd5249,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4b Edge [Fig4b_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:1cd5d836f616d46ca0a4,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4c Centre [Fig4c_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:6a2623420c60b4cf3a20,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4c Edge [Fig4c_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:a97ea94dc7ac6db5d8fc,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4d Centre [Fig4d_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:90480876ffe879e6e7b2,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4d Edge [Fig4d_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:833261b71e944919ac5b,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e a [Fig4e_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:5ae23185439994bdcdb1,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e b [Fig4e_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:3beb48ac43ab5980078f,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e c [Fig4e_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:c9abcfe32a81bb66033e,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e d [Fig4e_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:6c5a4b3cd1f67d9a1419,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4e e [Fig4e_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:b7d68667831180461734,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f a [Fig4f_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:973805f0edc7e8c56fcb,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f b [Fig4f_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:a22c6279144f870a313e,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f c [Fig4f_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:78a9e77a52c391b7a35e,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f d [Fig4f_data.csv],tricalcium silicate (alite),True
+cem_c3s_milled:35cce39b4c8807bf0a35,train,cem_c3s_milled,cem_c3s_milled,C3S grinding study (zen17661470),cem_c3s_milled/Raman figure 4f e [Fig4f_data.csv],tricalcium silicate (alite),True
 cer_ceria_gdpr:606fc7f2baeb105f2d73,train,cer_ceria_gdpr,cer_ceria_gdpr,ceria oxygen transport study (zen21018471),cer_ceria_gdpr/ceria with Gd (Pr) CGO [CGO-18O-550C-1hrs-5p-100x-5s-250micron.wdf],ceria,True
 cer_ceria_gdpr:2f46d4c59acac2fc4df1,train,cer_ceria_gdpr,cer_ceria_gdpr,ceria oxygen transport study (zen21018471),cer_ceria_gdpr/ceria with Gd (Pr) CGO [CGO-18O-600C-45min-LS-5p-10s-50x-300micro.wdf],ceria,True
 cer_ceria_gdpr:c3cc8797f1c73b18a4be,train,cer_ceria_gdpr,cer_ceria_gdpr,ceria oxygen transport study (zen21018471),cer_ceria_gdpr/ceria with Gd (Pr) CPGO3 [CPGO3-600C-45min-LineScan_Copy.wdf],ceria,True
@@ -195,12 +195,12 @@ cer_dlc_cu:b674dc1f5aea1b9bbfe9,train,cer_dlc_cu,cer_dlc_cu,Shahid Bahonar Unive
 cer_dlc_cu:c06b1c3a2dae06dbe2f8,train,cer_dlc_cu,cer_dlc_cu,Shahid Bahonar University of Kerman,cer_dlc_cu/diamond-like carbon coating on Cu-20 nm [carbon-Cu-20.SPA],diamond-like / amorphous carbon coating,True
 cer_dlc_cu:67497af663ba6a7e9cec,train,cer_dlc_cu,cer_dlc_cu,Shahid Bahonar University of Kerman,cer_dlc_cu/diamond-like carbon coating on Cu-40 nm [carbon-Cu-40.SPA],diamond-like / amorphous carbon coating,True
 cer_dlc_cu:a7fa86c7a950dce42641,train,cer_dlc_cu,cer_dlc_cu,Shahid Bahonar University of Kerman,cer_dlc_cu/diamond-like carbon coating on Cu-80 nm [carbon-Cu-80.SPA],diamond-like / amorphous carbon coating,True
-cer_glass_basalt:15dcc84fe7be7f72ad10,validation,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite R100 [data for Short-range order and chemical compositions of glas],silicate glass,True
-cer_glass_basalt:085f68921bec31356e46,validation,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B20R80 [data for Short-range order and chemical compositions of glas],silicate glass,True
-cer_glass_basalt:aef7a21e8a9cd957eb8c,validation,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B40R60 [data for Short-range order and chemical compositions of glas],silicate glass,True
-cer_glass_basalt:96c02db246ce98a71e53,validation,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B60R40 [data for Short-range order and chemical compositions of glas],silicate glass,True
-cer_glass_basalt:3484a8fc56c9c1e490f2,validation,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B80R20 [data for Short-range order and chemical compositions of glas],silicate glass,True
-cer_glass_basalt:c973ec18400e9d4257ec,validation,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B100 [data for Short-range order and chemical compositions of glas],silicate glass,True
+cer_glass_basalt:15dcc84fe7be7f72ad10,train,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite R100 [data for Short-range order and chemical compositions of glas],silicate glass,True
+cer_glass_basalt:085f68921bec31356e46,train,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B20R80 [data for Short-range order and chemical compositions of glas],silicate glass,True
+cer_glass_basalt:aef7a21e8a9cd957eb8c,train,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B40R60 [data for Short-range order and chemical compositions of glas],silicate glass,True
+cer_glass_basalt:96c02db246ce98a71e53,train,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B60R40 [data for Short-range order and chemical compositions of glas],silicate glass,True
+cer_glass_basalt:3484a8fc56c9c1e490f2,train,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B80R20 [data for Short-range order and chemical compositions of glas],silicate glass,True
+cer_glass_basalt:c973ec18400e9d4257ec,train,cer_glass_basalt,cer_glass_basalt,basalt-rhyolite glass study (Mendeley k86hp589sz),cer_glass_basalt/basalt-rhyolite B100 [data for Short-range order and chemical compositions of glas],silicate glass,True
 cer_glass_cornell:4f9a8c3dedaa3294d70a,validation,cer_glass_cornell,cer_glass_cornell,Cornell University (Gazel),"cer_glass_cornell/hydrous, 10 mW__801-3_50x_10mW_473nm_1 (CRR) [10 mW__801-3_50x_10mW_473nm_1 (CRR).txt]",silicate glass,True
 cer_glass_cornell:dce877819f17af3990af,validation,cer_glass_cornell,cer_glass_cornell,Cornell University (Gazel),"cer_glass_cornell/hydrous, Embayment__Etna_BC122_C1_Embay1_0micron_10mW_100x_1 [Embayment__Etna_BC122_C1_Embay1_0micron_10mW_100x_1.txt]",silicate glass,True
 cer_glass_cornell:220bf6feb6f49f13d438,validation,cer_glass_cornell,cer_glass_cornell,Cornell University (Gazel),"cer_glass_cornell/hydrous, Embayment__Etna_BC122_C1_Embay1_10micron_10mW_100x (CRR) [Embayment__Etna_BC122_C1_Embay1_10micron_10mW_100x (CRR).txt]",silicate glass,True
@@ -329,9 +329,9 @@ cer_glass_cornell:373a2f5932a2ede8b715,validation,cer_glass_cornell,cer_glass_co
 cer_glass_cornell:f8944369d5ac8017bff8,validation,cer_glass_cornell,cer_glass_cornell,Cornell University (Gazel),"cer_glass_cornell/hydrous, Timanfaya__LZ09_G38_SIMS_host_MT1_100x_5mw_3_retry_surface [Timanfaya__LZ09_G38_SIMS_host_MT1_100x_5mw_3_retry_surface.t]",silicate glass,True
 cer_glass_cornell:e92c9971bdc595cf9fd3,validation,cer_glass_cornell,cer_glass_cornell,Cornell University (Gazel),"cer_glass_cornell/hydrous, Timanfaya__LZ09_G39_SIMS_I1_MT1_50x_5mw_1_retry_surface [Timanfaya__LZ09_G39_SIMS_I1_MT1_50x_5mw_1_retry_surface.txt]",silicate glass,True
 cer_glass_cornell:68daf32f2adb218329fa,validation,cer_glass_cornell,cer_glass_cornell,Cornell University (Gazel),"cer_glass_cornell/hydrous, Timanfaya__LZ09_G7_SIMS_I1_MT1_100x_5mw_3_retry_surface [Timanfaya__LZ09_G7_SIMS_I1_MT1_100x_5mw_3_retry_surface.txt]",silicate glass,True
-cer_glass_hyas_raman:5cdfbade71bfd9b8d374,train,cer_glass_hyas_raman,cer_glass_hyas_raman,Ho-doped silica glass study (Mendeley),"cer_glass_hyas_raman/high silica with Ho, HYAS0 [RamanHYAS0.txt]",silicate glass,True
-cer_glass_hyas_raman:4d9db011e550f01a7e50,train,cer_glass_hyas_raman,cer_glass_hyas_raman,Ho-doped silica glass study (Mendeley),"cer_glass_hyas_raman/high silica with Ho, HYAS1 [RamanHYAS1.txt]",silicate glass,True
-cer_glass_hyas_raman:8bdd811a29c239616337,train,cer_glass_hyas_raman,cer_glass_hyas_raman,Ho-doped silica glass study (Mendeley),"cer_glass_hyas_raman/high silica with Ho, HYAS2 [RamanHYAS2.txt]",silicate glass,True
+cer_glass_hyas_raman:5cdfbade71bfd9b8d374,validation,cer_glass_hyas_raman,cer_glass_hyas_raman,Ho-doped silica glass study (Mendeley),"cer_glass_hyas_raman/high silica with Ho, HYAS0 [RamanHYAS0.txt]",silicate glass,True
+cer_glass_hyas_raman:4d9db011e550f01a7e50,validation,cer_glass_hyas_raman,cer_glass_hyas_raman,Ho-doped silica glass study (Mendeley),"cer_glass_hyas_raman/high silica with Ho, HYAS1 [RamanHYAS1.txt]",silicate glass,True
+cer_glass_hyas_raman:8bdd811a29c239616337,validation,cer_glass_hyas_raman,cer_glass_hyas_raman,Ho-doped silica glass study (Mendeley),"cer_glass_hyas_raman/high silica with Ho, HYAS2 [RamanHYAS2.txt]",silicate glass,True
 cer_glass_hydrous:99a38cff6dcb7b277571,train,cer_glass_hydrous,cer_glass_hydrous,"IPGP Paris (Le Losq, Neuville)","cer_glass_hydrous/hydrous, composition B, 2.36 wt% water [ae0190.txt]",silicate glass,True
 cer_glass_hydrous:65f4023479ed8fa8155a,train,cer_glass_hydrous,cer_glass_hydrous,"IPGP Paris (Le Losq, Neuville)","cer_glass_hydrous/hydrous, composition BI, 2.3 wt% water [ad0114.txt]",silicate glass,True
 cer_glass_hydrous:4133b99da25a267b3e50,train,cer_glass_hydrous,cer_glass_hydrous,"IPGP Paris (Le Losq, Neuville)","cer_glass_hydrous/hydrous, composition Ab, 1.87 wt% water [ae0203.txt]",silicate glass,True
@@ -393,17 +393,17 @@ cer_glass_hydrous:12c8bc5cbc2928cc232a,train,cer_glass_hydrous,cer_glass_hydrous
 cer_glass_hydrous:44b2fa70cb91370d68de,train,cer_glass_hydrous,cer_glass_hydrous,"IPGP Paris (Le Losq, Neuville)","cer_glass_hydrous/hydrous, composition NAK8, 3.04 wt% water [ae0441.txt]",silicate glass,True
 cer_ha_mxene:129d206f5abf646508b7,train,cer_ha_mxene,cer_ha_mxene,hydroxyapatite-MXene monolith study (figshare 33437620),cer_ha_mxene/MXene Ti2CTx [Suplementary-Information-Raw-Data.xlsx#MXN-Raman],MXene,True
 cer_hbn_film:886d90bb94f9844487e0,train,cer_hbn_film,cer_hbn_film,hBN thickness mapping study (zen1312844),"cer_hbn_film/hexagonal, film from process A [Raman_data_ProcessA_Sample1_spectrum.txt]",boron nitride,True
-cer_max_ti3alc2:48d0fcd9b2ac9cafc42a,train,semi_ws2_rh,cer_max_ti3alc2,Ti3AlC2 crystal study (zen17120840),cer_max_ti3alc2/single crystal [Raman of Ti3AlC2 single crystal.csv],MAX phase carbide,True
-cer_max_ti3alc2:8da26bf857ffa7fbb419,train,semi_ws2_rh,cer_max_ti3alc2,Ti3AlC2 crystal study (zen17120840),cer_max_ti3alc2/MXene Ti3C2Tx [Raman of Ti3C2Tx MXenes.csv],MXene,True
+cer_max_ti3alc2:48d0fcd9b2ac9cafc42a,validation,semi_ws2_rh,cer_max_ti3alc2,Ti3AlC2 crystal study (zen17120840),cer_max_ti3alc2/single crystal [Raman of Ti3AlC2 single crystal.csv],MAX phase carbide,True
+cer_max_ti3alc2:8da26bf857ffa7fbb419,validation,semi_ws2_rh,cer_max_ti3alc2,Ti3AlC2 crystal study (zen17120840),cer_max_ti3alc2/MXene Ti3C2Tx [Raman of Ti3C2Tx MXenes.csv],MXene,True
 cer_mxene_pda:25afe1ddce3402f479be,train,cer_mxene_pda,cer_mxene_pda,MXene polydopamine study (zen23237601),cer_mxene_pda/MXene Nb2C [785 Nb2C.txt],MXene,True
 cer_mxene_pda:58434d546d84595dddad,train,cer_mxene_pda,cer_mxene_pda,MXene polydopamine study (zen23237601),cer_mxene_pda/MXene Nb2C_2 [785 Nb2C_2.txt],MXene,True
 cer_mxene_pda:f10744438117acd50958,train,cer_mxene_pda,cer_mxene_pda,MXene polydopamine study (zen23237601),cer_mxene_pda/MXene Ti3(CN)2 [785 Ti3(CN)2.txt],MXene,True
 cer_mxene_pda:3df4fee24427b8026029,train,cer_mxene_pda,cer_mxene_pda,MXene polydopamine study (zen23237601),cer_mxene_pda/MXene V2C [785 V2C.txt],MXene,True
-cer_mxene_ti3c2:4338e4fbed51422d805f,train,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y1 [Raman_Ti3C2TX MXene.csv],MXene,True
-cer_mxene_ti3c2:70e2b81e34e163b34c0f,train,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y2 [Raman_Ti3C2TX MXene.csv],MXene,True
-cer_mxene_ti3c2:d61427f2fef0092d97c6,train,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y3 [Raman_Ti3C2TX MXene.csv],MXene,True
-cer_mxene_ti3c2:2c34cc8c708c73b33864,train,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y4 [Raman_Ti3C2TX MXene.csv],MXene,True
-cer_mxene_ti3c2:213882e23e76f00e1097,train,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y5 [Raman_Ti3C2TX MXene.csv],MXene,True
+cer_mxene_ti3c2:4338e4fbed51422d805f,validation,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y1 [Raman_Ti3C2TX MXene.csv],MXene,True
+cer_mxene_ti3c2:70e2b81e34e163b34c0f,validation,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y2 [Raman_Ti3C2TX MXene.csv],MXene,True
+cer_mxene_ti3c2:d61427f2fef0092d97c6,validation,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y3 [Raman_Ti3C2TX MXene.csv],MXene,True
+cer_mxene_ti3c2:2c34cc8c708c73b33864,validation,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y4 [Raman_Ti3C2TX MXene.csv],MXene,True
+cer_mxene_ti3c2:213882e23e76f00e1097,validation,semi_ws2_rh,cer_mxene_ti3c2,Ti3C2Tx MXene study (zen22080920),cer_mxene_ti3c2/spot Y5 [Raman_Ti3C2TX MXene.csv],MXene,True
 cer_si3n4_raman:34be2433643f9fc5b015,train,cer_si3n4_raman,cer_si3n4_raman,silicon nitride Raman study (figshare 27309003),cer_si3n4_raman/silicon nitride Si3N4 alpha (Crys) [alpha_Crys_0_Spectrum.txt],silicon nitride,True
 cer_si3n4_raman:a420e0639eb1a3745852,train,cer_si3n4_raman,cer_si3n4_raman,silicon nitride Raman study (figshare 27309003),cer_si3n4_raman/silicon nitride Si3N4 alpha (Crys) [alpha_Crys_90_Spectrum.txt],silicon nitride,True
 cer_si3n4_raman:8e33d1d9bdae9059e973,train,cer_si3n4_raman,cer_si3n4_raman,silicon nitride Raman study (figshare 27309003),cer_si3n4_raman/silicon nitride Si3N4 alpha (Poly) [alpha_Poly_Spectrum.txt],silicon nitride,True
@@ -7512,8 +7512,8 @@ semi_go_laser:9f2e27fc4a1c0a9e2817,train,semi_go_laser,semi_go_laser,laser-reduc
 semi_go_laser:7e46eec227a409fec079,train,semi_go_laser,semi_go_laser,laser-reduced graphene oxide study (figshare 34895646),semi_go_laser/graphene from laser-reduced film 532-10min [Raman data.xlsx#Sheet1],graphene / few-layer graphite,True
 semi_go_laser:c209e66cda7a4548aa49,train,semi_go_laser,semi_go_laser,laser-reduced graphene oxide study (figshare 34895646),semi_go_laser/graphene from laser-reduced film 266-10min [Raman data.xlsx#Sheet1],graphene / few-layer graphite,True
 semi_go_laser:5d91b5185772a5746aea,train,semi_go_laser,semi_go_laser,laser-reduced graphene oxide study (figshare 34895646),semi_go_laser/graphene from laser-reduced film 1064-10min [Raman data.xlsx#Sheet1],graphene / few-layer graphite,True
-semi_go_raman:133377cd39d7c317d509,train,semi_go_raman,semi_go_raman,graphene oxide Raman deposit (Mendeley),semi_go_raman/graphene oxide GO 2_04 [GO 2_04.txt],graphene oxide,True
-semi_go_raman:c414e1d1af17b79a1ab1,train,semi_go_raman,semi_go_raman,graphene oxide Raman deposit (Mendeley),semi_go_raman/graphene oxide GO 2_5_02 [GO 2_5_02.txt],graphene oxide,True
+semi_go_raman:133377cd39d7c317d509,validation,semi_go_raman,semi_go_raman,graphene oxide Raman deposit (Mendeley),semi_go_raman/graphene oxide GO 2_04 [GO 2_04.txt],graphene oxide,True
+semi_go_raman:c414e1d1af17b79a1ab1,validation,semi_go_raman,semi_go_raman,graphene oxide Raman deposit (Mendeley),semi_go_raman/graphene oxide GO 2_5_02 [GO 2_5_02.txt],graphene oxide,True
 semi_moo3_film:9de8e39622367427049d,train,semi_moo3_film,semi_moo3_film,"INESC Microsistemas e Nanotecnologias, Lisbon",semi_moo3_film/PLAL#5-PONT3-SP5_Before_Annealing [PLAL#5-PONT3-SP5_Before_Annealing.txt],molybdenum trioxide,True
 semi_moo3_film:c757b9d68c70ed7ca347,train,semi_moo3_film,semi_moo3_film,"INESC Microsistemas e Nanotecnologias, Lisbon",semi_moo3_film/PLAL#5-PONT6-SP11_After_Air_Annealing@300C@30min [PLAL#5-PONT6-SP11_After_Air_Annealing@300C@30min.txt],molybdenum trioxide,True
 semi_mos2_flakes:ffc2d045cffe1dab4d9c,train,semi_mos2_flakes,semi_mos2_flakes,MoS2 flakes study (zen5866629),semi_mos2_flakes/MoS2 ML [MoS2-ML-Raman.txt],MoS2,True
@@ -7523,10 +7523,10 @@ semi_mos2_isotope:2fd8b3c9414a0efc1b24,train,semi_mos2_isotope,semi_mos2_isotope
 semi_mos2_mbe:feea6c951a9dcabc160a,train,semi_mos2_mbe,semi_mos2_mbe,MoS2 molecular beam epitaxy study (zen17567341),semi_mos2_mbe/MoS2 film with Mo domains [figure_1b.csv],MoS2,True
 semi_mos2_mbe:c35286cd831c8a26df03,train,semi_mos2_mbe,semi_mos2_mbe,MoS2 molecular beam epitaxy study (zen17567341),semi_mos2_mbe/MoS2 film with Mo domains [figure_1b.csv],MoS2,True
 semi_mos2_mbe:6200cc9280d9ce6fd8d6,train,semi_mos2_mbe,semi_mos2_mbe,MoS2 molecular beam epitaxy study (zen17567341),semi_mos2_mbe/MoS2 film with Mo domains [figure_1b.csv],MoS2,True
-semi_mos2_pld:b83780b0eec3e3091166,validation,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/10 Hz [MoS2_ns_900_10Hz.txt],MoS2,True
-semi_mos2_pld:caee332ea4c94063087e,validation,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/1 Hz [MoS2_ns_900_1Hz.txt],MoS2,True
-semi_mos2_pld:7a0a94f2b22b266319ef,validation,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/3 Hz [MoS2_ns_900_3Hz.txt],MoS2,True
-semi_mos2_pld:46e24ce0da20972df993,validation,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/5 Hz [MoS2_ns_900_5Hz.txt],MoS2,True
+semi_mos2_pld:b83780b0eec3e3091166,train,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/10 Hz [MoS2_ns_900_10Hz.txt],MoS2,True
+semi_mos2_pld:caee332ea4c94063087e,train,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/1 Hz [MoS2_ns_900_1Hz.txt],MoS2,True
+semi_mos2_pld:7a0a94f2b22b266319ef,train,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/3 Hz [MoS2_ns_900_3Hz.txt],MoS2,True
+semi_mos2_pld:46e24ce0da20972df993,train,semi_mos2_pld,semi_mos2_pld,MoS2 pulsed laser deposition study (figshare 35214004),semi_mos2_pld/5 Hz [MoS2_ns_900_5Hz.txt],MoS2,True
 semi_si_film:e515b6579bddb66bb06a,train,semi_si_film,semi_si_film,"silicon sputtering study, TU Darmstadt and Juelich (Mendeley)","semi_si_film/sputtered, run 10 [Raman-Raw Data__Raman-Raw Data (10).txt]",silicon,True
 semi_si_film:5c270ad325c334fa028d,train,semi_si_film,semi_si_film,"silicon sputtering study, TU Darmstadt and Juelich (Mendeley)","semi_si_film/sputtered, run 11 [Raman-Raw Data__Raman-Raw Data (11).txt]",silicon,True
 semi_si_film:806894a9e3ae77400731,train,semi_si_film,semi_si_film,"silicon sputtering study, TU Darmstadt and Juelich (Mendeley)","semi_si_film/sputtered, run 12 [Raman-Raw Data__Raman-Raw Data (12).txt]",silicon,True
@@ -7566,8 +7566,8 @@ semi_wo3_mo:a0c5764373d9e72bc820,validation,semi_wo3_mo,semi_wo3_mo,Valencia pho
 semi_wo3_mo:5c88e707c5d1ab053f52,validation,semi_wo3_mo,semi_wo3_mo,Valencia photoelectrochemistry group (UPV),semi_wo3_mo/WO3 anodised layer with 0.1 M molybdate [01.-Raman csv UTF8.csv],tungsten trioxide,True
 semi_wo3_mo:8f895adcc666d215f3b1,validation,semi_wo3_mo,semi_wo3_mo,Valencia photoelectrochemistry group (UPV),semi_wo3_mo/TiO2 nanotube layer [01.-Raman csv UTF8.csv],TiO2 (phase not stated),True
 semi_ws2_epoxy:b3c6316f81e8e9780edb,train,semi_ws2_epoxy,semi_ws2_epoxy,WS2 epoxy study (Mendeley),semi_ws2_epoxy/WS2 powder [Raw Raman Spectras.xlsx#Лист1],WS2,True
-semi_ws2_rh:ed018cafac5f0dc24b5e,train,semi_ws2_rh,semi_ws2_rh,transition metal sulfide catalyst group (Pitinova),semi_ws2_rh/WS2 pure [Fig_10_WS2 pure.txt],WS2,True
-semi_ws2_rh:7c010b22dcb6b0f00d15,train,semi_ws2_rh,semi_ws2_rh,transition metal sulfide catalyst group (Pitinova),semi_ws2_rh/pre-calc WS2 [Fig_10_pre-calc WS2.txt],WS2,True
+semi_ws2_rh:ed018cafac5f0dc24b5e,validation,semi_ws2_rh,semi_ws2_rh,transition metal sulfide catalyst group (Pitinova),semi_ws2_rh/WS2 pure [Fig_10_WS2 pure.txt],WS2,True
+semi_ws2_rh:7c010b22dcb6b0f00d15,validation,semi_ws2_rh,semi_ws2_rh,transition metal sulfide catalyst group (Pitinova),semi_ws2_rh/pre-calc WS2 [Fig_10_pre-calc WS2.txt],WS2,True
 silicate_grain_raman:d2c68fb3ce90579374f0,train,silicate_grain_raman,silicate_grain_raman,Bruker BRAVO (Mount Holyoke mineral library),silicate_grain_raman/augite,other crystalline,True
 silicate_grain_raman:b05ed0f023125f76ba4c,train,silicate_grain_raman,silicate_grain_raman,Bruker BRAVO (Mount Holyoke mineral library),silicate_grain_raman/augite,other crystalline,True
 silicate_grain_raman:e44d256c694c7b6895f4,train,silicate_grain_raman,silicate_grain_raman,Bruker BRAVO (Mount Holyoke mineral library),silicate_grain_raman/augite,other crystalline,True
@@ -7795,3 +7795,28 @@ treat_polymers:94194af95ca6954cc71f,train,treat_polymers,treat_polymers,"Raman m
 treat_polymers:5839fc4bd2b18ad79c4b,train,treat_polymers,treat_polymers,"Raman microscope, 532 nm (microplastic treatment study)",treat_polymers/TPU H2O2 Fe uncooled 3,PU,False
 treat_polymers:89823ca8f22c09d26fa3,train,treat_polymers,treat_polymers,"Raman microscope, 532 nm (microplastic treatment study)",treat_polymers/TPU KOH + NaClO 2,PU,False
 treat_polymers:2588be8306087bec1ec5,train,treat_polymers,treat_polymers,"Raman microscope, 532 nm (microplastic treatment study)",treat_polymers/TPU KOH + NaClO 3,PU,False
+wood_pine_raman:361d3ad3b782ab014d45,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 00,wood,True
+wood_pine_raman:8552c0eba1f750fd7e86,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 01,wood,True
+wood_pine_raman:c4e9eed0847a5114e7d4,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 02,wood,True
+wood_pine_raman:436a8ce0dab19a586a01,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 03,wood,True
+wood_pine_raman:9477c3f29ff81e2e3ccd,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 04,wood,True
+wood_pine_raman:7250cd51f22efbdbb887,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 10,wood,True
+wood_pine_raman:1e48c26efb568bff3fdb,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 11,wood,True
+wood_pine_raman:bc280c79e354f0502c34,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 12,wood,True
+wood_pine_raman:ad32266353c8f80ceacd,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 13,wood,True
+wood_pine_raman:664798e4edad7e764b47,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 14,wood,True
+wood_pine_raman:037e645bf2e01e7d7981,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 20,wood,True
+wood_pine_raman:42efc6098d8ab0963e3a,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 21,wood,True
+wood_pine_raman:4628188daffae347a0ad,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 22,wood,True
+wood_pine_raman:3e2dede21ff3269baa6d,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 23,wood,True
+wood_pine_raman:480219febd3b08780087,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 24,wood,True
+wood_pine_raman:40152392495d82aff4d9,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 30,wood,True
+wood_pine_raman:2a62db5ff0fe858dee67,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 31,wood,True
+wood_pine_raman:7f8ab980601e8a04cc0d,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 32,wood,True
+wood_pine_raman:d23134f62d42c9c9628e,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 33,wood,True
+wood_pine_raman:07068613c90c2cc80aa6,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 34,wood,True
+wood_pine_raman:3c97ac947950105b950e,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 40,wood,True
+wood_pine_raman:6ea155d720c00e859f70,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 41,wood,True
+wood_pine_raman:9083acf801069bf85191,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 42,wood,True
+wood_pine_raman:ca346252665505edfa00,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 43,wood,True
+wood_pine_raman:367591cfa91ee274019e,train,wood_pine_raman,wood_pine_raman,Raman microscope (map),wood_pine_raman/field 44,wood,True

@@ -64,7 +64,7 @@ def groups(d):
     for s in sorted(here & set(INFO)):  # deposits of version 6 that share an author or a named laboratory
         for a in {*SOURCES[s]["authors"], SOURCES[s]["laboratory"]} - {"", None}:
             parent[find("a:" + " ".join(sorted(re.findall(r"\w+", a.lower()))))] = find("s:" + s)
-    for lab in SAME_LAB:
+    for lab in SAME_LAB + [(s, *(INFO[s].get("same_laboratory") or ())) for s in INFO]:
         lab = [s for s in lab if s in here]
         for s in lab[1:]:
             parent[find("s:" + s)] = find("s:" + lab[0])
@@ -105,6 +105,11 @@ def grouped_split(d, rng, kept):
                 best = (score, m)
         if best[1] is not None:
             part[d.group.isin(t.index[best[1]]) & (part == "train")] = name
+    # A new group made mostly of materials that training would never see goes to training, largest first: it could not be tested on them anyway.
+    for g in d.group[free & (part != "train")].value_counts().index:
+        here = d.group == g
+        if (~d.material_label[here].isin(d.material_label[part == "train"])).mean() >= .5:
+            part[here] = "train"
     return part
 
 

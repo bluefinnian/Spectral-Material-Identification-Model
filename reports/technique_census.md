@@ -2,7 +2,7 @@
 
 Written by `python -m agents.technique_report`.
 
-**17,308 spectra and curves** from 82 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
+**17,313 spectra and curves** from 83 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
 
 Nothing usable was found for Auger electron spectra. Atomic absorption, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.
 
@@ -14,7 +14,7 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, neutron 
 |---|---|---|---|---|---|---|
 | Atomic emission, LIBS | 2299 | 10 | 5 | 0 | gives elements | Good for minerals, metals and fillers. PE, PP and PS look alike; PVC shows weak chlorine. |
 | Atomic emission, glow discharge | 41 | 11 | 1 | 0 | gives elements | Alloy family and, with calibration, the grade. The records have certified compositions. |
-| DMA | 131 | 34 | 19 | 69 | narrows | Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead. |
+| DMA | 136 | 35 | 20 | 70 | narrows | Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead. |
 | EDS | 1 | 1 | 1 | 0 | gives elements | One spectrum here; the others are in the main corpus. |
 | EELS, core loss | 188 | 93 | 33 | 62 | narrows | Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences. |
 | EELS, low loss | 80 | 47 | 20 | 38 | narrows | Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences. |
@@ -54,7 +54,7 @@ Each measured record was compared with all records of the other laboratories, an
 | technique | records | materials_tested | materials_compared | first | in_first_5 | in_first_10 |
 |---|---|---|---|---|---|---|
 | CHNS analysis, against calculated compositions | 67 | 16 | 34.0 | 37 % | 99 % | 99 % |
-| DMA | 69 | 4 | 33.0 | 22 % | 71 % | 81 % |
+| DMA | 70 | 4 | 34.0 | 21 % | 66 % | 80 % |
 | Density | 26 | 11 | 34.0 | 31 % | 88 % | 96 % |
 | EELS, core loss | 56 | 12 | 31.0 | 25 % | 57 % | 62 % |
 | EELS, low loss | 37 | 10 | 46.0 | 30 % | 51 % | 59 % |
@@ -121,7 +121,8 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | PVC | 17 | 0 | 0 | 5 | 2 | 0 | 3 | 0 | 0 | 597 | 643 | 63 | 1 | 10 | 145 | 2 | 10 | 3 | 0 | 1 | 1 | 0 | 0 |
 | SBR | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cellulose | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| epoxy | 0 | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| epoxy | 0 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| mixture | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | other polymer | 0 | 52 | 3 | 32 | 15 | 12 | 0 | 4 | 0 | 18 | 0 | 6 | 63 | 19 | 598 | 31 | 0 | 0 | 0 | 0 | 20 | 0 | 249 |
 | silicone | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
@@ -150,6 +151,7 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | DMA | dma_pla_phsq | CC-BY-4.0 | 5 |
 | DMA | dma_pmma_ldpe2 | none stated | 8 |
 | DMA | epoxy_fatigue | CC-BY-4.0 | 1 |
+| DMA | epoxy_pes_scidb | CC-BY-NC-ND-4.0 | 5 |
 | DMA | ldpe_modifiers | CC0-1.0 | 11 |
 | DMA | myrcene_vitrimer | CC-BY-NC-ND-4.0 | 3 |
 | DMA | pbat_lignin | CC-BY-4.0 | 6 |

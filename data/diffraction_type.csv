@@ -1,4 +1,13 @@
 record_id,source_id,method,specimen,basis
+bamboo_naoh:4d6066e32d76e942eefe,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_naoh:90f55b49e9519e0c3fda,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_naoh:b8ab6eff764c62f5038d,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_naoh:e626b966e286f6e06365,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_naoh:ead0d089956e8f854b76,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_naoh:f619cd20c3150fe12521,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_naoh:f817cc9f2e75658156b9,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_zno:025e7392c676715e9419,bamboo_zno,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+bamboo_zno:06e0d17a6fbc8ff5c708,bamboo_zno,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 batt_alkaline_spent:8bc7272f0c6ace00b0de,batt_alkaline_spent,powder,not stated,read from the deposit by the inorganics scripts
 batt_antifluorite:1057b9d150f0fb233b26,batt_antifluorite,powder,not stated,read from the deposit by the inorganics scripts
 batt_antifluorite:1ae6d4f398ce3a0c8f30,batt_antifluorite,powder,not stated,read from the deposit by the inorganics scripts
@@ -1301,14 +1310,36 @@ feldspar_vtir:c4d8ac5de158f1a313ee,feldspar_vtir,powder,powder,the specimen was 
 feldspar_vtir:cbe97fac1e55977647e7,feldspar_vtir,powder,powder,the specimen was a powder
 feldspar_vtir:e138595a685f469475e5,feldspar_vtir,powder,powder,the specimen was a powder
 feldspar_vtir:e28be1dc7ec564cd0171,feldspar_vtir,powder,powder,the specimen was a powder
+hemp_antibacterial:3491d91b04fbd3f48b33,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_antibacterial:3ccf6f0be3a594e1f20f,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_antibacterial:5cf0f24a9d6ae0a02cdf,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_antibacterial:ca533e5ef19b2e2cddc9,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_antibacterial:fa63c60769bdb9226507,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:3c9e4c66140c42a2ab08,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:63bc3d8eb0b7bc967a02,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:7ba501c4e8cd41ce3e64,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:b94baaab7306b00e4fd5,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:dfc5993ab2023521ef38,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:e542ec3f01502f914de3,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_nanocellulose:f4fc756adaa1e4d20cbc,hemp_nanocellulose,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_thailand:042411145cbb63fc9b69,hemp_thailand,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_thailand:5c2b11f5e06c4f206db0,hemp_thailand,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_thailand:cca34429a866c64acb9e,hemp_thailand,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_thailand:cf6b12f9ce98c794e2e8,hemp_thailand,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_thailand:f5882118da523d9d7595,hemp_thailand,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hemp_wool_leeds:e19ecf497b7793ad0299,hemp_wool_leeds,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hide_tanning_scidb:17896320069e10091d93,hide_tanning_scidb,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hide_tanning_scidb:321b12ef70f2036d2840,hide_tanning_scidb,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+hide_tanning_scidb:a62e0bc9ae23d62d6938,hide_tanning_scidb,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 keratin_feathers:463491ad33692ac21ae1,keratin_feathers,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 keratin_feathers:77a62113900cf0858a2c,keratin_feathers,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 keratin_feathers:bd35c2bfd3e8094a80c0,keratin_feathers,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+keratin_gdansk:17b0d3d45c2003168f14,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
+keratin_gdansk:1be6a9640f24fb0991e7,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
+keratin_gdansk:3eb4cc933a604b8dee49,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
+keratin_gdansk:66844f621dd45696c666,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
+keratin_gdansk:cb96104056445df34e6a,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
+keratin_gdansk:ea85a1feaae075a26604,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
 lacquer_kuancai:04297e7d0c3664b57f5d,lacquer_kuancai,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
 ldpe_modifiers:1a40dd4fa7aaecca59af,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
 ldpe_modifiers:288efa626695eb2967a4,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
@@ -1381,6 +1412,15 @@ metal_ca60_nitrided:bb840bdc34004a38152d,metal_ca60_nitrided,powder,solid,"depos
 metal_ca60_nitrided:ca30b8a8b5e4389ab9a7,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
 metal_ca60_nitrided:d3ab98e7e3957313b205,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
 metal_ca60_nitrided:f7a1f2de64f6bdca75f7,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
+metal_cocrfemnni_coating:00cbc9ef45c0e7640ce4,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:26fa6d28c0a02c6f2a7e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:281a56963f5459615a5b,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:6f256b9d14eea0ca6a70,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:a024452c9d608ae6625e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:a5dac605aa278412118b,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:b49ef2bf3d38c1a04a70,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:c2cc3b538bc7f173a5aa,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:fe2ccf21b0edab71ea4d,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
 metal_cofeni_coating:c5f66dd5f9c534f2f446,metal_cofeni_coating,not stated,not stated,the source gives a curve but does not name the method
 metal_cr_nb_ti_zr:53f6495bdc35368715ec,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
 metal_cr_nb_ti_zr:a92a9802d74de16a61b6,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
@@ -4479,6 +4519,32 @@ semi_zns_kaolinite:afed216e1c0403acba06,semi_zns_kaolinite,powder,not stated,rea
 semi_zns_kaolinite:d578a5f62d64b4156854,semi_zns_kaolinite,powder,not stated,read from the deposit by the inorganics scripts
 semi_zns_kaolinite:e751137350f0fa4c17a7,semi_zns_kaolinite,powder,not stated,read from the deposit by the inorganics scripts
 semi_zns_kaolinite:f24d15188a5735225f82,semi_zns_kaolinite,powder,not stated,read from the deposit by the inorganics scripts
+silk_cellulose_leeds1:1d8d5c6571f043af7fbe,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:23798f6c83fdb7559b7d,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:38f6d0a3372e038f1c2f,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:46ae48614c6b884a58ca,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:5852c05467ba654f4dcf,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:6ffacfd167cf23318693,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:897fd33d18073e6a9e8d,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:8bd88243f70dcde1b479,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:933e35ef767848938257,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds1:df68dc81458e7ce4527e,silk_cellulose_leeds1,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:0a40f0ce0d483b35d7d6,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:0f4381dcf4686257e772,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:1aee3fb39152d4e2eac0,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:279c2799c2b0bd3fcd47,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:27e9e1d9ff5b84752c22,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:5aef0c1f3885b5a0d397,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:5e1f1ad16e4face2de7d,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:6cbac91143ee5f003819,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:8a2389bdfa8e53b3754c,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:8f9a588f4aac99b54c00,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_cellulose_leeds2:d265e43fae2c27a1669a,silk_cellulose_leeds2,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_weighted:29c8bb3613c2e7bde610,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_weighted:5f7957e4fae356954f64,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_weighted:ab78b3cc953bfd65788c,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_weighted:ace0d4029b07fe28e405,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+silk_weighted:e35db4382dc257cdab6d,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 sponge_silica:154b7aeac526f371e61c,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
 sponge_silica:3469bc3aeecceccc635d,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
 sponge_silica:46e40223d2e0a43ac0ae,sponge_silica,not stated,not stated,the source gives a curve but does not name the method

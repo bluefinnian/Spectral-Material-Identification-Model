@@ -8,22 +8,22 @@ A grade is counted only where the source names it. Sources stand for laboratorie
 
 | grade | infrared | Raman | DSC | TGA | diffraction |
 |---|---|---|---|---|---|
-| HDPE | 1,494 (10) | 387 (9) | 49 (5) | 2 (1) | 2 (1) |
-| LDPE | 1,456 (12) | 319 (7) | 146 (5) | 4 (4) | 1 (1) |
+| HDPE | 1,494 (10) | 387 (9) | 49 (5) | 3 (2) | 2 (1) |
+| LDPE | 1,456 (12) | 319 (7) | 146 (5) | 5 (5) | 1 (1) |
 | LLDPE | 42 (2) | 1 (1) | 11 (2) |  |  |
 | MDPE | 35 (2) |  |  |  |  |
 | ULDPE | 43 (2) |  |  |  |  |
 | UHMWPE | 1 (1) | 5 (2) | 1 (1) | 1 (1) |  |
-| PP | 2,751 (19) | 536 (18) | 104 (9) | 18 (4) | 8 (3) |
+| PP | 2,751 (19) | 536 (18) | 104 (9) | 19 (5) | 8 (3) |
 | PA6 | 116 (6) | 23 (5) | 5 (2) | 2 (2) |  |
 | PA66 | 75 (4) | 11 (3) | 2 (1) | 1 (1) |  |
 | PA11 | 8 (1) | 1 (1) |  |  |  |
 | PA12 | 21 (2) | 12 (3) |  |  |  |
-| PET | 2,215 (18) | 544 (16) | 59 (7) | 1 (1) |  |
+| PET | 2,215 (18) | 544 (16) | 59 (7) | 2 (2) |  |
 | PETG | 35 (1) | 2 (2) | 63 (1) |  |  |
 | PBT | 36 (2) | 6 (4) | 5 (2) |  |  |
 | PBAT | 90 (4) | 2 (2) | 21 (1) | 1 (1) | 1 (1) |
-| PS | 1,936 (16) | 598 (17) |  |  | 2 (2) |
+| PS | 1,936 (16) | 598 (17) |  | 1 (1) | 2 (2) |
 | HIPS | 8 (1) |  | 18 (1) | 6 (1) |  |
 | ABS | 406 (7) | 346 (10) |  |  |  |
 | SAN | 31 (2) | 2 (2) |  |  |  |
@@ -85,5 +85,6 @@ One value per laboratory (the median of its runs), read by a program: largest en
 | PP + PS | 50/50, 76/19, 78/19, 78/20, 79/20, 80/20 |  |  | 35 | 1 | 2 | 2 |
 | SBS + cellulose nanocrystals | 85/15, 90/10, 95/5 | 11 |  |  |  |  | 1 |
 | TPU + hydroxypropyl kraft hardwood lignin | 10/90, 15/85, 20/80, 30/70, 35/65, 40/60, 50/50 | 5 |  |  | 3 |  | 1 |
+| cellulose + silk | 100/0, 27/73, 49/51, 50/50, 71/29, 80/20, 85/15, 90/10, 95/5, 97/3 |  |  |  | 5 | 17 | 2 |
 
-337 records. Another 221 records are blends whose fractions the source does not give.
+359 records. Another 229 records are blends whose fractions the source does not give.

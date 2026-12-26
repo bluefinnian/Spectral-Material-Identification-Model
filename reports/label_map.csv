@@ -91,6 +91,14 @@ asr_ftir,infrared,UK,unmapped,unmapped,2
 asr_ftir,infrared,polyolefin,unmapped,unmapped,67
 baby_bottles,raman,PP,PP,polymer,2
 baby_bottles,raman,polyamide bottle with aromatic ring lines,other polymer,polymer,2
+bamboo_naoh,infrared,"Moso bamboo, sodium hydroxide series",bamboo,wood and bark,7
+bamboo_naoh,xrd,"Moso bamboo, sodium hydroxide series",bamboo,wood and bark,7
+bamboo_zno,infrared,bamboo,bamboo,wood and bark,1
+bamboo_zno,infrared,bamboo coated with zinc oxide and reduced graphene oxide,mixture,wood and bark,1
+bamboo_zno,xps,bamboo,bamboo,wood and bark,1
+bamboo_zno,xps,bamboo coated with zinc oxide and reduced graphene oxide,mixture,wood and bark,1
+bamboo_zno,xrd,bamboo,bamboo,wood and bark,1
+bamboo_zno,xrd,bamboo coated with zinc oxide and reduced graphene oxide,mixture,wood and bark,1
 batt_alkaline_spent,xrd,"spent alkaline battery mass, MnO2 and ZnO",unmapped,unmapped,1
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, BrN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, CLN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
@@ -468,6 +476,14 @@ batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p6Mo0p4O5",vanadium pentoxide,crystall
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p85Mo0p15O5",vanadium pentoxide,crystalline,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p8Mo0p2O5",vanadium pentoxide,crystalline,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p9Mo0p1O5",vanadium pentoxide,crystalline,1
+blade_gfrp_tga,dsc,glass fibres with organic matter (GFs Cocoon),mixture,fibre composite,2
+blade_gfrp_tga,dsc,glass fibres with organic matter (GFs General),mixture,fibre composite,2
+blade_gfrp_tga,dsc,"wind turbine blade waste, glass fibre composite",glass fibre composite,fibre composite,2
+blade_gfrp_tga,dsc,"wind turbine blade, glass fibre composite",glass fibre composite,fibre composite,12
+blade_gfrp_tga,tga,glass fibres with organic matter (GFs Cocoon),mixture,fibre composite,2
+blade_gfrp_tga,tga,glass fibres with organic matter (GFs General),mixture,fibre composite,2
+blade_gfrp_tga,tga,"wind turbine blade waste, glass fibre composite",glass fibre composite,fibre composite,4
+blade_gfrp_tga,tga,"wind turbine blade, glass fibre composite",glass fibre composite,fibre composite,13
 blop,infrared,Bamboo,bamboo,wood and bark,1
 blop,infrared,CPLA,PLA,polymer,2
 blop,infrared,Cornstarch,unmapped,unmapped,1
@@ -2194,7 +2210,13 @@ cod,xrd,quartz,quartz,crystalline,2
 cod,xrd,talc,talc,crystalline,2
 coffee_husk_lignin,infrared,coffee husk,plant husk or coir,wood and bark,1
 coffee_husk_lignin,infrared,lignin microparticles from coffee husk,lignin,polymer,1
+collagen_bovine_ftir,infrared,"collagen or gelatin, bovine or porcine",collagen or gelatin,animal fibre and hide,17
+collagen_bovine_thermal,dsc,"collagen or gelatin, bovine or porcine",collagen or gelatin,animal fibre and hide,36
+collagen_bovine_thermal,tga,"collagen or gelatin, bovine or porcine",collagen or gelatin,animal fibre and hide,12
 collagen_carp,infrared,collagen from carp fish scale,collagen or gelatin,animal fibre and hide,1
+collagen_fish_ftir,infrared,"collagen or gelatin, fish",collagen or gelatin,animal fibre and hide,4
+collagen_fish_thermal,dsc,"collagen or gelatin, fish",collagen or gelatin,animal fibre and hide,12
+collagen_fish_thermal,tga,"collagen or gelatin, fish",collagen or gelatin,animal fibre and hide,4
 dsc_agriplast,infrared,PE,PE (grade not stated),polymer,3
 dsc_agriplast,infrared,"biodegradable mulch film, composition not stated",unmapped,unmapped,5
 dsc_agriplast,tga,PE,PE (grade not stated),polymer,3
@@ -2761,6 +2783,18 @@ eds_nist,eds,Zn2SiO4,other crystalline,crystalline,2
 eds_nist,eds,ZnS,zinc sulfide,crystalline,16
 eds_nist,eds,Zr,other crystalline,crystalline,1
 eds_nist,eds,ZrSiO4,other crystalline,crystalline,2
+epoxy_pes_scidb,infrared,"E51 epoxy resin, not cured",epoxy,polymer,1
+epoxy_pes_scidb,infrared,epoxy E51 cured with DETDA,epoxy,polymer,1
+epoxy_pes_scidb,infrared,"epoxy E51 cured with DETDA, with 10 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,infrared,"epoxy E51 cured with DETDA, with 15 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,infrared,"epoxy E51 cured with DETDA, with 3 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,infrared,"epoxy E51 cured with DETDA, with 5 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,infrared,polyethersulfone with cardo groups [PES-C],other polymer,polymer,1
+epoxy_pes_scidb,tga,epoxy E51 cured with DETDA,epoxy,polymer,1
+epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 10 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 15 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 3 parts PES-C per 100 of resin",mixture,polymer,1
+epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 5 parts PES-C per 100 of resin",mixture,polymer,1
 fdm_space,dsc,PA12 with carbon fibre,mixture,polymer,1
 fdm_space,dsc,PC/PBT blend,mixture,polymer,1
 fdm_space,dsc,PETG with carbon fibre,mixture,polymer,1
@@ -3112,6 +3146,10 @@ ftir_rusanda,infrared,pp 9. green fragment,PP,polymer,2
 ftir_rusanda,infrared,ps,PS,polymer,1
 ftir_rusanda,infrared,trilithionite,other crystalline,crystalline,3
 ftir_rusanda,infrared,zwieselite,unmapped,unmapped,1
+hair_yarn_leeds,infrared,cashmere yarn,"keratin (wool, hair, feather)",animal fibre and hide,1
+hair_yarn_leeds,infrared,"cashmere yarn, treated with sodium bisulfite","keratin (wool, hair, feather)",animal fibre and hide,1
+hair_yarn_leeds,infrared,merino wool yarn,"keratin (wool, hair, feather)",animal fibre and hide,1
+hair_yarn_leeds,infrared,"merino wool yarn, treated with sodium bisulfite","keratin (wool, hair, feather)",animal fibre and hide,1
 hdpe_annealed,dsc,HDPE,HDPE,polymer,18
 hdpe_keto,dsc,HDPE,HDPE,polymer,2
 hdpe_keto,dsc,HDPE with 0.6 % keto groups in the chain,HDPE,polymer,2
@@ -3152,6 +3190,44 @@ hdpe_tire_carbon,tga,recycled HDPE with tyre rubber and 5 % expandable graphite,
 hdpe_tire_carbon,tga,recycled HDPE with tyre rubber and 5 % graphite nanoplatelets,mixture,polymer,1
 hdpe_tire_carbon,tga,recycled HDPE with tyre rubber and 5 % shungite,mixture,polymer,1
 hdpe_waste,infrared,"HDPE, recycled packaging waste",HDPE,polymer,1
+hemp_antibacterial,infrared,hemp fibre,cellulose,polymer,1
+hemp_antibacterial,infrared,"hemp fibre, alkali treated",cellulose,polymer,1
+hemp_antibacterial,infrared,"hemp fibre, aminated",cellulose,polymer,1
+hemp_antibacterial,infrared,"hemp fibre, grafted with quaternary ammonium",cellulose,polymer,1
+hemp_antibacterial,infrared,"hemp fibre, oxidised with periodate",cellulose,polymer,1
+hemp_antibacterial,tga,hemp fibre,cellulose,polymer,1
+hemp_antibacterial,tga,"hemp fibre, alkali treated",cellulose,polymer,1
+hemp_antibacterial,tga,"hemp fibre, aminated",cellulose,polymer,1
+hemp_antibacterial,tga,"hemp fibre, grafted with quaternary ammonium",cellulose,polymer,1
+hemp_antibacterial,tga,"hemp fibre, oxidised with periodate",cellulose,polymer,1
+hemp_antibacterial,xps,hemp fibre,cellulose,polymer,1
+hemp_antibacterial,xps,"hemp fibre, aminated",cellulose,polymer,1
+hemp_antibacterial,xps,"hemp fibre, grafted with quaternary ammonium",cellulose,polymer,1
+hemp_antibacterial,xrd,hemp fibre,cellulose,polymer,1
+hemp_antibacterial,xrd,"hemp fibre, alkali treated",cellulose,polymer,1
+hemp_antibacterial,xrd,"hemp fibre, aminated",cellulose,polymer,1
+hemp_antibacterial,xrd,"hemp fibre, grafted with quaternary ammonium",cellulose,polymer,1
+hemp_antibacterial,xrd,"hemp fibre, oxidised with periodate",cellulose,polymer,1
+hemp_nanocellulose,infrared,hemp fibre,cellulose,polymer,1
+hemp_nanocellulose,infrared,"hemp fibre, acid treated",cellulose,polymer,1
+hemp_nanocellulose,infrared,"hemp fibre, enzymatic treated",cellulose,polymer,1
+hemp_nanocellulose,infrared,"hemp fibre, first alkali treated",cellulose,polymer,1
+hemp_nanocellulose,infrared,"hemp fibre, second alkali treated",cellulose,polymer,1
+hemp_nanocellulose,infrared,nanocellulose from hemp,cellulose,polymer,1
+hemp_nanocellulose,tga,hemp fibre,cellulose,polymer,1
+hemp_nanocellulose,tga,"hemp fibre, 1st alkali treated",cellulose,polymer,1
+hemp_nanocellulose,tga,"hemp fibre, 2nd alkali treated",cellulose,polymer,2
+hemp_nanocellulose,tga,"hemp fibre, acid treated",cellulose,polymer,1
+hemp_nanocellulose,tga,"hemp fibre, chopped",cellulose,polymer,1
+hemp_nanocellulose,tga,"hemp fibre, enzymatic treated",cellulose,polymer,1
+hemp_nanocellulose,tga,nanocellulose from hemp,cellulose,polymer,1
+hemp_nanocellulose,xrd,hemp fibre,cellulose,polymer,1
+hemp_nanocellulose,xrd,"hemp fibre, 1st alkali treated",cellulose,polymer,1
+hemp_nanocellulose,xrd,"hemp fibre, 2nd alkali treated",cellulose,polymer,1
+hemp_nanocellulose,xrd,"hemp fibre, acid treated",cellulose,polymer,1
+hemp_nanocellulose,xrd,"hemp fibre, enzymatic treated",cellulose,polymer,1
+hemp_nanocellulose,xrd,"hemp fibre, rinsed",cellulose,polymer,1
+hemp_nanocellulose,xrd,nanocellulose from hemp,cellulose,polymer,1
 hemp_thailand,infrared,hemp fibre after pounding,cellulose,polymer,5
 hemp_thailand,infrared,hemp fibre before pounding,cellulose,polymer,4
 hemp_thailand,infrared,hemp fibre before spinning,cellulose,polymer,5
@@ -3161,6 +3237,13 @@ hemp_thailand,xrd,hemp fibre before pounding,cellulose,polymer,1
 hemp_thailand,xrd,hemp fibre before spinning,cellulose,polymer,1
 hemp_thailand,xrd,hemp stalk,cellulose,polymer,1
 hemp_thailand,xrd,"hemp yarn, initially spun",cellulose,polymer,1
+hemp_wool_leeds,xrd,hemp and wool blended yarn,mixture,polymer,1
+hide_tanning_scidb,infrared,"hide collagen, pickled, before tanning",leather,animal fibre and hide,1
+hide_tanning_scidb,infrared,leather tanned with zeolite,leather,animal fibre and hide,1
+hide_tanning_scidb,infrared,leather tanned with zeolite and chitosan,leather,animal fibre and hide,1
+hide_tanning_scidb,xrd,"hide collagen, pickled, before tanning",leather,animal fibre and hide,1
+hide_tanning_scidb,xrd,leather tanned with zeolite,leather,animal fibre and hide,1
+hide_tanning_scidb,xrd,leather tanned with zeolite and chitosan,leather,animal fibre and hide,1
 hips_yogurt,dsc,"HIPS, recycled yogurt cups",PS,polymer,3
 hips_yogurt,dsc,"HIPS, virgin",PS,polymer,6
 hips_yogurt,dsc,"HIPS, virgin with 30 wt% recycled",PS,polymer,3
@@ -3178,12 +3261,38 @@ hips_yogurt,tga,"HIPS, virgin with 40 wt% recycled",PS,polymer,1
 hips_yogurt,tga,"HIPS, virgin with 50 wt% recycled",PS,polymer,1
 ilmenite_raman,raman,geikielite,other crystalline,crystalline,6
 ilmenite_raman,raman,ilmenite,other crystalline,crystalline,3
+jute_geotextile,infrared,"jute fabric composite, treated with unsaturated polyester resin",natural fibre composite,fibre composite,2
+jute_geotextile,infrared,jute geotextile fabric,cellulose,polymer,2
 keratin_feathers,infrared,keratin from broiler chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
 keratin_feathers,infrared,keratin from country chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
 keratin_feathers,infrared,keratin from turkey feather,"keratin (wool, hair, feather)",animal fibre and hide,1
 keratin_feathers,xrd,keratin from broiler chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
 keratin_feathers,xrd,keratin from country chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
 keratin_feathers,xrd,keratin from turkey feather,"keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,dsc,"chicken feather, cleaned","keratin (wool, hair, feather)",animal fibre and hide,3
+keratin_gdansk,dsc,keratin from chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,3
+keratin_gdansk,dsc,"keratin from chicken feather, cut with chymotrypsin","keratin (wool, hair, feather)",animal fibre and hide,3
+keratin_gdansk,dsc,"keratin from chicken feather, cut with pepsin","keratin (wool, hair, feather)",animal fibre and hide,3
+keratin_gdansk,dsc,"keratin from chicken feather, cut with subtilisin","keratin (wool, hair, feather)",animal fibre and hide,3
+keratin_gdansk,dsc,"keratin from chicken feather, cut with trypsin","keratin (wool, hair, feather)",animal fibre and hide,3
+keratin_gdansk,infrared,"chicken feather, cleaned","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,infrared,keratin from chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,infrared,"keratin from chicken feather, cut with chymotrypsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,infrared,"keratin from chicken feather, cut with pepsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,infrared,"keratin from chicken feather, cut with subtilisin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,infrared,"keratin from chicken feather, cut with trypsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,tga,"chicken feather, cleaned","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,tga,keratin from chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,tga,"keratin from chicken feather, cut with chymotrypsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,tga,"keratin from chicken feather, cut with pepsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,tga,"keratin from chicken feather, cut with subtilisin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,tga,"keratin from chicken feather, cut with trypsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,xrd,"chicken feather, cleaned","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,xrd,keratin from chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,xrd,"keratin from chicken feather, cut with chymotrypsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,xrd,"keratin from chicken feather, cut with pepsin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,xrd,"keratin from chicken feather, cut with subtilisin","keratin (wool, hair, feather)",animal fibre and hide,1
+keratin_gdansk,xrd,"keratin from chicken feather, cut with trypsin","keratin (wool, hair, feather)",animal fibre and hide,1
 lacquer_kuancai,infrared,red ochre in linseed oil paint,oil paint,adhesive or coating,54
 lacquer_kuancai,infrared,red ochre in tung oil paint,oil paint,adhesive or coating,54
 lacquer_kuancai,xps,red ochre in linseed oil paint,oil paint,adhesive or coating,2
@@ -3242,6 +3351,16 @@ ldpe_modifiers,xrd,LDPE with 1.2 % tetracosane,mixture,polymer,1
 ldpe_modifiers,xrd,LDPE with 8.3 % paraffin oil,mixture,polymer,1
 ldpe_modifiers,xrd,LDPE with 9.1 % paraffin wax,mixture,polymer,1
 ldpe_modifiers,xrd,LDPE with 9.5 % tetracosane,mixture,polymer,1
+leather_vasa2,infrared,"leather from the ship Vasa, before 1628",leather,animal fibre and hide,3
+lignin_carbon_precursor,dsc,"modified kraft lignin, hardwood",lignin,polymer,1
+lignin_carbon_precursor,dsc,"organosolv lignin, hardwood",lignin,polymer,1
+lignin_kraft_fractions,infrared,"spruce kraft lignin (Indulin AT), water and acetone fraction",lignin,polymer,13
+lignin_organosolv,infrared,organosolv lignin,lignin,polymer,1
+lignin_organosolv,infrared,"organosolv lignin, ball milled",lignin,polymer,1
+lignin_poznan,infrared,lignin recovered from urea and lactic acid at 100 C,lignin,polymer,1
+lignin_poznan,infrared,lignin recovered from urea and lactic acid at 25 C,lignin,polymer,1
+lignin_poznan,infrared,lignin recovered from urea and lactic acid at 50 C,lignin,polymer,1
+lignin_poznan,infrared,"lignin, as bought",lignin,polymer,1
 macfp_pmma,dsc,PMMA,PMMA,polymer,72
 macfp_pmma,tga,PMMA,PMMA,polymer,77
 metal_aa2024_chips,xrd,AA2024,Al (fcc),crystalline,5
@@ -3265,6 +3384,11 @@ metal_b319_ce,xrd,B319,Al (fcc),crystalline,4
 metal_bainitic_steel,xrd,low-carbon bainitic steel,martensite/bainite,crystalline,4
 metal_ca60_nitrided,xrd,CA-60 steel,ferrite,crystalline,1
 metal_ca60_nitrided,xrd,CA-60 steel,other crystalline,crystalline,8
+metal_cocrfemnni_coating,xrd,CoCrFeMnNi coating on copper,other crystalline,crystalline,4
+metal_cocrfemnni_coating,xrd,CoCrFeMnNi coating on steel,other crystalline,crystalline,2
+metal_cocrfemnni_coating,xrd,copper sheet,Cu,crystalline,1
+metal_cocrfemnni_coating,xrd,nickel plating,Ni superalloy,crystalline,1
+metal_cocrfemnni_coating,xrd,"steel, grade not given",other crystalline,crystalline,1
 metal_cofeni_coating,xrd,CoFeNi,other crystalline,crystalline,1
 metal_cr_nb_ti_zr,xrd,Cr-Nb-Ti-Zr,other crystalline,crystalline,3
 metal_cr_nb_ti_zr_2,xrd,Cr-Nb-Ti-Zr,other crystalline,crystalline,3
@@ -6960,6 +7084,8 @@ pla_hemp,dsc,PLA,PLA,polymer,1
 pla_hemp,dsc,"PLA with 10 wt% hemp fibre, APTES",mixture,polymer,1
 pla_hemp,dsc,"PLA with 10 wt% hemp fibre, NaOH",mixture,polymer,1
 pla_hemp,dsc,"PLA with 10 wt% hemp fibre, No Treatment",mixture,polymer,1
+pla_jute,infrared,jute fibre,cellulose,polymer,1
+pla_jute,infrared,jute fibre grafted with octadecylamine,cellulose,polymer,1
 pla_ldh,dsc,"PLA/LDH 0,6gdh_pms_1.tx",mixture,polymer,3
 pla_ldh,dsc,"PLA/LDH 0,6gdh_pms_2.tx",mixture,polymer,3
 pla_ldh,dsc,"PLA/LDH 0,6gdh_pms_3.tx",mixture,polymer,3
@@ -7277,6 +7403,11 @@ pla_peg_smp,dsc,PLA/PEG 92/8,mixture,polymer,1
 pla_peg_smp,dsc,PLA/PEG 94/6,mixture,polymer,1
 pla_printed_waxs,dsc,PLA,PLA,polymer,12
 pla_printed_waxs,xrd,PLA,PLA,polymer,20
+plastics_tga_gdansk,tga,HDPE,HDPE,polymer,1
+plastics_tga_gdansk,tga,LDPE,LDPE,polymer,1
+plastics_tga_gdansk,tga,PET,PET,polymer,1
+plastics_tga_gdansk,tga,PP,PP,polymer,1
+plastics_tga_gdansk,tga,PS,PS,polymer,1
 plastictrace_fraunhofer,raman,PET,PET,polymer,49
 plastictrace_inrim,raman,PE,PE (grade not stated),polymer,5
 plastictrace_inrim,raman,PET,PET,polymer,20
@@ -7885,6 +8016,8 @@ pp_recycled_nzeh,tga,"PP with PE, industrial recyclate PP2",mixture,polymer,3
 pp_recycled_nzeh,tga,"PP, industrial recyclate PP1 (may hold some PE)",PP,polymer,3
 ps_electro,raman,PS,PS,polymer,4
 ps_lids,infrared,PS,PS,polymer,1127
+pulp_kraft,infrared_near,"birch pulp, bleached kraft",cellulose,polymer,29
+pulp_kraft,infrared_near,"conifer pulp, bleached kraft",cellulose,polymer,25
 pvc_flooring,infrared,"PVC flooring (plasticised, filled)",mixture,polymer,394
 pvc_waste,dsc,PVC filament from waste (may hold PVAc),PVC,polymer,8
 pvc_waste,dsc,"PVC waste (recycled material, may hold PVAc)",PVC,polymer,5
@@ -9214,6 +9347,7 @@ rpp_compatibilised,infrared,"PP/HDPE 55/45, commercial recyclate, with 10 % ethy
 rpp_compatibilised,infrared,"PP/HDPE 55/45, commercial recyclate, with compatibilisers, recipe for several properties",mixture,polymer,2
 rpp_compatibilised,infrared,"PP/HDPE 55/45, commercial recyclate, with compatibilisers, recipe for yield stress",mixture,polymer,2
 rpp_compatibilised,infrared,ethylene-propylene copolymer,other polymer,polymer,2
+rubber_carbon_fabric,tga,jute fabric,cellulose,polymer,2
 seidb,infrared,6LiF (lithium fluoride),other crystalline,crystalline,1
 seidb,infrared,7LiF (lithium fluoride),other crystalline,crystalline,1
 seidb,infrared,CH3COOLi (lithium acetate),other crystalline,crystalline,1
@@ -9581,6 +9715,44 @@ silicate_grain_raman,raman,forsterite,other crystalline,crystalline,20
 silicate_grain_raman,raman,labradorite,other crystalline,crystalline,10
 silicone_curing,dsc,"NuSil MED-4735 silicone elastomer, uncured",silicone,polymer,12
 silicone_curing,dsc,"NuSil MED4-4516 silicone elastomer, uncured",silicone,polymer,12
+silk_cellulose_leeds1,tga,cellulose film,cellulose,polymer,1
+silk_cellulose_leeds1,tga,"silk fibroin and cellulose film, 10 % silk",mixture,polymer,1
+silk_cellulose_leeds1,tga,"silk fibroin and cellulose film, 15 % silk",mixture,polymer,1
+silk_cellulose_leeds1,tga,"silk fibroin and cellulose film, 20 % silk",mixture,polymer,1
+silk_cellulose_leeds1,tga,"silk fibroin and cellulose film, 5 % silk",mixture,polymer,1
+silk_cellulose_leeds1,tga,"silk fibroin and cellulose film, 50 % silk",mixture,polymer,1
+silk_cellulose_leeds1,tga,silk fibroin film,silk,polymer,1
+silk_cellulose_leeds1,xrd,cellulose film,cellulose,polymer,1
+silk_cellulose_leeds1,xrd,cotton fibre,cellulose,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 14.9 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 19.8 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 29.4 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 3.28 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 50.8 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 73.2 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,"silk fibroin and cellulose film, 9.83 % silk",mixture,polymer,1
+silk_cellulose_leeds1,xrd,silk fibroin film,silk,polymer,1
+silk_cellulose_leeds2,xrd,cellulose film,cellulose,polymer,1
+silk_cellulose_leeds2,xrd,"cellulose film, with 34 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"cellulose film, with 52 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"cellulose film, with 63 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"cellulose film, with 68 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"silk fibroin and cellulose film, 10 % silk",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"silk fibroin and cellulose film, 10 % silk, with 20 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"silk fibroin and cellulose film, 10 % silk, with 36 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"silk fibroin and cellulose film, 10 % silk, with 42 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"silk fibroin and cellulose film, 10 % silk, with 54 % cotton fibre",mixture,polymer,1
+silk_cellulose_leeds2,xrd,"silk fibroin and cellulose film, 10 % silk, with 66 % cotton fibre",mixture,polymer,1
+silk_weighted,infrared,silk fabric,silk,polymer,1
+silk_weighted,infrared,"silk fabric, weighted with tin in 1 passes",mixture,polymer,1
+silk_weighted,infrared,"silk fabric, weighted with tin in 2 passes",mixture,polymer,1
+silk_weighted,infrared,"silk fabric, weighted with tin in 3 passes",mixture,polymer,1
+silk_weighted,infrared,"silk fabric, weighted with tin in 4 passes",mixture,polymer,1
+silk_weighted,xrd,silk fabric,silk,polymer,1
+silk_weighted,xrd,"silk fabric, weighted with tin in 1 passes",mixture,polymer,1
+silk_weighted,xrd,"silk fabric, weighted with tin in 2 passes",mixture,polymer,1
+silk_weighted,xrd,"silk fabric, weighted with tin in 3 passes",mixture,polymer,1
+silk_weighted,xrd,"silk fabric, weighted with tin in 4 passes",mixture,polymer,1
 sponge_silica,infrared,biogenic silica (sponge spicules),unmapped,unmapped,2
 sponge_silica,infrared,cristobalite,other crystalline,crystalline,4
 sponge_silica,raman,biogenic silica (sponge spicules),unmapped,unmapped,2
@@ -9793,6 +9965,52 @@ textile_ftir,infrared,Polyester,PET,polymer,1
 textile_ftir,infrared,Tencel,cellulose,polymer,1
 textile_ftir,infrared,Viscose,cellulose,polymer,1
 textile_ftir,infrared,Wool,"keratin (wool, hair, feather)",animal fibre and hide,1
+textiles_archaeological,infrared,"archaeological textile, cellulose fibre, about 5,000 years old",cellulose,polymer,4
+textiles_workwear_nir,infrared_near,"workwear textile, 1 % carbon fibre / 49 % polyester / 50 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 1 % carbon fibre / 99 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 10 % polyester / 90 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 100 % cotton",cellulose,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 100 % polyester",PET,polymer,8
+textiles_workwear_nir,infrared_near,"workwear textile, 12 % polyurethane / 2 % elastane / 86 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 15 % elastane / 37 % polyester / 48 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 2 % carbon fibre / 44 % polyester / 54 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 2 % carbon fibre / 8 % polyester / 90 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 2 % elastane / 49 % polyester / 49 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 20 % polyester / 80 % cotton",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 25 % polyester / 75 % cotton",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 29 % polyamide / 3 % elastane / 68 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 3 % carbon fibre / 97 % polyester",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 3 % elastane / 45 % polyester / 52 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 3 % elastane / 47 % polyester / 50 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 3 % elastane / 62 % polyester / 35 % cotton",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 3 % elastane / 64 % polyester / 33 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 3 % elastane / 65 % polyester / 32 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 30 % polyester / 70 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 33 % polyester / 67 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 35 % polyester / 65 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 4 % elastane / 62 % polyester / 34 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 4 % elastane / 64 % polyester / 32 % cotton",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 4 % elastane / 96 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 40 % polyester / 60 % cotton",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 42 % wool / 4 % elastane / 54 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 45 % lyocell / 54 % modacrylic / 1 % carbon fibre",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 45 % polyester / 55 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 5 % elastane / 38 % polyester / 57 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 5 % elastane / 60 % polyester / 35 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 5 % viscose / 25 % polyester / 70 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 50 % lyocell / 50 % polyester",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 50 % polyacrylonitrile / 50 % wool",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 50 % polyester / 50 % cotton",mixture,polymer,4
+textiles_workwear_nir,infrared_near,"workwear textile, 52 % polyester / 48 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 54 % modacrylic / 2 % carbon fibre / 44 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 55 % polyester / 45 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 65 % polyester / 35 % cotton",mixture,polymer,5
+textiles_workwear_nir,infrared_near,"workwear textile, 67 % polyester / 33 % cotton",mixture,polymer,2
+textiles_workwear_nir,infrared_near,"workwear textile, 7 % polyurethane / 2 % elastane / 91 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 70 % polyester / 30 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 8 % elastane / 92 % cotton",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 8 % elastane / 92 % polyester",mixture,polymer,1
+textiles_workwear_nir,infrared_near,"workwear textile, 85 % polyester / 15 % cotton",mixture,polymer,1
 tga_biochar,tga,PLA neat,PLA,polymer,1
 tga_biochar,tga,PLA/SWP550 1%,mixture,polymer,1
 tga_biochar,tga,PLA/SWP550 2.5%,mixture,polymer,1
@@ -11993,6 +12211,9 @@ weddell,infrared,wool_raw_cashmere_afghanistan,"keratin (wool, hair, feather)",a
 weddell,infrared,wool_raw_cashmere_mongolia,"keratin (wool, hair, feather)",animal fibre and hide,1
 weddell,infrared,wool_sheep_supersoft,"keratin (wool, hair, feather)",animal fibre and hide,2
 weddell,infrared,wool_slubbing_rough,"keratin (wool, hair, feather)",animal fibre and hide,1
+wood_acetylated,infrared,"Scots pine wood, acetylated to 18% weight gain, decayed by brown rot",wood,wood and bark,90
+wood_acetylated,infrared,"Scots pine wood, acetylated to 9% weight gain, decayed by brown rot",wood,wood and bark,90
+wood_acetylated,infrared,"Scots pine wood, decayed by brown rot",wood,wood and bark,89
 wood_amazon_nir,infrared_near,wood of Brosimum gaudichaudii,wood,wood and bark,12
 wood_amazon_nir,infrared_near,wood of Caryocar sp.1,wood,wood and bark,12
 wood_amazon_nir,infrared_near,wood of Caryocar sp.2,wood,wood and bark,12
@@ -12036,12 +12257,58 @@ wood_coir_silk,tga,regenerated silk/coconut coir 20/80,mixture,wood and bark,1
 wood_coir_silk,tga,regenerated silk/coconut coir 40/60,mixture,wood and bark,1
 wood_coir_silk,tga,regenerated silk/coconut coir 50/50,mixture,wood and bark,1
 wood_coir_silk,tga,regenerated silk/coconut coir 60/40,mixture,wood and bark,1
+wood_fire,infrared,pine wood,wood,wood and bark,18
+wood_fire,infrared,"pine wood, burnt in a forest fire",wood,wood and bark,18
+wood_fire,infrared,spruce wood,wood,wood and bark,18
+wood_fire,infrared,"spruce wood, burnt in a forest fire",wood,wood and bark,18
+wood_glulam_nir,infrared_near,"beech wood, board for glued laminated timber",wood,wood and bark,216
 wood_historical,infrared,historical wood DPW,wood,wood and bark,1
 wood_historical,infrared,historical wood RSW,wood,wood and bark,1
+wood_medieval,infrared,"medieval door, acetone extract",mixture,wood and bark,5
+wood_medieval,infrared,"medieval door, black painted side",mixture,wood and bark,6
+wood_medieval,infrared,"medieval door, wood side",wood,wood and bark,4
+wood_medieval,infrared,"wood tar, reference",wax or natural resin,adhesive or coating,1
+wood_minicor,dsc,beech wood,wood,wood and bark,1
+wood_minicor,dsc,pine wood,wood,wood and bark,1
+wood_minicor,dsc,poplar wood,wood,wood and bark,1
+wood_minicor,dsc,"softwood mix, wood",wood,wood and bark,1
+wood_minicor,dsc,"wheat straw, Italian",unmapped,unmapped,1
+wood_minicor,dsc,"wheat straw, Swedish",unmapped,unmapped,1
+wood_minicor,tga,beech wood,wood,wood and bark,1
+wood_minicor,tga,pine wood,wood,wood and bark,1
+wood_minicor,tga,poplar wood,wood,wood and bark,1
+wood_minicor,tga,"softwood mix, wood",wood,wood and bark,1
+wood_minicor,tga,"wheat straw, Italian",unmapped,unmapped,1
+wood_minicor,tga,"wheat straw, Swedish",unmapped,unmapped,1
+wood_mycelium,dsc,wood and Ganoderma lingzhi mycelium composite,mixture,wood and bark,2
+wood_mycelium,dsc,wood and Ganoderma lingzhi mycelium composite with 0.5 % lignin,mixture,wood and bark,3
+wood_mycelium,dsc,"wood and Ganoderma lingzhi mycelium composite with 0.5 % lignin, glycerol treated",mixture,wood and bark,2
+wood_mycelium,dsc,"wood and Ganoderma lingzhi mycelium composite, glycerol treated",mixture,wood and bark,2
+wood_mycelium,dsc,wood and Ganoderma sessile mycelium composite,mixture,wood and bark,2
+wood_mycelium,dsc,wood and Ganoderma sessile mycelium composite with 0.5 % lignin,mixture,wood and bark,2
+wood_mycelium,dsc,"wood and Ganoderma sessile mycelium composite with 0.5 % lignin, glycerol treated",mixture,wood and bark,2
+wood_mycelium,dsc,"wood and Ganoderma sessile mycelium composite, glycerol treated",mixture,wood and bark,2
+wood_mycelium,infrared,wood and Ganoderma lingzhi mycelium composite,mixture,wood and bark,2
+wood_mycelium,infrared,wood and Ganoderma lingzhi mycelium composite with 0.5 % lignin,mixture,wood and bark,2
+wood_mycelium,infrared,"wood and Ganoderma lingzhi mycelium composite with 0.5 % lignin, glycerol treated",mixture,wood and bark,2
+wood_mycelium,infrared,"wood and Ganoderma lingzhi mycelium composite, glycerol treated",mixture,wood and bark,2
+wood_mycelium,infrared,wood and Ganoderma sessile mycelium composite,mixture,wood and bark,2
+wood_mycelium,infrared,wood and Ganoderma sessile mycelium composite with 0.5 % lignin,mixture,wood and bark,2
+wood_mycelium,infrared,"wood and Ganoderma sessile mycelium composite with 0.5 % lignin, glycerol treated",mixture,wood and bark,2
+wood_mycelium,infrared,"wood and Ganoderma sessile mycelium composite, glycerol treated",mixture,wood and bark,2
+wood_mycelium,tga,wood and Ganoderma lingzhi mycelium composite,mixture,wood and bark,3
+wood_mycelium,tga,wood and Ganoderma lingzhi mycelium composite with 0.5 % lignin,mixture,wood and bark,2
+wood_mycelium,tga,"wood and Ganoderma lingzhi mycelium composite with 0.5 % lignin, glycerol treated",mixture,wood and bark,2
+wood_mycelium,tga,"wood and Ganoderma lingzhi mycelium composite, glycerol treated",mixture,wood and bark,2
+wood_mycelium,tga,wood and Ganoderma sessile mycelium composite,mixture,wood and bark,2
+wood_mycelium,tga,wood and Ganoderma sessile mycelium composite with 0.5 % lignin,mixture,wood and bark,2
+wood_mycelium,tga,"wood and Ganoderma sessile mycelium composite with 0.5 % lignin, glycerol treated",mixture,wood and bark,2
+wood_mycelium,tga,"wood and Ganoderma sessile mycelium composite, glycerol treated",mixture,wood and bark,2
 wood_myrtle,infrared,lignomor from myrtle,unmapped,wood and bark,2
 wood_myrtle,infrared,"myrtle cheese (lignomor, decayed wood)",unmapped,wood and bark,1
 wood_myrtle,infrared,"myrtle coal (cunnite, lignomor)",unmapped,wood and bark,2
 wood_myrtle,infrared,myrtle wood,wood,wood and bark,1
+wood_nir_ningbo,infrared_near,"wood powder, species not named in the file",wood,wood and bark,199
 wood_nonwood_plasma,infrared,"PMMA, after plasma treatment et",PMMA,polymer,2
 wood_nonwood_plasma,infrared,"PMMA, after plasma treatment pt",PMMA,polymer,2
 wood_nonwood_plasma,infrared,"PMMA, untreated",PMMA,polymer,2
@@ -12057,6 +12324,7 @@ wood_nonwood_plasma,infrared,"beech wood, untreated",wood,wood and bark,2
 wood_nonwood_plasma,infrared,"spruce wood, after plasma treatment et",wood,wood and bark,2
 wood_nonwood_plasma,infrared,"spruce wood, after plasma treatment pt",wood,wood and bark,2
 wood_nonwood_plasma,infrared,"spruce wood, untreated",wood,wood and bark,2
+wood_pine_raman,raman,"Scots pine wood, microtome section",wood,wood and bark,25
 wood_pulp_tga,infrared,cellulose pulp from pine,cellulose,polymer,1
 wood_pulp_tga,infrared,"cellulose, microcrystalline, from cotton wool",cellulose,polymer,1
 wood_pulp_tga,infrared,cotton wool,cellulose,polymer,1
@@ -12083,6 +12351,13 @@ wood_pulp_tga,xrd,lignin from pine black liquor,lignin,polymer,1
 wood_pulp_tga,xrd,pine wood,wood,wood and bark,1
 wood_pulp_tga,xrd,xylan from eucalyptus wood,hemicellulose,polymer,1
 wood_pulp_tga,xrd,xylan from pine wood,hemicellulose,polymer,1
+wood_rot_nir1,infrared_near,"Scots pine wood, brown rot test",wood,wood and bark,12
+wood_rot_nir1,infrared_near,"Scots pine wood, heat treated at 200 C, brown rot test",wood,wood and bark,12
+wood_rot_nir1,infrared_near,"Scots pine wood, heat treated at 230 C, brown rot test",wood,wood and bark,12
+wood_rot_nir2,infrared_near,"Scots pine wood, brown rot test",wood,wood and bark,24
+wood_rot_nir2,infrared_near,"Scots pine wood, heat treated at 200 C, brown rot test",wood,wood and bark,24
+wood_rot_nir2,infrared_near,"Scots pine wood, heat treated at 230 C, brown rot test",wood,wood and bark,23
+wood_waste_nir,infrared_near,waste wood for particle board,wood,wood and bark,512
 xas_as,xas,As2O3,other crystalline,crystalline,1
 xas_as,xas,K-feldspar with As,other crystalline,crystalline,1
 xas_as,xas,arsenopyrite,other crystalline,crystalline,1
