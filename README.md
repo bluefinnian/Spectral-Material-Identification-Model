@@ -59,7 +59,7 @@ Start with [reports/summary.md](reports/summary.md). `fa/` holds the application
 | Path | What |
 |---|---|
 | `reports/labelling_rule.pdf` | one page, one example image for each fracture class |
-| `data/fracture/` | the labelled crops, and the page a second person labels 50 of them with |
+| `data/fracture/` | the labelled crops, what the source papers state about them (`author_statements.csv`), and an optional page for a trained second labeller |
 | `reports/fracture_card.md` | recall, confusion matrix, calibration, off-topic test |
 | `fa/rules.csv` | the root cause rules, each with its source and a quote. The 17 PubMed Central quotes were compared with the article text. The quotes of R01, R03, R04 and R14 were read through a web page reader and not compared with the original file. Edit it in a spreadsheet |
 | `cases/` | three demonstration cases. `case.json` says what the submitter told us, `analysis/trace.csv` ties every claim to a file |
@@ -67,7 +67,7 @@ Start with [reports/summary.md](reports/summary.md). `fa/` holds the application
 | `blind/PROTOCOL.md` | the blind test. Read it before measuring anything |
 
 Train the classifier: put the NFFA-EUROPE images in a folder, then `python -m fa.train --offtopic FOLDER` (about 7 minutes on 4 cores) and `python -m fa.train --final --holdout PMC12525770,PMC9459718`. `models/` is not in git. The spectra of cases C1 and C3 are in the corpus, so their reports use an identifier built without those two studies: `python -m ident.build --without pc_fibres,pmc_13280842 --out models/identify_demo.pkl`. After new identifiers, run `python -m fa.ident_facts`, `fa.score`, `fa.report` for each case and `fa.summary`, all before the blind test is frozen.
-After the second labeller is done: save the file as `data/fracture/second_labels.csv`, then `python -m fa.labelling kappa && python -m fa.score && python -m fa.summary`.
+The labels have no second labeller. `python -m fa.author_check` compares them with what the source papers state ([result](reports/author_check.md)), which is not a kappa. If someone trained in fractography ever labels the 50 kit crops: save the file as `data/fracture/second_labels.csv`, then `python -m fa.labelling kappa && python -m fa.score && python -m fa.summary`.
 `tools/fracture_harvest/` holds the scripts that found and cut the images, as they were run, with paths of that machine.
 
 ## Rebuild the corpus

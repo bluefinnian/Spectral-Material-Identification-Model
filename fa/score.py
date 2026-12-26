@@ -16,6 +16,12 @@ MODES = CLASSES[:-1]
 SRC = dict(pmc_figures="figures from papers", zenodo_15510590="steel tests in hydrogen", zenodo_18666995="Ti-6Al-4V fatigue", zenodo_7039989="polyamide 12", mendeley_zbj6f2bwbm="nylon 12, irradiated")
 
 
+def authors():
+    """Agreement with what the sources state, from python -m fa.author_check. It is not a kappa."""
+    a = json.loads((R / "author_check.json").read_text()); p, s = a["papers"], a["steel deposit"]
+    return dict(p=p, s=s, short=f"Where a source paper states a mode and the label names one, they are the same for {p['same']} of {p['named']} crops: {p['metals']['same']} of {p['metals']['named']} for the metal modes, but only {p['plastics']['same']} of {p['plastics']['named']} for brittle against ductile plastic")
+
+
 def boot(d, f, n=1000):
     """95 % interval over specimens, because crops of one specimen are not independent."""
     g = [x for _, x in d.groupby("group")]; r = np.random.default_rng(0)
@@ -73,11 +79,14 @@ def main():
     papers = d[d.label_1.isin(["intergranular", "fatigue", "polymer_brittle"])]
     cat = far.assign(a=far.called == "cannot_tell").groupby("category").agg(images=("image", "nunique"), a=("a", "mean")).sort_values("a")
     worst = far[far.called != "cannot_tell"].called.value_counts(normalize=True)
+    au = authors()
     md = f"""# Fracture classifier card
 
 **Forced to choose, it is right on {p(o['accuracy_forced'])} of {len(d)} crops from specimens it has never seen ({100 * o['accuracy_interval'][0]:.0f} to {100 * o['accuracy_interval'][1]:.0f} %). When it names a mode it is right {p(o['precision_answered'])} of the time ({100 * o['precision_interval'][0]:.0f} to {100 * o['precision_interval'][1]:.0f} %). It names one for {p(o['answered_when_mode_visible'])} of the crops that show one. It stays silent on {p(o['offtopic_abstained'])} of {o['offtopic_images']:,} pictures that aren't fracture surfaces.**
 
-Kappa with a second person: **{'pending. Nobody has labelled the 50 crops yet, so every score here measures agreement with one labeller' if kap['status'] == 'PENDING' else f"{kap['kappa']:.2f} ({kap['interval_95'][0]:.2f} to {kap['interval_95'][1]:.2f}), raw agreement {p(kap['agreement'])}"}**. Label 1 was made by Claude, an AI model, by looking at the crops twice (the unclear nylon crops added later only once). For some doubtful crops from papers it also read the caption, so label 1 is not fully independent of the authors' own wording.
+Kappa with a second person: **{'none. No second person has labelled the crops, so every score here measures agreement with one labeller' if kap['status'] == 'PENDING' else f"{kap['kappa']:.2f} ({kap['interval_95'][0]:.2f} to {kap['interval_95'][1]:.2f}), raw agreement {p(kap['agreement'])}"}**. Label 1 was made by Claude, an AI model, by looking at the crops twice (the unclear nylon crops added later only once). For some doubtful crops from papers it also read the caption, so label 1 is not fully independent of the authors' own wording.
+
+**Against the authors' own words:** {au['short']}. For {p(au['p']['cannot_tell_share'])} of the {au['p']['stated']} crops with a stated mode, the label says cannot tell. This is not a kappa: [author_check.md](author_check.md) has the rules, every disagreement and why the figure is flattered.
 
 **On a new laboratory it does much worse.** Before the irradiated nylon 12 set was added, the earlier model (621 crops) was tried on it: {len(nl)} crops, {o['new_lab']['specimens']} specimens, half of them fibre-filled, from a laboratory and a microscope it had never seen. Forced to choose, it was right on {p(acc(nl))}. It named a mode for {len(nm)} crops and was right on {o['new_lab']['named_right']}. The set is small and I chose its crops, but this is the better guess for a part from your bench. Those crops have since been added to the training set, so there is no untouched laboratory left until the blind test.
 
@@ -128,7 +137,7 @@ Depositor labels against label 1 for the steel crops:
         identify_instrument=f"On instruments it had not seen, the trained model was not clearly better than a plain library search for spectra, so it answers only where both agree. It then answered {t['Infrared'][0]} of the infrared cases and {t['Raman'][0]} of the Raman cases, and {t['Infrared'][1]} and {t['Raman'][1]} of those answers were right. That rule was set after a first look at these instruments, and one odd laboratory can move the figure by ten points.",
         mixture=f"One infrared spectrum usually misses a blend and names its main component. For most pairs the second plastic must reach {min(v for k, _, _, v in ident_facts.limits() if v and k == 'polymer pair'):.0f} to 50 % or more to be found, and that limit comes from synthetic mixtures only.",
         fracture_score=f"The fracture classifier was right on {p(o['precision_answered'])} of the crops for which it named a mode, on specimens it had not seen, and it named a mode for {p(o['answered_when_mode_visible'])} of the crops that show one. On {len(nl)} crops from a laboratory that was in no training data, an earlier version was right on only {p(acc(nl))} when forced to choose.",
-        fracture_labels="Its training labels were made by one labeller, an AI model. " + ("Agreement with a second person has not been measured yet." if kap["status"] == "PENDING" else f"Cohen's kappa with a second person is {kap['kappa']:.2f}."),
+        fracture_labels="Its training labels were made by one labeller, an AI model. " + (f"No second person has checked them. {au['short']}." if kap["status"] == "PENDING" else f"Cohen's kappa with a second person is {kap['kappa']:.2f}."),
         rules="The cause is looked up in a table and is a likely mechanism, not a proof. It is only as good as the history the submitter gave.",
         blind="The blind test on parts of known material has not been scored yet, so the overall accuracy of this report on real parts is unknown.")
     from .blind import status

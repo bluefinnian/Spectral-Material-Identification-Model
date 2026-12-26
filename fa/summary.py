@@ -8,7 +8,7 @@ from .blind import status
 from .fracture import CLASSES, NAMES, ROOT
 from .new_labs_report import facts
 from .report import pct
-from .score import SHORT
+from .score import SHORT, authors
 
 RES = ROOT / "results"
 ORDER = ["PE", "PP", "PS", "PET", "PVC", "PA", "PLA", "PC", "PU"]
@@ -39,7 +39,7 @@ def content():
     st = status(); k = json.loads((RES / "fracture_kappa.json").read_text())
     blind = ("**The blind test has not been run: no part has been collected or measured, so there is no accuracy on real parts to report.** The protocol, the metrics, the answer key form and the scoring script are fixed and in the repo. Until the 20 parts are scored, nothing below shows that the tool works on a real broken part."
              if st == "PENDING" else f"**Blind test: {st}.** Every miss is listed in blind/result.json.")
-    kap = "Agreement with a second person (Cohen's kappa) is pending. Label 1 was made by Claude, an AI model." if k["status"] == "PENDING" else f"Cohen's kappa with a second person on 50 crops is {k['kappa']:.2f} ({k['interval_95'][0]:.2f} to {k['interval_95'][1]:.2f}). Label 1 was made by Claude, an AI model."
+    kap = f"Label 1 was made by Claude, an AI model, and no second person has checked it, so there is no Cohen's kappa. {authors()['short']} ([details](author_check.md)). This is agreement with the authors' own words, not with a second labeller, and it is flattered because some captions had been read when labelling." if k["status"] == "PENDING" else f"Cohen's kappa with a second person on 50 crops is {k['kappa']:.2f} ({k['interval_95'][0]:.2f} to {k['interval_95'][1]:.2f}). Label 1 was made by Claude, an AI model."
     t = ident.tool(); f = facts(); n, bio = f["known"], f["by_set"]["zenodo 4004763", "infrared"]
     return dict(
         blind=blind, corpus=ident.corpus(),
@@ -55,7 +55,7 @@ def content():
         matrix=[[f"{SHORT[c]} ({m.loc[c].sum()})", *map(str, m.loc[c]), p(s["recall_forced"][c])] for c in CLASSES],
         lod=lod(), lod_note="Smallest share of the column material found in the row material in 95 % of mixtures, in per cent of the infrared signal, one spectrum, components unknown. **All of it is SYNTHETIC**: mixed on a computer from pure spectra of corpus version 3, 1,500 mixtures for each share and pair on each instrument (500 for PC on one). The filler spectra were taken in reflection, so the last three columns say nothing about ATR. A single spectrum of a real blend will usually name only the main component.",
         cases=cases(), cases_note="Built from published data and marked as demonstrations. Their spectra are in the corpus, so C1 and C3 use an identifier built without those two studies, and the fracture model never saw the images. I picked the cases to show three different outcomes, so they say nothing about how often the tool is right. C3, a lignin-coated PET fabric, had exposed a fault: two weak hints added up to polypropylene. The identifier now answers only when at least one measurement names a material by itself.",
-        people=["**A second labeller** opens second_labeller_kit.html, labels 50 crops (about 20 minutes) and sends back the file it saves. Then kappa exists.", "**You** collect 20 known plastic parts, fill in the answer key, freeze, and only then break and measure them. Two or three filled or blended parts test the matrix above."])
+        people=["**The blind test**, whenever an instrument is available: collect 20 known plastic parts, fill in the answer key, freeze, and only then break and measure them. Two or three filled or blended parts test the matrix above."])
 
 
 def bold(s):
@@ -97,9 +97,9 @@ def markdown(c):
 
 {c['cases_note']}
 
-## What needs people
+## What is still open
 
-""" + "\n".join(f"{i}. {x}" for i, x in enumerate(c["people"], 1)) + "\n"
+""" + "\n\n".join(c["people"]) + "\n"
 
 
 def pdf(c, path):
@@ -124,9 +124,9 @@ def pdf(c, path):
     box = Table([[par(c["blind"])]], colWidths=[W]); box.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#fff4d6")), ("BOX", (0, 0), (-1, -1), .6, colors.HexColor("#d9a400")), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]))
     out = [Paragraph("Material and failure identification: summary", ParagraphStyle("t", parent=P, fontName="Helvetica-Bold", fontSize=16, leading=21)), box,
            par("Identification on instruments it has never seen", H), tab("held", [.16, .22, .22, .40]), Spacer(1, 4), par(re.sub(r"\[(.+?)\]\(.+?\)", "reports/new_labs.md", c["held_note"]) + " " + c["corpus"]),
-           par("Fracture mode", H), par(c["frac"]), tab("matrix", [.18, .085, .095, .13, .085, .1, .1, .115, .11], diag), Spacer(1, 4), par("Rows are label 1, columns the tool's answer when it may abstain. " + c["frac_note"]), PageBreak(), pic,
+           par("Fracture mode", H), par(re.sub(r"\[(.+?)\]\(.+?\)", "reports/author_check.md", c["frac"])), tab("matrix", [.18, .085, .095, .13, .085, .1, .1, .115, .11], diag), Spacer(1, 4), par("Rows are label 1, columns the tool's answer when it may abstain. " + c["frac_note"]), PageBreak(), pic,
            par("How much of a second material it can see", H), tab("lod", [.136] + [.072] * 12, good), Spacer(1, 4), par(c["lod_note"] + " Shaded: 30 % or less. Empty: not simulated."),
-           par("Three worked cases", H), tab("cases", [.25, .18, .2, .24, .13]), Spacer(1, 4), par(c["cases_note"]), par("What needs people", H)] + [par(f"{i}. {x}") for i, x in enumerate(c["people"], 1)]
+           par("Three worked cases", H), tab("cases", [.25, .18, .2, .24, .13]), Spacer(1, 4), par(c["cases_note"]), par("What is still open", H)] + [par(x) for x in c["people"]]
 
     def foot(cv, doc):
         cv.setFont("Helvetica", 7); cv.drawRightString(7.8 * inch, .4 * inch, f"Page {doc.page} of 2")
