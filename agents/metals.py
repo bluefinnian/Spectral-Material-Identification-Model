@@ -70,6 +70,7 @@ MORE = {
     "al_mo_nb_ti_zr": (15480835, "Al-Mo-Nb-Ti-Zr alloys, quenched", r"quenched\.asc$"),
     "cr_nb_ti_zr": (16343902, "Cr-Nb-Ti-Zr, printed, copper tube", r"^Fig\.7_XRD"),
     "cr_nb_ti_zr_2": (15424511, "Cr-Nb-Ti-Zr, printed, second set", r"^XRD_patterns"),
+    "niti_hvaf": (21101822, "NiTi coatings, sprayed", r"(Fig 2/.*\.(dat|txt)|Tables\.docx)$"),
 }
 FIGSHARE = {"al_heat_resistant": (31553704, "Printed heat-resistant aluminium alloy", r"\.xlsx$")}
 XPS = {
@@ -84,6 +85,11 @@ HAND = {
     "alcocrfeni_mo": ("https://doi.org/10.18150/OAK1NJ", "High-entropy alloy AlCoCrFeNi with 0 to 5 % molybdenum"),
     "niti_etched": ("https://doi.org/10.18150/68SKRY", "NiTi, etched in four baths for 15, 30 and 60 minutes"),
     "cofeni_coating": ("https://doi.org/10.18150/SIOWH6", "Cobalt-iron-nickel coating on copper"),
+    "cu_mg": ("https://doi.org/10.18150/NRVM7R", "Copper-magnesium compounds Cu2Mg and CuMg2"),
+    "ag_ti": ("https://doi.org/10.18150/6RMDSQ", "Silver with 57 % titanium, straight after synthesis"),
+    "pd_os": ("https://doi.org/10.18150/WZO3HE", "Palladium-osmium films, in helium and in hydrogen"),
+    "cu_porous": ("https://doi.org/10.18150/CUO29S", "Porous copper films on silicon"),
+    "high_mn_steel": ("https://doi.org/10.18150/WBWRXJ", "Two high-manganese austenitic steels"),
 }
 # Iron-cobalt samples for laser sparks: figshare 21984989, put by hand into data/raw/metals_libs_feco (the record's interface gives no licence value: training only, not shared).
 dec = lambda s: float(str(s).replace(",", "."))
@@ -353,6 +359,31 @@ def rows(name):
     elif name == "cofeni_coating":     # amounts: third area of the deposit's EDX.docx, copper being the plate below
         a = np.array([ln.split()[:2] for ln in F(r"XRD\.dat$")[0].read_text(errors="replace").splitlines() if re.match(r"\s*\d", ln)], float)
         yield r(*a.T, CO, "coating on copper", "CoFeNi", {"Co": 35.4, "Ni": 30.5, "Fe": 25.1, "Cu": 8.9}, "fcc", "source", comp_unit="at %", composition_basis="measured by EDX", state="electrodeposited", other_phases="copper plate (fcc)")
+
+    # Tube not stated for niti_hvaf: copper fits the B2 lines. The labels of the next six were written before the identifier saw a pattern.
+    elif name == "niti_hvaf":          # weight shares: Table 2 of the deposit. Its files c and d are taken as samples 3 and 4, in the order of the figure
+        for p, i in zip(F(r"Fig\. 2.*\.(dat|txt)$"), (2, 3, 4, 1)):
+            m, o = {1: (7.7, 0), 2: (10.57, 0), 3: (15.1, 3.5), 4: (15.8, 3.7)}[i]
+            yield r(*two(p), CU, f"coating {i}", "NiTi", {"Ni": 50.2, "Ti": 49.1}, "B2", "source", comp_unit="at %", composition_basis="measured by EDX", lattice_A=3.010 if i < 3 else 3.009, state="sprayed",
+                    other_phases=f"{m} wt % martensite (P21/m)" + (f", {o} wt % Ni4Ti3" if o else ""))
+    elif name == "cu_mg":              # compounds: none of the simple metal structures
+        for p in F(r"\.xy$"):
+            f = "Cu2Mg" if "Cu2Mg" in p.stem else "CuMg2"
+            yield r(*two(p), CO if f == "Cu2Mg" else CU, p.stem, f, parse(f), "none", "source", comp_unit="at %", state="annealed" if "annealing" in p.stem else "powder", other_phases=f)
+    elif name == "ag_ti":              # the source names no phase, so the structure isn't counted
+        for p in F(r"XRD.*\.xy$"):
+            yield r(*two(p), CU, p.stem, "Ag0.43Ti0.57", {"Ag": 43, "Ti": 57}, comp_unit="at %", state="as synthesised")
+    elif name == "pd_os":              # the strongest lines, at 44.2 and 98 degrees, are those of gold: probably the electrode below. Tube not stated: copper fits these lines
+        for p in F(r"XRD_PdOs.*\.xlsx$"):
+            q = re.match(r"XRD_PdOs(\d+)_(He?)_(\d)", p.stem); k = pd.read_excel(p).iloc[:, :2].apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float); o = int(q[1]) / 10
+            yield r(*k.T, CU, p.stem, "Pd-Os", {"Pd": o, "Os": round(100 - o, 1)}, "fcc", "source", comp_unit="at %", state=f"electrodeposited, in {'helium' if q[2] == 'He' else 'hydrogen'}", other_phases="gold (fcc), probably the electrode")
+    elif name == "cu_porous":          # the silicon wafer gives the strongest line, near 69 degrees
+        for p in F(r"_2h\.xy$"):
+            yield r(*two(p), CU, p.stem.split("-")[0], "porous copper film", {"Cu": 100}, "fcc", "source", state="sputtered", other_phases="silicon wafer", surface=True)
+    elif name == "high_mn_steel":      # the deposit holds the patterns as vector drawings only: x and y were read from the curve, one value for each 0.063 degrees. Cobalt tube: the marked lines fit it
+        for k, (n, comp, other) in {"S1": ("21Mn-1.5Si-4Al-Nb-Ti", {"Fe": 73.5, "Mn": 21, "Si": 1.5, "Al": 4}, "ferrite (bcc), marked in the source's figure"), "S2": ("23Mn-1.5Si-1Al-Nb-Ti", {"Fe": 74.5, "Mn": 23, "Si": 1.5, "Al": 1}, "")}.items():
+            for p in F(rf"^{k}\.csv$"):
+                yield r(*two(p), CO, n, n, comp, "fcc", "source", state="rolled; pattern read from a drawing", other_phases=other)
 
     elif name == "ss304l_h2":          # 1.4307, equivalent to AISI 304L, says the deposit
         for p in F(r"\.xy$"):
