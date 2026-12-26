@@ -15,6 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from . import bands, crystal, fusion, grades, mix, nitrile, phase, readout, thermal, xrd
+from .advice import advise
 from .channels import softmax, thin
 from .preprocess import absorption_index, process
 
@@ -234,6 +235,9 @@ class Identifier:
         m = res.get("infrared", {}).get("mixture")
         if m and m["reads_as_mixture"]:
             out["mixture"] = m
+        if ev and "advice" in self.b:
+            fu = self.b["fusion"]
+            out["next"] = advise(out, fu["universe"], fusion.combine(ev, fu["universe"], fu["weight"]), self.b["advice"], fu["weight"], [e.channel for e in ev if e.novel])
         return out
 
 
@@ -422,6 +426,8 @@ def show(r):
         L.append("  with the " + " and ".join(r["numbers"]) + ": " + ", ".join(f"{a} {p:.0%}" for a, p in r["with_numbers"]) + " (order only, it does not make an answer)")
     if "mixture" in r:
         L.append("  mixture: " + ", ".join(f"{c['component']} {c['signal_share']:.0%} ({c['interval_90'][0]:.0%} to {c['interval_90'][1]:.0%})" for c in r["mixture"]["components"]) + " of the signal, not weight")
+    for q in r.get("next", []):
+        L.append(f"  measure next: {q['measure']}. {q['why'][0].upper()}{q['why'][1:]}.")
     for k, a in r["per_channel"].items():
         L.append(f"\n{k}: {a['answer']}" + (f" ({a['reason']})" if a.get("reason") else ""))
         if a.get("ranked"):

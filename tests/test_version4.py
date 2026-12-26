@@ -2,7 +2,7 @@
 import numpy as np, pandas as pd, pytest
 
 from agents.harvest import ROOT
-from ident import fusion, grades, nitrile, thermal
+from ident import advice, fusion, grades, nitrile, thermal
 from ident.channels import Calibration
 from ident.data import NAMED, THIN, label
 
@@ -58,3 +58,27 @@ def test_no_held_out_record_was_taken_out():
     d = pd.read_csv(ROOT / "data/label_doubts.csv")
     part = pd.read_csv(ROOT / "splits/grouped_infrared.csv").set_index("record_id").part
     assert len(d) and (part[d.record_id] != "test").all()
+
+
+def test_new_label_needs_the_lines():
+    from ident.relabel import LINES, shows
+    axis, z = np.arange(650., 3700., 6.), [20.]
+    draw = lambda lines: sum(.1 * np.exp(-.5 * ((axis - n) / 8) ** 2) for n in lines)[None]
+    assert shows(draw(LINES["PP"]), axis, "PP")[0] and not shows(draw(LINES["PP"]), axis, "PE")[0]
+    assert shows(draw(LINES["PE"]), axis, "PE")[0] and not shows(draw(LINES["PE"]), axis, "PP")[0]
+    assert shows(draw(LINES["ABS"]), axis, "ABS", z)[0] and not shows(draw(LINES["ABS"]), axis, "ABS", [1.])[0]
+
+
+def test_advice():
+    U, p = ["PE", "PP", "PS"], np.array([.48, .47, .05])
+    sharp = dict(classes=U, by={c: np.tile(np.where(np.array(U) == c, .98, .01), (5, 1)) for c in U})
+    blunt = dict(classes=U, by={c: np.full((5, 3), 1 / 3) for c in U})
+    r = advice.rank(p, U, {"raman": sharp, "tga": blunt}, {})
+    assert r[0][0] == "raman" and r[0][1] > .95 and np.isclose(r[1][1], .48)
+    case = lambda **k: dict(per_channel={"infrared": {}}, status="ABSTAIN", answer="ABSTAIN", ranked=list(zip(U, p))) | k
+    ask = lambda c, **k: [a["measure"] for a in advice.advise(c, U, p, {"infrared": sharp, "raman": sharp, "tga": blunt}, {}, **k)]
+    assert ask(case()) == ["Raman"]
+    assert ask(case(status="ANSWER", answer="PE")) == ["DSC, heating run"]
+    assert ask(case(status="ANSWER", answer="PE", grade=dict(grade="HDPE", read_from="density"))) == []
+    assert ask(case(status="CONFLICT", answer="CONFLICT", conflict=dict(repeat="raman")))[0].startswith("repeat the raman")
+    assert "pyrolysis" in ask(case(), unfamiliar=["infrared"])[0]

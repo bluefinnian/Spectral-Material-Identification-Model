@@ -124,6 +124,15 @@ def version4():
     n = line(pd.read_csv(ROOT / "results/nitrile.csv"))
     out["nitrile"] = md([(NAMES[r.channel], r.part, r.y, f"{r.records:,} / {r.sources}", P(r.model_without), f"**{P(r.model_with)}**", f"{r.named_right_without} / {r.named_wrong_without}", f"**{r.named_right_with} / {r.named_wrong_with}**") for r in n.itertuples()],
                         ["Channel", "Sources", "Material", "Records / sources", "Model right, without the line", "with it", "Named right / wrong, without the line", "with it"])
+    q = pd.read_csv(ROOT / "data/label_proposals.csv")
+    new = q[q.action == "relabel"]
+    ab = pd.read_csv(ROOT / "results/relabel_dev.csv").query("records_of == 'all'").set_index("doubted_spectra")
+    one = lambda v: f"{100 * v:.1f} %"
+    out |= dict(rl_new=len(new), rl_out=len(q) - len(new), rl_text=", ".join(f"{n} from {a} to {b}" for (a, b), n in new.groupby(["source_label", "new_label"]).size().sort_values(ascending=False).items()),
+                rl_a=one(ab.model_right["left out"]), rl_b=one(ab.model_right["new labels"]), rl_an=one(ab.names["left out"]), rl_bn=one(ab.names["new labels"]))
+    v = pd.read_csv(ROOT / "results/advice_summary.csv")
+    out["advice"] = md([(NAMES[a["first"]], f"{int(a.cases):,} / {int(a.materials)}", P(a.right_now), f"**{P(a.advised)}**", P(a.average), P(a.expected)) for _, a in v.sort_values("first").iterrows()],
+                       ["Measured first", "Cases / materials", "Right one first now", "After the advised measurement", "After one picked at random", "The tool's own estimate"])
     from .channels import Channel
     p, ch = pd.read_csv(ROOT / "results/pred_dsc_seed0.csv"), Channel("dsc")
     seg = dict(zip(ch.d.record_id, (json.loads(c).get("segment") or "not stated" for c in ch.d.conditions)))

@@ -17,7 +17,7 @@ python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=1
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
-It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
+It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. When a sample stays open, the tool says what to measure next. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
 
 ```
 jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
@@ -29,6 +29,8 @@ python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
 python -m ident.versions                         # the tool on corpus version 3 against version 4, same held-out records
 python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
+python -m ident.relabel                         # new labels proposed for some of them
+python -m ident.advice                           # which measurement to take next, checked on held-out cases
 python -m ident.grades && python -m ident.nitrile                 # HDPE or LDPE, PA6 or PA66, PET or PBT; the nitrile line of ABS
 python -m ident.version4                         # laboratories new in version 4, scored once with the version 3 model
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured

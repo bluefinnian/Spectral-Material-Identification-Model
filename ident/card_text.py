@@ -75,6 +75,7 @@ These laboratories have since been used as the corpus split says, so most of the
 ### What changed in the training
 
 - **{{doubts}} training spectra were taken out because the spectrum contradicts its label.** {{doubt_text}} The rules are band assignments and not a model (`ident/label_check.py`), the list is in [label_doubts.csv](../data/label_doubts.csv), and only development sources were checked. Held-out labels stay as their sources gave them.
+- **{{rl_new}} of the {{doubts}} have a proposed new label for the next corpus version, the other {{rl_out}} stay out.** A label is proposed only when the identifier, trained without that laboratory, names the material as it would for a user, and the lines of that material are there: {{rl_text}}. The label of the source is kept beside it ([label_proposals.csv](../data/label_proposals.csv)). This tool was trained without all {{doubts}}. Training with the new labels changed next to nothing on the development sources left out in turn: the model is right on {{rl_b}} instead of {{rl_a}}, and names {{rl_bn}} instead of {{rl_an}}. That test scores only spectra nobody doubts.
 - **More plastics by name.** EVA is a class of its own now. Ten more in infrared (EVOH, PAN, PBAT, PBT, PEI, PHB, PVA, PVDF, SAN, wool, and silk beside them), PEG in Raman and PCL in DSC are taught too, but each was recognised in at most a tenth of the spectra from a laboratory left out, or could be tested on one spectrum at most. The tool may put them on a shortlist and never names them. In the tables they count as materials it may not name.
 - EVA was taught in Raman as well, and there it was not recognised in any of 9 development spectra. Don't trust the tool on EVA by Raman.
 
@@ -473,6 +474,17 @@ Samples that really were measured by two or more methods, each predicted without
 {{fusion_real}}
 
 This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum is still not safe to answer from**: its best guess was right on 23 of 24, with DSC alone right on 20 and TGA alone on 17, but on version 3 the same samples gave 19. In version 1 the same pair answered all 24 and was wrong on 9. Until a larger test shows it is safe, the tool abstains on that pair and prints both opinions. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
+
+## What to measure next
+
+When the tool can't name a sample, it now says which measurement would help most. For each one not taken yet it works out how often the right material would then come first, from the current ranking and from what that technique said about each candidate in laboratories it had not seen. Tested on held-out cases that one measurement had left open, with at least two others to choose from:
+
+{{advice}}
+
+- **The advice is worth following after an infrared or a Raman spectrum.** After DSC or near-infrared any spectrum helps about as much, and the advice was no better than taking either.
+- The tool's own estimate is cautious: the right material came first more often than it said, in every row.
+- These cases are assembled from different specimens, like those under "Fusion", and there are only 6 to 8 materials in each row.
+- A few fixed rules cover what a ranking can't show, and they were not tested: DSC for the grade of PE, nylon or PET, infrared when Raman says PE (EVA looks the same there), DSC when the infrared reads as a mixture, Raman to settle ABS against polystyrene, and pyrolysis GC-MS or EDS with diffraction for a sample unlike anything known.
 
 ## Using it
 

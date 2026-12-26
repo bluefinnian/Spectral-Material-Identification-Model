@@ -12,7 +12,7 @@ import numpy as np
 
 from agents.harvest import ROOT
 
-from . import fusion, grades, mix_benchmark
+from . import advice, fusion, grades, mix_benchmark
 from .channels import Calibration, Channel, Fitted, dev_predictions
 from .evaluate import corpus_version
 from .preprocess import SPECS, process
@@ -64,6 +64,7 @@ def main(seed=0, without=(), path=ROOT / "models/identify.pkl"):
     out["fusion"] = {k: fu[k] for k in ("universe", "weight", "limit", "reliability")}
     # On the 24 samples really measured by both, DSC with TGA alone answered every time and was right 15 times. Without a limit the pair abstains.
     out["fusion"]["limit"] = {k: v for k, v in out["fusion"]["limit"].items() if k != "dsc+tga"}
+    out["advice"] = advice.examples(seed)
     out["interval"] = json.loads((ROOT / f"results/ir_interval_SYNTHETIC_seed{seed}.json").read_text())
     out["second_share_above"] = json.loads((ROOT / f"results/ir_mixture_gate_seed{seed}.json").read_text())["second_share_above"]
     Path(path).parent.mkdir(exist_ok=True)
