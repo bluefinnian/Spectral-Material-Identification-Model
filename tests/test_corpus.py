@@ -4,8 +4,9 @@ import numpy as np, pandas as pd, pytest
 
 from agents.common import corpus, with_channels
 from agents.harvest import OUT, ROOT, SCHEMA, Sink, xy
-from agents.version5 import SOURCES  # the registry with the sources of versions 4 and 5
-from agents.vocab import PHASES, POLYMERS, classify
+from agents import gaps6, version6  # noqa: F401
+from agents.handover import SOURCES  # the registry with every source
+from agents.vocab import MORE, PHASES, POLYMERS, classify, refine
 
 
 @pytest.fixture(scope="module")
@@ -22,7 +23,7 @@ def test_every_record_traces_to_a_used_source(d):
 
 
 def test_labels_come_from_the_vocabulary(d):
-    assert set(d.material_label) <= {*PHASES, *POLYMERS, "mixture", "unmapped"}
+    assert set(d.material_label) <= {*PHASES, *POLYMERS, *MORE, "mixture", "unmapped"}
 
 
 def test_record_ids_are_unique(d):
@@ -45,7 +46,7 @@ def test_dsc_records_carry_all_condition_fields(d):
     assert d[d.measurement_type == "dsc"].conditions.map(lambda c: need <= json.loads(c).keys()).all()
 
 
-@pytest.mark.parametrize("ch", ["infrared", "raman", "reflectance", "dsc_tga_polymer", "xrd"])
+@pytest.mark.parametrize("ch", ["infrared", "raman", "reflectance", "dsc_tga_polymer", "dsc_tga_inorganic", "xrd"])
 def test_grouped_split_shares_nothing(ch):
     s = pd.read_csv(ROOT / f"splits/grouped_{ch}.csv")
     named = s[~s.instrument.str.contains("not stated")]
@@ -87,7 +88,7 @@ def test_state_columns(d):
 
 
 def test_earlier_sources_keep_their_part():
-    v1 = pd.read_csv(ROOT / "data/version4_parts.csv")
+    v1 = pd.read_csv(ROOT / "data/version5_parts.csv")
     for ch, q in v1.groupby("channel"):
         s = pd.read_csv(ROOT / f"splits/grouped_{ch}.csv").drop_duplicates("source_id").merge(q, on="source_id")
         assert len(s) and (s.part_x == s.part_y).all()
@@ -166,3 +167,22 @@ def test_every_diffraction_record_has_a_type():
     d, t = corpus(), pd.read_csv(ROOT / "data/diffraction_type.csv")
     assert set(t.record_id) == set(d.record_id[d.measurement_type == "xrd"]) and t.record_id.is_unique
     assert set(t.method) <= {"powder", "grazing incidence", "single crystal", "not stated"}
+
+
+@pytest.mark.parametrize("raw,pool,label", [("Kaolinite_CM3", "other crystalline", "clay mineral / raw clay"), ("LiPF6 (lithium hexafluoroph...)", "other crystalline", "battery salt"), ("AgInZnS", "other crystalline", None),
+                                            ("Berlinite", "other crystalline", None), ("Yellow Wood", None, None), ("natural rubber", "other polymer", "natural rubber or polyisoprene"), ("PP", "PP", None)])
+def test_refine(raw, pool, label):
+    assert refine(raw, pool) == label
+
+
+def test_handed_over_records_kept_their_names(d):
+    """The class rules must not send a new record back to a pool or to another plastic."""
+    q = d[d.material_label.isin(MORE)]
+    assert (q.material_family == q.material_label.map(MORE)).all() and q.material_label.nunique() > 100
+
+
+def test_patterns_that_cannot_be_compared_are_not_usable(d):
+    c = d.conditions[d.measurement_type == "xrd"].map(lambda s: json.loads(s) if isinstance(s, str) else {})
+    unknown = c[c.map(lambda x: bool(x.get("wavelength_unknown")))].index
+    assert len(unknown) and not d.loc[unknown, "usable"].any()
+    assert not c.map(lambda x: x.get("radiation") == "neutron").any()

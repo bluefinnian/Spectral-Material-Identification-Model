@@ -76,5 +76,5 @@ def test_known_peaks():
 @tables
 def test_split_file_matches_the_tables():
     s = pd.read_csv(ROOT / "splits/techniques.csv")
-    d = pd.concat([load(f) for f in [*T.FILES, *S.FILES]])
+    d = pd.concat([load(f) for f in [*T.FILES, *S.FILES, "inorganics"]])
     assert set(s.record_id) == set(d.record_id) and s.record_id.is_unique

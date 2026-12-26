@@ -7,11 +7,11 @@ import pandas as pd
 
 from .common import corpus, with_channels
 from .harvest import DSC_FIELDS, OUT, ROOT
-from .vocab import INSEPARABLE
+from .vocab import INSEPARABLE, MORE
 
 MIN_RECORDS, MIN_SOURCES = 200, 3
-ORDER = ["infrared", "infrared_near", "raman", "reflectance", "DSC/TGA, polymer", "DSC/TGA, metal", "xrd", "eds", "xrf", "xps", "xas", "xrd, SIMULATED"]
-NAME = {"eds": "EDS", "xrf": "XRF", "xps": "XPS", "xas": "X-ray absorption (XANES and EXAFS)", "xrd": "XRD", "xrd, SIMULATED": "XRD, SIMULATED"}
+ORDER = ["infrared", "infrared_near", "raman", "reflectance", "DSC/TGA, polymer", "DSC/TGA, metal", "DSC/TGA, inorganic", "xrd", "neutron", "eds", "xrf", "xps", "xas", "xrd, SIMULATED"]
+NAME = {"eds": "EDS", "xrf": "XRF", "xps": "XPS", "xas": "X-ray absorption (XANES and EXAFS)", "xrd": "XRD", "xrd, SIMULATED": "XRD, SIMULATED", "neutron": "Neutron powder diffraction"}
 STATE = ["phase", "form", "solvent", "temperature_C", "preparation", "paper"]
 COMMON = ["HDPE", "LDPE", "PP", "PS", "PET", "PVC", "PMMA", "PC", "ABS", "PA6", "PA66", "POM", "PTFE", "PU", "PLA", "epoxy", "silicone", "cellulose"]
 VIEW_ONLY = {  # second sentence per channel: what is in the count above, against what can only be looked at
@@ -112,6 +112,13 @@ def main():
         rows.append({"measurement type": c, "class: records (sources)": ", ".join(f"{k}: {x:,} ({v[v.material_label == k].source_id.nunique()})" for k, x in t.items())})
     L += [md(pd.DataFrame(rows)), ""]
 
+    new = real[real.material_label.isin(MORE) & real.usable]
+    g = new.groupby("material_label")
+    t = pd.DataFrame({"records": g.size(), "sources": g.source_id.nunique(), "measurement types": g.measurement_type.agg(lambda s: ", ".join(sorted(set(s))))}).sort_values("records", ascending=False)
+    one = t.index[t.sources == 1]
+    L += ["## Classes added in version 6", "", f"{len(t)} of the {len(MORE)} new classes have records: {len(new):,} in all. {len(one)} of them rest on a single source, so they can't be tested on another laboratory: a tool may list them but has not shown that it recognises them.", "",
+          md(t, True), "", *([f"No record yet: {', '.join(sorted(set(MORE) - set(t.index)))}.", ""] if set(MORE) - set(t.index) else [])]
+
     L += ["## Real mixtures", "", f"{n(mix)} measured records are of real mixtures, on {mix.sample_id.nunique():,} specimens. By kind:", "",
           md(mix.groupby(["mixture_kind", "measurement_type"]).agg(records=("record_id", "size"), specimens=("sample_id", "nunique"), sources=("source_id", "nunique")), True), "",
           f"For separating phases in a spectrum, the ones that matter are blends and filled polymers in infrared ({n(kind('infrared'))}), Raman ({n(kind('raman'))}) and diffraction ({n(kind('xrd'))}). "
@@ -156,11 +163,13 @@ def main():
           md(lib.crystal_system.value_counts().rename_axis("crystal system").reset_index(name="structures")), "",
           "The computed polymer crystals are 10 to 17 % too dense, so their lines sit up to about 3 degrees too high; the computed inorganic cells are within about 1 %. The library is a table to look patterns up in. It is not counted in any total above.", ""]
 
-    sus = d[d.axis_suspect]
+    sus = d[d.axis_suspect & (d.source_id == 'os_adamopoulou')]
+    nowave = d[d.axis_suspect & (d.measurement_type == 'xrd')]
     clip = pd.read_csv(ROOT / "reports/eda_summary.csv").query("source_id == 'ftir_platereader'").clipped.sum()
     L += ["## Problems found in the data", "",
           f"- FTIR-Plastics (`ftir_plastics`) is published as 6,000 spectra. {6000 - len(d[d.source_id == 'ftir_plastics']):,} are exact copies of another spectrum in the same set. The corpus keeps {n(d[d.source_id == 'ftir_plastics'])}.",
           f"- `os_adamopoulou`: {len(sus)} of {n(d[d.source_id == 'os_adamopoulou'])} spectra have a wavenumber axis about 2.3 % too low, so the CH2 band sits near 2,850 instead of 2,916 cm-1. They stay in the corpus with a flag, uncorrected, and are out of the splits.",
+          f"- {len(nowave)} diffraction patterns of the inorganic sources state no wavelength. They stay in the corpus with a flag and are not used in the splits.",
           "- The Cowger and Primpke part of Open Specy holds the same specimens as `ftir_platereader`. It was left out, or 4,606 spectra would have counted twice.",
           f"- `ftir_filter` was measured on particles lying on a filter, and the filter's own bands (1646, 1280 and 836 cm-1, those of cellulose nitrate) are stronger than the particle's. `ftir_platereader` has {clip:.0f} spectra that hit the detector limit.",
           "- `ftir_agri` (356 spectra) lists its materials but not which file is which, so all of it is unmapped. `ftir_rusanda` labels come from a library search and are not used as truth.",
@@ -170,7 +179,7 @@ def main():
     L += ["## What is missing and how to get it", "",
           "- **Standards** (ISO 11357-1:2023, ASTM D3418, ASTM E1252): sold only, and not needed. They describe how to measure and hold no spectra.",
           "- **RRUFF, and INFRA-ART's infrared and Raman spectra**: waiting for permission. **IRUG**: downloads need 10 accepted spectra of your own, and its terms rule out use on another website.",
-          "- **EDS from a second laboratory, diffraction of metals, X-ray absorption, and DSC or TGA of the plastics with no curve above**: the department's own instruments would fill these fastest.", ""]
+          "- **EDS from a second laboratory, diffraction of metals, X-ray absorption, DSC of ceramics and semiconductors, and DSC or TGA of the plastics with no curve above**: the department's own instruments would fill these fastest.", ""]
 
     L += ["## Vocabulary", "", f"{len(un):,} source labels ({un.records.sum():,} records) fit no class. All of them are in `reports/unmapped_labels.csv`; the largest groups are listed here, and nothing was guessed.", "",
           md(un.groupby("source_id").agg(labels=("material_raw", "nunique"), records=("records", "sum"), examples=("material_raw", lambda s: "; ".join(map(str, s.head(4))))).sort_values("records", ascending=False).head(12), True), "",

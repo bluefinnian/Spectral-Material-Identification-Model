@@ -1,6 +1,6 @@
 # Material identification
 
-One table of public measurements paired with what the material is, for plastics and crystals: infrared, Raman, reflectance, DSC/TGA, X-ray diffraction, EDS, XRF, XPS and X-ray absorption curves. Beside it are a table of published values to compare a curve against, and a library of SIMULATED diffraction patterns. Every record keeps its source, licence and file. The first half collects and counts (`agents/`). The second half identifies: `ident/` turns a measurement into a ranked answer, proportions, or ABSTAIN.
+One table of public measurements paired with what the material is, for plastics, crystals, metals, rubbers, coatings, composites, wood, leather, ceramics, cement, semiconductors and battery materials: infrared, Raman, reflectance, DSC/TGA, X-ray diffraction, EDS, XRF, XPS and X-ray absorption curves. Beside it are a table of published values to compare a curve against, and a library of SIMULATED diffraction patterns. Every record keeps its source, licence and file. The first half collects and counts (`agents/`). The second half identifies: `ident/` turns a measurement into a ranked answer, proportions, or ABSTAIN.
 
 Start with [reports/data_census.md](reports/data_census.md): what there is, what there is not, and which measurement types have enough data to learn from.
 
@@ -15,6 +15,10 @@ python -m ident.identify --proposed "COC(=O)c1ccccc1" --c13 "167.1, 132.9, 130.2
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
 python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
+python -m ident.identify --graphite-image polished.png --composition Fe=93.6,C=3.5,Si=2.5     # cast iron only: ductile, or grey/compacted
+python -m ident.identify --ir fibre.txt --natural-fibre --sem fibre.png     # only once the spectrum says cellulose: cotton, or flax/hemp/jute
+python -m ident.identify --raman powder.txt --sem powder.png     # only once the spectrum shows carbon: nanotubes, graphite or carbon black
+python -m ident.identify --powder pattern.xy --eds spot.msa --ebsd map.ctf     # elements and crystal system narrow the phases
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
@@ -85,7 +89,7 @@ The labels have no second labeller. `python -m fa.author_check` compares them wi
 ```
 pip install -r requirements.txt
 python -m agents.fetch          # downloads about 8 GB once, then uses the cache
-tools/rebuild.sh                # data/raw -> corpus/*.parquet, about two minutes
+tools/rebuild.sh                # data/raw -> corpus/*.parquet, about four minutes
 python -m agents.properties     # property tables, measured and computed kept apart
 python -m agents.alloys         # composition ranges, one citation per grade
 python -m agents.cod_snapshot   # measured crystal structures, about 2.5 GB over the network
@@ -93,9 +97,7 @@ python -m agents.xrd_library    # SIMULATED diffraction library, about 35 minute
 python -m agents.known_values   # published values, one row each
 python -m agents.molecules      # mass and NMR spectra of molecules, separate tables
 python -m agents.molecule_report
-python -m agents.document       # data/SOURCES.md, schema, label lists
-python -m agents.eda && python -m agents.splits && python -m agents.census && python -m agents.lookalikes
-python -m pytest -q
+tools/after_harvest.sh          # source list, diffraction types, side tables, splits, census, then the tests
 ```
 
 `unar` or `bsdtar` must be installed for the .rar and .7z deposits. Raw files are never changed. A source that is already built is skipped unless `--force` is given.
@@ -113,7 +115,7 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 | `data/papers/*.csv` | the papers used, and which column is which material |
 | `data/known_values.csv` | published melting points, glass transitions, enthalpies, decomposition temperatures, band positions and lattice constants, one row per value with its source and how it was read |
 | `corpus/tables/xrd_library_SIMULATED.parquet` | calculated diffraction lines of measured and computed crystal structures; not in git |
-| `data/alloys.csv` | composition limits of 209 alloy grades, one citation each |
+| `data/alloys.csv` | composition limits of 218 alloy grades, one citation each, and 3 cast irons listed without limits because none are published |
 | `data/alloys_check.csv` | 618 of those limits beside a second published source |
 | `data/srm_anchors.csv` | certified NIST values to check instruments against, never training data |
 | `reports/unmapped_labels.csv` | every source label that fits no class |
@@ -122,13 +124,17 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 
 `material_label` is the class that one spectrum can support. The `grade` column keeps the exact name where the source gives it (HDPE, LLDPE, PA6, PA66, PBT, PETG, HIPS, SAN and others). [reports/lookalikes_and_blends.md](reports/lookalikes_and_blends.md) counts them by technique and laboratory, gives their melting peaks, and lists every blend with stated weight fractions.
 
+## Classes
+
+`data/classes.csv` lists the classes added in version 6 and, for the soft materials, the words that find them in a source's own name. A few have records in the side tables only. Many rest on one laboratory: [reports/data_census.md](reports/data_census.md) says which can be tested on a laboratory that was left out. Some deposits' own names were not checked against the pattern; `label_basis` and `conditions` say so where it is known.
+
 ## Corrected labels
 
 In two sources, `ftir_plastics` and `ftir_platereader`, some spectra show another plastic than their name says. `label_basis` is `relabelled` for the 498 where the lines, a search and a trained model all agreed on the other plastic, and `doubtful` for the 108 where they did not: those stay in the corpus but are not used for training or testing. `material_raw` keeps the source's own name, `conditions` gives the reason, and `data/label_proposals.csv` is the full list. The model that helped to choose was trained on this corpus, so scores on relabelled records are not evidence; none is in a held-out part.
 
 ## Powder and single-crystal diffraction
 
-`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder, grazing-incidence or single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 3,006 measured patterns 2,485 are powder diffraction, 5 are grazing-incidence scans of surfaces and 516 do not name the method. None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
+`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder, grazing-incidence or single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 4,593 measured patterns 3,570 are powder diffraction, 10 are grazing-incidence scans of surfaces and 1,013 do not name the method. Six neutron powder patterns are kept apart (`measurement_type` neutron). None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
 
 ## Mass spectra and NMR spectra
 
@@ -136,11 +142,17 @@ These identify molecules, not solid plastics, so they have their own tables: `co
 
 ## More techniques
 
-`corpus/techniques/*.parquet` hold 16,956 further spectra and curves (1,842 of them copied from the main corpus): pyrolysis GC-MS, near-infrared, DMA, infrared of evolved gas, ToF-SIMS, MALDI, electron energy loss, atomic emission, optical constants and UV-Vis, wide-angle X-ray scattering, GPC, and carbon NMR of plastics. [reports/technique_census.md](reports/technique_census.md) says what each one can be used for and how far a single spectrum narrows a material down. `density.parquet` and `chns.parquet` hold single values, measured and calculated ones marked. `agents/techniques.py`, `agents/six_techniques.py` and `agents/supplied.py` read the sources, `data/techniques/SOURCES.md` lists the licences, `splits/techniques.csv` holds the groups. The spectra are not in git. The electron energy loss spectra come from the [EELS Data Base](https://eelsdb.eu) under the Open Database License, which also applies to a database made from them.
+`corpus/techniques/*.parquet` hold 19,826 further spectra and curves (1,842 of them copied from the main corpus): pyrolysis GC-MS, near-infrared, DMA, infrared of evolved gas, ToF-SIMS, MALDI, electron energy loss, atomic emission, optical constants and UV-Vis, wide-angle X-ray scattering, GPC, carbon NMR of plastics, and UV-Vis, XPS and solid-state NMR of inorganic materials. [reports/technique_census.md](reports/technique_census.md) says what each one can be used for and how far a single spectrum narrows a material down. `density.parquet` and `chns.parquet` hold single values, measured and calculated ones marked. `agents/techniques.py`, `agents/six_techniques.py` and `agents/supplied.py` read the sources, `data/techniques/SOURCES.md` lists the licences, `splits/techniques.csv` holds the groups. The spectra are not in git. The electron energy loss spectra come from the [EELS Data Base](https://eelsdb.eu) under the Open Database License, which also applies to a database made from them.
 
 ## Metals and alloys
 
 `agents/metals.py` fetches 1,536 measured diffraction patterns and 103 XPS scans of metals from open deposits; none of them is in this repository. `ident/alloy.py` fits the cell freely instead of looking up a fixed one, because an alloy's cell moves with its composition. Scores on sources it had not seen, and what it can't do: [reports/metals_card.md](reports/metals_card.md).
+
+Grey and ductile cast iron differ in the shape of their graphite and hardly in their elements, so this one question is answered from an optical image (`ident/graphite.py`). The trial and its limits: [reports/graphite.md](reports/graphite.md).
+
+An electron micrograph settles three more groups, cotton or bast fibre, halloysite or kaolinite, and nanotubes, graphite or carbon black. It is read only when another measurement has already narrowed the sample to one of them (`ident/lookalike.py`). It never names a material by itself, and the main identifiers are not trained on images. Scores, and the question that failed: [reports/lookalike.md](reports/lookalike.md).
+
+EDS and EBSD from the same microscope narrow the phases of a powder pattern (`ident/eds_file.py`, `ident/ebsd.py`). What they add and what they don't: [reports/microscope.md](reports/microscope.md).
 
 ## Records from papers
 

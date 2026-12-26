@@ -92,12 +92,12 @@ class Library:
         o = np.unique(np.r_[np.argsort(-best)[:n], np.argsort(-np.where(full > 1.5, share, -np.inf))[:n]])
         return o[np.isfinite(best[o])]
 
-    def search(self, T, h, lo, hi, elements=None):
-        """[(log odds, index, stretch)] best first, and the number of structures that were allowed."""
+    def search(self, T, h, lo, hi, elements=None, maybe=()):
+        """[(log odds, index, stretch)] best first, and the number of structures that were allowed. maybe: elements a structure may hold but need not."""
         T, h = np.asarray(T, float), np.asarray(h, float)
         keep = None
         if elements is not None:
-            e = set(elements) | {"H", "D"}
+            e = {*elements, *maybe, "H", "D"}
             keep = np.array([q <= e for q in self.el])
         o = self.shortlist(T, lo, hi, keep)
         r = score(T, h, lo, hi, [(None, int(j), self.t[j], self.i[j]) for j in o]) if len(o) else []
@@ -149,20 +149,33 @@ def observed(two_theta, counts):
     return (*(crystal.merge_doublets(t, h) if len(t) else (t, h)), g[0], g[-1])
 
 
-def identify(two_theta, counts, lib, elements=None):
-    """two_theta in degrees for Cu K-alpha. elements: symbols known to be in the sample (from EDS or XRF, say); structures with any other element are left out."""
+def identify(two_theta, counts, lib, elements=None, maybe=(), systems=None):
+    """two_theta in degrees for Cu K-alpha. elements: symbols known to be in the sample (from EDS or XRF, say); structures with any other element are left out.
+    maybe: elements that may be there too, such as the light ones EDS does not see. systems: crystal systems seen by EBSD; they choose between phases that fit the pattern
+    about equally well. When none of those has it, the list stays as it is and nothing is named."""
     T, h, lo, hi = observed(two_theta, counts)
     if len(T) < 1:
         return dict(answer="ABSTAIN", reason="no usable peak", candidates=[], possible=[])
-    r, n = lib.search(T, h, lo, hi, elements)
-    top = []
-    for L, j, e in r[:200]:
-        q = lib.info[j]
-        if not any(same(q, c["_"]) for c in top):
-            top.append(dict(phase=q["phase"], formula=q["formula"], space_group=int(q["space_group"]), crystal_system=q["crystal_system"], reference=f"SIMULATED {q['library_id']}", structure=q["structure_basis"], log_odds=round(L, 2), stretch_percent=round(100 * e, 2), _=q))
-        if len(top) == 10:
-            break
+    r, n = lib.search(T, h, lo, hi, elements, maybe)
+
+    def best(allowed=None):
+        top = []
+        for L, j, e in r[:200]:
+            q = lib.info[j]
+            if (allowed is None or q["crystal_system"] in allowed) and not any(same(q, c["_"]) for c in top):
+                top.append(dict(phase=q["phase"], formula=q["formula"], space_group=int(q["space_group"]), crystal_system=q["crystal_system"], reference=f"SIMULATED {q['library_id']}", structure=q["structure_basis"], log_odds=round(L, 2), stretch_percent=round(100 * e, 2), _=q))
+            if len(top) == 10:
+                break
+        return top
+    top = best()
     need = MIN_EVIDENCE + np.log(max(n, 1))              # the more structures are tried, the better a chance agreement gets
+    ebsd = {}
+    if systems and top:
+        own = best(systems)
+        if own and own[0]["log_odds"] >= need and top[0]["log_odds"] - own[0]["log_odds"] < ANSWER:
+            top, ebsd = own, dict(ebsd="agrees: only phases with its crystal system are kept")
+        else:
+            ebsd = dict(ebsd=f"disagrees: no {' or '.join(sorted(systems))} phase fits the pattern as well as the best one, so the list was left as it is")
     second = max(top[1]["log_odds"] if len(top) > 1 else 0., 0.)
     enough = bool(top) and top[0]["log_odds"] >= need
     ok = enough and top[0]["log_odds"] - second >= ANSWER
@@ -173,8 +186,10 @@ def identify(two_theta, counts, lib, elements=None):
         ok, why = False, "the structure type fits, but compounds of one type look alike: give the elements, from EDS or XRF"
     elif ok and absent:
         ok, why = False, f"the best phase holds no {', '.join(absent)}, so it is not the whole sample"
+    elif ok and ebsd and not ebsd["ebsd"].startswith("agrees"):
+        ok, why = False, "the pattern and the EBSD crystal system contradict each other: repeat one of them"
     near = [c["formula"] for c in top if c["log_odds"] >= need and top[0]["log_odds"] - c["log_odds"] < ANSWER]
     for c in top:
         c.pop("_")
-    return dict(answer=top[0]["phase"] if ok else "ABSTAIN", reason=why, possible=near, candidates=top, structures_tried=n,
+    return dict(answer=top[0]["phase"] if ok else "ABSTAIN", reason=why, possible=near, candidates=top, structures_tried=n, **ebsd,
                 note="References are SIMULATED. The limits were set by hand, so there is no probability.")

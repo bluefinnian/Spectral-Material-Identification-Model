@@ -8,22 +8,22 @@ A grade is counted only where the source names it. Sources stand for laboratorie
 
 | grade | infrared | Raman | DSC | TGA | diffraction |
 |---|---|---|---|---|---|
-| HDPE | 1,492 (9) | 387 (9) | 43 (4) |  | 2 (1) |
-| LDPE | 1,455 (11) | 319 (7) | 141 (4) | 3 (3) |  |
+| HDPE | 1,494 (10) | 387 (9) | 49 (5) | 3 (2) | 2 (1) |
+| LDPE | 1,456 (12) | 319 (7) | 146 (5) | 5 (5) | 1 (1) |
 | LLDPE | 42 (2) | 1 (1) | 11 (2) |  |  |
 | MDPE | 35 (2) |  |  |  |  |
 | ULDPE | 43 (2) |  |  |  |  |
 | UHMWPE | 1 (1) | 5 (2) | 1 (1) | 1 (1) |  |
-| PP | 2,742 (18) | 536 (18) | 104 (9) | 18 (4) | 8 (3) |
-| PA6 | 106 (5) | 23 (5) | 5 (2) | 2 (2) |  |
-| PA66 | 68 (3) | 11 (3) | 2 (1) | 1 (1) |  |
+| PP | 2,751 (19) | 536 (18) | 104 (9) | 19 (5) | 8 (3) |
+| PA6 | 116 (6) | 23 (5) | 5 (2) | 2 (2) |  |
+| PA66 | 75 (4) | 11 (3) | 2 (1) | 1 (1) |  |
 | PA11 | 8 (1) | 1 (1) |  |  |  |
 | PA12 | 21 (2) | 12 (3) |  |  |  |
-| PET | 2,198 (17) | 544 (16) | 59 (7) | 1 (1) |  |
+| PET | 2,215 (18) | 544 (16) | 59 (7) | 2 (2) |  |
 | PETG | 35 (1) | 2 (2) | 63 (1) |  |  |
 | PBT | 36 (2) | 6 (4) | 5 (2) |  |  |
-| PBAT | 90 (4) | 2 (2) | 21 (1) |  |  |
-| PS | 1,928 (15) | 598 (17) |  |  | 2 (2) |
+| PBAT | 90 (4) | 2 (2) | 21 (1) | 1 (1) | 1 (1) |
+| PS | 1,936 (16) | 598 (17) |  | 1 (1) | 2 (2) |
 | HIPS | 8 (1) |  | 18 (1) | 6 (1) |  |
 | ABS | 406 (7) | 346 (10) |  |  |  |
 | SAN | 31 (2) | 2 (2) |  |  |  |
@@ -36,8 +36,8 @@ One value per laboratory (the median of its runs), read by a program: largest en
 
 | grade | laboratories | lowest | median | highest |
 |---|---|---|---|---|
-| HDPE | 3 | 131 | 131 | 134 |
-| LDPE | 2 | 111 | 111 | 111 |
+| HDPE | 4 | 131 | 131 | 134 |
+| LDPE | 3 | 110 | 111 | 111 |
 | LLDPE | 1 | 119 | 119 | 119 |
 | UHMWPE | 1 | 134 | 134 | 134 |
 | PP | 7 | 142 | 164 | 168 |
@@ -51,14 +51,18 @@ One value per laboratory (the median of its runs), read by a program: largest en
 
 | blend | weight % tried | infrared | Raman | DSC | TGA | diffraction | laboratories |
 |---|---|---|---|---|---|---|---|
+| ABS + PET | 50/50 |  |  | 2 |  |  | 1 |
 | Alcell organosolv hardwood lignin + TPU | 50/50, 60/40, 65/35, 70/30, 80/20, 85/15, 90/10 | 4 |  |  | 3 |  | 1 |
 | EVA + PHBV | 25/75, 50/50, 75/25 | 9 |  | 45 |  | 6 | 1 |
-| HDPE + PP | 30/70, 69/30, 70/30 |  |  | 24 |  |  | 1 |
+| HDPE + PLA | 30/70, 50/50 | 1 |  | 6 | 2 |  | 1 |
+| HDPE + PP | 30/70, 45/55, 69/30, 70/30 | 2 |  | 24 |  |  | 2 |
+| HDPE + PS | 50/50 |  |  | 4 |  |  | 1 |
 | HDPE + hydrogenated polybutadiene E12 | 50/50, 75/25 |  |  | 2 |  |  | 1 |
 | HDPE + hydrogenated polybutadiene E19 | 50/50, 75/25 |  |  | 2 |  |  | 1 |
 | HDPE + hydrogenated polybutadiene E30 | 50/50, 75/25 |  |  | 2 |  |  | 1 |
 | HDPE + hydrogenated polybutadiene E35 | 50/50, 75/25 |  |  | 3 |  |  | 1 |
 | HDPE + hydrogenated polybutadiene E65 | 50/50, 75/25 |  |  | 3 |  |  | 1 |
+| HDPE + tyre rubber | 90/10 |  |  | 2 | 1 |  | 1 |
 | P3HT + PCBM | 70/30, 80/20, 85/15, 90/10, 95/5 |  |  | 10 |  |  | 1 |
 | PA + cellulose + elastane | 36/57/7 |  |  |  | 1 |  | 1 |
 | PA + elastane | 90/10, 92/8, 95/5 | 3 |  |  | 4 |  | 2 |
@@ -67,16 +71,20 @@ One value per laboratory (the median of its runs), read by a program: largest en
 | PAN + cellulose | 80/20 | 1 |  |  |  |  | 1 |
 | PAN + cellulose (bamboo) | 80/20 |  |  |  | 1 |  | 1 |
 | PBF + epoxidised natural rubber | 50/50, 75/25, 90/10 | 3 |  | 6 | 3 |  | 1 |
+| PBT + PET | 50/50 |  |  | 2 |  |  | 1 |
+| PBT + PLA | 50/50 |  |  | 2 |  |  | 1 |
 | PCL + PEG | 75/25 | 2 |  | 4 |  | 1 | 1 |
 | PCL + PEG + PEO | 67/16/16 | 2 |  | 4 |  | 1 | 1 |
 | PCL + PEO | 75/25 | 2 |  | 4 |  | 1 | 1 |
 | PEF + epoxidised natural rubber | 50/50, 75/25, 90/10 | 3 |  | 3 | 3 |  | 1 |
 | PEG + PLA | 10/90, 6/94, 8/92 |  |  | 3 |  |  | 1 |
 | PEO + PLLA | 10/90, 15/85, 20/80, 25/75, 30/70 |  |  | 50 |  |  | 1 |
+| PET + PLA | 50/50 |  |  | 2 |  |  | 1 |
 | PET + cellulose | 20/80 |  |  |  | 1 |  | 1 |
 | PET + wool | 58/42 | 1 |  |  | 1 |  | 2 |
-| PP + PS | 76/19, 78/19, 78/20, 79/20, 80/20 |  |  | 32 |  |  | 1 |
+| PP + PS | 50/50, 76/19, 78/19, 78/20, 79/20, 80/20 |  |  | 35 | 1 | 2 | 2 |
 | SBS + cellulose nanocrystals | 85/15, 90/10, 95/5 | 11 |  |  |  |  | 1 |
 | TPU + hydroxypropyl kraft hardwood lignin | 10/90, 15/85, 20/80, 30/70, 35/65, 40/60, 50/50 | 5 |  |  | 3 |  | 1 |
+| cellulose + silk | 100/0, 27/73, 49/51, 50/50, 71/29, 80/20, 85/15, 90/10, 95/5, 97/3 |  |  |  | 5 | 17 | 2 |
 
-305 records. Another 210 records are blends whose fractions the source does not give.
+359 records. Another 229 records are blends whose fractions the source does not give.

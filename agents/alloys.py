@@ -81,6 +81,7 @@ TOOL = "https://www.alro.com/dataCatalog/ToolDieSteelGuidebook.pdf"
 HOG = "https://www.hoganas.com/globalassets/downloads/libary/additive-manufacturing_hoganas-portfolio-for-additive-manufacturing_2853hog.pdf"
 HAYNES = "https://www.haynesintl.com/alloys/alloy-portfolio_/alloy-nominal-compositions"
 TI = "https://titanium.com/wp-content/uploads/2018/09/Alloy-Datasheet-Guidebook-09-20181.pdf"
+MIF = "https://www.makeitfrom.com/material-properties/"
 TMS = "https://archive.tms.org/Communities/FTAttachments/"
 
 # family, balance, citation, extra limits for the whole block (a grade's own figure wins), then one grade per line; "~" marks sheets with nominal figures.
@@ -284,10 +285,36 @@ AZ80A: Al7.8-9.2 Zn.2-.8 Mn.12-.5"""),
 AM50A: Al4.5-5.3 Zn<.2 Mn.28-.5 Si<.05
 AM60B: Al5.6-6.4 Zn<.2 Mn.26-.5 Si<.05
 AS41B: Al3.7-4.8 Zn<.1 Mn.35-.6 Si.6-1.4"""),
+    # Cast irons. Most of their standards set strength and leave the composition open. Molybdenum of D-2 and D-3 is written as optional, up to 1: the sheet gives .7-1.0
+    # with no note, but the D-2C and D-5 sheets have none, so we read it as an addition and not a requirement (our reading).
+    ("grey iron", "Fe", MIF + "ASTM-A436-Type-1-L-NiCuCr-15-6-2-F41000-Cast-Iron", "", """
+Ni-Resist 1: C<3 Si1-2.8 Mn.5-1.5 Ni13.5-17.5 Cu5.5-7.5 Cr1.5-2.5 S<.12"""),
+    ("grey iron", "Fe", MIF + "ASTM-A436-Type-2-L-NiCr-20-2-F41002-Cast-Iron", "", """
+Ni-Resist 2: C<3 Si1-2.8 Mn.5-1.5 Ni18-22 Cu<.5 Cr1.5-2.5 S<.12"""),
+    ("grey iron", "Fe", MIF + "ASTM-A436-Type-3-L-NiCr-30-3-F41004-Cast-Iron", "", """
+Ni-Resist 3: C<2.6 Si1-2 Mn.5-1.5 Ni28-32 Cu<.5 Cr2.5-3.5 S<.12"""),
+    ("ductile iron", "Fe", MIF + "ASTM-Grade-60-40-18-SAE-D4018-ISO-400-18-EN-JS-1025-Ductile-Cast-Iron", "", """
+60-40-18: C3-3.5 Si1.5-2.8 P<.08"""),
+    ("ductile iron", "Fe", MIF + "ASTM-A439-Type-D-2-S-NiCr-20-2-F43000-Cast-Iron", "", """
+Ni-Resist D-2: C<3 Si1.5-3 Mn.7-1.3 Ni18-22 Cr1.8-2.8 Mo<1 P<.08"""),
+    ("ductile iron", "Fe", MIF + "ASTM-A439-Type-D-2C-F43002-Cast-Iron", "", """
+Ni-Resist D-2C: C<2.9 Si1-3 Mn1.8-2.4 Ni21-24 Cr<.5 P<.08"""),
+    ("ductile iron", "Fe", MIF + "ASTM-A439-Type-D-3-S-NiCr-30-3-F43003-Cast-Iron", "", """
+Ni-Resist D-3: C<2.6 Si1-2.8 Mn<1 Ni28-32 Cr2.5-3.5 Mo<1 P<.08"""),
+    ("ductile iron", "Fe", MIF + "ASTM-A439-Type-D-5-S-Ni-35-F43006-Cast-Iron", "", """
+Ni-Resist D-5: C<2.4 Si1-2.8 Mn<1 Ni34-36 Cr<.1 P<.08"""),
+    ("ductile iron", "Fe", MIF + "ASTM-A439-Type-D-5S-Cast-Iron", "", """
+Ni-Resist D-5S: C<2.3 Si4.9-5.5 Mn<1 Ni34-37 Cr1.8-2.3 P<.08"""),
+    # No limits: two sellers print different ranges for G2 and neither calls them limits; SinterCast calls its compacted iron figures typical. Listed by name only, never proposed.
+    ("grey iron", "Fe", "https://www.myalro.com/gradeinfo/Metals_Gridpt.aspx?gp=0142", "", """
+Dura-Bar G2:"""),
+    ("compacted iron", "Fe", "https://www.sintercast.com/media/2278/cgi-material-data-sheet-v2.pdf", "", """
+GJV 400:
+GJV 450:"""),
 ]
 for fam, bal, url, extra, lines in BLOCKS:
     for line in lines.strip().splitlines():
-        name, text = line.split(": ")
+        name, text = line.split(":", 1)
         assert name not in GRADES, name
         GRADES[name] = (fam, bal, {**limits(extra), **limits(text)}, url) + ((True,) if extra == "~" else ())
 
@@ -307,7 +334,7 @@ def main():
         for g, (fam, bal, _, url, *nom) in GRADES.items():
             for e, (lo, hi) in ranges(g).items():
                 w.writerow([g, fam, e, round(lo, 4), round(hi, 4), "nominal figure, widened here" if nom else "published limit", url])
-            w.writerow([g, fam, bal, "", "", "balance", url])
+            w.writerow([g, fam, bal, "", "", "balance" if ranges(g) else "no published limits", url])
     print(len(GRADES), "grades")
 
 
