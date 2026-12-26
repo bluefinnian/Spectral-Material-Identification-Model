@@ -1,55 +1,62 @@
 record_id,y,known,source,specimen,top,novel,search_label,search_p,search_answered,model_label,model_p,model_answered
-cellulose_ma:ce31ab53dfb77bcbea28,cellulose,True,cellulose_ma,cellulose_ma|cellulose_ma/Plain cellulose,0.99676,False,cellulose,0.31378,False,cellulose,0.57075,False
-dsc_agriplast:f749fa5ebe745378ce07,PE,True,dsc_agriplast,dsc_agriplast|dsc_agriplast/M_PE1_15_black_A0,0.99287,False,PE,0.46978,False,PE,0.54369,False
-dsc_agriplast:3160368d2ff2516f6c00,PE,True,dsc_agriplast,dsc_agriplast|dsc_agriplast/M_PE2_15_black_A0,0.99642,False,PE,0.45606,False,PE,0.50344,False
-dsc_agriplast:15d2f22651761b62791e,PE,True,dsc_agriplast,dsc_agriplast|dsc_agriplast/M_PENL_50_black_0,0.98297,False,PP,0.26,False,cellulose,0.27636,False
-dsc_cups:bd39dbe3bb3c4fadf0f3,PLA,True,dsc_cups,dsc_cups|dsc_cups/PLA CUP Virgin,0.99811,False,PLA,0.30214,False,PLA,0.79892,False
-dsc_cups:ee22e140d882bce7b908,PLA,True,dsc_cups,dsc_cups|dsc_cups/PLA Cup 1000h,0.99842,False,PLA,0.27821,False,PLA,0.43644,False
-dsc_cups:5405bc33352099592ef3,PLA,True,dsc_cups,dsc_cups|dsc_cups/PLA Cup 500h,0.99859,False,PLA,0.28225,False,PLA,0.62995,False
-dsc_cups:60759c406b914fc968a1,PP,True,dsc_cups,dsc_cups|dsc_cups/PP Cup 1000h,0.97686,False,PP,0.21569,False,PA,0.28413,False
-dsc_cups:336374f9613c34a0eacd,PP,True,dsc_cups,dsc_cups|dsc_cups/PP Cup 500 h,0.99284,False,PP,0.28255,False,PA,0.31302,False
-dsc_cups:9f238653f5785703d710,PP,True,dsc_cups,dsc_cups|dsc_cups/PP Cup Virgin,0.99862,False,PP,0.46996,False,PP,0.71835,False
-dsc_ldpefill:60c7f206b4e9bafab79b,PE,True,dsc_ldpefill,dsc_ldpefill|dsc_ldpefill/PE,0.99037,False,PP,0.44074,False,PE,0.58343,False
-dsc_pepp_env:4417e3d88ebaaae9a10e,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.98794,False,PP,0.33779,False,PP,0.47252,False
-dsc_pepp_env:9f0e1b3774be4c9ebade,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.99451,False,PP,0.28458,False,PS,0.31841,False
-dsc_pepp_env:89fa2649338d3b254c3b,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.9709,False,PE,0.35139,False,PE,0.4523,False
-dsc_pepp_env:9290861b092d4930a323,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.99915,False,PS,0.28492,False,PS,0.44926,False
-dsc_pepp_env:3062e64332566a56b30f,PE,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/PE 1983,0.64306,True,silicone,0.38974,False,PP,0.57379,False
-dsc_pepp_env:2b520a3a56067cfc210e,PE,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/PE 2003,0.70383,True,PP,0.39394,False,PP,0.51905,False
-dsc_pepp_env:db955e8d5d262ed448e8,PE,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/PE 2007,0.75514,True,PP,0.44569,False,PP,0.52146,False
-dsc_plapha:cbb730518ab29749eaeb,PLA,True,dsc_plapha,dsc_plapha|dsc_plapha/PLA,0.99942,False,PLA,0.30203,False,PLA,0.8046,False
-dsc_plaphsq:a1aefa9f39e5f1e98e7f,PLA,True,dsc_plaphsq,dsc_plaphsq|dsc_plaphsq/PLA,0.99871,False,PLA,0.31722,False,PLA,0.69129,False
-dsc_ppcf:49baad8424ab2b0b89b1,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PP-g-MAH,0.99243,False,PP,0.21644,False,PS,0.42257,False
-dsc_ppcf:b24f437c1f1f24470ab3,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PPV-0.5,0.99451,False,PP,0.31077,False,PP,0.43944,False
-dsc_ppcf:482a92dbafe5cb7637e7,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PPV-0.75,0.99761,False,PP,0.42668,False,PP,0.67435,False
-dsc_ppcf:2f52323ab688e045d2d7,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PPV-1.0,0.99862,False,PP,0.43778,False,PP,0.67899,False
-nanocellulose:a1e34c177a3aa7b6bf13,cellulose,True,nanocellulose,nanocellulose|nanocellulose/BNC,0.94526,False,cellulose,0.26487,False,cellulose,0.67313,False
-pe_rotomould:3eb5f0777c547b5f05f8,PE,True,pe_rotomould,pe_rotomould|pe_rotomould/PE-PWD_TG,0.99748,False,PE,0.44222,False,PP,0.54943,False
-pla_ldh:67a40d47ba9676d486af,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-ng,0.99811,False,PLA,0.28263,False,PLA,0.77589,False
-pla_ldh:5e2779e7809199944ac7,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-g,0.99859,False,PLA,0.27804,False,PLA,0.67278,False
-pla_ldh:0214485d8e921a02e598,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-ng,0.98741,False,PMMA,0.31107,False,PMMA,0.48643,False
-pla_ldh:129d01468d7e8894560e,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-g,0.98891,False,PMMA,0.3079,False,PMMA,0.49557,False
-pmc_11004134:a582c6b0502c0807ba89,PE,True,pmc_11004134,pmc_11004134|pmc_11004134/UHMWPE | TGA curves of composite films with different contents,0.99748,False,PE,0.4482,False,PP,0.4382,False
-pmc_11099186:4261e2503bc17ada3d50,PMMA,True,pmc_11099186,pmc_11099186|pmc_11099186/PMMA (ultra-high molar mass) | wt.%,0.93652,False,PVC,0.44028,False,PLA,0.45467,False
-pmc_7428285:96699297bf8f776f30af,PU,True,pmc_7428285,pmc_7428285|pmc_7428285/PU adhesive | TGA,0.98933,False,PP,0.22139,False,PP,0.41122,False
-pp_grid:5cad1223e05579bc533e,PP,True,pp_grid,pp_grid|pp_grid/RP,0.99243,False,PP,0.19778,False,PP,0.22424,False
-pp_grid:455487c90b8a50e55b86,PP,True,pp_grid,pp_grid|pp_grid/VP,0.99209,False,PMMA,0.22941,False,PMMA,0.33693,False
-pp_grid:b032ebc9e50535e1e4cb,PP,True,pp_grid,pp_grid|pp_grid/RP,0.99549,False,PE,0.52655,False,PE,0.75118,False
-pp_grid:053fa01ca77c85bf4456,PP,True,pp_grid,pp_grid|pp_grid/VP,0.98624,False,PE,0.52611,False,PE,0.65721,False
-pp_recycled_nzeh:87376ddd345b27b24b99,PP,True,pp_recycled_nzeh,pp_recycled_nzeh|pp_recycled_nzeh/PP1,0.99744,False,PP,0.46807,False,PP,0.70988,False
-pp_recycled_nzeh:d2c35e15f2da76bb2a93,PP,True,pp_recycled_nzeh,pp_recycled_nzeh|pp_recycled_nzeh/PP1,0.99545,False,PE,0.52978,False,PE,0.78251,False
-pp_recycled_nzeh:d29af8f93f9548409e10,PP,True,pp_recycled_nzeh,pp_recycled_nzeh|pp_recycled_nzeh/PP1,0.9947,False,PE,0.54195,False,PE,0.7799,False
-sequential_poly:51b7832e824d32d3047b,PLA,True,sequential_poly,sequential_poly|sequential_poly/PLA,0.99942,False,PLA,0.30558,False,PLA,0.50371,False
-tga_biochar:4c14ec8ba6e79bf8f1f3,PLA,True,tga_biochar,tga_biochar|tga_biochar/PLA neat,0.9937,False,PMMA,0.26164,False,PMMA,0.64141,False
-tga_ldpe_pvoh:c0cb24c0557ab50f2bea,PE,True,tga_ldpe_pvoh,tga_ldpe_pvoh|tga_ldpe_pvoh/LDPE 450E-DETAIL,0.99545,False,PP,0.4785,False,PP,0.47945,False
-tga_pla_stearate:075b59c5e95e0d0b0134,PLA,True,tga_pla_stearate,tga_pla_stearate|tga_pla_stearate/Neat,0.99917,False,PLA,0.31141,False,PMMA,0.62031,False
-tga_plapbsu:4438c61a81affe90f499,PLA,True,tga_plapbsu,tga_plapbsu|tga_plapbsu/data_PLA_PBSu_2-PLA_2,0.96733,False,PVC,0.53177,False,PVC,0.4801,False
-tga_plapbsu:80cceafe9b62457d0467,PLA,True,tga_plapbsu,tga_plapbsu|tga_plapbsu/data_PLA_PBSu_3-PLA_3,0.96961,False,PVC,0.50987,False,PVC,0.50744,False
-tga_pu_bio:347be8ad83994b6907c3,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/Foma_opt_30-Weight B,0.98498,False,PU,0.23245,False,PMMA,0.38291,False
-tga_pu_bio:b80b3a76704290f4695d,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/Foam_pol100_30%-Weight,0.99842,False,PU,0.2784,False,PU,0.46151,False
-tga_pu_bio:bc815905517e70193ef2,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/foam_pol100_20%-Weight,1.0,False,PU,0.30062,False,PU,0.67413,False
-tga_pu_bio:bcd3efb235b8b0bda84f,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/foam_opt_20-Weight,0.99385,False,PU,0.26206,False,cellulose,0.33943,False
-tga_pu_lignin:bc815905517e70193ef2,PU,True,tga_pu_lignin,tga_pu_lignin|tga_pu_lignin/PU ref-Weight,1.0,False,PU,0.30062,False,PU,0.72126,False
-thermal_plastarch:8a2eb6a71f33d9008fde,PLA,True,thermal_plastarch,thermal_plastarch|thermal_plastarch/PLA,0.99842,False,PLA,0.2827,False,PLA,0.78322,False
-thermal_softrobotics:3a3e33f00f2f59a719ea,PU,True,thermal_softrobotics,thermal_softrobotics|thermal_softrobotics/Cheetah,0.97093,False,PMMA,0.22951,False,PMMA,0.52748,False
-thermal_softrobotics:625cb657ee8e9c645aa9,PU,True,thermal_softrobotics,thermal_softrobotics|thermal_softrobotics/Filaflex 60A,0.98123,False,PMMA,0.24361,False,PMMA,0.66743,False
+cellulose_ma:ce31ab53dfb77bcbea28,cellulose,True,cellulose_ma,cellulose_ma|cellulose_ma/Plain cellulose,0.99676,False,cellulose,0.32918,False,cellulose,0.60264,False
+dsc_agriplast:f749fa5ebe745378ce07,PE,True,dsc_agriplast,dsc_agriplast|dsc_agriplast/M_PE1_15_black_A0,0.99287,False,PE,0.47955,False,PE,0.54725,False
+dsc_agriplast:3160368d2ff2516f6c00,PE,True,dsc_agriplast,dsc_agriplast|dsc_agriplast/M_PE2_15_black_A0,0.99642,False,PE,0.47345,False,PE,0.52534,False
+dsc_agriplast:15d2f22651761b62791e,PE,True,dsc_agriplast,dsc_agriplast|dsc_agriplast/M_PENL_50_black_0,0.98297,False,PP,0.27351,False,cellulose,0.29281,False
+dsc_cups:bd39dbe3bb3c4fadf0f3,PLA,True,dsc_cups,dsc_cups|dsc_cups/PLA CUP Virgin,0.99811,False,PLA,0.31647,False,PLA,0.82608,False
+dsc_cups:ee22e140d882bce7b908,PLA,True,dsc_cups,dsc_cups|dsc_cups/PLA Cup 1000h,0.99842,False,PLA,0.28784,False,PLA,0.46892,False
+dsc_cups:5405bc33352099592ef3,PLA,True,dsc_cups,dsc_cups|dsc_cups/PLA Cup 500h,0.99859,False,PLA,0.29442,False,PLA,0.6681,False
+dsc_cups:60759c406b914fc968a1,PP,True,dsc_cups,dsc_cups|dsc_cups/PP Cup 1000h,0.97686,False,PP,0.22321,False,PA,0.30193,False
+dsc_cups:336374f9613c34a0eacd,PP,True,dsc_cups,dsc_cups|dsc_cups/PP Cup 500 h,0.99284,False,PP,0.29427,False,PA,0.3157,False
+dsc_cups:9f238653f5785703d710,PP,True,dsc_cups,dsc_cups|dsc_cups/PP Cup Virgin,0.99862,False,PP,0.50499,False,PP,0.7587,False
+dsc_ldpefill:60c7f206b4e9bafab79b,PE,True,dsc_ldpefill,dsc_ldpefill|dsc_ldpefill/PE,0.99037,False,PP,0.45482,False,PE,0.58488,False
+dsc_pepp_env:4417e3d88ebaaae9a10e,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.98794,False,PP,0.35923,False,PP,0.50072,False
+dsc_pepp_env:9f0e1b3774be4c9ebade,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.99451,False,PP,0.29441,False,PS,0.35726,False
+dsc_pepp_env:89fa2649338d3b254c3b,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.9709,False,PE,0.37213,False,PE,0.48169,False
+dsc_pepp_env:9290861b092d4930a323,PP,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/Degraded PP,0.99915,False,PS,0.29743,False,PS,0.49488,False
+dsc_pepp_env:3062e64332566a56b30f,PE,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/PE 1983,0.99764,False,PE,0.97183,True,PE,0.87991,False
+dsc_pepp_env:2b520a3a56067cfc210e,PE,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/PE 2003,0.99057,False,PE,0.94333,True,PE,0.90387,True
+dsc_pepp_env:db955e8d5d262ed448e8,PE,True,dsc_pepp_env,dsc_pepp_env|dsc_pepp_env/PE 2007,0.99478,False,PE,0.91931,True,PE,0.88584,False
+dsc_plapha:cbb730518ab29749eaeb,PLA,True,dsc_plapha,dsc_plapha|dsc_plapha/PLA,0.99942,False,PLA,0.31754,False,PLA,0.8401,False
+dsc_plaphsq:a1aefa9f39e5f1e98e7f,PLA,True,dsc_plaphsq,dsc_plaphsq|dsc_plaphsq/PLA,0.99871,False,PLA,0.33576,False,PLA,0.72375,False
+dsc_ppcf:49baad8424ab2b0b89b1,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PP-g-MAH,0.99243,False,PP,0.22578,False,PS,0.42845,False
+dsc_ppcf:b24f437c1f1f24470ab3,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PPV-0.5,0.99451,False,PP,0.32383,False,PP,0.45964,False
+dsc_ppcf:482a92dbafe5cb7637e7,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PPV-0.75,0.99761,False,PP,0.45843,False,PP,0.72369,False
+dsc_ppcf:2f52323ab688e045d2d7,PP,True,dsc_ppcf,dsc_ppcf|dsc_ppcf/PPV-1.0,0.99862,False,PP,0.47038,False,PP,0.72359,False
+nanocellulose:a1e34c177a3aa7b6bf13,cellulose,True,nanocellulose,nanocellulose|nanocellulose/BNC,0.94526,False,cellulose,0.27848,False,cellulose,0.7148,False
+pe_rotomould:3eb5f0777c547b5f05f8,PE,True,pe_rotomould,pe_rotomould|pe_rotomould/PE-PWD_TG,0.99748,False,PE,0.45686,False,PP,0.56136,False
+pe_tire:08e8074f760ae68df253,PE,True,pe_tire,pe_tire|pe_tire/PE_Virgin,0.99764,False,PE,0.96245,True,PE,0.90382,True
+pe_tire:9cf79e8a0494cc321d43,PE,True,pe_tire,pe_tire|pe_tire/PE_Weathered_1000h,0.9941,False,PE,0.85901,True,PE,0.7954,False
+pe_weathered_film:80e84d531b3c81be058e,PE,True,pe_weathered_film,pe_weathered_film|pe_weathered_film/Degraded OXO-PE,0.9822,False,PE,0.83868,False,PE,0.52323,False
+pe_weathered_film:d18732305caba48e3dc5,PE,True,pe_weathered_film,pe_weathered_film|pe_weathered_film/OXO-PE,0.99478,False,PE,0.87134,False,PE,0.84969,False
+pe_weathered_film:26f48317f015e0326f1b,PE,True,pe_weathered_film,pe_weathered_film|pe_weathered_film/Virgin PE,0.98732,False,PE,0.78581,False,PE,0.77285,False
+pla_cu:4dfd134e7e2b6ecf0945,PLA,True,pla_cu,pla_cu|pla_cu/purepla,0.994,False,PMMA,0.26508,False,PLA,0.71527,False
+pla_ldh:67a40d47ba9676d486af,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-ng,0.99811,False,PLA,0.29432,False,PLA,0.8091,False
+pla_ldh:5e2779e7809199944ac7,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-g,0.99859,False,PLA,0.28998,False,PLA,0.69823,False
+pla_ldh:0214485d8e921a02e598,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-ng,0.98741,False,PMMA,0.3203,False,PLA,0.4303,False
+pla_ldh:129d01468d7e8894560e,PLA,True,pla_ldh,pla_ldh|pla_ldh/0LDH-g,0.98891,False,PMMA,0.31399,False,PLA,0.42956,False
+pla_peaz:d3bc75f1456eb2a07f1b,PLA,True,pla_peaz,pla_peaz|pla_peaz/PLA,0.99513,False,PMMA,0.29188,False,PMMA,0.67776,False
+pmc_11004134:a582c6b0502c0807ba89,PE,True,pmc_11004134,pmc_11004134|pmc_11004134/UHMWPE | TGA curves of composite films with different contents,0.99748,False,PE,0.4628,False,PE,0.46693,False
+pmc_11099186:4261e2503bc17ada3d50,PMMA,True,pmc_11099186,pmc_11099186|pmc_11099186/PMMA (ultra-high molar mass) | wt.%,0.93652,True,PVC,0.45589,False,PLA,0.49691,False
+pmc_7428285:96699297bf8f776f30af,PU,True,pmc_7428285,pmc_7428285|pmc_7428285/PU adhesive | TGA,0.98933,False,PP,0.23433,False,PP,0.43059,False
+pp_grid:5cad1223e05579bc533e,PP,True,pp_grid,pp_grid|pp_grid/RP,0.99243,False,PP,0.20619,False,PP,0.21618,False
+pp_grid:455487c90b8a50e55b86,PP,True,pp_grid,pp_grid|pp_grid/VP,0.99209,False,PMMA,0.2426,False,PMMA,0.33968,False
+pp_grid:b032ebc9e50535e1e4cb,PP,True,pp_grid,pp_grid|pp_grid/RP,0.99549,False,PE,0.54938,False,PE,0.77902,False
+pp_grid:053fa01ca77c85bf4456,PP,True,pp_grid,pp_grid|pp_grid/VP,0.98624,False,PE,0.55133,False,PE,0.70515,False
+pp_recycled_nzeh:87376ddd345b27b24b99,PP,True,pp_recycled_nzeh,pp_recycled_nzeh|pp_recycled_nzeh/PP1,0.99744,False,PP,0.50433,False,PP,0.75238,False
+pp_recycled_nzeh:d2c35e15f2da76bb2a93,PP,True,pp_recycled_nzeh,pp_recycled_nzeh|pp_recycled_nzeh/PP1,0.99545,False,PE,0.55102,False,PE,0.80416,False
+pp_recycled_nzeh:d29af8f93f9548409e10,PP,True,pp_recycled_nzeh,pp_recycled_nzeh|pp_recycled_nzeh/PP1,0.9947,False,PE,0.56456,False,PE,0.80215,False
+sequential_poly:51b7832e824d32d3047b,PLA,True,sequential_poly,sequential_poly|sequential_poly/PLA,0.99942,False,PLA,0.32206,False,PLA,0.5606,False
+tga_biochar:4c14ec8ba6e79bf8f1f3,PLA,True,tga_biochar,tga_biochar|tga_biochar/PLA neat,0.9937,False,PMMA,0.26335,False,PMMA,0.55471,False
+tga_ldpe_pvoh:c0cb24c0557ab50f2bea,PE,True,tga_ldpe_pvoh,tga_ldpe_pvoh|tga_ldpe_pvoh/LDPE 450E-DETAIL,0.99545,False,PP,0.48771,False,PP,0.52708,False
+tga_pla_stearate:075b59c5e95e0d0b0134,PLA,True,tga_pla_stearate,tga_pla_stearate|tga_pla_stearate/Neat,0.99917,False,PLA,0.32823,False,PMMA,0.63955,False
+tga_plapbsu:4438c61a81affe90f499,PLA,True,tga_plapbsu,tga_plapbsu|tga_plapbsu/data_PLA_PBSu_2-PLA_2,0.96733,False,PVC,0.5629,False,PVC,0.5111,False
+tga_plapbsu:80cceafe9b62457d0467,PLA,True,tga_plapbsu,tga_plapbsu|tga_plapbsu/data_PLA_PBSu_3-PLA_3,0.96961,False,PVC,0.53583,False,PVC,0.53401,False
+tga_pu_bio:347be8ad83994b6907c3,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/Foma_opt_30-Weight B,0.98498,False,PU,0.24472,False,PMMA,0.36026,False
+tga_pu_bio:b80b3a76704290f4695d,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/Foam_pol100_30%-Weight,0.99842,False,PU,0.29749,False,PU,0.46053,False
+tga_pu_bio:bc815905517e70193ef2,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/foam_pol100_20%-Weight,1.0,False,PU,0.32414,False,PU,0.69909,False
+tga_pu_bio:bcd3efb235b8b0bda84f,PU,True,tga_pu_bio,tga_pu_bio|tga_pu_bio/foam_opt_20-Weight,0.99385,False,PU,0.27747,False,cellulose,0.35204,False
+tga_pu_lignin:bc815905517e70193ef2,PU,True,tga_pu_lignin,tga_pu_lignin|tga_pu_lignin/PU ref-Weight,1.0,False,PU,0.32414,False,PU,0.74731,False
+thermal_plastarch:8a2eb6a71f33d9008fde,PLA,True,thermal_plastarch,thermal_plastarch|thermal_plastarch/PLA,0.99842,False,PLA,0.29224,False,PLA,0.80283,False
+thermal_softrobotics:3a3e33f00f2f59a719ea,PU,True,thermal_softrobotics,thermal_softrobotics|thermal_softrobotics/Cheetah,0.97093,False,PMMA,0.24025,False,PMMA,0.53269,False
+thermal_softrobotics:625cb657ee8e9c645aa9,PU,True,thermal_softrobotics,thermal_softrobotics|thermal_softrobotics/Filaflex 60A,0.98123,False,PMMA,0.24871,False,PMMA,0.68821,False

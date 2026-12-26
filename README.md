@@ -8,16 +8,16 @@ Start with [reports/data_census.md](reports/data_census.md): what there is, what
 
 ```
 python -m ident.identify --ir film.csv --dsc run.csv --mass 5.2 --rate 10 --exo down
-python -m ident.identify --xrd pattern.xy --elements Ti,O
+python -m ident.identify --powder pattern.xy --elements Ti,O
 python -m ident.identify --msms peaks.txt --precursor 195.0877     # mass spectra and NMR name a molecule
 python -m ident.identify --gcms peaks.txt --c13 "128.4 129.4 130.2 133.7 172.7" --h1 "8.12 7.62 7.48"
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
-python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
+python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
 python -m ident.identify --pygcms sum.txt --pyproducts peaks.txt --density 1.19     # a pyrolysis run
 ```
 
-It takes any subset of infrared, Raman, reflectance, DSC, TGA and diffraction files. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. When a sample stays open, the tool says what to measure next. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
+It takes any subset of infrared, Raman, reflectance, DSC, TGA and powder diffraction files. Single-crystal diffraction is a separate technique, which the corpus has no measurements of and the tool doesn't read. Peak lists of mass spectra (one peak per line: m/z and height) and NMR shifts name a molecule, listed beside the material answer and never combined with it. One spectrum gives a name when it is clear and a shortlist when it isn't. Two kinds of spectrum of one sample give a combined ranking. A refractive index, an EELS spectrum, a DMA curve, an evolved gas spectrum, a ToF-SIMS spectrum or a pyrolysis run gives a shortlist and never a name; the main elements (`--elements`) shorten the first two. A density or an elemental analysis changes the order of a shortlist and never makes a name. When a sample stays open, the tool says what to measure next. How far to trust each one is in [reports/ident_card.md](reports/ident_card.md). The trained files `models/identify.pkl`, `models/molecules.pkl` and `models/techniques.pkl` are not in git, because they hold spectra under non-commercial licences. Build it from the corpus:
 
 ```
 jobs/submit.sh jobs/configs/evaluate.yaml 0      # train, calibrate, score every channel, fuse
@@ -27,12 +27,13 @@ python -m ident.xrd_benchmark results            # all seeds of the alloy runs a
 python -m ident.seeds results                    # several seeds of training, sweep and infrared mixtures as tables
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
-python -m ident.versions                         # the tool on corpus version 3 against version 4, same held-out records
+python -m ident.versions                         # the tool on corpus version 4 against version 5, same held-out records
 python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
 python -m ident.relabel                         # new labels proposed for some of them
 python -m ident.advice                           # which measurement to take next, checked on held-out cases
 python -m ident.grades && python -m ident.nitrile                 # HDPE or LDPE, PA6 or PA66, PET or PBT; the nitrile line of ABS
-python -m ident.version4                         # laboratories new in version 4, scored once with the version 3 model
+python -m ident.version4 models/identify_v4.pkl 5   # laboratories new in version 5, scored once with the version 4 model
+python -m ident.powder                           # powder diffraction beside the other techniques: minerals, metals, named classes
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured
 python -m agents.eds_measured && python -m ident.eds_corpus
 python -m ident.miller miller_2022.parquet       # one look at a Raman library nothing was trained on

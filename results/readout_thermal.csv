@@ -50,6 +50,7 @@ pcl_peo_peg:e3261b2728621680e543,pcl_peo_peg,pcl_peo_peg/PEG BME,other polymer,A
 pcl_peo_peg:4556bd81761dd544ded3,pcl_peo_peg,pcl_peo_peg/PEO BME,other polymer,ABSTAIN,PCL,other polymer,,69.0,Tg+Tm
 pcl_peo_peg:a97a85cb541f4274eb7b,pcl_peo_peg,pcl_peo_peg/PCL AME,PCL,ABSTAIN,PCL,other polymer,42.73321211084925,61.0,
 peo_pvdfhfp:49379eab9904b9809831,peo_pvdfhfp,peo_pvdfhfp/PVDF-HFP,other polymer,ABSTAIN,PVDF,other polymer,,138.0,Tg+Tm
+pet_textile_dsc:9c9b6ad03b294a7b8b5b,pet_textile_dsc,pet_textile_dsc/PET textile,PET,ABSTAIN,ABS,ABS,,254.0,
 phbv_eva:50337c9e90030202b811,phbv_eva,phbv_eva/E,other polymer,ABSTAIN,EVA,other polymer,,85.0,Tg+Tm
 phbv_eva:52b6d5d5763c090a5215,phbv_eva,phbv_eva/E,other polymer,ABSTAIN,EVA,other polymer,,85.0,Tg+Tm
 phbv_eva:32828eaf768317197810,phbv_eva,phbv_eva/E,other polymer,ABSTAIN,EVA,other polymer,,85.0,Tg+Tm
@@ -95,6 +96,8 @@ pmc_13740254:5bf5e1cbba339e66b65d,pmc_13740254,pmc_13740254/PAA | PAA,other poly
 pmc_13740254:71d5591a025ccae72946,pmc_13740254,pmc_13740254/CMC | CMC,other polymer,ABSTAIN,PCL,other polymer,,75.0,Tg+Tm
 pmc_5367279:be99c9a101c2ccdc2d71,pmc_5367279,pmc_5367279/PCL | Neat PCL,PCL,ABSTAIN,PCL,other polymer,,56.0,
 pmc_6689608:2c529142dc6239885289,pmc_6689608,pmc_6689608/CMC (carboxymethyl cellulose) | CMC,other polymer,ABSTAIN,ABS,ABS,,,Tg+Tm
+pp_labware:dba3995b7b3e29bdddc7,pp_labware,pp_labware/PP_REG,PP,ABSTAIN,PVDF,other polymer,,157.0,
+pp_labware:19c7470382a71a11e302,pp_labware,pp_labware/PP_VIRnak,PP,ABSTAIN,PVDF,other polymer,,162.0,
 pvc_waste:28d97fa8bb687481ddc2,pvc_waste,pvc_waste/waste-red,PVC,ABSTAIN,EVA,other polymer,,82.0,Tg
 pvc_waste:9835a0ca23595e5f8a77,pvc_waste,pvc_waste/waste-orange,PVC,ABSTAIN,EVA,other polymer,,78.0,Tg
 pvc_waste:33c0f8c925ecc3eca119,pvc_waste,pvc_waste/waste-blue,PVC,ABSTAIN,EVA,other polymer,,79.0,Tg

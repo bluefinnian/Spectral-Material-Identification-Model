@@ -4,6 +4,7 @@ Only development sources are looked at; the held-out ones stay as their sources 
   - polystyrene must show its ring line at 698 cm-1;
   - polystyrene and PVC hold no nitrile, so a clear line near 2237 cm-1 (ident/nitrile.py) rules them out.
 Records on the list are left out of training and of every development score. They are not given another label.
+On corpus version 5, where ident/relabel.py's proposals are already in, no record is left on the list.
 """
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 

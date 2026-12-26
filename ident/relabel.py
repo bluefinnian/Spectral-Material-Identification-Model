@@ -4,6 +4,8 @@ A record on data/label_doubts.csv gets a new label only when both of these say t
   1. the identifier trained without that record's source and without any doubted record: model and library search agree, and its usual limit for naming is met;
   2. the lines of the proposed plastic are there (LINES), which were chosen from its structure and are counted below on spectra nobody doubts.
 Every other record stays out of training. The label of the source is kept beside the new one.
+
+This was run on corpus version 4. Version 5 carries the result (label_basis relabelled or doubtful), so the list of doubts is empty there and there is nothing left to propose.
 """
 import numpy as np, pandas as pd
 

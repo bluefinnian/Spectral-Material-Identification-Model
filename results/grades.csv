@@ -84,12 +84,35 @@ read_from,family,record_id,source,grade,part,truth,best,said,p
 "DSC, heating",PET,dsc_trex:8db1389943a7c83bbe0f,dsc_trex,PET,windows set beforehand,PET,PET,PET,
 "DSC, heating",PET,dsc_trex:d04971cb120bfa75e169,dsc_trex,PET,windows set beforehand,PET,PET,PET,
 "DSC, heating",PET,dsc_trex:7e1d647e3a42fb628c19,dsc_trex,PET,windows set beforehand,PET,PBT,PBT,
+"DSC, heating",PE,hdpe_annealed:894edf620ab2f7a2ac51,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:2f01ef34ccbe51bcf6e7,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:00e3a244d0522bce7ba7,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:068cad543dc78375ee72,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:866dfedf6042622d1d33,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:a021696b1cedabe1caf6,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:2d7c543dd5a84784d493,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:3619b7be2b0d69188059,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:1600f1807ef68e6cc65a,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:f6bae1641939bf986b71,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:56e75d151472e72e64dc,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:d63f0566ff7d76613253,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:27c329659fbfffba9c3f,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:292cdcc21902510966f7,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:c52bea04a5514f6c2ba5,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:d58d880ffb0a98eb1f99,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:9b7592b954979b8175c1,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_annealed:e2a0387b2e0210273771,hdpe_annealed,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_keto:2c64210700ff6d1fcb93,hdpe_keto,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_keto:f25b58aed1e91f4c19af,hdpe_keto,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_keto:cccaf9a1062d57d4d7b5,hdpe_keto,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
+"DSC, heating",PE,hdpe_keto:db13c56a776b3b96c656,hdpe_keto,HDPE,windows set beforehand,HDPE,HDPE,HDPE,
 "DSC, heating",PET,pet_powder:7eab481bc76b161dbc38,pet_powder,PET,windows set beforehand,PET,undecided between PET and PBT,,
 "DSC, heating",PET,pet_powder:ba7e510c87b13237fdae,pet_powder,PET,windows set beforehand,PET,undecided between PET and PBT,,
 "DSC, heating",PET,pet_powder:a75ce3f393891f814e1e,pet_powder,PET,windows set beforehand,PET,PET,PET,
 "DSC, heating",PET,pet_powder:1a06b5fb33357b83eaca,pet_powder,PET,windows set beforehand,PET,undecided between PET and PBT,,
 "DSC, heating",PET,pet_powder:e884968918e2804b8cf3,pet_powder,PET,windows set beforehand,PET,PET,PET,
 "DSC, heating",PET,pet_powder:40331af076b8b050b4b0,pet_powder,PET,windows set beforehand,PET,PET,PET,
+"DSC, heating",PET,pet_textile_dsc:9c9b6ad03b294a7b8b5b,pet_textile_dsc,PET,windows set beforehand,PET,PET,PET,
 "DSC, heating",PET,pmc_11269573:5d087eb914a4408ceddc,pmc_11269573,PET,windows set beforehand,PET,PET,PET,
 "DSC, heating",PE,pmc_12658212:d67e2084a789bc6c220b,pmc_12658212,LLDPE,windows set beforehand,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,
 "DSC, heating",PE,pmc_12658212:ea4e747c1c54d3072a20,pmc_12658212,LLDPE,windows set beforehand,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,
@@ -3113,6 +3136,32 @@ infrared,PE,pe_rotomould:0ff65e39cf62a08a1cd9,pe_rotomould,LDPE,"dev, one labora
 infrared,PE,pe_rotomould:c5b087adc95c2fc6d6af,pe_rotomould,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
 infrared,PE,pe_rotomould:18b13143af7d917ae38b,pe_rotomould,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.651
 infrared,PE,pe_rotomould:1be022490cb4ef19fce7,pe_rotomould,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.465
+infrared,PE,treat_polymers:56c456c751061a61beec,treat_polymers,HDPE,held out,HDPE,HDPE,HDPE,0.998
+infrared,PE,treat_polymers:dbb7405c633c8fffbea4,treat_polymers,HDPE,held out,HDPE,HDPE,HDPE,0.985
+infrared,PE,treat_polymers:f04b4e8020a763862631,treat_polymers,HDPE,held out,HDPE,HDPE,HDPE,0.986
+infrared,PE,treat_polymers:0a9893bb5f9db0d67796,treat_polymers,HDPE,held out,HDPE,HDPE,HDPE,0.99
+infrared,PE,treat_polymers:607c7f4615a0b937d975,treat_polymers,HDPE,held out,HDPE,HDPE,,0.621
+infrared,PE,treat_polymers:2aab5c2c8a7ab5b8f957,treat_polymers,HDPE,held out,HDPE,HDPE,HDPE,0.87
+infrared,PE,treat_polymers:498ab5315ff92fa4ade5,treat_polymers,HDPE,held out,HDPE,HDPE,,0.547
+infrared,PE,treat_polymers:fbf18499395c46ec1a00,treat_polymers,HDPE,held out,HDPE,HDPE,,0.778
+infrared,PE,treat_polymers:63a9e806e6536ead67ab,treat_polymers,HDPE,held out,HDPE,HDPE,,0.841
+infrared,PE,treat_polymers:5dac5cf01e741d658f9e,treat_polymers,HDPE,held out,HDPE,HDPE,HDPE,0.948
+infrared,PE,treat_polymers:86e11c513b89f07f815d,treat_polymers,HDPE,held out,HDPE,HDPE,,0.847
+infrared,PE,treat_polymers:2d06ac4dd8f085ea7c7a,treat_polymers,HDPE,held out,HDPE,HDPE,,0.823
+infrared,PE,treat_polymers:220901db6747b4f7b40c,treat_polymers,HDPE,held out,HDPE,HDPE,,0.788
+infrared,PE,treat_polymers:bbe4ea8107e1633e5b19,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,,0.391
+infrared,PE,treat_polymers:8d1323268339ef9d80e4,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.032
+infrared,PE,treat_polymers:e2d696ced585bd21da3a,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.04
+infrared,PE,treat_polymers:44510f8227df3de1ac08,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.053
+infrared,PE,treat_polymers:d7db05bf7e141454894b,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.056
+infrared,PE,treat_polymers:0aa0f2af85009ff6a42e,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.006
+infrared,PE,treat_polymers:279376deddfde3c5cbc9,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.045
+infrared,PE,treat_polymers:468dd77a9894a491660e,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,,0.338
+infrared,PE,treat_polymers:2e634ccd1c2bff7901ad,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,,0.356
+infrared,PE,treat_polymers:80698a087b593e5bf217,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,,0.352
+infrared,PE,treat_polymers:8b7af993acb6c0c78257,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.013
+infrared,PE,treat_polymers:259dbf8587516ad08af5,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.013
+infrared,PE,treat_polymers:e349d888d918343aeed2,treat_polymers,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.021
 infrared,PA,dsc_trex:f85d631c607e49993051,dsc_trex,PA6,"dev, one laboratory left out",PA6,PA6,,0.771
 infrared,PA,ftir_platereader:ee3201726072e68426b6,ftir_platereader,PA66,"dev, one laboratory left out",PA66,PA66,,0.357
 infrared,PA,ftir_platereader:aa89640464809c9dc683,ftir_platereader,PA66,"dev, one laboratory left out",PA66,PA66,,0.451
@@ -3261,122 +3310,150 @@ infrared,PA,nylon6_yarn:c81a7d1b2c1ec76a8855,nylon6_yarn,PA6,held out,PA6,PA6,PA
 infrared,PA,nylon6_yarn:953518da51699e9e570e,nylon6_yarn,PA6,held out,PA6,PA6,PA6,0.897
 infrared,PA,nylon6_yarn:fe89c62300b6860a6404,nylon6_yarn,PA6,held out,PA6,PA6,PA6,0.929
 infrared,PA,nylon6_yarn:1b2dbd9e686e83c482da,nylon6_yarn,PA6,held out,PA6,PA6,PA6,0.93
-raman,PE,miller_2022:a56099853acae8fe636e,miller_2022,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.932
-raman,PE,miller_2022:075158e1000e94f485da,miller_2022,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.598
-raman,PE,miller_2022:01d1d5184f50daff4376,miller_2022,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,miller_2022:875969a3ed2312f3dceb,miller_2022,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.457
-raman,PE,pmc_12201965:e4c1080afbf87eb58bbf,pmc_12201965,HDPE,held out,HDPE,HDPE,HDPE,0.912
-raman,PE,pmc_12201965:7f98d6aeca89226a5323,pmc_12201965,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.056
-raman,PE,pmc_12201965:38d9d9171de2aca0fdeb,pmc_12201965,HDPE,held out,HDPE,HDPE,,0.712
-raman,PE,pmc_12201965:6dcbe7375b1c37997c00,pmc_12201965,HDPE,held out,HDPE,HDPE,,0.792
-raman,PE,pmc_12201965:5b9a4199f824a4fc861a,pmc_12201965,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,,0.195
-raman,PE,pmc_12201965:8f4c59fbe68247bdce40,pmc_12201965,LDPE,held out,LDPE or LLDPE,HDPE,,0.654
-raman,PE,raman_agh:8458432e763a789798ea,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.753
-raman,PE,raman_agh:9b64823bb3bb91bb4d45,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.82
-raman,PE,raman_agh:b29b07a7a6d4bd03fc9d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.85
-raman,PE,raman_agh:57326d32ef11ae23c0df,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.698
-raman,PE,raman_agh:685156750a67544c85ac,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.878
-raman,PE,raman_agh:0b4ed4f32201dfc0739a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.785
-raman,PE,raman_agh:dd020815364f068e588f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.691
-raman,PE,raman_agh:e2c67ee29dd3f15b114e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.829
-raman,PE,raman_agh:5461c81e174b9a8c2605,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.873
-raman,PE,raman_agh:49f976902c06003cead3,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.774
-raman,PE,raman_agh:45e7ac88ef662e1c211b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.819
-raman,PE,raman_agh:a9da8c0578bbcf7da06e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.68
-raman,PE,raman_agh:bacdaf5dc7eb86191785,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.656
-raman,PE,raman_agh:b47d41aea4bf1afbdf60,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.769
-raman,PE,raman_agh:093024e41b6cd1015b0e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.711
-raman,PE,raman_agh:032114759918bb97af5d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.808
-raman,PE,raman_agh:8684d13ed3fb51c6db86,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.854
-raman,PE,raman_agh:3937eaf8080eb6987998,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.881
-raman,PE,raman_agh:979b5f52d6ff02f08009,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.944
-raman,PE,raman_agh:3a18d55795834f80e50a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.924
-raman,PE,raman_agh:b6d9a3936419798575db,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.927
-raman,PE,raman_agh:f3137bc321d761bb4a95,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.936
-raman,PE,raman_agh:cc0896eea2ce410ffb60,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.943
-raman,PE,raman_agh:2c70c9426c11cfcd56f8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.941
-raman,PE,raman_agh:c4fe1d017c6acf76274b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.946
-raman,PE,raman_agh:0582b944b2a802078609,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.952
-raman,PE,raman_agh:345546d310fcb365c52a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.969
-raman,PE,raman_agh:c2ab9c585c7887d1b013,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.932
-raman,PE,raman_agh:a1ae317707a4d78f8e57,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.878
-raman,PE,raman_agh:a6f5d2bf59d162478f06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.964
-raman,PE,raman_agh:7a1a874509ec9e6b049a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.961
-raman,PE,raman_agh:1b50fb8b50a5ace1da7a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.913
-raman,PE,raman_agh:11d43ba72bb270d700f7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.958
-raman,PE,raman_agh:a22ca87c19438bc838cb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.964
-raman,PE,raman_agh:042b7a2258ee5d0ada7b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.954
-raman,PE,raman_agh:59c39a4bc90507e42094,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.946
-raman,PE,raman_agh:0de8d2e7f32227389efb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.954
-raman,PE,raman_agh:f8d59c42b52ea93d408f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.952
-raman,PE,raman_agh:497ab2e57887067f63ca,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.968
-raman,PE,raman_agh:4774408a8fbfaee359ac,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.914
-raman,PE,raman_agh:1161a0ecb155da5f03b1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.966
-raman,PE,raman_agh:1a9f285ceb5b12a1da06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.93
-raman,PE,raman_agh:e4738c34b423aad402b8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.93
-raman,PE,raman_agh:eedea2c5fb28f2217aa8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.953
-raman,PE,raman_agh:270446d51ed27e8fc5a9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.937
-raman,PE,raman_agh:6fa520186c7966c64f9d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.965
-raman,PE,raman_agh:d42794320536738da405,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.967
-raman,PE,raman_agh:4c1b67ddb3e020c91b71,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.967
-raman,PE,raman_agh:66f825a1294ad61dd255,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.946
-raman,PE,raman_agh:c733ac0b8c980a3c8ef4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.918
-raman,PE,raman_agh:150ee7546d8fcb5d0188,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.81
-raman,PE,raman_agh:edd0894bbcc50d13c761,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.902
-raman,PE,raman_agh:9024d0b4cea3378d796e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.896
-raman,PE,raman_agh:0544ceaeb7a1174b4125,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.833
-raman,PE,raman_agh:3ae266f4a3b511f2fa78,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.9
-raman,PE,raman_agh:3f9b1544552f41ab1ff1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.872
-raman,PE,raman_agh:25270343bf15882cf714,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.832
-raman,PE,raman_agh:858858b9dfcdde7f0972,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.916
-raman,PE,raman_agh:8e9ea83938468da0c52e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.751
-raman,PE,raman_agh:abea38778318c6c39b3f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.91
-raman,PE,raman_agh:1383582cacbb3ada269a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.827
-raman,PE,raman_agh:6d909665147c8067e90c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.838
-raman,PE,raman_agh:3b7694aa767992423c77,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.725
-raman,PE,raman_agh:b49f5463af69e07bb793,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.763
-raman,PE,raman_agh:32ac4dff0d4b6860efad,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.71
-raman,PE,raman_agh:d03989ca8f6d0ef4131d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.771
-raman,PE,raman_agh:326cb5882cfa3117f65a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.889
-raman,PE,raman_agh:05681b67e9297c13fa36,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.754
-raman,PE,raman_agh:5663e773ff466dde8d3b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.765
-raman,PE,raman_agh:8f1199b40d7cb4bab189,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.829
-raman,PE,raman_agh:517343b50deefc1ed3f0,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.854
-raman,PE,raman_agh:decec378bc5524b80db0,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.918
-raman,PE,raman_agh:82c43014da47e1978307,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.931
-raman,PE,raman_agh:3e293fe63dfedc82e2ff,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.93
-raman,PE,raman_agh:dc20234b313b275c7b37,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.936
-raman,PE,raman_agh:43feb5038d6620149c56,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.66
-raman,PE,raman_agh:f022f869651fdf7b6207,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.868
-raman,PE,raman_agh:deaa4ea5638194598569,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.813
-raman,PE,raman_agh:d1cfcd760ca38f4593ed,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.891
-raman,PE,raman_agh:3a2205b45c7ff5661819,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.887
-raman,PE,raman_agh:f6f58d7829ad1d3f8a1c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.905
-raman,PE,raman_agh:7815db13f5dffb4e95e4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.717
-raman,PE,raman_agh:6abf439bcd8b4103d6e2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.442
-raman,PE,raman_agh:abcc4e878695cc398e96,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.881
-raman,PE,raman_agh:9287b212f8702a10a7bb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.858
-raman,PE,raman_agh:8650d8af402042516127,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.932
-raman,PE,raman_agh:7fe15cb50217c4c4bdf4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.923
-raman,PE,raman_agh:e5057a72a4a2ed84dc72,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.826
-raman,PE,raman_agh:c3d7d2e89339f7e9d4ee,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.838
-raman,PE,raman_agh:73e3b95d32ffe88848f7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.832
-raman,PE,raman_agh:7e22114c7b874efa9388,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.884
-raman,PE,raman_agh:f17c30847a7da9a5b7aa,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.941
-raman,PE,raman_agh:e65096c881000305c7b7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.882
-raman,PE,raman_agh:283bf8d2218717156466,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.946
-raman,PE,raman_agh:ebb22a42190dc56a66ef,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.792
-raman,PE,raman_agh:dcad4581c5b8c1114d53,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.759
-raman,PE,raman_agh:8c91e085fe1624df8dce,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.873
-raman,PE,raman_agh:4cf7f9f0abc8647a03c9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.849
-raman,PE,raman_agh:452b5cb77f60c2cb34d3,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.906
-raman,PE,raman_agh:b607b8cdd225b1b05c0c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.851
+infrared,PA,treat_polymers:2c25366317f0f13d93ac,treat_polymers,PA6,held out,PA6,PA6,PA6,0.986
+infrared,PA,treat_polymers:6b5f01014ad0dadffaf2,treat_polymers,PA6,held out,PA6,PA6,PA6,0.986
+infrared,PA,treat_polymers:ea8d7859389c90223fce,treat_polymers,PA6,held out,PA6,PA6,PA6,0.982
+infrared,PA,treat_polymers:7dc6f47b1396fc1739e7,treat_polymers,PA6,held out,PA6,PA6,PA6,0.975
+infrared,PA,treat_polymers:cfb7460448db27cec333,treat_polymers,PA6,held out,PA6,PA6,PA6,0.985
+infrared,PA,treat_polymers:f22b267fe1d312298379,treat_polymers,PA6,held out,PA6,PA6,PA6,0.977
+infrared,PA,treat_polymers:8af5269f953436127090,treat_polymers,PA6,held out,PA6,PA6,PA6,0.973
+infrared,PA,treat_polymers:3433bc0277cbc5dc0a21,treat_polymers,PA6,held out,PA6,PA6,PA6,0.974
+infrared,PA,treat_polymers:9dbd950d6eb04fc33cee,treat_polymers,PA6,held out,PA6,PA6,PA6,0.972
+infrared,PA,treat_polymers:720cc205c073ffa18d4b,treat_polymers,PA6,held out,PA6,PA6,PA6,0.972
+infrared,PA,treat_polymers:2eb917e681b6a5772849,treat_polymers,PA6,held out,PA6,PA6,PA6,0.951
+infrared,PA,treat_polymers:a2746e5c957c29533d74,treat_polymers,PA6,held out,PA6,PA6,PA6,0.93
+infrared,PA,treat_polymers:b9bf095ae30a8d3b3f13,treat_polymers,PA6,held out,PA6,PA6,PA6,0.963
+infrared,PA,treat_polymers:b54914f863bfb47d9337,treat_polymers,PA66,held out,PA66,PA66,,0.389
+infrared,PA,treat_polymers:f666f4cb224706eff226,treat_polymers,PA66,held out,PA66,PA66,,0.297
+infrared,PA,treat_polymers:5df9e6398999ddb5a0c1,treat_polymers,PA66,held out,PA66,PA66,,0.443
+infrared,PA,treat_polymers:862e8062966aaa1df3b9,treat_polymers,PA66,held out,PA66,PA66,,0.243
+infrared,PA,treat_polymers:d081fec7948b53525309,treat_polymers,PA66,held out,PA66,PA66,,0.157
+infrared,PA,treat_polymers:0462ae3e2e304447f8ae,treat_polymers,PA66,held out,PA66,PA66,,0.311
+infrared,PA,treat_polymers:589e7f2495627473dec6,treat_polymers,PA66,held out,PA66,PA66,,0.296
+infrared,PA,treat_polymers:4d35b44c84b465dc97ca,treat_polymers,PA66,held out,PA66,PA66,,0.165
+infrared,PA,treat_polymers:abf048f288d8ce3b887e,treat_polymers,PA66,held out,PA66,PA66,,0.291
+infrared,PA,treat_polymers:92c4355750380e75e00b,treat_polymers,PA66,held out,PA66,PA66,,0.447
+infrared,PA,treat_polymers:98ae70865786e09f52d1,treat_polymers,PA66,held out,PA66,PA66,,0.295
+infrared,PA,treat_polymers:b9430d866b14d1dd9adb,treat_polymers,PA66,held out,PA66,PA66,,0.347
+infrared,PA,treat_polymers:105e062aeeca71d8cbf1,treat_polymers,PA66,held out,PA66,PA66,,0.452
+raman,PE,miller_2022:a56099853acae8fe636e,miller_2022,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.883
+raman,PE,miller_2022:075158e1000e94f485da,miller_2022,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.997
+raman,PE,miller_2022:01d1d5184f50daff4376,miller_2022,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.074
+raman,PE,miller_2022:875969a3ed2312f3dceb,miller_2022,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.897
+raman,PE,plastictrace_parma:d05d717aab217faa13e8,plastictrace_parma,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.361
+raman,PE,plastictrace_parma:c28ab046d304233061b9,plastictrace_parma,LLDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.022
+raman,PE,pmc_12201965:e4c1080afbf87eb58bbf,pmc_12201965,HDPE,held out,HDPE,HDPE,HDPE,0.919
+raman,PE,pmc_12201965:7f98d6aeca89226a5323,pmc_12201965,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.054
+raman,PE,pmc_12201965:38d9d9171de2aca0fdeb,pmc_12201965,HDPE,held out,HDPE,HDPE,,0.847
+raman,PE,pmc_12201965:6dcbe7375b1c37997c00,pmc_12201965,HDPE,held out,HDPE,HDPE,HDPE,0.898
+raman,PE,pmc_12201965:5b9a4199f824a4fc861a,pmc_12201965,LDPE,held out,LDPE or LLDPE,HDPE,,0.509
+raman,PE,pmc_12201965:8f4c59fbe68247bdce40,pmc_12201965,LDPE,held out,LDPE or LLDPE,HDPE,,0.792
+raman,PE,raman_agh:8458432e763a789798ea,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.944
+raman,PE,raman_agh:9b64823bb3bb91bb4d45,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.923
+raman,PE,raman_agh:b29b07a7a6d4bd03fc9d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.962
+raman,PE,raman_agh:57326d32ef11ae23c0df,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.941
+raman,PE,raman_agh:685156750a67544c85ac,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.968
+raman,PE,raman_agh:0b4ed4f32201dfc0739a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.95
+raman,PE,raman_agh:dd020815364f068e588f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.905
+raman,PE,raman_agh:e2c67ee29dd3f15b114e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.961
+raman,PE,raman_agh:5461c81e174b9a8c2605,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.967
+raman,PE,raman_agh:49f976902c06003cead3,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.923
+raman,PE,raman_agh:45e7ac88ef662e1c211b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.942
+raman,PE,raman_agh:a9da8c0578bbcf7da06e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.899
+raman,PE,raman_agh:bacdaf5dc7eb86191785,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.876
+raman,PE,raman_agh:b47d41aea4bf1afbdf60,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.949
+raman,PE,raman_agh:093024e41b6cd1015b0e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.933
+raman,PE,raman_agh:032114759918bb97af5d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.915
+raman,PE,raman_agh:8684d13ed3fb51c6db86,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.936
+raman,PE,raman_agh:3937eaf8080eb6987998,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.948
+raman,PE,raman_agh:979b5f52d6ff02f08009,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.984
+raman,PE,raman_agh:3a18d55795834f80e50a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.984
+raman,PE,raman_agh:b6d9a3936419798575db,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.953
+raman,PE,raman_agh:f3137bc321d761bb4a95,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.981
+raman,PE,raman_agh:cc0896eea2ce410ffb60,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.983
+raman,PE,raman_agh:2c70c9426c11cfcd56f8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.982
+raman,PE,raman_agh:c4fe1d017c6acf76274b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.987
+raman,PE,raman_agh:0582b944b2a802078609,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.987
+raman,PE,raman_agh:345546d310fcb365c52a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.996
+raman,PE,raman_agh:c2ab9c585c7887d1b013,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.967
+raman,PE,raman_agh:a1ae317707a4d78f8e57,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.965
+raman,PE,raman_agh:a6f5d2bf59d162478f06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.987
+raman,PE,raman_agh:7a1a874509ec9e6b049a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.989
+raman,PE,raman_agh:1b50fb8b50a5ace1da7a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.974
+raman,PE,raman_agh:11d43ba72bb270d700f7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.99
+raman,PE,raman_agh:a22ca87c19438bc838cb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.99
+raman,PE,raman_agh:042b7a2258ee5d0ada7b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.981
+raman,PE,raman_agh:59c39a4bc90507e42094,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.989
+raman,PE,raman_agh:0de8d2e7f32227389efb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.978
+raman,PE,raman_agh:f8d59c42b52ea93d408f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.983
+raman,PE,raman_agh:497ab2e57887067f63ca,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.992
+raman,PE,raman_agh:4774408a8fbfaee359ac,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.979
+raman,PE,raman_agh:1161a0ecb155da5f03b1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.99
+raman,PE,raman_agh:1a9f285ceb5b12a1da06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.966
+raman,PE,raman_agh:e4738c34b423aad402b8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.968
+raman,PE,raman_agh:eedea2c5fb28f2217aa8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.987
+raman,PE,raman_agh:270446d51ed27e8fc5a9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.978
+raman,PE,raman_agh:6fa520186c7966c64f9d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.988
+raman,PE,raman_agh:d42794320536738da405,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.986
+raman,PE,raman_agh:4c1b67ddb3e020c91b71,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.989
+raman,PE,raman_agh:66f825a1294ad61dd255,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.979
+raman,PE,raman_agh:c733ac0b8c980a3c8ef4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.938
+raman,PE,raman_agh:150ee7546d8fcb5d0188,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.947
+raman,PE,raman_agh:edd0894bbcc50d13c761,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.992
+raman,PE,raman_agh:9024d0b4cea3378d796e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.972
+raman,PE,raman_agh:0544ceaeb7a1174b4125,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.944
+raman,PE,raman_agh:3ae266f4a3b511f2fa78,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.984
+raman,PE,raman_agh:3f9b1544552f41ab1ff1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.967
+raman,PE,raman_agh:25270343bf15882cf714,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.928
+raman,PE,raman_agh:858858b9dfcdde7f0972,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.974
+raman,PE,raman_agh:8e9ea83938468da0c52e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.859
+raman,PE,raman_agh:abea38778318c6c39b3f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.956
+raman,PE,raman_agh:1383582cacbb3ada269a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.933
+raman,PE,raman_agh:6d909665147c8067e90c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.921
+raman,PE,raman_agh:3b7694aa767992423c77,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.637
+raman,PE,raman_agh:b49f5463af69e07bb793,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.786
+raman,PE,raman_agh:32ac4dff0d4b6860efad,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.86
+raman,PE,raman_agh:d03989ca8f6d0ef4131d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.618
+raman,PE,raman_agh:326cb5882cfa3117f65a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.835
+raman,PE,raman_agh:05681b67e9297c13fa36,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.875
+raman,PE,raman_agh:5663e773ff466dde8d3b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.829
+raman,PE,raman_agh:8f1199b40d7cb4bab189,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.909
+raman,PE,raman_agh:517343b50deefc1ed3f0,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.959
+raman,PE,raman_agh:decec378bc5524b80db0,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.976
+raman,PE,raman_agh:82c43014da47e1978307,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.995
+raman,PE,raman_agh:3e293fe63dfedc82e2ff,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.992
+raman,PE,raman_agh:dc20234b313b275c7b37,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.982
+raman,PE,raman_agh:43feb5038d6620149c56,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.938
+raman,PE,raman_agh:f022f869651fdf7b6207,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.967
+raman,PE,raman_agh:deaa4ea5638194598569,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.939
+raman,PE,raman_agh:d1cfcd760ca38f4593ed,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.964
+raman,PE,raman_agh:3a2205b45c7ff5661819,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.978
+raman,PE,raman_agh:f6f58d7829ad1d3f8a1c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.969
+raman,PE,raman_agh:7815db13f5dffb4e95e4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.782
+raman,PE,raman_agh:6abf439bcd8b4103d6e2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.374
+raman,PE,raman_agh:abcc4e878695cc398e96,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.862
+raman,PE,raman_agh:9287b212f8702a10a7bb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.916
+raman,PE,raman_agh:8650d8af402042516127,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.936
+raman,PE,raman_agh:7fe15cb50217c4c4bdf4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.984
+raman,PE,raman_agh:e5057a72a4a2ed84dc72,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.952
+raman,PE,raman_agh:c3d7d2e89339f7e9d4ee,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.896
+raman,PE,raman_agh:73e3b95d32ffe88848f7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.947
+raman,PE,raman_agh:7e22114c7b874efa9388,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.966
+raman,PE,raman_agh:f17c30847a7da9a5b7aa,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.977
+raman,PE,raman_agh:e65096c881000305c7b7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.962
+raman,PE,raman_agh:283bf8d2218717156466,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.977
+raman,PE,raman_agh:ebb22a42190dc56a66ef,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.908
+raman,PE,raman_agh:dcad4581c5b8c1114d53,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.851
+raman,PE,raman_agh:8c91e085fe1624df8dce,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.935
+raman,PE,raman_agh:4cf7f9f0abc8647a03c9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.864
+raman,PE,raman_agh:452b5cb77f60c2cb34d3,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.94
+raman,PE,raman_agh:b607b8cdd225b1b05c0c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.923
 raman,PE,raman_agh:433df06bed6657ead1cf,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:b4adb43d1a18fdccfa66,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:90d462bd571f6d306c38,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.143
+raman,PE,raman_agh:b4adb43d1a18fdccfa66,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:90d462bd571f6d306c38,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.328
 raman,PE,raman_agh:b4c9946b07c60b6f1800,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:da44090c9136bc095522,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:779af8a4789995426d70,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.2
+raman,PE,raman_agh:da44090c9136bc095522,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:779af8a4789995426d70,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.315
 raman,PE,raman_agh:455764dd244e6129d254,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:62fecc8f47e994a251ab,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:4396db561114643838c1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
@@ -3387,569 +3464,607 @@ raman,PE,raman_agh:c97f3d8f4e3f4f788fbe,raman_agh,HDPE,"dev, one laboratory left
 raman,PE,raman_agh:3f528303154505ab76cd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:69a42611af7d19c41e06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:7afcaea44b7dcbdfd6aa,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:68cde8d6a05f267de475,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.216
-raman,PE,raman_agh:9aa6182085a638b05ebe,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.234
-raman,PE,raman_agh:8e312bf5a40dfe84b406,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.438
-raman,PE,raman_agh:4fd36d3ac9e5a238f4d1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.436
-raman,PE,raman_agh:2dddcfe56e96c8199bc8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.552
-raman,PE,raman_agh:34731ce1aed3b5fc4d2c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.459
-raman,PE,raman_agh:7ec7e761996fa2d9f257,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.474
-raman,PE,raman_agh:52e815869793271f6107,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.466
-raman,PE,raman_agh:1844bd0d1fc2806eb75e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.502
-raman,PE,raman_agh:226b8f27d3e2cd459ba7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.533
-raman,PE,raman_agh:dcc18915dc0a19143b7a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.511
-raman,PE,raman_agh:d122fb076ac0f309bdd5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.538
-raman,PE,raman_agh:0b1293b8f714c0e810ae,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.496
-raman,PE,raman_agh:261101de0dbed53bca2f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.447
-raman,PE,raman_agh:6f9b69b40ee5fbd72319,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.52
-raman,PE,raman_agh:36b609104159d3837071,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.518
-raman,PE,raman_agh:04e82e05e26aaa6db9fc,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.501
-raman,PE,raman_agh:82c7b92d30775400be7d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.439
-raman,PE,raman_agh:9d631cf7f8c670b703e2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.37
-raman,PE,raman_agh:3d513191eda4d2e994b2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.432
-raman,PE,raman_agh:4a3fd80cada1b1af4bb9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.397
-raman,PE,raman_agh:39cf3230ecce9f290ea2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.43
-raman,PE,raman_agh:0c70649c898b0b952b8d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.345
-raman,PE,raman_agh:fbc3b18995e0ff3587e0,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.349
-raman,PE,raman_agh:d616f932b3b27524c92e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.404
-raman,PE,raman_agh:5e72d8d9852ccbd8e8ee,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.388
-raman,PE,raman_agh:32e217ee417694eb8ba5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.403
-raman,PE,raman_agh:99ed851903707ed6f585,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.487
-raman,PE,raman_agh:99074d68098667107015,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.373
-raman,PE,raman_agh:e82e3e4a47671b4e4db8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.348
-raman,PE,raman_agh:f660333fd35f9f8bf7b8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.437
-raman,PE,raman_agh:f78d93959b6d41c08d57,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.387
-raman,PE,raman_agh:6be160674047b74e386f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.421
-raman,PE,raman_agh:c205816fabddbbdd0a0b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.381
-raman,PE,raman_agh:383da67a5daa5466dc6e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.257
-raman,PE,raman_agh:eb3133a41ee9dac65741,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.293
-raman,PE,raman_agh:21f0b45a48023cb5ebb1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.282
-raman,PE,raman_agh:be8a0ea064a17a30d350,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.265
-raman,PE,raman_agh:dbd4ef539cf42e4cf89e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.289
-raman,PE,raman_agh:76a1a6ee0895e05644fd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.282
-raman,PE,raman_agh:d8017cc0221895c3f06f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.312
-raman,PE,raman_agh:9cf92f97120edcb0df2c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.277
-raman,PE,raman_agh:8ae76e702601b48af67d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.173
-raman,PE,raman_agh:4319bf50b6722fd72a23,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:7285f6e6cfc808b8cbd5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:549e5b165a14fa23a084,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:5b9ea936b5a826c84d6d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:68cde8d6a05f267de475,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.41
+raman,PE,raman_agh:9aa6182085a638b05ebe,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.434
+raman,PE,raman_agh:8e312bf5a40dfe84b406,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.675
+raman,PE,raman_agh:4fd36d3ac9e5a238f4d1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.692
+raman,PE,raman_agh:2dddcfe56e96c8199bc8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.785
+raman,PE,raman_agh:34731ce1aed3b5fc4d2c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.71
+raman,PE,raman_agh:7ec7e761996fa2d9f257,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.736
+raman,PE,raman_agh:52e815869793271f6107,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.715
+raman,PE,raman_agh:1844bd0d1fc2806eb75e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.768
+raman,PE,raman_agh:226b8f27d3e2cd459ba7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.779
+raman,PE,raman_agh:dcc18915dc0a19143b7a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.762
+raman,PE,raman_agh:d122fb076ac0f309bdd5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.784
+raman,PE,raman_agh:0b1293b8f714c0e810ae,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.754
+raman,PE,raman_agh:261101de0dbed53bca2f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.723
+raman,PE,raman_agh:6f9b69b40ee5fbd72319,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.774
+raman,PE,raman_agh:36b609104159d3837071,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.755
+raman,PE,raman_agh:04e82e05e26aaa6db9fc,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.759
+raman,PE,raman_agh:82c7b92d30775400be7d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.682
+raman,PE,raman_agh:9d631cf7f8c670b703e2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.61
+raman,PE,raman_agh:3d513191eda4d2e994b2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.684
+raman,PE,raman_agh:4a3fd80cada1b1af4bb9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.643
+raman,PE,raman_agh:39cf3230ecce9f290ea2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.68
+raman,PE,raman_agh:0c70649c898b0b952b8d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.585
+raman,PE,raman_agh:fbc3b18995e0ff3587e0,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.593
+raman,PE,raman_agh:d616f932b3b27524c92e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.643
+raman,PE,raman_agh:5e72d8d9852ccbd8e8ee,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.658
+raman,PE,raman_agh:32e217ee417694eb8ba5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.661
+raman,PE,raman_agh:99ed851903707ed6f585,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.722
+raman,PE,raman_agh:99074d68098667107015,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.618
+raman,PE,raman_agh:e82e3e4a47671b4e4db8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.608
+raman,PE,raman_agh:f660333fd35f9f8bf7b8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.692
+raman,PE,raman_agh:f78d93959b6d41c08d57,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.636
+raman,PE,raman_agh:6be160674047b74e386f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.673
+raman,PE,raman_agh:c205816fabddbbdd0a0b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.623
+raman,PE,raman_agh:383da67a5daa5466dc6e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.509
+raman,PE,raman_agh:eb3133a41ee9dac65741,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.569
+raman,PE,raman_agh:21f0b45a48023cb5ebb1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.546
+raman,PE,raman_agh:be8a0ea064a17a30d350,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.509
+raman,PE,raman_agh:dbd4ef539cf42e4cf89e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.565
+raman,PE,raman_agh:76a1a6ee0895e05644fd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.558
+raman,PE,raman_agh:d8017cc0221895c3f06f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.549
+raman,PE,raman_agh:9cf92f97120edcb0df2c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.567
+raman,PE,raman_agh:8ae76e702601b48af67d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.354
+raman,PE,raman_agh:4319bf50b6722fd72a23,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:7285f6e6cfc808b8cbd5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:549e5b165a14fa23a084,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:5b9ea936b5a826c84d6d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:61a116b15b511c886606,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:02fd572350c3631e2389,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:82816231d2e2134b3c23,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.114
-raman,PE,raman_agh:2c57a0422a59d1486e00,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.102
-raman,PE,raman_agh:cff441ebb6b89dcb159d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.138
-raman,PE,raman_agh:74c0902887675f7507c7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:6270bb038fc8beb20822,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.326
-raman,PE,raman_agh:206bb517d2073a0c3d02,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.145
-raman,PE,raman_agh:6ff6954f43f4739b6efd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.346
-raman,PE,raman_agh:ebb18c2dc6313b99d0dc,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.308
-raman,PE,raman_agh:bdf900340c977fccca8e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.184
+raman,PE,raman_agh:02fd572350c3631e2389,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:82816231d2e2134b3c23,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.169
+raman,PE,raman_agh:2c57a0422a59d1486e00,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.149
+raman,PE,raman_agh:cff441ebb6b89dcb159d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.193
+raman,PE,raman_agh:74c0902887675f7507c7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:6270bb038fc8beb20822,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.565
+raman,PE,raman_agh:206bb517d2073a0c3d02,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.261
+raman,PE,raman_agh:6ff6954f43f4739b6efd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.551
+raman,PE,raman_agh:ebb18c2dc6313b99d0dc,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.522
+raman,PE,raman_agh:bdf900340c977fccca8e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.332
 raman,PE,raman_agh:730ebd083df003d76ab4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:07d4d79e371d7ae9133b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.3
-raman,PE,raman_agh:186c76590902aa0c060e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.335
-raman,PE,raman_agh:f2d8c4655a6c9edb9c06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.287
-raman,PE,raman_agh:1947ba540244608c286d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.357
-raman,PE,raman_agh:0eefb63e3109a6ab952f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.4
-raman,PE,raman_agh:6073e69ab80e8492918c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.402
-raman,PE,raman_agh:fcce98a3a41096ab1042,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.378
-raman,PE,raman_agh:5c86c4a12f6498c36af8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.277
-raman,PE,raman_agh:279377d28fc00a261b4e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.243
-raman,PE,raman_agh:c9bb448011870776a887,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.268
-raman,PE,raman_agh:16bd9e16a154409d4de9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.288
-raman,PE,raman_agh:aebb62ca45193ce76018,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.299
-raman,PE,raman_agh:10c3ae386aa46dec64d5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.326
-raman,PE,raman_agh:636a49aefb5e228f7e4b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.379
-raman,PE,raman_agh:30cb0c0f719cfc2a9466,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.285
-raman,PE,raman_agh:32f26a921638b79dc138,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.3
-raman,PE,raman_agh:26e38359e3687f49a238,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.312
-raman,PE,raman_agh:e9888f66bf9955924eea,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.365
-raman,PE,raman_agh:892e5e10a53eaa25fd63,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.311
-raman,PE,raman_agh:051a9723f2bd488117fa,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.184
-raman,PE,raman_agh:d3282001a78cdd7ce337,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.156
-raman,PE,raman_agh:0df4a7d26257fb449b79,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.21
-raman,PE,raman_agh:65616eaa1fb9538a4330,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.139
-raman,PE,raman_agh:b4ee92d1ca1fc877637e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.177
-raman,PE,raman_agh:0cd8e411452040dd5eb2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.178
-raman,PE,raman_agh:15666496be0d25b56b2c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.9
-raman,PE,raman_agh:69801b884f01f5a580d4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.825
-raman,PE,raman_agh:472093e0dd9927e5363b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.819
-raman,PE,raman_agh:095df61bd83910901382,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.805
-raman,PE,raman_agh:89bdf81506dc1860f403,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.972
-raman,PE,raman_agh:2b8a0ea4035274d21d4c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.864
-raman,PE,raman_agh:726dbf7fba3a2d8b918a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.952
-raman,PE,raman_agh:5187cdfa8959c80c8138,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.788
-raman,PE,raman_agh:306035de028fbcf1f33a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.824
-raman,PE,raman_agh:8f2f08c96643dc254026,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.988
-raman,PE,raman_agh:fb47f3a8740f986a6fdb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.742
-raman,PE,raman_agh:240c5ab075babe36aae8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.724
-raman,PE,raman_agh:48dbc97373c7fdbe1697,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.988
-raman,PE,raman_agh:c6837ad43c9a80258eec,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.558
-raman,PE,raman_agh:0cec77b24b908d3f66ee,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.996
-raman,PE,raman_agh:5ebcdb20a5b193ce31e1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.508
-raman,PE,raman_agh:0851ecd6b73d5b7689fd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.458
-raman,PE,raman_agh:a064cd3d2df14a5f4406,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.418
-raman,PE,raman_agh:704f6b893c1f4419185d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.305
-raman,PE,raman_agh:5f595e586ddadb493818,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.365
-raman,PE,raman_agh:bc848a482017a6916a02,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.127
-raman,PE,raman_agh:18f1f7f30056b571c7b9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.357
-raman,PE,raman_agh:ac385ba7635004cd5f98,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.299
-raman,PE,raman_agh:19cc496576e4166292fe,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.119
-raman,PE,raman_agh:32e1ce1903c482d921de,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.006
-raman,PE,raman_agh:1ea0562f300e2bfbde20,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.795
-raman,PE,raman_agh:a1dcd834f8c8ea4cd4f8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.675
-raman,PE,raman_agh:2dfc61cb68c2d5be23bb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.88
-raman,PE,raman_agh:fff13a9a6eb1d9342536,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.945
-raman,PE,raman_agh:f8b457cf56cacaec4bb3,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.226
-raman,PE,raman_agh:de544e1e1e8abac6f00a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.952
-raman,PE,raman_agh:6fe0350b236c53991c1a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.837
-raman,PE,raman_agh:6b8316d683483263da0c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.855
-raman,PE,raman_agh:36a4dc83203ac802693b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.925
-raman,PE,raman_agh:b6e0c7f735684755cf79,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.862
-raman,PE,raman_agh:a56be5a732b6cdb47871,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.799
-raman,PE,raman_agh:bff3583f3b82a441bdc2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.81
-raman,PE,raman_agh:4f98462030678c15eee1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.799
-raman,PE,raman_agh:35d2210e06d392318574,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.842
-raman,PE,raman_agh:bafd191f28e733a855c9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.811
-raman,PE,raman_agh:123e114e8ecf19407259,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.722
-raman,PE,raman_agh:3bba1e3ef5d1339bb419,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.649
-raman,PE,raman_agh:ed9ac912e408e29f685b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.66
-raman,PE,raman_agh:f07a892c009e187cf9a7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.576
-raman,PE,raman_agh:2c2ee996008887be7292,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.465
-raman,PE,raman_agh:ff8cc9f92cb259531da2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.581
-raman,PE,raman_agh:8a34f99b66de285d8ec9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.632
-raman,PE,raman_agh:959240baf34b25f8662c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.592
-raman,PE,raman_agh:05fd79616c1d357ca40d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.527
-raman,PE,raman_agh:542741a659da24ed1226,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.465
-raman,PE,raman_agh:f155d11ccaf297ff47f9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.977
-raman,PE,raman_agh:8f3a3ff89e25fe089773,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.903
-raman,PE,raman_agh:863359561d4c6b098b4b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.971
-raman,PE,raman_agh:f971195551768567b708,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.962
-raman,PE,raman_agh:501758d6b3769c722477,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.89
-raman,PE,raman_agh:82af3829bf5cb7a33a96,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.582
-raman,PE,raman_agh:7478479bad498607113a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.864
-raman,PE,raman_agh:f500f76769bcc99a19de,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.282
-raman,PE,raman_agh:f2a8d9ba34b346c6f894,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.82
-raman,PE,raman_agh:ca5abfad1257d84e387c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.673
-raman,PE,raman_agh:9a5ec7454050a1f1cce5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.863
-raman,PE,raman_agh:fb42bf10fb8538ca706f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.628
-raman,PE,raman_agh:aff0060f81f2b0535039,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.734
-raman,PE,raman_agh:b61273d6cb4bbb5a3838,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.654
-raman,PE,raman_agh:7f889cf522e2f6f49bd8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.715
-raman,PE,raman_agh:89f95b1b6d97fd7fe263,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.483
-raman,PE,raman_agh:17f47d18bacf4b45f02b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.38
-raman,PE,raman_agh:6410baab49271d556c82,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.241
-raman,PE,raman_agh:96b615c65c13f2efe073,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.006
-raman,PE,raman_agh:54b95ff26800429e4ff5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.446
-raman,PE,raman_agh:c88ee899750cbd25c648,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.392
-raman,PE,raman_agh:02a66178875f162dd7c8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:63a3789f319e337194b1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.475
-raman,PE,raman_agh:a3b912a77281822425c6,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:5d5762b4e551a56e9ee2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.249
-raman,PE,raman_agh:f157a1fd7a0cf9314a10,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.576
-raman,PE,raman_agh:38547d997e6beef08e9f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.769
-raman,PE,raman_agh:480244a18c089680926f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.616
-raman,PE,raman_agh:92b46f904327f45a1d2f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.826
-raman,PE,raman_agh:8613b695957fbc1dd418,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.612
-raman,PE,raman_agh:6f2ef6c1147a9993c9cb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.913
-raman,PE,raman_agh:e979678539f9fbc8b98a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.883
-raman,PE,raman_agh:bf6d36c9b58ebd051949,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.963
-raman,PE,raman_agh:e05ea3bfaa308836ad17,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.904
-raman,PE,raman_agh:3778f03fe7c6a8aba474,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.818
-raman,PE,raman_agh:ead8e5fe9b3e93673e71,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.903
-raman,PE,raman_agh:7792cfdab1b802437459,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.729
-raman,PE,raman_agh:5e9de4a3d294374a99de,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.927
-raman,PE,raman_agh:3bdaa13406f2776b6ae8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.772
-raman,PE,raman_agh:6d691eecd1267b1a5016,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.854
-raman,PE,raman_agh:e0dda1e4a54de9bb335c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.62
-raman,PE,raman_agh:a6b2452af0cba0e7e892,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.701
-raman,PE,raman_agh:7b50d7ef618f342bdc21,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.557
-raman,PE,raman_agh:095daa65064906476fba,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.672
-raman,PE,raman_agh:81a3e2707425cd64f557,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.455
-raman,PE,raman_agh:73dbe28ee3b640af97b6,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.459
-raman,PE,raman_agh:7f526058a05ab303b067,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.116
-raman,PE,raman_agh:2e827aefe0eabe4d1230,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.492
-raman,PE,raman_agh:03624f5dbeb62ac7a445,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.39
-raman,PE,raman_agh:5d8533cebd0674854251,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.46
-raman,PE,raman_agh:1d130229798569aef86b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.097
-raman,PE,raman_agh:a92eef7f1f02e2fbba90,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.152
-raman,PE,raman_agh:a0a9bf96430e5a10bbfe,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.121
-raman,PE,raman_agh:9ecf657a42812de30b6b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.113
-raman,PE,raman_agh:bdeacffa62916be85602,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.119
-raman,PE,raman_agh:a591491339aef5182c60,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.135
-raman,PE,raman_agh:93918cf7eb866ed2ef9e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.159
-raman,PE,raman_agh:3c86d5167eb3edb70013,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.127
-raman,PE,raman_agh:d791f2618487e951952e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.252
-raman,PE,raman_agh:68c257fc59093d483c06,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.166
-raman,PE,raman_agh:5c8749ccbf01b40f878c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.185
-raman,PE,raman_agh:2e0eec4447e0e7459d12,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.161
-raman,PE,raman_agh:f8fa412fb78a0335cd4c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.192
-raman,PE,raman_agh:f890591a835c4d46ec8a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.346
-raman,PE,raman_agh:c42eb3f32092c86da2aa,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.145
-raman,PE,raman_agh:a6b0e8f9c51cff7d3d00,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.257
-raman,PE,raman_agh:9948a9b284610ae66478,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.121
-raman,PE,raman_agh:fdbf0ced65d246c74ac9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.092
-raman,PE,raman_agh:c00aedfdb9e278e63d88,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.202
-raman,PE,raman_agh:bed4f440b127ab4a7eb8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.218
-raman,PE,raman_agh:0f41dd9ff9fcb5f7df7e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.184
-raman,PE,raman_agh:89924022cde04cb3d4aa,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.121
-raman,PE,raman_agh:192b00b5bfd420a16613,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.142
-raman,PE,raman_agh:80ce7e87914976b5ab35,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.077
-raman,PE,raman_agh:ce873985a53090148cb7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.102
-raman,PE,raman_agh:6acec36f445f52c35f10,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.63
-raman,PE,raman_agh:9b1bd2bc47c6e6188f6c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.329
-raman,PE,raman_agh:13565d7b9c0098804a5a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.378
-raman,PE,raman_agh:dbf4be995c104ba6b42d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.458
-raman,PE,raman_agh:f06e236c946ec99e8947,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.769
-raman,PE,raman_agh:28826add9880014dad2e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.438
-raman,PE,raman_agh:6b8f4e46cb04698339f7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.311
-raman,PE,raman_agh:5bee7532db3a06fc06bf,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.164
-raman,PE,raman_agh:51235c71ec81597d19e3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.455
-raman,PE,raman_agh:f3e59d223f879e927ee5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.284
-raman,PE,raman_agh:68a71b53774e61fb568c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.654
-raman,PE,raman_agh:5627156fa90e199e60ed,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.303
-raman,PE,raman_agh:2aac981502184a53a547,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.361
-raman,PE,raman_agh:d4b94a980a525253d66c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.396
-raman,PE,raman_agh:08188cd662e14f673fd5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.406
-raman,PE,raman_agh:ad8b231b21f331d72a79,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.306
-raman,PE,raman_agh:7bbe45718126512f69f9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.268
-raman,PE,raman_agh:2b0ef138f2420b764163,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.173
-raman,PE,raman_agh:85c11013c18fc48921fc,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.208
-raman,PE,raman_agh:824dba94b96f8e1af0df,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.527
-raman,PE,raman_agh:162c9b5ab399f94fd2e8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.503
-raman,PE,raman_agh:1986c6a6043bf8c3bd93,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.577
-raman,PE,raman_agh:7cafbc5af2bd355856f8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.442
-raman,PE,raman_agh:ff0b57e506957d8ea406,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.225
-raman,PE,raman_agh:ff8896033acb64e67f0d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.398
-raman,PE,raman_agh:e55efd292526542a507e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.933
-raman,PE,raman_agh:42f556a28a24d558d4ac,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.967
-raman,PE,raman_agh:4005e41db74fb1ed5441,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.97
-raman,PE,raman_agh:5052b5fca344f9471dae,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.883
-raman,PE,raman_agh:7256cad0c4921251447d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.792
-raman,PE,raman_agh:2b2b6621a796884e8d9b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.939
-raman,PE,raman_agh:096a92e5eb622521e359,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.923
-raman,PE,raman_agh:3e7f331fd887fb509e8b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.936
-raman,PE,raman_agh:cece498d6c90529a033f,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.948
-raman,PE,raman_agh:45679aba1f8c47c04f87,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.952
-raman,PE,raman_agh:c49913af221f8211d4bc,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.898
-raman,PE,raman_agh:f74980cdcd24abb0ea57,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.974
-raman,PE,raman_agh:8b7b62e98170e36b0902,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.855
-raman,PE,raman_agh:9c0af80f458fcafe4c82,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.887
-raman,PE,raman_agh:9e87ca72050dc59665e6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.94
-raman,PE,raman_agh:62735232d15a54068081,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.928
-raman,PE,raman_agh:87aed26ae778a6fdb50a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.957
-raman,PE,raman_agh:b42dfdd5175ca8e59eb6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.931
-raman,PE,raman_agh:c94127fb25e87963756b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.913
-raman,PE,raman_agh:c138cd951606cfe4fbae,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.872
-raman,PE,raman_agh:7df2ca8eb97ee3a9302e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.853
-raman,PE,raman_agh:2bfb63aeeae2b9134d73,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.95
-raman,PE,raman_agh:c886677c430447ac6f66,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.929
-raman,PE,raman_agh:1e17bd1cade7cd2d6114,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.892
-raman,PE,raman_agh:90bcbdfc122458793c36,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.957
-raman,PE,raman_agh:a0f46f292e16abe8729c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.147
-raman,PE,raman_agh:b3aa15fe764dc9bf400d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.171
-raman,PE,raman_agh:e78ff4f955462bfd2aa2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.217
-raman,PE,raman_agh:147591fda6c12754ce20,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.145
-raman,PE,raman_agh:f4879cae354b088e8190,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.225
-raman,PE,raman_agh:53c59a36d08da4af0748,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.212
-raman,PE,raman_agh:6c69bd5242f8af4dd247,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.185
-raman,PE,raman_agh:df58b43cf72e6e55f161,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.281
-raman,PE,raman_agh:85acaa69ae16c5780837,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.179
-raman,PE,raman_agh:6f1357d5789dc7eba209,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.142
-raman,PE,raman_agh:663654199d8af3e1cf43,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.163
-raman,PE,raman_agh:aaa7ec39c3820b732155,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.176
-raman,PE,raman_agh:75e16f24a0d7daa82a1d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.153
-raman,PE,raman_agh:01998f474f8713068bf9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.142
-raman,PE,raman_agh:ccae23e55fb30849e841,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.213
-raman,PE,raman_agh:02c2e84b9aa21cedc2ef,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.13
-raman,PE,raman_agh:ef6c045df33ec2196394,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.133
-raman,PE,raman_agh:b8a4b81d16226c207830,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.268
-raman,PE,raman_agh:148b48f2a102f5b12281,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.127
-raman,PE,raman_agh:b4e179eddb7a215e540d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.185
-raman,PE,raman_agh:4baabdda11917fc57e04,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.147
-raman,PE,raman_agh:6b032538ea6a33439d02,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.123
-raman,PE,raman_agh:cd482c121bc5ec131b13,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.121
-raman,PE,raman_agh:76682630f203832d5e5b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.17
-raman,PE,raman_agh:8497753d292378324bb0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.186
-raman,PE,raman_agh:0d53668da1ef7d72186b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.057
-raman,PE,raman_agh:245b796c6e6baa017845,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.081
-raman,PE,raman_agh:d450353bbef92650fec6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.066
-raman,PE,raman_agh:1681c78602ac4bcc9005,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.072
-raman,PE,raman_agh:1cc347c16aab22ad1ffb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.087
-raman,PE,raman_agh:427ca9b1522e7852f6e0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.062
-raman,PE,raman_agh:e5e2178160173a248e3b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.059
-raman,PE,raman_agh:a865e3d01557a43dc22a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.066
-raman,PE,raman_agh:0e72640087df8ee64306,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.109
-raman,PE,raman_agh:0be6c8a62b15669b354b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.054
-raman,PE,raman_agh:5784b991f0cd54a68dc3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.106
-raman,PE,raman_agh:387c42f61545cb754aff,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.06
-raman,PE,raman_agh:3afb5f19166655050a58,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.066
-raman,PE,raman_agh:e18e2a90e72e5df44187,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.076
-raman,PE,raman_agh:9847a1cbb5530c45ea85,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.126
-raman,PE,raman_agh:0708ca5e10f4142f00de,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.049
-raman,PE,raman_agh:808c8eca53d078c98600,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.052
-raman,PE,raman_agh:812ca80a2c309c02fb5e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.053
-raman,PE,raman_agh:ee1c1071f59d717ab57e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.058
-raman,PE,raman_agh:05c9ecff283dfe0dd968,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.066
-raman,PE,raman_agh:7c1452c1c8ab33398498,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.061
-raman,PE,raman_agh:3413cbf6d9e57fb55523,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.059
-raman,PE,raman_agh:9f3119dcfda86337fdf0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.059
-raman,PE,raman_agh:670cd34d984aa66b0a76,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.057
-raman,PE,raman_agh:97500f1cff16ee59fc96,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.107
-raman,PE,raman_agh:ab8f6e09406dc7f1fd7a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.468
-raman,PE,raman_agh:60ea45f90529f989022a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.458
-raman,PE,raman_agh:6eca475289f279f46bee,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.466
-raman,PE,raman_agh:b39ee06fe83be564768c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.442
-raman,PE,raman_agh:8a771d2d3eaee812394b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.426
-raman,PE,raman_agh:39f2da16520f6c1f88e2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.423
-raman,PE,raman_agh:7f8ad132d79c6b1a0da8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.416
-raman,PE,raman_agh:b01bc77cf7de3b4647d6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.447
-raman,PE,raman_agh:19660780fa8512fd7a41,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.419
-raman,PE,raman_agh:0c96cd89378ce790225a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.485
-raman,PE,raman_agh:52eeb68192cb14b667ac,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.478
-raman,PE,raman_agh:9b19c1f33b90bc035a18,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.473
-raman,PE,raman_agh:0a1e29c66c31a10162de,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.386
-raman,PE,raman_agh:b29b065279ecfeae87a7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.42
-raman,PE,raman_agh:d464efd35a014d0338ed,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.444
-raman,PE,raman_agh:bf97f0e7c5a0648a34c2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.483
-raman,PE,raman_agh:a40593232d0ff0039671,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.404
-raman,PE,raman_agh:76d01caf4776fcda5598,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.427
-raman,PE,raman_agh:d3f6707a9de121a6f80e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.421
-raman,PE,raman_agh:b1be86abeca316c14615,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.432
-raman,PE,raman_agh:07c6a0580ed1ea2f9088,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.407
-raman,PE,raman_agh:4e4a91c6f9cf9cd55aac,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.419
-raman,PE,raman_agh:8e02aaaaf663b8113e81,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.348
-raman,PE,raman_agh:7503f4108224dcd1deca,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.366
-raman,PE,raman_agh:f867397c8a03007f7bb0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.45
-raman,PE,raman_agh:ad45169990442701404d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:014ffeb1739794ec2f63,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:07d4d79e371d7ae9133b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.52
+raman,PE,raman_agh:186c76590902aa0c060e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.568
+raman,PE,raman_agh:f2d8c4655a6c9edb9c06,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.493
+raman,PE,raman_agh:1947ba540244608c286d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.61
+raman,PE,raman_agh:0eefb63e3109a6ab952f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.67
+raman,PE,raman_agh:6073e69ab80e8492918c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.656
+raman,PE,raman_agh:fcce98a3a41096ab1042,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.643
+raman,PE,raman_agh:5c86c4a12f6498c36af8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.521
+raman,PE,raman_agh:279377d28fc00a261b4e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.445
+raman,PE,raman_agh:c9bb448011870776a887,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.495
+raman,PE,raman_agh:16bd9e16a154409d4de9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.364
+raman,PE,raman_agh:aebb62ca45193ce76018,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.374
+raman,PE,raman_agh:10c3ae386aa46dec64d5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.403
+raman,PE,raman_agh:636a49aefb5e228f7e4b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.466
+raman,PE,raman_agh:30cb0c0f719cfc2a9466,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.358
+raman,PE,raman_agh:32f26a921638b79dc138,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.403
+raman,PE,raman_agh:26e38359e3687f49a238,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.582
+raman,PE,raman_agh:e9888f66bf9955924eea,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.612
+raman,PE,raman_agh:892e5e10a53eaa25fd63,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.563
+raman,PE,raman_agh:051a9723f2bd488117fa,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.364
+raman,PE,raman_agh:d3282001a78cdd7ce337,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.324
+raman,PE,raman_agh:0df4a7d26257fb449b79,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.414
+raman,PE,raman_agh:65616eaa1fb9538a4330,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.295
+raman,PE,raman_agh:b4ee92d1ca1fc877637e,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.358
+raman,PE,raman_agh:0cd8e411452040dd5eb2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.353
+raman,PE,raman_agh:15666496be0d25b56b2c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.459
+raman,PE,raman_agh:69801b884f01f5a580d4,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.174
+raman,PE,raman_agh:472093e0dd9927e5363b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.124
+raman,PE,raman_agh:095df61bd83910901382,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.077
+raman,PE,raman_agh:89bdf81506dc1860f403,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.76
+raman,PE,raman_agh:2b8a0ea4035274d21d4c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.87
+raman,PE,raman_agh:726dbf7fba3a2d8b918a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.975
+raman,PE,raman_agh:5187cdfa8959c80c8138,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.638
+raman,PE,raman_agh:306035de028fbcf1f33a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.747
+raman,PE,raman_agh:8f2f08c96643dc254026,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.993
+raman,PE,raman_agh:fb47f3a8740f986a6fdb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.914
+raman,PE,raman_agh:240c5ab075babe36aae8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.917
+raman,PE,raman_agh:48dbc97373c7fdbe1697,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.997
+raman,PE,raman_agh:c6837ad43c9a80258eec,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.812
+raman,PE,raman_agh:0cec77b24b908d3f66ee,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.999
+raman,PE,raman_agh:5ebcdb20a5b193ce31e1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.71
+raman,PE,raman_agh:0851ecd6b73d5b7689fd,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.695
+raman,PE,raman_agh:a064cd3d2df14a5f4406,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.589
+raman,PE,raman_agh:704f6b893c1f4419185d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.566
+raman,PE,raman_agh:5f595e586ddadb493818,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.587
+raman,PE,raman_agh:bc848a482017a6916a02,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.191
+raman,PE,raman_agh:18f1f7f30056b571c7b9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.624
+raman,PE,raman_agh:ac385ba7635004cd5f98,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.45
+raman,PE,raman_agh:19cc496576e4166292fe,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.193
+raman,PE,raman_agh:32e1ce1903c482d921de,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.008
+raman,PE,raman_agh:1ea0562f300e2bfbde20,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.752
+raman,PE,raman_agh:a1dcd834f8c8ea4cd4f8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.2
+raman,PE,raman_agh:2dfc61cb68c2d5be23bb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.936
+raman,PE,raman_agh:fff13a9a6eb1d9342536,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.964
+raman,PE,raman_agh:f8b457cf56cacaec4bb3,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.144
+raman,PE,raman_agh:de544e1e1e8abac6f00a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.988
+raman,PE,raman_agh:6fe0350b236c53991c1a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.862
+raman,PE,raman_agh:6b8316d683483263da0c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.776
+raman,PE,raman_agh:36a4dc83203ac802693b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.951
+raman,PE,raman_agh:b6e0c7f735684755cf79,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.759
+raman,PE,raman_agh:a56be5a732b6cdb47871,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.942
+raman,PE,raman_agh:bff3583f3b82a441bdc2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.958
+raman,PE,raman_agh:4f98462030678c15eee1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.947
+raman,PE,raman_agh:35d2210e06d392318574,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.935
+raman,PE,raman_agh:bafd191f28e733a855c9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.957
+raman,PE,raman_agh:123e114e8ecf19407259,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.914
+raman,PE,raman_agh:3bba1e3ef5d1339bb419,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.879
+raman,PE,raman_agh:ed9ac912e408e29f685b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.853
+raman,PE,raman_agh:f07a892c009e187cf9a7,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.814
+raman,PE,raman_agh:2c2ee996008887be7292,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.66
+raman,PE,raman_agh:ff8cc9f92cb259531da2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.804
+raman,PE,raman_agh:8a34f99b66de285d8ec9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.801
+raman,PE,raman_agh:959240baf34b25f8662c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.798
+raman,PE,raman_agh:05fd79616c1d357ca40d,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.743
+raman,PE,raman_agh:542741a659da24ed1226,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.689
+raman,PE,raman_agh:f155d11ccaf297ff47f9,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.957
+raman,PE,raman_agh:8f3a3ff89e25fe089773,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.526
+raman,PE,raman_agh:863359561d4c6b098b4b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.857
+raman,PE,raman_agh:f971195551768567b708,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.969
+raman,PE,raman_agh:501758d6b3769c722477,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.956
+raman,PE,raman_agh:82af3829bf5cb7a33a96,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.618
+raman,PE,raman_agh:7478479bad498607113a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.655
+raman,PE,raman_agh:f500f76769bcc99a19de,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.583
+raman,PE,raman_agh:f2a8d9ba34b346c6f894,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.494
+raman,PE,raman_agh:ca5abfad1257d84e387c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.832
+raman,PE,raman_agh:9a5ec7454050a1f1cce5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.92
+raman,PE,raman_agh:fb42bf10fb8538ca706f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.563
+raman,PE,raman_agh:aff0060f81f2b0535039,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.855
+raman,PE,raman_agh:b61273d6cb4bbb5a3838,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.485
+raman,PE,raman_agh:7f889cf522e2f6f49bd8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.594
+raman,PE,raman_agh:89f95b1b6d97fd7fe263,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.736
+raman,PE,raman_agh:17f47d18bacf4b45f02b,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.633
+raman,PE,raman_agh:6410baab49271d556c82,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.4
+raman,PE,raman_agh:96b615c65c13f2efe073,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
+raman,PE,raman_agh:54b95ff26800429e4ff5,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.652
+raman,PE,raman_agh:c88ee899750cbd25c648,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.635
+raman,PE,raman_agh:02a66178875f162dd7c8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:63a3789f319e337194b1,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.707
+raman,PE,raman_agh:a3b912a77281822425c6,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:5d5762b4e551a56e9ee2,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.309
+raman,PE,raman_agh:f157a1fd7a0cf9314a10,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.033
+raman,PE,raman_agh:38547d997e6beef08e9f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.157
+raman,PE,raman_agh:480244a18c089680926f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.082
+raman,PE,raman_agh:92b46f904327f45a1d2f,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.633
+raman,PE,raman_agh:8613b695957fbc1dd418,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,LDPE or LLDPE,0.008
+raman,PE,raman_agh:6f2ef6c1147a9993c9cb,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.968
+raman,PE,raman_agh:e979678539f9fbc8b98a,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.945
+raman,PE,raman_agh:bf6d36c9b58ebd051949,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.983
+raman,PE,raman_agh:e05ea3bfaa308836ad17,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.972
+raman,PE,raman_agh:3778f03fe7c6a8aba474,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.809
+raman,PE,raman_agh:ead8e5fe9b3e93673e71,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.938
+raman,PE,raman_agh:7792cfdab1b802437459,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.699
+raman,PE,raman_agh:5e9de4a3d294374a99de,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.943
+raman,PE,raman_agh:3bdaa13406f2776b6ae8,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.861
+raman,PE,raman_agh:6d691eecd1267b1a5016,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.939
+raman,PE,raman_agh:e0dda1e4a54de9bb335c,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.838
+raman,PE,raman_agh:a6b2452af0cba0e7e892,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.888
+raman,PE,raman_agh:7b50d7ef618f342bdc21,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.767
+raman,PE,raman_agh:095daa65064906476fba,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.818
+raman,PE,raman_agh:81a3e2707425cd64f557,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.716
+raman,PE,raman_agh:73dbe28ee3b640af97b6,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.686
+raman,PE,raman_agh:7f526058a05ab303b067,raman_agh,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.215
+raman,PE,raman_agh:2e827aefe0eabe4d1230,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.755
+raman,PE,raman_agh:03624f5dbeb62ac7a445,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.647
+raman,PE,raman_agh:5d8533cebd0674854251,raman_agh,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.758
+raman,PE,raman_agh:1d130229798569aef86b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.021
+raman,PE,raman_agh:a92eef7f1f02e2fbba90,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.034
+raman,PE,raman_agh:a0a9bf96430e5a10bbfe,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.024
+raman,PE,raman_agh:9ecf657a42812de30b6b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.02
+raman,PE,raman_agh:bdeacffa62916be85602,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.042
+raman,PE,raman_agh:a591491339aef5182c60,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.031
+raman,PE,raman_agh:93918cf7eb866ed2ef9e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.033
+raman,PE,raman_agh:3c86d5167eb3edb70013,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.02
+raman,PE,raman_agh:d791f2618487e951952e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.099
+raman,PE,raman_agh:68c257fc59093d483c06,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.057
+raman,PE,raman_agh:5c8749ccbf01b40f878c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.042
+raman,PE,raman_agh:2e0eec4447e0e7459d12,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.05
+raman,PE,raman_agh:f8fa412fb78a0335cd4c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.045
+raman,PE,raman_agh:f890591a835c4d46ec8a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.114
+raman,PE,raman_agh:c42eb3f32092c86da2aa,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.027
+raman,PE,raman_agh:a6b0e8f9c51cff7d3d00,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.073
+raman,PE,raman_agh:9948a9b284610ae66478,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.019
+raman,PE,raman_agh:fdbf0ced65d246c74ac9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.024
+raman,PE,raman_agh:c00aedfdb9e278e63d88,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.053
+raman,PE,raman_agh:bed4f440b127ab4a7eb8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.033
+raman,PE,raman_agh:0f41dd9ff9fcb5f7df7e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.045
+raman,PE,raman_agh:89924022cde04cb3d4aa,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.027
+raman,PE,raman_agh:192b00b5bfd420a16613,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.034
+raman,PE,raman_agh:80ce7e87914976b5ab35,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.015
+raman,PE,raman_agh:ce873985a53090148cb7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.02
+raman,PE,raman_agh:6acec36f445f52c35f10,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.771
+raman,PE,raman_agh:9b1bd2bc47c6e6188f6c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.219
+raman,PE,raman_agh:13565d7b9c0098804a5a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.21
+raman,PE,raman_agh:dbf4be995c104ba6b42d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.534
+raman,PE,raman_agh:f06e236c946ec99e8947,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.84
+raman,PE,raman_agh:28826add9880014dad2e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.158
+raman,PE,raman_agh:6b8f4e46cb04698339f7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.182
+raman,PE,raman_agh:5bee7532db3a06fc06bf,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.023
+raman,PE,raman_agh:51235c71ec81597d19e3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.447
+raman,PE,raman_agh:f3e59d223f879e927ee5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.422
+raman,PE,raman_agh:68a71b53774e61fb568c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.754
+raman,PE,raman_agh:5627156fa90e199e60ed,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.236
+raman,PE,raman_agh:2aac981502184a53a547,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.656
+raman,PE,raman_agh:d4b94a980a525253d66c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.156
+raman,PE,raman_agh:08188cd662e14f673fd5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.646
+raman,PE,raman_agh:ad8b231b21f331d72a79,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.292
+raman,PE,raman_agh:7bbe45718126512f69f9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.315
+raman,PE,raman_agh:2b0ef138f2420b764163,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.024
+raman,PE,raman_agh:85c11013c18fc48921fc,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.08
+raman,PE,raman_agh:824dba94b96f8e1af0df,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.183
+raman,PE,raman_agh:162c9b5ab399f94fd2e8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.259
+raman,PE,raman_agh:1986c6a6043bf8c3bd93,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.808
+raman,PE,raman_agh:7cafbc5af2bd355856f8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.532
+raman,PE,raman_agh:ff0b57e506957d8ea406,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.239
+raman,PE,raman_agh:ff8896033acb64e67f0d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.66
+raman,PE,raman_agh:e55efd292526542a507e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.973
+raman,PE,raman_agh:42f556a28a24d558d4ac,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.981
+raman,PE,raman_agh:4005e41db74fb1ed5441,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.986
+raman,PE,raman_agh:5052b5fca344f9471dae,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.969
+raman,PE,raman_agh:7256cad0c4921251447d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.903
+raman,PE,raman_agh:2b2b6621a796884e8d9b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.969
+raman,PE,raman_agh:096a92e5eb622521e359,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.927
+raman,PE,raman_agh:3e7f331fd887fb509e8b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.984
+raman,PE,raman_agh:cece498d6c90529a033f,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.961
+raman,PE,raman_agh:45679aba1f8c47c04f87,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.981
+raman,PE,raman_agh:c49913af221f8211d4bc,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.941
+raman,PE,raman_agh:f74980cdcd24abb0ea57,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.982
+raman,PE,raman_agh:8b7b62e98170e36b0902,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.907
+raman,PE,raman_agh:9c0af80f458fcafe4c82,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.943
+raman,PE,raman_agh:9e87ca72050dc59665e6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.971
+raman,PE,raman_agh:62735232d15a54068081,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.953
+raman,PE,raman_agh:87aed26ae778a6fdb50a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.937
+raman,PE,raman_agh:b42dfdd5175ca8e59eb6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.961
+raman,PE,raman_agh:c94127fb25e87963756b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.96
+raman,PE,raman_agh:c138cd951606cfe4fbae,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.856
+raman,PE,raman_agh:7df2ca8eb97ee3a9302e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.902
+raman,PE,raman_agh:2bfb63aeeae2b9134d73,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.974
+raman,PE,raman_agh:c886677c430447ac6f66,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.967
+raman,PE,raman_agh:1e17bd1cade7cd2d6114,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.968
+raman,PE,raman_agh:90bcbdfc122458793c36,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.991
+raman,PE,raman_agh:a0f46f292e16abe8729c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.289
+raman,PE,raman_agh:b3aa15fe764dc9bf400d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.177
+raman,PE,raman_agh:e78ff4f955462bfd2aa2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.252
+raman,PE,raman_agh:147591fda6c12754ce20,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.181
+raman,PE,raman_agh:f4879cae354b088e8190,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.317
+raman,PE,raman_agh:53c59a36d08da4af0748,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.422
+raman,PE,raman_agh:6c69bd5242f8af4dd247,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.244
+raman,PE,raman_agh:df58b43cf72e6e55f161,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.448
+raman,PE,raman_agh:85acaa69ae16c5780837,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.147
+raman,PE,raman_agh:6f1357d5789dc7eba209,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.173
+raman,PE,raman_agh:663654199d8af3e1cf43,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.226
+raman,PE,raman_agh:aaa7ec39c3820b732155,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.287
+raman,PE,raman_agh:75e16f24a0d7daa82a1d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.239
+raman,PE,raman_agh:01998f474f8713068bf9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.183
+raman,PE,raman_agh:ccae23e55fb30849e841,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.238
+raman,PE,raman_agh:02c2e84b9aa21cedc2ef,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.077
+raman,PE,raman_agh:ef6c045df33ec2196394,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.235
+raman,PE,raman_agh:b8a4b81d16226c207830,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.299
+raman,PE,raman_agh:148b48f2a102f5b12281,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.125
+raman,PE,raman_agh:b4e179eddb7a215e540d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.291
+raman,PE,raman_agh:4baabdda11917fc57e04,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.289
+raman,PE,raman_agh:6b032538ea6a33439d02,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.171
+raman,PE,raman_agh:cd482c121bc5ec131b13,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.18
+raman,PE,raman_agh:76682630f203832d5e5b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.262
+raman,PE,raman_agh:8497753d292378324bb0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.235
+raman,PE,raman_agh:0d53668da1ef7d72186b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.082
+raman,PE,raman_agh:245b796c6e6baa017845,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.13
+raman,PE,raman_agh:d450353bbef92650fec6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.094
+raman,PE,raman_agh:1681c78602ac4bcc9005,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.12
+raman,PE,raman_agh:1cc347c16aab22ad1ffb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.125
+raman,PE,raman_agh:427ca9b1522e7852f6e0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.097
+raman,PE,raman_agh:e5e2178160173a248e3b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.089
+raman,PE,raman_agh:a865e3d01557a43dc22a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.096
+raman,PE,raman_agh:0e72640087df8ee64306,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.169
+raman,PE,raman_agh:0be6c8a62b15669b354b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.082
+raman,PE,raman_agh:5784b991f0cd54a68dc3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.186
+raman,PE,raman_agh:387c42f61545cb754aff,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.107
+raman,PE,raman_agh:3afb5f19166655050a58,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.097
+raman,PE,raman_agh:e18e2a90e72e5df44187,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.13
+raman,PE,raman_agh:9847a1cbb5530c45ea85,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.189
+raman,PE,raman_agh:0708ca5e10f4142f00de,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.076
+raman,PE,raman_agh:808c8eca53d078c98600,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.074
+raman,PE,raman_agh:812ca80a2c309c02fb5e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.075
+raman,PE,raman_agh:ee1c1071f59d717ab57e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.085
+raman,PE,raman_agh:05c9ecff283dfe0dd968,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.092
+raman,PE,raman_agh:7c1452c1c8ab33398498,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.082
+raman,PE,raman_agh:3413cbf6d9e57fb55523,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.094
+raman,PE,raman_agh:9f3119dcfda86337fdf0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.095
+raman,PE,raman_agh:670cd34d984aa66b0a76,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.082
+raman,PE,raman_agh:97500f1cff16ee59fc96,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.161
+raman,PE,raman_agh:ab8f6e09406dc7f1fd7a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.735
+raman,PE,raman_agh:60ea45f90529f989022a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.732
+raman,PE,raman_agh:6eca475289f279f46bee,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.702
+raman,PE,raman_agh:b39ee06fe83be564768c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.686
+raman,PE,raman_agh:8a771d2d3eaee812394b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.684
+raman,PE,raman_agh:39f2da16520f6c1f88e2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.661
+raman,PE,raman_agh:7f8ad132d79c6b1a0da8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.644
+raman,PE,raman_agh:b01bc77cf7de3b4647d6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.714
+raman,PE,raman_agh:19660780fa8512fd7a41,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.685
+raman,PE,raman_agh:0c96cd89378ce790225a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.735
+raman,PE,raman_agh:52eeb68192cb14b667ac,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.715
+raman,PE,raman_agh:9b19c1f33b90bc035a18,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.706
+raman,PE,raman_agh:0a1e29c66c31a10162de,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.616
+raman,PE,raman_agh:b29b065279ecfeae87a7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.654
+raman,PE,raman_agh:d464efd35a014d0338ed,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.69
+raman,PE,raman_agh:bf97f0e7c5a0648a34c2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.724
+raman,PE,raman_agh:a40593232d0ff0039671,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.69
+raman,PE,raman_agh:76d01caf4776fcda5598,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.684
+raman,PE,raman_agh:d3f6707a9de121a6f80e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.643
+raman,PE,raman_agh:b1be86abeca316c14615,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.635
+raman,PE,raman_agh:07c6a0580ed1ea2f9088,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.643
+raman,PE,raman_agh:4e4a91c6f9cf9cd55aac,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.672
+raman,PE,raman_agh:8e02aaaaf663b8113e81,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.572
+raman,PE,raman_agh:7503f4108224dcd1deca,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.565
+raman,PE,raman_agh:f867397c8a03007f7bb0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.698
+raman,PE,raman_agh:ad45169990442701404d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:014ffeb1739794ec2f63,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:570e9dc67ef3943966b5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:a07b6e19c5cd5b260fd9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:b8a68cf8e316eda9abd8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.014
-raman,PE,raman_agh:baccf37010e0bab89439,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.212
-raman,PE,raman_agh:2864604bd4905aa1a286,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.019
+raman,PE,raman_agh:a07b6e19c5cd5b260fd9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:b8a68cf8e316eda9abd8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
+raman,PE,raman_agh:baccf37010e0bab89439,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.028
+raman,PE,raman_agh:2864604bd4905aa1a286,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
 raman,PE,raman_agh:3864569d0940e4f41253,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
 raman,PE,raman_agh:f87975184817c00d07e0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:aad1752e212700f5a882,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:0173b679171b381e04e5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:43b29241bf4ca9543c9a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:f907a287bee3f5e80383,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:0173b679171b381e04e5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:43b29241bf4ca9543c9a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:f907a287bee3f5e80383,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:0c0fd495074cb3638b8c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:7917e8099535118b0ace,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.011
-raman,PE,raman_agh:f34fd150bd74fe42c8d2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:7917e8099535118b0ace,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
+raman,PE,raman_agh:f34fd150bd74fe42c8d2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:cdda523c5c1f7c4d2344,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:e45e7b049fa1e5a3ff2f,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:e45e7b049fa1e5a3ff2f,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:176a3709abb072be1423,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:bfa0aac28d1be1423852,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
-raman,PE,raman_agh:0a24dfb0534870b9a55d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:eab60600a8332576c5bf,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:bfa0aac28d1be1423852,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:0a24dfb0534870b9a55d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:eab60600a8332576c5bf,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:dbbabacc9f9d90b75482,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_agh:bf7c5e560a7d951fdff6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:bf7c5e560a7d951fdff6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
 raman,PE,raman_agh:d80b07445533e7386ab6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:5ef841ea37b49dd82e98,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:b7f5ce988087c443f0b5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:89e0c5cd47049ac5f39b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:78a619acd4a47d59ddab,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:1aa882f57f3c42055b6e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:66d6f1744bb506f668ee,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
-raman,PE,raman_agh:f10a777dce9ac59645b9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:07d501633dbf5aa641b0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:bb91d64df2c4cb7767de,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:9f372dee91a9dd709fe9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:b5a8546a75a91b6d6994,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:47af1907d1634ebec56c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:8aa15015bb6b61168379,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:5c1c9a58d43c5959ced1,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:fe33ba26d29aae01fe44,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:313982f6a2df5ac9cb6c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:e47f49478e625aaeb3af,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.005
-raman,PE,raman_agh:62c8f8a40f08f777c31a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:601e62b789619986c479,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:8aa1f5cfefceb8474ac3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:789438ea82cf8fe4bc2b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:0c587a22e740daac9331,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:9a828a26f2b20cef5d06,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:e96b7ffc841b6f5722e9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:7fbf8b4f2f9e25f3af86,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_agh:1f530bd90715c1df63f7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.356
-raman,PE,raman_agh:8748744dbc19303ddc72,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.589
+raman,PE,raman_agh:5ef841ea37b49dd82e98,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:b7f5ce988087c443f0b5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:89e0c5cd47049ac5f39b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:78a619acd4a47d59ddab,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:1aa882f57f3c42055b6e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:66d6f1744bb506f668ee,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:f10a777dce9ac59645b9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:07d501633dbf5aa641b0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:bb91d64df2c4cb7767de,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:9f372dee91a9dd709fe9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:b5a8546a75a91b6d6994,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:47af1907d1634ebec56c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:8aa15015bb6b61168379,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:5c1c9a58d43c5959ced1,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:fe33ba26d29aae01fe44,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:313982f6a2df5ac9cb6c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:e47f49478e625aaeb3af,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:62c8f8a40f08f777c31a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:601e62b789619986c479,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:8aa1f5cfefceb8474ac3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:789438ea82cf8fe4bc2b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:0c587a22e740daac9331,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:9a828a26f2b20cef5d06,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:e96b7ffc841b6f5722e9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:7fbf8b4f2f9e25f3af86,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:1f530bd90715c1df63f7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.675
+raman,PE,raman_agh:8748744dbc19303ddc72,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.342
 raman,PE,raman_agh:d22c257cd3ec6e7b44c6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.725
-raman,PE,raman_agh:03d6bc2707c8e2108925,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.443
-raman,PE,raman_agh:49024c116ee140ef5f8a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.492
-raman,PE,raman_agh:3654fbb8096696059829,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.38
-raman,PE,raman_agh:06af5e367bcf10c7137d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.325
-raman,PE,raman_agh:fba0856dcdea1696cbdc,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.416
-raman,PE,raman_agh:a3f6e5a52093608701a8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.265
-raman,PE,raman_agh:9b8407fd0f8386dd0a44,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.343
-raman,PE,raman_agh:dbb4ee9d5e94725dc5f2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.06
-raman,PE,raman_agh:4c4c0f3eebcf926822fa,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.112
-raman,PE,raman_agh:87b925f88866b63b125b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.066
-raman,PE,raman_agh:3e2cf11a074708323e50,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.061
-raman,PE,raman_agh:23628a62c3d9300df985,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.081
-raman,PE,raman_agh:5c93735c0030d16e4b3c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:bbdc2e93ebbd425e5415,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:05ec2363da365b936bf9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:3d91adc728b36054fb99,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:36be89914da68200c2a8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:80c040d849e47fa3d52a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:c5fd704a54e5b10380df,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:46b87cea157947ea79ab,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:037f85c37ad73b6e8486,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:55592cea582ee8051fe6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:8c31d7c2b908528ca19b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.805
-raman,PE,raman_agh:f782fd245e132811a8d9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.724
-raman,PE,raman_agh:f6375c861106f4668c8e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.694
-raman,PE,raman_agh:7486cfec03bd416794ea,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.49
-raman,PE,raman_agh:1021226d380af68e94a9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.88
-raman,PE,raman_agh:c81caa4e72061ca4447c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.298
-raman,PE,raman_agh:b3576bd6181cfdc487e5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.582
-raman,PE,raman_agh:c3ba546f21fcad0b6151,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.357
-raman,PE,raman_agh:447c6545f4eec3733484,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.501
-raman,PE,raman_agh:ea994265f0655072674b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.088
-raman,PE,raman_agh:ba9073e407e5cd655ca5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:b2ad59c569599882b23e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.238
-raman,PE,raman_agh:537289cfe2adae12f5b0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.311
-raman,PE,raman_agh:34ee8f1debafe71f3ecb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.039
-raman,PE,raman_agh:1291e01c8485bae39af3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.105
-raman,PE,raman_agh:91ba8d5606ac4c0297c4,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.093
-raman,PE,raman_agh:dc24e9740165d113f690,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.15
-raman,PE,raman_agh:706b54548987e737f08b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.015
-raman,PE,raman_agh:b6143e205b99a622e5f6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_agh:af11d4b7623ef0a8e645,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.029
-raman,PE,raman_agh:c20ccee8e952b230a001,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.005
-raman,PE,raman_agh:fe7b7fb78727d586f032,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_agh:5880cf047538d9cc1207,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.036
-raman,PE,raman_agh:cd83d0ad6667c3b63712,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.005
-raman,PE,raman_agh:c1a462048ab370051622,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.005
-raman,PE,raman_agh:351dd689912856ab34cb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.957
-raman,PE,raman_agh:ced877e9b6231e01adb0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.839
-raman,PE,raman_agh:3cf19d3d5b074877eef3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.956
-raman,PE,raman_agh:8e89fa4fc124adf4e6b7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.979
-raman,PE,raman_agh:7b5301455d4deb923a36,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.98
-raman,PE,raman_agh:a040add34b65ca007e19,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.99
-raman,PE,raman_agh:6263973f48778a8cea02,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.982
-raman,PE,raman_agh:e18fdaf2202f10e87ee7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.98
-raman,PE,raman_agh:8a236c0c6c5995dea2eb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.99
-raman,PE,raman_agh:51c414deb3493a8255f3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.993
-raman,PE,raman_agh:8bc4faf656021639a421,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.933
-raman,PE,raman_agh:38841ecfe29ca17a1b9e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.941
-raman,PE,raman_agh:a0ef772f9fec477916d8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.941
-raman,PE,raman_agh:5483bb0426a5e61076d6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.877
-raman,PE,raman_agh:a7171244409d832b3a2b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.93
-raman,PE,raman_agh:f830b666aa22d527ed36,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.619
-raman,PE,raman_agh:a461f55109d9183eb3ee,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.671
-raman,PE,raman_agh:b99024c23ca8e385acb5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.725
-raman,PE,raman_agh:7cdedfebcf5a7fe9bd0e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.659
-raman,PE,raman_agh:d1dffae7708eb20806ca,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.729
-raman,PE,raman_agh:79cda04f8bfeca19473e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.528
-raman,PE,raman_agh:1cd1929cefcb3c3559e9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.552
-raman,PE,raman_agh:889b305eb5955aefe660,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.602
-raman,PE,raman_agh:442586ef9fb6c59a357d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.505
-raman,PE,raman_agh:662cb02a3296f4309f81,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.57
-raman,PE,raman_agh:10b29dfb9b8289fe9345,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.829
-raman,PE,raman_agh:072f9e0d6679c3bfc8f5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.93
-raman,PE,raman_agh:1b0318d926b8eafda6ed,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.709
-raman,PE,raman_agh:52c5ade7bdc2e4660104,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.85
-raman,PE,raman_agh:19a609b2a9a39c7010a4,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.675
-raman,PE,raman_agh:0e1e979c9e68665af85b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.736
-raman,PE,raman_agh:b54dfe98372a255a56d5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.501
-raman,PE,raman_agh:4d15873053d3f0e7cffd,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.833
-raman,PE,raman_agh:522362534dc42083bd99,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.598
-raman,PE,raman_agh:3399289bb22a0e89f2cb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.796
-raman,PE,raman_agh:4a958db4043d231dc9db,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.4
-raman,PE,raman_agh:006917add5ab915cbc3a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.302
-raman,PE,raman_agh:a1f9840d304610a97d24,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.547
-raman,PE,raman_agh:13a4a6bff45bcca93828,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.358
-raman,PE,raman_agh:9575f64f9dddf13c75c2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.381
-raman,PE,raman_agh:18fe8a78e9e4ee3b0f31,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.126
-raman,PE,raman_agh:779dde44b49a3549e48a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.116
-raman,PE,raman_agh:f9a94267483ed8c527d1,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.127
-raman,PE,raman_agh:19b0c169a86138a6fcbf,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.108
-raman,PE,raman_agh:4f80e9643280f5c36b9d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.111
-raman,PE,raman_agh:35971183b0509f9d786e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.077
-raman,PE,raman_agh:40d42151b06a5302146b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.076
-raman,PE,raman_agh:0a51f8d86b4b2e5bcd50,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.083
-raman,PE,raman_agh:0a0c8c2d0f2360359a99,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.083
-raman,PE,raman_agh:20d1eebd863235a62f52,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.112
-raman,PE,raman_aspex:38ae0b56438d03a4e7e4,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.696
-raman,PE,raman_aspex:fbcd8e1ce70e1080f9cc,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.255
-raman,PE,raman_aspex:c5240bfc0d86d8f8dd97,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.701
-raman,PE,raman_aspex:4605a5c3ee5ddd8410ab,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.672
-raman,PE,raman_aspex:d1e77b722658c1efd60c,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.265
-raman,PE,raman_aspex:09ef774277ef49f76b7c,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.703
-raman,PE,raman_aspex:e156c8e5920fe2e5246c,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.578
-raman,PE,raman_aspex:666761c9004d8d8a9530,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.457
-raman,PE,raman_aspex:e7faa694b73578ca61c0,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.688
-raman,PE,raman_aspex:53eafc8a044129c98c2e,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.709
-raman,PE,raman_aspex:8ba29dfcada510bf6ef1,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.865
-raman,PE,raman_duv:f5c7cc75911328f91394,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:e0f31b6f30ba5b28ef57,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.998
-raman,PE,raman_duv:fe4768d8b2ab79fc407d,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:4eed1ce5d429bbbde621,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:2cd3a001f39ca922eebb,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.91
-raman,PE,raman_duv:6e1c1c896a35bae7bc5c,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.043
-raman,PE,raman_duv:710e611b075ff4bb619e,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.953
-raman,PE,raman_duv:5bb6477e9900995bfb2b,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.96
-raman,PE,raman_duv:3a79ed80619e9f320d1e,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.984
-raman,PE,raman_duv:0da1f4ce658b5d592a8b,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.003
-raman,PE,raman_duv:c015e767db1ff90a54b1,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.986
-raman,PE,raman_duv:b65515eff9c42183125a,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.039
-raman,PE,raman_duv:53a4e318aaf3df545c8c,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:3166bca46abe5fbaabfb,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.872
-raman,PE,raman_duv:f20f7df4e509b6013ac4,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.954
-raman,PE,raman_duv:1caec9c39f9e18515e70,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.006
-raman,PE,raman_duv:b3fab08ecf0abf6e3d12,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.939
-raman,PE,raman_duv:19eae0577e0c36f142c1,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.47
-raman,PE,raman_duv:57417b436fda7b2a69c4,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.422
-raman,PE,raman_duv:c15ae96925018e482758,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:17fc84a88e07986a9bc6,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.937
+raman,PE,raman_agh:03d6bc2707c8e2108925,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.205
+raman,PE,raman_agh:49024c116ee140ef5f8a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.456
+raman,PE,raman_agh:3654fbb8096696059829,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.137
+raman,PE,raman_agh:06af5e367bcf10c7137d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.156
+raman,PE,raman_agh:fba0856dcdea1696cbdc,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.18
+raman,PE,raman_agh:a3f6e5a52093608701a8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.045
+raman,PE,raman_agh:9b8407fd0f8386dd0a44,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.24
+raman,PE,raman_agh:dbb4ee9d5e94725dc5f2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.012
+raman,PE,raman_agh:4c4c0f3eebcf926822fa,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.028
+raman,PE,raman_agh:87b925f88866b63b125b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.02
+raman,PE,raman_agh:3e2cf11a074708323e50,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.018
+raman,PE,raman_agh:23628a62c3d9300df985,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.018
+raman,PE,raman_agh:5c93735c0030d16e4b3c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:bbdc2e93ebbd425e5415,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:05ec2363da365b936bf9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:3d91adc728b36054fb99,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:36be89914da68200c2a8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:80c040d849e47fa3d52a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:c5fd704a54e5b10380df,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:46b87cea157947ea79ab,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:037f85c37ad73b6e8486,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:55592cea582ee8051fe6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:8c31d7c2b908528ca19b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.422
+raman,PE,raman_agh:f782fd245e132811a8d9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.094
+raman,PE,raman_agh:f6375c861106f4668c8e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.057
+raman,PE,raman_agh:7486cfec03bd416794ea,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.054
+raman,PE,raman_agh:1021226d380af68e94a9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.563
+raman,PE,raman_agh:c81caa4e72061ca4447c,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.06
+raman,PE,raman_agh:b3576bd6181cfdc487e5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.147
+raman,PE,raman_agh:c3ba546f21fcad0b6151,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.051
+raman,PE,raman_agh:447c6545f4eec3733484,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.112
+raman,PE,raman_agh:ea994265f0655072674b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.009
+raman,PE,raman_agh:ba9073e407e5cd655ca5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:b2ad59c569599882b23e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.125
+raman,PE,raman_agh:537289cfe2adae12f5b0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.03
+raman,PE,raman_agh:34ee8f1debafe71f3ecb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.007
+raman,PE,raman_agh:1291e01c8485bae39af3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.014
+raman,PE,raman_agh:91ba8d5606ac4c0297c4,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.012
+raman,PE,raman_agh:dc24e9740165d113f690,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.019
+raman,PE,raman_agh:706b54548987e737f08b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
+raman,PE,raman_agh:b6143e205b99a622e5f6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:af11d4b7623ef0a8e645,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.007
+raman,PE,raman_agh:c20ccee8e952b230a001,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:fe7b7fb78727d586f032,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_agh:5880cf047538d9cc1207,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
+raman,PE,raman_agh:cd83d0ad6667c3b63712,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:c1a462048ab370051622,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
+raman,PE,raman_agh:351dd689912856ab34cb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.582
+raman,PE,raman_agh:ced877e9b6231e01adb0,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.154
+raman,PE,raman_agh:3cf19d3d5b074877eef3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.383
+raman,PE,raman_agh:8e89fa4fc124adf4e6b7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.566
+raman,PE,raman_agh:7b5301455d4deb923a36,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.807
+raman,PE,raman_agh:a040add34b65ca007e19,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.975
+raman,PE,raman_agh:6263973f48778a8cea02,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.82
+raman,PE,raman_agh:e18fdaf2202f10e87ee7,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.942
+raman,PE,raman_agh:8a236c0c6c5995dea2eb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.958
+raman,PE,raman_agh:51c414deb3493a8255f3,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.959
+raman,PE,raman_agh:8bc4faf656021639a421,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.951
+raman,PE,raman_agh:38841ecfe29ca17a1b9e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.966
+raman,PE,raman_agh:a0ef772f9fec477916d8,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.958
+raman,PE,raman_agh:5483bb0426a5e61076d6,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.915
+raman,PE,raman_agh:a7171244409d832b3a2b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.957
+raman,PE,raman_agh:f830b666aa22d527ed36,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.781
+raman,PE,raman_agh:a461f55109d9183eb3ee,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.816
+raman,PE,raman_agh:b99024c23ca8e385acb5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.865
+raman,PE,raman_agh:7cdedfebcf5a7fe9bd0e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.826
+raman,PE,raman_agh:d1dffae7708eb20806ca,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.862
+raman,PE,raman_agh:79cda04f8bfeca19473e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.714
+raman,PE,raman_agh:1cd1929cefcb3c3559e9,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.764
+raman,PE,raman_agh:889b305eb5955aefe660,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.761
+raman,PE,raman_agh:442586ef9fb6c59a357d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.72
+raman,PE,raman_agh:662cb02a3296f4309f81,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.762
+raman,PE,raman_agh:10b29dfb9b8289fe9345,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.255
+raman,PE,raman_agh:072f9e0d6679c3bfc8f5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.649
+raman,PE,raman_agh:1b0318d926b8eafda6ed,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.19
+raman,PE,raman_agh:52c5ade7bdc2e4660104,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.676
+raman,PE,raman_agh:19a609b2a9a39c7010a4,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.544
+raman,PE,raman_agh:0e1e979c9e68665af85b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.13
+raman,PE,raman_agh:b54dfe98372a255a56d5,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.124
+raman,PE,raman_agh:4d15873053d3f0e7cffd,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.521
+raman,PE,raman_agh:522362534dc42083bd99,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.596
+raman,PE,raman_agh:3399289bb22a0e89f2cb,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.525
+raman,PE,raman_agh:4a958db4043d231dc9db,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.542
+raman,PE,raman_agh:006917add5ab915cbc3a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.299
+raman,PE,raman_agh:a1f9840d304610a97d24,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.638
+raman,PE,raman_agh:13a4a6bff45bcca93828,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.354
+raman,PE,raman_agh:9575f64f9dddf13c75c2,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.4
+raman,PE,raman_agh:18fe8a78e9e4ee3b0f31,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.133
+raman,PE,raman_agh:779dde44b49a3549e48a,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.133
+raman,PE,raman_agh:f9a94267483ed8c527d1,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.139
+raman,PE,raman_agh:19b0c169a86138a6fcbf,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.119
+raman,PE,raman_agh:4f80e9643280f5c36b9d,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.132
+raman,PE,raman_agh:35971183b0509f9d786e,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.083
+raman,PE,raman_agh:40d42151b06a5302146b,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.087
+raman,PE,raman_agh:0a51f8d86b4b2e5bcd50,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.09
+raman,PE,raman_agh:0a0c8c2d0f2360359a99,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.087
+raman,PE,raman_agh:20d1eebd863235a62f52,raman_agh,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.114
+raman,PE,raman_aspex:38ae0b56438d03a4e7e4,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.769
+raman,PE,raman_aspex:fbcd8e1ce70e1080f9cc,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.09
+raman,PE,raman_aspex:c5240bfc0d86d8f8dd97,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.308
+raman,PE,raman_aspex:4605a5c3ee5ddd8410ab,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.49
+raman,PE,raman_aspex:d1e77b722658c1efd60c,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.132
+raman,PE,raman_aspex:09ef774277ef49f76b7c,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.617
+raman,PE,raman_aspex:e156c8e5920fe2e5246c,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.214
+raman,PE,raman_aspex:666761c9004d8d8a9530,raman_aspex,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.155
+raman,PE,raman_aspex:e7faa694b73578ca61c0,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.694
+raman,PE,raman_aspex:53eafc8a044129c98c2e,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.301
+raman,PE,raman_aspex:8ba29dfcada510bf6ef1,raman_aspex,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.79
+raman,PE,raman_duv:f5c7cc75911328f91394,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.998
+raman,PE,raman_duv:e0f31b6f30ba5b28ef57,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.188
+raman,PE,raman_duv:fe4768d8b2ab79fc407d,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.316
+raman,PE,raman_duv:4eed1ce5d429bbbde621,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
+raman,PE,raman_duv:2cd3a001f39ca922eebb,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
+raman,PE,raman_duv:6e1c1c896a35bae7bc5c,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.006
+raman,PE,raman_duv:710e611b075ff4bb619e,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.01
+raman,PE,raman_duv:5bb6477e9900995bfb2b,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.969
+raman,PE,raman_duv:3a79ed80619e9f320d1e,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.103
+raman,PE,raman_duv:0da1f4ce658b5d592a8b,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
+raman,PE,raman_duv:c015e767db1ff90a54b1,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.851
+raman,PE,raman_duv:b65515eff9c42183125a,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
+raman,PE,raman_duv:53a4e318aaf3df545c8c,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
+raman,PE,raman_duv:3166bca46abe5fbaabfb,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
+raman,PE,raman_duv:f20f7df4e509b6013ac4,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.258
+raman,PE,raman_duv:1caec9c39f9e18515e70,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.11
+raman,PE,raman_duv:b3fab08ecf0abf6e3d12,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.126
+raman,PE,raman_duv:19eae0577e0c36f142c1,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.023
+raman,PE,raman_duv:57417b436fda7b2a69c4,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.9
+raman,PE,raman_duv:c15ae96925018e482758,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.925
+raman,PE,raman_duv:17fc84a88e07986a9bc6,raman_duv,HDPE,held out,HDPE,HDPE,,0.744
 raman,PE,raman_duv:d2f817a74c12afaaba5a,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:f7c70a0ee53366d86e98,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.989
+raman,PE,raman_duv:f7c70a0ee53366d86e98,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.881
 raman,PE,raman_duv:67da45465b9eb9cfb4f2,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
-raman,PE,raman_duv:0503653c58f2b4f9fcf1,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.925
-raman,PE,raman_duv:ba13aa968162a1ded0c6,raman_duv,HDPE,held out,HDPE,HDPE,,0.558
-raman,PE,raman_duv:e5e5bb1fc149c2dc6e29,raman_duv,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.004
-raman,PE,raman_duv:8d6805b728bcf34eb898,raman_duv,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.028
-raman,PE,raman_duv:32061abbd3103779f42b,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.991
-raman,PE,raman_duv:9750f45642afa487c7ed,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.992
-raman,PE,raman_duv:cc94138e9598c3ffec27,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
-raman,PE,raman_duv:4deb2841d1b46d0f6a77,raman_duv,HDPE,held out,HDPE,HDPE,,0.829
-raman,PE,raman_duv:fdb6e5b53ff4ead582fe,raman_duv,HDPE,held out,HDPE,HDPE,,0.608
-raman,PE,raman_duv:6ede45d36610c1a4c2dc,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.336
-raman,PE,raman_duv:23af743d987840653b29,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.993
-raman,PE,raman_duv:d48c3a29d2e0176178f2,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.981
-raman,PE,raman_duv:2db372d1d017ee112bf9,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.995
-raman,PE,raman_duv:637478d57600dcc56d6b,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.001
-raman,PE,raman_duv:2152a690c058af83bf2d,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.97
-raman,PE,raman_duv:8c167f40fe91efb83e2f,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.922
-raman,PE,raman_duv:c6b4f5f2215446591ca6,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.047
+raman,PE,raman_duv:0503653c58f2b4f9fcf1,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.383
+raman,PE,raman_duv:ba13aa968162a1ded0c6,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.966
+raman,PE,raman_duv:e5e5bb1fc149c2dc6e29,raman_duv,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
+raman,PE,raman_duv:8d6805b728bcf34eb898,raman_duv,LDPE,held out,LDPE or LLDPE,HDPE,,0.56
+raman,PE,raman_duv:32061abbd3103779f42b,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
+raman,PE,raman_duv:9750f45642afa487c7ed,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
+raman,PE,raman_duv:cc94138e9598c3ffec27,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
+raman,PE,raman_duv:4deb2841d1b46d0f6a77,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.051
+raman,PE,raman_duv:fdb6e5b53ff4ead582fe,raman_duv,HDPE,held out,HDPE,HDPE,,0.79
+raman,PE,raman_duv:6ede45d36610c1a4c2dc,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.223
+raman,PE,raman_duv:23af743d987840653b29,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.953
+raman,PE,raman_duv:d48c3a29d2e0176178f2,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.997
+raman,PE,raman_duv:2db372d1d017ee112bf9,raman_duv,HDPE,held out,HDPE,HDPE,,0.72
+raman,PE,raman_duv:637478d57600dcc56d6b,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.007
+raman,PE,raman_duv:2152a690c058af83bf2d,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.303
+raman,PE,raman_duv:8c167f40fe91efb83e2f,raman_duv,HDPE,held out,HDPE,HDPE,,0.75
+raman,PE,raman_duv:c6b4f5f2215446591ca6,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.463
 raman,PE,raman_duv:d19f6c1c1c5ce397cc62,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:ecd24ed42a85f0c96323,raman_duv,HDPE,held out,HDPE,HDPE,,0.738
-raman,PE,raman_duv:914cf312e11e403b6c0d,raman_duv,HDPE,held out,HDPE,HDPE,,0.513
-raman,PE,raman_duv:52bcb05a723e7113a6e5,raman_duv,HDPE,held out,HDPE,HDPE,,0.825
-raman,PE,raman_duv:d2598fc167ba138b43a6,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.002
-raman,PE,raman_duv:9b3a3725d53b0203feea,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:e7ff57139dfed1a42a10,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.223
+raman,PE,raman_duv:ecd24ed42a85f0c96323,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.932
+raman,PE,raman_duv:914cf312e11e403b6c0d,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_duv:52bcb05a723e7113a6e5,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_duv:d2598fc167ba138b43a6,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.0
+raman,PE,raman_duv:9b3a3725d53b0203feea,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
+raman,PE,raman_duv:e7ff57139dfed1a42a10,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.032
 raman,PE,raman_duv:c4f29c5a5fdea25059ad,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,raman_duv:094960a43e4d49d300a8,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.972
-raman,PE,raman_duv:ea6e7a29b6c5cd2d6ad7,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.914
-raman,PE,raman_duv:dcdffd29388efa1b38b4,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.035
+raman,PE,raman_duv:094960a43e4d49d300a8,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.999
+raman,PE,raman_duv:ea6e7a29b6c5cd2d6ad7,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,0.989
+raman,PE,raman_duv:dcdffd29388efa1b38b4,raman_duv,HDPE,held out,HDPE,LDPE or LLDPE,,0.338
 raman,PE,raman_duv:85edb931bb819c0374d7,raman_duv,HDPE,held out,HDPE,HDPE,HDPE,1.0
-raman,PE,ramses_vib:33654870e74dc6577ce1,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.439
-raman,PE,ramses_vib:1fb4b1aec1443b15eed3,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.492
-raman,PE,ramses_vib:79cb8408f5b4946315e3,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.161
-raman,PE,ramses_vib:7aae58cdcff5a90698a1,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.423
-raman,PE,ramses_vib:4eb5fcd6ecff3fdbb877,ramses_vib,LDPE,held out,LDPE or LLDPE,HDPE,,0.534
-raman,PA,raman_aspex:ac40e4225ca3ea3c9f47,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.959
-raman,PA,raman_aspex:d38002be70452e11f6fd,raman_aspex,PA66,"dev, one laboratory left out",PA66,PA66,PA66,0.062
-raman,PA,raman_aspex:aed916b73a0e78c4c996,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.974
-raman,PA,raman_aspex:03f29092a1cd5368c3ba,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.971
-raman,PA,raman_aspex:66ab5aac14aba5cc7221,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.978
-raman,PA,raman_aspex:bef1abb9430a36d847c4,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.968
-raman,PA,raman_aspex:ad979348d9e547d67989,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.971
-raman,PA,raman_aspex:b1352a8ab2f5b6d66bb9,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA66,PA66,0.092
-raman,PA,raman_mpsl:22039a0f496b1218bb90,raman_mpsl,PA66,"dev, one laboratory left out",PA66,PA6,PA6,0.941
-raman,PA,raman_mpsl:87d41760396908ae30f4,raman_mpsl,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.988
-raman,PA,raman_selfbuilt:3902c12d76e555ab0c7e,raman_selfbuilt,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.89
-raman,PA,raman_selfbuilt:36fcf616f55eaa1c00d2,raman_selfbuilt,PA6,"dev, one laboratory left out",PA6,PA66,,0.33
-raman,PA,raman_selfbuilt:46ea227d962ad557ee91,raman_selfbuilt,PA6,"dev, one laboratory left out",PA6,PA66,,0.331
+raman,PE,ramses_vib:33654870e74dc6577ce1,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.436
+raman,PE,ramses_vib:1fb4b1aec1443b15eed3,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.202
+raman,PE,ramses_vib:79cb8408f5b4946315e3,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,LDPE or LLDPE,0.042
+raman,PE,ramses_vib:7aae58cdcff5a90698a1,ramses_vib,HDPE,held out,HDPE,LDPE or LLDPE,,0.347
+raman,PE,ramses_vib:4eb5fcd6ecff3fdbb877,ramses_vib,LDPE,held out,LDPE or LLDPE,LDPE or LLDPE,,0.39
+raman,PE,treat_polymers:e1fbb316ae743bbedc70,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.999
+raman,PE,treat_polymers:0d6c51c65e53d3cc6e20,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.972
+raman,PE,treat_polymers:c8562778eb020dc89871,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,,0.751
+raman,PE,treat_polymers:a86a75048b5e093b7934,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.976
+raman,PE,treat_polymers:ea528be10f6b18808bbd,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.996
+raman,PE,treat_polymers:c23b101ee27dfd2a7996,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.961
+raman,PE,treat_polymers:e654c5563d289f671c7f,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,1.0
+raman,PE,treat_polymers:6e092c15703ce2ee66a6,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,LDPE or LLDPE,,0.175
+raman,PE,treat_polymers:9698bb3d4c8516239f2b,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.997
+raman,PE,treat_polymers:723f83ca9567aa95a225,treat_polymers,HDPE,"dev, one laboratory left out",HDPE,HDPE,HDPE,0.997
+raman,PE,treat_polymers:6ff2718b85e8c5c581c6,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.511
+raman,PE,treat_polymers:2c07ae169804a37774ce,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,,0.832
+raman,PE,treat_polymers:0445793cdf2ff0f7cf29,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.924
+raman,PE,treat_polymers:26e87062f44960dd1c13,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.475
+raman,PE,treat_polymers:c7532944dfbf94f79b8f,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,LDPE or LLDPE,,0.4
+raman,PE,treat_polymers:9b69f30c88f79e3fa6d0,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.943
+raman,PE,treat_polymers:b9be638546a2d6c1238c,treat_polymers,LDPE,"dev, one laboratory left out",LDPE or LLDPE,HDPE,HDPE,0.956
+raman,PA,plastictrace_parma:4aac1faf28428ec9f9ef,plastictrace_parma,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.979
+raman,PA,raman_aspex:ac40e4225ca3ea3c9f47,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.994
+raman,PA,raman_aspex:d38002be70452e11f6fd,raman_aspex,PA66,"dev, one laboratory left out",PA66,PA66,PA66,0.004
+raman,PA,raman_aspex:aed916b73a0e78c4c996,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.997
+raman,PA,raman_aspex:03f29092a1cd5368c3ba,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.996
+raman,PA,raman_aspex:66ab5aac14aba5cc7221,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.998
+raman,PA,raman_aspex:bef1abb9430a36d847c4,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.996
+raman,PA,raman_aspex:ad979348d9e547d67989,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.997
+raman,PA,raman_aspex:b1352a8ab2f5b6d66bb9,raman_aspex,PA6,"dev, one laboratory left out",PA6,PA66,PA66,0.008
+raman,PA,raman_mpsl:22039a0f496b1218bb90,raman_mpsl,PA66,"dev, one laboratory left out",PA66,PA66,,0.296
+raman,PA,raman_mpsl:87d41760396908ae30f4,raman_mpsl,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.95
+raman,PA,raman_selfbuilt:3902c12d76e555ab0c7e,raman_selfbuilt,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.983
+raman,PA,raman_selfbuilt:36fcf616f55eaa1c00d2,raman_selfbuilt,PA6,"dev, one laboratory left out",PA6,PA6,,0.742
+raman,PA,raman_selfbuilt:46ea227d962ad557ee91,raman_selfbuilt,PA6,"dev, one laboratory left out",PA6,PA6,,0.742
+raman,PA,treat_polymers:cb8b48b18449b4b53c2d,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.972
+raman,PA,treat_polymers:fa9f5ef1f3d73c109be8,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.965
+raman,PA,treat_polymers:f218de58a917b8798b22,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.916
+raman,PA,treat_polymers:ea313a6be5b1029d4a68,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.953
+raman,PA,treat_polymers:cc12efdcb948d26cc3d1,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.962
+raman,PA,treat_polymers:94b9f671231784c6a4d6,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.908
+raman,PA,treat_polymers:8a59dc7422ed13d8597d,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.962
+raman,PA,treat_polymers:21128986f0c878998ba9,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.968
+raman,PA,treat_polymers:9ea2f10e658eded154f1,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.998
+raman,PA,treat_polymers:e95a930b621368263288,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.96
+raman,PA,treat_polymers:82cf03b6b1d56a543d60,treat_polymers,PA6,"dev, one laboratory left out",PA6,PA6,PA6,0.963
+raman,PA,treat_polymers:eacb08fbe28925724119,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,PA66,0.129
+raman,PA,treat_polymers:44587f0db47e09fb4042,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.386
+raman,PA,treat_polymers:4fbee1c5b7dfd7714efb,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.179
+raman,PA,treat_polymers:660a69fa0d365730f7cb,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.205
+raman,PA,treat_polymers:06f1bc3a5cd12b3102d5,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.262
+raman,PA,treat_polymers:4ee036482e8ab805df8e,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.268
+raman,PA,treat_polymers:11681cf094c2a3274f1f,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.295
+raman,PA,treat_polymers:e889d20f755ae637c398,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.208
+raman,PA,treat_polymers:1b832f01bc45bc798aec,treat_polymers,PA66,"dev, one laboratory left out",PA66,PA66,,0.403

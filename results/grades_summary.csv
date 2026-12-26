@@ -1,11 +1,11 @@
 read_from,family,part,records,laboratories,right_if_forced,mean_over_laboratories,says,right_when_it_says,records_0,records_1
-"DSC, heating",PE,windows set beforehand,77,6,1.0,1.0,1.0,1.0,7 HDPE,70 LDPE or LLDPE
+"DSC, heating",PE,windows set beforehand,99,8,1.0,1.0,1.0,1.0,29 HDPE,70 LDPE or LLDPE
 "DSC, heating",PA,windows set beforehand,3,1,1.0,1.0,1.0,1.0,2 PA6,1 PA66
-"DSC, heating",PET,windows set beforehand,39,7,0.897,0.92,0.923,0.972,4 PBT,35 PET
-infrared,PE,held out,317,5,0.811,0.833,0.738,0.744,61 HDPE,256 LDPE or LLDPE
+"DSC, heating",PET,windows set beforehand,40,8,0.9,0.929,0.925,0.973,4 PBT,36 PET
+infrared,PE,held out,343,6,0.825,0.875,0.726,0.759,74 HDPE,269 LDPE or LLDPE
 infrared,PE,"dev, one laboratory left out",2678,7,0.882,0.862,0.583,0.848,1418 HDPE,1260 LDPE or LLDPE
 infrared,PA,"dev, one laboratory left out",127,3,0.646,0.833,0.26,0.818,72 PA6,55 PA66
-infrared,PA,held out,21,1,1.0,1.0,1.0,1.0,21 PA6,
-raman,PE,"dev, one laboratory left out",615,3,0.672,0.546,0.496,0.748,309 HDPE,306 LDPE or LLDPE
-raman,PE,held out,64,3,0.703,0.569,0.703,0.8,58 HDPE,6 LDPE or LLDPE
-raman,PA,"dev, one laboratory left out",13,3,0.692,0.638,0.846,0.818,11 PA6,2 PA66
+infrared,PA,held out,47,2,1.0,1.0,0.723,1.0,34 PA6,13 PA66
+raman,PE,"dev, one laboratory left out",634,5,0.726,0.598,0.582,0.799,320 HDPE,314 LDPE or LLDPE
+raman,PE,held out,64,3,0.531,0.564,0.688,0.636,58 HDPE,6 LDPE or LLDPE
+raman,PA,"dev, one laboratory left out",34,5,0.971,0.982,0.676,0.957,23 PA6,11 PA66

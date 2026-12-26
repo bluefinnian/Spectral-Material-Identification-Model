@@ -1,6 +1,6 @@
 {
  "channel": "tga",
- "dev_records": 217,
+ "dev_records": 231,
  "test_records": 0,
  "classes": [
   "PA",
@@ -18,20 +18,20 @@
  "thin": true,
  "held_out": {
   "search": {
-   "accuracy": 0.59259,
+   "accuracy": 0.65574,
    "accuracy_ci": [
-    0.47059,
-    0.72222
+    0.54379,
+    0.77197
    ],
-   "class_recall": 0.55046,
+   "class_recall": 0.60406,
    "class_recall_ci": [
-    0.43608,
-    0.74116
+    0.48328,
+    0.80422
    ],
-   "source_mean": 0.60143,
-   "records": 54,
-   "specimens": 45,
-   "sources": 25,
+   "source_mean": 0.60222,
+   "records": 61,
+   "specimens": 52,
+   "sources": 29,
    "classes": 6,
    "by_source": {
     "cellulose_ma": [
@@ -51,7 +51,7 @@
      1
     ],
     "dsc_pepp_env": [
-     0.28571,
+     0.71429,
      7
     ],
     "dsc_plapha": [
@@ -74,9 +74,25 @@
      1.0,
      1
     ],
+    "pe_tire": [
+     1.0,
+     2
+    ],
+    "pe_weathered_film": [
+     1.0,
+     3
+    ],
+    "pla_cu": [
+     0.0,
+     1
+    ],
     "pla_ldh": [
      0.5,
      4
+    ],
+    "pla_peaz": [
+     0.0,
+     1
     ],
     "pmc_11004134": [
      1.0,
@@ -135,88 +151,88 @@
      2
     ]
    },
-   "ece": 0.34582,
+   "ece": 0.29035,
    "reliability": [
     [
-     0.21837,
-     0.5,
+     0.23101,
+     0.57143,
+     7
+    ],
+    [
+     0.26777,
+     0.33333,
      6
     ],
     [
-     0.2541,
-     0.5,
-     6
-    ],
-    [
-     0.28035,
-     1.0,
-     6
-    ],
-    [
-     0.29258,
+     0.29175,
      0.83333,
      6
     ],
     [
-     0.30749,
-     0.6,
-     5
+     0.30237,
+     0.66667,
+     6
     ],
     [
-     0.32632,
-     0.8,
-     5
+     0.322,
+     0.83333,
+     6
     ],
     [
-     0.41768,
-     0.4,
-     5
+     0.36322,
+     0.66667,
+     6
     ],
     [
-     0.44658,
-     0.6,
-     5
+     0.46297,
+     0.83333,
+     6
     ],
     [
-     0.47924,
-     0.6,
-     5
+     0.5103,
+     0.5,
+     6
     ],
     [
-     0.53123,
-     0.0,
-     5
+     0.64238,
+     0.33333,
+     6
+    ],
+    [
+     0.92121,
+     1.0,
+     6
     ]
    ],
    "abstain": {
-    "answered": 0.0,
+    "answered": 0.08197,
     "answered_ci": [
-     0.0,
-     0.0
+     0.02814,
+     0.15873
     ],
-    "right_when_answered": NaN,
+    "right_when_answered": 1.0,
     "right_when_answered_ci": [
      NaN,
      NaN
     ],
-    "answered_records": 0
+    "answered_records": 5
    }
   },
   "model": {
-   "accuracy": 0.44444,
+   "accuracy": 0.59016,
    "accuracy_ci": [
-    0.32143,
-    0.577
+    0.46028,
+    0.7231
    ],
-   "class_recall": 0.44398,
+   "class_recall": 0.54496,
    "class_recall_ci": [
-    0.296,
-    0.61251
+    0.42185,
+    0.72699
    ],
-   "source_mean": 0.47238,
-   "records": 54,
-   "specimens": 45,
-   "sources": 25,
+   "source_mean": 0.57718,
+   "records": 61,
+   "specimens": 52,
+   "sources": 29,
    "classes": 6,
    "by_source": {
     "cellulose_ma": [
@@ -236,7 +252,7 @@
      1
     ],
     "dsc_pepp_env": [
-     0.14286,
+     0.57143,
      7
     ],
     "dsc_plapha": [
@@ -259,12 +275,28 @@
      0.0,
      1
     ],
+    "pe_tire": [
+     1.0,
+     2
+    ],
+    "pe_weathered_film": [
+     1.0,
+     3
+    ],
+    "pla_cu": [
+     1.0,
+     1
+    ],
     "pla_ldh": [
-     0.5,
+     1.0,
      4
     ],
-    "pmc_11004134": [
+    "pla_peaz": [
      0.0,
+     1
+    ],
+    "pmc_11004134": [
+     1.0,
      1
     ],
     "pmc_11099186": [
@@ -320,93 +352,93 @@
      2
     ]
    },
-   "ece": 0.18647,
+   "ece": 0.09779,
    "reliability": [
     [
-     0.29218,
-     0.16667,
-     6
+     0.3108,
+     0.14286,
+     7
     ],
     [
-     0.40513,
-     0.16667,
-     6
-    ],
-    [
-     0.45495,
+     0.42313,
      0.5,
      6
     ],
     [
-     0.49145,
-     0.33333,
+     0.47831,
+     0.5,
      6
     ],
     [
-     0.52383,
-     0.2,
-     5
+     0.52003,
+     0.5,
+     6
     ],
     [
-     0.57954,
-     0.4,
-     5
+     0.55714,
+     0.5,
+     6
     ],
     [
-     0.65376,
-     0.4,
-     5
+     0.66242,
+     0.5,
+     6
     ],
     [
-     0.67838,
+     0.7136,
+     0.83333,
+     6
+    ],
+    [
+     0.75567,
+     0.83333,
+     6
+    ],
+    [
+     0.80662,
+     0.66667,
+     6
+    ],
+    [
+     0.8772,
      1.0,
-     5
-    ],
-    [
-     0.73531,
-     0.8,
-     5
-    ],
-    [
-     0.78983,
-     0.6,
-     5
+     6
     ]
    ],
    "abstain": {
-    "answered": 0.0,
+    "answered": 0.03279,
     "answered_ci": [
      0.0,
-     0.0
+     0.08772
     ],
-    "right_when_answered": NaN,
+    "right_when_answered": 1.0,
     "right_when_answered_ci": [
      NaN,
      NaN
     ],
-    "answered_records": 0
+    "answered_records": 2
    }
   }
  },
  "confusions": [],
  "calibration": {
   "basis": "each source predicted without itself",
-  "records": 54,
-  "groups": 25,
-  "t_search": 10.56457,
-  "t_model": 1.01727,
-  "novel": 0.93652,
+  "records": 61,
+  "groups": 29,
+  "t_search": 11.7848,
+  "t_model": 1.06809,
+  "novel": 0.94526,
   "q": {
-   "search": 0.9759,
-   "model": 0.95065
+   "search": 0.90128,
+   "model": 0.95239
   }
  },
  "model_minus_search": {
-  "difference": -0.14815,
+  "difference": -0.06557,
   "ci": [
-   -0.26534,
-   -0.05355
+   -0.17862,
+   0.04617
   ]
  },
- "corpus": "30136 split records, db5bcb42a9b2"
+ "corpus": "32017 split records, 06f0f0da2b42"
 }

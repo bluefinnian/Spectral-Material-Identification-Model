@@ -41,6 +41,7 @@ def test_thin_classes_are_never_named():
 def test_named_plastics():
     assert label("infrared", ["other polymer", "HDPE", "other polymer"], ["EVA", "HDPE", None]).tolist() == ["EVA", "PE", "other polymer"]
     assert label("reflectance", ["other polymer"], ["EVA"]).tolist() == ["other polymer"]
+    assert label("infrared", ["other polymer"], ["PA12"]).tolist() == ["PA"]
     assert "EVA" not in THIN and {"PBAT", "PBT", "SAN"} <= THIN and set(NAMED) == {"infrared", "raman", "dsc"}
 
 
@@ -55,9 +56,9 @@ def test_grade_by_density_and_lean():
 
 
 def test_no_held_out_record_was_taken_out():
-    d = pd.read_csv(ROOT / "data/label_doubts.csv")
+    d = pd.read_csv(ROOT / "data/label_proposals.csv")
     part = pd.read_csv(ROOT / "splits/grouped_infrared.csv").set_index("record_id").part
-    assert len(d) and (part[d.record_id] != "test").all()
+    assert len(d) and (part.reindex(d.record_id) != "test").all()
 
 
 def test_new_label_needs_the_lines():
@@ -82,3 +83,36 @@ def test_advice():
     assert ask(case(status="ANSWER", answer="PE", grade=dict(grade="HDPE", read_from="density"))) == []
     assert ask(case(status="CONFLICT", answer="CONFLICT", conflict=dict(repeat="raman")))[0].startswith("repeat the raman")
     assert "pyrolysis" in ask(case(), unfamiliar=["infrared"])[0]
+
+
+def test_a_class_a_channel_lacks_does_not_break_the_answer():
+    """The version 4 tool stopped on DSC curves whose best class it could only list."""
+    c = np.array(["PE", "silicone"])
+    cal = Calibration(np.array(["PE"]), q=dict(search=.5, model=.5), novel=0.)
+    r = dict(search=np.array([[0., 5.]]), model=np.array([[0., 5.]]), top=np.ones(1))
+    assert len(cal.decide(r, classes=c)[2]) == 1
+
+
+def test_powder_and_single_crystal_stay_apart(tmp_path):
+    from ident.identify import read_powder
+    x = np.arange(10, 80, .1); body = "\n".join(f"{a:.2f} {100 + 900 * np.exp(-.5 * ((a - 40) / .1) ** 2):.1f}" for a in x)
+    for n in ("a.xy", "a.cif", "a.hkl"):
+        (tmp_path / n).write_text(body)
+    assert len(read_powder(tmp_path / "a.xy")[0]) == len(x)
+    for n in ("a.cif", "a.hkl"):
+        with pytest.raises(ValueError, match="single-crystal"):
+            read_powder(tmp_path / n)
+
+
+def test_powder_axis_goes_to_copper():
+    from ident.powder import CU, to_copper
+    t, ok = to_copper([20., 60.], CU)
+    assert np.allclose(t, [20, 60]) and ok.all()
+    t, _ = to_copper([2 * np.degrees(np.arcsin(.71073 / 2 / 2.0))], .71073)          # a 2 angstrom spacing seen with molybdenum
+    assert np.isclose(t[0], 2 * np.degrees(np.arcsin(CU / 4)))
+
+
+def test_powder_scores_hold_no_single_crystal():
+    s = pd.read_csv(ROOT / "results/powder_summary.csv"); a = s[s.group == "all"]
+    k = pd.read_csv(ROOT / "data/diffraction_type.csv")
+    assert set(k.method) == {"powder", "not stated", "grazing incidence"} and (a.named_right <= a.named).all()

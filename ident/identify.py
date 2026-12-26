@@ -1,12 +1,12 @@
 """Identify a material from whatever measurements a case has.
 
   python -m ident.identify --ir sample_ftir.csv --raman sample_raman.txt --dsc run.csv --rate 10 --mass 5.2 --exo down
-  python -m ident.identify --xrd pattern.xy --json
-  python -m ident.identify --xrd steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5
+  python -m ident.identify --powder pattern.xy --json
+  python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5
   python -m ident.identify --gcms product.txt --c13 "14.1 60.4 171.1" --solvent CDCl3
 
-Files are two columns, axis then value, with any header, separator or decimal comma. Infrared and Raman in cm-1, reflectance in nm, DSC and TGA in degC, XRD in
-degrees 2theta for Cu K-alpha unless --tube or --wavelength says otherwise. The answer is a ranked list with probabilities, proportions when an infrared spectrum reads as a mixture, ABSTAIN, or
+Files are two columns, axis then value, with any header, separator or decimal comma. Infrared and Raman in cm-1, reflectance in nm, DSC and TGA in degC, powder
+diffraction in degrees 2theta for Cu K-alpha unless --tube or --wavelength says otherwise. Single-crystal diffraction is another technique and is not read. The answer is a ranked list with probabilities, proportions when an infrared spectrum reads as a mixture, ABSTAIN, or
 CONFLICT with the measurement to repeat.
 """
 import argparse, json, pickle, re, sys
@@ -42,6 +42,16 @@ def read_file(path):
     return np.array(rows).T
 
 
+SINGLE_CRYSTAL = {".cif", ".hkl", ".fcf", ".ins", ".res", ".p4p", ".mtz"}
+
+
+def read_powder(path):
+    """A powder pattern. Structure and reflection files belong to single-crystal diffraction, a separate technique, and are refused instead of being read as a curve."""
+    if Path(path).suffix.lower() in SINGLE_CRYSTAL:
+        raise ValueError(f"{path}: this looks like single-crystal diffraction, which is a separate technique and is not read here. --powder takes intensity against 2theta")
+    return read_file(path)
+
+
 def infrared_kind(y, kind="auto"):
     """Per cent transmittance has a high floor near 100 with bands pointing down. Fractions of 1 are brought to per cent."""
     if kind == "auto":
@@ -67,7 +77,7 @@ class Identifier:
         f, cal = c["fitted"], c["cal"]
         r = f.raw(X[None], M[None], Z)
         m = fusion.METHOD[name]
-        _, _, _, _, new = cal.decide(r, m)
+        _, _, _, _, new = cal.decide(r, m, classes=f.classes)
         P, S = nitrile.reweigh(cal.proba(r, m), f.classes, name, line), nitrile.reweigh(cal.proba(r, "search"), f.classes, name, line)[0]
         best, size = P.argmax(1), (1 - P <= cal.q[m]).sum(1)
         ans = (size == 1) & ~new & ~thin(f.classes, best)
@@ -429,7 +439,7 @@ def show(r):
     for q in r.get("next", []):
         L.append(f"  measure next: {q['measure']}. {q['why'][0].upper()}{q['why'][1:]}.")
     for k, a in r["per_channel"].items():
-        L.append(f"\n{k}: {a['answer']}" + (f" ({a['reason']})" if a.get("reason") else ""))
+        L.append(f"\n{dict(xrd='powder diffraction').get(k, k)}: {a['answer']}" + (f" ({a['reason']})" if a.get("reason") else ""))
         if a.get("ranked"):
             L.append("  model:  " + ", ".join(f"{c} {p:.0%}" for c, p in a["ranked"][:3]))
             L.append("  search: " + ", ".join(f"{c} r={p}" for c, p in a["library_search"]))
@@ -464,8 +474,9 @@ def show(r):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    for f in ("ir", "raman", "reflectance", "dsc", "tga", "xrd"):
+    for f in ("ir", "raman", "reflectance", "dsc", "tga"):
         p.add_argument("--" + f, metavar="FILE")
+    p.add_argument("--powder", "--xrd", dest="xrd", metavar="FILE", help="powder diffraction pattern: degrees 2theta and counts. --xrd is the older name. Does not read single-crystal data")
     p.add_argument("--ir-kind", choices=("auto", "absorbance", "transmittance", "reflectance"), default="auto", help="reflectance: light mirrored off a surface; it is converted first (Kramers-Kronig)")
     p.add_argument("--components", help="materials known to be in the sample, for example PE,PP; the infrared shares are then fitted for these alone")
     p.add_argument("--elements", help="the main elements of the sample, for example Ti,O (from EDS or XRF); without them a diffraction pattern gives candidates and no name")
@@ -483,8 +494,8 @@ def main(argv=None):
     p.add_argument("--sims", metavar="LIST", help="ToF-SIMS spectrum of positive ions: nominal mass and height")
     p.add_argument("--density", type=float, help="g/cm3; weighs the shortlist of a plastic again"); p.add_argument("--chns", metavar="LIST", help="elemental analysis in weight per cent, for example C=85.6,H=14.4,N=0; also weighs the shortlist again")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
-    p.add_argument("--metal", action="store_true", help="the sample is a metal or alloy: --xrd then fits the cell freely. Assumed when all --elements are metals")
-    p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --xrd")
+    p.add_argument("--metal", action="store_true", help="the sample is a metal or alloy: --powder then fits the cell freely. Assumed when all --elements are metals")
+    p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --powder")
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
     a = p.parse_args(argv)
@@ -494,7 +505,9 @@ def main(argv=None):
     composition = read_composition(a.composition) if a.composition else None
     a.elements = a.elements or (",".join(sorted(composition)) if composition else None)
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
-    files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga, xrd=a.xrd).items() if v}
+    files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga).items() if v}
+    if a.xrd:
+        files["xrd"] = read_powder(a.xrd)
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
     met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source))

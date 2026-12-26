@@ -54,7 +54,7 @@ def confusions(c, r, n=5, without=None):
         return "No confusions."
     g = p.groupby(["y", "model_label"]).agg(records=("y", "size"), specimens=("specimen", "nunique"), sources=("source", lambda v: ", ".join(f"`{s}`" for s in sorted(set(v))))).reset_index()
     g = g.sort_values(["records", "specimens"], ascending=False).head(n)
-    return md([(a.y, a.model_label, a.records, a.specimens, a.sources, T.cause(c, a.y, a.model_label, a.sources)) for a in g.itertuples()], ["True", "Called", "Records", "Specimens", "Source", "Physical cause"])
+    return md([(a.y, a.model_label, a.records, a.specimens, a.sources, T.cause(c, a.y, a.model_label, a.sources, a.specimens)) for a in g.itertuples()], ["True", "Called", "Records", "Specimens", "Source", "Physical cause"])
 
 
 def band_table(c):
@@ -95,28 +95,38 @@ def versions():
     lab = {"search": "Library search, right if forced", "model": "Trained model, right if forced", "answers": "Answers", "right when it answers": "Right when it answers", "wrong names": "Wrong names", "materials it may not name: names one anyway": "Materials it may not name: names one anyway"}
     f = lambda a, v: "n/a" if v != v else f"{int(v)}" if a.what == "wrong names" else P(v)
     return md([(NAMES[a.channel], lab[a.what], f"{a.records:,} / {a.sources}", f(a, a.old), f(a, a.new) + (f" ({100 * a.gain_lo:+.1f} to {100 * a.gain_hi:+.1f} points)" if a.gain_lo == a.gain_lo else "")) for a in t.itertuples()],
-              ["Channel", "What", "Records / sources", "Version 3", "Version 4 (95 % interval of the change)"])
+              ["Channel", "What", "Records / sources", "Version 4", "Version 5 (95 % interval of the change)"])
 
 
 def version4():
-    """The new laboratories, the labels taken out, the grade step and the nitrile line."""
+    """The new laboratories, the labels corrected, the grade step and the nitrile line."""
     from .grades import table as grades
     from .nitrile import table as line
     from .version4 import table as look
-    t = pd.read_csv(ROOT / "results/version4_look.csv")
+    named, what = lambda v: ~v.answer.isin(["ABSTAIN", "CONFLICT"]), {"infrared": "Infrared", "raman": "Raman", "dsc": "DSC", "tga": "TGA", "infrared + dsc": "Infrared with DSC"}
+    t = pd.read_csv(ROOT / "results/version5_look.csv")
+    t = t[t.channel.notna()]
     q = look(t)
-    q = q[q.taught > 0]
-    k, u = t[(t.channel == "infrared") & (t.taught == True)], t[(t.channel == "infrared") & (t.taught == False) & ~t.mixed.astype(bool)]
-    h = t[(t.channel == "dsc") & (t.taught == True)]
-    named = lambda v: v.answer != "ABSTAIN"
-    out = dict(look=md([({"infrared": "Infrared", "dsc": "DSC", "tga": "TGA", "infrared + dsc": "Infrared with DSC"}[r.channel], f"`{r.source}`", r.taught, "" if "+" in r.channel else P(r.search_first), P(r["first"]), P(r.five), r.named, r.right) for _, r in q.iterrows()],
-                        ["Measurement", "New source", "Spectra", "Search, right one first", "Model, right one first", "In the first five", "Named", "Right when named"]),
-               lk_n=len(k), lk_named=int(named(k).sum()), lk_right=int((k.answer == k.y).sum()), lk_src=k.source.nunique(), lk_s=P((k.search == k.y).mean()), lk_m=P((k["rank"] == 1).mean()), lk_dm=P((h["rank"] == 1).mean()), lk_ds=P((h.search == h.y).mean()), lk_u=len(u), lk_un=int(named(u).sum()))
-    d = pd.read_csv(ROOT / "data/label_doubts.csv")
-    c = d.groupby(["source", "label"]).size()
+    q = q[(q.taught > 0) & ~q.channel.str.contains("+", regex=False)]
+    out = dict(look=md([(what[r.channel], f"`{r.source}`", r.taught, P(r.search_first), P(r["first"]), P(r.five), r.named, r.right) for _, r in q.iterrows()],
+                       ["Measurement", "New source", "Spectra", "Search, right one first", "Model, right one first", "In the first five", "Named", "Right when named"]))
+    fair, pure = t[(t.taught == True) & (t.source != "asr_ftir")], t[(t.taught == False) & ~t.mixed.astype(bool) & t.channel.isin(["infrared", "raman"])]
+    for k, c in (("ir", "infrared"), ("ra", "raman"), ("ds", "dsc")):
+        v = fair[fair.channel == c]
+        out |= {f"{k}5_n": f"{len(v):,}", f"{k}5_src": v.source.nunique(), f"{k}5_named": int(named(v).sum()), f"{k}5_right": int((v.answer == v.y).sum()), f"{k}5_s": P((v.search == v.y).mean()), f"{k}5_m": P((v["rank"] == 1).mean()), f"{k}5_five": P((v["rank"] <= 5).mean())}
+    out["nano_n"] = int(((fair.channel == "raman") & (fair.source == "nanoplastics_raman")).sum())
+    old = pd.read_csv(ROOT / "results/version4_look.csv")
+    old = old[(old.channel == "infrared") & (old.taught == True)]
+    out |= dict(un5=len(pure), un5_named=int(named(pure).sum()), lk_n=len(old), lk_named=int(named(old).sum()), lk_right=int((old.answer == old.y).sum()))
+    ramps = t[(t.channel == "dsc") & (t.material == "HDPE") & (t.segment == "heating") & ~t.mixed.astype(bool)]
+    out |= dict(hd5=len(ramps), hd5_right=int(ramps.grade_hint.map(lambda v: json.loads(v)["PE"] == "HDPE").sum()), hd5_src=ramps.source.nunique())
+    lean = t[(t.channel == "infrared") & t.material.isin(["HDPE", "LDPE"])]
+    said = lean[lean.grade_hint.isin(['"HDPE"', '"LDPE or LLDPE"'])]
+    out |= dict(le5=len(lean), le5_said=len(said), le5_right=int((said.grade_hint.str.contains("LDPE or") == (said.material == "LDPE")).sum()))
+    d = pd.read_csv(ROOT / "data/label_proposals.csv")
     ring, nit = d.reason.str.contains("ring"), d.reason.str.contains("nitrile")
-    out |= dict(doubts=len(d), doubt_text=f"{int(ring.sum())} are labelled PS and lack the ring line of styrene at 698 cm-1; many are plain polypropylene. {int(nit.sum())} are labelled PS or PVC and show the nitrile line of ABS or SAN. "
-                + f"{int(c['ftir_plastics'].sum())} come from `ftir_plastics` ({c['ftir_plastics', 'PS']} of its 558 PS spectra and {c['ftir_plastics', 'PVC']} of its 700 PVC spectra) and {int(c['ftir_platereader'].sum())} from `ftir_platereader`.")
+    out |= dict(doubts=len(d), doubt_text=f"{int(ring.sum())} were labelled PS and lack the ring line of styrene at 698 cm-1. {int(nit.sum())} were labelled PS or PVC and show the nitrile line of ABS or SAN. "
+                + f"{int((d.source == 'ftir_plastics').sum())} come from `ftir_plastics` and {int((d.source == 'ftir_platereader').sum())} from `ftir_platereader`.")
     g = grades(pd.read_csv(ROOT / "results/grades.csv"))
     out["grades"] = md([(r.read_from.replace("infrared", "Infrared").replace("raman", "Raman"), {"PE": "HDPE or LDPE/LLDPE", "PA": "PA6 or PA66", "PET": "PET or PBT"}[r.family], r.part, f"{r.records:,} / {r.laboratories}", P(r.right_if_forced), P(r.says), P(r.right_when_it_says)) for r in g.itertuples()],
                        ["Read from", "Question", "Tested on", "Records / laboratories", "Right if forced", "Says", "Right when it says"])
@@ -172,6 +182,24 @@ def new_routes():
                 phase=md(rows, ["Question", "Patterns", "Number", "Answered", "Right", "Near relative", "Best guess right", "Right one in the first five"]), lib_n=f"{pq.read_metadata(ROOT / 'corpus/tables/xrd_library_SIMULATED.parquet').num_rows:,}",
                 kv_ir=int((k.property == "band_infrared").sum()), kv_ra=int((k.property == "band_raman").sum()), kv_tm=int((k.property == "Tm").sum()), kv_tg=int((k.property == "Tg").sum()), kv_tm_ok=int(st("Tm").sum()), kv_tg_ok=int(st("Tg").sum()),
                 th_n=len(th), th_a=int((th.answer != "ABSTAIN").sum()), eds_n=int(e.spectra.sum()), xrd_n=len(f), fit_n=int((f.answer != "ABSTAIN").sum()))
+
+
+def powder():
+    """Powder diffraction beside the other techniques, from ident/powder.py."""
+    s = pd.read_csv(ROOT / "results/powder_summary.csv"); i = json.loads((ROOT / "results/powder_info.json").read_text())
+    c = lambda v, n: "" if v != v else f"{P(v / n)}"
+    route = {("mineral or compound", "lines"): "phase search, pattern alone", ("mineral or compound", "elements"): "phase search, pattern and elements", ("main structure of a metal", "lines"): "free cell fit, pattern alone",
+             ("named class", "search"): "library search", ("named class", "model"): "trained model"}
+    row = lambda a: (f"{a.patterns} / {a.sources}", c(a["first"], a.patterns), c(a.in_5, a.patterns), c(a.in_10, a.patterns), a.named, a.named_right)
+    q = s[s.group == "all"]; g = s[s.group != "all"]
+    head = ["Patterns / sources", "Right one first", "In the first five", "In the first ten", "Named", "Right when named"]
+    out = dict(pw_all=md([(a.question, route[a.question, a.route], *row(a)) for _, a in q.iterrows()], ["Question", "Read by", *head]),
+               pw_split=md([(a.question, route[a.question, a.route], a.group, *row(a)) for _, a in g.iterrows()], ["Question", "Read by", "Group", *head]))
+    n = pd.DataFrame(i["records"]).groupby("method").n.sum()
+    for (k, r), t in q.set_index(["question", "route"]).iterrows():
+        k = {"mineral or compound": "min", "main structure of a metal": "met", "named class": "cls"}[k] + "_" + r[:3]
+        out |= {f"pw_{k}_{v}": int(t[v]) for v in ("patterns", "sources", "named", "named_right")} | {f"pw_{k}_{v}": c(t[v], t.patterns) for v in ("first", "in_5", "in_10")}
+    return out | dict(pw_n=f"{int(n.sum()):,}", pw_powder=f"{int(n['powder']):,}", pw_not=int(n["not stated"]), pw_graz=int(n.get("grazing incidence", 0)), pw_classes=", ".join(i["classes"]), pw_min_ele_wrong=out["pw_min_ele_named"] - out["pw_min_ele_named_right"])
 
 
 def miller():
@@ -346,6 +374,9 @@ def main(seed=0):
     blocks |= dict(gate_cut=P(g["second_share_above"]), gate=md([("pure, as recorded" if r["kind"] != "SYNTHETIC" else "pure, through the SYNTHETIC distortions" if not r["fraction"] else f"SYNTHETIC blend, {100 * r['fraction']:.0f} % minor", r["spectra"], P(r["both"]), P(r["sure"])) for r in sorted(g["rates"], key=lambda r: (r["kind"] == "SYNTHETIC", r["fraction"]))],
                       ["Spectrum", "Spectra", "Tool says mixture", "Tool names one material"]))
     blocks["versions"] = versions()
+    v = pd.read_csv(ROOT / "results/versions.csv")
+    blocks["old_ir_wrong"] = int(v[(v.channel == "infrared") & (v.what == "wrong names")].old.iloc[0])
+    blocks["new_ir_wrong"] = int(v[(v.channel == "infrared") & (v.what == "wrong names")].new.iloc[0])
     blocks |= version4()
     blocks["readout"], u = readout_table(seed)
     H = {c: r["held_out"] for c, r in R.items()}
@@ -357,7 +388,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= techniques() | more_numbers() | metals() | seeds() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= powder() | techniques() | more_numbers() | metals() | seeds() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

@@ -1,55 +1,55 @@
 sources,pair,used,materials,cases,first,first_lo,first_hi,three,five,answered,right_when_answered,conflicts
-all,infrared + raman,infrared,15,1500,0.7853,0.7185,0.8373,0.8207,0.8387,0.7627,0.9886,0.0
-all,infrared + raman,raman,15,1500,0.8087,0.7449,0.8521,0.8907,0.912,0.828,0.9138,0.0
-all,infrared + raman,infrared + raman,15,1500,0.9087,0.8651,0.9495,0.976,0.9773,0.89,0.9588,0.0787
-all,infrared + reflectance,infrared,6,600,0.925,0.8832,0.9902,0.96,0.9667,0.8917,0.9907,0.0
-all,infrared + reflectance,reflectance,6,600,0.6467,0.5632,0.7438,0.7833,0.8333,0.0,,0.0
-all,infrared + reflectance,infrared + reflectance,6,600,0.9517,0.9063,0.9968,0.9933,0.9933,0.96,0.9688,0.0
-all,infrared + dsc,infrared,7,700,0.8586,0.7654,0.9573,0.8657,0.8843,0.8614,0.9917,0.0
-all,infrared + dsc,dsc,7,700,0.5543,0.4939,0.5943,0.9957,1.0,0.48,0.7381,0.0
-all,infrared + dsc,infrared + dsc,7,700,0.94,0.8999,0.9859,0.9957,0.9957,0.8871,0.9775,0.0086
-all,raman + reflectance,raman,6,600,0.86,0.7965,0.9473,0.9467,0.9833,0.79,0.9641,0.0
-all,raman + reflectance,reflectance,6,600,0.66,0.5428,0.7375,0.7883,0.8333,0.0,,0.0
-all,raman + reflectance,raman + reflectance,6,600,0.9433,0.8933,0.9933,0.99,1.0,0.7667,0.9717,0.0
-all,raman + dsc,raman,7,700,0.86,0.7886,0.9287,0.9157,0.95,0.8214,0.9739,0.0
-all,raman + dsc,dsc,7,700,0.5543,0.5029,0.5943,0.9957,1.0,0.46,0.7298,0.0
-all,raman + dsc,raman + dsc,7,700,0.9386,0.8797,0.9829,0.9757,1.0,0.7586,0.9944,0.0014
-all,reflectance + dsc,reflectance,3,300,0.84,0.713,0.9207,0.8967,1.0,0.0,,0.0
-all,reflectance + dsc,dsc,3,300,0.78,0.673,0.9067,1.0,1.0,0.6967,0.7799,0.0
-all,reflectance + dsc,reflectance + dsc,3,300,0.9233,0.88,0.9733,1.0,1.0,0.4833,0.9862,0.0
-without the two odd sources,infrared + raman,infrared,13,1300,0.9031,0.8522,0.9512,0.9431,0.9523,0.8846,0.9835,0.0
-without the two odd sources,infrared + raman,raman,13,1300,0.8069,0.7922,0.8585,0.8977,0.9131,0.8731,0.9004,0.0
-without the two odd sources,infrared + raman,infrared + raman,13,1300,0.9069,0.8722,0.9477,0.9846,0.9869,0.9085,0.9517,0.0738
-without the two odd sources,infrared + reflectance,infrared,6,600,0.9617,0.9133,0.9933,0.995,0.9967,0.93,0.9928,0.0
-without the two odd sources,infrared + reflectance,reflectance,6,600,0.6533,0.5565,0.7635,0.7833,0.8333,0.0,,0.0
-without the two odd sources,infrared + reflectance,infrared + reflectance,6,600,0.9633,0.9133,0.9933,0.9983,0.9983,0.975,0.9778,0.0017
-without the two odd sources,infrared + dsc,infrared,6,600,0.99,0.9698,1.0,0.995,0.9967,0.9933,0.9966,0.0
-without the two odd sources,infrared + dsc,dsc,6,600,0.6483,0.5698,0.6933,0.9983,1.0,0.5683,0.7507,0.0
-without the two odd sources,infrared + dsc,infrared + dsc,6,600,0.995,0.9765,1.0,0.9967,0.9967,0.995,0.9983,0.0
-without the two odd sources,raman + reflectance,raman,6,600,0.91,0.8698,0.9733,0.9767,1.0,0.9167,0.9655,0.0
-without the two odd sources,raman + reflectance,reflectance,6,600,0.67,0.5698,0.7537,0.7883,0.8333,0.0,,0.0
-without the two odd sources,raman + reflectance,raman + reflectance,6,600,0.96,0.9298,1.0,0.9967,1.0,0.825,0.9737,0.0
-without the two odd sources,raman + dsc,raman,7,700,0.9229,0.874,0.9886,0.9471,0.9671,0.9357,0.9771,0.0
-without the two odd sources,raman + dsc,dsc,7,700,0.5471,0.5056,0.5973,0.9986,1.0,0.4857,0.7294,0.0
-without the two odd sources,raman + dsc,raman + dsc,7,700,0.9543,0.9056,0.9973,0.97,1.0,0.86,0.9983,0.0014
-without the two odd sources,reflectance + dsc,reflectance,3,300,0.84,0.713,0.9207,0.8967,1.0,0.0,,0.0
-without the two odd sources,reflectance + dsc,dsc,3,300,0.78,0.673,0.9067,1.0,1.0,0.6967,0.7799,0.0
-without the two odd sources,reflectance + dsc,reflectance + dsc,3,300,0.9233,0.88,0.9733,1.0,1.0,0.4833,0.9862,0.0
-without EVA,infrared + raman,infrared,14,1400,0.7507,0.6756,0.8415,0.7864,0.8071,0.7329,0.9776,0.0
-without EVA,infrared + raman,raman,14,1400,0.8729,0.8271,0.9087,0.9507,0.9743,0.8471,0.9722,0.0
-without EVA,infrared + raman,infrared + raman,14,1400,0.95,0.9156,0.9801,0.9721,0.9736,0.93,0.9716,0.0414
-without EVA,infrared + reflectance,infrared,6,600,0.925,0.8832,0.9902,0.96,0.9667,0.8917,0.9907,0.0
-without EVA,infrared + reflectance,reflectance,6,600,0.6467,0.5632,0.7438,0.7833,0.8333,0.0,,0.0
-without EVA,infrared + reflectance,infrared + reflectance,6,600,0.9517,0.9063,0.9968,0.9933,0.9933,0.96,0.9688,0.0
-without EVA,infrared + dsc,infrared,7,700,0.8586,0.7654,0.9573,0.8657,0.8843,0.8614,0.9917,0.0
-without EVA,infrared + dsc,dsc,7,700,0.5543,0.4939,0.5943,0.9957,1.0,0.48,0.7381,0.0
-without EVA,infrared + dsc,infrared + dsc,7,700,0.94,0.8999,0.9859,0.9957,0.9957,0.8871,0.9775,0.0086
-without EVA,raman + reflectance,raman,6,600,0.86,0.7965,0.9473,0.9467,0.9833,0.79,0.9641,0.0
-without EVA,raman + reflectance,reflectance,6,600,0.66,0.5428,0.7375,0.7883,0.8333,0.0,,0.0
-without EVA,raman + reflectance,raman + reflectance,6,600,0.9433,0.8933,0.9933,0.99,1.0,0.7667,0.9717,0.0
-without EVA,raman + dsc,raman,7,700,0.86,0.7886,0.9287,0.9157,0.95,0.8214,0.9739,0.0
-without EVA,raman + dsc,dsc,7,700,0.5543,0.5029,0.5943,0.9957,1.0,0.46,0.7298,0.0
-without EVA,raman + dsc,raman + dsc,7,700,0.9386,0.8797,0.9829,0.9757,1.0,0.7586,0.9944,0.0014
-without EVA,reflectance + dsc,reflectance,3,300,0.84,0.713,0.9207,0.8967,1.0,0.0,,0.0
-without EVA,reflectance + dsc,dsc,3,300,0.78,0.673,0.9067,1.0,1.0,0.6967,0.7799,0.0
-without EVA,reflectance + dsc,reflectance + dsc,3,300,0.9233,0.88,0.9733,1.0,1.0,0.4833,0.9862,0.0
+all,infrared + raman,infrared,15,1500,0.832,0.7836,0.8707,0.88,0.8827,0.8393,0.9722,0.0
+all,infrared + raman,raman,15,1500,0.8387,0.7986,0.864,0.9,0.9173,0.8967,0.8833,0.0
+all,infrared + raman,infrared + raman,15,1500,0.952,0.9227,0.9801,0.9927,0.994,0.9253,0.9834,0.0527
+all,infrared + reflectance,infrared,6,600,0.9133,0.8565,0.9667,0.9833,0.99,0.9433,0.9452,0.0
+all,infrared + reflectance,reflectance,6,600,0.645,0.5898,0.7368,0.7833,0.8333,0.0,,0.0
+all,infrared + reflectance,infrared + reflectance,6,600,0.9167,0.8765,0.9737,0.995,0.995,0.945,0.9471,0.0033
+all,infrared + dsc,infrared,7,700,0.9771,0.9137,0.9943,0.9771,0.9771,0.9757,1.0,0.0
+all,infrared + dsc,dsc,7,700,0.5714,0.4656,0.6716,1.0,1.0,0.5114,0.8464,0.0
+all,infrared + dsc,infrared + dsc,7,700,0.9843,0.9371,1.0,1.0,1.0,0.9771,0.9985,0.0043
+all,raman + reflectance,raman,6,600,0.865,0.7832,0.9105,0.9583,0.9733,0.88,0.9337,0.0
+all,raman + reflectance,reflectance,6,600,0.6633,0.5397,0.7807,0.7867,0.8333,0.0,,0.0
+all,raman + reflectance,raman + reflectance,6,600,0.93,0.8733,0.9702,0.9883,1.0,0.805,0.9669,0.0
+all,raman + dsc,raman,7,700,0.8714,0.8253,0.92,0.9357,0.9714,0.85,0.9496,0.0
+all,raman + dsc,dsc,7,700,0.5743,0.4686,0.6631,1.0,1.0,0.49,0.828,0.0
+all,raman + dsc,raman + dsc,7,700,0.9429,0.9143,0.9771,0.9986,0.9986,0.7371,0.9942,0.0
+all,reflectance + dsc,reflectance,3,300,0.8333,0.713,0.9207,0.8967,1.0,0.0,,0.0
+all,reflectance + dsc,dsc,3,300,0.8533,0.7593,0.9607,1.0,1.0,0.5567,0.9401,0.0
+all,reflectance + dsc,reflectance + dsc,3,300,0.9367,0.9067,0.9867,1.0,1.0,0.5333,0.9875,0.0
+without the two odd sources,infrared + raman,infrared,14,1400,0.9157,0.8854,0.9574,0.9693,0.97,0.9186,0.972,0.0
+without the two odd sources,infrared + raman,raman,14,1400,0.8421,0.8014,0.8744,0.9,0.9207,0.93,0.8702,0.0
+without the two odd sources,infrared + raman,infrared + raman,14,1400,0.9521,0.9214,0.9886,0.9929,0.995,0.9293,0.9854,0.0521
+without the two odd sources,infrared + reflectance,infrared,6,600,0.9233,0.8867,0.9702,0.995,0.995,0.9483,0.9508,0.0
+without the two odd sources,infrared + reflectance,reflectance,6,600,0.6533,0.5498,0.7467,0.7833,0.8333,0.0,,0.0
+without the two odd sources,infrared + reflectance,infrared + reflectance,6,600,0.925,0.8933,0.9702,0.9967,0.9967,0.9483,0.9508,0.0
+without the two odd sources,infrared + dsc,infrared,7,700,0.9957,0.9799,1.0,0.9971,0.9971,0.9929,0.9986,0.0
+without the two odd sources,infrared + dsc,dsc,7,700,0.5743,0.474,0.6659,1.0,1.0,0.5171,0.837,0.0
+without the two odd sources,infrared + dsc,infrared + dsc,7,700,0.9957,0.9829,1.0,1.0,1.0,0.9943,0.9986,0.0
+without the two odd sources,raman + reflectance,raman,6,600,0.8933,0.8467,0.9368,0.9667,0.975,0.9267,0.9442,0.0
+without the two odd sources,raman + reflectance,reflectance,6,600,0.665,0.5733,0.7673,0.7883,0.8333,0.0,,0.0
+without the two odd sources,raman + reflectance,raman + reflectance,6,600,0.9283,0.893,0.9768,0.9933,0.9967,0.8317,0.9579,0.0
+without the two odd sources,raman + dsc,raman,7,700,0.8914,0.8656,0.9516,0.9443,0.9657,0.9086,0.956,0.0
+without the two odd sources,raman + dsc,dsc,7,700,0.5643,0.4539,0.6604,1.0,1.0,0.5,0.8371,0.0
+without the two odd sources,raman + dsc,raman + dsc,7,700,0.9457,0.9284,0.9886,0.9986,0.9986,0.81,0.9965,0.0
+without the two odd sources,reflectance + dsc,reflectance,3,300,0.8333,0.713,0.9207,0.8967,1.0,0.0,,0.0
+without the two odd sources,reflectance + dsc,dsc,3,300,0.8533,0.7593,0.9607,1.0,1.0,0.5567,0.9401,0.0
+without the two odd sources,reflectance + dsc,reflectance + dsc,3,300,0.9367,0.9067,0.9867,1.0,1.0,0.5333,0.9875,0.0
+without EVA,infrared + raman,infrared,14,1400,0.8186,0.7756,0.8659,0.8686,0.8693,0.8264,0.9672,0.0
+without EVA,infrared + raman,raman,14,1400,0.8907,0.8528,0.9215,0.9457,0.97,0.8857,0.95,0.0
+without EVA,infrared + raman,infrared + raman,14,1400,0.9729,0.9514,0.9944,0.9907,0.9943,0.945,0.9856,0.0279
+without EVA,infrared + reflectance,infrared,6,600,0.9133,0.8565,0.9667,0.9833,0.99,0.9433,0.9452,0.0
+without EVA,infrared + reflectance,reflectance,6,600,0.645,0.5898,0.7368,0.7833,0.8333,0.0,,0.0
+without EVA,infrared + reflectance,infrared + reflectance,6,600,0.9167,0.8765,0.9737,0.995,0.995,0.945,0.9471,0.0033
+without EVA,infrared + dsc,infrared,7,700,0.9771,0.9137,0.9943,0.9771,0.9771,0.9757,1.0,0.0
+without EVA,infrared + dsc,dsc,7,700,0.5714,0.4656,0.6716,1.0,1.0,0.5114,0.8464,0.0
+without EVA,infrared + dsc,infrared + dsc,7,700,0.9843,0.9371,1.0,1.0,1.0,0.9771,0.9985,0.0043
+without EVA,raman + reflectance,raman,6,600,0.865,0.7832,0.9105,0.9583,0.9733,0.88,0.9337,0.0
+without EVA,raman + reflectance,reflectance,6,600,0.6633,0.5397,0.7807,0.7867,0.8333,0.0,,0.0
+without EVA,raman + reflectance,raman + reflectance,6,600,0.93,0.8733,0.9702,0.9883,1.0,0.805,0.9669,0.0
+without EVA,raman + dsc,raman,7,700,0.8714,0.8253,0.92,0.9357,0.9714,0.85,0.9496,0.0
+without EVA,raman + dsc,dsc,7,700,0.5743,0.4686,0.6631,1.0,1.0,0.49,0.828,0.0
+without EVA,raman + dsc,raman + dsc,7,700,0.9429,0.9143,0.9771,0.9986,0.9986,0.7371,0.9942,0.0
+without EVA,reflectance + dsc,reflectance,3,300,0.8333,0.713,0.9207,0.8967,1.0,0.0,,0.0
+without EVA,reflectance + dsc,dsc,3,300,0.8533,0.7593,0.9607,1.0,1.0,0.5567,0.9401,0.0
+without EVA,reflectance + dsc,reflectance + dsc,3,300,0.9367,0.9067,0.9867,1.0,1.0,0.5333,0.9875,0.0

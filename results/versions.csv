@@ -1,25 +1,25 @@
 channel,what,records,sources,old,new,gain_lo,gain_hi
-infrared,search,3304,41,0.8154,0.8175,0.0,0.006
-infrared,model,3304,41,0.7564,0.7558,-0.007,0.0105
-infrared,answers,3304,41,0.7161,0.747,,
-infrared,right when it answers,3304,41,0.9882,0.985,,
-infrared,wrong names,3304,41,28.0,37.0,,
-infrared,materials it may not name: names one anyway,927,37,0.2039,0.2643,,
-raman,search,462,7,0.6797,0.6883,0.0,0.0197
-raman,model,462,7,0.7468,0.7511,-0.0221,0.0292
-raman,answers,462,7,0.4784,0.4805,,
-raman,right when it answers,462,7,0.9955,0.9955,,
-raman,wrong names,462,7,1.0,1.0,,
-raman,materials it may not name: names one anyway,1168,8,0.0848,0.1053,,
-reflectance,search,41,3,0.7805,0.7805,0.0,0.0
-reflectance,model,41,3,0.6585,0.7073,0.0,0.125
-reflectance,answers,41,3,0.2927,0.4146,,
-reflectance,right when it answers,41,3,1.0,0.9412,,
-reflectance,wrong names,41,3,0.0,1.0,,
-reflectance,materials it may not name: names one anyway,1357,2,0.0007,0.0228,,
-dsc,search,98,12,0.602,0.7041,0.049,0.1651
-dsc,model,98,12,0.7449,0.7755,-0.0108,0.0745
-dsc,answers,98,12,0.0,0.0408,,
-dsc,right when it answers,98,12,,1.0,,
-dsc,wrong names,98,12,0.0,0.0,,
-dsc,materials it may not name: names one anyway,39,12,0.0,0.0,,
+infrared,search,3335,47,0.8192,0.821,0.0006,0.0045
+infrared,model,3335,47,0.758,0.776,-0.0005,0.0566
+infrared,answers,3335,47,0.7493,0.752,,
+infrared,right when it answers,3335,47,0.9852,0.9896,,
+infrared,wrong names,3335,47,37.0,26.0,,
+infrared,materials it may not name: names one anyway,932,40,0.2639,0.279,,
+raman,search,490,8,0.6918,0.6755,-0.0327,0.0
+raman,model,490,8,0.751,0.7673,-0.0077,0.0393
+raman,answers,490,8,0.5041,0.502,,
+raman,right when it answers,490,8,0.9798,0.9878,,
+raman,wrong names,490,8,5.0,3.0,,
+raman,materials it may not name: names one anyway,1168,8,0.1053,0.083,,
+reflectance,search,42,3,0.7619,0.7619,0.0,0.0
+reflectance,model,42,3,0.6905,0.6905,0.0,0.0
+reflectance,answers,42,3,0.4048,0.4048,,
+reflectance,right when it answers,42,3,0.9412,0.9412,,
+reflectance,wrong names,42,3,1.0,1.0,,
+reflectance,materials it may not name: names one anyway,1357,2,0.0228,0.0228,,
+dsc,search,120,16,0.625,0.625,0.0,0.0
+dsc,model,120,16,0.775,0.7917,-0.0323,0.0684
+dsc,answers,120,16,0.0333,0.0417,,
+dsc,right when it answers,120,16,1.0,1.0,,
+dsc,wrong names,120,16,0.0,0.0,,
+dsc,materials it may not name: names one anyway,57,14,0.0,0.0,,

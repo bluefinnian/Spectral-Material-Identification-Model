@@ -1,8 +1,11 @@
-"""The laboratories corpus version 4 added, looked at once with the tool as it was delivered on version 3: python -m ident.version4 models/identify_v3.pkl
+"""The laboratories a corpus version added, looked at once with the tool as it was delivered on the version before:
+python -m ident.version4 models/identify_v3.pkl 4  -> results/version4_look.csv
+python -m ident.version4 models/identify_v4.pkl 5  -> results/version5_look.csv
 
 Set before looking: only sources nobody had scored (new_by_laboratory.csv); the tool's own thresholds; PE grades, nylons and polystyrene with rubber count as one class each,
 as the tool names them; blends are kept apart and only show what the tool does with them. A pair is an infrared spectrum and a DSC ramp of the same material and laboratory,
-only where the source gives them the same sample name.
+only where the source gives them the same sample name. Version 5: records whose label the corpus itself does not trust are skipped, and asr_ftir is shown apart, because its
+spectra were kept for showing the plastic's own bands, which makes them easy.
 """
 import json, sys
 
@@ -12,15 +15,20 @@ from agents.harvest import OUT, ROOT
 from agents.splits import MERGE
 
 from . import fusion
+from .data import THIN, label
 from .identify import Identifier
 
-NEW = ("fdm_space hdpe_waste hips_yogurt nrel_ftir nylon6_yarn p3hb_fibres pcl_polymer pbat_tdca pcl_peo_peg phbv_eva pla_annealed pla_dsc_rates pla_peg_smp pla_printed_waxs pom_aged "
-       "pp_recycled_nzeh sequential_poly textile_ftir umn_hdpe_ipp umn_hdpe_ipp2 umn_ipp_ps").split()
+NEW = {4: ("fdm_space hdpe_waste hips_yogurt nrel_ftir nylon6_yarn p3hb_fibres pcl_polymer pbat_tdca pcl_peo_peg phbv_eva pla_annealed pla_dsc_rates pla_peg_smp pla_printed_waxs pom_aged "
+       "pp_recycled_nzeh sequential_poly textile_ftir umn_hdpe_ipp umn_hdpe_ipp2 umn_ipp_ps").split(),
+       5: ("asr_ftir baby_bottles hdpe_annealed hdpe_keto mp_sorption mulch_slovenia nanoplastics_raman pa6_tio2 pe_tire pe_weathered_film pet_mp_aged pet_textile_dsc petg_recycled "
+           "pla_cu pla_pbs_nfc pla_peaz plastictrace_fraunhofer plastictrace_inrim plastictrace_parma plla_pcl_cha plla_peo pp_labware ps_electro treat_polymers").split()}
 
 
-def records():
-    for s in NEW:
+def records(version):
+    for s in NEW[version]:
         t = pd.read_parquet(OUT / f"{s}.parquet")
+        if version > 4:
+            t = t[~t.label_basis.isin(["library_match", "doubtful"]) & (t.material_label != "unmapped")]
         yield from t[t.measurement_type.isin(["infrared", "raman", "dsc", "tga"])].itertuples()
 
 
@@ -48,10 +56,12 @@ def one(I, r):
     return "infrared", a, e
 
 
-def look(path):
+def look(path, version):
     I, rows, ev = Identifier(path), [], {}
-    for r in records():
+    for r in records(version):
         y = MERGE.get(r.material_label, r.material_label)
+        if version > 4:         # by then EVA and ten more plastics had their own names; those in data.THIN may be listed and never named, so they count as not taught
+            y = str(label(r.measurement_type if r.measurement_type != "tga" else "dsc", [r.material_label], [r.grade])[0])
         mixed = isinstance(r.mixture_kind, str)
         info = dict(record_id=r.record_id, source=r.source_id, specimen=r.sample_id, measurement=r.measurement_type, material=r.material_label, grade=r.grade, mixed=mixed)
         try:
@@ -59,10 +69,10 @@ def look(path):
         except ValueError as err:
             rows.append(info | dict(note=str(err))); continue
         cl = [str(c) for c in e.classes]
-        taught = not mixed and y in cl
+        taught = not mixed and y in cl and y not in THIN
         o = [cl[i] for i in np.argsort(-e.p)]
         rows.append(info | dict(channel=k, y=y, taught=taught, answer=a["answer"], best=o[0], search=a["library_search"][0][0], rank=o.index(y) + 1 if taught else np.nan, top5=" ".join(o[:5]), nearest=a["nearest_correlation"],
-                                **{q: a.get("read", {}).get(q) if k == "dsc" else None for q in ("Tm", "Tg", "Tc")}, segment=a.get("segment"), direction=a.get("direction")))
+                                **{q: a.get("read", {}).get(q) if k == "dsc" else None for q in ("Tm", "Tg", "Tc")}, nitrile=a.get("nitrile_line"), grade_hint=json.dumps(a.get("grade_hint") or a.get("grade_lean")), segment=a.get("segment"), direction=a.get("direction")))
         ev[r.record_id] = (k, e, y, taught, info)
     t = pd.DataFrame(rows)
     fu, two = I.b["fusion"], []
@@ -87,8 +97,9 @@ def table(t):
 
 
 if __name__ == "__main__":
-    t = look(sys.argv[1])
-    t.to_csv(ROOT / "results/version4_look.csv", index=False)
+    v = int(sys.argv[2])
+    t = look(sys.argv[1], v)
+    t.to_csv(ROOT / f"results/version{v}_look.csv", index=False)
     pd.set_option("display.width", 220)
     if "note" in t:
         print(t[t.note.notna()].groupby(["source", "measurement", "note"]).size().to_string())
