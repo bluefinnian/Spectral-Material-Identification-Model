@@ -182,14 +182,14 @@ class Identifier:
         out["notes"] = "Thin method: see the record count in the card."
         return out, ev
 
-    def diffraction(self, x, y, wavelength=None, elements=None):
+    def diffraction(self, x, y, wavelength=None, elements=None, maybe=(), systems=None):
         """Phase from the search over simulated line lists, the full-pattern fit of prompt 1's small library beside it, and the crystal system from the peak positions alone."""
         x, y = np.asarray(x, float), np.asarray(y, float)
         if wavelength:          # everything here works in degrees for Cu K-alpha
             q = np.sin(np.radians(x / 2)) * xrd.LAM / wavelength
             x, y = 2 * np.degrees(np.arcsin(q[(q > 0) & (q < 1)])), y[(q > 0) & (q < 1)]
         lib = phase.library()
-        out = phase.identify(x, y, lib, elements) if lib else dict(answer="ABSTAIN", reason="the library of SIMULATED patterns is not here: build the corpus", candidates=[], possible=[])
+        out = phase.identify(x, y, lib, elements, maybe, systems) if lib else dict(answer="ABSTAIN", reason="the library of SIMULATED patterns is not here: build the corpus", candidates=[], possible=[])
         c = crystal.from_pattern(x, y)
         b = c["candidates"][0] if c["candidates"] else {}
         out["crystal_system"] = dict(answer=c["answer"], reason=c["reason"], cell_angstrom=b.get("cell") if c["answer"] != "ABSTAIN" else None, centring=b.get("centring") if c["answer"] != "ABSTAIN" else None,
@@ -335,6 +335,8 @@ def show_metals(r):
         for f in a["phases"] if a["answer"] != "ABSTAIN" else []:
             L.append(f"  {f['structure']}, a = {f['a']:.3f}" + (f", c = {f['c']:.3f}" if f["c"] else "") + f" angstrom, {f['lines']} lines, {f['share']:.0%} of the peak height (not weight)")
             L.append("    could be: " + ("; ".join(f["families"][:10]) or "no alloy family in the table has this cell"))
+        if a.get("ebsd"):
+            L.append(f"  EBSD {a['ebsd']}")
         c = a.get("extras", {}).get("compounds", [])
         if c:
             L.append("  hint, small amounts of: " + ", ".join(f"{q['formula']} ({q['reference']})" for q in c))
@@ -468,6 +470,8 @@ def show(r):
             L.append(f"  published bands: {q['answer']}" + (f" (closest: {q['best']})" if q["answer"] == "ABSTAIN" else ""))
         for c in a.get("candidates", [])[:3]:
             L.append(f"  {c['phase']} ({c['formula']}, space group {c['space_group']}): log odds {c['log_odds']}, reference {c['reference']}")
+        if a.get("ebsd"):
+            L.append(f"  EBSD {a['ebsd']}")
         if len(a.get("possible", [])) > 1:
             L.append(f"  cannot tell apart from the line positions: {', '.join(a['possible'])}")
         if "crystal_system" in a:
@@ -480,11 +484,44 @@ def show(r):
     return "\n".join(L)
 
 
-def shape(image, result, composition):
-    """An electron micrograph as a tie-breaker between two lookalikes (ident/lookalike.py), after everything else has answered."""
+def shape(image, result, composition, **known):
+    """An electron micrograph as a tie-breaker between lookalikes (ident/lookalike.py), after everything else has answered."""
     if image:
         from . import lookalike
-        return lookalike.identify(image, result, composition)
+        return lookalike.identify(image, result, composition, **known)
+
+
+def microscope(a, typed):
+    """EDS and EBSD, read before the rest because they narrow it. Returns what they say and the elements a phase must and may hold. Elements the user typed win over EDS."""
+    out, need, maybe = {}, typed, ()
+    if a.eds:
+        from . import eds_file
+        e = out["eds"] = eds_file.identify(a.eds, a.eds_kv)
+        if typed:
+            e["ignored"] = "the elements you typed are used instead"
+        elif e["sure"]:
+            need, maybe = e["sure"], (*e["maybe"], *eds_file.LIGHT)
+    if a.ebsd:
+        from . import ebsd
+        out["ebsd"] = ebsd.read(a.ebsd)
+        if need and not a.xrd and (s := ebsd.shortlist(out["ebsd"], need, maybe)):
+            out["ebsd"]["shortlist"] = s
+    return out, need, maybe
+
+
+def ebsd_systems(scope):
+    return {p["system"] for p in scope.get("ebsd", {}).get("phases", [])}
+
+
+def show_microscope(r):
+    L = []
+    if "eds" in r:
+        from . import eds_file
+        L.append(eds_file.show(r["eds"]))
+    if "ebsd" in r:
+        from . import ebsd
+        L.append(ebsd.show(r["ebsd"]))
+    return "\n".join(L)
 
 
 def show_shape(r):
@@ -520,29 +557,42 @@ def main(argv=None):
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
     p.add_argument("--graphite-image", metavar="IMAGE", help="cast iron only: optical micrograph, polished and not etched, without scale bar or labels; tells ductile iron from grey or compacted iron. Best with --composition, carbon included")
-    p.add_argument("--sem", metavar="IMAGE", help="electron micrograph that shows the single particles or fibres; read only when the other measurements leave halloysite or kaolinite, or cotton or flax, hemp, jute. It never names a material by itself")
+    p.add_argument("--sem", metavar="IMAGE", help="electron micrograph that shows the single particles or fibres; read only when the other measurements leave halloysite or kaolinite, cotton or flax, hemp, jute (with --natural-fibre), or nanotubes, graphite or carbon black. It never names a material by itself")
+    p.add_argument("--natural-fibre", action="store_true", help="you know that the sample is a natural plant fibre and not viscose, which --sem cannot tell")
+    p.add_argument("--eds", metavar="FILE", help="EDS spectrum, .msa or energy and counts; its elements go to --powder, --ebsd and --sem unless you give --elements"); p.add_argument("--eds-kv", type=float, help="beam voltage in kV, if the file doesn't say")
+    p.add_argument("--ebsd", metavar="MAP", help="EBSD map (.ctf), or the crystal system or space group your EBSD software gives, such as cubic or 225; chooses between phases that fit --powder equally well, or lists phases with the right --elements")
     a = p.parse_args(argv)
     if a.tube and not a.wavelength:
         from .alloy import TUBES
         a.wavelength = TUBES[a.tube]
     composition = read_composition(a.composition) if a.composition else None
     a.elements = a.elements or (",".join(sorted(composition)) if composition else None)
+    scope, need, maybe = microscope(a, a.elements.split(",") if a.elements else None)
+    a.elements = ",".join(need) if need else None
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}
     files = {k: read_file(v) for k, v in dict(infrared=a.ir, raman=a.raman, reflectance=a.reflectance, dsc=a.dsc, tga=a.tga).items() if v}
     if a.xrd:
         files["xrd"] = read_powder(a.xrd)
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
-    met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
-    if (mol or more or met or a.sem) and not files:
-        sem = shape(a.sem, None, composition)
-        print(json.dumps(dict(metals=met, molecules=mol, techniques=more, **({"lookalike": sem} if sem else {})), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
+    # EDS does not judge oxygen, so iron alone may be rust: its elements do not make the sample a metal unless --metal says so
+    met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
+    main = met.get("xrd", {}).get("phases") if met.get("xrd", {}).get("answer") != "ABSTAIN" else None
+    if main and ebsd_systems(scope):
+        s = "hexagonal" if main[0]["structure"] == "hcp" else "cubic"
+        met["xrd"]["ebsd"] = f"agrees: {s}" if s in ebsd_systems(scope) else f"disagrees: the pattern's main structure is {s}, the map says {' and '.join(sorted(ebsd_systems(scope)))}. Repeat one of them"
+    known = dict(raman=files.get("raman"), natural=a.natural_fibre, elements=need); weights = composition or scope.get("eds", {}).get("weight_percent")
+    if (mol or more or met or a.sem or scope) and not files:
+        sem = shape(a.sem, None, weights, **known)
+        print(json.dumps(dict(metals=met, molecules=mol, techniques=more, **({"microscope": scope} if scope else {}), **({"lookalike": sem} if sem else {})), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
         return 0
     if not files:
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
-                                 xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None), density=a.density)
+                                 xrd=dict(wavelength=a.wavelength, elements=need, maybe=maybe, systems=sorted(ebsd_systems(scope)) or None), density=a.density)
+    if scope:
+        r["microscope"] = scope
     if met:
         r["metals"] = met
     if mol:
@@ -552,10 +602,10 @@ def main(argv=None):
     n = numbers(a)
     if n and r["ranked"]:
         r["numbers"], r["with_numbers"] = n, with_numbers(r["ranked"], n)
-    sem = shape(a.sem, r, composition)
+    sem = shape(a.sem, r, weights, **known)
     if sem:
         r["lookalike"] = sem
-    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show(r), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
     return 0
 
 

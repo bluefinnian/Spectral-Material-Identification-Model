@@ -15,11 +15,37 @@ def test_clay_composition(composition, yes):
 
 
 def test_question():
-    assert lookalike.question(CELLULOSE)[0] == "fibre"
+    assert lookalike.question(CELLULOSE, natural=True)[0] == "fibre"
+    assert lookalike.question(CELLULOSE)[0] is None and "viscose" in lookalike.question(CELLULOSE)[1]
     assert lookalike.question(None, CLAY)[0] == "clay"
     assert lookalike.question(dict(status="ANSWER", answer="Kaolinite", per_channel=dict(xrd=dict(answer="Kaolinite"))))[0] == "clay"
     for r, c in ((None, None), (CELLULOSE | dict(status="ABSTAIN"), None), (CELLULOSE | dict(answer="PET"), None), (CELLULOSE, CLAY)):
-        assert lookalike.question(r, c)[0] is None
+        assert lookalike.question(r, c, natural=True)[0] is None
+
+
+def raman(*bands, lo=200, hi=3200, noise=.01):
+    """Synthetic: (centre, full width at half height, height)."""
+    x = np.arange(lo, hi, 2.); y = 1 + noise * np.random.default_rng(0).normal(size=len(x))
+    return x, y + sum(h / (1 + (2 * (x - c) / w) ** 2) for c, w, h in bands)
+
+
+CARBON = raman((1345, 120, 1), (1590, 70, .9))
+ABSTAIN = dict(status="ABSTAIN", answer="ABSTAIN", per_channel={})
+
+
+@pytest.mark.parametrize("spectrum,yes", [(CARBON, True), (raman((1580, 18, 1), (2700, 50, .5)), True), (raman((1580, 18, 1)), False), (raman((1345, 12, 1), (1590, 12, .9)), False),
+                                          (raman((1001, 8, 1), (1602, 10, .5)), False), (raman((1345, 120, 1), (1590, 70, .9), (1730, 15, .8)), False), (raman(), False), (raman((1345, 120, 1), (1590, 70, .9), lo=1200), False)])
+def test_elemental_carbon(spectrum, yes):
+    """Carbon black, graphite; then one lone band, narrow bands, polystyrene, a carbonyl band beside carbon, noise, and too short a spectrum."""
+    assert lookalike.elemental_carbon(*spectrum) is yes
+
+
+def test_carbon_question():
+    assert lookalike.question(ABSTAIN, raman=CARBON)[0] == "carbon"
+    assert lookalike.question(ABSTAIN, dict(C=97, O=3), raman=CARBON)[0] == "carbon"
+    assert lookalike.question(ABSTAIN, dict(C=60, Si=40), raman=CARBON)[0] is None          # a filled plastic, say
+    assert lookalike.question(ABSTAIN, elements=["Zn"], raman=CARBON)[0] is None
+    assert lookalike.question(dict(status="ANSWER", answer="PE", per_channel={}), raman=CARBON)[0] is None
 
 
 def test_image_is_not_opened_without_a_pair():
@@ -32,16 +58,16 @@ def test_answers(monkeypatch):
     monkeypatch.setattr(lookalike, "features", lambda g: None)
     for said, answer in ((("cotton", .9), "cotton"), (("cotton", .69), "cannot say"), (("neither", .95), "cannot say")):
         monkeypatch.setattr(lookalike, "decide", lambda pair, x: said)
-        r = lookalike.identify(g, CELLULOSE)
+        r = lookalike.identify(g, CELLULOSE, natural=True)
         assert r["answer"] == answer and bool(r["reason"]) == (answer == "cannot say") and "viscose" in lookalike.show(r)
-    assert "pixels" in lookalike.identify(g[:90], CELLULOSE)["reason"]
+    assert "pixels" in lookalike.identify(g[:90], CELLULOSE, natural=True)["reason"]
 
 
 def test_weights():
-    for pair, names in (("clay", {"halloysite", "kaolinite", "neither"}), ("fibre", {"cotton", "bast", "neither"})):
+    for pair, names in (("clay", {"halloysite", "kaolinite", "neither"}), ("fibre", {"cotton", "bast", "neither"}), ("carbon", {"cnt", "graphite", "carbon_black", "neither"})):
         assert set(lookalike.weights()[pair + "_classes"]) == names
         a, p = lookalike.decide(pair, lookalike.weights()["mean"])
-        assert a in names and 1 / 3 <= p <= 1
+        assert a in names and 1 / len(names) <= p <= 1
 
 
 def test_tiles():
