@@ -335,6 +335,9 @@ def metals(files, elements=None, composition=None, metal=False, wavelength=None,
     if graphite_image:
         from . import graphite
         out["graphite"] = graphite.identify(graphite_image, composition)
+        if "grade" in out:
+            from . import grade
+            out["grade"] = grade.with_graphite(out["grade"], out["graphite"]["answer"])
     return out
 
 

@@ -88,11 +88,21 @@ def test_eds_file(tmp_path, kind, unit):
 def test_eds_overlaps_and_voltage(tmp_path):
     pytest.importorskip("agents.eds", exc_type=ImportError)
     from ident import eds_file
-    assert eds_file.split(dict(Al=70., Br=20., Ni=8., Fe=2.), dict(Ta=3), 20.) == (["Al", "Ni"], ["Br", "Fe", "Ta"])        # Br L lies on Al K
+    y = np.full(2100, 1.)
+    for e in "Al", "Br", "Ni", "Fe":
+        y[int(round(100 * eds_file.main_line(e, 20.)))] += 1000
+    assert eds_file.split(dict(Al=70., Br=20., Ni=8., Fe=2.), dict(Ta=3), 20., y) == (["Al", "Ni"], ["Br", "Fe", "Ta"])        # Br L lies on Al K
     assert eds_file.identify(spectrum(tmp_path, dict(Ti=1.), kv=None))["beam_assumed"]
     (tmp_path / "short.txt").write_text("1 2\n3 4\n")
     with pytest.raises(ValueError, match="channels"):
         eds_file.read(tmp_path / "short.txt")
+
+
+def test_a_heavy_weight_on_a_tiny_peak_is_not_sure():
+    pytest.importorskip("agents.eds", exc_type=ImportError)
+    from ident import eds_file
+    y = np.full(2100, 1.); y[int(round(100 * eds_file.main_line("Al", 20.)))] += 100000; y[int(round(100 * eds_file.main_line("Ni", 20.)))] += 100
+    assert eds_file.split(dict(Al=80., Ni=20.), {}, 20., y) == (["Al"], ["Ni"])
 
 
 def test_command_line(tmp_path, capsys):

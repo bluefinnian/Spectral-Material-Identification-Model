@@ -3,7 +3,7 @@
   python -m ident.identify --powder pattern.xy --eds spot.msa
 
 The finder is agents/eds.py. On our reference spectra it finds nine elements in ten and gives about one material in five a wrong one, so its result is passed on in two parts:
-  sure    at least 5 % by weight, and not hidden near a stronger element's line. A phase must contain all of these.
+  sure    at least 5 % by weight, a peak that holds at least 0.5 % of all counts, and not hidden near a stronger element's line. A phase must contain all of these.
   maybe   everything weaker, and the light elements that EDS sees badly or not at all (H, Li, Be, B, C, N, O, F). A phase may contain these.
 The amounts are standardless estimates and are not used to name an alloy grade: no EDS spectrum of a known alloy at a useful voltage was there to test that.
 Score: reports/microscope.md
@@ -16,6 +16,7 @@ import numpy as np
 LIGHT = ("H", "Li", "Be", "B", "C", "N", "O", "F")
 SURE = 5.            # wt %. Under it, false elements are common
 NEAR = .07           # keV: two lines closer than this are one peak to the detector (its width is 70 to 130 eV)
+PEAK = .005          # share of all counts in the main peak, background taken off. Set on one laboratory instrument's spectra, tested on another's
 KV = 20.             # assumed when the file doesn't say
 
 
@@ -48,13 +49,21 @@ def main_line(el, kv):
     return max(q, key=lambda v: v[1] * efficiency(v[0]))[0] if q else None
 
 
-def split(found, doubtful, kv):
-    """(sure, maybe) from the weights and the hidden elements that agents.eds returns."""
+def peak_share(y, e):
+    """Counts in the peak at e keV above the background beside it, as a share of the whole spectrum above 0.15 keV. `y` has 10 eV channels."""
+    from agents.eds import EV, fwhm
+    c = int(round(e * 1000 / EV)); w = max(int(1.1 * fwhm(e) / EV), 4); peak = y[max(c - w, 0):c + w + 1]
+    beside = np.r_[y[max(c - 3 * w, 0):max(c - 2 * w + 1, 0)], y[c + 2 * w:c + 3 * w + 1]]
+    return max(peak.sum() - (np.median(beside) if len(beside) else 0) * len(peak), 0) / max(y[15:].sum(), 1)
+
+
+def split(found, doubtful, kv, y):
+    """(sure, maybe) from the weights and the hidden elements that agents.eds returns, and the spectrum they came from. A heavy weight on a tiny peak is how most false elements look."""
     sure, maybe = [], []
     for el, w in sorted(found.items(), key=lambda q: -q[1]):
         e = main_line(el, kv)
         near = [s for s in sure if e and abs(main_line(s, kv) - e) < NEAR]
-        (maybe if w < SURE or near else sure).append(el)
+        (maybe if w < SURE or near or not e or peak_share(y, e) < PEAK else sure).append(el)
     return sure, maybe + [e for e in doubtful if e not in maybe and e not in sure]
 
 
@@ -65,7 +74,7 @@ def identify(path, kv=None):
     if y.sum() < 1000:
         raise ValueError(f"{path}: only {y.sum():.0f} counts, too few to find elements in")
     found, doubtful, _ = identify_and_quantify(y, e0=e0, fit_detector=True, elements=WIDER)
-    sure, maybe = split(found, doubtful, e0)
+    sure, maybe = split(found, doubtful, e0, y)
     return dict(sure=sure, maybe=maybe, weight_percent={k: round(v, 1) for k, v in found.items()}, beam_kV=e0, beam_assumed=not (kv or said))
 
 

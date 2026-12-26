@@ -42,7 +42,7 @@ def elements(a):
     from agents.eds import EV, WIDER, identify_and_quantify, lines
     x, y, kv, comp = a
     b = np.histogram(1000 * np.asarray(x, float), np.arange(0, 20480 + EV, EV) - EV / 2, weights=np.asarray(y, float))[0]
-    found, doubtful, _ = identify_and_quantify(b, e0=kv, fit_detector=True, elements=WIDER); sure, maybe = eds_file.split(found, doubtful, kv)
+    found, doubtful, _ = identify_and_quantify(b, e0=kv, fit_detector=True, elements=WIDER); sure, maybe = eds_file.split(found, doubtful, kv, b)
     want = {e for e, w in comp.items() if w >= 1 and e in WIDER and any(.95 < q[0] < .9 * kv for q in lines(e, kv))}
     return dict(want=len(want), sure=len(want & {*sure}), sure_or_maybe=len(want & {*sure, *maybe}), false_sure=" ".join(e for e in sure if e not in comp))
 
