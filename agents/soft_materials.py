@@ -3,11 +3,11 @@
 Importing this module adds the sources to the registry and their readers to the harvester.
 usage: python -m agents.soft_materials fetch | build
 """
-import io, json, re, sys
+import io, json, re, sys, zipfile
 import numpy as np
 import pandas as pd
 
-from .harvest import OUT, adapter, dec, files, members, num, xy
+from .harvest import OUT, RAW, adapter, dec, files, members, num, xy
 from .literature import sheets
 from .registry import SOURCES, dv, fig, zen
 from .version4 import NOT_STATED, books, exo, men, opus, pairs, ramps, segments, ta
@@ -93,6 +93,8 @@ SOFT = {
     "wood_nir_ningbo": doi("10.57760/sciencedb.38207", "CC-BY-NC-ND-4.0", public_ok=False), "hide_tanning_scidb": doi("10.57760/sciencedb.37259", "CC-BY-NC-ND-4.0", public_ok=False),
     "adh_morin_cave": doi("10.4121/fc28fa90-cba2-485a-9221-033be73a0e04"),
     "coating_latex_dsc": doi("10.4121/622a18aa-6712-459e-b4e5-0c66bc98cfdd"),
+    # rubber, for the version after corpus version 6
+    "nbr_standrews": doi("10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1"),
     "epoxy_pes_scidb": doi("10.57760/sciencedb.j00125.00036", "CC-BY-NC-ND-4.0", public_ok=False),
 }
 SOURCES.update(SOFT)
@@ -1318,6 +1320,99 @@ def _(s):
                 seg = "cooling" if num(m[2].replace(",", ".")) < a[0, 0] else "heating"
                 put(s, "acrylic coating", "acrylic-styrene latex coating, waterborne" if code.startswith("WB") else "acrylic-styrene coating, SB series", "dsc", a[:, 0], y, instrument="TA Instruments DSC250", sample=code, raw_file=f"{f.name}::{code}#{k}", form="film",
                     basis="expert_assignment", cond={"segment": seg, f"{seg}_rate_K_min": num(m[1].replace(",", ".")), "exotherm_direction": "up", "step": k, "basis": "polymer named in the title of the paper"})
+
+
+# ================================================================ nitrile rubber, its gloves and O-rings, and what a hydrogenation makes of them
+AMINE, POLYOL = "butadiene polyamine, made by hydrogenating nitrile groups", "butadiene polyol, made by hydrogenating nitrile groups"
+# Table entries of the paper behind the deposit (chemrxiv 6943ba0b6e8e74030e29f00c). "partly": the paper gives less than full conversion.
+NBR_TABLES = {"1-1": (AMINE, "partly"), "1-2": (AMINE, ""), "1-4": (AMINE, ""), "1-6": (AMINE, ""), "1-7": (AMINE, ""), "1-8": (AMINE, "partly"), "1-9": (AMINE, ""),
+              "2-1": (POLYOL, "partly"), "2-2": (POLYOL, "partly"), "2-3": (POLYOL, ""), "3-1": (POLYOL, ""), "3-9": (POLYOL, ""),
+              "4-1": (AMINE, "gray glove"), "4-2": (POLYOL, "gray glove"), "4-3": (POLYOL, "partly, gray glove"), "4-4": (AMINE, "O-ring"), "4-5": (POLYOL, "O-ring"), "4-6": (AMINE, "blue glove"), "4-7": (POLYOL, "blue glove")}
+
+
+def nbr_name(stem):
+    """(class, name, form, kind of mixture) of a file in the rubber deposit, from its file name."""
+    low = stem.lower().replace("oring", "o ring")
+    part = next((p for p in ("blue glove", "gray glove", "o ring") if p in low), None)
+    filled = "filled_polymer" if part == "o ring" else None  # leaves 35 % at 600 C, the raw rubber 13 %
+    if low.startswith("poly"):
+        base = AMINE if low.startswith("polyamine") else POLYOL
+        return None if filled else "other polymer", base + (", from a used " + part.replace("o ring", "O-ring") if part else ""), None, filled
+    if low == "o ring":  # carbon lines at 44 and 119 ppm and none at 33, and 30 C more stable than every other piece: not what the devulcanized O-ring is
+        return None, "O-ring, called nitrile rubber by the deposit but its NMR and weight loss look like a fluorinated rubber", "O-ring", filled
+    if part:
+        return None if filled else "NBR", "nitrile rubber " + part.replace("o ring", "O-ring") + (", devulcanized in nitrobenzene" if low.startswith("devulc") else ""), "glove" if "glove" in part else "O-ring", filled
+    return "NBR", "nitrile rubber (NBR), commercial technical grade", None, None
+
+
+@adapter("nbr_standrews")
+def _(s):
+    root = RAW / s.sid
+    for f in sorted((root / "FT-IR").iterdir()):
+        if f.stem == "Additive extracted":  # the deposit does not say what it is
+            continue
+        a = np.array([v[:2] for v in ([num(q) for q in re.split(r"[,\s]+", ln.strip())] for ln in dec(f.read_bytes()).splitlines()) if len(v) >= 2 and v[0] == v[0] and v[1] == v[1]])
+        k = dict(instrument="JASCO, ATR" if f.suffix == ".csv" else "Shimadzu IRAffinity-1, ATR", sample=f.stem, raw_file=f"FT-IR/{f.name}")
+        cond = dict(converted_from="transmittance in %")
+        m = re.match(r"Table (\d)\s*-\s*Entry (\d+)", f.stem)
+        if m:
+            key = f"{m[1]}-{m[2]}"
+            base, note = NBR_TABLES[key]
+            ring = "O-ring" in note
+            raw = base + (", partly converted" if "partly" in note else "") + (", from a used " + note.split(", ")[-1] if key[0] == "4" else "")
+            cond |= dict(paper_table_entry=key, acid_catalyst_residue_possible=base == POLYOL)
+            put(s, None if ring else "other polymer", raw, "infrared", a[:, 0], percent(a[:, 1]), family="polymer", mix="filled_polymer" if ring else None,
+                basis="expert_assignment" if key in ("4-6", "4-7") else "known_material", cond=cond, **k)
+        else:
+            cls, raw, form, mix = nbr_name(f.stem)
+            put(s, cls, raw, "infrared", a[:, 0], percent(a[:, 1]), family="polymer", form=form, mix=mix, cond=cond, **k)
+    for f in sorted((root / "TGA").iterdir()):
+        a = np.array([[num(v[1]), num(v[8])] for v in (ln.split("\t") for ln in dec(f.read_bytes()).splitlines()[2:]) if len(v) > 8])
+        cls, raw, form, mix = nbr_name("NBR" if f.stem == "ASLP-NBR" else f.stem)
+        put(s, cls, raw, "tga", a[:, 0], a[:, 1], family="polymer", form=form, mix=mix, instrument="Stanton Redcroft STA-780", sample=f.stem, raw_file=f"TGA/{f.name}", cond=dict(heating_rate_K_min=10, atmosphere="nitrogen"))
+    # Only NBR1 can be named: its nitrogen (10.3 %) and glass step fit the raw rubber. The deposit has no key for codes NBR2 to NBR15.
+    f = next((root / "DSC").glob("ExpDat_NBR1_*"))
+    head, names, a = netzsch(f.read_bytes())
+    for seg in (2, 3):
+        b = a[a[:, -1] == seg]
+        way = "cooling" if seg == 2 else "heating"
+        put(s, "NBR", nbr_name("NBR")[1], "dsc", b[:, 0], b[:, 2], instrument=head["INSTRUMENT"], sample="NBR1", raw_file=f"DSC/{f.name}#{seg}", basis="expert_assignment",
+            cond={"segment": way, f"{way}_rate_K_min": 10, "exotherm_direction": "up" if head["EXO"] == "1" else "down", "sample_mass_mg": num(head["SAMPLE MASS /mg"]), "basis": "code NBR1 matched to the raw rubber by its nitrogen content"})
+
+
+def bruker(z, exp):
+    """(ppm, intensity, acquisition and processing text) of a processed one-dimensional Bruker spectrum inside a zip."""
+    q = dec(z.read(f"{exp}/pdata/1/procs")) + dec(z.read(f"{exp}/acqus"))
+    g = lambda k: re.search(rf"##\${k}= *<?([^>\r\n]*)", q)[1].strip()
+    y = np.frombuffer(z.read(f"{exp}/pdata/1/1r"), ">i4" if g("BYTORDP") == "1" else "<i4").astype(float) * 2.0 ** num(g("NC_proc"))
+    return num(g("OFFSET")) - np.arange(len(y)) * num(g("SW_p")) / num(g("SF")) / len(y), y, g
+
+
+def nbr_extras():
+    """NMR spectra and elemental analysis of the rubber deposit: outside the corpus, in the format of techniques/nmr_plastics.parquet and chns.parquet."""
+    root = RAW / "nbr_standrews"
+    lab = dict(source_id="nbr_standrews", laboratory="University of St Andrews", licence_id="CC-BY-4.0", url=SOFT["nbr_standrews"]["url"], public_ok=True, measured=True)
+    plan = [("Virgin NBR .zip", {"10": "NBR", "11": "NBR"}), ("CP-MAS/20251113-400 Sophia.zip", {"1": "BLUE GLOVES", "2": "GRAY GLOVES", "3": "ORING"}),
+            ("Post-consumer waste/CP-MAS 1.zip", {"1": "Devulcanized O ring", "2": "Devulcanized gray glove"}), ("Post-consumer waste/Devulcanized Blue.zip", {"10": "Devulcanized blue glove", "11": "Devulcanized blue glove"}),
+            ("Post-consumer waste/Devulcanized Gray.zip", {"10": "Devulcanized gray glove", "11": "Devulcanized gray glove"}), ("Post-consumer waste/Devulcanized O ring.zip", {"10": "Devulcanized O ring", "11": "Devulcanized O ring"})]
+    out = []
+    for name, which in plan:
+        z = zipfile.ZipFile(root / "NMR" / name)
+        for p in sorted(n[:-len("/pdata/1/1r")] for n in z.namelist() if n.endswith("/pdata/1/1r")):
+            if p.split("/")[-1] not in which:
+                continue
+            x, y, g = bruker(z, p)
+            cls, raw, form, mix = nbr_name(which[p.split("/")[-1]])
+            solid = g("PULPROG") == "dc_cpdec"
+            step = -(-len(x) // 32768)
+            x, y = (v[:len(v) // step * step].reshape(-1, step).mean(1) for v in (x, y))
+            out.append(lab | dict(record_id=f"nbr_standrews-nmr-{len(out):05d}", technique=f"NMR of a plastic, {g('NUC1')}", material=raw, material_label="mixture" if mix else cls, material_family="polymer", sample=f"{name}::{p}", specimen=form or "raw rubber",
+                                  conditions="solid, cross polarization, magic-angle spinning at 12.5 kHz" if solid else f"solution in {'acetone-d6' if g('SOLVENT') == 'Acetone' else g('SOLVENT')}", instrument=f"Bruker, {num(g('BF1')):.1f} MHz for {g('NUC1')}",
+                                  notes=f"{g('NS')} scans" + (f"; mean of every {step} points" if step > 1 else ""), x_unit="ppm", y_unit="counts", x=x, y=y))
+    d = pd.read_excel(next((root / "EA").glob("ASLP_CHN*")), sheet_name="Results", header=2)
+    r = d[d["Sample"].astype(str).str.startswith("NBR1_")]
+    chns = lab | dict(record_id="chns-nbr_standrews-00000", technique="CHNS analysis", material=nbr_name("NBR")[1], material_label="NBR", sample="NBR1", method="Thermo Flash SMART 2000, mean of two", note="about 39 % acrylonitrile by weight, worked out from the nitrogen") | {e: float(r[f"% {e}"].map(num).mean()) for e in "CHNO"}
+    return pd.DataFrame(out), pd.DataFrame([chns])
 
 
 # ================================================================ dynamic mechanical analysis: outside the corpus, in the format of techniques/dma.parquet

@@ -3,7 +3,7 @@ import re
 import numpy as np
 
 from agents.soft_handover import LAB, SAME_LAB
-from agents.soft_materials import CLASSES, SOFT, netzsch, percent
+from agents.soft_materials import CLASSES, SOFT, nbr_name, netzsch, percent
 
 
 def named(raw):
@@ -34,3 +34,10 @@ def test_laboratories():
     assert set(LAB) <= set(SOFT)
     assert all(s in SOFT for g in SAME_LAB for s in g)
     assert not any(s.get("public_ok", True) for s in SOFT.values() if "ND" in s["licence_id"] or s["licence_id"] == "no licence stated")
+
+
+def test_rubber_deposit_names():
+    assert nbr_name("NBR")[0] == nbr_name("Devulcanized blue glove")[0] == "NBR"
+    assert nbr_name("ORING")[0] is None and "fluorinated" in nbr_name("ORING")[1]
+    cls, raw, *_ = nbr_name("Polyamine from Gray glove")
+    assert cls == "other polymer" and named(raw) is None  # a product of the rubber must not be filed as the rubber
