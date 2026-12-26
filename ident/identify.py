@@ -496,11 +496,15 @@ def main(argv=None):
     p.add_argument("--sims", metavar="LIST", help="ToF-SIMS spectrum of positive ions: nominal mass and height")
     p.add_argument("--density", type=float, help="g/cm3; weighs the shortlist of a plastic again"); p.add_argument("--chns", metavar="LIST", help="elemental analysis in weight per cent, for example C=85.6,H=14.4,N=0; also weighs the shortlist again")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
+    p.add_argument("--proposed", metavar="SMILES", help="a structure to check against --c13, --h1 (with hydrogens, \"3.91 (s, 3H)\"), --msms with --precursor, and --ir; see ident/structure.py")
     p.add_argument("--metal", action="store_true", help="the sample is a metal or alloy: --powder then fits the cell freely. Assumed when all --elements are metals")
     p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --powder")
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
     a = p.parse_args(argv)
+    if a.proposed:
+        from . import structure     # needs RDKit, which the rest of the tool does not
+        return structure.main(structure.options(a))
     if a.tube and not a.wavelength:
         from .alloy import TUBES
         a.wavelength = TUBES[a.tube]
