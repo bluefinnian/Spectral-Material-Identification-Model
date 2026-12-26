@@ -1,65 +1,183 @@
 channel,split,material_label,train,validation,test
 infrared,grouped,ABS,364,18,24
-infrared,grouped,HDPE,1347,71,75
-infrared,grouped,LDPE,1134,137,269
-infrared,grouped,PA (type not stated),69,98,89
-infrared,grouped,PA6,70,2,34
-infrared,grouped,PA66,54,1,13
+infrared,grouped,EPDM,0,0,60
+infrared,grouped,HDPE,1347,71,77
+infrared,grouped,LDPE,1135,137,269
+infrared,grouped,MAX phase carbide,1,0,0
+infrared,grouped,MXene,1,0,0
+infrared,grouped,MoS2,0,22,0
+infrared,grouped,PA (type not stated),69,98,90
+infrared,grouped,PA6,70,2,44
+infrared,grouped,PA66,54,1,20
 infrared,grouped,PC,74,10,76
-infrared,grouped,PE (grade not stated),913,95,563
-infrared,grouped,PET,2023,91,84
-infrared,grouped,PLA,94,27,132
-infrared,grouped,PMMA,25,8,133
+infrared,grouped,PE (grade not stated),915,95,564
+infrared,grouped,PET,2023,91,101
+infrared,grouped,PLA,94,27,133
+infrared,grouped,PMMA,31,8,133
 infrared,grouped,POM,28,0,60
-infrared,grouped,PP,2221,205,245
-infrared,grouped,PS,748,131,1287
+infrared,grouped,PP,2223,205,252
+infrared,grouped,PS,756,131,1287
 infrared,grouped,PTFE,9,50,60
 infrared,grouped,PU,40,25,85
-infrared,grouped,PVC,598,125,171
+infrared,grouped,PVC,604,125,171
+infrared,grouped,SBR,0,0,2
 infrared,grouped,TiO2 anatase,0,0,1
 infrared,grouped,TiO2 rutile,0,0,2
+infrared,grouped,acrylic coating,371,0,150
+infrared,grouped,alkali-activated binder / geopolymer,7,0,0
+infrared,grouped,alkyd coating,0,0,153
+infrared,grouped,alumina,0,21,1
+infrared,grouped,asbestos cement,0,0,2
+infrared,grouped,bamboo,0,0,1
+infrared,grouped,basalt fibre,0,0,2
+infrared,grouped,battery salt,0,0,1
+infrared,grouped,bioactive glass,0,12,0
+infrared,grouped,boron nitride,0,0,1
+infrared,grouped,cadmium sulfide,0,1,0
+infrared,grouped,calcined clay / metakaolin,0,0,4
 infrared,grouped,calcite,0,24,6
-infrared,grouped,cellulose,142,16,73
-infrared,grouped,epoxy,8,0,40
+infrared,grouped,carbon black,1,0,0
+infrared,grouped,cellulose,161,16,117
+infrared,grouped,clay mineral / raw clay,1,36,10
+infrared,grouped,collagen or gelatin,1,0,3
+infrared,grouped,copper oxide,1,0,2
+infrared,grouped,cordierite,0,0,1
+infrared,grouped,diamond,1,0,0
+infrared,grouped,epoxy,12,8,40
+infrared,grouped,fired clay ceramic (pottery),0,0,28
+infrared,grouped,fly ash,0,0,2
+infrared,grouped,graphene / few-layer graphite,0,0,9
+infrared,grouped,graphene oxide,4,0,9
+infrared,grouped,graphite,0,23,0
+infrared,grouped,hemicellulose,0,3,2
+infrared,grouped,"hydrated cement paste, mortar or concrete",3,0,8
+infrared,grouped,hydroxyapatite / calcium phosphate,11,14,8
 infrared,grouped,iron oxide,0,38,14
-infrared,grouped,other crystalline,20,931,312
-infrared,grouped,other polymer,1300,213,673
+infrared,grouped,"keratin (wool, hair, feather)",124,0,28
+infrared,grouped,"layered lithium oxide (LiCoO2, NMC, NCA)",0,0,4
+infrared,grouped,lignin,3,4,4
+infrared,grouped,manganese dioxide,4,18,1
+infrared,grouped,natural rubber or polyisoprene,34,0,0
+infrared,grouped,nickel oxide,0,7,0
+infrared,grouped,nitrocellulose,0,9,0
+infrared,grouped,oil paint,108,18,14
+infrared,grouped,other crystalline,15,776,293
+infrared,grouped,other polymer,1181,205,648
+infrared,grouped,photocured acrylate,0,0,12
+infrared,grouped,pigment or paint,37,0,176
+infrared,grouped,plant husk or coir,1,0,3
+infrared,grouped,polyether block amide,4,0,0
+infrared,grouped,pressure-sensitive adhesive,89,0,0
 infrared,grouped,quartz,0,18,3
+infrared,grouped,silicate glass,0,0,9
+infrared,grouped,silicon,0,25,0
 infrared,grouped,silicone,20,8,5
-infrared,grouped,silk,26,0,1
+infrared,grouped,silk,26,0,14
+infrared,grouped,spinel ZnFe2O4-ZnAl2O4,0,0,1
 infrared,grouped,talc,0,19,2
-infrared,random,ABS,274,45,87
-infrared,random,HDPE,1044,156,293
-infrared,random,LDPE,1086,152,302
-infrared,random,PA (type not stated),181,28,47
-infrared,random,PA6,78,8,20
-infrared,random,PA66,47,5,16
-infrared,random,PC,106,15,39
-infrared,random,PE (grade not stated),1065,161,345
-infrared,random,PET,1519,212,467
-infrared,random,PLA,180,23,50
-infrared,random,PMMA,113,17,36
-infrared,random,POM,53,15,20
-infrared,random,PP,1893,254,524
-infrared,random,PS,1523,231,412
-infrared,random,PTFE,83,12,24
-infrared,random,PU,120,9,21
-infrared,random,PVC,607,81,206
-infrared,random,TiO2 anatase,1,0,0
-infrared,random,TiO2 rutile,1,1,0
-infrared,random,calcite,17,8,5
-infrared,random,cellulose,152,25,54
-infrared,random,epoxy,32,5,11
-infrared,random,iron oxide,33,6,13
-infrared,random,other crystalline,891,131,241
-infrared,random,other polymer,1502,226,458
+infrared,grouped,tape,88,1,0
+infrared,grouped,tin dioxide,0,11,1
+infrared,grouped,tyre rubber,11,4,2
+infrared,grouped,wax or natural resin,8,0,2
+infrared,grouped,wood,24,321,16
+infrared,grouped,zinc oxide,1,0,2
+infrared,grouped,zinc sulfide,0,21,1
+infrared,grouped,zirconia,6,0,0
+infrared,random,ABS,289,39,78
+infrared,random,EPDM,35,9,16
+infrared,random,HDPE,1039,129,327
+infrared,random,LDPE,1098,160,283
+infrared,random,MAX phase carbide,0,0,1
+infrared,random,MXene,0,0,1
+infrared,random,MoS2,15,4,3
+infrared,random,PA (type not stated),175,26,56
+infrared,random,PA6,81,13,22
+infrared,random,PA66,50,5,20
+infrared,random,PC,116,13,31
+infrared,random,PE (grade not stated),1101,163,310
+infrared,random,PET,1535,234,446
+infrared,random,PLA,169,23,62
+infrared,random,PMMA,115,16,41
+infrared,random,POM,67,8,13
+infrared,random,PP,1857,264,559
+infrared,random,PS,1513,223,438
+infrared,random,PTFE,80,9,30
+infrared,random,PU,100,12,38
+infrared,random,PVC,627,93,180
+infrared,random,SBR,2,0,0
+infrared,random,TiO2 anatase,0,1,0
+infrared,random,TiO2 rutile,2,0,0
+infrared,random,acrylic coating,348,61,112
+infrared,random,alkali-activated binder / geopolymer,4,1,2
+infrared,random,alkyd coating,114,15,24
+infrared,random,alumina,15,2,5
+infrared,random,asbestos cement,0,1,1
+infrared,random,bamboo,1,0,0
+infrared,random,basalt fibre,2,0,0
+infrared,random,battery salt,1,0,0
+infrared,random,bioactive glass,6,1,5
+infrared,random,boron nitride,1,0,0
+infrared,random,cadmium sulfide,0,0,1
+infrared,random,calcined clay / metakaolin,3,0,1
+infrared,random,calcite,20,3,7
+infrared,random,carbon black,0,0,1
+infrared,random,cellulose,209,32,53
+infrared,random,clay mineral / raw clay,32,4,11
+infrared,random,collagen or gelatin,2,1,1
+infrared,random,copper oxide,1,0,2
+infrared,random,cordierite,1,0,0
+infrared,random,diamond,1,0,0
+infrared,random,epoxy,36,7,17
+infrared,random,fired clay ceramic (pottery),18,6,4
+infrared,random,fly ash,1,0,1
+infrared,random,graphene / few-layer graphite,6,1,2
+infrared,random,graphene oxide,8,0,5
+infrared,random,graphite,14,5,4
+infrared,random,hemicellulose,3,1,1
+infrared,random,"hydrated cement paste, mortar or concrete",8,1,2
+infrared,random,hydroxyapatite / calcium phosphate,19,5,9
+infrared,random,iron oxide,39,5,8
+infrared,random,"keratin (wool, hair, feather)",113,12,27
+infrared,random,"layered lithium oxide (LiCoO2, NMC, NCA)",3,0,1
+infrared,random,lignin,9,0,2
+infrared,random,manganese dioxide,18,2,3
+infrared,random,natural rubber or polyisoprene,21,4,9
+infrared,random,nickel oxide,6,0,1
+infrared,random,nitrocellulose,5,0,4
+infrared,random,oil paint,95,18,27
+infrared,random,other crystalline,747,115,222
+infrared,random,other polymer,1426,206,402
+infrared,random,photocured acrylate,8,0,4
+infrared,random,pigment or paint,153,22,38
+infrared,random,plant husk or coir,3,0,1
+infrared,random,polyether block amide,4,0,0
+infrared,random,pressure-sensitive adhesive,71,4,14
 infrared,random,quartz,15,3,3
-infrared,random,silicone,22,2,9
-infrared,random,silk,18,1,8
-infrared,random,talc,16,2,3
+infrared,random,silicate glass,6,1,2
+infrared,random,silicon,18,3,4
+infrared,random,silicone,26,4,3
+infrared,random,silk,22,4,14
+infrared,random,spinel ZnFe2O4-ZnAl2O4,1,0,0
+infrared,random,talc,15,2,4
+infrared,random,tape,51,13,25
+infrared,random,tin dioxide,9,0,3
+infrared,random,tyre rubber,9,3,5
+infrared,random,wax or natural resin,9,0,1
+infrared,random,wood,238,41,82
+infrared,random,zinc oxide,2,0,1
+infrared,random,zinc sulfide,14,1,7
+infrared,random,zirconia,5,0,1
 raman,grouped,ABS,316,17,13
+raman,grouped,EPDM,1,0,0
 raman,grouped,HDPE,317,16,59
 raman,grouped,LDPE,308,6,6
+raman,grouped,Li-Mn spinel LiMn2O4,0,5,0
+raman,grouped,MAX phase carbide,0,1,0
+raman,grouped,MXene,4,7,0
+raman,grouped,MoS2,14,0,3
+raman,grouped,MoSe2,2,0,1
+raman,grouped,NASICON-type solid electrolyte,0,1,0
+raman,grouped,NBR,1,0,0
 raman,grouped,PA (type not stated),21,26,17
 raman,grouped,PA6,15,8,0
 raman,grouped,PA66,10,1,0
@@ -74,47 +192,143 @@ raman,grouped,PS,338,28,233
 raman,grouped,PTFE,302,42,202
 raman,grouped,PU,9,24,12
 raman,grouped,PVC,350,25,221
+raman,grouped,ReS2,1,0,0
+raman,grouped,SBR,5,0,0
+raman,grouped,Si-Ge-Sn alloy,15,0,0
+raman,grouped,TiO2 (phase not stated),2,0,0
 raman,grouped,TiO2 anatase,0,1,11
 raman,grouped,TiO2 rutile,0,1,3
+raman,grouped,WS2,0,3,0
+raman,grouped,WSe2,2,0,0
+raman,grouped,acrylic coating,0,1,0
+raman,grouped,alkyd coating,0,1,0
+raman,grouped,alumina,0,0,18
+raman,grouped,bamboo,0,0,1
+raman,grouped,barium titanate family,0,0,4
+raman,grouped,battery salt,0,1,0
+raman,grouped,boron nitride,1,0,0
 raman,grouped,calcite,2,2,17
 raman,grouped,cellulose,1,5,26
+raman,grouped,ceria,0,7,5
+raman,grouped,copper oxide,0,0,2
+raman,grouped,cordierite,0,0,8
+raman,grouped,diamond,40,5,0
+raman,grouped,diamond-like / amorphous carbon coating,4,0,0
 raman,grouped,epoxy,0,2,0
+raman,grouped,fluorinated carbon,0,3,0
+raman,grouped,germanium,1,5,0
+raman,grouped,graphene / few-layer graphite,0,4,0
+raman,grouped,graphene oxide,3,4,1
+raman,grouped,graphite,0,0,1
+raman,grouped,hard carbon,23,12,0
+raman,grouped,hemicellulose,0,1,0
+raman,grouped,hydroxyapatite / calcium phosphate,0,0,1
+raman,grouped,indium oxide,0,0,3
 raman,grouped,iron oxide,0,0,13
-raman,grouped,other crystalline,6,16,1091
-raman,grouped,other polymer,78,120,63
+raman,grouped,"keratin (wool, hair, feather)",1,1,1
+raman,grouped,kesterite / chalcopyrite absorber,8,0,0
+raman,grouped,lignin,0,1,0
+raman,grouped,molybdenum trioxide,0,2,5
+raman,grouped,natural rubber or polyisoprene,0,1,0
+raman,grouped,other crystalline,152,27,1021
+raman,grouped,other polymer,70,116,62
+raman,grouped,pigment or paint,297,0,0
 raman,grouped,quartz,1,0,2
-raman,grouped,silicate glass,0,0,3
+raman,grouped,silicate glass,187,9,3
+raman,grouped,silicon,0,30,1
+raman,grouped,silicon carbide,31,8,3
+raman,grouped,silicon nitride,0,8,0
+raman,grouped,silicon oxynitride Si2N2O,0,8,0
 raman,grouped,silicone,0,26,0
 raman,grouped,silk,0,1,1
-raman,random,ABS,213,53,80
-raman,random,HDPE,273,46,73
-raman,random,LDPE,223,32,65
-raman,random,PA (type not stated),50,5,9
-raman,random,PA6,19,2,2
-raman,random,PA66,7,3,1
-raman,random,PC,246,33,67
-raman,random,PE (grade not stated),267,24,86
-raman,random,PET,397,54,93
-raman,random,PLA,214,40,68
-raman,random,PMMA,182,35,41
-raman,random,POM,18,3,4
-raman,random,PP,348,67,121
-raman,random,PS,410,59,130
-raman,random,PTFE,367,72,107
-raman,random,PU,29,6,10
-raman,random,PVC,413,71,112
-raman,random,TiO2 anatase,8,1,3
-raman,random,TiO2 rutile,1,1,2
-raman,random,calcite,16,3,2
-raman,random,cellulose,21,3,8
+raman,grouped,tin dioxide,0,0,6
+raman,grouped,titanium carbide,9,0,0
+raman,grouped,tricalcium silicate (alite),18,0,0
+raman,grouped,tungsten trioxide,6,0,0
+raman,grouped,wax or natural resin,0,0,1
+raman,grouped,zinc oxide,0,0,1
+raman,grouped,zirconia,0,1,7
+raman,random,ABS,242,34,70
+raman,random,EPDM,1,0,0
+raman,random,HDPE,267,47,78
+raman,random,LDPE,208,39,73
+raman,random,Li-Mn spinel LiMn2O4,3,0,2
+raman,random,MAX phase carbide,1,0,0
+raman,random,MXene,9,0,2
+raman,random,MoS2,11,4,2
+raman,random,MoSe2,2,0,1
+raman,random,NASICON-type solid electrolyte,1,0,0
+raman,random,NBR,1,0,0
+raman,random,PA (type not stated),40,5,19
+raman,random,PA6,20,0,3
+raman,random,PA66,6,4,1
+raman,random,PC,235,42,69
+raman,random,PE (grade not stated),260,39,78
+raman,random,PET,372,66,106
+raman,random,PLA,218,38,66
+raman,random,PMMA,171,37,50
+raman,random,POM,18,4,3
+raman,random,PP,365,58,113
+raman,random,PS,432,64,103
+raman,random,PTFE,398,48,100
+raman,random,PU,30,3,12
+raman,random,PVC,406,68,122
+raman,random,ReS2,0,0,1
+raman,random,SBR,4,0,1
+raman,random,Si-Ge-Sn alloy,12,2,1
+raman,random,TiO2 (phase not stated),2,0,0
+raman,random,TiO2 anatase,10,1,1
+raman,random,TiO2 rutile,1,0,3
+raman,random,WS2,2,1,0
+raman,random,WSe2,2,0,0
+raman,random,acrylic coating,1,0,0
+raman,random,alkyd coating,1,0,0
+raman,random,alumina,13,5,0
+raman,random,bamboo,0,0,1
+raman,random,barium titanate family,4,0,0
+raman,random,battery salt,1,0,0
+raman,random,boron nitride,0,0,1
+raman,random,calcite,13,1,7
+raman,random,cellulose,23,4,5
+raman,random,ceria,9,1,2
+raman,random,copper oxide,1,0,1
+raman,random,cordierite,7,0,1
+raman,random,diamond,33,2,10
+raman,random,diamond-like / amorphous carbon coating,3,0,1
 raman,random,epoxy,2,0,0
+raman,random,fluorinated carbon,2,0,1
+raman,random,germanium,6,0,0
+raman,random,graphene / few-layer graphite,3,1,0
+raman,random,graphene oxide,4,0,4
+raman,random,graphite,1,0,0
+raman,random,hard carbon,24,3,8
+raman,random,hemicellulose,0,0,1
+raman,random,hydroxyapatite / calcium phosphate,0,0,1
+raman,random,indium oxide,2,0,1
 raman,random,iron oxide,11,1,1
-raman,random,other crystalline,793,108,212
-raman,random,other polymer,182,28,51
+raman,random,"keratin (wool, hair, feather)",1,1,1
+raman,random,kesterite / chalcopyrite absorber,6,0,2
+raman,random,lignin,1,0,0
+raman,random,molybdenum trioxide,4,0,3
+raman,random,natural rubber or polyisoprene,1,0,0
+raman,random,other crystalline,836,118,246
+raman,random,other polymer,178,23,47
+raman,random,pigment or paint,207,39,51
 raman,random,quartz,2,1,0
-raman,random,silicate glass,3,0,0
-raman,random,silicone,19,2,5
+raman,random,silicate glass,144,21,34
+raman,random,silicon,21,3,7
+raman,random,silicon carbide,30,4,8
+raman,random,silicon nitride,6,1,1
+raman,random,silicon oxynitride Si2N2O,5,1,2
+raman,random,silicone,18,4,4
 raman,random,silk,2,0,0
+raman,random,tin dioxide,4,0,2
+raman,random,titanium carbide,7,1,1
+raman,random,tricalcium silicate (alite),13,2,3
+raman,random,tungsten trioxide,5,0,1
+raman,random,wax or natural resin,1,0,0
+raman,random,zinc oxide,1,0,0
+raman,random,zirconia,5,0,3
 reflectance,grouped,ABS,3,0,1
 reflectance,grouped,HDPE,214,0,13
 reflectance,grouped,LDPE,201,0,5
@@ -128,15 +342,25 @@ reflectance,grouped,PP,307,0,4
 reflectance,grouped,PS,303,0,1
 reflectance,grouped,PTFE,2,0,0
 reflectance,grouped,PVC,566,0,5
+reflectance,grouped,SBR,0,0,1
 reflectance,grouped,TiO2 rutile,0,0,2
+reflectance,grouped,alumina,0,0,4
 reflectance,grouped,calcite,0,0,26
 reflectance,grouped,cellulose,0,0,2
+reflectance,grouped,clay mineral / raw clay,0,0,37
+reflectance,grouped,copper oxide,0,0,5
+reflectance,grouped,hydroxyapatite / calcium phosphate,0,0,11
 reflectance,grouped,iron oxide,0,0,59
-reflectance,grouped,other crystalline,0,0,1230
-reflectance,grouped,other polymer,0,0,7
+reflectance,grouped,lignin,0,0,1
+reflectance,grouped,manganese dioxide,0,0,3
+reflectance,grouped,other crystalline,0,0,1157
+reflectance,grouped,other polymer,0,0,5
 reflectance,grouped,quartz,0,0,8
 reflectance,grouped,silicate glass,0,0,5
 reflectance,grouped,talc,0,0,15
+reflectance,grouped,tin dioxide,0,0,6
+reflectance,grouped,wood,0,0,1
+reflectance,grouped,zinc sulfide,0,0,7
 reflectance,random,ABS,4,0,0
 reflectance,random,HDPE,165,26,36
 reflectance,random,LDPE,148,17,41
@@ -150,54 +374,121 @@ reflectance,random,PP,229,35,47
 reflectance,random,PS,206,35,63
 reflectance,random,PTFE,1,0,1
 reflectance,random,PVC,413,45,113
-reflectance,random,TiO2 rutile,0,0,2
-reflectance,random,calcite,17,5,4
+reflectance,random,SBR,0,1,0
+reflectance,random,TiO2 rutile,1,0,1
+reflectance,random,alumina,2,2,0
+reflectance,random,calcite,16,5,5
 reflectance,random,cellulose,1,0,1
-reflectance,random,iron oxide,38,8,13
-reflectance,random,other crystalline,869,114,247
-reflectance,random,other polymer,6,1,0
+reflectance,random,clay mineral / raw clay,28,3,6
+reflectance,random,copper oxide,4,0,1
+reflectance,random,hydroxyapatite / calcium phosphate,10,1,0
+reflectance,random,iron oxide,38,10,11
+reflectance,random,lignin,1,0,0
+reflectance,random,manganese dioxide,3,0,0
+reflectance,random,other crystalline,814,105,238
+reflectance,random,other polymer,4,0,1
 reflectance,random,quartz,3,0,5
 reflectance,random,silicate glass,4,1,0
-reflectance,random,talc,10,2,3
-"DSC/TGA, polymer",grouped,HDPE,27,8,10
-"DSC/TGA, polymer",grouped,LDPE,135,0,20
+reflectance,random,talc,11,2,2
+reflectance,random,tin dioxide,5,0,1
+reflectance,random,wood,1,0,0
+reflectance,random,zinc sulfide,3,1,3
+"DSC/TGA, polymer",grouped,HDPE,27,8,18
+"DSC/TGA, polymer",grouped,LDPE,135,0,26
 "DSC/TGA, polymer",grouped,PA (type not stated),0,0,1
 "DSC/TGA, polymer",grouped,PA6,5,1,1
 "DSC/TGA, polymer",grouped,PA66,3,0,0
 "DSC/TGA, polymer",grouped,PC,30,0,2
 "DSC/TGA, polymer",grouped,PE (grade not stated),17,0,3
 "DSC/TGA, polymer",grouped,PET,33,18,9
-"DSC/TGA, polymer",grouped,PLA,158,7,38
+"DSC/TGA, polymer",grouped,PLA,158,7,44
 "DSC/TGA, polymer",grouped,PMMA,149,0,2
 "DSC/TGA, polymer",grouped,PP,43,24,55
 "DSC/TGA, polymer",grouped,PS,0,24,0
 "DSC/TGA, polymer",grouped,PU,1,2,11
 "DSC/TGA, polymer",grouped,PVC,0,0,25
-"DSC/TGA, polymer",grouped,cellulose,4,0,4
-"DSC/TGA, polymer",grouped,epoxy,1,61,0
-"DSC/TGA, polymer",grouped,other polymer,298,12,51
-"DSC/TGA, polymer",grouped,silicone,0,19,0
-"DSC/TGA, polymer",random,HDPE,34,5,6
-"DSC/TGA, polymer",random,LDPE,113,5,37
+"DSC/TGA, polymer",grouped,carbon fibre composite,54,0,0
+"DSC/TGA, polymer",grouped,cellulose,7,0,4
+"DSC/TGA, polymer",grouped,epoxy,48,61,8
+"DSC/TGA, polymer",grouped,hemicellulose,2,0,0
+"DSC/TGA, polymer",grouped,"keratin (wool, hair, feather)",1,0,0
+"DSC/TGA, polymer",grouped,lignin,2,0,3
+"DSC/TGA, polymer",grouped,natural rubber or polyisoprene,24,0,0
+"DSC/TGA, polymer",grouped,other polymer,271,12,49
+"DSC/TGA, polymer",grouped,photocured acrylate,0,0,6
+"DSC/TGA, polymer",grouped,plant husk or coir,2,0,0
+"DSC/TGA, polymer",grouped,polymer electrolyte (PEO with salt),0,0,28
+"DSC/TGA, polymer",grouped,silicone,24,19,0
+"DSC/TGA, polymer",grouped,silk,1,0,0
+"DSC/TGA, polymer",grouped,tyre rubber,3,0,0
+"DSC/TGA, polymer",grouped,wax or natural resin,4,0,0
+"DSC/TGA, polymer",grouped,wood,8,0,0
+"DSC/TGA, polymer",random,HDPE,34,3,16
+"DSC/TGA, polymer",random,LDPE,106,15,40
 "DSC/TGA, polymer",random,PA (type not stated),1,0,0
-"DSC/TGA, polymer",random,PA6,4,0,3
-"DSC/TGA, polymer",random,PA66,2,0,1
-"DSC/TGA, polymer",random,PC,20,4,8
-"DSC/TGA, polymer",random,PE (grade not stated),14,3,3
-"DSC/TGA, polymer",random,PET,44,3,13
-"DSC/TGA, polymer",random,PLA,145,20,38
-"DSC/TGA, polymer",random,PMMA,105,10,36
-"DSC/TGA, polymer",random,PP,86,10,26
-"DSC/TGA, polymer",random,PS,15,4,5
-"DSC/TGA, polymer",random,PU,10,2,2
-"DSC/TGA, polymer",random,PVC,19,2,4
-"DSC/TGA, polymer",random,cellulose,6,0,2
-"DSC/TGA, polymer",random,epoxy,42,9,11
-"DSC/TGA, polymer",random,other polymer,243,39,79
-"DSC/TGA, polymer",random,silicone,12,0,7
+"DSC/TGA, polymer",random,PA6,6,0,1
+"DSC/TGA, polymer",random,PA66,3,0,0
+"DSC/TGA, polymer",random,PC,23,5,4
+"DSC/TGA, polymer",random,PE (grade not stated),15,1,4
+"DSC/TGA, polymer",random,PET,43,6,11
+"DSC/TGA, polymer",random,PLA,141,22,46
+"DSC/TGA, polymer",random,PMMA,99,16,36
+"DSC/TGA, polymer",random,PP,84,8,30
+"DSC/TGA, polymer",random,PS,12,2,10
+"DSC/TGA, polymer",random,PU,11,2,1
+"DSC/TGA, polymer",random,PVC,18,0,7
+"DSC/TGA, polymer",random,carbon fibre composite,42,1,11
+"DSC/TGA, polymer",random,cellulose,7,2,2
+"DSC/TGA, polymer",random,epoxy,84,9,24
+"DSC/TGA, polymer",random,hemicellulose,2,0,0
+"DSC/TGA, polymer",random,"keratin (wool, hair, feather)",1,0,0
+"DSC/TGA, polymer",random,lignin,5,0,0
+"DSC/TGA, polymer",random,natural rubber or polyisoprene,16,1,7
+"DSC/TGA, polymer",random,other polymer,240,30,62
+"DSC/TGA, polymer",random,photocured acrylate,5,0,1
+"DSC/TGA, polymer",random,plant husk or coir,2,0,0
+"DSC/TGA, polymer",random,polymer electrolyte (PEO with salt),18,2,8
+"DSC/TGA, polymer",random,silicone,37,1,5
+"DSC/TGA, polymer",random,silk,1,0,0
+"DSC/TGA, polymer",random,tyre rubber,1,1,1
+"DSC/TGA, polymer",random,wax or natural resin,4,0,0
+"DSC/TGA, polymer",random,wood,2,2,4
+"DSC/TGA, inorganic",grouped,Prussian blue analogue,0,0,2
+"DSC/TGA, inorganic",grouped,TiO2 (phase not stated),0,0,1
+"DSC/TGA, inorganic",grouped,alkali-activated binder / geopolymer,0,0,2
+"DSC/TGA, inorganic",grouped,basalt fibre,0,0,10
+"DSC/TGA, inorganic",grouped,clay mineral / raw clay,0,0,5
+"DSC/TGA, inorganic",grouped,cordierite,0,0,2
+"DSC/TGA, inorganic",grouped,glass fibre,0,10,0
+"DSC/TGA, inorganic",grouped,graphene oxide,2,0,0
+"DSC/TGA, inorganic",grouped,hard carbon,0,0,3
+"DSC/TGA, inorganic",grouped,"hydrated cement paste, mortar or concrete",139,25,16
+"DSC/TGA, inorganic",grouped,manganese dioxide,0,0,3
+"DSC/TGA, inorganic",grouped,molybdenum disilicide,1,0,0
+"DSC/TGA, inorganic",random,Prussian blue analogue,1,1,0
+"DSC/TGA, inorganic",random,TiO2 (phase not stated),1,0,0
+"DSC/TGA, inorganic",random,alkali-activated binder / geopolymer,2,0,0
+"DSC/TGA, inorganic",random,basalt fibre,6,2,2
+"DSC/TGA, inorganic",random,clay mineral / raw clay,3,1,1
+"DSC/TGA, inorganic",random,cordierite,1,1,0
+"DSC/TGA, inorganic",random,glass fibre,7,1,2
+"DSC/TGA, inorganic",random,graphene oxide,2,0,0
+"DSC/TGA, inorganic",random,hard carbon,2,0,1
+"DSC/TGA, inorganic",random,"hydrated cement paste, mortar or concrete",130,15,35
+"DSC/TGA, inorganic",random,manganese dioxide,2,1,0
+"DSC/TGA, inorganic",random,molybdenum disilicide,1,0,0
 xrd,grouped,Al (fcc),8,0,22
+xrd,grouped,C/SiC composite,0,4,0
 xrd,grouped,Cu,1,3,5
 xrd,grouped,HDPE,2,0,0
+xrd,grouped,LDPE,1,0,0
+xrd,grouped,Li-Mn spinel LiMn2O4,0,0,2
+xrd,grouped,Li-excess disordered rocksalt oxide,76,0,0
+xrd,grouped,MAX phase carbide,0,0,8
+xrd,grouped,MXene,0,0,2
+xrd,grouped,MoS2,3,0,0
+xrd,grouped,MoSe2,1,0,0
+xrd,grouped,NASICON-type solid electrolyte,0,54,20
 xrd,grouped,Ni superalloy,9,0,1
 xrd,grouped,PLA,42,17,5
 xrd,grouped,POM,0,0,4
@@ -205,43 +496,204 @@ xrd,grouped,PP,5,0,3
 xrd,grouped,PS,0,0,2
 xrd,grouped,PU,1,0,1
 xrd,grouped,PVC,0,0,2
-xrd,grouped,TiO2 anatase,0,0,4
+xrd,grouped,Portland cement or clinker (unhydrated),12,1,0
+xrd,grouped,Prussian blue analogue,1,2,0
+xrd,grouped,SiOC,0,0,5
+xrd,grouped,TiO2 (phase not stated),6,2,2
+xrd,grouped,TiO2 anatase,4,0,4
 xrd,grouped,TiO2 rutile,0,0,1
+xrd,grouped,alkali-activated binder / geopolymer,6,0,7
 xrd,grouped,alpha-Ti,6,0,11
-xrd,grouped,austenite,3,0,5
+xrd,grouped,alumina,1,0,1
+xrd,grouped,antimony selenide,0,0,7
+xrd,grouped,asbestos cement,0,0,4
+xrd,grouped,austenite,5,0,5
+xrd,grouped,autoclaved aerated concrete,0,0,22
+xrd,grouped,barium titanate family,8,1,9
+xrd,grouped,battery salt,2,0,0
 xrd,grouped,beta-Ti,6,0,8
+xrd,grouped,bioactive glass,12,0,0
+xrd,grouped,biochar,1,0,0
+xrd,grouped,bismuth vanadate,4,1,0
+xrd,grouped,blast furnace or steel slag,3,0,0
+xrd,grouped,boron nitride,2,0,0
+xrd,grouped,cadmium oxide,0,0,1
+xrd,grouped,cadmium sulfide,1,0,0
+xrd,grouped,calcined clay / metakaolin,0,1,9
 xrd,grouped,calcite,0,0,6
-xrd,grouped,cellulose,2,1,1
+xrd,grouped,calcium silicate hydrate (C-S-H),0,5,0
+xrd,grouped,calcium sulfoaluminate / belite cement (unhydrated),17,0,0
+xrd,grouped,carbon black,0,0,1
+xrd,grouped,carbon nitride,0,0,1
+xrd,grouped,cellulose,9,1,1
+xrd,grouped,ceria,1,0,6
+xrd,grouped,clay mineral / raw clay,74,8,7
+xrd,grouped,copper oxide,2,0,4
+xrd,grouped,cordierite,2,0,1
 xrd,grouped,epoxy,0,0,1
 xrd,grouped,ferrite,0,0,18
+xrd,grouped,fired clay ceramic (pottery),178,33,32
+xrd,grouped,fluorinated carbon,0,0,3
+xrd,grouped,fly ash,1,1,4
+xrd,grouped,gallium arsenide,1,0,0
+xrd,grouped,garnet YAG,5,0,0
+xrd,grouped,germanium,2,0,1
+xrd,grouped,glass fibre,0,0,1
+xrd,grouped,graphene / few-layer graphite,5,0,6
+xrd,grouped,graphene oxide,3,2,0
+xrd,grouped,graphite,5,1,3
+xrd,grouped,hemicellulose,2,0,0
+xrd,grouped,"hydrated cement paste, mortar or concrete",82,27,79
+xrd,grouped,hydroxyapatite / calcium phosphate,9,3,6
+xrd,grouped,indium oxide,3,0,5
 xrd,grouped,iron oxide,1,0,13
+xrd,grouped,"keratin (wool, hair, feather)",3,0,0
+xrd,grouped,kesterite / chalcopyrite absorber,0,0,6
+xrd,grouped,"layered lithium oxide (LiCoO2, NMC, NCA)",5,0,2
+xrd,grouped,layered sodium oxide,0,0,4
+xrd,grouped,lignin,4,0,0
+xrd,grouped,lime mortar or paste,13,0,0
+xrd,grouped,lithium garnet LLZO,64,0,7
+xrd,grouped,lithium niobate,5,0,0
+xrd,grouped,lithium titanate Li4Ti5O12,0,0,4
+xrd,grouped,manganese dioxide,1,0,1
 xrd,grouped,martensite/bainite,52,0,7
-xrd,grouped,other crystalline,1749,15,333
-xrd,grouped,other polymer,36,6,12
-xrd,grouped,quartz,0,0,3
+xrd,grouped,molybdenum trioxide,2,0,0
+xrd,grouped,mullite,1,0,3
+xrd,grouped,nickel oxide,0,0,10
+xrd,grouped,niobium diselenide family,0,0,2
+xrd,grouped,other crystalline,1734,6,377
+xrd,grouped,other polymer,37,6,13
+xrd,grouped,photocured acrylate,6,0,0
+xrd,grouped,pigment or paint,0,0,1
+xrd,grouped,polymer electrolyte (PEO with salt),5,0,4
+xrd,grouped,quartz,0,0,4
+xrd,grouped,rare-earth niobate,0,0,1
+xrd,grouped,rare-earth zirconate,4,0,0
+xrd,grouped,silicon carbide,1,0,0
+xrd,grouped,silver indium sulfide,0,6,0
+xrd,grouped,spinel ZnFe2O4-ZnAl2O4,14,0,2
+xrd,grouped,strontium titanate,0,4,4
 xrd,grouped,talc,0,0,1
-xrd,random,Al (fcc),20,3,7
-xrd,random,Cu,6,1,2
-xrd,random,HDPE,2,0,0
-xrd,random,Ni superalloy,5,1,4
-xrd,random,PLA,47,2,15
+xrd,grouped,tape,13,0,0
+xrd,grouped,tin dioxide,0,8,1
+xrd,grouped,tin sulfide / selenide,2,0,0
+xrd,grouped,tin-based chalcohalide,0,0,36
+xrd,grouped,tricalcium silicate (alite),0,9,0
+xrd,grouped,tungsten trioxide,0,5,4
+xrd,grouped,ultra-high-temperature boride ceramic,0,0,8
+xrd,grouped,vanadium pentoxide,7,0,0
+xrd,grouped,wood,2,0,0
+xrd,grouped,zinc oxide,1,1,6
+xrd,grouped,zinc sulfide,0,0,5
+xrd,grouped,zirconia,21,0,19
+xrd,random,Al (fcc),23,4,3
+xrd,random,C/SiC composite,4,0,0
+xrd,random,Cu,7,0,2
+xrd,random,HDPE,1,1,0
+xrd,random,LDPE,0,0,1
+xrd,random,Li-Mn spinel LiMn2O4,2,0,0
+xrd,random,Li-excess disordered rocksalt oxide,55,4,17
+xrd,random,MAX phase carbide,7,0,1
+xrd,random,MXene,2,0,0
+xrd,random,MoS2,2,0,1
+xrd,random,MoSe2,0,1,0
+xrd,random,NASICON-type solid electrolyte,56,4,14
+xrd,random,Ni superalloy,8,0,2
+xrd,random,PLA,46,5,13
 xrd,random,POM,3,0,1
 xrd,random,PP,5,1,2
-xrd,random,PS,1,0,1
+xrd,random,PS,2,0,0
 xrd,random,PU,1,0,1
 xrd,random,PVC,2,0,0
-xrd,random,TiO2 anatase,3,1,0
+xrd,random,Portland cement or clinker (unhydrated),5,2,6
+xrd,random,Prussian blue analogue,1,2,0
+xrd,random,SiOC,5,0,0
+xrd,random,TiO2 (phase not stated),8,1,1
+xrd,random,TiO2 anatase,7,0,1
 xrd,random,TiO2 rutile,1,0,0
-xrd,random,alpha-Ti,12,4,1
-xrd,random,austenite,7,0,1
-xrd,random,beta-Ti,10,2,2
-xrd,random,calcite,5,1,0
-xrd,random,cellulose,2,1,1
+xrd,random,alkali-activated binder / geopolymer,8,1,4
+xrd,random,alpha-Ti,12,2,3
+xrd,random,alumina,1,1,0
+xrd,random,antimony selenide,4,2,1
+xrd,random,asbestos cement,4,0,0
+xrd,random,austenite,4,3,3
+xrd,random,autoclaved aerated concrete,14,6,2
+xrd,random,barium titanate family,12,0,6
+xrd,random,battery salt,1,0,1
+xrd,random,beta-Ti,11,1,2
+xrd,random,bioactive glass,5,0,7
+xrd,random,biochar,0,1,0
+xrd,random,bismuth vanadate,5,0,0
+xrd,random,blast furnace or steel slag,2,1,0
+xrd,random,boron nitride,1,1,0
+xrd,random,cadmium oxide,1,0,0
+xrd,random,cadmium sulfide,1,0,0
+xrd,random,calcined clay / metakaolin,9,0,1
+xrd,random,calcite,3,3,0
+xrd,random,calcium silicate hydrate (C-S-H),5,0,0
+xrd,random,calcium sulfoaluminate / belite cement (unhydrated),10,2,5
+xrd,random,carbon black,1,0,0
+xrd,random,carbon nitride,0,0,1
+xrd,random,cellulose,6,1,4
+xrd,random,ceria,5,1,1
+xrd,random,clay mineral / raw clay,68,6,15
+xrd,random,copper oxide,3,1,2
+xrd,random,cordierite,2,0,1
 xrd,random,epoxy,1,0,0
-xrd,random,ferrite,10,4,4
-xrd,random,iron oxide,10,0,4
-xrd,random,martensite/bainite,43,5,11
-xrd,random,other crystalline,1481,210,406
-xrd,random,other polymer,40,7,7
-xrd,random,quartz,2,1,0
-xrd,random,talc,0,0,1
+xrd,random,ferrite,13,3,2
+xrd,random,fired clay ceramic (pottery),164,30,49
+xrd,random,fluorinated carbon,3,0,0
+xrd,random,fly ash,2,2,2
+xrd,random,gallium arsenide,0,0,1
+xrd,random,garnet YAG,4,1,0
+xrd,random,germanium,2,1,0
+xrd,random,glass fibre,1,0,0
+xrd,random,graphene / few-layer graphite,9,1,1
+xrd,random,graphene oxide,3,0,2
+xrd,random,graphite,4,3,2
+xrd,random,hemicellulose,2,0,0
+xrd,random,"hydrated cement paste, mortar or concrete",137,17,34
+xrd,random,hydroxyapatite / calcium phosphate,13,2,3
+xrd,random,indium oxide,5,1,2
+xrd,random,iron oxide,12,0,2
+xrd,random,"keratin (wool, hair, feather)",2,0,1
+xrd,random,kesterite / chalcopyrite absorber,6,0,0
+xrd,random,"layered lithium oxide (LiCoO2, NMC, NCA)",5,1,1
+xrd,random,layered sodium oxide,3,0,1
+xrd,random,lignin,3,0,1
+xrd,random,lime mortar or paste,11,1,1
+xrd,random,lithium garnet LLZO,50,9,12
+xrd,random,lithium niobate,3,0,2
+xrd,random,lithium titanate Li4Ti5O12,3,1,0
+xrd,random,manganese dioxide,1,1,0
+xrd,random,martensite/bainite,34,12,13
+xrd,random,molybdenum trioxide,2,0,0
+xrd,random,mullite,3,0,1
+xrd,random,nickel oxide,8,0,2
+xrd,random,niobium diselenide family,2,0,0
+xrd,random,other crystalline,1506,197,414
+xrd,random,other polymer,41,4,11
+xrd,random,photocured acrylate,3,0,3
+xrd,random,pigment or paint,0,1,0
+xrd,random,polymer electrolyte (PEO with salt),4,2,3
+xrd,random,quartz,4,0,0
+xrd,random,rare-earth niobate,1,0,0
+xrd,random,rare-earth zirconate,2,1,1
+xrd,random,silicon carbide,1,0,0
+xrd,random,silver indium sulfide,4,1,1
+xrd,random,spinel ZnFe2O4-ZnAl2O4,12,0,4
+xrd,random,strontium titanate,6,1,1
+xrd,random,talc,1,0,0
+xrd,random,tape,9,2,2
+xrd,random,tin dioxide,2,1,6
+xrd,random,tin sulfide / selenide,2,0,0
+xrd,random,tin-based chalcohalide,26,3,7
+xrd,random,tricalcium silicate (alite),5,0,4
+xrd,random,tungsten trioxide,6,0,3
+xrd,random,ultra-high-temperature boride ceramic,3,2,3
+xrd,random,vanadium pentoxide,2,3,2
+xrd,random,wood,1,0,1
+xrd,random,zinc oxide,5,1,2
+xrd,random,zinc sulfide,3,0,2
+xrd,random,zirconia,33,2,5

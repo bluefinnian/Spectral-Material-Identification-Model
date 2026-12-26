@@ -13,7 +13,8 @@ Join it to the corpus on record_id. Simulated patterns are calculated powder pat
 import pandas as pd
 
 from .common import corpus
-from .harvest import OUT, ROOT
+from .handover import SETS
+from .harvest import OUT, RAW, ROOT
 
 DATABASE = {"opxrd": "the database describes itself as powder X-ray diffraction", "xrd_minerals3": "the deposit says powder X-ray diffraction"}
 # Papers whose text calls this measurement powder diffraction (full texts read 2026-12-26).
@@ -46,6 +47,12 @@ def table():
     metals = pd.read_csv(ROOT / "data/diffraction_type_metals.csv").set_index("record_id")  # read from the deposits' own descriptions
     d = d.set_index("record_id")
     d.update(metals[["method", "specimen", "basis"]])
+    for k in SETS:
+        h = pd.read_csv(RAW / "handover" / k / "diffraction_type.csv").set_index("record_id")
+        if "method" not in h:
+            h = h.assign(method=h.diffraction_type, specimen="not stated", basis="read from the deposit by the inorganics scripts")
+        h = h[["method", "specimen", "basis"]]
+        d.update(h[h.index.isin(d.index)])
     d = d.reset_index()
     sim = d.simulated_flag.astype(bool)
     d.loc[sim, ["method", "specimen", "basis"]] = ["powder", "not stated", "SIMULATED powder pattern"]

@@ -15,8 +15,10 @@ def corpus(cols=COLS):
 
 
 def channel(r):
-    """measurement type, with DSC and TGA as one category and simulated patterns kept apart"""
+    """measurement type, with DSC and TGA as one category for each kind of material and simulated patterns kept apart"""
     if r.measurement_type in THERMAL:
+        if r.material_family in ("inorganic", "carbon") or r.source_id.startswith(("cer_", "cem_", "semi_", "batt_")) and r.material_family != "polymer":
+            return "DSC/TGA, inorganic"
         return "DSC/TGA, metal" if r.material_family == "crystalline" else "DSC/TGA, polymer"
     return r.measurement_type + (", SIMULATED" if r.simulated_flag else "")
 

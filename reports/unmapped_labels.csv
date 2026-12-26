@@ -35,12 +35,10 @@ weddell,infrared,sealing_ring_Gardena_2824_small,unmapped,13
 weddell,infrared,styrene_ethylene_butylene,unmapped,13
 weddell,infrared,sealing_ring_EPDM,unmapped,12
 weddell,infrared,fibre_grass,unmapped,11
-ftir_platereader,infrared,Camel Hair,unmapped,11
 weddell,infrared,fur_red_deer,unmapped,10
 weddell,infrared,merino_scoured_wool_made_rough,unmapped,10
 raman_aged,raman,"PVC, thermally degraded (category 3)",unmapped,10
 os_moore,infrared,Bauxite,unmapped,10
-mnhn,infrared,Wood,unmapped,10
 weddell,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,9
 weddell,infrared,polyethylene_chlorinated,unmapped,9
 raman_aspex,raman,Kunstfaser Viskose,unmapped,9
@@ -59,27 +57,21 @@ ftir_platereader,infrared,black_broodcomb,unmapped,8
 ftir_platereader,infrared,broodcomb,unmapped,8
 ftir_platereader,infrared,broodcomb_once_brooded,unmapped,8
 ftir_platereader,infrared,ethylene_ethyl_acrylate,unmapped,8
-ftir_platereader,infrared,feather,unmapped,8
 ftir_platereader,infrared,fibre_cocoanut,unmapped,8
 ftir_platereader,infrared,fibre_grass,unmapped,8
 ftir_platereader,infrared,fibre_turf,unmapped,8
 ftir_platereader,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,8
-ftir_platereader,infrared,fur_alpaca,unmapped,8
-ftir_platereader,infrared,fur_angora_rabbit,unmapped,8
 ftir_platereader,infrared,fur_camel,unmapped,8
 ftir_platereader,infrared,fur_cat_european_shorthair,unmapped,8
 ftir_platereader,infrared,fur_cow,unmapped,8
 ftir_platereader,infrared,fur_lama,unmapped,8
-ftir_platereader,infrared,fur_mohair_angora_goat,unmapped,8
 ftir_platereader,infrared,fur_yak,unmapped,8
 ftir_platereader,infrared,fur_yak_bleached,unmapped,8
-ftir_platereader,infrared,gum rosin,unmapped,8
 ftir_platereader,infrared,honeycomb,unmapped,8
 ftir_platereader,infrared,honeycomb_freshly_removed,unmapped,8
 ftir_platereader,infrared,honeycomb_freshly_removed_with_nectar,unmapped,8
 ftir_platereader,infrared,honeycomb_middle_wall,unmapped,8
 ftir_platereader,infrared,honeycomb_top_bar,unmapped,8
-ftir_platereader,infrared,scoured wool_ not_made_rough,unmapped,8
 raman_aspex,raman,Honigwachs Mittelland weiss,unmapped,7
 raman_aged,raman,"PET, thermally degraded (category 4)",unmapped,7
 raman_aged,raman,"PS, thermally degraded (category 4)",unmapped,7
@@ -137,7 +129,6 @@ usgs_splib07,reflectance,Pyrophyl.25+wxlKaol.75_AMX17,soil or rock mixture,3
 usgs_splib07,reflectance,Samarium_Oxide_GDS36,unmapped,3
 usgs_splib07,reflectance,Zincite+Franklin_HS147.3B,soil or rock mixture,3
 raman_aspex,raman,BASF Polyoxymethylen,unmapped,3
-raman_aspex,raman,Lahmian Medium acrylic paint Citadel transparent,unmapped,3
 raman_aspex,raman,Millipore Membranfilter Polycarbonat,unmapped,3
 raman_aspex,raman,Norflex Polystyrol ohne Beschichtung,unmapped,3
 phbv_rhodo,infrared,residue of depolymerised PET,unmapped,3
@@ -151,6 +142,8 @@ blop,infrared,Sugarcane,unmapped,3
 blop,raman,Sugarcane,unmapped,3
 asr_ftir,infrared,TYGON,unmapped,3
 xps_polymers,xps,PC4S (as the file is named),unmapped,2
+wood_myrtle,infrared,lignomor from myrtle,wood and bark,2
+wood_myrtle,infrared,"myrtle coal (cunnite, lignomor)",wood and bark,2
 weddell,infrared,algae_laminaria_digita_and_hyperborea,unmapped,2
 weddell,infrared,copolyamide,unmapped,2
 weddell,infrared,poly(vinyl_formal),unmapped,2
@@ -240,6 +233,9 @@ usgs_splib07,reflectance,trans-beta-Methylstyrene_85K,unmapped,2
 thermal_pha,dsc,"poly(3-hydroxy-2,2-dimethylbutyrate)",unmapped,2
 thermal_pha,dsc,poly(5-hydroxyvalerate),unmapped,2
 tahoe_litter,infrared,Poly(vinyl butyral),unmapped,2
+sponge_silica,infrared,biogenic silica (sponge spicules),unmapped,2
+sponge_silica,raman,biogenic silica (sponge spicules),unmapped,2
+sponge_silica,xrd,biogenic silica (sponge spicules),unmapped,2
 raman_selfbuilt,raman,chloroform,unmapped,2
 raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,2
 raman_aspex,raman,Merck Quartz fine granular,unmapped,2
@@ -253,6 +249,8 @@ mnhn,infrared,Ocher,unmapped,2
 miller_2022,raman,myofibrillar protein,unmapped,2
 miller_2022,raman,polypropylene (PP),unmapped,2
 cellulose_ma,dsc,MA,liquid,2
+batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3-900",crystalline,2
+batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-900",crystalline,2
 asr_ftir,infrared,UK,unmapped,2
 xrf_accu,xrf,Cu calibration sample 0.025.spx,reference sample,1
 xrf_accu,xrf,Cu calibration sample 0.25.spx,reference sample,1
@@ -285,10 +283,10 @@ xas_c1s,xas,agarose,organic compound,1
 xas_c1s,xas,alginate,organic compound,1
 xas_c1s,xas,catechol,organic compound,1
 xas_c1s,xas,oxalic acid,organic compound,1
+wood_myrtle,infrared,"myrtle cheese (lignomor, decayed wood)",wood and bark,1
 weddell,infrared,algae laminaria sacharina,unmapped,1
 weddell,infrared,epoxide_resin,unmapped,1
 weddell,infrared,fibre_turf,unmapped,1
-weddell,infrared,fur_angora_rabbit,unmapped,1
 weddell,infrared,fur_camel,unmapped,1
 weddell,infrared,fur_cat_european_shorthair,unmapped,1
 weddell,infrared,fur_yak_bleached,unmapped,1
@@ -1138,7 +1136,6 @@ usgs_splib07,reflectance,Willow-Sedge-Mix_YNP-WS-1,vegetation,1
 usgs_splib07,reflectance,Willow_Dead_FluvTailSite_A,vegetation,1
 usgs_splib07,reflectance,Willow_Willow-Leaves-1_dry,vegetation,1
 usgs_splib07,reflectance,Willow_YNP-WI-1,vegetation,1
-usgs_splib07,reflectance,Wood_Beam_GDS363_Nw_Pine_2X4,unmapped,1
 usgs_splib07,reflectance,Xanthine_SA-X0626_85K,unmapped,1
 usgs_splib07,reflectance,Xanthine_SA-X0626_90K,unmapped,1
 usgs_splib07,reflectance,Xenotime+Monazite_REE_WS384,soil or rock mixture,1
@@ -1161,6 +1158,46 @@ thermal_softrobotics,tga,FsCO-BMI689,unmapped,1
 thermal_pha,tga,poly(5-hydroxyvalerate),unmapped,1
 tga_biochar,tga,SWP550,unmapped,1
 tga_biochar,tga,SWP700,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5H150,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5H210,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5H90,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5M10,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5M20,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5M30,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1H150,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1H210,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1H90,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1M10,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1M20,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1M30,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 2H150,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 2H210,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 2H90,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 2M10,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 2M20,unmapped,1
+semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 2M30,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1.5H150,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1.5H210,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1.5H90,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1.5M10,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1.5M20,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1.5M30,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1H150,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1H210,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1H90,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1M10,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1M20,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 1M30,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 2H150,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 2H210,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 2H90,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 2M10,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 2M20,unmapped,1
+semi_zns_kaolinite,xrd,ZnS and kaolinite nanocomposite 2M30,unmapped,1
+semi_si_film,raman,"silicon film, sputtered, run 1",crystalline,1
+semi_sb2se3,xrd,"Sb2Se3 film on CdS, CdSTsrc470",crystalline,1
+semi_sb2se3,xrd,"Sb2Se3 film on CdS, CdSTsub272",crystalline,1
+semi_go_aged,raman,"graphene oxide, aged",carbon,1
 refl_mixtures,reflectance,Bu5__0,substrate,1
 refl_mixtures,reflectance,C__0,substrate,1
 refl_mixtures,reflectance,DIW__0,substrate,1
@@ -1391,18 +1428,13 @@ pet_interlab,infrared,non PET 69,unmapped,1
 pet_interlab,infrared,non PET 75,unmapped,1
 pe_rotomould,tga,spent coffee grounds,unmapped,1
 pasuruan,infrared,unidentified,unmapped,1
-os_slopp,raman,Tall oil rosin,unmapped,1
 os_gorzsas,infrared,"Pectin, citrus",unmapped,1
-os_gorzsas,infrared,"Xylan, poplar, DMSO-extracted",unmapped,1
-os_gorzsas,infrared,"Xylan, poplar, alkali-extracted",unmapped,1
-os_gorzsas,infrared,"Xylan, poplar, alkali-extracted, delignified",unmapped,1
 os_gorzsas,raman,2-Deoxy-D-glucose,unmapped,1
 os_gorzsas,raman,Cellobiose,unmapped,1
 os_gorzsas,raman,D-Galactose,unmapped,1
 os_gorzsas,raman,D-Glucose,unmapped,1
 os_gorzsas,raman,D-Glucuronic acid,unmapped,1
 os_gorzsas,raman,D-Rhamnose,unmapped,1
-os_gorzsas,raman,"Xylan, birch",unmapped,1
 os_flopp,infrared,*acrylic 4. purple yarn fiber,unmapped,1
 os_flopp,infrared,*acrylic 5. pink fiber,unmapped,1
 os_flopp,infrared,*acrylic 7. white fiber,unmapped,1
@@ -1420,7 +1452,6 @@ os_flopp,infrared,C6. red fiber,unmapped,1
 os_flopp,infrared,C7. blue fiber,unmapped,1
 os_flopp,infrared,C8. pink fiber bundle,unmapped,1
 os_flopp,infrared,C9. grey fiber,unmapped,1
-os_flopp,infrared,Pea 1. clear double sided tape,unmapped,1
 os_flopp,infrared,Sr 1. clear fragment,unmapped,1
 os_flopp,infrared,White shoe sole fragment,unmapped,1
 os_chsos,raman,Alizarin 23600 532,unmapped,1
@@ -1567,8 +1598,6 @@ mnhn,infrared,Arjan resin,unmapped,1
 mnhn,infrared,Basalt,unmapped,1
 mnhn,infrared,Bat Guano,unmapped,1
 mnhn,infrared,Beewax,unmapped,1
-mnhn,infrared,Birch bark tar,unmapped,1
-mnhn,infrared,Bone Collagen,unmapped,1
 mnhn,infrared,"Bone Mineral - Calcite 0,5",unmapped,1
 mnhn,infrared,Bone Mineral - Calcite 1,unmapped,1
 mnhn,infrared,"Bone Mineral - Calcite 1,5",unmapped,1
@@ -1587,7 +1616,6 @@ mnhn,infrared,Bone Modern - Calcite 2,unmapped,1
 mnhn,infrared,"Bone Modern - Calcite 2,5",unmapped,1
 mnhn,infrared,Bone Modern - Calcite 20,unmapped,1
 mnhn,infrared,Bone Modern - Calcite 5,unmapped,1
-mnhn,infrared,Bone glue,unmapped,1
 mnhn,infrared,Bone-Archaeological-BZ-2011-02,unmapped,1
 mnhn,infrared,Bone-Archaeological-BZ-2011-27,unmapped,1
 mnhn,infrared,Bone-Archaeological-BZ-O30-10,unmapped,1
@@ -1700,7 +1728,6 @@ mnhn,infrared,Pigment - Raw Umber,unmapped,1
 mnhn,infrared,Pigment - Terre Vert,unmapped,1
 mnhn,infrared,Pigment - Winsor Green,unmapped,1
 mnhn,infrared,Pigment - Yellow Ochre,unmapped,1
-mnhn,infrared,Pine resin,unmapped,1
 mnhn,infrared,Pistacia resin,unmapped,1
 mnhn,infrared,Red sandstone,unmapped,1
 mnhn,infrared,Reddish clays S1 (Raw material),unmapped,1
@@ -1755,6 +1782,11 @@ miller_2022,raman,polyvinyl alcohol (PVA),unmapped,1
 miller_2022,raman,polyvinyl chloride (PVC),unmapped,1
 miller_2022,raman,pressure sensitive adhesive (PSA),unmapped,1
 miller_2022,raman,ultra high molecular weight (UHMW),unmapped,1
+ldpe_modifiers,dsc,paraffin wax,unmapped,1
+ldpe_modifiers,dsc,tetracosane,unmapped,1
+ldpe_modifiers,infrared,paraffin oil,unmapped,1
+ldpe_modifiers,infrared,paraffin wax,unmapped,1
+ldpe_modifiers,infrared,tetracosane,unmapped,1
 ftir_rusanda,infrared,algae fucus serratus,unmapped,1
 ftir_rusanda,infrared,zwieselite,unmapped,1
 ftir_prezero,infrared,PreZero recyclate 06HH06T10,unmapped,1
@@ -1811,12 +1843,28 @@ dsc_ftpo_kneader,dsc,not stated: sample Sample 87,unmapped,1
 dsc_ftpo_kneader,dsc,not stated: sample Sample 9,unmapped,1
 dsc_ftpo_kneader,dsc,not stated: sample Sample 92,unmapped,1
 dsc_blacktea,infrared,BTW,unmapped,1
+cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z1,crystalline,1
+cer_zrb2_sic,xrd,ZrB2-SiC ceramic Z2,crystalline,1
+cer_sic_pressure,raman,"silicon carbide 3C-SiC, 0 GPa, file 3C_SiC_1400K",crystalline,1
+cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_2_Raman_Map2 spot 01",crystalline,1
+cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_2_Raman_Map2 spot 02",crystalline,1
+cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_2_Raman_Map2 spot 03",crystalline,1
+cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_3_Raman_Map1 spot 02",crystalline,1
+cer_ceria_nanoshape,raman,"CeO2 ceria nanoparticles, shape B",crystalline,1
 cellulose_ma,infrared,MA,liquid,1
 cellulose_ma,tga,MA,liquid,1
-blop,infrared,Bamboo,unmapped,1
 blop,infrared,Cornstarch,unmapped,1
-blop,raman,Bamboo,unmapped,1
 blop,raman,Cornstarch,unmapped,1
+batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p4Mo0p6O5",crystalline,1
+batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-1000",crystalline,1
+batt_namnhcf,xrd,sodium manganese hexacyanoferrate,crystalline,1
+batt_mno2_biocarbon,xrd,biocarbon and manganese oxide mixture BC-MnO2-1,unmapped,1
+batt_mno2_biocarbon,xrd,biocarbon and manganese oxide mixture BC-MnO2-2,unmapped,1
+batt_mno2_biocarbon,xrd,biocarbon and manganese oxide mixture BC-MnO2-3,unmapped,1
+batt_mno2_biocarbon,xrd,biocarbon and manganese oxide mixture BC-MnO2-4,unmapped,1
+batt_lto_film,raman,Li4Ti5O12 film,crystalline,1
+batt_latp_film,raman,"LATP film, As Deposited",crystalline,1
+batt_alkaline_spent,xrd,"spent alkaline battery mass, MnO2 and ZnO",unmapped,1
 asr_ftir,infrared,2 PE,unmapped,1
 asr_ftir,infrared,2 PS,unmapped,1
 asr_ftir,infrared,2 PU,unmapped,1
@@ -1828,3 +1876,4 @@ asr_ftir,infrared,POLYETHYL ACRLYAMIDE,unmapped,1
 asr_ftir,infrared,THERMOE,unmapped,1
 asr_ftir,infrared,TYGON_PS,unmapped,1
 asr_ftir,infrared,UI,unmapped,1
+adh_dicy_epoxy,infrared,phthalic anhydride,organic compound,1

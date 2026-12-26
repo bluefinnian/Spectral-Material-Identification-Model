@@ -12,10 +12,10 @@ reports/technique_census.md, data/techniques/SOURCES.md
 import numpy as np, pandas as pd
 
 from .harvest import ROOT
-from . import six_techniques as six, techniques
+from . import six_techniques as six, techniques, tables6
 from .techniques import DEST
 
-FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) for k in ("FILES", "SOURCES", "NOT_USED"))
+FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) | getattr(tables6, k, {}) for k in ("FILES", "SOURCES", "NOT_USED"))
 
 ROLE = {  # technique: (role, why)
     "Py-GC-MS": ("names a plastic", "Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons."),
@@ -23,12 +23,17 @@ ROLE = {  # technique: (role, why)
     "MALDI-TOF MS": ("supports", "Repeat-unit mass of polyesters and polyurethanes that dissolve. Two materials here."),
     "NMR of a plastic, 13C": ("names a plastic", "Carbon shifts give the repeat unit directly. Only ABS, PP and one polyurethane here."),
     "WAXS": ("names a crystalline material", "The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump."),
+    "SAXS": ("describes the sample", "Spacing of the crystal layers in a plastic. Tells how it was cooled or filled, not what it is."),
+    "XPS": ("gives elements", "Elements and their bonding in the outermost few nanometres."),
+    "NMR of a solid": ("names some materials", "The silicon and aluminium shifts tell clays, calcium silicate hydrate and cement clinker apart."),
+    "EDS": ("gives elements", "One spectrum here; the others are in the main corpus."),
     "EELS": ("narrows", "Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences."),
     "X-ray absorption (EELS Data Base)": ("narrows", "Same edges as EELS."),
     "Atomic emission, LIBS": ("gives elements", "Good for minerals, metals and fillers. PE, PP and PS look alike; PVC shows weak chlorine."),
     "Atomic emission, glow discharge": ("gives elements", "Alloy family and, with calibration, the grade. The records have certified compositions."),
     "Optical constants (n, k)": ("narrows", "The refractive index rules most materials out, but several share any one value."),
     "UV-Vis transmittance": ("supports", "Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness."),
+    "UV-Vis": ("narrows", "The absorption edge gives the band gap of a semiconductor or oxide; film thickness and particle size shift the curve."),
     "Near-infrared reflectance": ("narrows", "Fast and needs no contact, the method of recycling plants. Carbon black can hide the bands; the black pieces here were recognised about as often as the others, but one laboratory supplied most of them."),
     "Near-infrared, raw counts": ("training only", "Real recycling plant, but without a white reference, so it can't be compared with other instruments."),
     "Near-infrared, wet or in water": ("training only", "Water absorbs most of the light beyond 1400 nm, so the bands of the plastic fade with depth. Shows what a dry library can't recognise."),
@@ -46,7 +51,7 @@ ROLE = {  # technique: (role, why)
 
 def key(d):
     """What counts as the same material: the plastic's class for pyrolysis, the formula for the others (the name where there is none)."""
-    pyro = d.technique.str.startswith("Py") | d.technique.str.startswith("MALDI") | d.technique.str.startswith("GPC") | d.technique.str.startswith("NMR") | d.technique.str.startswith("UV") | d.technique.str.contains("^Near-inf|^DMA|^Evolved|^ToF|^Infrared|^Raman") | d.technique.str.contains("LIBS")
+    pyro = d.technique.str.startswith("Py") | d.technique.str.startswith("MALDI") | d.technique.str.startswith("GPC") | d.technique.str.contains("^NMR|^SAXS|^XPS") | d.technique.str.startswith("UV") | d.technique.str.contains("^Near-inf|^DMA|^Evolved|^ToF|^Infrared|^Raman") | d.technique.str.contains("LIBS")
     name = d.formula.where(d.formula != "", d.material.str.lower())
     pool = d.material_label.str.startswith("other") | (d.material_label == "pigment or paint") | (d.material_label == "")  # pooled classes are not a material
     label = d.material_label.replace({"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE"})  # none of these techniques is asked for the grade
@@ -197,6 +202,7 @@ def sources():
 
 def main():
     t = pd.concat([pd.read_parquet(DEST / f"{f}.parquet") for f in FILES], ignore_index=True)
+    t["measured"] = t.measured.astype(str).eq("True")
     b = baselines(t)
     t["key"] = key(t)
     n = t[t.key != ""].groupby(["technique", "key"]).laboratory.nunique()
@@ -208,7 +214,7 @@ def main():
 
     L = ["# More techniques: what there is and what it can be used for", "", "Written by `python -m agents.technique_report`.", "",
          f"**{len(t):,} spectra and curves** from {t.source_id.nunique()} sources. {(~t.measured).sum()} optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.", "",
-         "Nothing usable was found for Auger electron spectra. Atomic absorption, small-angle scattering, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.", "",
+         "Nothing usable was found for Auger electron spectra. Atomic absorption, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.", "",
          "## Use of each technique", "", "`use` is our judgement from what the technique measures; the ranking test further down covers only some of them. Density and CHNS analysis give single values; they have their own table below.", ""]
     g = t.groupby("technique").agg(records=("record_id", "size"), materials=("key", lambda v: v[v != ""].nunique()), laboratories=("laboratory", "nunique"), testable=("testable", "sum")).reset_index()
     role = [next(v for k, v in ROLE.items() if q.startswith(k)) for q in g.technique]

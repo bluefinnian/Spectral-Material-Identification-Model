@@ -1,0 +1,120 @@
+class,family,group,pattern,from
+wood,wood and bark,soft materials,^(?!.*(lignin|xylan|cellulose|\btar\b|\bresin\b|apples|copper|yellow|bamboo|filled|composite|coating))(?=.*(\bwood\b|\b(spruce|beech|oak|pine|birch|larch|fir|eucalyptus|poplar)\b)),soft
+plant husk or coir,wood and bark,soft materials,\bcoir\b|coconut (fib|husk)|\bhusks?\b,soft
+bamboo,wood and bark,soft materials,\bbamboo\b,soft
+lignin,polymer,soft materials,^(?!.*arboform)(?=.*\blignin\b),soft
+hemicellulose,polymer,soft materials,\bxylan\b|hemicellulose,soft
+leather,animal fibre and hide,soft materials,\bleather\b|\bparchment\b|\brawhide\b,soft
+collagen or gelatin,animal fibre and hide,soft materials,\bcollagen\b|\bgelatin|\b(hide|bone|animal) glue\b,soft
+"keratin (wool, hair, feather)",animal fibre and hide,soft materials,^(?!.*(polyester|polyurethane|\d+ \w+ \d+))(?=.*(\bwool|\bkeratin\b|\bhair\b|\bfeather|mohair|cashmere|alpaca|angora)),soft
+natural rubber or polyisoprene,polymer,soft materials,natural ?rubber|polyisopren,soft
+tyre rubber,polymer,soft materials,\bt[iy]re\b|crumb rubber,soft
+SBR,polymer,soft materials,\bl?-?sbr\b|styrene.?butadiene.?rubber,soft
+NBR,polymer,soft materials,\bh?nbr\b|nitrile.?(butadiene.?)?rubber,soft
+EPDM,polymer,soft materials,\be/?pdm\b,soft
+polyether block amide,polymer,soft materials,\btpae\b|\bpeba\b|polyether.?block.?amide,soft
+cyanoacrylate,adhesive or coating,soft materials,cyano-?acrylat,soft
+pressure-sensitive adhesive,adhesive or coating,soft materials,adhesive (layer|side)|pressure.?sensitive,soft
+tape,adhesive or coating,soft materials,^(?!.*carbon fib)(?=.*\btape\b),soft
+wax or natural resin,adhesive or coating,soft materials,beeswax|\brosin\b|birch (bark )?tar|(pine|natural) resin|\bcopal\b|\bshellac\b,soft
+alkyd coating,adhesive or coating,soft materials,\balkyd\b,soft
+acrylic coating,adhesive or coating,soft materials,acrylic (paint|coating|dispersion|varnish),soft
+oil paint,adhesive or coating,soft materials,oil paint|linseed oil|tung oil,soft
+nitrocellulose,adhesive or coating,soft materials,nitrocellulose|cellulose nitrate|zapon,soft
+photocured acrylate,adhesive or coating,soft materials,^(?!pu\b)(?=.*(photocur|uv.?cured)),soft
+carbon fibre composite,fibre composite,soft materials,"\bcfrp\b|carbon.?fib(re|er).{0,30}(epoxy|peek|paek|polyester|composite|prepreg)",soft
+glass fibre composite,fibre composite,soft materials,"\bgfrp\b|glass.?fib(re|er).{0,30}(epoxy|polyester|vinyl|composite)|\bsmc\b",soft
+natural fibre composite,fibre composite,soft materials,"(hemp|jute|flax|wood|coir).{0,12}(/|filled|reinforced|composite)",soft
+cordierite,crystalline,ceramics,,inorganics
+lithium titanate Li4Ti5O12,crystalline,batteries,,inorganics
+antimony selenide,crystalline,semiconductors,,inorganics
+basalt fibre,inorganic,cement,,inorganics
+diamond-like / amorphous carbon coating,carbon,ceramics,,inorganics
+fluorinated carbon,carbon,batteries,,inorganics
+biochar,carbon,batteries,,inorganics
+fired clay ceramic (pottery),inorganic,ceramics,,inorganics
+glass fibre,inorganic,ceramics,,inorganics
+alkali-activated binder / geopolymer,inorganic,cement,,inorganics
+autoclaved aerated concrete,inorganic,cement,,inorganics
+lime mortar or paste,inorganic,cement,,inorganics
+calcium silicate hydrate (C-S-H),inorganic,cement,,inorganics
+"hydrated cement paste, mortar or concrete",inorganic,cement,,inorganics
+calcium sulfoaluminate / belite cement (unhydrated),inorganic,cement,,inorganics
+Portland cement or clinker (unhydrated),inorganic,cement,,inorganics
+tricalcium silicate (alite),crystalline,cement,,inorganics
+fly ash,inorganic,cement,,inorganics
+blast furnace or steel slag,inorganic,cement,,inorganics
+silica fume,inorganic,cement,,inorganics
+calcined clay / metakaolin,inorganic,cement,,inorganics
+asbestos cement,inorganic,cement,,inorganics
+clay mineral / raw clay,crystalline,ceramics,,inorganics
+graphene oxide,carbon,semiconductors,,inorganics
+hard carbon,carbon,batteries,,inorganics
+graphene / few-layer graphite,carbon,semiconductors,,inorganics
+carbon black,carbon,batteries,,inorganics
+graphite,carbon,batteries,,inorganics
+diamond,crystalline,semiconductors,,inorganics
+carbon nitride,crystalline,semiconductors,,inorganics
+MAX phase carbide,crystalline,ceramics,,inorganics
+MXene,crystalline,ceramics,,inorganics
+Li-Mn spinel LiMn2O4,crystalline,batteries,,inorganics
+"layered lithium oxide (LiCoO2, NMC, NCA)",crystalline,batteries,,inorganics
+layered sodium oxide,crystalline,batteries,,inorganics
+Prussian blue analogue,crystalline,batteries,,inorganics
+NASICON-type solid electrolyte,crystalline,batteries,,inorganics
+lithium garnet LLZO,crystalline,batteries,,inorganics
+polymer electrolyte (PEO with salt),polymer,batteries,,inorganics
+battery salt,crystalline,batteries,,inorganics
+Li-excess disordered rocksalt oxide,crystalline,batteries,,inorganics
+vanadium pentoxide,crystalline,batteries,,inorganics
+Si-Ge-Sn alloy,crystalline,semiconductors,,inorganics
+manganese dioxide,crystalline,batteries,,inorganics
+SiOC,inorganic,batteries,,inorganics
+ultra-high-temperature boride ceramic,crystalline,ceramics,,inorganics
+C/SiC composite,inorganic,ceramics,,inorganics
+silicon carbide,crystalline,ceramics,,inorganics
+silicon oxynitride Si2N2O,crystalline,ceramics,,inorganics
+silicon nitride,crystalline,ceramics,,inorganics
+titanium carbide,crystalline,ceramics,,inorganics
+boron nitride,crystalline,ceramics,,inorganics
+zirconia,crystalline,ceramics,,inorganics
+hydroxyapatite / calcium phosphate,crystalline,ceramics,,inorganics
+bioactive glass,inorganic,ceramics,,inorganics
+mullite,crystalline,ceramics,,inorganics
+garnet YAG,crystalline,ceramics,,inorganics
+barium titanate family,crystalline,ceramics,,inorganics
+strontium titanate,crystalline,ceramics,,inorganics
+lithium niobate,crystalline,ceramics,,inorganics
+rare-earth niobate,crystalline,ceramics,,inorganics
+barium ferrite perovskite,crystalline,ceramics,,inorganics
+spinel ZnFe2O4-ZnAl2O4,crystalline,ceramics,,inorganics
+rare-earth zirconate,crystalline,ceramics,,inorganics
+ceria,crystalline,ceramics,,inorganics
+alumina,crystalline,ceramics,,inorganics
+molybdenum disilicide,crystalline,ceramics,,inorganics
+silver indium sulfide,crystalline,semiconductors,,inorganics
+niobium diselenide family,crystalline,semiconductors,,inorganics
+MoS2,crystalline,semiconductors,,inorganics
+WS2,crystalline,semiconductors,,inorganics
+MoSe2,crystalline,semiconductors,,inorganics
+WSe2,crystalline,semiconductors,,inorganics
+ReS2,crystalline,semiconductors,,inorganics
+black phosphorus,crystalline,semiconductors,,inorganics
+zinc sulfide,crystalline,semiconductors,,inorganics
+cadmium sulfide,crystalline,semiconductors,,inorganics
+zinc oxide,crystalline,semiconductors,,inorganics
+tin dioxide,crystalline,semiconductors,,inorganics
+indium oxide,crystalline,semiconductors,,inorganics
+tungsten trioxide,crystalline,semiconductors,,inorganics
+molybdenum trioxide,crystalline,semiconductors,,inorganics
+nickel oxide,crystalline,semiconductors,,inorganics
+copper oxide,crystalline,semiconductors,,inorganics
+cadmium oxide,crystalline,semiconductors,,inorganics
+tin sulfide / selenide,crystalline,semiconductors,,inorganics
+gallium arsenide,crystalline,semiconductors,,inorganics
+germanium,crystalline,semiconductors,,inorganics
+silicon,crystalline,semiconductors,,inorganics
+kesterite / chalcopyrite absorber,crystalline,semiconductors,,inorganics
+tin-based chalcohalide,crystalline,semiconductors,,inorganics
+bismuth vanadate,crystalline,semiconductors,,inorganics
+TiO2 (phase not stated),crystalline,semiconductors,,inorganics

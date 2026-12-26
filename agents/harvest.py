@@ -11,7 +11,7 @@ import hashlib, io, json, re, subprocess, sys, zipfile
 from pathlib import Path
 import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq
 from .registry import SOURCES
-from .vocab import classify, grade
+from .vocab import MORE, classify, grade, refine
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW, OUT = ROOT / "data/raw", ROOT / "corpus"
@@ -262,6 +262,9 @@ class Sink:
             else:
                 basis = "doubtful"
             cond = {**(cond or {}), "label_of_source_contradicted": reason}
+        if not mix and "not confirmed" not in str(label) and (new := refine(raw, lab)):
+            lab = new
+        fam = MORE.get(lab, fam)
         cond = {a: (None if isinstance(b, float) and b != b else b) for a, b in (cond or {}).items()}
         if mtype == "dsc":
             cond = {**dict.fromkeys(DSC_FIELDS), **cond}
@@ -303,7 +306,7 @@ def build(sid, force=False):
 
 
 def main(argv):
-    from . import adapters, deposits, literature, papers, simulate, gaps6, version4, version5, version6  # noqa: F401  registers every adapter
+    from . import adapters, deposits, literature, papers, simulate, gaps6, handover, version4, version5, version6  # noqa: F401  registers every adapter
     if (ROOT / "agents/private.py").exists():  # sources that stay out of the public repo
         from . import private  # noqa: F401
     force, ids = "--force" in argv, [a for a in argv if not a.startswith("-")]

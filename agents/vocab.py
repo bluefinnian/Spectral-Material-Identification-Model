@@ -3,13 +3,22 @@
 classify(raw) -> (material_label, material_family), or (None, None) when no rule fits. Unmatched labels are
 never guessed: harvest.py stores them as "unmapped" and prints every one to reports/unmapped_labels.csv.
 """
-import re
+import csv, re
+from pathlib import Path
 
 POLYMERS = ["HDPE", "LDPE", "PE (grade not stated)", "PP", "PS", "PET", "PVC", "PMMA", "PC", "ABS", "PA6", "PA66",
             "PA (type not stated)", "POM", "PTFE", "PU", "PLA", "epoxy", "silicone", "cellulose", "silk", "other polymer"]
 PHASES = ["ferrite", "austenite", "cementite", "pearlite", "martensite/bainite", "spheroidite", "carbide network",
           "Al (fcc)", "Al2Cu", "Mg2Si", "alpha-Ti", "beta-Ti", "Cu", "Zn", "Al 6xxx alloy", "Ni superalloy", "low-alloy steel",
           "calcite", "talc", "TiO2 rutile", "TiO2 anatase", "quartz", "silicate glass", "iron oxide", "other crystalline", "pigment or paint"]  # the last two are pools, not materials
+
+# Classes added in version 6: rubbers, coatings, wood, ceramics, cement, semiconductors, battery materials. {class: family}. The pattern column finds the
+# soft materials among names that version 5 left in a pool; first match wins.
+with open(Path(__file__).resolve().parent.parent / "data/classes.csv", newline="") as _f:
+    _ROWS = list(csv.DictReader(_f))
+MORE = {r["class"]: r["family"] for r in _ROWS}
+_SOFT = [(re.compile(r["pattern"], re.I), r["class"]) for r in _ROWS if r["pattern"]]
+POOLS = ["other polymer", "other crystalline", "pigment or paint", None]
 
 # "PE (grade not stated)" and "PA (type not stated)" exist because many sources only say "PE" or "nylon";
 # folding them into HDPE or PA6 would invent information.
@@ -84,10 +93,33 @@ _OTHER_CRYSTAL = re.compile(r"^(tourmaline|malachite|cacl|koh |spodumene|halite|
                             r"cassiterite|biotite|phlogopite|trilithionite|paravauxite|gmelinite|churchite|lazurite|heulandite|chrysocolla)")
 
 
+# Inorganic names and formulas of version 5's pool of "other crystalline", as the sources write them. Whole names only: a formula inside a longer one is another compound.
+_MINERAL = [(re.compile(rf"(?:{names})(?: \[.*| powder| film|, .*| membrane.*|_[A-Za-z(].*| \(.*)?"), cls) for names, cls in [
+    ("(?:Li-doped )?MoS2|Molybdenite", "MoS2"), ("MoSe2", "MoSe2"), ("WS2|Tungstenite", "WS2"), ("WSe2", "WSe2"), ("ReS2", "ReS2"), ("NbSe2", "niobium diselenide family"),
+    ("TiO2", "TiO2 (phase not stated)"), ("Al2O3|Corundum|corundum", "alumina"), ("BaTiO3|Barium titanate", "barium titanate family"), ("SrTiO3|Tausonite", "strontium titanate"),
+    ("LiPF6", "battery salt"), ("BiVO4", "bismuth vanadate"), ("BN|[Bb]oron nitride", "boron nitride"), ("CdO", "cadmium oxide"), ("CdS", "cadmium sulfide"), ("CeO2|Ceria|Cerianite", "ceria"),
+    ("[Bb]entonite|Kaolinite|Montmorillonite", "clay mineral / raw clay"), ("CuO|Cu2O|Tenorite|Cuprite", "copper oxide"), ("Cordierite", "cordierite"), ("GaAs", "gallium arsenide"), ("[Gg]raphene oxide", "graphene oxide"),
+    ("[Gg]raphite(?: Powder.*|\.dat)?", "graphite"), ("[Dd]iamond", "diamond"), ("[Aa]patite|Hydroxylapatite|Hydroxyl-Apatite|Fluorapatite|Chlorapatite", "hydroxyapatite / calcium phosphate"),
+    ("LiCoO2", "layered lithium oxide (LiCoO2, NMC, NCA)"), ("LiMn2O4", "Li-Mn spinel LiMn2O4"), ("MnO2|Pyrolusite", "manganese dioxide"), ("NiO|Bunsenite", "nickel oxide"),
+    ("Si|[Ss]ilicon", "silicon"), ("Ge", "germanium"), ("SiC|Moissanite.*", "silicon carbide"), ("Si3N4", "silicon nitride"), ("SnSe|SnS", "tin sulfide / selenide"), ("SnO2|Cassiterite", "tin dioxide"),
+    ("In2O3", "indium oxide"), ("WO3", "tungsten trioxide"), ("MoO3|Molybdite", "molybdenum trioxide"), ("V2O5", "vanadium pentoxide"), ("TiC", "titanium carbide"), ("TiB2|ZrB2|HfB2", "ultra-high-temperature boride ceramic"),
+    ("ZnO|Zincite|Zinc_oxide", "zinc oxide"), ("ZnS|Sphalerite|Wurtzite", "zinc sulfide"), ("ZnFe2O4|ZnAl2O4|Franklinite|Gahnite", "spinel ZnFe2O4-ZnAl2O4"), ("ZrO2|Zirconia|Baddeleyite", "zirconia"), ("LiNbO3", "lithium niobate"), ("Mullite", "mullite")]]
+
+
+def refine(raw, label):
+    """The version 6 class of a name that otherwise falls in a pool, or None. Mixtures are never passed here."""
+    if label not in POOLS:
+        return None
+    s = str(raw).strip()
+    if label == "other crystalline":
+        return next((c for rx, c in _MINERAL if rx.fullmatch(s)), None)
+    return next((c for rx, c in _SOFT if rx.search(s)), None)
+
+
 def classify(raw):
     s = re.sub(r"[\s_]+", " ", str(raw)).strip().lower()
     s = re.sub(r"^(umwelt/|fibre )", "", s)  # prefixes of the Primpke/Cowger library: environmental sample, fibre
-    for names, fam in ((PHASES, "crystalline"), (POLYMERS, "polymer")):  # already one of our own labels
+    for names, fam in ((PHASES, "crystalline"), (POLYMERS, "polymer"), *(((n,), f) for n, f in MORE.items())):  # already one of our own labels
         for n in names:
             if s == n.lower():
                 return n, fam

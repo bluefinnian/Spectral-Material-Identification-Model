@@ -4,26 +4,28 @@ usage: python -m agents.splits
 
 grouped_<channel>.csv  the split to report. Whole groups move together. A group is every record connected through a shared source, a shared instrument
                        name, a shared paper or a shared specimen, so nothing measured on one instrument, and no source, is on both sides.
-                       A source that an earlier version of the corpus already had keeps the part it had there (data/version4_parts.csv), so scores can be compared.
-                       new_source marks the ones version 5 added.
+                       A source that an earlier version of the corpus already had keeps the part it had there (data/version5_parts.csv), so scores can be compared.
+                       new_source marks the ones version 6 added.
 random_<channel>.csv   records shuffled one by one. Leaks on purpose. Its score is kept as the "leaked baseline", never as a result.
 balance.csv            records per class and part.
 baseline_by_source.csv the grouped score, source by source.
 baseline.csv           score of a plain nearest-neighbour lookup on both. Nothing is fitted: the most similar training record gives its label.
 """
-import json, zlib
+import json, re, zlib
 import numpy as np, pandas as pd, pyarrow.parquet as pq
 from scipy.ndimage import gaussian_filter1d
 
 from .common import corpus, with_channels
+from .handover import INFO, SOURCES
 from .harvest import OUT, ROOT
 
 DIR = ROOT / "splits"
 GRID = {"infrared": np.r_[np.arange(804, 1800, 6.), np.arange(2700, 3100, 6.)], "raman": np.arange(400, 1750, 5.),
-        "reflectance": np.arange(1000, 2400, 10.), "DSC/TGA, polymer": np.arange(40, 280, 1.),
+        "reflectance": np.arange(1000, 2400, 10.), "DSC/TGA, polymer": np.arange(40, 280, 1.), "DSC/TGA, inorganic": np.arange(40, 280, 1.),
         "xrd": np.arange(0.6, 4.5, 0.01)}  # diffraction is compared as q in 1/angstrom, so patterns taken with different radiation line up
 CU_KA = 1.5406
 TGA_GRID = np.arange(100, 600, 2.)
+TGA_GRID_INORGANIC = np.arange(100, 900, 2.)
 DRAWS = 20000
 # Sources that say only "PE" or "nylon" cannot be marked wrong for a call of LDPE or PA6, and spectra do not separate the grades anyway.
 MERGE = {"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE", "PA6": "PA", "PA66": "PA", "PA (type not stated)": "PA"}
@@ -32,9 +34,12 @@ MERGE = {"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE", "PA6": "PA",
 SAME_LAB = [("umn_hdpe_ipp", "umn_hdpe_ipp2", "umn_ipp_ps"), ("p3hb_fibres", "pcl_polymer", "pet_pa6_fil"), ("phbv_eva", "phbv_eva_xrd"), ("ramses_vib", "nir_hsi_types"),
             ("metal_m300_aged", "metal_ti_hydrogen", "metal_ti_nitride"), ("metal_feconi_bsibe", "metal_hea_be"),
             ("metal_ti15mo", "metal_al_mo_nb_ti_zr", "metal_cr_nb_ti_zr", "metal_cr_nb_ti_zr_2"), ("dsc_cups", "dsc_pepp_env", "pe_weathered_film", "pe_tire"),
-            ("dsc_plapbsu", "tga_plapbsu", "xrd_plapbsu", "ftir_plapbsu", "pla_pbs_nfc", "pla_peaz"), ("ftir_agri", "ftir_rusanda", "mp_sorption", "mulch_slovenia")]
-# The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory.
-METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride")}
+            ("dsc_plapbsu", "tga_plapbsu", "xrd_plapbsu", "ftir_plapbsu", "pla_pbs_nfc", "pla_peaz"), ("ftir_agri", "ftir_rusanda", "mp_sorption", "mulch_slovenia"),
+            # version 6
+            ("recycled_blends", "pp_ps_hpt", "pbat_lignin", "pla_biopa", "ldpe_modifiers"), ("ilmenite_raman", "silicate_grain_raman", "amphibole_raman"), ("rpp_compatibilised", "pp_recycled_nzeh"),
+            ("adh_prisma", "lacquer_nitrocellulose"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma"), ("cem_malaga_mo", "cem_malaga_nist_clinker", "cem_malaga_aby", "cem_malaga_bcsa", "cem_malaga_lc3")]
+# The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory, high_mn_steel shares ti64_cu's.
+METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride", "high_mn_steel")}
 
 
 def groups(d):
@@ -55,6 +60,9 @@ def groups(d):
         if p:
             parent[find("p:" + p)] = find("s:" + s)
     here = set(d.source_id)
+    for s in sorted(here & set(INFO)):  # deposits of version 6 that share an author or a named laboratory
+        for a in {*SOURCES[s]["authors"], SOURCES[s]["laboratory"]} - {"", None}:
+            parent[find("a:" + " ".join(sorted(re.findall(r"\w+", a.lower()))))] = find("s:" + s)
     for lab in SAME_LAB:
         lab = [s for s in lab if s in here]
         for s in lab[1:]:
@@ -68,10 +76,10 @@ def file_name(ch):
 
 def grouped_split(d, rng, kept):
     """Pick the groups for test (then validation) that let the most classes be tested on an unseen group while still having training data.
-    kept: {source: part} from version 4, and METAL_PARTS. A group that holds one of those sources takes its part and is not drawn."""
+    kept: {source: part} from version 5, and the metals. A group that holds one of those sources takes its part and is not drawn."""
     old = d.assign(p=d.source_id.map(kept)).dropna(subset="p").groupby("group").p.unique()
     clash = old[old.map(len) > 1]
-    assert clash.empty, f"sources of version 4 on different sides are now connected: {clash}"
+    assert clash.empty, f"sources of version 5 on different sides are now connected: {clash}"
     part = d.group.map({g: p[0] for g, p in old.items()}).fillna("train")
     free = ~d.group.isin(old.index)
     for name, lo, hi in (("test", .10, .35), ("validation", .05, .25)):
@@ -103,6 +111,7 @@ def matrix(ch, d):
     """Curves on one grid as unit vectors of their first derivative. TGA curves get a grid of their own, and a DSC curve has zeros there,
     so the similarity of a DSC to a TGA curve is always 0 and each is only looked up among its own kind."""
     out = {}
+    tga = TGA_GRID_INORGANIC if ch.endswith("inorganic") else TGA_GRID
     for sid in d.source_id.unique():
         want = set(d.record_id[d.source_id == sid])
         t = pq.read_table(OUT / f"{sid}.parquet", columns=["record_id", "axis", "values", "value_kind", "conditions", "measurement_type"]).to_pandas()
@@ -115,7 +124,7 @@ def matrix(ch, d):
             if ch == "xrd":  # sources that do not state the radiation are taken as Cu K-alpha
                 w = (json.loads(r.conditions).get("wavelength_A") if isinstance(r.conditions, str) else None) or CU_KA
                 x = 4 * np.pi * np.sin(np.radians(x / 2)) / w
-            g = TGA_GRID if r.measurement_type == "tga" else GRID[ch]
+            g = tga if r.measurement_type == "tga" else GRID[ch]
             o = np.argsort(x, kind="stable")
             x, y = x[o], y[o]
             step = (g[1] - g[0]) / max(np.median(np.abs(np.diff(x))), 1e-6)
@@ -125,7 +134,7 @@ def matrix(ch, d):
             v -= v.mean()
             v = (v / (np.linalg.norm(v) or 1)).astype("f4")
             if ch.startswith("DSC"):
-                v = np.r_[v, np.zeros(len(TGA_GRID) - 1, "f4")] if r.measurement_type != "tga" else np.r_[np.zeros(len(GRID[ch]) - 1, "f4"), v]
+                v = np.r_[v, np.zeros(len(tga) - 1, "f4")] if r.measurement_type != "tga" else np.r_[np.zeros(len(GRID[ch]) - 1, "f4"), v]
             out[r.record_id] = v
     return np.stack([out[i] for i in d.record_id])
 
@@ -148,7 +157,7 @@ def main():
     DIR.mkdir(exist_ok=True)
     full = with_channels(corpus())
     bal, base, src = [], [], []
-    before = pd.read_csv(ROOT / "data/version4_parts.csv")
+    before = pd.read_csv(ROOT / "data/version5_parts.csv")
     for ch in GRID:
         d = full[(full.channel == ch) & full.usable].reset_index(drop=True)
         if ch.startswith("DSC"):  # isothermal and oxidation runs have time as their axis

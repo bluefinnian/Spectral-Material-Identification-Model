@@ -26,7 +26,7 @@ refl_mixtures:9a654facc3424bd058bc,test,refl_mixtures,refl_mixtures,ASD FSP 350-
 refl_mixtures:887eadcd048b1a37e11f,test,refl_mixtures,refl_mixtures,ASD FSP 350-2500P,refl_mixtures/_PLA_100,PLA,False
 refl_mixtures:7ab0cd039a02ab40ec41,test,refl_mixtures,refl_mixtures,ASD FSP 350-2500P,refl_mixtures/_PP_100,PP,False
 refl_mixtures:1b3cf0e64f6fa3b47f77,test,refl_mixtures,refl_mixtures,ASD FSP 350-2500P,refl_mixtures/_PVC_100,PVC,False
-refl_mixtures:1ec71833c9c85e8be6c6,test,refl_mixtures,refl_mixtures,ASD FSP 350-2500P,refl_mixtures/_SBR_100,other polymer,False
+refl_mixtures:1ec71833c9c85e8be6c6,test,refl_mixtures,refl_mixtures,ASD FSP 350-2500P,refl_mixtures/_SBR_100,SBR,False
 refl_soil_mp:9ba19b1dc6bba28542b4,test,refl_soil_mp,refl_soil_mp,ASD FieldSpec 4 High Resolution,refl_soil_mp/PP_pristineREF,PP,False
 refl_soil_mp:780a5979ae338e6ed3cb,test,refl_soil_mp,refl_soil_mp,ASD FieldSpec 4 High Resolution,refl_soil_mp/PP_pristineREF,PP,False
 refl_soil_mp:a8444a9e46368fa7a2c1,test,refl_soil_mp,refl_soil_mp,ASD FieldSpec 4 High Resolution,refl_soil_mp/PP_coloredREF,PP,False
@@ -1866,6 +1866,7 @@ usgs_splib07:c1cf90251b297ce6e644,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:9e1dd938ed3a06695aab,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Polyester_Pile_GDS435_DkGrn,other polymer,False
 usgs_splib07:205bc33bed7376c798ea,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Polyester_Webbing_GDS429_Blk,other polymer,False
 usgs_splib07:13f4b543de10dd95e3d3,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Polystyrene_GDS345_BluInsul,PS,False
+usgs_splib07:9c86d1c52b213041640b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Wood_Beam_GDS363_Nw_Pine_2X4,wood,False
 usgs_splib07:2660b2b308f52d469b06,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Goethite_Thin_Film_WS222,iron oxide,False
 usgs_splib07:38b3c3af1bad222095a0,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hematite_Coatd_Qtzt_BR93-25A,iron oxide,False
 usgs_splib07:283a98cd71e9341274ad,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hematite_Coatd_Qtzt_BR93-25C,iron oxide,False
@@ -2127,12 +2128,12 @@ usgs_splib07:d0936d22bdf28e099a80,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:99eaaf18c37bf568fafa,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Carnallite_HS430.6,other crystalline,False
 usgs_splib07:bc34b91e7b1d65a1c50b,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Carnallite_NMNH98011,other crystalline,False
 usgs_splib07:21658c74f2dbecc75d4f,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Carnallite_NMNH98011,other crystalline,False
-usgs_splib07:f05413eb609c07cd0433,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.1B,other crystalline,False
-usgs_splib07:ccf87592cca80977c146,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.2B,other crystalline,False
-usgs_splib07:f4526f7ed87786e75727,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.3B,other crystalline,False
-usgs_splib07:e7be5337c4af4b9cc9c5,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Cassiterite_HS279.3B,other crystalline,False
-usgs_splib07:ed8c3d721cb73e969083,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cassiterite_HS279.3B,other crystalline,False
-usgs_splib07:7a91b1ee1621c93e947b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.4B,other crystalline,False
+usgs_splib07:f05413eb609c07cd0433,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.1B,tin dioxide,False
+usgs_splib07:ccf87592cca80977c146,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.2B,tin dioxide,False
+usgs_splib07:f4526f7ed87786e75727,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.3B,tin dioxide,False
+usgs_splib07:e7be5337c4af4b9cc9c5,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Cassiterite_HS279.3B,tin dioxide,False
+usgs_splib07:ed8c3d721cb73e969083,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cassiterite_HS279.3B,tin dioxide,False
+usgs_splib07:7a91b1ee1621c93e947b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cassiterite_HS279.4B,tin dioxide,False
 usgs_splib07:1cff92473e12086e860e,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Celestite_HS251.1B_Barite,other crystalline,False
 usgs_splib07:1e57c912260d8bb0a245,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Celestite_HS251.2B_Barite,other crystalline,False
 usgs_splib07:0798d50f561054cc7b36,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Celestite_HS251.3B_Barite,other crystalline,False
@@ -2150,10 +2151,10 @@ usgs_splib07:3855caac24aadc522730,test,usgs_splib07,usgs_splib07,Nicolet Magna 7
 usgs_splib07:a16cb280a88b9b6286e2,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chalcopyrite_HS431.4B,other crystalline,False
 usgs_splib07:1bc3bf72ad8ccae84141,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Chalcopyrite_S26-36,other crystalline,False
 usgs_splib07:ad953da6d3a50b8ca112,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Chert_ANP90-6D_(White),other crystalline,False
-usgs_splib07:99f6f98aaff29518359b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorapatite_REE_WS422_xtl,other crystalline,False
-usgs_splib07:11fa96c4dc3d2767a17d,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorapatite_WS423,other crystalline,False
-usgs_splib07:58bbc1dfa8b22c9ed681,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Chlorapatite_WS423,other crystalline,False
-usgs_splib07:f2e1eb1ac2b6a52c4d82,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Chlorapatite_WS423,other crystalline,False
+usgs_splib07:99f6f98aaff29518359b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorapatite_REE_WS422_xtl,hydroxyapatite / calcium phosphate,False
+usgs_splib07:11fa96c4dc3d2767a17d,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorapatite_WS423,hydroxyapatite / calcium phosphate,False
+usgs_splib07:58bbc1dfa8b22c9ed681,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Chlorapatite_WS423,hydroxyapatite / calcium phosphate,False
+usgs_splib07:f2e1eb1ac2b6a52c4d82,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Chlorapatite_WS423,hydroxyapatite / calcium phosphate,False
 usgs_splib07:8e84442decf78f05635c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorite_HS179.1B,other crystalline,False
 usgs_splib07:ef40a625bb13790529ec,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorite_HS179.2B,other crystalline,False
 usgs_splib07:aa2b8ebce3999612115c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Chlorite_HS179.3B,other crystalline,False
@@ -2225,10 +2226,10 @@ usgs_splib07:d2fb48b09755b7c4a18c,test,usgs_splib07,usgs_splib07,Nicolet Magna 7
 usgs_splib07:f86fbb97cea208fa8980,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Coquimbite_GDS22,other crystalline,False
 usgs_splib07:229c61e97c4580386a56,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Corrensite_CorWa-1,other crystalline,False
 usgs_splib07:9b151f9a284a0e9aa398,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Corrensite_CorWa-1,other crystalline,False
-usgs_splib07:9aedb754d6de72ae2bc4,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Corundum_HS283.1B,other crystalline,False
-usgs_splib07:5014469fd3adcd469feb,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Corundum_HS283.2B,other crystalline,False
-usgs_splib07:0459041d34149aa316ce,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Corundum_HS283.3B,other crystalline,False
-usgs_splib07:9242eaa00dd71f0342ac,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Corundum_HS283.4B,other crystalline,False
+usgs_splib07:9aedb754d6de72ae2bc4,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Corundum_HS283.1B,alumina,False
+usgs_splib07:5014469fd3adcd469feb,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Corundum_HS283.2B,alumina,False
+usgs_splib07:0459041d34149aa316ce,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Corundum_HS283.3B,alumina,False
+usgs_splib07:9242eaa00dd71f0342ac,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Corundum_HS283.4B,alumina,False
 usgs_splib07:589299d0f519e5998a9e,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Cronstedtite_M3542,other crystalline,False
 usgs_splib07:6626eca5a77ef0f15a74,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cronstedtite_M3542,other crystalline,False
 usgs_splib07:f8172714a937394fd898,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cummingtonite_HS294.1B,other crystalline,False
@@ -2238,11 +2239,11 @@ usgs_splib07:086fa75eec874a37edd8,test,usgs_splib07,usgs_splib07,Beckman 5270,us
 usgs_splib07:5ba887366c16cfd43fd4,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cummingtonite_HS294.3B,other crystalline,False
 usgs_splib07:f2320ba175a8e475fb07,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cummingtonite_HS294.4B,other crystalline,False
 usgs_splib07:ef8f7564c1c750fd993b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cummingtonite_HS294.6,other crystalline,False
-usgs_splib07:9bdf94fe60c403869894,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cuprite_HS127.2B,other crystalline,False
-usgs_splib07:4b1211e688645ae572dc,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cuprite_HS127.3B,other crystalline,False
-usgs_splib07:b2477a45265116373d33,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Cuprite_HS127.3B,other crystalline,False
-usgs_splib07:2f7cabec78525cd575c9,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cuprite_HS127.3B,other crystalline,False
-usgs_splib07:88cb42fcca59116c7b87,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cuprite_HS127.4B,other crystalline,False
+usgs_splib07:9bdf94fe60c403869894,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cuprite_HS127.2B,copper oxide,False
+usgs_splib07:4b1211e688645ae572dc,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cuprite_HS127.3B,copper oxide,False
+usgs_splib07:b2477a45265116373d33,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Cuprite_HS127.3B,copper oxide,False
+usgs_splib07:2f7cabec78525cd575c9,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cuprite_HS127.3B,copper oxide,False
+usgs_splib07:88cb42fcca59116c7b87,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cuprite_HS127.4B,copper oxide,False
 usgs_splib07:7ef456f4b06e57ac4022,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Datolite_HS442.1B,other crystalline,False
 usgs_splib07:db356d44007d883e8a0a,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Datolite_HS442.2B,other crystalline,False
 usgs_splib07:98ae421d84f94e85d78c,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Datolite_HS442.3B,other crystalline,False
@@ -2312,11 +2313,11 @@ usgs_splib07:acc5cae81a584b8f4b0b,test,usgs_splib07,usgs_splib07,Nicolet Magna 7
 usgs_splib07:cb3e09bd36b0a705b509,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Fassaite_HS118.3B,other crystalline,False
 usgs_splib07:0140bfbd9c0c82de9be1,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Fassaite_HS118.3B,other crystalline,False
 usgs_splib07:386ccd0cf24c291a415b,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Ferrihydrite_GDS75_Syn_F6,iron oxide,False
-usgs_splib07:6729727333a643d47406,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Fluorapatite_REE_WS418_xtl,other crystalline,False
-usgs_splib07:a35942b7dba3cf4b67a2,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Fluorapatite_REE_WS420_xtl,other crystalline,False
-usgs_splib07:89fdb63a4a0044349d8b,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Fluorapatite_WS416,other crystalline,False
-usgs_splib07:a069e40db7e295880a9e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Fluorapatite_WS416,other crystalline,False
-usgs_splib07:318c848e7d2e96982c39,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Fluorapatite_WS416_xtl,other crystalline,False
+usgs_splib07:6729727333a643d47406,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Fluorapatite_REE_WS418_xtl,hydroxyapatite / calcium phosphate,False
+usgs_splib07:a35942b7dba3cf4b67a2,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Fluorapatite_REE_WS420_xtl,hydroxyapatite / calcium phosphate,False
+usgs_splib07:89fdb63a4a0044349d8b,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Fluorapatite_WS416,hydroxyapatite / calcium phosphate,False
+usgs_splib07:a069e40db7e295880a9e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Fluorapatite_WS416,hydroxyapatite / calcium phosphate,False
+usgs_splib07:318c848e7d2e96982c39,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Fluorapatite_WS416_xtl,hydroxyapatite / calcium phosphate,False
 usgs_splib07:a825e52a0f5a0f21e19c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Forsterite_REE_AZ-01_ASU,other crystalline,False
 usgs_splib07:76a67ff74fd6555b9898,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Galena_HS37.3fg,other crystalline,False
 usgs_splib07:c00851ec219dd6548731,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Galena_HS37.3,other crystalline,False
@@ -2450,8 +2451,8 @@ usgs_splib07:4b50e2644c7854eaaf30,test,usgs_splib07,usgs_splib07,Beckman 5270,us
 usgs_splib07:8b0a7e103dec64551812,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Howlite_GDS155,other crystalline,False
 usgs_splib07:e005c9bf5313b48160d4,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hydrogrossular_NMNH120555,other crystalline,False
 usgs_splib07:37ccb3aa6b6dbacd86cf,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Hydrogrossular_NMNH120555,other crystalline,False
-usgs_splib07:67e724e6a680aefaa077,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hydroxyl-Apatite_WS425,other crystalline,False
-usgs_splib07:aeb01b1a85f592905eaa,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Hydroxyl-Apatite_WS425,other crystalline,False
+usgs_splib07:67e724e6a680aefaa077,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hydroxyl-Apatite_WS425,hydroxyapatite / calcium phosphate,False
+usgs_splib07:aeb01b1a85f592905eaa,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Hydroxyl-Apatite_WS425,hydroxyapatite / calcium phosphate,False
 usgs_splib07:4996732bd5e324d6cc06,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hypersthene_NMNHC2368,other crystalline,False
 usgs_splib07:3bc379467d8e921ecaae,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Hypersthene_NMNHC2368,other crystalline,False
 usgs_splib07:633b6440f44b8dd602a5,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Hypersthene_PYX02.a_12um,other crystalline,False
@@ -2518,26 +2519,26 @@ usgs_splib07:211906dd247771b128f1,test,usgs_splib07,usgs_splib07,Nicolet Magna 7
 usgs_splib07:b43b7604a266e7d7caf2,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Jarosite_WS368_(Pb),other crystalline,False
 usgs_splib07:2ca53c24d5fcaf46f5a5,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kainite_NMNH83904,other crystalline,False
 usgs_splib07:7b1f5b85ac4b8bc0c324,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kainite_NMNH83904,other crystalline,False
-usgs_splib07:334ef59aec632277408e,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM3,other crystalline,False
-usgs_splib07:d27d0d444705fbcc0385,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM3,other crystalline,False
-usgs_splib07:61c1ca8abc477d1c43ba,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM5,other crystalline,False
-usgs_splib07:24e3c8b520ea5bc1bc4a,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM5,other crystalline,False
-usgs_splib07:87f366c5f5b87156d3b8,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM7,other crystalline,False
-usgs_splib07:19294c4275c9cf7cb7cb,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM7,other crystalline,False
-usgs_splib07:7edf625e722368b802e4,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Kaolinite_CM9,other crystalline,False
-usgs_splib07:d4e14d1fbe3265a480a6,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM9,other crystalline,False
-usgs_splib07:3e9cfb00b2aa2a77d752,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM9,other crystalline,False
-usgs_splib07:1a4a99140a3abe676074,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM9,other crystalline,False
-usgs_splib07:16cf122fcf8d16066f15,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_GDS11_lt63um,other crystalline,False
-usgs_splib07:cae6788d448a24fd37ad,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_GDS11_lt63um,other crystalline,False
-usgs_splib07:595bfd253ea83cbea897,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Kaolinite_KGa-1_(wxl),other crystalline,False
-usgs_splib07:aea1ec5971d72c597c73,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_KGa-1_(wxl),other crystalline,False
-usgs_splib07:66f3973f66392112db19,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_KGa-1_(wxl),other crystalline,False
-usgs_splib07:a777e0469145f3704ad7,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Kaolinite_KGa-2_(pxl),other crystalline,False
-usgs_splib07:2a190890fdaddeb07904,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_KGa-2_(pxl),other crystalline,False
-usgs_splib07:0470b481c9726ac69185,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_KGa-2_(pxl),other crystalline,False
-usgs_splib07:147662910a1de1f23921,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_KGa-2_(pxl),other crystalline,False
-usgs_splib07:58e74189f5f7e86227ea,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_KL502_(pxl),other crystalline,False
+usgs_splib07:334ef59aec632277408e,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM3,clay mineral / raw clay,False
+usgs_splib07:d27d0d444705fbcc0385,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM3,clay mineral / raw clay,False
+usgs_splib07:61c1ca8abc477d1c43ba,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM5,clay mineral / raw clay,False
+usgs_splib07:24e3c8b520ea5bc1bc4a,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM5,clay mineral / raw clay,False
+usgs_splib07:87f366c5f5b87156d3b8,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM7,clay mineral / raw clay,False
+usgs_splib07:19294c4275c9cf7cb7cb,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM7,clay mineral / raw clay,False
+usgs_splib07:7edf625e722368b802e4,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Kaolinite_CM9,clay mineral / raw clay,False
+usgs_splib07:d4e14d1fbe3265a480a6,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_CM9,clay mineral / raw clay,False
+usgs_splib07:3e9cfb00b2aa2a77d752,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM9,clay mineral / raw clay,False
+usgs_splib07:1a4a99140a3abe676074,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_CM9,clay mineral / raw clay,False
+usgs_splib07:16cf122fcf8d16066f15,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_GDS11_lt63um,clay mineral / raw clay,False
+usgs_splib07:cae6788d448a24fd37ad,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_GDS11_lt63um,clay mineral / raw clay,False
+usgs_splib07:595bfd253ea83cbea897,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Kaolinite_KGa-1_(wxl),clay mineral / raw clay,False
+usgs_splib07:aea1ec5971d72c597c73,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_KGa-1_(wxl),clay mineral / raw clay,False
+usgs_splib07:66f3973f66392112db19,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_KGa-1_(wxl),clay mineral / raw clay,False
+usgs_splib07:a777e0469145f3704ad7,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Kaolinite_KGa-2_(pxl),clay mineral / raw clay,False
+usgs_splib07:2a190890fdaddeb07904,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_KGa-2_(pxl),clay mineral / raw clay,False
+usgs_splib07:0470b481c9726ac69185,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_KGa-2_(pxl),clay mineral / raw clay,False
+usgs_splib07:147662910a1de1f23921,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Kaolinite_KGa-2_(pxl),clay mineral / raw clay,False
+usgs_splib07:58e74189f5f7e86227ea,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Kaolinite_KL502_(pxl),clay mineral / raw clay,False
 usgs_splib07:f5acdcea3954b7b129e7,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Karpatite_GDS978_295K,other crystalline,False
 usgs_splib07:76e6151de029b2bfff08,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Karpatite_GDS978_85K,other crystalline,False
 usgs_splib07:375eb5071cde33902405,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Karpatite_GDS978,other crystalline,False
@@ -2662,23 +2663,23 @@ usgs_splib07:2d5d5cd613326822e84c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:73b2570b29f738a0d641,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Monticellite_HS339.3B,other crystalline,False
 usgs_splib07:b99710fd6a1fbac5cb49,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Monticellite_HS339.3B,other crystalline,False
 usgs_splib07:707880accffa58e9a7c0,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Monticellite_HS339.4B,other crystalline,False
-usgs_splib07:3beaeb08c54028924080,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_CM20,other crystalline,False
-usgs_splib07:c7c2ee7cdc02a5e11727,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_CM20,other crystalline,False
-usgs_splib07:ae9126409e051b571e75,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_CM26,other crystalline,False
-usgs_splib07:b3d1de6e0940ffe26fe5,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_CM26,other crystalline,False
-usgs_splib07:f0cba679a5282d10c10d,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_CM27,other crystalline,False
-usgs_splib07:4c4a10f281bdb2c5bb9a,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_CM27,other crystalline,False
-usgs_splib07:2267edc0d66648bc6f0e,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Montmorillonite_SAz-1,other crystalline,False
-usgs_splib07:748d2b0407d28e3e9eaa,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SAz-1,other crystalline,False
-usgs_splib07:d6274386d96571054bd8,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_SAz-1,other crystalline,False
-usgs_splib07:16f938ab97b2f4263e18,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SCa-2.a,other crystalline,False
-usgs_splib07:4571118522b3a3f31192,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SCa-2.b,other crystalline,False
-usgs_splib07:003c437636a6eac2b2e0,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_SCa-2.b,other crystalline,False
-usgs_splib07:9f98c4a4facd2c002c87,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_STx-1,other crystalline,False
-usgs_splib07:3c2914205ba88138881b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_STx-1,other crystalline,False
-usgs_splib07:5099e18cc7ddb834fbb6,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Montmorillonite_SWy-1,other crystalline,False
-usgs_splib07:fa19171d6442b22c743a,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SWy-1,other crystalline,False
-usgs_splib07:479a92b071a2aec77858,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_SWy-1,other crystalline,False
+usgs_splib07:3beaeb08c54028924080,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_CM20,clay mineral / raw clay,False
+usgs_splib07:c7c2ee7cdc02a5e11727,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_CM20,clay mineral / raw clay,False
+usgs_splib07:ae9126409e051b571e75,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_CM26,clay mineral / raw clay,False
+usgs_splib07:b3d1de6e0940ffe26fe5,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_CM26,clay mineral / raw clay,False
+usgs_splib07:f0cba679a5282d10c10d,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_CM27,clay mineral / raw clay,False
+usgs_splib07:4c4a10f281bdb2c5bb9a,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_CM27,clay mineral / raw clay,False
+usgs_splib07:2267edc0d66648bc6f0e,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Montmorillonite_SAz-1,clay mineral / raw clay,False
+usgs_splib07:748d2b0407d28e3e9eaa,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SAz-1,clay mineral / raw clay,False
+usgs_splib07:d6274386d96571054bd8,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_SAz-1,clay mineral / raw clay,False
+usgs_splib07:16f938ab97b2f4263e18,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SCa-2.a,clay mineral / raw clay,False
+usgs_splib07:4571118522b3a3f31192,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SCa-2.b,clay mineral / raw clay,False
+usgs_splib07:003c437636a6eac2b2e0,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_SCa-2.b,clay mineral / raw clay,False
+usgs_splib07:9f98c4a4facd2c002c87,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_STx-1,clay mineral / raw clay,False
+usgs_splib07:3c2914205ba88138881b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_STx-1,clay mineral / raw clay,False
+usgs_splib07:5099e18cc7ddb834fbb6,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Montmorillonite_SWy-1,clay mineral / raw clay,False
+usgs_splib07:fa19171d6442b22c743a,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Montmorillonite_SWy-1,clay mineral / raw clay,False
+usgs_splib07:479a92b071a2aec77858,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Montmorillonite_SWy-1,clay mineral / raw clay,False
 usgs_splib07:23c05f3ed7c33e3f789c,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Mordenite_GDS18,other crystalline,False
 usgs_splib07:b1b7c98efc5c31635af0,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Mordenite_GDS18,other crystalline,False
 usgs_splib07:5e3cd2f6a287369c8235,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Muscovite_CU93-1_low-Al_Phyl,other crystalline,False
@@ -2858,9 +2859,9 @@ usgs_splib07:0b8dd7c825d948cf7f46,test,usgs_splib07,usgs_splib07,Beckman 5270,us
 usgs_splib07:521353b62af7f71eae3e,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S26-8,other crystalline,False
 usgs_splib07:099113f1e66afccea68d,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S29-4,other crystalline,False
 usgs_splib07:4b13f705cb26e6bfef75,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S30,other crystalline,False
-usgs_splib07:636cf7e5bfac3392a321,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Pyrolusite_HS138.3B,other crystalline,False
-usgs_splib07:ba3a0e14a1f950c3ac48,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrolusite_HS138.3B,other crystalline,False
-usgs_splib07:721785985d58c746ef3b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrolusite_HS138.3B,other crystalline,False
+usgs_splib07:636cf7e5bfac3392a321,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Pyrolusite_HS138.3B,manganese dioxide,False
+usgs_splib07:ba3a0e14a1f950c3ac48,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrolusite_HS138.3B,manganese dioxide,False
+usgs_splib07:721785985d58c746ef3b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrolusite_HS138.3B,manganese dioxide,False
 usgs_splib07:6a383e6dacf205306027,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Pyromorphite_REE_WS427_xtl,other crystalline,False
 usgs_splib07:faed2757ddae245bea08,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrophyllite_PYS1A_fine_gr,other crystalline,False
 usgs_splib07:2ab722a3943bc9e686b3,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrophyllite_PYS1A_fine_gr,other crystalline,False
@@ -2975,13 +2976,13 @@ usgs_splib07:cb2ce54308ae02d8cb65,test,usgs_splib07,usgs_splib07,Beckman 5270,us
 usgs_splib07:4ebb2d9dde1dc89dca1a,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Spessartine_WS480_Garnet,other crystalline,False
 usgs_splib07:685b34df4d019be673de,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Spessartine_WS481_Garnet,other crystalline,False
 usgs_splib07:5a855fbd2a3ae990835f,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Spessartine_WS481_Garnet,other crystalline,False
-usgs_splib07:a617e29506ba8896b88a,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_HS136.3B,other crystalline,False
-usgs_splib07:7c529b17b077791f65c5,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Sphalerite_HS136.3B,other crystalline,False
-usgs_splib07:1ca6c4173fb4a4b5b371,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Sphalerite_HS136.6,other crystalline,False
-usgs_splib07:d84bce8103c4ee6ae6ca,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S102-7,other crystalline,False
-usgs_splib07:3081ee7f5d220b5d03d8,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S102-8,other crystalline,False
-usgs_splib07:5bff2274ce1cac4dfa9f,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S26-34,other crystalline,False
-usgs_splib07:c53891a9dc7d7abd6eb7,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S26-35,other crystalline,False
+usgs_splib07:a617e29506ba8896b88a,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_HS136.3B,zinc sulfide,False
+usgs_splib07:7c529b17b077791f65c5,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Sphalerite_HS136.3B,zinc sulfide,False
+usgs_splib07:1ca6c4173fb4a4b5b371,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Sphalerite_HS136.6,zinc sulfide,False
+usgs_splib07:d84bce8103c4ee6ae6ca,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S102-7,zinc sulfide,False
+usgs_splib07:3081ee7f5d220b5d03d8,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S102-8,zinc sulfide,False
+usgs_splib07:5bff2274ce1cac4dfa9f,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S26-34,zinc sulfide,False
+usgs_splib07:c53891a9dc7d7abd6eb7,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphalerite_S26-35,zinc sulfide,False
 usgs_splib07:f6d8d03d84747adae674,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sphene_HS189.3B,other crystalline,False
 usgs_splib07:08b898fe416af6889a1c,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Sphene_HS189.3B,other crystalline,False
 usgs_splib07:3cbef5031c29d85838ca,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Spodumene_HS210.1B,other crystalline,False
@@ -3149,7 +3150,7 @@ usgs_splib07:99d05f5c6d5db725c592,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:290d1a3c40ef6d6bc1f2,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Zoisite_HS347.6,other crystalline,False
 usgs_splib07:eda34180e54f4915f123,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Zunyite_GDS241B_lt150um,other crystalline,False
 usgs_splib07:24a45958ab6fcff1933c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cellulose_SA-C6288,cellulose,False
-usgs_splib07:733ab8e3b6137e017f6b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Lignin_alkali_SA-370959,other polymer,False
+usgs_splib07:733ab8e3b6137e017f6b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Lignin_alkali_SA-370959,lignin,False
 usgs_splib07:365fa455a6a640e6d9d6,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Starch_corn_Argo_GDS549,other polymer,False
 usgs_splib07:9edfcc60d72f3417179f,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Starch_potato_SA-33615,other polymer,False
 usgs_splib07:a09dcb595a0f168d7512,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Biotite-Chlorite_Mx_BR93-36A,other crystalline,False

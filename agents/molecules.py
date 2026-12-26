@@ -56,6 +56,8 @@ SOURCES = {
 SOURCES["mona"] = dict(kind="by hand", rec="", patterns=[], licence_id="CC-BY-4.0", url="https://mona.fiehnlab.ucdavis.edu", title="MoNA, seven electron-impact spectra", by="named per spectrum", quote=None,
                        note="Read in a browser on 25 December 2026 for molecules that no other source had. Peaks below 0.5 % of the largest were dropped and m/z is rounded to 0.1. PubChem gives the licence as CC BY 4.0. "
                             "MoNA's computed spectra were not taken, although PubChem lists some of them as experimental.")
+SOURCES["eliquid_ms"] = dict(kind="by hand", rec="7738079", patterns=[], licence_id="CC-BY-4.0", url="https://zenodo.org/records/7738079", title="Electron-impact spectra of compounds in e-liquids", by="Rodriguez, Cobo Golpe, Ramil", quote='"license": {"id": "cc-by-4.0"}',
+                              note="Added in version 6 by agents/tables6.py. Named by library match, not with pure standards.")
 SOURCES["hmdb"] = dict(kind="by hand", rec="", patterns=[], licence_id="HMDB terms (non-commercial)", url="https://hmdb.ca", title="Human Metabolome Database, NMR line lists as PubChem shows them", by="Human Metabolome Database (no person named)", quote=None,
                        note="Read in a browser on 25 December 2026 for molecules without a 1H or 13C spectrum. Free to use; commercial use needs permission. For training only, not for sharing: the instruments suggest that most came from SDBS. "
                             "1H lists hold every line of a multiplet, not its centre. Lines below 2 % were dropped.")

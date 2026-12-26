@@ -38,7 +38,7 @@ def test_glass_transitions_are_where_they_belong():
     pla = [tg(r) for r in d[(d.material == "PLA") & (d.source_id != "dma_pla_phsq")].itertuples()]
     pc = [tg(r) for r in d[d.material == "PC"].itertuples()]
     assert all(60 < t < 80 for t in pla) and all(140 < t < 170 for t in pc)
-    assert d.y.map(max).between(5, 1e5).all()  # MPa
+    assert d.y.map(max).between(1, 1e5).all()  # MPa; the softest is a rubber
 
 
 @tables

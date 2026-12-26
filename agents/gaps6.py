@@ -141,8 +141,12 @@ def _(s):
             if f.name.startswith("s1"):
                 name = name[-len(name) + re.search(r"(bs|mx)", name).start() + 2:-1]
             got.setdefault((f.name[:2], kind, name.strip(), len(x), x[0], x[-1]), (f.name, x, []))[2].append(row)
+    seen = set()
     for (part, kind, name, *_), (fn, x, rows) in got.items():
         y = np.nanmean(rows, axis=0)
+        if (part, kind, y.astype("f4").tobytes()) in seen:  # the deposit repeats some Raman readings on an axis shifted by 0.1 cm-1
+            continue
+        seen.add((part, kind, y.astype("f4").tobytes()))
         m = re.fullmatch(r"([BRGYSWK])([BRGYSWK])(\d\d)(\d\d)", name)
         if part in ("s1", "s2"):
             c = f"{m[3]} % {colour[m[1]]} and {m[4]} % {colour[m[2]]}" if m else colour[name[0]]
