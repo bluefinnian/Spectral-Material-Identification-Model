@@ -12,7 +12,7 @@ import numpy as np
 
 from agents.harvest import ROOT
 
-from . import advice, fusion, grades, mix_benchmark
+from . import advice, fusion, grades, mix_benchmark, names as untaught
 from .channels import Calibration, Channel, Fitted, dev_predictions
 from .evaluate import corpus_version
 from .preprocess import SPECS, process
@@ -49,11 +49,13 @@ def add_private(ch):
 
 
 def main(seed=0, without=(), path=ROOT / "models/identify.pkl"):
-    out, fu = dict(corpus=corpus_version(), without=sorted(without), channels={}), json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())
+    out, fu = dict(corpus=corpus_version(), without=sorted(without), channels={}, names={}), json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())
     for name in fusion.FUSABLE:
         ch = Channel(name)
         o = dev_predictions(ch, seed)
         cal = Calibration.fit(o)
+        if name in ("infrared", "raman"):
+            out["names"][name] = untaught.of(name, ch, without)[0]
         if name == "infrared":
             add_private(ch)
         f = Fitted(ch, np.flatnonzero(ch.pure & ~ch.d.source.isin(without).to_numpy()), seed)

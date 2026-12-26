@@ -10,7 +10,6 @@ from agents.harvest import ROOT
 
 DATA = ROOT / "corpus/techniques"
 FLOOR = .02         # g/cm3, least spread assumed for a plastic: grade and crystallinity
-SPAN = 1.4          # g/cm3, plastics lie between about 0.85 and 2.25
 RANGE = dict(C=70., H=17., N=27.)       # wt %, span of the calculated compositions
 LEAST = dict(C=.5, H=.5, N=.5)          # wt %, about what two runs of an analyser differ by
 MIXED = r"glass fibre|plasticise|plasticiser|flame retarded|blend|copolymer|EVA|rubber|TPE"
@@ -29,7 +28,7 @@ def densities():
 
 
 def density_likelihood(v, table, classes, floor=FLOOR):
-    """One factor per class. A class without a value gets the average chance of any plastic, so a density can neither name it nor rule it out."""
+    """One factor per class, NaN for a class without a reference value: weigh() leaves that one's probability as it was."""
     g = table[~table.mixed & ~table.range].groupby(["cls", "laboratory"]).value.mean().reset_index()
     m = g.groupby("cls").value.mean()
     dev, df = g.value - g.cls.map(m), max(len(g) - len(m), 1)
@@ -40,7 +39,7 @@ def density_likelihood(v, table, classes, floor=FLOOR):
             out.append(student.pdf((v - m[c]) / sd, df) / sd)
         else:
             r = table[(table.cls == c) & table.range]
-            out.append(np.mean([1 / (b - a + 4 * sd) if a - 2 * sd <= v <= b + 2 * sd else .02 for a, b in zip(r.low, r.high)]) if len(r) else 1 / SPAN)
+            out.append(np.mean([1 / (b - a + 4 * sd) if a - 2 * sd <= v <= b + 2 * sd else .02 for a, b in zip(r.low, r.high)]) if len(r) else np.nan)
     return np.array(out)
 
 
@@ -66,8 +65,19 @@ def chns_likelihood(found, ref, sd, classes, df=5):
     for e in use:
         f = f * student.pdf((found[e] - ref[e].to_numpy()) / sd[e], df) / sd[e]
     best = pd.Series(f).groupby(ref.cls.to_numpy()).max()
-    flat = np.prod([1 / RANGE[e] for e in use])
-    return np.array([best.get(c, flat) for c in classes])
+    return np.array([best.get(c, np.nan) for c in classes])
+
+
+def weigh(P, L):
+    """Probabilities (rows) after a number whose chance under each class is L. A class with no reference value (NaN) keeps its probability: nothing was learned about it,
+    so it is neither helped nor pushed down. The classes that have a value share out what they had between them."""
+    P = np.atleast_2d(np.asarray(P, float))
+    P = P / P.sum(1, keepdims=True)
+    L, k = np.asarray(L, float), np.isfinite(L)
+    had, got = P[:, k].sum(1, keepdims=True), (P[:, k] * L[k]).sum(1, keepdims=True)
+    out = P.copy()
+    out[:, k] = np.where(got > 0, P[:, k] * L[k] * had / np.where(got > 0, got, 1), P[:, k])
+    return out
 
 
 def place(P, y):
@@ -98,7 +108,7 @@ def second(seed=0):
             q = p[p.known & (p.y == c) & (p.source != "ftir_filter")]
             if len(q) and c in cl:
                 P, y = q[["P:" + v for v in cl]].to_numpy(), cl.index(c)
-                a, b = place(P, y), place(P * f(cl), y)
+                a, b = place(P, y), place(weigh(P, f(cl)), y)
                 rows.append(dict(channel=ch, second=kind, plastic=c, laboratory=lab, sample=sample, mixed=mixed, spectra=len(q), alone_first=(a == 1).mean(), both_first=(b == 1).mean(), alone_three=(a <= 3).mean(), both_three=(b <= 3).mean()))
     return pd.DataFrame(rows)
 
@@ -109,11 +119,11 @@ def two_numbers():
     classes = sorted({*d.cls, *ref.cls})
     for k, c, lab, s, mixed, f in C:
         if c in classes:
-            rows.append(dict(used=k, plastic=c, rank=int(place(f(classes), classes.index(c))[0]), compared=len(classes), mixed=mixed))
+            rows.append(dict(used=k, plastic=c, rank=int(place(weigh(np.ones(len(classes)), f(classes)), classes.index(c))[0]), compared=len(classes), mixed=mixed))
     for k, c, lab, s, mixed, f in C:
         for k2, c2, lab2, s2, mixed2, f2 in C:
             if (k, k2) == ("density", "CHNS") and c == c2:
-                rows.append(dict(used="density and CHNS", plastic=c, rank=int(place(f(classes) * f2(classes), classes.index(c))[0]), compared=len(classes), mixed=mixed))
+                rows.append(dict(used="density and CHNS", plastic=c, rank=int(place(weigh(weigh(np.ones(len(classes)), f(classes)), f2(classes)), classes.index(c))[0]), compared=len(classes), mixed=mixed))
     return pd.DataFrame(rows)
 
 

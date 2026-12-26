@@ -24,11 +24,11 @@ density,PE,1,33,True
 density,PE,1,33,False
 density,PC,26,33,True
 density,PA,1,33,False
-density,POM,23,33,False
+density,POM,24,33,False
 density,PAN,24,33,False
 density,PVC,25,33,False
 density,PS,1,33,False
-density,PC,23,33,False
+density,PC,25,33,False
 CHNS,PP,2,33,False
 CHNS,PS,1,33,False
 CHNS,PE,2,33,False
@@ -43,8 +43,8 @@ CHNS,PE,2,33,False
 CHNS,PE,2,33,False
 CHNS,PE,2,33,False
 CHNS,PE,2,33,False
-CHNS,PAN,3,33,False
-CHNS,PAN,3,33,False
+CHNS,PAN,1,33,False
+CHNS,PAN,1,33,False
 CHNS,PAN,1,33,False
 CHNS,PE,2,33,False
 CHNS,PE,2,33,False
@@ -74,10 +74,10 @@ CHNS,PS,1,33,False
 CHNS,PS,1,33,False
 CHNS,PS,1,33,False
 CHNS,PS,1,33,False
-CHNS,PU,4,33,False
-CHNS,ABS,2,33,False
-CHNS,ABS,2,33,False
-CHNS,ABS,2,33,False
+CHNS,PU,8,33,False
+CHNS,ABS,7,33,False
+CHNS,ABS,7,33,False
+CHNS,ABS,7,33,False
 CHNS,PA,1,33,False
 CHNS,PA,1,33,False
 CHNS,PMMA,1,33,False
@@ -119,119 +119,9 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
-density and CHNS,PE,2,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,13,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,2,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,13,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,2,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,13,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,2,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,13,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,2,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,13,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
-density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
-density and CHNS,PE,2,33,False
-density and CHNS,PE,13,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,15,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
@@ -253,7 +143,95 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,3,33,False
-density and CHNS,PE,14,33,False
+density and CHNS,PE,15,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,15,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,15,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,15,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,15,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
@@ -276,6 +254,28 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,14,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,1,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,3,33,False
+density and CHNS,PE,14,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
@@ -290,9 +290,9 @@ density and CHNS,PP,1,33,False
 density and CHNS,PET,1,33,False
 density and CHNS,PET,1,33,False
 density and CHNS,PET,1,33,False
-density and CHNS,ABS,1,33,False
-density and CHNS,ABS,1,33,False
-density and CHNS,ABS,1,33,False
+density and CHNS,ABS,2,33,False
+density and CHNS,ABS,3,33,False
+density and CHNS,ABS,2,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
@@ -313,9 +313,9 @@ density and CHNS,PA,1,33,True
 density and CHNS,PA,1,33,True
 density and CHNS,PA,1,33,True
 density and CHNS,PA,1,33,True
-density and CHNS,ABS,1,33,False
-density and CHNS,ABS,1,33,False
-density and CHNS,ABS,1,33,False
+density and CHNS,ABS,3,33,False
+density and CHNS,ABS,3,33,False
+density and CHNS,ABS,2,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
@@ -410,4 +410,4 @@ density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
-density and CHNS,PC,2,33,False
+density and CHNS,PC,3,33,False

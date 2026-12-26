@@ -5,12 +5,12 @@ infrared,answers,3335,47,0.7493,0.752,,
 infrared,right when it answers,3335,47,0.9852,0.9896,,
 infrared,wrong names,3335,47,37.0,26.0,,
 infrared,materials it may not name: names one anyway,932,40,0.2639,0.279,,
-raman,search,490,8,0.6918,0.6755,-0.0327,0.0
-raman,model,490,8,0.751,0.7673,-0.0077,0.0393
-raman,answers,490,8,0.5041,0.502,,
-raman,right when it answers,490,8,0.9798,0.9878,,
-raman,wrong names,490,8,5.0,3.0,,
-raman,materials it may not name: names one anyway,1168,8,0.1053,0.083,,
+raman,search,485,8,0.699,0.6804,-0.0357,-0.002
+raman,model,485,8,0.7588,0.7649,-0.0215,0.0344
+raman,answers,485,8,0.5031,0.5031,,
+raman,right when it answers,485,8,0.9918,0.9918,,
+raman,wrong names,485,8,2.0,2.0,,
+raman,materials it may not name: names one anyway,1168,8,0.1053,0.0779,,
 reflectance,search,42,3,0.7619,0.7619,0.0,0.0
 reflectance,model,42,3,0.6905,0.6905,0.0,0.0
 reflectance,answers,42,3,0.4048,0.4048,,

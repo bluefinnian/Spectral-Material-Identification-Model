@@ -1,4 +1,5 @@
 """The second step (grades), the nitrile line, and materials that may be listed and never named."""
+import pytest
 import numpy as np, pandas as pd, pytest
 
 from agents.harvest import ROOT
@@ -116,3 +117,74 @@ def test_powder_scores_hold_no_single_crystal():
     s = pd.read_csv(ROOT / "results/powder_summary.csv"); a = s[s.group == "all"]
     k = pd.read_csv(ROOT / "data/diffraction_type.csv")
     assert set(k.method) == {"powder", "not stated", "grazing incidence"} and (a.named_right <= a.named).all()
+
+
+def _names():
+    from ident.names import Names
+    x = np.linspace(0, 1, 200)
+    X = np.stack([np.exp(-((x - c) / .02) ** 2) for c in (.2, .5, .8)]).astype("f4")
+    t = pd.DataFrame(dict(name=["natural rubber", "oxidized polyethylene", "gypsum"], formula=["", "", "Ca S O4 H4 O2"], laboratory="a", crystal=[False, False, True]))
+    return Names(t, X, np.ones(X.shape, bool), x), X, np.ones(X.shape, bool)
+
+
+def test_a_closer_untaught_material_holds_the_name_back():
+    n, X, M = _names()
+    assert n.closer(X, M, ["PP", "PE", "PP"], [.9, .9, .9]).tolist() == ["natural rubber", "", "gypsum"]       # oxidized PE is a variety of PE
+    assert n.closer(X[:1], M[:1], ["PP"], [1.01]).tolist() == [""]
+
+
+def test_the_name_shortlist_respects_the_elements_seen():
+    n, X, M = _names()
+    assert n.find(X[2], M[2])[0]["name"] == "gypsum" and [c["name"] for c in n.find(X[2], M[2], ["Ca", "S"], crystals=True)] == ["gypsum"]
+    assert n.find(X[2], M[2], ["Si"], crystals=True) == []
+
+
+def test_one_name_for_the_ways_a_mineral_is_written():
+    from ident.names import clean
+    assert clean("F4 Li Y") == clean("Li Y F4") and clean("Baryte") == clean("Barite") == "barite" and clean("Biogenic Silica (Sponge) - 1") == "biogenic silica"
+
+
+def test_a_missing_reference_neither_helps_nor_hurts():
+    from ident.values import weigh
+    p = weigh([.5, .3, .2], [4., np.nan, 1.])[0]
+    assert np.isclose(p[1], .3) and p[0] > .5 and np.isclose(p.sum(), 1)
+    assert np.allclose(weigh([.5, .3, .2], [np.nan] * 3)[0], [.5, .3, .2])
+
+
+def _ev(channel, p, alone=True, novel=False):
+    from ident.fusion import Evidence
+    c = ["PE", "PET", "PP"]
+    p = np.array(p, float)
+    return Evidence(channel, c, p, [x for x, v in zip(c, p) if v > .04], novel, alone)
+
+
+def test_one_odd_measurement_is_set_aside_and_named():
+    from ident.fusion import decide, stance
+    from itertools import combinations
+    names = ("infrared", "raman", "dsc", "tga")
+    limits = {"+".join(sorted(s)): .5 for n in range(1, 5) for s in combinations(names, n)}
+    rel = dict(infrared=.9, raman=.85, dsc=.6, tga=.6)
+    pet, pe = [.01, .98, .01], [.98, .01, .01]
+    d = decide([_ev("infrared", pet), _ev("raman", pet), _ev("dsc", pe)], ["PE", "PET", "PP"], limits, rel)
+    assert d["status"] == "ANSWER" and d["answer"] == "PET" and d["set_aside"]["channel"] == "dsc"
+    assert stance([_ev("dsc", pe)], "PET")["dsc"] == ("contradicts", "PE")
+    d = decide([_ev("infrared", pet), _ev("raman", pet), _ev("dsc", pe), _ev("tga", pet)], ["PE", "PET", "PP"], limits, rel)
+    assert d["answer"] == "PET"
+    assert decide([_ev("infrared", pet), _ev("raman", pe)], ["PE", "PET", "PP"], limits, rel)["status"] == "CONFLICT"                       # two cannot settle it
+    assert decide([_ev("infrared", pet), _ev("raman", pet), _ev("dsc", pe), _ev("tga", pe)], ["PE", "PET", "PP"], limits, rel)["status"] == "CONFLICT"    # two against two
+
+
+def test_other_measurements_are_held_against_the_answer():
+    from ident import together as t
+    a = {r["measurement"]: r for r in t.agreement("PVC", {"infrared": ("supports", "PVC")}, {"sims": ["PET", "PVC"]}, {"density": ([.001, 5., np.nan], ["PVC", "PE", "PLA"])}, ["C", "O"])}
+    assert a["density"]["stance"] == "contradicts" and a["elements"]["stance"] == "contradicts: no Cl was seen" and a["sims"]["stance"] == "has it in place 2"
+    assert t.by_number([1., np.nan], ["PE", "PLA"], "PLA")[0] == "has no reference value for it" and t.by_elements(["Ti"], "PE")[0] == "cannot tell"
+    assert t.plain("HDPE") == "PE" and t.plain("PA66") == "PA" and t.plain("Acrylonitrile Butadiene Styrene copolymer (ABS)") == "ABS"
+    assert any("speaks against it: no Cl" in v for v in t.show(list(a.values()), "PVC"))
+
+
+def test_a_map_saved_as_one_list_is_refused():
+    from ident.preprocess import process
+    x = np.tile(np.linspace(200, 1800, 400), 3)
+    with pytest.raises(ValueError, match="several spectra"):
+        process(x, np.random.default_rng(0).random(len(x)), "raman")

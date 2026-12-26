@@ -9,10 +9,13 @@ import numpy as np, pandas as pd, pyarrow.parquet as pq
 from agents.harvest import ROOT
 
 from . import bands, card_text as T
+from .agree import RULES
 from .figures import NAMES, ONE, SERIES, load, lod_ir
 
 P = lambda v: "n/a" if v is None or v != v else "99 %" if .99 < v < 1 else f"{100 * v:.0f} %"  # never a false 100
 CI = lambda c: "" if not c or c[0] is None or c[0] != c[0] else f" ({100 * c[0]:.0f} to {100 * c[1]:.0f})"
+
+TOOL = RULES[-1]
 
 
 def md(rows, head):
@@ -182,6 +185,30 @@ def new_routes():
                 phase=md(rows, ["Question", "Patterns", "Number", "Answered", "Right", "Near relative", "Best guess right", "Right one in the first five"]), lib_n=f"{pq.read_metadata(ROOT / 'corpus/tables/xrd_library_SIMULATED.parquet').num_rows:,}",
                 kv_ir=int((k.property == "band_infrared").sum()), kv_ra=int((k.property == "band_raman").sum()), kv_tm=int((k.property == "Tm").sum()), kv_tg=int((k.property == "Tg").sum()), kv_tm_ok=int(st("Tm").sum()), kv_tg_ok=int(st("Tg").sum()),
                 th_n=len(th), th_a=int((th.answer != "ABSTAIN").sum()), eds_n=int(e.spectra.sum()), xrd_n=len(f), fit_n=int((f.answer != "ABSTAIN").sum()))
+
+
+def untaught(seed=0):
+    """The shortlist of untaught materials (ident/names.py) and the cases with one odd measurement (ident/fusion.py)."""
+    n = pd.read_csv(ROOT / "results/names_summary.csv")
+    t = md([(NAMES[r.channel], r.group, r.used, f"{r.spectra} / {r.names} / {r.laboratories}", r.compared, f"**{P(r['first'])}**", P(r.five), P(r.ten)) for _, r in n.iterrows()],
+           ["Channel", "Untaught materials", "Used", "Spectra / names / laboratories", "Names to choose from", "Right one first", "In the first five", "In the first ten"])
+    o = pd.read_csv(ROOT / f"results/fusion_odd_seed{seed}.csv")
+    q = md([(r.sources, r.measurements, r.cases, f"{r.n:,}", f"{P(r.right_before)} / {P(r.wrong_before)}", f"**{P(r.right)}** / {P(r.wrong)}", P(r.conflict), P(r.abstain), "" if r.odd_named != r.odd_named else P(r.odd_named)) for _, r in o.iterrows()],
+           ["Sources", "Measurements", "Cases", "Number", "Named right / wrong, before", "Named right / wrong, now", "CONFLICT", "No name", "Odd one named, when the answer is right"])
+    w = {}
+    for m in json.loads((ROOT / f"results/fusion_seed{seed}.json").read_text())["table"][-1]["by_material"].items():
+        for k, v in m[1]["said_wrongly"].items():
+            w[m[0], k] = w.get((m[0], k), 0) + v
+    top = sorted(w.items(), key=lambda v: -v[1])[:2]
+    wrong = f"Its most common wrong names, all four together: {' and '.join(f'{a} called {b} ({v} cases)' for (a, b), v in top)}."
+    head = """**The untaught materials are also offered as a shortlist of names**, never as an answer. The test compares each spectrum with those of other laboratories only, and every name counts once. "With its elements" uses the elements of the ideal formula, so a real EDS or XRF result will do somewhat worse.
+
+"""
+    tail = """
+
+- **Raman with the elements is worth using for minerals.** Infrared is weak: nearly all of its test is one laboratory's reflection spectra against another's ATR spectra, and those two look different for a mineral. Converting the reflection spectra (Kramers-Kronig) made it worse, so nothing is converted.
+- Only names measured in two laboratories can be tested, and they are the common ones."""
+    return dict(names=head + t + tail, odd=q, fusion_wrong=wrong)
 
 
 def powder():
@@ -361,12 +388,12 @@ def main(seed=0):
     for c, t in B.items():
         blocks[f"n_bands_{c}"] = len(t)
     A = {c: json.loads((ROOT / f"results/agree_{c}_seed{seed}.json").read_text()) for c in ("infrared", "raman", "reflectance")}
-    lab = dict(search="search alone", model="model alone", agree="**both agree**")
-    blocks["agree"] = md([(NAMES[c], q["sources"], lab[q["rule"]], P(q["answers_known"]), P(q["right_when_answered"]), P(q["abstains_unfamiliar"]) + f" of {q['unfamiliar_records']:,}" if q["unfamiliar_records"] else "none there")
-                          for c in A for q in A[c]["rules"]], ["Channel", "Sources", "Answers when", "Answers known materials", "Right when it answers", "Abstains on unfamiliar materials"])
-    blocks["removed"] = md([(NAMES[c], q["removed"], f"{q['records']} / {q['specimens']}", P(q["search"]), P(q["model"]), P(q["agree"])) for c in ("infrared", "raman") for q in A[c]["removed_class_abstained"]],
-                           ["Channel", "Class removed from training", "Records / specimens", "Search abstains", "Model abstains", "Both-agree rule abstains"])
-    q = next(q for q in A["infrared"]["rules"] if q["rule"] == "agree" and q["sources"] == "held out")
+    lab = {"search": "search alone", "model": "model alone", "agree": "both agree", TOOL: "**both agree, and nothing untaught is closer**"}
+    blocks["agree"] = md([(NAMES[c], q["sources"], lab[q["rule"]], P(q["answers_known"]), P(q["right_when_answered"]), P(q["abstains_unfamiliar"]) + f" of {q['unfamiliar_records']:,}" if q["unfamiliar_records"] else "none there", P(q.get("no_wrong_name_unfamiliar")))
+                          for c in A for q in A[c]["rules"] if c != "reflectance" or q["rule"] != TOOL], ["Channel", "Sources", "Answers when", "Answers known materials", "Right when it answers", "Abstains on unfamiliar materials", "Abstains or names a close relative"])
+    blocks["removed"] = md([(NAMES[c], q["removed"], f"{q['records']} / {q['specimens']}", P(q["search"]), P(q["model"]), P(q["agree"]), P(q[TOOL])) for c in ("infrared", "raman") for q in A[c]["removed_class_abstained"]],
+                           ["Channel", "Class removed from training", "Records / specimens", "Search abstains", "Model abstains", "Both-agree rule abstains", "The tool abstains"])
+    q = next(q for q in A["infrared"]["rules"] if q["rule"] == TOOL and q["sources"] == "held out")
     blocks |= dict(ag_ans=P(q["answers_known"]), ag_right=P(q["right_when_answered"]))
     bg = json.loads((ROOT / "results/raman_background.json").read_text())
     blocks |= dict(conf_infrared_rest=confusions("infrared", R["infrared"], without="ftir_filter"), conf_raman_rest=confusions("raman", R["raman"], without="raman_duv"), src_infrared=per_source(R["infrared"], 20), bg_auc=bg["auc_background"], bg_n=f"{bg['misread']} misread of {bg['records']}")
@@ -388,7 +415,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= powder() | techniques() | more_numbers() | metals() | seeds() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= untaught(seed) | powder() | techniques() | more_numbers() | metals() | seeds() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

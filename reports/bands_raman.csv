@@ -1,36 +1,36 @@
 cm1,assignment,classes,position_from,shown_by_class,shown_by_others,also_in,records
-1063,"C-C asymmetric stretch, all-trans chain",PE,PMC9637219,0.86,0.13,"EVA, PEG",755
-1129,"C-C symmetric stretch, all-trans chain",PE,PMC9637219,0.84,0.15,"EVA, PA, PLA",755
-1295,CH2 twisting,PE,PMC9637219,0.98,0.33,"EVA, PA, PC, PET, PLA, PTFE",755
-1441,CH2 bending,PE,PMC9637219,0.94,0.29,"ABS, EVA, PA, PS, PU",755
-399,CH2 wagging and CH bending,PP,PMC9637219,0.72,0.1,"PC, PLA",401
+1063,"C-C asymmetric stretch, all-trans chain",PE,PMC9637219,0.86,0.1,PEG,755
+1129,"C-C symmetric stretch, all-trans chain",PE,PMC9637219,0.84,0.13,"PA, PLA",755
+1295,CH2 twisting,PE,PMC9637219,0.98,0.3,"PA, PC, PET, PLA, PTFE",755
+1441,CH2 bending,PE,PMC9637219,0.94,0.26,"ABS, PA, PS, PU",755
+399,CH2 wagging and CH bending,PP,PMC9637219,0.72,0.11,"PC, PLA",401
 810,"CH2 rocking, crystalline helix",PP,PMC9637219,0.77,0.15,"PBT, PMMA",401
 841,"CH2 rocking, helix in the amorphous part",PP,PMC9637219,0.87,0.11,PEG,401
 974,CH3 rocking,PP,PMC9637219,0.81,0.21,"quartz, silk",401
-1153,C-C stretch,PP,PMC9637219,0.83,0.09,PS,401
-1330,CH2 twisting and CH bending,PP,PMC9637219,0.97,0.19,"POM, PS, PVC",401
+1153,C-C stretch,PP,PMC9637219,0.83,0.1,PS,401
+1330,CH2 twisting and CH bending,PP,PMC9637219,0.97,0.2,"POM, PS, PVC",401
 621,ring deformation,PS,PMC9637219,0.95,0.13,"ABS, silicone",366
-1002,aromatic ring breathing,"PS, ABS",PMC9637219,0.99,0.21,"PC, silk",699
-1032,ring C-H in-plane bending,"PS, ABS",PMC9637219,0.91,0.15,"PP, silk",699
-1603,aromatic ring stretch,"PS, ABS",PMC9637219,0.98,0.21,"PC, epoxy",699
+1002,aromatic ring breathing,"PS, ABS",PMC9637219,0.99,0.22,"PC, silk",699
+1032,ring C-H in-plane bending,"PS, ABS",PMC9637219,0.91,0.16,"PP, silk",699
+1603,aromatic ring stretch,"PS, ABS",PMC9637219,0.98,0.23,"PC, epoxy",699
 1667,C=C stretch of butadiene,ABS,standard,0.86,0.11,silk,333
 858,ring breathing with C-O,PET,standard,0.89,0.22,"PBT, PU, silk",453
-1287,ester C(O)-O stretch,PET,PMC9637219,0.86,0.21,"PBT, PEG, epoxy",453
-1614,aromatic ring stretch,PET,PMC9637219,0.99,0.37,"ABS, PBT, PC, PS, PU, cellulose, epoxy, silk",453
-1725,ester C=O stretch,PET,PMC9637219,0.94,0.19,"PBT, PMMA, PU, epoxy",453
-636,C-Cl stretch,PVC,PMC9637219,0.66,0.28,"EVA, PBT, PC, PET, PU, silk",375
-695,C-Cl stretch,PVC,PMC9637219,0.71,0.15,PBT,375
+1287,ester C(O)-O stretch,PET,PMC9637219,0.86,0.22,"PBT, PEG, epoxy",453
+1614,aromatic ring stretch,PET,PMC9637219,0.99,0.39,"ABS, PBT, PC, PS, PU, cellulose, epoxy, silk",453
+1725,ester C=O stretch,PET,PMC9637219,0.94,0.2,"PBT, PMMA, PU, epoxy",453
+636,C-Cl stretch,PVC,PMC9637219,0.66,0.27,"PBT, PC, PET, PU, silk",375
+695,C-Cl stretch,PVC,PMC9637219,0.71,0.16,PBT,375
 889,O-C(O)-O stretch,PC,PMC9637219,0.95,0.05,,335
-1112,C-O-C stretch,PC,PMC9637219,0.91,0.21,"PBT, cellulose, epoxy",335
-1604,aromatic ring stretch,PC,PMC9637219,0.91,0.25,"ABS, PS, epoxy",335
-706,ring C-H out-of-plane bending,PC,PMC9637219,0.78,0.26,"PBT, PET, calcite, silicone",335
+1112,C-O-C stretch,PC,PMC9637219,0.91,0.22,"PBT, cellulose, epoxy",335
+1604,aromatic ring stretch,PC,PMC9637219,0.91,0.27,"ABS, PS, epoxy",335
+706,ring C-H out-of-plane bending,PC,PMC9637219,0.78,0.27,"PBT, PET, calcite, silicone",335
 813,C-O-C symmetric stretch,PMMA,standard,0.71,0.1,PP,52
-1727,ester C=O stretch,PMMA,PMC9637219,0.92,0.25,"EVA, PBT, PET, PU, epoxy",52
-874,C-COO stretch,PLA,PMC9637219,0.95,0.16,epoxy,303
-1771,ester C=O stretch,PLA,PMC9637219,0.93,0.07,PC,303
+1727,ester C=O stretch,PMMA,PMC9637219,0.92,0.21,"PBT, PET, PU, epoxy",52
+874,C-COO stretch,PLA,PMC9637219,0.95,0.15,epoxy,303
+1771,ester C=O stretch,PLA,PMC9637219,0.93,0.08,PC,303
 733,CF2 symmetric stretch,PTFE,standard,0.99,0.08,PC,344
 1380,CF2 asymmetric stretch,PTFE,standard,1.0,0.19,"PBT, cellulose",344
-1640,amide I,PA,standard,0.9,0.02,,96
-920,C-O-C symmetric stretch,POM,standard,1.0,0.05,PC,25
-490,Si-O-Si symmetric stretch,silicone,PMC9637219,1.0,0.14,"PMMA, silk",26
+1640,amide I,PA,standard,0.9,0.03,,96
+920,C-O-C symmetric stretch,POM,standard,1.0,0.06,PC,25
+490,Si-O-Si symmetric stretch,silicone,PMC9637219,1.0,0.15,"PMMA, silk",26
 1086,carbonate symmetric stretch,calcite,standard,1.0,0.28,"PA, POM, cellulose, silk",4
