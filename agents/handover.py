@@ -8,20 +8,14 @@ import json
 import numpy as np
 import pyarrow.parquet as pq
 
-from .harvest import RAW, SCHEMA, adapter
+from .harvest import RAW, ROOT, SCHEMA, adapter
 from .registry import SOURCES
 from .version4 import METALS as METALS_4, NOT_STATED, metal
 from .version5 import METALS as METALS_5
 from .vocab import MORE, classify
 
 SETS = ["soft_materials", "inorganics", "inorganics_2"]
-REPEATS = {"batt_graphite_mill2"}  # the same five patterns as batt_graphite_mill, deposited twice
-INFO = {}
-for _k in SETS:
-    _f = RAW / "handover" / _k / "sources.json"
-    for _sid, _s in (json.loads(_f.read_text()) if _f.exists() else {}).items():
-        if _sid not in REPEATS and (_f.parent / "corpus" / f"{_sid}.parquet").exists():  # the rest gave no curve in this schema
-            INFO[_sid] = _s | {"set": _k}
+INFO = json.loads((ROOT / "data/handover_sources.json").read_text())  # {source: title, authors, laboratory, licence}; batt_graphite_mill2 is left out: its five patterns are those of batt_graphite_mill
 assert not set(INFO) & set(SOURCES), set(INFO) & set(SOURCES)
 
 
@@ -73,13 +67,12 @@ def _(s):
 OWNER = "cc-by-4.0 or cc0-1.0, read on the page by the project owner"
 UNSEEN = "licence line not seen; used for training only, under the project owner's decision of 2026-12-25, and never shared"
 METALS = {
-    "ag_ti": ("CC-BY-4.0", None, OWNER), "cu_mg": ("CC-BY-4.0", None, OWNER), "cu_porous": ("CC-BY-4.0", None, OWNER), "high_mn_steel": ("CC-BY-4.0", None, OWNER), "pd_os": ("CC-BY-4.0", None, OWNER),
-    "alcocrfeni_mo": ("CC-BY-4.0", None, "cc-by-4.0"), "niti_hvaf": ("CC-BY-4.0", None, "cc-by-4.0"),
-    "cofeni_coating": (NOT_STATED, False, UNSEEN), "niti_etched": (NOT_STATED, False, UNSEEN),
-    "cocrfemnni_coating": ("CC-BY-4.0", None, "cc by 4.0"),
-    "bainitic_steel": ("CC-BY-NC-3.0", False, "cc by-nc 3.0; used for training only, under the project owner's decision of 2026-12-25, and never shared"),
+    "ag_ti": ("https://doi.org/10.18150/6RMDSQ", "CC-BY-4.0", None, OWNER), "cu_mg": ("https://doi.org/10.18150/NRVM7R", "CC-BY-4.0", None, OWNER), "cu_porous": ("https://doi.org/10.18150/CUO29S", "CC-BY-4.0", None, OWNER), "high_mn_steel": ("https://doi.org/10.18150/WBWRXJ", "CC-BY-4.0", None, OWNER), "pd_os": ("https://doi.org/10.18150/WZO3HE", "CC-BY-4.0", None, OWNER),
+    "alcocrfeni_mo": ("https://doi.org/10.18150/OAK1NJ", "CC-BY-4.0", None, "cc-by-4.0"), "niti_hvaf": ("https://zenodo.org/records/21101822", "CC-BY-4.0", None, "cc-by-4.0"),
+    "cofeni_coating": ("https://doi.org/10.18150/SIOWH6", NOT_STATED, False, UNSEEN), "niti_etched": ("https://doi.org/10.18150/68SKRY", NOT_STATED, False, UNSEEN),
+    "cocrfemnni_coating": ("https://doi.org/10.17632/rbmxf6dg2w.1", "CC-BY-4.0", None, "cc by 4.0"),
+    "bainitic_steel": ("https://doi.org/10.17632/7y2p3w6s5w.1", "CC-BY-NC-3.0", False, "cc by-nc 3.0; used for training only, under the project owner's decision of 2026-12-25, and never shared"),
 }
 assert not set(METALS) & {*METALS_4, *METALS_5}
-_t = pq.read_table(RAW / "metals_xrd/xrd.parquet", columns=["source_id", "url"]).to_pandas().drop_duplicates("source_id").set_index("source_id").url
-SOURCES.update({f"metal_{k}": dict(kind="table", licence_id=lic, url=_t[k], status="cleared", quote=q, state=dict(phase="crystalline", form="metal"), **({} if ok is None else {"public_ok": ok})) for k, (lic, ok, q) in METALS.items()})
+SOURCES.update({f"metal_{k}": dict(kind="table", licence_id=lic, url=url, status="cleared", quote=q, state=dict(phase="crystalline", form="metal"), **({} if ok is None else {"public_ok": ok})) for k, (url, lic, ok, q) in METALS.items()})
 adapter(*(f"metal_{k}" for k in METALS))(metal)
