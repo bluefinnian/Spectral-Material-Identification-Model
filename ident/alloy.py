@@ -27,7 +27,8 @@ WEAK = .006                  # the same limit when compounds in small amounts ar
 COMPOUND = 6.                # log odds a compound must reach to be listed
 SEEN, OWN = .85, .8          # share of expected lines that are seen, share of peaks that belong to the metal phases
 NEW_PHASE = 4.               # log odds a further phase must bring
-MARGIN = np.log(20)          # log odds over the best answer with another main structure
+TEXTURE = 1.                 # log odds lost per factor e by which a phase's highest peak exceeds ten times what its strongest line, seen or missing, allows. Grains lined up do that, but rarely that far
+MARGIN = 1.5                 # log odds over the best answer with another main structure. Chosen on measured patterns once rivals were kept in the comparison (see solve)
 Z = np.round(np.r_[np.arange(-1.2, -.5, .2), np.arange(-.4, .41, .1), np.arange(.6, 1.21, .2)], 1)   # zero shifts tried, in degrees at low angle
 Z_SD = .15
 
@@ -176,10 +177,11 @@ def tables(P, lam, elements=None):
             strong = np.where(inside, I, 0).argmax(1)
             sh = H[np.arange(len(H)), strong]; size = np.where(sh > 0, np.minimum(size, 3 * sh), size)
             expect = size[:, None] * I
+            over = np.where(hit, H / np.maximum(I, .03) * I[strong][:, None] / np.maximum(sh, P["floor"])[:, None], 0.)      # how much higher than the strongest line allows
             v = np.sqrt(np.clip(expect / np.maximum(expect.max(1, keepdims=True), 1e-9), 0, 1))
             see = inside & (expect > 2.5 * P["floor"])                # a line under the noise tells nothing
             fit = 1 - .5 * (gap / tol[n]) ** 2
-            out.append(dict(z=z, kind=kind, a=a, c=c, prior=prior - np.log1p((z / Z_SD) ** 2) / 1.5, n=np.where(hit, n, -1), gain=np.where(hit, v * (np.log(SEEN / dens) * fit), 0.), loss=np.where(see & ~hit, v * np.log((1 - SEEN) / (1 - dens)), 0.).sum(1)))
+            out.append(dict(z=z, kind=kind, a=a, c=c, prior=prior - np.log1p((z / Z_SD) ** 2) / 1.5, n=np.where(hit, n, -1), over=over, gain=np.where(hit, v * (np.log(SEEN / dens) * fit), 0.), loss=np.where(see & ~hit, v * np.log((1 - SEEN) / (1 - dens)), 0.).sum(1)))
     return out, dens
 
 
@@ -199,6 +201,8 @@ def solve(P, lam, most=3, elements=None):
             res = []
             for q in tz:
                 g = (q["gain"] * free[q["n"]]).sum(1) + q["loss"]
+                k = np.where(free[q["n"]], np.r_[h, 0][q["n"]], 0).argmax(1)      # the highest peak this phase would add
+                g = g - TEXTURE * np.log(np.maximum(q["over"][np.arange(len(k)), k] * free[q["n"][np.arange(len(k)), k]] / 10, 1))
                 m = np.zeros((len(q["a"]), len(T) + 1), bool); np.put_along_axis(m, np.where(q["n"] < 0, len(T), q["n"]), True, 1)
                 new = m[:, :-1] & ~cov
                 s = g + (new * u).sum(1) * (own - other) + q["prior"] - (NEW_PHASE if S else 0)
@@ -209,7 +213,10 @@ def solve(P, lam, most=3, elements=None):
         beam = [(u.sum() * other, [], np.zeros(len(T), bool))]
         for _ in range(most):
             nxt = [r for s in beam for r in extend(s)]
-            nxt = sorted(nxt, key=lambda r: -r[0])[:6]
+            nxt, kinds = sorted(nxt, key=lambda r: -r[0]), {}
+            for r in nxt:                                             # six in all used to be kept: near copies of one cell pushed every rival out, unseen
+                kinds.setdefault("+".join(sorted({FAMILY.get(p[0], p[0]) for p in r[1]})), []).append(r)
+            nxt = sorted(nxt[:6] + [r for v in kinds.values() for r in v[:2] if not any(r is q for q in nxt[:6])], key=lambda r: -r[0])
             for r in nxt:
                 key = "+".join(sorted(p[0] for p in r[1]))
                 if key not in done or r[0] > done[key][0]:
@@ -410,7 +417,7 @@ def shape_memory(P, out, lam, elements, library):
     if not r or not form(library.info[r[0][1]]) or r[0][0] < max(np.log(max(n, 1)), ph.MIN_EVIDENCE):
         return []
     other = max((L for L, j, _ in r if not form(library.info[j])), default=-np.inf); q = library.info[r[0][1]]
-    return [(form(q), f"SIMULATED {q['library_id']}")] if r[0][0] - other > MARGIN else []
+    return [(form(q), f"SIMULATED {q['library_id']}")] if r[0][0] - other > ph.ANSWER else []
 
 
 def identify(x, y, lam=1.5418, elements=None, probe="X-ray", composition=None, library=None):
