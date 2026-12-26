@@ -2,27 +2,27 @@
  "per_channel": {
   "infrared": {
    "answer": "ABSTAIN",
-   "reason": "4 materials stay possible",
+   "reason": "the model says ABS and the library search says PU",
    "ranked": [
     [
-     "cellulose",
-     0.198
+     "ABS",
+     0.468
     ],
     [
-     "PP",
-     0.115
+     "cellulose",
+     0.13
     ],
     [
      "quartz",
-     0.103
+     0.054
     ],
     [
-     "PU",
-     0.103
+     "PVA",
+     0.04
     ],
     [
      "PVC",
-     0.1
+     0.037
     ]
    ],
    "library_search": [
@@ -31,16 +31,17 @@
      0.63
     ],
     [
-     "PS",
-     0.539
+     "EVA",
+     0.57
     ],
     [
-     "cellulose",
-     0.529
+     "PS",
+     0.539
     ]
    ],
    "nearest_record": "pmc_7428285:96faaaf1af02e9275b57",
    "nearest_correlation": 0.63,
+   "nitrile_line": "not seen near 2237 cm-1: PS rather than ABS, though about a quarter of ABS infrared spectra don't show it",
    "read_as": "absorbance",
    "bands": [
     {
@@ -157,18 +158,18 @@
      },
      {
       "component": "PA",
-      "signal_share": 0.13,
+      "signal_share": 0.12,
       "interval_90": [
        0.0,
-       0.82
+       0.81
       ]
      },
      {
       "component": "PMMA",
-      "signal_share": 0.11,
+      "signal_share": 0.1,
       "interval_90": [
        0.0,
-       0.8
+       0.79
       ]
      }
     ],
@@ -178,27 +179,27 @@
   },
   "tga": {
    "answer": "ABSTAIN",
-   "reason": "4 materials stay possible",
+   "reason": "5 materials stay possible",
    "ranked": [
     [
      "PA",
-     0.405
+     0.371
     ],
     [
      "PP",
-     0.235
+     0.211
+    ],
+    [
+     "PS",
+     0.113
     ],
     [
      "PU",
-     0.141
+     0.108
     ],
     [
      "PE",
-     0.074
-    ],
-    [
-     "PMMA",
-     0.04
+     0.075
     ]
    ],
    "library_search": [
@@ -211,8 +212,8 @@
      0.983
     ],
     [
-     "PU",
-     0.953
+     "PS",
+     0.981
     ]
    ],
    "nearest_record": "thermal_rcf_tape:ef7ec4532772cfd889fa",
@@ -250,29 +251,29 @@
    "notes": "Thin method: see the record count in the card."
   }
  },
- "corpus": "29885 split records, 229454d172f3",
+ "corpus": "30600 split records, 532d30cc2a18",
  "status": "ABSTAIN",
  "answer": "ABSTAIN",
  "ranked": [
   [
-   "PP",
-   0.396
-  ],
-  [
-   "PU",
-   0.212
+   "ABS",
+   0.268
   ],
   [
    "cellulose",
-   0.099
+   0.179
   ],
   [
-   "quartz",
-   0.045
+   "PP",
+   0.118
   ],
   [
-   "PA",
-   0.043
+   "PU",
+   0.103
+  ],
+  [
+   "PS",
+   0.098
   ]
  ],
  "reason": "no single measurement names a material, so the combination does not either"

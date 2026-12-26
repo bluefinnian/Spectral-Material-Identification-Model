@@ -1,10 +1,10 @@
 {
  "statements": {
-  "identify_unknown": "The identifier often names a material it was never taught: in the held-out test it stayed silent on 80 % of untaught infrared spectra and 91 % of untaught Raman spectra.",
-  "identify_instrument": "On instruments it had not seen, the trained model was not clearly better than a plain library search for spectra, so it answers only where both agree. It then answered 72 % of the infrared cases and 48 % of the Raman cases, and 99 % and 99 % of those answers were right. That rule was set after a first look at these instruments, and one odd laboratory can move the figure by ten points.",
+  "identify_unknown": "The identifier often names a material it was never taught: in the held-out test it stayed silent on 74 % of untaught infrared spectra and 89 % of untaught Raman spectra.",
+  "identify_instrument": "On instruments it had not seen, the trained model was not clearly better than a plain library search for spectra, so it answers only where both agree. It then answered 75 % of the infrared cases and 50 % of the Raman cases, and 99 % and 98 % of those answers were right. That rule was set after a first look at these instruments, and one odd laboratory can move the figure by ten points.",
   "mixture": "One infrared spectrum usually misses a blend and names its main component. For most pairs the second plastic must reach 30 to 50 % or more to be found, and that limit comes from synthetic mixtures only.",
   "fracture_score": "The fracture classifier was right on 90 % of the crops for which it named a mode, on specimens it had not seen, and it named a mode for 38 % of the crops that show one. On 36 crops from a laboratory that was in no training data, an earlier version was right on only 33 % when forced to choose.",
-  "fracture_labels": "Its training labels were made by one labeller, an AI model. Agreement with a second person has not been measured yet.",
+  "fracture_labels": "Its training labels were made by one labeller, an AI model. No second person has checked them. Where a source paper states a mode and the label names one, they are the same for 86 of 99 crops: 69 of 71 for the metal modes, but only 17 of 28 for brittle against ductile plastic.",
   "rules": "The cause is looked up in a table and is a likely mechanism, not a proof. It is only as good as the history the submitter gave.",
   "blind": "The blind test on parts of known material has not been scored yet, so the overall accuracy of this report on real parts is unknown."
  },
