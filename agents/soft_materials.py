@@ -91,6 +91,8 @@ SOFT = {
     "collagen_bovine_ftir": doi("10.34808/ckd4-3p13", "CC0-1.0"), "collagen_fish_ftir": doi("10.34808/jwbd-w837", "CC0-1.0"), "collagen_bovine_thermal": doi("10.34808/8kvz-f135", "CC0-1.0"),
     "collagen_fish_thermal": doi("10.34808/66bx-zk67", "CC0-1.0"), "keratin_gdansk": doi("10.34808/rjz9-te21"), "plastics_tga_gdansk": doi("10.34808/hp69-zd20"), "rubber_carbon_fabric": doi("10.57760/sciencedb.j00125.0009n"),
     "wood_nir_ningbo": doi("10.57760/sciencedb.38207", "CC-BY-NC-ND-4.0", public_ok=False), "hide_tanning_scidb": doi("10.57760/sciencedb.37259", "CC-BY-NC-ND-4.0", public_ok=False),
+    "adh_morin_cave": doi("10.4121/fc28fa90-cba2-485a-9221-033be73a0e04"),
+    "coating_latex_dsc": doi("10.4121/622a18aa-6712-459e-b4e5-0c66bc98cfdd"),
     "epoxy_pes_scidb": doi("10.57760/sciencedb.j00125.00036", "CC-BY-NC-ND-4.0", public_ok=False),
 }
 SOURCES.update(SOFT)
@@ -1277,6 +1279,47 @@ def _(s):
         put(s, p, p, "tga", c[p + "_A"], c[p + "_C"], family="polymer", instrument="NETZSCH TG 209F3", sample=p, raw_file=f"{f.name}#{p}", cond=dict(atmosphere="argon", heating_rate_K_min=10.0))
 
 
+@adapter("adh_morin_cave")
+def _(s):
+    names = {"beeswax": "beeswax", "birch tar": "birch tar", "pine tar": "pine tar", "pine resin": "pine resin", "pine resin + beeswax": "pine resin with beeswax", "pine resin + beeswax + hematite": "pine resin with beeswax and hematite"}
+    for f in files(s.sid, "Raman"):  # only the recreated adhesives: what sticks to the cave finds is not stated
+        for n, b in members(f, r"Control samples/.*txt$"):
+            code = n.split("/")[-1][:-4]
+            if code.startswith("sample"):
+                continue  # no name given
+            laser = 785 if "785" in n else 532
+            raw = names[re.sub(r"_?([abc]_)?(532|785).*", "", code).replace("_", " ").replace("beswaax", "beeswax").replace(" +", "+").replace("+", " +").strip()]
+            a = np.array([[num(v.replace(",", ".")) for v in ln.split(";")[3:8]] for ln in dec(b).splitlines() if re.match(r"\d+;", ln)], float)
+            a = a[np.isfinite(a).all(1) & (a[:, 0] > 150)]
+            if (a[:, 3] >= 65000).sum() > 5:
+                s.dups.append(("detector saturated, rejected", raw, n))
+                continue
+            parts = [names.get(p, p) for p in raw.replace(" and ", " with ").split(" with ")]
+            put(s, "wax or natural resin", raw, "raman", a[:, 0], a[:, 4], instrument=f"B&W Tek, {laser} nm", sample=code, raw_file=f"{f.name}::{n.split('/')[-1]}", cond=dict(laser_nm=laser, corrected="dark counts subtracted"),
+                **(dict(mix="filled_polymer", comp={p: None for p in parts}) if len(parts) > 1 else {}))
+
+
+@adapter("coating_latex_dsc")
+def _(s):
+    # the deposit says only "latex waterborne coating"; "acrylic-styrene" is from the title of the paper it names
+    for f in files(s.sid, "DSC"):
+        for n, b in members(f, r"txt$"):
+            code, head, *steps = n.split("/")[-1][:-4], *re.split(r"\[step\]", dec(b), flags=re.I)
+            mass = re.search(r"Sample Mass\s+([\d.,]+) mg", head)
+            for k, step in enumerate(steps, 1):
+                lines = step.strip().splitlines()
+                m = re.match(r"Ramp ([\d.,]+) .*?/min to (-?[\d.,]+)", lines[0])
+                if not m:
+                    continue
+                cols = lines[1].split("\t")
+                j = cols.index("Heat Flow (Normalized)") if "Heat Flow (Normalized)" in cols else cols.index("Heat Flow")
+                a = np.array([[num(v[cols.index("Temperature")]), num(v[j])] for v in (ln.replace(",", ".").split("\t") for ln in lines[3:]) if len(v) > j], float)
+                y = a[:, 1] / 1000 if "Normalized" in cols[j] else a[:, 1] / 1000 / num(mass[1].replace(",", "."))
+                seg = "cooling" if num(m[2].replace(",", ".")) < a[0, 0] else "heating"
+                put(s, "acrylic coating", "acrylic-styrene latex coating, waterborne" if code.startswith("WB") else "acrylic-styrene coating, SB series", "dsc", a[:, 0], y, instrument="TA Instruments DSC250", sample=code, raw_file=f"{f.name}::{code}#{k}", form="film",
+                    basis="expert_assignment", cond={"segment": seg, f"{seg}_rate_K_min": num(m[1].replace(",", ".")), "exotherm_direction": "up", "step": k, "basis": "polymer named in the title of the paper"})
+
+
 # ================================================================ dynamic mechanical analysis: outside the corpus, in the format of techniques/dma.parquet
 def dma():
     out = []
@@ -1330,6 +1373,14 @@ def dma():
         a = np.array(a)
         blk = "PS-b" in f.name
         one("myrcene_vitrimer", f.stem, a[:, 0], a[:, 1], a[:, 2], ("styrene block " if blk else "styrene statistical ") + "copolymer with myrcene and acrylic acid, crosslinked", "other polymer", "polymer", "McGill (Maric)", "1 Hz" + (", recycled four times" if "ecycled" in f.name else ""))
+    for z in files("coating_latex_dsc", "Rheology"):
+        for n, b in members(z, r"\.tts$"):
+            t = dec(b)
+            a = np.array([v[:3] for v in ([num(q) for q in ln.split()] for ln in t.splitlines()) if len(v) >= 3 and all(q == q for q in v[:3])])
+            a = a[np.argsort(a[:, 0])]
+            ref, code = re.search(r";T=([\d.]+)", t), n.split("/")[-1][:-4]
+            one("coating_latex_dsc", code, a[:, 0] / 2 / np.pi, a[:, 1] / 1e6, a[:, 2] / a[:, 1], "acrylic-styrene " + ("latex coating, waterborne" if code.startswith("WB") else "coating, SB series"), "acrylic coating", "adhesive or coating", "TU Delft",
+                "master curve at " + (f"{ref[1]} C" if ref else "a temperature not stated"), x_unit="Hz", notes="frequency axis, made by time-temperature superposition; shear modulus, taken to be in Pa in the file", instrument="rheometer")
     for z in files("epoxy_pes_scidb", "zip$"):
         for n, b in members(z, r"Date3\.xlsx$"):
             d = next(iter(sheets(io.BytesIO(b)).values()))

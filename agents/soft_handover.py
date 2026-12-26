@@ -33,10 +33,10 @@ LAB = {
     "hemp_antibacterial": "Chinese Academy of Agricultural Sciences", "jute_geotextile": "Jawaharlal Nehru Government Engineering College", "textiles_archaeological": "CNRS IPANEMA",
     "hair_yarn_leeds": "University of Leeds", "hemp_wool_leeds": "University of Leeds", "silk_cellulose_leeds1": "University of Leeds", "silk_cellulose_leeds2": "University of Leeds",
     "collagen_bovine_ftir": "Gdansk University of Technology", "collagen_fish_ftir": "Gdansk University of Technology", "collagen_bovine_thermal": "Gdansk University of Technology", "collagen_fish_thermal": "Gdansk University of Technology",
-    "keratin_gdansk": "Gdansk University of Technology", "plastics_tga_gdansk": "Gdansk University of Technology", "rubber_carbon_fabric": "Raji S and others, jute carbon fabric study (?)", "wood_nir_ningbo": "Ningbo University", "hide_tanning_scidb": "Qiqihar University", "epoxy_pes_scidb": "Wu and Zhang, toughened epoxy study (?)",
+    "keratin_gdansk": "Gdansk University of Technology", "plastics_tga_gdansk": "Gdansk University of Technology", "adh_morin_cave": "TU Delft and University of Cantabria", "coating_latex_dsc": "TU Delft", "rubber_carbon_fabric": "Raji S and others, jute carbon fabric study (?)", "wood_nir_ningbo": "Ningbo University", "hide_tanning_scidb": "Qiqihar University", "epoxy_pes_scidb": "Wu and Zhang, toughened epoxy study (?)",
 }
 # Keep each group on one side of a split.
-SAME_LAB = [("paint_acrylic_bilbao1", "paint_acrylic_bilbao2"), ("adh_prisma", "lacquer_nitrocellulose", "wood_medieval", "leather_vasa2"), ("adh_ep5089_dsc", "adh_ep5089_dma"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma", "wood_fire", "silk_weighted"),
+SAME_LAB = [("paint_acrylic_bilbao1", "paint_acrylic_bilbao2"), ("adh_prisma", "lacquer_nitrocellulose", "wood_medieval", "leather_vasa2"), ("adh_ep5089_dsc", "adh_ep5089_dma"), ("adh_paleo_tga", "adh_morin_cave"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma", "wood_fire", "silk_weighted"),
             ("wood_acetylated", "wood_rot_nir1", "wood_rot_nir2", "wood_pine_raman"), ("wood_beech_oak", "wood_glulam_nir"), ("bamboo_naoh", "bamboo_zno"), ("hair_yarn_leeds", "hemp_wool_leeds", "silk_cellulose_leeds1", "silk_cellulose_leeds2"),
             ("collagen_bovine_ftir", "collagen_fish_ftir", "collagen_bovine_thermal", "collagen_fish_thermal", "keratin_gdansk", "plastics_tga_gdansk")]
 
@@ -57,6 +57,8 @@ def deposit(sid):
             quote = f'figshare\'s own interface gives no licence; the DOI record it registered at DataCite says "{r["rights"]}" ({r["rightsUri"]})'
         return d["title"], [a["full_name"] for a in d["authors"]], f"https://doi.org/{d['doi']}", quote
     d = json.load(open(folder / f"{sid}.json"))
+    if s["kind"] == "doi" and "license" in d:  # 4TU gives its own record, in figshare's form
+        return d["title"], [a["full_name"] for a in d["authors"]], s["url"], f'4TU.ResearchData record: "{d["license"]["name"]}" ({d["license"]["url"]})'
     if s["kind"] == "doi":
         a = d["data"]["attributes"]
         x = (a["rightsList"] or [{}])[0]

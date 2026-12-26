@@ -1,0 +1,291 @@
+{
+ "files": [
+  {
+   "id": null,
+   "uuid": "cfe8f25d-c1ee-411d-bac2-1ee11eeccfae",
+   "name": "GC-MS.zip",
+   "size": 99627290,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/fc28fa90-cba2-485a-9221-033be73a0e04/cfe8f25d-c1ee-411d-bac2-1ee11eeccfae",
+   "supplied_md5": null,
+   "computed_md5": "b9ae61d74ce37e2af915d78c8d642f50"
+  },
+  {
+   "id": null,
+   "uuid": "98c3b658-0cd5-41e3-9fce-400511837fdb",
+   "name": "ATR-FTIR.zip",
+   "size": 232754,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/fc28fa90-cba2-485a-9221-033be73a0e04/98c3b658-0cd5-41e3-9fce-400511837fdb",
+   "supplied_md5": null,
+   "computed_md5": "92b2ebaefafef89d0bb4ce1ac8680e4a"
+  },
+  {
+   "id": null,
+   "uuid": "392012e4-7db9-46a0-84b8-703d57f39d68",
+   "name": "Micro-Raman Nov 2024.zip",
+   "size": 3090809,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/fc28fa90-cba2-485a-9221-033be73a0e04/392012e4-7db9-46a0-84b8-703d57f39d68",
+   "supplied_md5": null,
+   "computed_md5": "be0ab157291bb7a475d9a128db96d5c5"
+  },
+  {
+   "id": null,
+   "uuid": "74dfe142-92b1-4c22-ab1d-00f65b0a059b",
+   "name": "SEM-EDX Nov 2014.zip",
+   "size": 4604919,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/fc28fa90-cba2-485a-9221-033be73a0e04/74dfe142-92b1-4c22-ab1d-00f65b0a059b",
+   "supplied_md5": null,
+   "computed_md5": "f180a371c5b6d1f20ff065f69dc34fce"
+  },
+  {
+   "id": null,
+   "uuid": "0ed6e189-f2f5-409a-92f6-b927da1c47fa",
+   "name": "Read me Morin Cave.txt",
+   "size": 5863,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/fc28fa90-cba2-485a-9221-033be73a0e04/0ed6e189-f2f5-409a-92f6-b927da1c47fa",
+   "supplied_md5": null,
+   "computed_md5": "9ae6ac007c73a2338071ede2c8051f9b"
+  }
+ ],
+ "custom_fields": [
+  {
+   "name": "Publisher",
+   "value": "4TU.ResearchData"
+  },
+  {
+   "name": "Organizations",
+   "value": "TU Delft, Faculty of Mechanical Engineering, Department of Materials Science and Engineering;                                               University of Cantabria, Department of Earth Sciences and Condensed Matter Physics;                                               Museum of Prehistory and Archaeology of Cantabria (MUPAC)\n"
+  },
+  {
+   "name": "Language",
+   "value": "en"
+  },
+  {
+   "name": "Geolocation",
+   "value": "Morín Cave, Cantabria (Spain)"
+  },
+  {
+   "name": "Format",
+   "value": "SEM-EDX/.pdf; Raman/.csv; ATR-FTIR/.csv; GC-MS/Within each .zip file, there is a .DX file (for opening with Agilent OpenLab 2.5) and accompanying .ACAML, .DX, .MFX, .BIN, .RX, .PMX, and .AMX files"
+  }
+ ],
+ "authors": [
+  {
+   "id": null,
+   "uuid": "27cfb37b-7027-4500-b1c4-42442682e417",
+   "full_name": "Alessandro Aleo",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": "0000-0002-9769-2108"
+  },
+  {
+   "id": null,
+   "uuid": "8cd68aa9-7c6c-47de-818d-2481bd7c33e3",
+   "full_name": "Marcel Bradtmöller",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": ""
+  },
+  {
+   "id": null,
+   "uuid": "58015053-8803-4c95-8df3-e0fedbff493a",
+   "full_name": "Rivka Chasan",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": "0000-0002-0150-9250"
+  },
+  {
+   "id": null,
+   "uuid": "57e00f7c-d9ae-4175-86b5-628bf5bcdfb3",
+   "full_name": "Myrto  Despotopoulou",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": ""
+  },
+  {
+   "id": null,
+   "uuid": "34d813b2-35d7-419f-b8db-86288b8fe3c3",
+   "full_name": "Jesus Antonio Gonzalez Gomez",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": ""
+  },
+  {
+   "id": 14436009,
+   "uuid": "0f984add-8aa5-4120-8efb-ad14a138261a",
+   "full_name": "Paul Kozowyk",
+   "is_active": true,
+   "url_name": "Paul_Kozowyk",
+   "orcid_id": "0000-0002-9924-347X"
+  },
+  {
+   "id": null,
+   "uuid": "8b298b51-38c9-4a90-9e1f-42748336cdbf",
+   "full_name": "Luis Gómez Fernández",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": ""
+  },
+  {
+   "id": null,
+   "uuid": "49542a8f-e95c-4f8b-bbd5-3b314d6d3daf",
+   "full_name": "Fernando Rodríguez",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": ""
+  },
+  {
+   "id": 9142442,
+   "uuid": "24508ebe-d9c9-4212-9a1e-b733846409bf",
+   "full_name": "G.H.J. (Geeske) Langejans",
+   "is_active": false,
+   "url_name": "_",
+   "orcid_id": ""
+  }
+ ],
+ "figshare_url": null,
+ "description": "<p>The dataset contains data collected as part of the Ancient Adhesives project under the European Union’s Horizon 2020 research and innovation programme Grant Agreement No. 678 804151 (Grant holder G.H.J.L.).</p><p>It is being made public to act as supplementary data for a publication and for other researchers to use this data in their own work.</p><p>The data in this dataset were collected at TUDelft, University of Cantabria, and Museum of Prehistory and Archaeology of Cantabria in 2023.</p><p>This dataset contains:</p><ol><li>Raw data for SEM-EDX of 11 archaeological objects named: MOR2; MOR4; MOR9; MOR12; MOR13; MOR17; MOR22; MOR35; MOR42; MOR50: MOR59. The file format is .pdf</li><li>Raw data for micro-Raman of 6 archaeological objects named MOR2; MOR4; MOR9; MOR13; MOR22; MOR59. Raw-data for micro-Raman of 5 experimentally recreated adhesive samples: pine tar, birch tar, pine resin, beeswax, pine resin+beeswax, Ppine resin+beeswax+hematite. The analysis was performed with 532 and 785 laser lines. The file formats are .txt and .csv</li><li>Raw data for ATR-FTIR of 7 archaeological objects and 1 sediment sample named: MOR11; MOR38; MOR40a; MOR43; MOR44; MOR46; MOR47; MORSediment. The file format is .csv</li><li>Raw data for GC-MS of 23 archaeological objects (including sub-samples) and 2 sediment samples named: 230404 MOR 1.1.sirslt; 230404 MOR 5.1.sirslt; 230404 MOR 14.1.sirslt; 230404 MOR 24.1.sirslt; 230404 MOR 26.1.sirslt; 230404 MOR 28.1.sirslt; 230404 MOR 32.1.sirslt; 230404 MOR 43.1.sirslt; 230404 MOR 49.1.sirslt; 230404 MOR 57.1.sirslt; 230404 MOR 58.1.sirslt; 230421 MOR 5a.s.sirslt; 230421 MOR 11.1.sirslt; 230421 MOR 40a.3.sirslt; 230421 MOR 45.1.sirslt; 230421 MOR 47.2.sirslt; 230421 MOR 61.1.sirslt; 230421 MOR62.2.sirslt; 20220718 MOR25_1.sirslt; 20220718 MOR25_2.sirslt; 20220718 MOR38_1.sirslt; 20220718 MOR38_2.sirslt; 20220718 MOR40a_1.sirslt; 20220718 MOR40a_2.sirslt; 20220718 MOR47_1.sirslt; 20230316 MOR_41.1.sirslt; 20230316 MOR_44.1.sirslt; 20230316 MOR_46.1.sirslt; 20230316 MOR_60.1.sirslt; 20231024_MOR_SED 10.sirslt. Each.sirslt file contains the files necessary to open and manipulate the data using the original software Agilent OpenLab 2.5. Within each file there is a .DX file (for opening with Agilent OpenLab 2.5) and accompanying .ACAML, .DX, .MFX, .BIN, .RX, .PMX, and .AMX files. In addition, a .xlsx file (Morin GC-MS results.xlsx) is provided. Each sheet contains the complete GC-MS data exported for samples analyzed as well as the MS data and automated molecular data against the National Institute of Standards and Technology (NIST) library.</li></ol><p>The acronym MOR stands for Morín<strong> </strong>Cave, a cave in Cantabria (Spain) where the objects were found.</p><p>The data included in this dataset has been organized per method. For each specimen, more than one point was measured as indicated in the file name. Only the measurements with interpretable results are made available.</p><p>The file name includes the unique ID of the object + the analytical technique + the number of the scan. For example: MOR11_ATR_loc1</p>",
+ "funding": "Ancient Adhesives - A window on prehistoric technological complexity",
+ "funding_list": [
+  {
+   "id": null,
+   "uuid": "636b3e46-7e54-4b74-a59b-05a7a2e08f30",
+   "title": "Ancient Adhesives - A window on prehistoric technological complexity",
+   "grant_code": "804151",
+   "funder_name": "European Research Council",
+   "is_user_defined": null,
+   "url": "https://app.dimensions.ai/details/grant/grant.7911781"
+  }
+ ],
+ "version": 2,
+ "status": null,
+ "size": null,
+ "created_date": "2025-03-08T15:28:43",
+ "modified_date": "2025-03-10T08:24:18",
+ "is_public": true,
+ "is_confidential": false,
+ "is_metadata_record": false,
+ "confidential_reason": "",
+ "metadata_reason": "",
+ "license": {
+  "value": 1,
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tags": [
+  "Ancient adhesives",
+  "Palaeolithic",
+  "Neanderthals",
+  "Spain",
+  "SEM-EDX",
+  "Raman spectroscopy",
+  "ATR-FTIR spectroscopy",
+  "Gas chromatography/mass spectrometry (GC/MS)"
+ ],
+ "categories": [
+  {
+   "id": 13599,
+   "uuid": "0f23a22d-8ee2-4a27-aae3-6335347fa0b5",
+   "title": "Organic Chemistry",
+   "parent_id": 13594,
+   "parent_uuid": "f257102c-f3f9-4c4c-9f67-6e977c683ae1",
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13642,
+   "uuid": "848980cc-d960-4cd0-8bf8-387d731b21d5",
+   "title": "Materials Engineering",
+   "parent_id": 13630,
+   "parent_uuid": "0b4f83fd-752d-4437-b29d-43075e4ed4cc",
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13449,
+   "uuid": "9a271388-d0fe-4419-aa4f-ecb2798f87a6",
+   "title": "Archaeology",
+   "parent_id": 13448,
+   "parent_uuid": "3dc1e6b4-63bb-4142-87fd-d47262d47992",
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13630,
+   "uuid": "0b4f83fd-752d-4437-b29d-43075e4ed4cc",
+   "title": "Engineering",
+   "parent_id": null,
+   "parent_uuid": null,
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13448,
+   "uuid": "3dc1e6b4-63bb-4142-87fd-d47262d47992",
+   "title": "History and Archaeology",
+   "parent_id": null,
+   "parent_uuid": null,
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13594,
+   "uuid": "f257102c-f3f9-4c4c-9f67-6e977c683ae1",
+   "title": "Chemical Sciences",
+   "parent_id": null,
+   "parent_uuid": null,
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  }
+ ],
+ "references": [],
+ "has_linked_file": false,
+ "citation": null,
+ "is_embargoed": false,
+ "embargo_date": null,
+ "embargo_type": null,
+ "embargo_title": "",
+ "embargo_reason": "",
+ "embargo_options": [],
+ "id": null,
+ "uuid": "fc28fa90-cba2-485a-9221-033be73a0e04",
+ "title": "Raw data of molecular analyses (SEM-EDX, ATR-FTIR, Raman, and GC-MS) of adhesive residues from Morín Cave (Spain)",
+ "doi": "10.4121/fc28fa90-cba2-485a-9221-033be73a0e04.v2",
+ "handle": "",
+ "url": "https://data.4tu.nl/v2/articles/fc28fa90-cba2-485a-9221-033be73a0e04",
+ "published_date": "2025-03-10T08:24:20",
+ "thumb": "",
+ "defined_type": 3,
+ "defined_type_name": "dataset",
+ "group_id": 28586,
+ "url_private_api": "https://data.4tu.nl/v2/account/articles/fc28fa90-cba2-485a-9221-033be73a0e04",
+ "url_public_api": "https://data.4tu.nl/v2/articles/fc28fa90-cba2-485a-9221-033be73a0e04",
+ "url_private_html": "https://data.4tu.nl/my/datasets/fc28fa90-cba2-485a-9221-033be73a0e04/edit",
+ "url_public_html": "https://data.4tu.nl/datasets/fc28fa90-cba2-485a-9221-033be73a0e04/2",
+ "timeline": {
+  "posted": "2025-03-10T08:24:20",
+  "revision": null,
+  "submission": null,
+  "firstOnline": "2024-03-18T15:56:44",
+  "publisherPublication": null
+ },
+ "resource_title": "",
+ "resource_doi": "",
+ "agreed_to_deposit_agreement": true,
+ "agreed_to_publish": true
+}
