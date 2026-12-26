@@ -3,6 +3,7 @@ ftir_agri,infrared,not stated (file cannot be linked to its library match),unmap
 ftir_platereader,infrared,not stated,unmapped,234
 tahoe_litter,infrared,Unknown,unmapped,117
 ftir_platereader,infrared,paint,unmapped,80
+asr_ftir,infrared,polyolefin,unmapped,67
 ftir_platereader,infrared,Other Plastic,unmapped,66
 ftir_platereader,infrared,Plastic,unmapped,64
 raman_aspex,raman,rotiprotect Latex Handschuh weiss,unmapped,53
@@ -148,6 +149,7 @@ dsc_pa6can,dsc,polyamide covalent adaptable network CANFR13,unmapped,3
 dsc_pa6can,dsc,polyamide covalent adaptable network CANFR15,unmapped,3
 blop,infrared,Sugarcane,unmapped,3
 blop,raman,Sugarcane,unmapped,3
+asr_ftir,infrared,TYGON,unmapped,3
 xps_polymers,xps,PC4S (as the file is named),unmapped,2
 weddell,infrared,algae_laminaria_digita_and_hyperborea,unmapped,2
 weddell,infrared,copolyamide,unmapped,2
@@ -251,6 +253,7 @@ mnhn,infrared,Ocher,unmapped,2
 miller_2022,raman,myofibrillar protein,unmapped,2
 miller_2022,raman,polypropylene (PP),unmapped,2
 cellulose_ma,dsc,MA,liquid,2
+asr_ftir,infrared,UK,unmapped,2
 xrf_accu,xrf,Cu calibration sample 0.025.spx,reference sample,1
 xrf_accu,xrf,Cu calibration sample 0.25.spx,reference sample,1
 xrf_accu,xrf,Cu calibration sample 10.spx,reference sample,1
@@ -1814,3 +1817,14 @@ blop,infrared,Bamboo,unmapped,1
 blop,infrared,Cornstarch,unmapped,1
 blop,raman,Bamboo,unmapped,1
 blop,raman,Cornstarch,unmapped,1
+asr_ftir,infrared,2 PE,unmapped,1
+asr_ftir,infrared,2 PS,unmapped,1
+asr_ftir,infrared,2 PU,unmapped,1
+asr_ftir,infrared,AS,unmapped,1
+asr_ftir,infrared,MAYBE PBS,unmapped,1
+asr_ftir,infrared,MISC,unmapped,1
+asr_ftir,infrared,P+PE,unmapped,1
+asr_ftir,infrared,POLYETHYL ACRLYAMIDE,unmapped,1
+asr_ftir,infrared,THERMOE,unmapped,1
+asr_ftir,infrared,TYGON_PS,unmapped,1
+asr_ftir,infrared,UI,unmapped,1

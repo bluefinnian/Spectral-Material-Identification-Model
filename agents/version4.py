@@ -717,7 +717,7 @@ def _(s):
 
 
 LABEL = {("Al", "fcc"): "Al (fcc)", ("Fe", "bcc"): "ferrite", ("Fe", "fcc"): "austenite", ("Ni", "fcc"): "Ni superalloy", ("Ti", "hcp"): "alpha-Ti", ("Ti", "bcc"): "beta-Ti", ("Cu", "fcc"): "Cu"}
-MARTENSITE = {"m300_aged", "maraging_powder"}
+MARTENSITE = {"m300_aged", "maraging_powder", "martensitic_powder"}
 
 
 def metal(s):

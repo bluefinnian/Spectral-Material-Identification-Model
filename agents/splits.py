@@ -4,8 +4,8 @@ usage: python -m agents.splits
 
 grouped_<channel>.csv  the split to report. Whole groups move together. A group is every record connected through a shared source, a shared instrument
                        name, a shared paper or a shared specimen, so nothing measured on one instrument, and no source, is on both sides.
-                       A source that an earlier version of the corpus already had keeps the part it had there (data/version3_parts.csv), so scores can be compared.
-                       new_source marks the ones version 4 added.
+                       A source that an earlier version of the corpus already had keeps the part it had there (data/version4_parts.csv), so scores can be compared.
+                       new_source marks the ones version 5 added.
 random_<channel>.csv   records shuffled one by one. Leaks on purpose. Its score is kept as the "leaked baseline", never as a result.
 balance.csv            records per class and part.
 baseline_by_source.csv the grouped score, source by source.
@@ -30,7 +30,9 @@ MERGE = {"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE", "PA6": "PA",
 
 # Deposits of one laboratory whose instrument names differ or are not given.
 SAME_LAB = [("umn_hdpe_ipp", "umn_hdpe_ipp2", "umn_ipp_ps"), ("p3hb_fibres", "pcl_polymer", "pet_pa6_fil"), ("phbv_eva", "phbv_eva_xrd"), ("ramses_vib", "nir_hsi_types"),
-            ("metal_m300_aged", "metal_ti_hydrogen", "metal_ti_nitride"), ("metal_feconi_bsibe", "metal_hea_be")]
+            ("metal_m300_aged", "metal_ti_hydrogen", "metal_ti_nitride"), ("metal_feconi_bsibe", "metal_hea_be"),
+            ("metal_ti15mo", "metal_al_mo_nb_ti_zr", "metal_cr_nb_ti_zr", "metal_cr_nb_ti_zr_2"), ("dsc_cups", "dsc_pepp_env", "pe_weathered_film", "pe_tire"),
+            ("dsc_plapbsu", "tga_plapbsu", "xrd_plapbsu", "ftir_plapbsu", "pla_pbs_nfc", "pla_peaz"), ("ftir_agri", "ftir_rusanda", "mp_sorption", "mulch_slovenia")]
 # The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory.
 METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride")}
 
@@ -66,10 +68,10 @@ def file_name(ch):
 
 def grouped_split(d, rng, kept):
     """Pick the groups for test (then validation) that let the most classes be tested on an unseen group while still having training data.
-    kept: {source: part} from version 3, and METAL_PARTS. A group that holds one of those sources takes its part and is not drawn."""
+    kept: {source: part} from version 4, and METAL_PARTS. A group that holds one of those sources takes its part and is not drawn."""
     old = d.assign(p=d.source_id.map(kept)).dropna(subset="p").groupby("group").p.unique()
     clash = old[old.map(len) > 1]
-    assert clash.empty, f"sources of version 3 on different sides are now connected: {clash}"
+    assert clash.empty, f"sources of version 4 on different sides are now connected: {clash}"
     part = d.group.map({g: p[0] for g, p in old.items()}).fillna("train")
     free = ~d.group.isin(old.index)
     for name, lo, hi in (("test", .10, .35), ("validation", .05, .25)):
@@ -146,7 +148,7 @@ def main():
     DIR.mkdir(exist_ok=True)
     full = with_channels(corpus())
     bal, base, src = [], [], []
-    before = pd.read_csv(ROOT / "data/version3_parts.csv")
+    before = pd.read_csv(ROOT / "data/version4_parts.csv")
     for ch in GRID:
         d = full[(full.channel == ch) & full.usable].reset_index(drop=True)
         if ch.startswith("DSC"):  # isothermal and oxidation runs have time as their axis

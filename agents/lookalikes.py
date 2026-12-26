@@ -16,7 +16,7 @@ KIND = {"infrared": "infrared", "raman": "Raman", "dsc": "DSC", "tga": "TGA", "x
 def load():
     cols = ["record_id", "source_id", "measurement_type", "material_label", "grade", "material_raw", "components", "mixture_kind", "conditions", "simulated_flag", "label_basis", "sample_id"]
     d = pd.concat([pq.read_table(p, columns=cols).to_pandas() for p in sorted(OUT.glob("*.parquet"))], ignore_index=True)
-    d = d[~d.simulated_flag.astype(bool) & (d.label_basis != "library_match") & d.measurement_type.isin(KIND)]
+    d = d[~d.simulated_flag.astype(bool) & ~d.label_basis.isin(["library_match", "doubtful"]) & d.measurement_type.isin(KIND)]
     lab = {s: g[0] for g in SAME_LAB for s in g}
     return d.assign(kind=d.measurement_type.map(KIND), lab=d.source_id.map(lambda s: lab.get(s, s)), name=d.grade.fillna(d.material_label))
 

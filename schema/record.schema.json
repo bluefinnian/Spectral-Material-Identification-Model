@@ -88,7 +88,7 @@
     "string",
     "null"
    ],
-   "description": "known_material, library_match or expert_assignment"
+   "description": "known_material, library_match, expert_assignment, relabelled (the spectrum contradicts the source's name and a second reading agrees on another; the name of the source stays in material_raw) or doubtful (the spectrum contradicts the name and nothing better is known)"
   },
   "components": {
    "type": [

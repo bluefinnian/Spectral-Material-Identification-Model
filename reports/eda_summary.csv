@@ -1,5 +1,7 @@
 source_id,measurement_type,value_kind,records,specimens,instruments,classes,unmapped,points_min,points_max,axis_low,axis_high,value_low,value_high_median,value_high,clipped,non_monotonic_axis
 aged_env_ftir,infrared,absorbance,102,102,1,3,0,3350,3351,650,4000,-0.14252,1,1,0,0
+asr_ftir,infrared,absorbance (ATR),637,637,1,14,83,1398,5301,391.52,3992.7,-0.16099,0.13792,0.78864,0,0
+baby_bottles,raman,intensity,4,4,1,2,0,1024,1024,334.17,3031.8,-13.646,2713.8,3918.5,0,0
 blop,infrared,transmittance %,31,31,1,4,5,1726,1726,674.99,4001.7,0,106.89,142.88,0,0
 blop,raman,intensity,30,30,1,4,5,1300,1300,200.06,3499.6,-160.05,2517.5,5202.9,0,0
 cellulose_ma,dsc,heat flow W/g,8,4,1,3,2,4957,5956,0.01,99.98,-3.665,0.1045,4.179,1,
@@ -91,13 +93,15 @@ ftir_filter,infrared,absorbance,1320,22,1,15,0,6700,6700,650,3999.5,-0.011611,0.
 ftir_metalloid,infrared,"absorbance, scaled to maximum",63,63,1,6,0,5000,5000,650,4000,0,0.99961,1,0,0
 ftir_plalignin,infrared,absorbance,7,7,1,2,0,3351,3351,650,4000,0,1,1,0,0
 ftir_plapbsu,infrared,absorbance,13,13,1,2,0,649,654,1170.8,1800.6,0.04513,1,1.1045,0,0
-ftir_plastics,infrared,transmittance %,5039,2838,1,6,0,1869,3736,399.19,4001.6,8.5718,104.43,143.59,0,0
+ftir_plastics,infrared,transmittance %,5039,2838,1,7,0,1869,3736,399.19,4001.6,8.5718,104.43,143.59,0,0
 ftir_platereader,infrared,absorbance,2755,637,1,23,403,1663,1663,652,3898,0.0019699,0.9481,6,244,0
 ftir_platereader,infrared,absorbance (ATR),1105,348,1,17,76,1663,1663,652,3898,-0.0087906,0.20792,1.1013,0,0
 ftir_platereader,infrared,absorbance (transflectance),2664,637,1,23,392,1663,1663,652,3898,-0.35003,2.0523,6,44,0
 ftir_pllatap,infrared,transmittance %,7,7,1,1,0,3401,3401,600,4000,55.96,99.18,100.2,0,0
 ftir_prezero,infrared,absorbance,4,4,1,3,2,1094,4376,889.11,2999.1,-0.049856,0.88118,1.6379,0,0
 ftir_rusanda,infrared,"processed by Open Specy (baseline, min-max)",68,68,1,6,8,1878,1878,501.33,3999.4,0,1,1,0,0
+hdpe_annealed,dsc,heat flow W/g,18,18,1,1,0,5207,5228,24.93,198.58,-3.029,0.014,0.086,0,
+hdpe_keto,dsc,heat capacity signal J/(g K),8,4,1,1,0,7504,7674,-59.955,180.05,-0.51603,27.319,48.9,0,
 hdpe_waste,infrared,transmittance %,1,1,1,1,0,3501,3501,500,4000,1.5,100,100,0,0
 hips_yogurt,dsc,heat flow W/g,18,6,1,1,0,524,4895,24.979,299.7,-3.2364,0.39606,3.2251,0,
 hips_yogurt,infrared,absorbance,8,8,1,1,0,3734,3734,399.19,3998.7,0,0.65557,0.73413,0,0
@@ -106,22 +110,39 @@ macfp_pmma,dsc,heat flow W/g,72,53,10,1,0,80,5632,-80.016,949.24,-10.976,1.1409,
 macfp_pmma,tga,mass %,77,77,13,1,0,100,5632,24.44,799,-10.006,100.05,102.94,6,
 metal_aa2024_chips,xrd,intensity,5,5,1,1,0,2121,2121,14,120,154,7652,9735,0,0
 metal_al_cu_fe_ce,xrd,intensity,5,5,1,1,0,3956,3956,10.001,90,189,1143,1980,0,0
+metal_al_cu_li,xrd,intensity,6,6,1,1,0,4001,4001,5,100,1015,97608,3.2398e+05,0,0
 metal_al_cu_mn,xrd,intensity,8,8,1,1,0,2301,2301,10,102,8,1838,2658,0,0
+metal_al_heat_resistant,xrd,intensity,1,1,1,1,0,3988,3988,10.1,89.84,0,1.3382e+05,1.3382e+05,0,0
+metal_al_mo_nb_ti_zr,xrd,intensity,4,4,1,1,0,1831,1831,8.2239,44.824,20.133,800.41,1601.3,0,0
+metal_al_ti_weld,xrd,intensity,7,7,1,3,0,5837,5989,11.63,101.45,0.073347,11.389,1063.2,0,0
 metal_alsi10mg,xrd,intensity,4,4,1,1,0,7001,7001,20,90,-49.049,806.87,934.3,0,0
 metal_b319_ce,xrd,intensity,4,4,1,1,0,2794,2794,5,90.004,0.19949,268.53,461.19,0,0
 metal_ca60_nitrided,xrd,intensity,9,9,1,2,0,2954,3938,10.002,99.993,2,682,2248,0,0
+metal_cr_nb_ti_zr,xrd,intensity,3,3,1,1,0,4739,4739,20,140.02,-1.6387,249.71,382.21,0,0
+metal_cr_nb_ti_zr_2,xrd,intensity,3,3,1,1,0,2124,2134,2.425,45.085,11.047,1821.6,2009.3,0,0
 metal_cu_al_ni,xrd,intensity,8,8,1,1,0,1801,1901,20,115,132,853.8,1284,0,0
 metal_duplex_neutron,xrd,intensity,6,6,1,1,0,1750,1750,4,143.92,217,3040,3952,0,0
 metal_feconi_bsibe,xrd,intensity,2,2,1,1,0,2408,2410,20,100.3,1,7907.5,8079,0,0
 metal_fecral_ods,xrd,intensity,4,4,1,1,0,2599,6464,10,147,0.147,976.41,11962,0,0
 metal_femnsicu,xrd,intensity,6,6,1,1,0,4117,4117,30.008,99.98,2514,5784,8788.5,0,0
+metal_h13_printed,xrd,intensity,3,3,1,1,0,6001,6001,20,140,3643.3,1.2983e+05,1.3056e+05,0,0
 metal_hea_be,xrd,intensity,2,2,1,1,0,3024,3068,18.9,121.17,0,9216.5,9829,0,0
+metal_hea_co_free,xrd,intensity,4,4,1,2,0,7844,7844,20,99.999,2,1886,25141,0,0
+metal_hea_eutectic_mn,xrd,intensity,7,7,1,1,0,4111,4111,20,99.994,728,25115,30465,0,0
 metal_hea_mn_al,xrd,intensity,3,3,1,1,0,2640,2640,6.0277,109.98,2455,64878,76006,0,0
+metal_heaf_b2,xrd,intensity,6,6,1,1,0,4501,4501,10,100,238,5542,64540,0,0
 metal_in718_powder,xrd,intensity,9,9,1,1,0,4351,4351,3,90,0,49287,61532,0,0
 metal_m300_aged,xrd,intensity,52,52,1,1,0,4500,4501,40,130,93,37466,1.9097e+05,0,0
 metal_maraging_powder,xrd,intensity,7,7,1,1,0,4488,4488,8.6228,116,1499,59501,74297,0,0
+metal_martensitic_powder,xrd,intensity,15,15,1,1,0,3306,4046,40,120.98,104,1412,1984,0,0
+metal_ni_foam,xrd,intensity,1,1,1,1,0,2001,2001,10,89.978,3.815,1954.6,1954.6,0,0
+metal_ss304l_h2,xrd,intensity,3,3,1,1,0,5924,5924,40,100.09,-0.75597,99.299,142.99,0,0
 metal_ss316l_oxid,xrd,intensity,9,9,1,2,0,4895,5873,15,139.99,1542,19365,37046,0,0
+metal_steel_40kh,xrd,intensity,4,4,1,1,0,3501,4001,10,90,0.6667,1347.2,1643.1,0,0
 metal_ta_ti_v_w,xrd,intensity,9,9,1,2,0,4046,7878,30,150,0.417,116.76,302.93,0,0
+metal_tc6_polished,xrd,intensity,5,5,1,1,0,3046,3046,10.023,89.987,2,7758,13367,0,0
+metal_ti15mo,xrd,intensity,4,4,1,2,0,1922,1922,6.275,44.695,18.621,2510.5,2674.1,0,0
+metal_ti5553_mo,xrd,intensity,3,3,1,1,0,3076,3076,30,89.993,8,6374,11572,0,0
 metal_ti64_anodised,xrd,intensity,2,2,1,1,0,2857,2857,10.013,84.983,276.45,3159.5,3442.9,0,0
 metal_ti64_cu,xrd,intensity,3,3,1,3,0,2170,2170,5.0053,119.96,0,28223,53594,0,0
 metal_ti834_laser,xrd,intensity,5,5,1,1,0,3954,3954,19.999,99.99,54,8818,13241,0,0
@@ -129,13 +150,17 @@ metal_ti_hydrogen,xrd,intensity,11,11,1,3,0,2652,5001,20,120,133,4652,24726,0,0
 metal_ti_nb_fe_sn,xrd,intensity,4,4,1,1,0,1947,1947,6.0259,44.946,369.64,28876,39118,0,0
 metal_ti_nitride,xrd,intensity,18,18,1,3,0,5001,5001,20,120,89,2215,4429,0,0
 metal_w_hea,xrd,intensity,5,5,1,1,0,4106,4106,20,100,388,7580,9627,0,0
+metal_zn_mg,xrd,intensity,9,9,1,1,0,2158,2179,5.0137,89.98,394,4.5767e+05,6.0344e+05,0,0
 microwpc_ftir,infrared,absorbance,60,20,1,3,0,7469,7469,399.68,4000.2,-0.015676,0.48933,0.60604,0,0
 miller_2022,raman,intensity,54,49,2,13,23,2700,3467,76.55,3699.7,-511,4290.5,29382,0,0
 miller_2022,raman,"relative intensity 0-1, baseline removed and smoothed by the authors",30,30,1,8,20,3201,3201,200,3400,0,1,1,0,0
 mnhn,infrared,absorbance,572,572,3,11,232,1882,6140,28.928,5998.8,-0.68149,0.95929,2.9429,0,0
 mnhn,xrd,counts,209,209,1,6,0,3068,3101,2,64.997,0,4253,71132,0,0
+mp_sorption,infrared,transmittance %,3,3,1,3,0,1906,1906,449.14,3999.4,46.881,101.87,103.51,0,0
+mulch_slovenia,infrared,transmittance %,18,18,1,2,0,1906,1906,449.14,3999.4,10.809,83.741,93.843,0,0
 nanocellulose,infrared,transmittance %,5,5,1,2,0,3350,3351,650,4000,33.615,99.58,101.69,0,0
 nanocellulose,tga,mass %,5,5,1,2,0,3600,3673,30.6,647.87,-1.332,99.836,107.89,0,
+nanoplastics_raman,raman,intensity,997,997,1,5,0,467,467,500,1799,34,756,10368,0,0
 nb_minerals,xas,absorption (transmission),10,10,1,1,0,1187,1625,18700,19999,-0.60913,1.1183,2.4084,0,0
 nb_minerals,xas,fluorescence,7,7,1,4,0,1625,1625,18700,19999,37.875,48772,61541,0,0
 nb_minerals,xrd,counts,9,9,1,4,0,5206,5206,3.0094,89.992,1418,85625,3.8303e+05,0,0
@@ -154,6 +179,7 @@ os_nist_textiles,infrared_near,absorbance,891,891,1,4,0,221,1333,4002,11994,0.08
 os_slopp,raman,"intensity, quantity not stated",256,256,1,14,1,300,650,102,3996,-224.18,4064.3,56136,0,0
 p3hb_fibres,dsc,heat flow W/g,17,17,1,1,0,1748,1756,25.19,200.69,-4.4988,0.86442,1.2792,0,
 p3hb_fibres,infrared,absorbance,14,7,1,1,0,1712,1763,599.77,3997.8,-0.04236,0.12784,0.25618,0,0
+pa6_tio2,dsc,heat flow W/g,4,4,1,2,0,2952,2957,56.926,249.94,-1.5684,2.9764,3.0825,0,
 pasuruan,infrared,transmittance %,14,14,1,4,1,2526,2526,399.34,4000.5,10,100,100,0,0
 pbat_tdca,dsc,heat flow W/g,21,7,1,1,0,1025,1502,-49.994,199.93,-0.89916,0.20931,0.67448,0,
 pbat_tdca,infrared,absorbance,7,7,1,1,0,1868,1868,399.26,4000.4,-0.007918,0.55525,0.70526,0,0
@@ -168,12 +194,19 @@ pe_cell,xrd,"simulated intensity, max 100",1,1,1,1,0,4001,4001,10,90,0.0020941,1
 pe_rotomould,dsc_oxidation,heat flow mW/mg,12,12,1,2,0,608,608,19.25,171,-0.24357,0.15467,0.26053,0,
 pe_rotomould,infrared,absorbance,72,72,1,2,0,3736,3736,399.19,4000.6,0.0013622,1.2605,1.5223,0,0
 pe_rotomould,tga,mass %,2,2,1,2,1,304,874,25.043,898.04,-0.20453,100.06,100.12,0,
+pe_tire,infrared,transmittance %,4,4,1,2,0,3601,3601,400,4000,14.185,91.204,99.019,0,0
+pe_tire,tga,mass %,4,4,1,2,0,612,871,20,900,-0.2417,100.01,100.13,0,
+pe_weathered_film,infrared,absorbance,9,9,1,1,0,3350,3351,650,4000,-0.0011,0.6829,1.3408,0,0
+pe_weathered_film,tga,mass %,3,3,1,1,0,612,1221,20,661.98,3.0964,100,100.03,0,
 peo_pvdfhfp,dsc,heat flow W/g,1,1,1,1,0,7429,7429,26.377,199.7,-0.042345,9.8293e-05,9.8293e-05,0,
 peo_pvdfhfp,infrared,"absorbance, normalised",2,2,1,1,0,1867,3733,399.22,3998.2,-0.09705,7.5174,8.3492,0,0
 pet_interlab,infrared,transmittance %,520,519,4,2,153,432,3501,500,4003.7,-0.051252,62.365,734.7,0,0
+pet_mp_aged,infrared,absorbance,2,2,1,1,0,7942,7942,650.01,3999.9,-0.022922,0.059163,0.074507,0,0
 pet_pa6_fil,infrared,absorbance,10,4,1,2,0,1737,3526,599.76,3998.7,-0.13987,0.11674,1.3574,0,0
 pet_powder,dsc,heat flow mW/mg,12,3,1,1,0,272,274,24.321,297.84,-1.0412,0.50022,1.2478,0,
 pet_powder,raman,intensity,2,2,1,1,0,2705,2705,100.11,3999.9,523.79,7274.5,8748.7,0,0
+pet_textile_dsc,dsc,heat flow W/g,1,1,1,1,0,1770,1770,5.1482,299.89,0.10813,0.72277,0.72277,0,
+petg_recycled,dsc,heat flow W/g,63,21,1,1,0,7778,7823,33.84,295.91,-1.935,-0.21,1.454,6,
 phbv_eva,dsc,heat flow W/g,45,9,1,1,0,1173,4428,-80.594,239.95,-3.3918,0.59363,1.2165,0,
 phbv_eva,dsc,heat flow mW,10,2,1,1,0,1098,4454,-30.016,279.94,-27.913,4.9085,11.565,0,
 phbv_eva,infrared,transmittance %,11,11,1,2,0,3601,3601,400,4000,12.81,78.19,78.67,0,0
@@ -184,15 +217,30 @@ piezo_pla,infrared,absorbance,12,12,1,1,0,291,291,900.11,970.02,-0.0099839,0.697
 piezo_pla,xrd,intensity,12,12,1,1,0,346,663,2.563,44.981,0.00049036,41.58,85.511,0,0
 pla_annealed,dsc,heat flow W/g,15,13,1,1,0,361,361,19.849,200.02,-0.6531,0.81378,0.97381,0,
 pla_annealed,xrd,counts,17,17,1,1,0,4251,4251,5,90,5150,48025,3.4429e+05,0,0
+pla_cu,dsc,heat flow W/g,5,5,1,1,0,5461,7459,29.413,396.68,-12.334,0.39236,2.5341,0,
+pla_cu,tga,mass %,6,6,1,2,0,4651,4894,25.984,801.74,0.16352,100.03,100.04,0,
 pla_dsc_rates,dsc,"heat flow, arbitrary units",8,4,1,1,0,354,722,30,230,-175.26,32.305,84.94,0,
 pla_ldh,dsc,heat flow W/g,48,16,1,1,0,1096,1369,20.05,199.96,-0.3136,0.6435,0.7362,0,
 pla_ldh,dsc,"heat flow mW, baseline not subtracted",327,109,1,2,0,1047,5736,8.0147,201.91,15.577,25.948,34.505,0,
 pla_ldh,infrared,absorbance,113,113,1,3,0,3479,3479,399.87,7495.6,-0.06974,0.03875,0.52406,0,0
 pla_ldh,tga,mass %,8,4,1,2,0,2310,4621,31.215,798.34,-1.4485,100.01,100.06,0,
 pla_ldh,xrd,counts,41,27,1,3,0,1282,1282,4.9984,70.018,839,14496,1.7796e+05,0,0
+pla_pbs_nfc,dsc,heat flow W/g,7,7,1,2,0,581,746,-50.77,200.67,-0.16262,3.4464,4.7968,0,
+pla_pbs_nfc,infrared,absorbance,11,11,1,4,0,1867,3734,399.26,4000.4,0,1,1,0,0
+pla_pbs_nfc,xrd,counts per second,7,7,1,3,0,801,801,5,45,1686.3,77006,84266,0,0
+pla_peaz,dsc,heat flow W/g,29,6,1,2,0,216,2897,-63.27,206.79,-8.5493,0.00041468,3.78,0,
+pla_peaz,infrared,absorbance,6,6,1,2,0,3682,3682,450.39,4000.4,0,3.5,6,0,0
+pla_peaz,tga,mass %,6,6,1,2,0,4186,4240,28.702,596.1,0.81134,100.01,100.08,0,
+pla_peaz,xrd,counts,11,6,1,2,0,800,901,5,50,-1.5149e+05,1382.7,72190,0,0
 pla_peg_smp,dsc,heat flow W/g,4,4,1,2,0,2665,3537,-19.873,213.87,-19.307,1.3781e+06,3.0306e+06,0,
 pla_printed_waxs,dsc,"heat flow, arbitrary units",12,12,1,1,0,396,424,24.384,190.28,-1.4255,0.35692,0.95726,0,
 pla_printed_waxs,xrd,intensity,20,20,1,1,0,220,279,3.0774,26.114,3.8687e-05,0.025254,0.042597,0,0
+plastictrace_fraunhofer,raman,intensity,49,49,1,1,0,410,410,856.18,3298.8,-6143,39416,94892,0,0
+plastictrace_inrim,raman,intensity,40,40,1,5,0,143,143,856.18,1787.4,-740.21,2167.5,76540,0,0
+plastictrace_parma,raman,intensity,51,51,1,11,0,187,410,856.18,3298.8,-0.003409,11805,2.36e+05,0,0
+plla_pcl_cha,dsc,heat flow mW,4,4,1,1,0,7294,7573,35.11,271.99,-19.02,-0.11,0.2,0,
+plla_pcl_cha,infrared,transmittance %,4,4,1,1,0,651,701,600,4000,32.982,100.71,101,0,0
+plla_peo,dsc,heat flow W/g,75,75,1,3,0,1561,1801,-80,219.96,-3.1039,1.071,4.8361,0,
 pmc_10023783,infrared,absorbance,1,1,1,1,0,2066,2066,549.98,3501.3,0.00195,0.04212,0.04212,0,0
 pmc_10023783,xrd,intensity,1,1,1,1,0,3671,3671,5,80.003,21.755,155.13,155.13,0,0
 pmc_10063643,infrared,transmittance %,1,1,1,1,0,7053,7053,600,3999.9,95.376,114.69,114.69,0,0
@@ -418,9 +466,11 @@ pom_aged,xrd,counts,4,4,1,1,0,1500,1500,4.041,57.307,19,4632.5,7639,0,0
 pp_grid,infrared,transmittance %,16,6,1,2,0,3601,3601,400,4000,63.53,90.37,92.4,0,0
 pp_grid,tga,mass %,13,6,1,2,0,965,989,29.99,851.34,2.2003,100.28,100.85,0,
 pp_grid,xrd,counts,6,6,1,2,0,4205,4205,6,89.996,157,51996,98992,0,0
+pp_labware,dsc,heat flow W/g,4,2,1,1,0,2100,2100,-50.001,300.1,-1.8872,1.5241,3.9627,0,
 pp_recycled_nzeh,dsc,heat flow W/g,27,9,1,2,0,1350,1801,-50.007,250,-1.8144,0.46182,7.4975,0,
 pp_recycled_nzeh,infrared,absorbance,12,4,1,2,0,7468,7468,400.16,4000.2,-0.20775,1.7871,6,0,0
 pp_recycled_nzeh,tga,mass %,6,2,1,2,0,571,5101,50,1000,-0.094189,14.064,100.04,0,
+ps_electro,raman,intensity,4,4,1,1,0,989,989,101.63,3311.1,177.8,630.35,1032.2,0,0
 ps_lids,infrared,absorbance (ATR),1127,1,1,1,0,1584,1584,948.8,4001.6,0,0.79874,1,0,0
 pvc_flooring,infrared,absorbance,394,389,1,1,0,7209,7209,525.03,4000.1,-0.54212,0.22518,0.94412,0,0
 pvc_waste,dsc,heat flow W/g,13,13,1,1,0,5779,5780,-89.968,198.2,-0.62491,0.068519,0.15967,0,
@@ -469,6 +519,8 @@ thermal_softrobotics,dsc,heat flow W/g,12,4,1,1,0,2294,6616,-151,179.97,-24.134,
 thermal_softrobotics,tga,mass %,10,10,1,3,1,983,6818,29.359,599.7,-0.7833,100.1,100.13,0,
 tpu_lignin,infrared,transmittance %,12,12,1,3,0,6701,6701,650,4000,27.319,98.664,102.79,0,0
 tpu_lignin,tga,mass %,6,6,1,1,0,1355,1355,45,1399,25.636,100.12,100.3,0,
+treat_polymers,infrared,absorbance (ATR),179,179,1,13,0,5217,7407,601.35,3998.6,-0.069331,0.27123,0.59126,0,0
+treat_polymers,raman,intensity,155,135,1,13,0,632,726,300,3145.8,29,401,402,0,0
 umn_hdpe_ipp,dsc,heat flow W/g,25,25,1,4,0,936,5994,0.10252,199.81,-7.2178,2.222,3.4015,0,
 umn_hdpe_ipp2,dsc,heat flow W/g,32,19,1,4,0,389,6435,-19.732,199.75,-8.9099,1.7498,4.0282,0,
 umn_ipp_ps,dsc,heat flow W/g,34,17,1,2,0,5205,5209,25.05,197.97,-0.083,1.213,1.479,0,
