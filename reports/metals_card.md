@@ -33,7 +33,7 @@ Every score here is on measured data unless it says SIMULATED or nominal. The se
 
   - **The new numbers aren't a test.** The fix was chosen on these same patterns. No readable measured pattern of a similar alloy was found that the tool hadn't seen: the closest (Zenodo 20382640, Nb-Ti-Zr-Cr-Mo) comes only as an Origin file. The scores elsewhere in this card are from before the fix, each taken once on unseen data. `results/metals_xrd.csv` has the new ones.
   - The other two Cr-Nb-Ti-Zr patterns now get no answer. With the elements given, all 6 are bcc, as before.
-  - One new wrong answer appeared among the films and one in an Al-Mo-Nb-Ti-Zr alloy. Right family first, elements given: 200 of 218 answered, before 196 of 213.
+  - One new wrong answer appeared among the films and one in an Al-Mo-Nb-Ti-Zr alloy. Right family first, elements given: 200 of 219 answered, before 196 of 213.
 - **AlCoCrFeNi with 0 to 5 % molybdenum, 26 December** (Rzeszow University of Technology, 6 patterns, labels written first, then scored once; the score below is the strict one). **The tool did not name this alloy without its elements.**
   - 5 patterns are counted as bcc, as the paper says. It named 3 of them, all as fcc aluminium, and none is counted as right. It abstained on the other 2. With the elements given, the molybdenum-free alloy came out bcc and high-entropy, 2 abstained, and 2 were still called aluminium.
   - From 2 % molybdenum on, the strong lines at 38.4 and 78.2 degrees fit aluminium metal. The sample holder is our guess; the paper doesn't mention one. So the tool read a metal that seems to be in the beam, but not the alloy. **A holder that shows through can hide the sample.**
