@@ -373,10 +373,10 @@ def rows(name):
     elif name == "ag_ti":              # the source names no phase, so the structure isn't counted
         for p in F(r"XRD.*\.xy$"):
             yield r(*two(p), CU, p.stem, "Ag0.43Ti0.57", {"Ag": 43, "Ti": 57}, comp_unit="at %", state="as synthesised")
-    elif name == "pd_os":              # the strongest lines, at 44.2 and 98 degrees, are those of gold: probably the electrode below. Tube not stated: copper fits these lines
+    elif name == "pd_os":              # the strongest lines, at 44.2 and 98 degrees, are those of gold: probably the electrode below. Tube not stated: copper fits these lines. Palladium is fcc too, so an answer "fcc" says nothing about the film: not counted
         for p in F(r"XRD_PdOs.*\.xlsx$"):
             q = re.match(r"XRD_PdOs(\d+)_(He?)_(\d)", p.stem); k = pd.read_excel(p).iloc[:, :2].apply(pd.to_numeric, errors="coerce").dropna().to_numpy(float); o = int(q[1]) / 10
-            yield r(*k.T, CU, p.stem, "Pd-Os", {"Pd": o, "Os": round(100 - o, 1)}, "fcc", "source", comp_unit="at %", state=f"electrodeposited, in {'helium' if q[2] == 'He' else 'hydrogen'}", other_phases="gold (fcc), probably the electrode")
+            yield r(*k.T, CU, p.stem, "Pd-Os", {"Pd": o, "Os": round(100 - o, 1)}, comp_unit="at %", state=f"electrodeposited, in {'helium' if q[2] == 'He' else 'hydrogen'}", other_phases="gold (fcc), probably the electrode")
     elif name == "cu_porous":          # the silicon wafer gives the strongest line, near 69 degrees
         for p in F(r"_2h\.xy$"):
             yield r(*two(p), CU, p.stem.split("-")[0], "porous copper film", {"Cu": 100}, "fcc", "source", state="sputtered", other_phases="silicon wafer", surface=True)
