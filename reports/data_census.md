@@ -1,20 +1,20 @@
 # Data census
 
-**No measurement type is empty any more, but two are thin in ways the counts hide. EDS has 1,004 spectra, 97% of them from one laboratory. X-ray absorption has 116, too few to be a channel. Measured X-ray diffraction has 2,636 patterns, and 2,116 come from one collection of mostly unique compounds, so only 1 named material (PLA) can be tested on a second source. There is no DSC or TGA curve for PS, ABS, POM, PTFE. Real polymer blends have 38 infrared and 7 Raman spectra, so a method that separates mixtures can hardly be tested on real ones.**
+**No measurement type is empty any more, but two are thin in ways the counts hide. EDS has 1,004 spectra, 97% of them from one laboratory. X-ray absorption has 116, too few to be a channel. Measured X-ray diffraction has 2,900 patterns, and 2,116 come from one collection of mostly unique compounds, so only 3 named materials (Al (fcc), PLA, martensite/bainite) can be tested on a second source. There is no DSC or TGA curve for ABS, POM, PTFE. Real polymer blends have 65 infrared and 7 Raman spectra, so a method that separates mixtures can hardly be tested on real ones.**
 
-The corpus holds 42,017 measured records and 36 simulated ones, from 317 sources. Counts are records, not specimens: many sources scanned one specimen several times. Every number here is computed by `agents/census.py`. Sources and licences are in `data/SOURCES.md`.
+The corpus holds 43,504 measured records and 36 simulated ones, from 370 sources. Counts are records, not specimens: many sources scanned one specimen several times. Every number here is computed by `agents/census.py`. Sources and licences are in `data/SOURCES.md`.
 
 ## Is there enough to learn anything?
 
 A measurement type counts as a channel here when it has at least 200 records **and** at least 3 sources. A class counts as testable when it has 20 or more sound records and at least 5 of them come from a second source.
 
-- **infrared**: yes, there is enough to learn from: 21,786 records from 143 sources, and 20 classes (ABS, HDPE, LDPE, PA (type not stated), PC, PE (grade not stated), PET, PLA, PMMA, POM, PP, PS, PTFE, PU, PVC, calcite, cellulose, epoxy, iron oxide, silicone) can be tested on a source left out of training. All of these can be held; SDBS, NIST WebBook, INFRA-ART, IRUG and the paid libraries can only be looked at, or used after permission.
+- **infrared**: yes, there is enough to learn from: 22,371 records from 159 sources, and 21 classes (ABS, HDPE, LDPE, PA (type not stated), PA6, PC, PE (grade not stated), PET, PLA, PMMA, POM, PP, PS, PTFE, PU, PVC, calcite, cellulose, epoxy, iron oxide, silicone) can be tested on a source left out of training. All of these can be held; SDBS, NIST WebBook, INFRA-ART, IRUG and the paid libraries can only be looked at, or used after permission.
 - **infrared_near** is not a channel: 891 records from 1 source. There are enough records, but with so few sources nothing can be tested on an instrument it has not seen. All of these can be held.
-- **raman**: yes, there is enough to learn from: 6,956 records from 40 sources, and 15 classes (ABS, HDPE, LDPE, PA (type not stated), PC, PE (grade not stated), PET, PLA, PMMA, PP, PS, PTFE, PU, PVC, cellulose) can be tested on a source left out of training. All of these can be held; RRUFF can be looked at but not kept until its owners answer, and the Miller 2022 set may be held (CC BY 4.0) but has not been downloaded.
-- **reflectance**: yes, there is enough to learn from: 4,849 records from 5 sources, and 4 classes (HDPE, LDPE, PET, PVC) can be tested on a source left out of training. All of these can be held; ECOSTRESS can only be looked at.
-- **DSC/TGA, polymer**: yes, there is enough to learn from: 1,922 records from 83 sources, and 5 classes (LDPE, PET, PLA, PP, epoxy) can be tested on a source left out of training. All of these can be held; NETZSCH Identify / KIMW, ATHAS and the figures in papers can only be looked at.
+- **raman**: yes, there is enough to learn from: 7,246 records from 43 sources, and 16 classes (ABS, HDPE, LDPE, PA (type not stated), PC, PE (grade not stated), PET, PLA, PMMA, PP, PS, PTFE, PU, PVC, calcite, cellulose) can be tested on a source left out of training. All of these can be held; RRUFF can be looked at but not kept until its owners answer; the Miller 2022 set (CC BY 4.0) came by hand.
+- **reflectance**: yes, there is enough to learn from: 4,871 records from 6 sources, and 5 classes (HDPE, LDPE, PET, PP, PVC) can be tested on a source left out of training. All of these can be held; ECOSTRESS can only be looked at.
+- **DSC/TGA, polymer**: yes, there is enough to learn from: 2,248 records from 100 sources, and 5 classes (LDPE, PET, PLA, PP, epoxy) can be tested on a source left out of training. All of these can be held; NETZSCH Identify / KIMW, ATHAS and the figures in papers can only be looked at.
 - **DSC/TGA, metal** is not a channel: 141 records from 3 sources. One source, `dsc_al6xxx`, holds 77% of it. All of these can be held.
-- **XRD**: 2,636 records from 89 sources, but only 1 class (PLA) can be tested on a second source, so it can support matching against references and not much learning. One source, `opxrd`, holds 80% of it. All of these can be held; the ICDD Powder Diffraction File is sold under licence and can only be looked at where the university has it.
+- **XRD**: yes, there is enough to learn from: 2,900 records from 120 sources, and 3 classes (Al (fcc), PLA, martensite/bainite) can be tested on a source left out of training. One source, `opxrd`, holds 73% of it. All of these can be held; the ICDD Powder Diffraction File is sold under licence and can only be looked at where the university has it.
 - **EDS**: 1,004 records from 4 sources, but no class can be tested on a second source, so it can support matching against references and not much learning. One source, `eds_nist`, holds 97% of it. All of these can be held.
 - **XRF**: 1,310 records from 3 sources, but no class can be tested on a second source, so it can support matching against references and not much learning. One source, `xrf_infraart`, holds 92% of it. All of these can be held, but INFRA-ART's deposit stays out of the public repository, as agreed.
 - **XPS**: 406 records from 14 sources, but only 1 class (Cu) can be tested on a second source, so it can support matching against references and not much learning. All of these can be held; the NIST XPS database has line positions and not spectra, so it can only be looked at.
@@ -27,13 +27,13 @@ Alloy matching from EDS was tested on simulated spectra only (`reports/eds_test.
 
 | measurement type | records | distinct materials | distinct specimens | instruments | sources | median records per material | mixtures | unmapped |
 |---|---|---|---|---|---|---|---|---|
-| infrared | 21,786 | 28 | 10,981 | 149 | 143 | 136 | 283 | 2,228 |
+| infrared | 22,371 | 29 | 11,530 | 164 | 159 | 127 | 719 | 2,206 |
 | infrared_near | 891 | 3 | 891 | 1 | 1 | 140 | 167 | 0 |
-| raman | 6,956 | 28 | 3,562 | 56 | 40 | 132 | 204 | 536 |
-| reflectance | 4,849 | 19 | 2,248 | 8 | 5 | 15 | 569 | 1,066 |
-| DSC/TGA, polymer | 1,922 | 16 | 987 | 98 | 83 | 28 | 783 | 79 |
+| raman | 7,246 | 29 | 3,838 | 61 | 43 | 92 | 204 | 577 |
+| reflectance | 4,871 | 22 | 2,270 | 9 | 6 | 9 | 569 | 1,066 |
+| DSC/TGA, polymer | 2,248 | 18 | 1,159 | 118 | 100 | 24 | 933 | 79 |
 | DSC/TGA, metal | 141 | 3 | 85 | 3 | 3 | 26 | 0 | 0 |
-| xrd | 2,636 | 18 | 2,585 | 91 | 89 | 3 | 549 | 3 |
+| xrd | 2,900 | 25 | 2,849 | 120 | 120 | 6 | 564 | 3 |
 | eds | 1,004 | 7 | 252 | 7 | 4 | 6 | 0 | 0 |
 | xrf | 1,310 | 7 | 1,239 | 2 | 3 | 9 | 0 | 24 |
 | xps | 406 | 6 | 68 | 9 | 14 | 25 | 0 | 11 |
@@ -46,9 +46,9 @@ Alloy matching from EDS was tested on simulated spectra only (`reports/eds_test.
 
 | family | records | distinct materials | distinct specimens | instruments | sources | median records per material | mixtures | unmapped |
 |---|---|---|---|---|---|---|---|---|
-| polymer | 28,551 | 21 | 12,041 | 301 | 221 | 495 | 1,910 | 0 |
-| crystalline | 8,169 | 15 | 6,270 | 129 | 96 | 38 | 645 | 0 |
-| unmapped | 3,445 | 0 | 2,481 | 47 | 36 | 0 | 0 | 3,445 |
+| polymer | 29,815 | 22 | 13,005 | 348 | 249 | 488 | 2,509 | 0 |
+| crystalline | 8,373 | 19 | 6,473 | 155 | 122 | 35 | 647 | 0 |
+| unmapped | 3,464 | 0 | 2,519 | 51 | 38 | 0 | 0 | 3,464 |
 | pigment or paint | 1,286 | 7 | 1,215 | 2 | 2 | 9 | 0 | 0 |
 | vegetation | 285 | 0 | 285 | 3 | 1 | 0 | 0 | 285 |
 | soil or rock mixture | 206 | 4 | 150 | 3 | 1 | 11 | 0 | 150 |
@@ -63,13 +63,13 @@ Measured records only.
 
 | measurement type | class: records (sources) |
 |---|---|
-| infrared | PS: 2,589 (15), PP: 2,544 (19), other polymer: 2,493 (75), PET: 2,294 (14), PE (grade not stated): 1,863 (16), LDPE: 1,526 (10), HDPE: 1,483 (8), other crystalline: 1,321 (15), PVC: 1,151 (14), PA (type not stated): 309 (7) |
+| infrared | other polymer: 2,611 (80), PS: 2,602 (17), PP: 2,561 (22), PET: 2,270 (17), PE (grade not stated): 1,864 (17), LDPE: 1,530 (11), HDPE: 1,490 (10), other crystalline: 1,321 (15), PVC: 1,153 (15), PU: 283 (13) |
 | infrared_near | cellulose: 499 (1), other polymer: 140 (1), PA (type not stated): 85 (1) |
-| raman | other crystalline: 1,110 (13), other polymer: 526 (17), PP: 526 (10), PET: 429 (9), HDPE: 384 (6), PS: 370 (10), PVC: 369 (7), ABS: 350 (6), PTFE: 349 (4), LDPE: 345 (4) |
-| reflectance | other crystalline: 1,254 (2), PVC: 568 (4), PP: 308 (3), PS: 303 (2), HDPE: 223 (2), PET: 212 (4), LDPE: 205 (2), iron oxide: 59 (1), calcite: 26 (1), talc: 15 (1) |
-| DSC/TGA, polymer | LDPE: 226 (7), other polymer: 192 (31), PMMA: 151 (2), PLA: 146 (15), PP: 85 (7), epoxy: 69 (3), PET: 59 (7), PC: 32 (2), PVC: 25 (1), silicone: 19 (1) |
+| raman | other crystalline: 1,113 (14), PP: 588 (14), other polymer: 560 (18), PET: 437 (12), HDPE: 394 (8), PVC: 382 (9), PS: 380 (13), ABS: 355 (9), PTFE: 352 (6), LDPE: 347 (6) |
+| reflectance | other crystalline: 1,254 (2), PVC: 571 (5), PP: 311 (4), PS: 304 (3), HDPE: 227 (3), PET: 214 (5), LDPE: 206 (3), iron oxide: 59 (1), calcite: 26 (1), talc: 15 (1) |
+| DSC/TGA, polymer | other polymer: 262 (39), LDPE: 226 (7), PLA: 185 (20), PMMA: 151 (2), PP: 118 (12), epoxy: 69 (3), PET: 59 (7), PC: 32 (2), PVC: 25 (1), PS: 24 (1) |
 | DSC/TGA, metal | Al 6xxx alloy: 108 (1), Ni superalloy: 26 (1), low-alloy steel: 7 (1) |
-| xrd | other crystalline: 1,966 (44), other polymer: 36 (18), PLA: 24 (7), iron oxide: 14 (7), Cu: 9 (7), PP: 6 (2), calcite: 6 (3), TiO2 anatase: 4 (2), cellulose: 4 (4), quartz: 3 (2) |
+| xrd | other crystalline: 2,040 (57), PLA: 61 (9), martensite/bainite: 59 (2), other polymer: 44 (20), Al (fcc): 22 (5), iron oxide: 14 (7), ferrite: 11 (3), alpha-Ti: 11 (4), beta-Ti: 10 (4), Ni superalloy: 9 (1) |
 | eds | other crystalline: 760 (3), Cu: 145 (1), silicate glass: 87 (1), iron oxide: 6 (1), TiO2 rutile: 2 (1), Zn: 2 (1), calcite: 2 (1) |
 | xrf | pigment or paint: 1,207 (2), other crystalline: 46 (1), silicate glass: 9 (1), iron oxide: 9 (1), calcite: 6 (1), quartz: 6 (1), talc: 3 (1) |
 | xps | other crystalline: 282 (9), other polymer: 51 (2), TiO2 rutile: 26 (1), Cu: 24 (2), PTFE: 8 (1), PVC: 4 (1) |
@@ -78,48 +78,50 @@ Measured records only.
 
 ## Real mixtures
 
-2,555 measured records are of real mixtures, on 1,752 specimens. By kind:
+3,156 measured records are of real mixtures, on 2,226 specimens. By kind:
 
 | mixture_kind | measurement_type | records | specimens | sources |
 |---|---|---|---|---|
-| filled_polymer | dsc | 527 | 206 | 16 |
+| filled_polymer | dsc | 529 | 208 | 17 |
 | filled_polymer | dsc_isothermal | 13 | 5 | 2 |
 | filled_polymer | dsc_oxidation | 6 | 6 | 1 |
-| filled_polymer | infrared | 241 | 213 | 23 |
+| filled_polymer | infrared | 649 | 608 | 26 |
 | filled_polymer | raman | 6 | 4 | 1 |
-| filled_polymer | tga | 43 | 41 | 11 |
-| filled_polymer | xrd | 89 | 65 | 13 |
+| filled_polymer | tga | 53 | 46 | 13 |
+| filled_polymer | xrd | 93 | 69 | 14 |
+| layered | infrared | 1 | 1 | 1 |
 | mineral_mixture | infrared | 4 | 4 | 1 |
 | mineral_mixture | raman | 197 | 197 | 1 |
 | mineral_mixture | xrd | 444 | 444 | 1 |
+| phase_mixture | xrd | 2 | 2 | 1 |
 | plastic_in_substrate | reflectance | 569 | 304 | 2 |
-| polymer_blend | dsc | 134 | 64 | 8 |
-| polymer_blend | infrared | 38 | 36 | 6 |
+| polymer_blend | dsc | 269 | 124 | 16 |
+| polymer_blend | infrared | 65 | 59 | 11 |
 | polymer_blend | raman | 1 | 1 | 1 |
-| polymer_blend | tga | 60 | 60 | 7 |
-| polymer_blend | xrd | 16 | 16 | 4 |
+| polymer_blend | tga | 63 | 61 | 8 |
+| polymer_blend | xrd | 25 | 25 | 6 |
 | textile_blend | infrared_near | 167 | 167 | 1 |
 
-For separating phases in a spectrum, the ones that matter are blends and filled polymers in infrared (279), Raman (7) and diffraction (105). The near-infrared textile blends name their fibres but not the percentages. The plastic-in-soil and plastic-on-sediment spectra are reflectance and give the plastic's share. The PA6/PA66 set has 45 mixture curves with known composition, all DSC, none of them a spectrum.
+For separating phases in a spectrum, the ones that matter are blends and filled polymers in infrared (714), Raman (7) and diffraction (118). The near-infrared textile blends name their fibres but not the percentages. The plastic-in-soil and plastic-on-sediment spectra are reflectance and give the plastic's share. The PA6/PA66 set has 45 mixture curves with known composition, all DSC, none of them a spectrum.
 
 ## Thermal analysis
 
-**Raw polymer DSC curves that may be held: 1,594** (1,494 temperature scans, 23 isothermal, 77 oxidation runs), from 66 deposits and 757 specimens. A curve is one heating or cooling ramp, so one run can give several. TGA adds 328 curves from 36 sources, and metals 141 DSC or DTA curves. The largest class is LDPE, and 130 of the scans come from one LLDPE study (LLDPE is counted under LDPE).
+**Raw polymer DSC curves that may be held: 1,894** (1,794 temperature scans, 23 isothermal, 77 oxidation runs), from 82 deposits and 919 specimens. A curve is one heating or cooling ramp, so one run can give several. TGA adds 354 curves from 42 sources, and metals 141 DSC or DTA curves. The largest class is other polymer, and 130 of the scans come from one LLDPE study (LLDPE is counted under LDPE).
 
 What ASTM D3418 and ISO 11357 ask to be reported, and how often the sources say it:
 
 | condition | curves that state it | share |
 |---|---|---|
-| heating_rate_K_min | 731 | 49 % |
-| cooling_rate_K_min | 437 | 29 % |
-| sample_mass_mg | 377 | 25 % |
-| atmosphere | 178 | 12 % |
-| gas_flow_ml_min | 76 | 5 % |
-| pan_type | 331 | 22 % |
-| segment | 1,474 | 99 % |
-| read_from_heat | 852 | 57 % |
+| heating_rate_K_min | 867 | 48 % |
+| cooling_rate_K_min | 479 | 27 % |
+| sample_mass_mg | 476 | 27 % |
+| atmosphere | 324 | 18 % |
+| gas_flow_ml_min | 76 | 4 % |
+| pan_type | 363 | 20 % |
+| segment | 1,774 | 99 % |
+| read_from_heat | 1,017 | 57 % |
 | tg_convention | 0 | 0 % |
-| exotherm_direction | 377 | 25 % |
+| exotherm_direction | 677 | 38 % |
 
 No source states how its glass transition was read (onset, midpoint or inflection), so a Tg quoted from these papers carries that unknown.
 
@@ -137,26 +139,26 @@ Many of OpenPoly's measured values were pulled from papers by a language model a
 
 | material_label | infrared | raman | dsc | tga | xrd |
 |---|---|---|---|---|---|
-| HDPE | 1,483 | 384 | 9 | 1 | 2 |
-| LDPE | 1,526 | 345 | 152 | 3 | 0 |
-| PP | 2,544 | 526 | 70 | 15 | 6 |
-| PS | 2,589 | 370 | 0 | 0 | 2 |
-| PET | 2,294 | 429 | 58 | 1 | 0 |
-| PVC | 1,151 | 369 | 13 | 12 | 2 |
-| PMMA | 146 | 70 | 73 | 78 | 0 |
-| PC | 126 | 329 | 32 | 0 | 0 |
-| ABS | 102 | 350 | 0 | 0 | 0 |
-| PA6 | 63 | 3 | 4 | 2 | 0 |
-| PA66 | 53 | 1 | 2 | 1 | 0 |
-| POM | 84 | 24 | 0 | 0 | 0 |
-| PTFE | 120 | 349 | 0 | 0 | 0 |
-| PU | 282 | 58 | 6 | 8 | 2 |
-| PLA | 249 | 321 | 129 | 14 | 24 |
+| HDPE | 1,490 | 394 | 18 | 1 | 2 |
+| LDPE | 1,530 | 347 | 152 | 3 | 0 |
+| PP | 2,561 | 588 | 100 | 18 | 8 |
+| PS | 2,602 | 380 | 18 | 6 | 2 |
+| PET | 2,270 | 437 | 58 | 1 | 0 |
+| PVC | 1,153 | 382 | 13 | 12 | 2 |
+| PMMA | 152 | 74 | 73 | 78 | 0 |
+| PC | 127 | 333 | 32 | 0 | 0 |
+| ABS | 105 | 355 | 0 | 0 | 0 |
+| PA6 | 93 | 11 | 4 | 2 | 0 |
+| PA66 | 62 | 2 | 2 | 1 | 0 |
+| POM | 88 | 25 | 0 | 0 | 4 |
+| PTFE | 120 | 352 | 0 | 0 | 0 |
+| PU | 283 | 58 | 6 | 8 | 2 |
+| PLA | 251 | 321 | 167 | 15 | 61 |
 | epoxy | 48 | 12 | 62 | 0 | 1 |
 | silicone | 51 | 26 | 12 | 7 | 0 |
-| cellulose | 247 | 293 | 2 | 6 | 4 |
+| cellulose | 251 | 293 | 2 | 6 | 4 |
 
-Neat materials only; blends and filled polymers are under Real mixtures. No dsc record for PS, ABS, POM, PTFE. No tga record for PS, PC, ABS, POM, PTFE, epoxy. No xrd record for LDPE, PET, PMMA, PC, ABS, PA6, PA66, POM, PTFE, silicone.
+Neat materials only; blends and filled polymers are under Real mixtures. No dsc record for ABS, POM, PTFE. No tga record for PC, ABS, POM, PTFE, epoxy. No xrd record for LDPE, PET, PMMA, PC, ABS, PA6, PA66, PTFE, silicone.
 
 ## State of the specimen
 
@@ -165,18 +167,18 @@ How many measured records say what state the specimen was in. A blank means the 
 | measurement type | records | phase | form | solvent | temperature_C | preparation | paper |
 |---|---|---|---|---|---|---|---|
 | DSC/TGA, metal | 141 | 0 | 0 | 0 | 0 | 0 | 26 |
-| DSC/TGA, polymer | 1,922 | 146 | 917 | 5 | 0 | 1,196 | 813 |
+| DSC/TGA, polymer | 2,248 | 146 | 1,007 | 5 | 0 | 1,413 | 813 |
 | eds | 1,004 | 0 | 2 | 0 | 0 | 0 | 0 |
-| infrared | 21,786 | 1,473 | 3,830 | 6 | 39 | 2,357 | 3,439 |
+| infrared | 22,371 | 1,473 | 4,310 | 6 | 39 | 2,424 | 3,439 |
 | infrared_near | 891 | 0 | 0 | 0 | 0 | 0 | 0 |
-| raman | 6,956 | 1,381 | 1,462 | 0 | 261 | 31 | 4,935 |
-| reflectance | 4,849 | 1,316 | 27 | 0 | 0 | 0 | 365 |
+| raman | 7,246 | 1,381 | 1,626 | 0 | 261 | 178 | 5,019 |
+| reflectance | 4,871 | 1,316 | 27 | 0 | 0 | 0 | 365 |
 | xas | 116 | 0 | 58 | 0 | 61 | 0 | 0 |
 | xps | 406 | 0 | 0 | 0 | 0 | 0 | 0 |
-| xrd | 2,636 | 2,458 | 2,413 | 0 | 0 | 63 | 195 |
+| xrd | 2,900 | 2,658 | 2,656 | 0 | 0 | 259 | 195 |
 | xrf | 1,310 | 0 | 1,202 | 0 | 0 | 0 | 0 |
 
-9,773 records are tied to a paper (203 papers). All records of one paper stay on the same side of a split.
+9,857 records are tied to a paper (204 papers). All records of one paper stay on the same side of a split.
 
 ## Known values to compare a curve against
 
@@ -235,34 +237,32 @@ The computed polymer crystals are 10 to 17 % too dense, so their lines sit up to
 - `ftir_filter` was measured on particles lying on a filter, and the filter's own bands (1646, 1280 and 836 cm-1, those of cellulose nitrate) are stronger than the particle's. `ftir_platereader` has 288 spectra that hit the detector limit.
 - `ftir_agri` (356 spectra) lists its materials but not which file is which, so all of it is unmapped. `ftir_rusanda` labels come from a library search and are not used as truth.
 - The spectra taken through Open Specy (`os_*`) sit on a 6 cm-1 grid, coarser than the instruments measured.
-- 1,776 records were rejected on reading as exact copies, constant signals or unreadable names, each listed in `reports/exact_duplicates.csv`.
+- 1,824 records were rejected on reading as exact copies, constant signals or unreadable names, each listed in `reports/exact_duplicates.csv`.
 
 ## What is missing and how to get it
 
-- **Raman of plastics, Miller 2022** (CC BY 4.0): download `Data1_raw_csv.zip` and `Data2_processed.csv` from https://osf.io/7cqv4 by hand. OSF refuses this machine.
-- **Nylon crystal structures**: no open structure of PA6 or PA66 was found. The source papers are Holmes, Bunn and Smith 1955 (PA6) and Bunn and Garner 1947 (PA66), both behind a paywall. PE, PP and PET came from Huan et al. 2016.
-- **Standards**: ISO 11357-1:2023, ASTM D3418 and ASTM E1252 in full. Only the public previews were read.
-- **RRUFF, and INFRA-ART's infrared and Raman spectra**: waiting for permission. **IRUG**: has to say who may download.
+- **Standards** (ISO 11357-1:2023, ASTM D3418, ASTM E1252): sold only, and not needed. They describe how to measure and hold no spectra.
+- **RRUFF, and INFRA-ART's infrared and Raman spectra**: waiting for permission. **IRUG**: downloads need 10 accepted spectra of your own, and its terms rule out use on another website.
 - **EDS from a second laboratory, diffraction of metals, X-ray absorption, and DSC or TGA of the plastics with no curve above**: the department's own instruments would fill these fastest.
 
 ## Vocabulary
 
-1,791 source labels (3,954 records) fit no class. All of them are in `reports/unmapped_labels.csv`; the largest groups are listed here, and nothing was guessed.
+1,815 source labels (3,973 records) fit no class. All of them are in `reports/unmapped_labels.csv`; the largest groups are listed here, and nothing was guessed.
 
 | source_id | labels | records | examples |
 |---|---|---|---|
 | usgs_splib07 | 954 | 1,060 | Alunite0.5+Kaol_KGa-1_AMX3; Alunite_NH4+Jaro_NMNH145596A; Chabazite+Thom+Wair_HS193.3B; ClinozoisiteEpidote_HS299.2B |
-| ftir_platereader | 47 | 895 | not stated; paint; Other Plastic; Plastic |
+| ftir_platereader | 44 | 871 | not stated; paint; Other Plastic; Plastic |
 | ftir_agri | 1 | 356 | not stated (file cannot be linked to its library match) |
 | weddell | 41 | 339 | styrene_butyl_methacrylate; algae_fucus_serratus; crangon _chitin_exuvie; amber |
-| raman_aspex | 88 | 306 | rotiprotect Latex Handschuh weiss; PKSD 82 poly(vinyl stearate) powder; Honigwachs weiss Drohnen; Honigwachs ausgebrütet hellbraun |
+| raman_aspex | 81 | 298 | rotiprotect Latex Handschuh weiss; PKSD 82 poly(vinyl stearate) powder; Honigwachs weiss Drohnen; Honigwachs ausgebrütet hellbraun |
 | mnhn | 203 | 232 | Wood; Amber (Totolapa - Mexico, Miocene); Iron Formation; Amber (Ethiopia, Cenozoic) |
 | pet_interlab | 153 | 153 | (F) non-PET CA 01; (F) non-PET CA 02; (F) non-PET CA 03; (F) non-PET CA 04 |
 | tahoe_litter | 2 | 119 | Unknown; Poly(vinyl butyral) |
 | os_chsos | 117 | 117 | Alizarin 23600 532; Alizarin 23600 785; Azurite10200 532; Bitumen z0098 532 |
 | raman_aged | 16 | 96 | PVC, thermally degraded (category 3); PA, thermally degraded (category 3); PET, thermally degraded (category 4); PS, thermally degraded (category 4) |
 | os_moore | 5 | 79 | Alcojet evap solid; Limonite; Opal; Bauxite |
-| dsc_ftpo_kneader | 27 | 27 | not stated: sample Sample 1; not stated: sample Sample 13; not stated: sample Sample 15; not stated: sample Sample 19 |
+| miller_2022 | 27 | 43 | bone; cellulose; not known; polyethylene terephthalate (PETE) |
 
 Pairs that these measurements cannot separate, whatever the amount of data:
 
@@ -279,16 +279,16 @@ Pairs that these measurements cannot separate, whatever the amount of data:
 
 | channel | split | accuracy | mean_class_recall | classes_tested | test_records | use |
 |---|---|---|---|---|---|---|
-| infrared | grouped | 0.612 | 0.372 | 17 | 3,954 | report |
-| infrared | random | 0.962 | 0.789 | 22 | 3,361 | LEAKED BASELINE, for comparison only |
-| raman | grouped | 0.572 | 0.654 | 15 | 526 | report |
-| raman | random | 0.936 | 0.848 | 20 | 865 | LEAKED BASELINE, for comparison only |
-| reflectance | grouped | 0.732 | 0.794 | 5 | 41 | report |
-| reflectance | random | 0.976 | 0.787 | 11 | 368 | LEAKED BASELINE, for comparison only |
-| DSC/TGA, polymer | grouped | 0.391 | 0.354 | 9 | 156 | report |
-| DSC/TGA, polymer | random | 0.828 | 0.805 | 13 | 215 | LEAKED BASELINE, for comparison only |
-| xrd | grouped | 0.382 | 0.498 | 7 | 34 | report |
-| xrd | random | 0.72 | 0.684 | 9 | 25 | LEAKED BASELINE, for comparison only |
+| infrared | grouped | 0.613 | 0.414 | 18 | 3,988 | report |
+| infrared | random | 0.961 | 0.826 | 22 | 3,399 | LEAKED BASELINE, for comparison only |
+| raman | grouped | 0.584 | 0.671 | 16 | 548 | report |
+| raman | random | 0.92 | 0.787 | 22 | 887 | LEAKED BASELINE, for comparison only |
+| reflectance | grouped | 0.714 | 0.662 | 6 | 42 | report |
+| reflectance | random | 0.968 | 0.858 | 13 | 372 | LEAKED BASELINE, for comparison only |
+| DSC/TGA, polymer | grouped | 0.415 | 0.325 | 10 | 200 | report |
+| DSC/TGA, polymer | random | 0.816 | 0.781 | 14 | 255 | LEAKED BASELINE, for comparison only |
+| xrd | grouped | 0.4 | 0.508 | 11 | 70 | report |
+| xrd | random | 0.8 | 0.681 | 13 | 50 | LEAKED BASELINE, for comparison only |
 
 The infrared drop is partly one source: `ftir_filter` scores 18%, and the other test sources together 83%. Small test sets for reflectance and DSC make those two scores rough. The diffraction score rests on a few dozen test patterns, so it is rough too. "Other crystalline" is never scored, because it pools unrelated minerals. Near-infrared has one source and no grouped split. EDS, XRF, XPS and X-ray absorption have too few named materials shared between sources to score. Sources that versions 1 and 2 already had keep the part they had, and `new_source` marks the ones added since, so scores before and after can be compared. Class balance is in `splits/balance.csv`.
 

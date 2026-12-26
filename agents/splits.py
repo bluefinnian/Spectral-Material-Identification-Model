@@ -4,8 +4,8 @@ usage: python -m agents.splits
 
 grouped_<channel>.csv  the split to report. Whole groups move together. A group is every record connected through a shared source, a shared instrument
                        name, a shared paper or a shared specimen, so nothing measured on one instrument, and no source, is on both sides.
-                       A source that version 1 or 2 of the corpus already had keeps the part it had there (data/version2_parts.csv holds both), so scores can be compared.
-                       new_source marks the ones version 3 added.
+                       A source that an earlier version of the corpus already had keeps the part it had there (data/version3_parts.csv), so scores can be compared.
+                       new_source marks the ones version 4 added.
 random_<channel>.csv   records shuffled one by one. Leaks on purpose. Its score is kept as the "leaked baseline", never as a result.
 balance.csv            records per class and part.
 baseline_by_source.csv the grouped score, source by source.
@@ -28,6 +28,12 @@ DRAWS = 20000
 # Sources that say only "PE" or "nylon" cannot be marked wrong for a call of LDPE or PA6, and spectra do not separate the grades anyway.
 MERGE = {"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE", "PA6": "PA", "PA66": "PA", "PA (type not stated)": "PA"}
 
+# Deposits of one laboratory whose instrument names differ or are not given.
+SAME_LAB = [("umn_hdpe_ipp", "umn_hdpe_ipp2", "umn_ipp_ps"), ("p3hb_fibres", "pcl_polymer", "pet_pa6_fil"), ("phbv_eva", "phbv_eva_xrd"), ("ramses_vib", "nir_hsi_types"),
+            ("metal_m300_aged", "metal_ti_hydrogen", "metal_ti_nitride"), ("metal_feconi_bsibe", "metal_hea_be")]
+# The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory.
+METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride")}
+
 
 def groups(d):
     """Connected components over source, paper, instrument and specimen. Instruments the source does not name count as that source's own."""
@@ -46,6 +52,11 @@ def groups(d):
     for s, p in sorted(set(zip(d.source_id, d.paper.fillna("")))):
         if p:
             parent[find("p:" + p)] = find("s:" + s)
+    here = set(d.source_id)
+    for lab in SAME_LAB:
+        lab = [s for s in lab if s in here]
+        for s in lab[1:]:
+            parent[find("s:" + s)] = find("s:" + lab[0])
     return d.source_id.map(lambda s: find("s:" + s)).str[2:]
 
 
@@ -55,10 +66,10 @@ def file_name(ch):
 
 def grouped_split(d, rng, kept):
     """Pick the groups for test (then validation) that let the most classes be tested on an unseen group while still having training data.
-    kept: {source: part} from version 2. A group that holds one of those sources takes its part and is not drawn."""
+    kept: {source: part} from version 3, and METAL_PARTS. A group that holds one of those sources takes its part and is not drawn."""
     old = d.assign(p=d.source_id.map(kept)).dropna(subset="p").groupby("group").p.unique()
     clash = old[old.map(len) > 1]
-    assert clash.empty, f"sources of version 2 on different sides are now connected: {clash}"
+    assert clash.empty, f"sources of version 3 on different sides are now connected: {clash}"
     part = d.group.map({g: p[0] for g, p in old.items()}).fillna("train")
     free = ~d.group.isin(old.index)
     for name, lo, hi in (("test", .10, .35), ("validation", .05, .25)):
@@ -135,7 +146,7 @@ def main():
     DIR.mkdir(exist_ok=True)
     full = with_channels(corpus())
     bal, base, src = [], [], []
-    before = pd.read_csv(ROOT / "data/version2_parts.csv")
+    before = pd.read_csv(ROOT / "data/version3_parts.csv")
     for ch in GRID:
         d = full[(full.channel == ch) & full.usable].reset_index(drop=True)
         if ch.startswith("DSC"):  # isothermal and oxidation runs have time as their axis
@@ -145,8 +156,9 @@ def main():
         d["group"] = groups(d)
         kept = before[before.channel == file_name(ch)].set_index("source_id").part.to_dict()
         d["new_source"] = ~d.source_id.isin(kept)
+        parts_fixed = kept | {s: "train" if s in METAL_TRAIN else "test" for s in d.source_id.unique() if s.startswith("metal_")}
         rng, shuffle = (np.random.default_rng([zlib.crc32(ch.encode()), k]) for k in (0, 1))
-        parts = {"grouped": grouped_split(d, rng, kept), "random": pd.Series(shuffle.choice(["train", "validation", "test"], len(d), p=[.7, .1, .2]), index=d.index)}
+        parts = {"grouped": grouped_split(d, rng, parts_fixed), "random": pd.Series(shuffle.choice(["train", "validation", "test"], len(d), p=[.7, .1, .2]), index=d.index)}
         X = matrix(ch, d)
         for kind, part in parts.items():
             f = file_name(ch)

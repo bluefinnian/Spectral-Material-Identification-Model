@@ -11,7 +11,7 @@ import hashlib, io, json, re, subprocess, sys, zipfile
 from pathlib import Path
 import numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq
 from .registry import SOURCES
-from .vocab import classify
+from .vocab import classify, grade
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW, OUT = ROOT / "data/raw", ROOT / "corpus"
@@ -38,6 +38,7 @@ SCHEMA = pa.schema([
     F("temperature_C", pa.float32()),     # specimen temperature of a spectrum or pattern; for DSC and TGA temperature is the axis
     F("preparation", pa.string()),        # processing, thermal history, ageing
     F("paper", pa.string()),              # DOI of the paper the record belongs to
+    F("grade", pa.string()),              # exact grade or polymer where the source states it (LLDPE, PA66, PBT, HIPS, ...); material_label keeps the class
 ])
 DSC_FIELDS = ["heating_rate_K_min", "cooling_rate_K_min", "sample_mass_mg", "atmosphere", "gas_flow_ml_min", "pan_type",
               "segment", "read_from_heat", "tg_convention", "exotherm_direction"]
@@ -95,7 +96,7 @@ def xy(text, skip=0):
     rows = []
     for ln in text.splitlines()[skip:]:
         # a comma separates columns only when no tab or semicolon does; otherwise it is a decimal mark
-        t = re.split(r"[;\t]" if re.search(r"[;\t]", ln.strip()) else r"(?<=\d),(?=[-\d.]+$)|\s+", ln.strip())
+        t = re.split(r"[;\t]" if re.search(r"[;\t]", ln.strip()) else r"(?<=\d),(?=[-+\d.eE]+$)|\s+", ln.strip())
         t = [num(x) for x in t if x.strip()]
         if len(t) >= 2 and t[0] == t[0] and t[1] == t[1]:
             rows.append(t[:2])
@@ -243,6 +244,13 @@ class Sink:
                 lab = "other crystalline"
             elif not lab and fam == "pigment or paint":
                 lab = "pigment or paint"
+        g = None
+        if fam in ("polymer", None) and basis != "library_match" and "not confirmed" not in str(label):
+            g, better = grade(raw, lab)
+            if g is None and label and label != raw:
+                g, better = grade(label, lab)
+            if g and lab != better:  # the source's own words are more exact than the class rules
+                lab, fam = better, "polymer"
         rid = f"{self.sid}:{h}"
         self.seen[h] = rid
         cond = {a: (None if isinstance(b, float) and b != b else b) for a, b in (cond or {}).items()}
@@ -255,7 +263,7 @@ class Sink:
             retrieved_at=self.dates.get(fn, next(iter(self.dates.values()), None)), material_raw=str(raw).strip(), label_basis=basis,
             components=json.dumps(comp) if comp else None, mixture_kind=mix, axis_unit=unit, value_kind=kind,
             conditions=json.dumps(cond, default=lambda o: o.item()) if cond else None, raw_file=f"{self.sid}/{raw_file}", n_points_raw=n,
-            **state(self.sid, str(sample), mtype, fam, cond, phase, form, solvent, temp, prep)))
+            **state(self.sid, str(sample), mtype, fam, cond, phase, form, solvent, temp, prep), grade=g))
         return True
 
     # shorthands used by most adapters
@@ -286,7 +294,7 @@ def build(sid, force=False):
 
 
 def main(argv):
-    from . import adapters, deposits, literature, papers, simulate  # noqa: F401  registers every adapter
+    from . import adapters, deposits, literature, papers, simulate, version4  # noqa: F401  registers every adapter
     if (ROOT / "agents/private.py").exists():  # sources that stay out of the public repo
         from . import private  # noqa: F401
     force, ids = "--force" in argv, [a for a in argv if not a.startswith("-")]

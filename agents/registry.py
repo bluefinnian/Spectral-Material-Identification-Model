@@ -219,7 +219,6 @@ SOURCES.update({
     "figshare_25661520": _held("https://doi.org/10.6084/m9.figshare.25661520", "The API returns no licence."),
     "figshare_29664659": _held("https://doi.org/10.6084/m9.figshare.29664659", "The API returns no licence."),
     "figshare_28816238": _held("https://doi.org/10.6084/m9.figshare.28816238", "The API returns no licence."),
-    "mendeley_kpygrf9fg6": _held("https://data.mendeley.com/datasets/kpygrf9fg6", "Under embargo.", "embargoed"),
     "zenodo_13822606": _held("https://zenodo.org/records/13822606", "Restricted access (also 13822577).", "restricted"),
     "huan_2016": _held("https://doi.org/10.5061/dryad.5ht3n", "CC0. Holds crystal structures of PE, isotactic PP and PET. datadryad.org answers 403 to this machine, so it has to be downloaded by hand.", "CC0-1.0"),
 })

@@ -7,6 +7,7 @@ import pandas as pd
 
 from .harvest import OUT, RAW, ROOT, SCHEMA
 from .registry import SOURCES
+from .version4 import NOT_STATED  # also adds the sources of version 4
 
 LIC = ROOT / "data/licences"
 COD_QUOTE = "All data in the {} and the database itself are dedicated to the public domain and licensed under the CC0 License ."
@@ -25,6 +26,16 @@ def quote(sid, s):
     if k == "dataverse":
         t = json.dumps(json.loads((LIC / f"{sid}.json").read_text()))
         return re.search(r'"license": \{"name": "[^"]*", "uri": "[^"]*"', t)[0] + "}", "Dataverse API"
+    if k == "mendeley":
+        d = json.loads((LIC / f"{sid}.json").read_text())["data_licence"]
+        return f"{d['short_name']}, {d['url']}", "Mendeley Data API"
+    if k == "dspace":
+        m = json.loads((LIC / f"{sid}.json").read_text())["metadata"]
+        return "; ".join(f"{a}: {v[0]['value']}" for a, v in m.items() if "rights" in a), "repository record"
+    if s["licence_id"] == NOT_STATED:
+        return "none found; used for training only, under the project owner's decision of 2026-12-25, and never shared", "record page"
+    if sid.startswith("metal_"):
+        return "as copied into the metals table from the deposit's record", "agents/metals.py"
     if k in ("cod", "rod"):
         q = COD_QUOTE.format(k.upper())
         page = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", (LIC / f"{sid}.html").read_text()))
@@ -95,7 +106,8 @@ DESC = {
     "phase": "state of the specimen when measured (for DSC and TGA: before the run), as the source says it: semicrystalline, amorphous, crystal, cured network, ... null means not stated",
     "form": "film, fibre, powder, pellet, filament, part, particle, ... null means not stated",
     "solvent": "solvent it was cast, spun or dissolved in; null means not stated", "temperature_C": "specimen temperature of a spectrum or pattern; null means not stated, or that temperature is the axis",
-    "preparation": "processing, thermal history, ageing; null means not stated", "paper": "DOI of the article the record belongs to"}
+    "preparation": "processing, thermal history, ageing; null means not stated", "paper": "DOI of the article the record belongs to",
+    "grade": "exact grade or polymer where the source states it (LLDPE, PA66, PBT, HIPS, ...); material_label keeps the class; null means not stated, or a mixture"}
 
 
 def schema_json():

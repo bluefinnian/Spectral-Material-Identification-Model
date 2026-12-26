@@ -6,7 +6,7 @@ never guessed: harvest.py stores them as "unmapped" and prints every one to repo
 import re
 
 POLYMERS = ["HDPE", "LDPE", "PE (grade not stated)", "PP", "PS", "PET", "PVC", "PMMA", "PC", "ABS", "PA6", "PA66",
-            "PA (type not stated)", "POM", "PTFE", "PU", "PLA", "epoxy", "silicone", "cellulose", "other polymer"]
+            "PA (type not stated)", "POM", "PTFE", "PU", "PLA", "epoxy", "silicone", "cellulose", "silk", "other polymer"]
 PHASES = ["ferrite", "austenite", "cementite", "pearlite", "martensite/bainite", "spheroidite", "carbide network",
           "Al (fcc)", "Al2Cu", "Mg2Si", "alpha-Ti", "beta-Ti", "Cu", "Zn", "Al 6xxx alloy", "Ni superalloy", "low-alloy steel",
           "calcite", "talc", "TiO2 rutile", "TiO2 anatase", "quartz", "silicate glass", "iron oxide", "other crystalline", "pigment or paint"]  # the last two are pools, not materials
@@ -26,13 +26,17 @@ INSEPARABLE = [
 ]
 
 _P = [  # order matters: first match wins
+    (r"\bsilk\b|\bseide\b", "silk"),
+    (r"poly ?\(?but[a-z]*(adipate?|.?co.?)[ -]*tere|adipat.{0,3}terep|^pbat", "other polymer"),
+    (r"polybut\w* ?-?tere|poly ?\(butylene.?tere|^pbt\b", "other polymer"),  # PBT is not PET
+    (r"^hips\b|high.?impact.{0,3}(polystyrene|ps\b)", "PS"),  # polystyrene with rubber particles; the grade column says HIPS
     (r"cellulose.{0,3}(tri|di)?acet|cellulose.?(nitrate|propionate|butyrate|ester)|(ethyl|methyl) ?cellulose", "other polymer"),  # derivatives, not cellulose
     (r"^pe-co-pp|vinylene carbonate", "other polymer"),
     (r"polypropylene ?(glycol|oxide|carbonate)|propylene.?tereph", "other polymer"),
     (r"^e/?p$|ethylene.?propylene|^epdm|^epr$", "other polymer"),
     (r"polyethylene.*oxidized|oxidized pe|covalent adaptable", "other polymer"),
     (r"^aromatic polyamide|^aramid|^paa\b|^cmc\b|^pam\b|^pvp\b|^plga\b|^pctfe|^nafion|^pedot|^pani\b|^polyaniline|^ppy\b|^polypyrrole|^polydopamine|^phenol-?formaldehyde|^spandex", "other polymer"),
-    (r"^chitosan|^chitin|^lignin|^starch|^gelatin|^silk|^wool|^sericin|^sa \(sodium alginate|^sodium alginate|^alginate", "other polymer"),  # natural polymers
+    (r"^chitosan|^chitin|^lignin|^starch|^gelatin|^wool|^sericin|^sa \(sodium alginate|^sodium alginate|^alginate", "other polymer"),  # natural polymers
     (r"^latex|thermoplastisches elast|polyethylene glycol|^peg\b|poly\(trimethylene|azobenzene poly|^polyhydroxy|cellulose ester|pla-co-pbsu|mater-bi|polyester coated", "other polymer"),
     (r"^medium.density|^mdpe", "PE (grade not stated)"),
     (r"polyethylene high density|hdpe|high.?density.?poly|polyethylene_high|poly.?ethylene, high|^pe[- ]?hd|^uhmw?pe|^uhpe|ultra.?high.*pe", "HDPE"),
@@ -96,3 +100,44 @@ def classify(raw):
     if _OTHER_CRYSTAL.search(s):
         return "other crystalline", "crystalline"
     return None, None
+
+
+# The exact grade or polymer, where the source writes it. material_label stays the class that is safe from one spectrum; this column keeps the finer name.
+_G = [  # (pattern on the source's own label, grade, class)
+    (r"\bhips\b|high.?impact.{0,3}(polystyrene|ps\b)", "HIPS", "PS"), (r"^x?eps\b|expanded polystyrene|\(eps\)", "EPS", "PS"),
+    (r"lldpe|linear.?low.?density", "LLDPE", "LDPE"), (r"uldpe|vldpe|(ultra|very).?-?low.?density", "ULDPE", "LDPE"),
+    (r"\bldpe|low.?density.?poly|polyethylene.?low.?density|polyethylene, low|\bpe-?ld\b", "LDPE", "LDPE"),
+    (r"uhmw?-?pe|\(uhmw\)|ultra.?high.*(\bpe\b|polyethylene)", "UHMWPE", "HDPE"), (r"mdpe|medium.?density", "MDPE", "PE (grade not stated)"),
+    (r"hdpe|high.?density.?poly|polyethylene.?high.?density|polyethylene, high|\bpe-?hd\b", "HDPE", "HDPE"), (r"\bpex\b|cross-?linked polyethylene", "PEX", "PE (grade not stated)"),
+    (r"polybut\w*adipat|adipate.{0,3}tere|\bpbat\b", "PBAT", "other polymer"),
+    (r"polybut\w* ?-?tere|poly ?\(butylene.?tere|\bpbt\b", "PBT", "other polymer"),
+    (r"pet[- ]?g\b|glycol[ -]mod|terephtalat glycol", "PETG", "other polymer"),
+    (r"^r?pete?\b|polyethylen\w* ?-?tere|poly ?\(ethylene.?tere|polytehylene|\(pete?\)", "PET", "PET"),
+    (r"(nylon|polyamide?) 6 ?\(3\) ?-?t", "PA6-3-T", "other polymer"),
+    (r"\b(nylon|polyma?ide?|pa) ?-?6[ .,/-]?6\b(?! ?\(pa6/)|p6\.6|polymaide 66", "PA66", "PA66"),
+    (r"\b(nylon|polyamide?|pa) ?-?6[ .,/-]?9\b", "PA69", "other polymer"), (r"\b(nylon|polyamide?|pa) ?-?6[ .,/-]?10\b", "PA610", "other polymer"),
+    (r"\b(nylon|polyamide?|pa) ?-?6[ .,/-]?12\b", "PA612", "other polymer"),
+    (r"\b(nylon|polyamide?|pa) ?-?11\b", "PA11", "other polymer"), (r"\b(nylon|polyamide?|pa) ?-?12\b", "PA12", "other polymer"),
+    (r"\b(nylon|polyamide?|pa) ?-?6\b|polycaprolactam", "PA6", "PA6"),
+    (r"butadiene.{0,4}styrene acrylonitrile|^asa\b", "ASA", "other polymer"), (r"^san\b|styrene.?acrylonitrile", "SAN", "other polymer"),
+    (r"^abs\b|acryl\w*.?butadien\w*.?styr|\(abs\)", "ABS", "ABS"),
+    (r"^pvb\b|polyvinyl ?butyral", "PVB", "other polymer"), (r"^pvdf\b|polyvinylidene ?(di)?fluor", "PVDF", "other polymer"),
+    (r"^eva\b|ethylene?.?/?vin\w*.?a[ck]?[ct]?et", "EVA", "other polymer"), (r"^evoh\b|ethylene.?vinyl.?alcohol", "EVOH", "other polymer"),
+    (r"^(pbs|pbsu)\b|polybutylene.?succin", "PBS", "other polymer"), (r"^peek\b|\(peek\)|polyether ether ketone", "PEEK", "other polymer"),
+    (r"^phbv\b", "PHBV", "other polymer"), (r"^p?3?hb\b|^phb\b|^p3hb\b|polyhydroxybutyrate$", "PHB", "other polymer"), (r"^pcl\b|polycaprolacton", "PCL", "other polymer"),
+    (r"^pan\b|^polyacrylonitrile", "PAN", "other polymer"), (r"^pva\b|^pvoh\b|poly ?\(?vinyl.?alcohol", "PVA (polyvinyl alcohol)", "other polymer"),
+    (r"^(tpu)\b", "TPU", "PU"), (r"^plla\b", "PLLA", "PLA"), (r"^e/?pdm\b", "EPDM", "other polymer"),
+    (r"^pps\b", "PPS", "other polymer"), (r"^pei\b|polyetherimid", "PEI", "other polymer"), (r"^peo\b", "PEO", "other polymer"), (r"^peg\b|polyethylene glycol|poly\(ethylene glycol", "PEG", "other polymer"),
+    (r"^wool\b|merino|cashmere", "wool", "other polymer"), (r"^pom copolymer", "POM copolymer", "POM"),
+]
+
+
+def grade(raw, label=None):
+    """(grade, class) from the source's own words, or (None, label). Never set for mixtures or when a source names two grades at once."""
+    s = re.sub(r"[\s_]+", " ", str(raw)).strip().lower()
+    if label == "mixture" or re.search(r"(nylon|polyamide) (\(pa\), )?\d+\. |pa6/pa66|6 or 6|copoly(amid|ester)|covalent adaptable|polyethylen\w* polyamid|/pa\b|pe/pa|block ?copoly|-co-|oxidi[sz]ed|membrane|tpcldpe|sold as|or polyester|pest\b|thermally degraded|polyester.?epoxy", s):
+        return None, label
+    for pat, g, cls in _G:
+        if re.search(pat, s):
+            return g, cls
+    return (label if label in ("HDPE", "LDPE", "PA6", "PA66", "ABS") else None), label

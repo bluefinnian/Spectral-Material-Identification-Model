@@ -1,0 +1,302 @@
+{
+ "id": "2c089068-6c2b-4f1c-988d-54387128c666",
+ "uuid": "2c089068-6c2b-4f1c-988d-54387128c666",
+ "name": "Supporting Data for Block Copolymer Molecular Design to Address Practical Limitations to Recycling Polyolefin Blends",
+ "handle": "11299/271650",
+ "metadata": {
+  "dc.contributor.author": [
+   {
+    "value": "Cui, Shuquan",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   },
+   {
+    "value": "Jeong, Daun",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 1
+   },
+   {
+    "value": "Shi, Yukai",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 2
+   },
+   {
+    "value": "Jahan, Nusrat",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 3
+   },
+   {
+    "value": "Lodge, Timothy P",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 4
+   },
+   {
+    "value": "Bates, Frank S",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 5
+   },
+   {
+    "value": "Ellison, Christopher J",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 6
+   }
+  ],
+  "dc.contributor.group": [
+   {
+    "value": "Department of Chemical Engineering and Materials Science",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.accessioned": [
+   {
+    "value": "2025-05-12T14:56:06Z",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.available": [
+   {
+    "value": "2025-05-12T14:56:06Z",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.collectedbegin": [
+   {
+    "value": "2024-03-10",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.collectedend": [
+   {
+    "value": "2024-12-25",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.completed": [
+   {
+    "value": "2025-01-25",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.issued": [
+   {
+    "value": "2025-05-12",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description": [
+   {
+    "value": "The data folder contains all data of the figures in the article and SI appendix, including nuclear magnetic resonance (NMR), size exclusion chromatography (SEC), differential scanning calorimetry (DSC), stress-strain data, and small-angle X-ray scattering (SAXS). See the readme.txt file for further details.",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.abstract": [
+   {
+    "value": "Plastics offer innumerable societal benefits but simultaneously contribute to persistent environmental pollution, dominated by polyethylene (PE) and isotactic polypropylene (iPP). Melt blending and reformulating post-consumer PE and iPP into useful materials presents a promising recycling approach. However, such repurposed plastics are generally mechanically inferior due to an inability to efficiently separate polyolefins in mixed waste streams; phase separation of PE and iPP results in brittleness as a consequence of poor interfacial strength. Recently we demonstrated that a small amount (1 wt%) of a poly(ethylene)-block-poly(ethyl ethylene-ran-ethylene)-block-poly(ethylene) (EXE) triblock copolymer, synthesized by low-cost anionic polymerization of 1,3-butadiene followed by solution hydrogenation, restores tensile toughness to levels equivalent to virgin polyolefins. Unfortunately, low-temperature solvent insolubility of EXE, driven by crystallization of the E blocks containing 1.5 ethyl branches per 100 backbone repeat units (EB), presents a challenge for industrial hydrogenation. Comparable toughness (ca. > 400% strain at break) was achieved in the present work with EB ranging from 1.5 to 6.5, accompanied by reduced EXE crystallinity and dissolution in cyclohexane down to room temperature at the highest EB content. This remarkable toughening behavior is attributed to a synergy between chain entanglements between the E end blocks and semicrystalline PE homopolymer and formation of E block \u201ccrystal nodules\u201d that prevent chain pullout, along with topological constraints between the X loops and semicrystalline iPP. Our findings overcome barriers to commercial production of EXE with existing industrial facilities, providing a cost-effective strategy for recycling PE and iPP.",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.sponsorship": [
+   {
+    "value": "This work was supported by Kraton Corporation and the National Science Foundation (grant DMR-2304179). Parts of this work were carried out in the Characterization Facility, University of Minnesota, which receives partial support from the NSF through the MRSEC (Award Number DMR-2011401) and the NNCI (Award Number ECCS-2025124) programs.",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.suggestedcitation": [
+   {
+    "value": "Cui, Shuquan; Jeong, Daun; Shi, Yukai; Jahan, Nusrat; Lodge, Timothy P; Bates, Frank S; Ellison, Christopher J. (2025). Supporting Data for Block Copolymer Molecular Design to Address Practical Limitations to Recycling Polyolefin Blends. Retrieved from the Data Repository for the University of Minnesota (DRUM), https://doi.org/10.13020/xjea-k267.",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.doi": [
+   {
+    "value": "https://doi.org/10.13020/xjea-k267",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.uri": [
+   {
+    "value": "https://hdl.handle.net/11299/271650",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.relation.isreferencedby": [
+   {
+    "value": "Cui, S.; Jeong, D.; Shi, Y.; Jahan, N.; Lodge, T. P.; Bates, F. S.; Ellison, C. J., Proc. Natl. Acad. Sci. U. S. A., under revision",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.rights": [
+   {
+    "value": "CC0 1.0 Universal",
+    "language": "en",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.rights.uri": [
+   {
+    "value": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.subject": [
+   {
+    "value": "block copolymer",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   },
+   {
+    "value": "polyolefin",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 1
+   },
+   {
+    "value": "compatibilization",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 2
+   },
+   {
+    "value": "recycling",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 3
+   }
+  ],
+  "dc.title": [
+   {
+    "value": "Supporting Data for Block Copolymer Molecular Design to Address Practical Limitations to Recycling Polyolefin Blends",
+    "language": null,
+    "authority": null,
+    "confidence": 0,
+    "place": 0
+   }
+  ],
+  "dc.type": [
+   {
+    "value": "Dataset",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.type.dataset": [
+   {
+    "value": "Experimental Data",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ]
+ },
+ "inArchive": true,
+ "discoverable": true,
+ "withdrawn": false,
+ "lastModified": "2025-05-23T20:12:36.801Z",
+ "entityType": null,
+ "type": "item",
+ "uniqueType": "core.item",
+ "_links": {
+  "accessStatus": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/accessStatus"
+  },
+  "bundles": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/bundles"
+  },
+  "identifiers": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/identifiers"
+  },
+  "mappedCollections": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/mappedCollections"
+  },
+  "owningCollection": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/owningCollection"
+  },
+  "relationships": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/relationships"
+  },
+  "version": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/version"
+  },
+  "templateItemOf": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/templateItemOf"
+  },
+  "thumbnail": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/thumbnail"
+  },
+  "submitter": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666/submitter"
+  },
+  "self": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/2c089068-6c2b-4f1c-988d-54387128c666"
+  }
+ }
+}

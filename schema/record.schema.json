@@ -177,6 +177,13 @@
     "null"
    ],
    "description": "DOI of the article the record belongs to"
+  },
+  "grade": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "exact grade or polymer where the source states it (LLDPE, PA66, PBT, HIPS, ...); material_label keeps the class; null means not stated, or a mixture"
   }
  },
  "additionalProperties": false

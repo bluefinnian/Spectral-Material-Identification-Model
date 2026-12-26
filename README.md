@@ -81,7 +81,7 @@ python -m agents.known_values   # published values, one row each
 python -m agents.molecules      # mass and NMR spectra of molecules, separate tables
 python -m agents.molecule_report
 python -m agents.document       # data/SOURCES.md, schema, label lists
-python -m agents.eda && python -m agents.splits && python -m agents.census
+python -m agents.eda && python -m agents.splits && python -m agents.census && python -m agents.lookalikes
 python -m pytest -q
 ```
 
@@ -104,6 +104,10 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 | `data/alloys_check.csv` | 618 of those limits beside a second published source |
 | `data/srm_anchors.csv` | certified NIST values to check instruments against, never training data |
 | `reports/unmapped_labels.csv` | every source label that fits no class |
+
+## Lookalikes and blends
+
+`material_label` is the class that one spectrum can support. The `grade` column keeps the exact name where the source gives it (HDPE, LLDPE, PA6, PA66, PBT, PETG, HIPS, SAN and others). [reports/lookalikes_and_blends.md](reports/lookalikes_and_blends.md) counts them by technique and laboratory, gives their melting peaks, and lists every blend with stated weight fractions.
 
 ## Mass spectra and NMR spectra
 

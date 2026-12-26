@@ -1,0 +1,279 @@
+{
+ "id": "f6ded935-afad-4763-b1fb-d70e22352309",
+ "uuid": "f6ded935-afad-4763-b1fb-d70e22352309",
+ "name": "Data for Threading-the-Needle: Compatibilization of HDPE/iPP blends with butadiene-derived polyolefin block copolymers",
+ "handle": "11299/255641",
+ "metadata": {
+  "dc.contributor.author": [
+   {
+    "value": "Shen, Liyang",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   },
+   {
+    "value": "Diaz Gorbea, Gabriela",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 1
+   },
+   {
+    "value": "Danielson, Evan",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 2
+   },
+   {
+    "value": "Cui, Shuquan",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 3
+   },
+   {
+    "value": "Ellison, Christopher J",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 4
+   },
+   {
+    "value": "Bates, Frank S",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 5
+   }
+  ],
+  "dc.contributor.group": [
+   {
+    "value": "University of Minnesota Department Chemical Engineering and Material Science",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.accessioned": [
+   {
+    "value": "2023-07-31T14:32:36Z",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.available": [
+   {
+    "value": "2023-07-31T14:32:36Z",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.collectedbegin": [
+   {
+    "value": "11-1-2021",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.collectedend": [
+   {
+    "value": "11-1-2022",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.completed": [
+   {
+    "value": "1-24-2023",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.issued": [
+   {
+    "value": "2023-07-31",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description": [
+   {
+    "value": "The data folder contains all data of the figures in the article and SI appendix, including nuclear magnetic resonance (NMR), size exclusion chromatography (SEC), differential scanning calorimetry (DSC), rheology, tensile testing, scanning electron microscopy (SEM) and atomic force microscopy (AFM) data. See the readme.txt file for further details.",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.abstract": [
+   {
+    "value": "Management of the plastic industry is a momentous challenge, one that pits enormous societal benefits against an accumulating reservoir of nearly indestructible waste. A promising strategy for recycling polyethylene (PE) and isotactic polypropylene (iPP), constituting roughly half the plastic produced annually worldwide, is melt blending for reformulation into useful products. Unfortunately, such blends are generally brittle and useless due to phase separation and mechanically weak domain interfaces. Recent studies have shown that addition of small amounts of semicrystalline PE-iPP block copolymers (ca. 1 wt%) to mixtures of these polyolefns results in ductility comparable to the pure materials. However, current methods for producing such additives rely on expensive reagents, prohibitively impacting the cost of recycling these inexpensive commodity plastics. Here, we describe an alternative strategy that exploits anionic polymerization of butadiene into block copolymers, with subsequent catalytic hydrogenation, yielding E and X blocks that are individually melt miscible with PE and iPP, where E and X are poly(ethylene-ran-ethylethylene) random copolymers with 6% and 90% ethylethylene repeat units, respectively. Cooling melt blended mixtures of PE and iPP containing 1 wt% of the triblock copolymer EXE of appropriate molecular weight, results in mechanical properties competitive with the component plastics. Blend toughness is obtained through interfacial topological entanglements of the amorphous X polymer and semicrystalline iPP, along with anchoring of the E blocks through cocrystallization with the PE homopolymer. Significantly, EXE can be inexpensively produced using currently practiced industrial scale polymerization methods, o\ufb00ering a practical approach to recycling the world\u2019s top two plastics.",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.sponsorship": [
+   {
+    "value": "Funding for this work was provided by the Center for Sustainable Polymers, a NSF-supported Center for Chemical Innovation (CHE- 1901635). Parts of the work were carried out in the Characterization Facility, University of Minnesota, which receives partial support from the NSF through the MRSEC (Award Number DMR-2011401) and the NNCI (Award Number ECCS- 2025124) programs.",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.suggestedcitation": [
+   {
+    "value": "Shen, Liyang; Diaz Gorbea, Gabriela; Danielson, Evan; Cui, Shuquan; Ellison, Christopher J; Bates, Frank S. (2023). Data for Threading-the-Needle: Compatibilization of HDPE/iPP blends with butadiene-derived polyolefin block copolymers. Retrieved from the Data Repository for the University of Minnesota (DRUM), https://doi.org/10.13020/3h6p-zn30.",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.doi": [
+   {
+    "value": "https://doi.org/10.13020/3h6p-zn30",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.uri": [
+   {
+    "value": "https://hdl.handle.net/11299/255641",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.relation.isreferencedby": [
+   {
+    "value": "https://doi.org/10.1073/pnas.2301352120",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.rights": [
+   {
+    "value": "CC0 1.0 Universal",
+    "language": "*",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.rights.uri": [
+   {
+    "value": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "language": "*",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.subject": [
+   {
+    "value": "polyolefin",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   },
+   {
+    "value": "recycling",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 1
+   },
+   {
+    "value": "block copolymer",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 2
+   }
+  ],
+  "dc.title": [
+   {
+    "value": "Data for Threading-the-Needle: Compatibilization of HDPE/iPP blends with butadiene-derived polyolefin block copolymers",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.type": [
+   {
+    "value": "Dataset",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ]
+ },
+ "inArchive": true,
+ "discoverable": true,
+ "withdrawn": false,
+ "lastModified": "2023-08-11T21:24:00.886Z",
+ "entityType": null,
+ "type": "item",
+ "uniqueType": "core.item",
+ "_links": {
+  "accessStatus": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/accessStatus"
+  },
+  "bundles": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/bundles"
+  },
+  "identifiers": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/identifiers"
+  },
+  "mappedCollections": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/mappedCollections"
+  },
+  "owningCollection": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/owningCollection"
+  },
+  "relationships": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/relationships"
+  },
+  "version": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/version"
+  },
+  "templateItemOf": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/templateItemOf"
+  },
+  "thumbnail": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/thumbnail"
+  },
+  "submitter": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309/submitter"
+  },
+  "self": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/f6ded935-afad-4763-b1fb-d70e22352309"
+  }
+ }
+}

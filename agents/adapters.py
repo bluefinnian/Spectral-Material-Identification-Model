@@ -383,9 +383,14 @@ def _temp(cols):
 
 def env(s, f, pol, inst, sample, cond=None):
     t = dec(f.read_bytes())
-    for name, cols, a in mettler(t):
+    # every "Index ..." line starts a curve and the line under it gives the units; a TGA export holds the heat flow too
+    heads = list(re.finditer(r"^[ \t]*Index[ \t]+(.*)\r?\n.*\[(.+)\][ \t]*\r?$", t, re.M))
+    for h, end in zip(heads, [m.start() for m in heads[1:]] + [len(t)]):
+        cols, u, a = ["Index", *h[1].split()], h[2], table(t[h.end():end])
         T, y = a[:, _temp(cols)], a[:, cols.index("Value")]
-        if "[%]" in t[:1500]:
+        if "[%]" in t[:1500] and u != "%":
+            continue
+        if u == "%":
             back = np.flatnonzero(np.diff(T) < -100) + 1  # several runs follow each other in one export
             for j, i in enumerate(np.split(np.arange(len(T)), back)):
                 s.tga(pol, T[i], y[i], instrument=inst, sample=sample, raw_file=f.name, cond=dict(cond or {}, run_in_file=j + 1))

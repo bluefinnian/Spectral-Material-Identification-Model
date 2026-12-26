@@ -127,8 +127,8 @@ blop:6d3989cac71c6cd52e1c,test,blop,blop,"Thermo Nicolet (OMNIC), micro-ATR, mod
 blop:36d8bd49d5803d6877d4,test,blop,blop,"Thermo Nicolet (OMNIC), micro-ATR, model not stated (BLoP library)",blop/PLA-9,PLA,False
 blop:9b722bdc30add1dce42f,test,blop,blop,"Thermo Nicolet (OMNIC), micro-ATR, model not stated (BLoP library)",blop/PLA-4,PLA,False
 blop:305f463311c2f57d20a9,test,blop,blop,"Thermo Nicolet (OMNIC), micro-ATR, model not stated (BLoP library)",blop/PLA-7,PLA,False
-cellulose_ma:32d8ee895221e62c349c,test,cellulose_ma,cellulose_ma,"FTIR spectrometer, model not stated (myristic acid textile study)",cellulose_ma/Plain Cellulose,cellulose,True
-cellulose_ma:055559b5b074f14e4fd8,test,cellulose_ma,cellulose_ma,"FTIR spectrometer, model not stated (myristic acid textile study)",cellulose_ma/OSA-g-textile,other polymer,True
+cellulose_ma:32d8ee895221e62c349c,test,cellulose_ma,cellulose_ma,"FTIR spectrometer, model not stated (myristic acid textile study)",cellulose_ma/Plain Cellulose,cellulose,False
+cellulose_ma:055559b5b074f14e4fd8,test,cellulose_ma,cellulose_ma,"FTIR spectrometer, model not stated (myristic acid textile study)",cellulose_ma/OSA-g-textile,other polymer,False
 dsc_agriplast:a73c811e84e618e6b8db,validation,dsc_agriplast,dsc_agriplast,"FTIR, model not stated (mulch film study)",dsc_agriplast/M-PE-1-15-BLACK-A0,PE (grade not stated),False
 dsc_agriplast:c85fd866b4d6e923008a,validation,dsc_agriplast,dsc_agriplast,"FTIR, model not stated (mulch film study)",dsc_agriplast/M-PE-2-15-BLACK-A0,PE (grade not stated),False
 dsc_agriplast:cda87eed17309c25448d,validation,dsc_agriplast,dsc_agriplast,"FTIR, model not stated (mulch film study)",dsc_agriplast/M-PENL-50-BLACK-0_nuovo,PE (grade not stated),False
@@ -401,6 +401,7 @@ dsc_trex:bb55effef5bc6bf7d56a,validation,dsc_trex,dsc_trex,"FTIR, model not stat
 dsc_trex:f85d631c607e49993051,validation,dsc_trex,dsc_trex,"FTIR, model not stated (T-REX textiles)",dsc_trex/PA6_Fiber_Virgin,PA6,False
 dsc_trex:bf6ca787b8c9e8f9245e,validation,dsc_trex,dsc_trex,"FTIR, model not stated (T-REX textiles)",dsc_trex/PET_Fiber_Virgin,PET,False
 dsc_trex:2920a05ed236586b2fd4,validation,dsc_trex,dsc_trex,"FTIR, model not stated (T-REX textiles)",dsc_trex/rPET_Fiber_Recycled,PET,False
+fdm_space:cc01170ba8c6983ef6e4,test,fdm_space,fdm_space,Shimadzu FTIR (spacecraft filament study),fdm_space/PA6,PA (type not stated),True
 ftir_biochar:94ccdcdbe0aa449d06c7,test,ftir_biochar,ftir_biochar,"FTIR, model not stated (biochar composite study)",ftir_biochar/PLA neat,PLA,False
 ftir_filter:159b221e37be0349a88c,test,ftir_filter,ftir_filter,Thermo Nicolet iS5 (iD7 ATR),ftir_filter/Acrylic,PMMA,False
 ftir_filter:0e5861ac0778001bf3f3,test,ftir_filter,ftir_filter,Thermo Nicolet iS5 (iD7 ATR),ftir_filter/Acrylic,PMMA,False
@@ -8647,30 +8648,30 @@ ftir_platereader:57133f0dd0f243d17f82,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:331add5b273a06c28e3c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_77,other polymer,False
 ftir_platereader:c7a69725603f9e69b993,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_77,other polymer,False
 ftir_platereader:eca4ff83d5c6eaf2f2f0,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_77,other polymer,False
-ftir_platereader:9f2a7d89cc176544147c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,PA (type not stated),False
-ftir_platereader:e6a4a9c6bb6c1cdb669f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,PA (type not stated),False
-ftir_platereader:975df5893bbe4294e748,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,PA (type not stated),False
-ftir_platereader:7b8b7b34b3ca3e7c3a6e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,PA (type not stated),False
+ftir_platereader:9f2a7d89cc176544147c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,other polymer,False
+ftir_platereader:e6a4a9c6bb6c1cdb669f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,other polymer,False
+ftir_platereader:975df5893bbe4294e748,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,other polymer,False
+ftir_platereader:7b8b7b34b3ca3e7c3a6e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_151,other polymer,False
 ftir_platereader:168da23d695aaddae461,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_178,other polymer,False
 ftir_platereader:d81bb82d31c51e09d913,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_178,other polymer,False
 ftir_platereader:29e04c29eea6268422f0,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_178,other polymer,False
 ftir_platereader:3e3829fc8dcdc6fb856c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_178,other polymer,False
-ftir_platereader:e3c03688e180ae113419,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:6b8342f2c99a612eb3e2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:489f1c6b311bf49a855c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:2be27ac83c93e162bbfc,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:f7d21afbef7bb36cc14e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:91d8c28a92b5fe132c64,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:cd8b4f4bc6e649b8a573,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:55ce6546024dc3da14dc,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:045d0a7c9d70bf8043f5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:f618facaedb121c99049,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:dd1d0f4380587a67821a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:39a09fb52594149f10b4,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:6f76daaecc98a0fd9051,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA (type not stated),False
-ftir_platereader:a59d09cd4a66318ee0f8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA (type not stated),False
-ftir_platereader:22b9b0998f9736cfe9c4,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA (type not stated),False
-ftir_platereader:122b597829363bdde74f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA (type not stated),False
+ftir_platereader:e3c03688e180ae113419,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:6b8342f2c99a612eb3e2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:489f1c6b311bf49a855c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:2be27ac83c93e162bbfc,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:f7d21afbef7bb36cc14e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:91d8c28a92b5fe132c64,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:cd8b4f4bc6e649b8a573,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:55ce6546024dc3da14dc,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:045d0a7c9d70bf8043f5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:f618facaedb121c99049,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:dd1d0f4380587a67821a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:39a09fb52594149f10b4,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:6f76daaecc98a0fd9051,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA66,False
+ftir_platereader:a59d09cd4a66318ee0f8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA66,False
+ftir_platereader:22b9b0998f9736cfe9c4,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA66,False
+ftir_platereader:122b597829363bdde74f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_148,PA66,False
 ftir_platereader:2c4f7515ed73842f4de9,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_147,PA6,False
 ftir_platereader:8aae3457b4cd1e6e1cc2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_147,PA6,False
 ftir_platereader:d87a60bec4855456f7cb,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_147,PA6,False
@@ -8679,18 +8680,18 @@ ftir_platereader:f0bb200f7807b6bf0cd8,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:7467706279c5af2bed9c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_206,POM,False
 ftir_platereader:a4e398ead97e4bbaab98,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_206,POM,False
 ftir_platereader:7f6956855c0d3a94ee5d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_206,POM,False
-ftir_platereader:440240060d48b55033f1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,PA (type not stated),False
-ftir_platereader:6be7f12c92b663f2a9ee,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,PA (type not stated),False
-ftir_platereader:47917c7791dc3749a876,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,PA (type not stated),False
-ftir_platereader:f1721ef647b8d12ab4d1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,PA (type not stated),False
+ftir_platereader:440240060d48b55033f1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,other polymer,False
+ftir_platereader:6be7f12c92b663f2a9ee,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,other polymer,False
+ftir_platereader:47917c7791dc3749a876,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,other polymer,False
+ftir_platereader:f1721ef647b8d12ab4d1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_152,other polymer,False
 ftir_platereader:d8642031ca5cb7dc3ebd,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_175,other polymer,False
 ftir_platereader:e1faf2d058c1d6487fda,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_175,other polymer,False
 ftir_platereader:8731c9e0a76608a33a6a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_175,other polymer,False
 ftir_platereader:7176506b4082e2e31fc6,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_175,other polymer,False
-ftir_platereader:cd8b590508769e83e020,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,PA (type not stated),False
-ftir_platereader:e7abcb4a9a007c921d88,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,PA (type not stated),False
-ftir_platereader:c53148b8bbba53f559bb,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,PA (type not stated),False
-ftir_platereader:cce02857c50be77e210d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,PA (type not stated),False
+ftir_platereader:cd8b590508769e83e020,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,other polymer,False
+ftir_platereader:e7abcb4a9a007c921d88,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,other polymer,False
+ftir_platereader:c53148b8bbba53f559bb,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,other polymer,False
+ftir_platereader:cce02857c50be77e210d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_150,other polymer,False
 ftir_platereader:1c5e6bbfcfe77bb77b8d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_210,PA (type not stated),False
 ftir_platereader:2dc22e74c0da8400d37c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_210,PA (type not stated),False
 ftir_platereader:af18749ef5d1c7a64569,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_210,PA (type not stated),False
@@ -8791,10 +8792,10 @@ ftir_platereader:b28e0616b42e705f22cc,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:02e14dbfa951f9a8081e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_961,HDPE,False
 ftir_platereader:63057b3dc50fe8c046da,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_961,HDPE,False
 ftir_platereader:6be3b85cdebe5ce77ac8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_961,HDPE,False
-ftir_platereader:77e99da34923b073cdea,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,PET,False
-ftir_platereader:d3dcff496a8e548b12b1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,PET,False
-ftir_platereader:1eccf9b6431b34199777,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,PET,False
-ftir_platereader:78698ab6f0cc5eceec67,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,PET,False
+ftir_platereader:77e99da34923b073cdea,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,other polymer,False
+ftir_platereader:d3dcff496a8e548b12b1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,other polymer,False
+ftir_platereader:1eccf9b6431b34199777,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,other polymer,False
+ftir_platereader:78698ab6f0cc5eceec67,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_958,other polymer,False
 ftir_platereader:aa58e91917692246eaec,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_962,LDPE,False
 ftir_platereader:950c88545e6173f7210a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_962,LDPE,False
 ftir_platereader:3f9787ebddff6f52e235,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_962,LDPE,False
@@ -9111,6 +9112,10 @@ ftir_platereader:97963b8330e2c6912d32,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:6df7a83ad713685dfacb,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_565,POM,False
 ftir_platereader:be5c636083bb04ff7968,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_565,POM,False
 ftir_platereader:f8ab6b0f71f4accd7b5e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_565,POM,False
+ftir_platereader:0b4df7da1f8e3b00fdf5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_144,silk,False
+ftir_platereader:78838198ba6abd16f215,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_144,silk,False
+ftir_platereader:7296f1cdfdf2c8828918,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_144,silk,False
+ftir_platereader:964dd9b681f1d442bc70,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_144,silk,False
 ftir_platereader:c486906b42ef7a664733,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_269,cellulose,False
 ftir_platereader:98e54ec0f4f457da13a2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_269,cellulose,False
 ftir_platereader:1208ccde2e819f829847,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_269,cellulose,False
@@ -9147,10 +9152,10 @@ ftir_platereader:38db8aeac8c2032c0455,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:cfebd126c06fbeabcb83,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_121,cellulose,False
 ftir_platereader:9fb80aba03f19897c471,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_121,cellulose,False
 ftir_platereader:0b600a5210e161fc2418,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_121,cellulose,False
-ftir_platereader:64565fc58f3cfa364835,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,other polymer,False
-ftir_platereader:2c6a0c75ec722132a892,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,other polymer,False
-ftir_platereader:c62295d2e2f05aef384f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,other polymer,False
-ftir_platereader:e6232ece639cc71fa813,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,other polymer,False
+ftir_platereader:64565fc58f3cfa364835,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,silk,False
+ftir_platereader:2c6a0c75ec722132a892,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,silk,False
+ftir_platereader:c62295d2e2f05aef384f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,silk,False
+ftir_platereader:e6232ece639cc71fa813,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_289,silk,False
 ftir_platereader:fa087a02f021f7eb6e2c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_82,cellulose,False
 ftir_platereader:7742875cd18bdbf578b7,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_82,cellulose,False
 ftir_platereader:e1672667e9d5182d1ef7,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_82,cellulose,False
@@ -9171,6 +9176,10 @@ ftir_platereader:4aa39960cc7dcdacbe96,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:e099aec496da5cc4f470,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_122,cellulose,False
 ftir_platereader:4ed79da9a745e6a14fff,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_122,cellulose,False
 ftir_platereader:aee49a1e35e202eca631,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_122,cellulose,False
+ftir_platereader:f32085aa6004befa97f5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_302,silk,False
+ftir_platereader:e903d0afd5b6972add43,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_302,silk,False
+ftir_platereader:9a046f9abc260272ae20,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_302,silk,False
+ftir_platereader:1995ca765ec5ca82966f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_302,silk,False
 ftir_platereader:7b8f69d36e7c8f97373a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_218,other polymer,False
 ftir_platereader:66dd666081e9ece9c558,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_218,other polymer,False
 ftir_platereader:c873ba27d55c9fab9140,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_218,other polymer,False
@@ -9191,10 +9200,10 @@ ftir_platereader:c09d6bd22d53dbc72c69,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:fa43e95e7295fa3cd530,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_4,other polymer,False
 ftir_platereader:183824bb6cb035977617,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_4,other polymer,False
 ftir_platereader:8435d3274d178a4711a5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_4,other polymer,False
-ftir_platereader:8bf033894f853472c497,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA (type not stated),False
-ftir_platereader:ba696a7c035907324f1a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA (type not stated),False
-ftir_platereader:9f0534dd37b83ed5616e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA (type not stated),False
-ftir_platereader:3fee5da5e2007611db4f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA (type not stated),False
+ftir_platereader:8bf033894f853472c497,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA6,False
+ftir_platereader:ba696a7c035907324f1a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA6,False
+ftir_platereader:9f0534dd37b83ed5616e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA6,False
+ftir_platereader:3fee5da5e2007611db4f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_155,PA6,False
 ftir_platereader:3e692c5bedf8b071432c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_156,PA6,False
 ftir_platereader:27562bc2c576e124463a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_156,PA6,False
 ftir_platereader:1abd90900a434184d4f1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_156,PA6,False
@@ -9251,6 +9260,10 @@ ftir_platereader:19335dad3b5d35cf4e4b,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:875207b947cf36d08cb2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_313,other polymer,False
 ftir_platereader:62e638d47d33911e19ba,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_313,other polymer,False
 ftir_platereader:092277db2e8e777b4132,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_313,other polymer,False
+ftir_platereader:26d9c877acdc88dfaf2c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_126,other polymer,False
+ftir_platereader:424336bd2ebd57b23daf,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_126,other polymer,False
+ftir_platereader:d26c445dc941b1aa5c28,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_126,other polymer,False
+ftir_platereader:613f884d6ead38928cc3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_126,other polymer,False
 ftir_platereader:a04a893957e520473755,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_266,other polymer,False
 ftir_platereader:46e91a37c41480b433ff,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_266,other polymer,False
 ftir_platereader:d0a49c60e2584a5387a5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_266,other polymer,False
@@ -9335,10 +9348,10 @@ ftir_platereader:fabcf6395154fa9beef9,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:d0f59b14b97e50a882c2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_251,other polymer,False
 ftir_platereader:0bc05c39a16ae17d5a24,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_251,other polymer,False
 ftir_platereader:f40db5bd468a57b58429,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_251,other polymer,False
-ftir_platereader:a0b56c9ff598cda5e75c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,PET,False
-ftir_platereader:4ab7942307488be89911,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,PET,False
-ftir_platereader:27e6c7fcc47fbe966ade,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,PET,False
-ftir_platereader:51088fa162930efb301f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,PET,False
+ftir_platereader:a0b56c9ff598cda5e75c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,other polymer,False
+ftir_platereader:4ab7942307488be89911,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,other polymer,False
+ftir_platereader:27e6c7fcc47fbe966ade,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,other polymer,False
+ftir_platereader:51088fa162930efb301f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_164,other polymer,False
 ftir_platereader:5d3e10435f59f9c472c9,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_244,POM,False
 ftir_platereader:3b30cb2ae2d2cb68a771,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_244,POM,False
 ftir_platereader:3181749420c7d362dab5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_244,POM,False
@@ -9435,10 +9448,10 @@ ftir_platereader:1c68944d31cbcc350d8e,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:a3bd7c46a7a7a74a3f86,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_248,PP,False
 ftir_platereader:2babcb3de70a597d265c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_248,PP,False
 ftir_platereader:1fefa6d9b0d485e78f1d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_248,PP,False
-ftir_platereader:5cdc8b4a40b425bbc5a2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,PET,False
-ftir_platereader:6c5f5e57810bbf6fca6c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,PET,False
-ftir_platereader:6b359f2bc4d374873284,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,PET,False
-ftir_platereader:3db86eca59a12ac60a79,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,PET,False
+ftir_platereader:5cdc8b4a40b425bbc5a2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,other polymer,False
+ftir_platereader:6c5f5e57810bbf6fca6c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,other polymer,False
+ftir_platereader:6b359f2bc4d374873284,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,other polymer,False
+ftir_platereader:3db86eca59a12ac60a79,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_163,other polymer,False
 ftir_platereader:b837fea67fa71bdf4d7a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_158,PA6,False
 ftir_platereader:1b38f46c4afa1700b90e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_158,PA6,False
 ftir_platereader:c64cf3c51a6338a9ce8b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, reflectance",ftir_platereader/particle-primpke_158,PA6,False
@@ -10907,30 +10920,30 @@ ftir_platereader:d3e6f732a090b3181677,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:f8cba660c461a4e39a03,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_77,other polymer,False
 ftir_platereader:2054cbf4626e09f4033c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_77,other polymer,False
 ftir_platereader:013c80857297f681fac3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_77,other polymer,False
-ftir_platereader:c30002d376a6c8a27229,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,PA (type not stated),False
-ftir_platereader:baf8f6a3018b53a55a62,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,PA (type not stated),False
-ftir_platereader:063f8645f3664ee91ce6,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,PA (type not stated),False
-ftir_platereader:5f0b2663a202597fcac9,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,PA (type not stated),False
+ftir_platereader:c30002d376a6c8a27229,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,other polymer,False
+ftir_platereader:baf8f6a3018b53a55a62,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,other polymer,False
+ftir_platereader:063f8645f3664ee91ce6,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,other polymer,False
+ftir_platereader:5f0b2663a202597fcac9,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_151,other polymer,False
 ftir_platereader:87159779838696ca333a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_178,other polymer,False
 ftir_platereader:bc7294a14076c6529fe3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_178,other polymer,False
 ftir_platereader:7b21e31ab5f55a9d3c0b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_178,other polymer,False
 ftir_platereader:24af86a8ad106cf8b65a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_178,other polymer,False
-ftir_platereader:9eabf6d333dbaa0f9f04,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:61dbaf72de30695ffb98,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:bddc5be260bbabbd4627,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:c000d1d6ef6b642bd5ce,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,PET,False
-ftir_platereader:fe281b9518e5c5cb930f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:1650189e54f525bc8980,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:a4f7ce148943df222a88,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:bf1c645d05a020bdc191,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,PA (type not stated),False
-ftir_platereader:e7590d4cd06b32d1b1fd,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:7847708ce60d2c0fe596,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:2e096c120e10b4636d6a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:b3d5d9ee655bb816702f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,PA (type not stated),False
-ftir_platereader:6c5592f93dfb95a2954b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA (type not stated),False
-ftir_platereader:d7f4cbd47d20ad8a1671,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA (type not stated),False
-ftir_platereader:978bb9bd14192e2ef4e7,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA (type not stated),False
-ftir_platereader:4b82c72ee005d47f3b9a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA (type not stated),False
+ftir_platereader:9eabf6d333dbaa0f9f04,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:61dbaf72de30695ffb98,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:bddc5be260bbabbd4627,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:c000d1d6ef6b642bd5ce,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_185,other polymer,False
+ftir_platereader:fe281b9518e5c5cb930f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:1650189e54f525bc8980,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:a4f7ce148943df222a88,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:bf1c645d05a020bdc191,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_149,other polymer,False
+ftir_platereader:e7590d4cd06b32d1b1fd,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:7847708ce60d2c0fe596,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:2e096c120e10b4636d6a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:b3d5d9ee655bb816702f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_146,other polymer,False
+ftir_platereader:6c5592f93dfb95a2954b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA66,False
+ftir_platereader:d7f4cbd47d20ad8a1671,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA66,False
+ftir_platereader:978bb9bd14192e2ef4e7,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA66,False
+ftir_platereader:4b82c72ee005d47f3b9a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_148,PA66,False
 ftir_platereader:6c92a22bf261b7bbf997,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_147,PA6,False
 ftir_platereader:3f5e88f589d01ed33f4c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_147,PA6,False
 ftir_platereader:ba77e0ff6a5c85f9d8d6,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_147,PA6,False
@@ -10939,18 +10952,18 @@ ftir_platereader:1084549ae814284285a4,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:537b007308ae2afee974,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_206,POM,False
 ftir_platereader:8bbf0e6b36ca70a4b27d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_206,POM,False
 ftir_platereader:d7387e8938d5c6d85fa6,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_206,POM,False
-ftir_platereader:a61f47983c8feb118d5e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,PA (type not stated),False
-ftir_platereader:3a618119fefb015a597a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,PA (type not stated),False
-ftir_platereader:8e1958b5f5f96e942dca,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,PA (type not stated),False
-ftir_platereader:8928525c115993995b93,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,PA (type not stated),False
+ftir_platereader:a61f47983c8feb118d5e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,other polymer,False
+ftir_platereader:3a618119fefb015a597a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,other polymer,False
+ftir_platereader:8e1958b5f5f96e942dca,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,other polymer,False
+ftir_platereader:8928525c115993995b93,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_152,other polymer,False
 ftir_platereader:e199676737871757d555,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_175,other polymer,False
 ftir_platereader:f57f9cbf87533e722334,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_175,other polymer,False
 ftir_platereader:6296068b0e8f274a864c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_175,other polymer,False
 ftir_platereader:78f5afe52968a8a4eee0,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_175,other polymer,False
-ftir_platereader:15b9e58cf88610af4933,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,PA (type not stated),False
-ftir_platereader:fcdcbf617c53155d3caa,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,PA (type not stated),False
-ftir_platereader:65ed7b3ea952ea79b984,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,PA (type not stated),False
-ftir_platereader:8e07a6d12b423823713c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,PA (type not stated),False
+ftir_platereader:15b9e58cf88610af4933,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,other polymer,False
+ftir_platereader:fcdcbf617c53155d3caa,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,other polymer,False
+ftir_platereader:65ed7b3ea952ea79b984,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,other polymer,False
+ftir_platereader:8e07a6d12b423823713c,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_150,other polymer,False
 ftir_platereader:4d882d7ffe303253219e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_210,PA (type not stated),False
 ftir_platereader:52e378ea689686960659,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_210,PA (type not stated),False
 ftir_platereader:12a4137e607f658b5cb1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_210,PA (type not stated),False
@@ -11051,10 +11064,10 @@ ftir_platereader:5055487a0c09971e0cde,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:be5c6e060c3323f2ad8b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_961,HDPE,False
 ftir_platereader:aa4e685896336d1517d3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_961,HDPE,False
 ftir_platereader:cca21ae347b57b7ca65e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_961,HDPE,False
-ftir_platereader:46cc0917626ef4bfe44d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,PET,False
-ftir_platereader:51b993823f5037ef2bc8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,PET,False
-ftir_platereader:9ef66639025ba87c08bf,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,PET,False
-ftir_platereader:5907df568656cb675bc8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,PET,False
+ftir_platereader:46cc0917626ef4bfe44d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,other polymer,False
+ftir_platereader:51b993823f5037ef2bc8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,other polymer,False
+ftir_platereader:9ef66639025ba87c08bf,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,other polymer,False
+ftir_platereader:5907df568656cb675bc8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_958,other polymer,False
 ftir_platereader:3d59bb2d995b2bac8ee9,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_962,LDPE,False
 ftir_platereader:609777241d52aa75498e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_962,LDPE,False
 ftir_platereader:5490acf0be38e120ed37,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_962,LDPE,False
@@ -11371,6 +11384,10 @@ ftir_platereader:aa65c43f208a49de1a32,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:36a46bc7ab59f6f378c0,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_565,POM,False
 ftir_platereader:d824e3839fb0e36c730d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_565,POM,False
 ftir_platereader:8b2614cde001beed50dc,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_565,POM,False
+ftir_platereader:8b62faf77781b6415631,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_144,silk,False
+ftir_platereader:7d41a6f03d5a89a64602,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_144,silk,False
+ftir_platereader:83614292cf6a97aca980,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_144,silk,False
+ftir_platereader:87c27c63537257509e8f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_144,silk,False
 ftir_platereader:c4511adcdb04bc7a2be8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_269,cellulose,False
 ftir_platereader:454d4e4110ed9b934850,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_269,cellulose,False
 ftir_platereader:40d15720a4c7ef285694,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_269,cellulose,False
@@ -11407,10 +11424,10 @@ ftir_platereader:be31d590653a54309ed8,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:cefb4087f218359bdd4f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_121,cellulose,False
 ftir_platereader:6e4f63c949c5c21a145e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_121,cellulose,False
 ftir_platereader:a11b8c878d06f6edb3f8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_121,cellulose,False
-ftir_platereader:09456fb1b1ddb3227907,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,other polymer,False
-ftir_platereader:fa66fc67db2152018b55,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,other polymer,False
-ftir_platereader:a4bae637a6c649e3cca1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,other polymer,False
-ftir_platereader:c5cc69d1f3b84e48ef69,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,other polymer,False
+ftir_platereader:09456fb1b1ddb3227907,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,silk,False
+ftir_platereader:fa66fc67db2152018b55,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,silk,False
+ftir_platereader:a4bae637a6c649e3cca1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,silk,False
+ftir_platereader:c5cc69d1f3b84e48ef69,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_289,silk,False
 ftir_platereader:ccffb194a8ffd8d9bfc8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_82,cellulose,False
 ftir_platereader:cea57ea97f5fa25c7ba8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_82,cellulose,False
 ftir_platereader:d1c2950da4a386a7a721,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_82,cellulose,False
@@ -11431,6 +11448,10 @@ ftir_platereader:2f37650aea60da040f2a,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:aa3772155f76bd4ec008,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_122,cellulose,False
 ftir_platereader:488b098eaa24a8798b14,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_122,cellulose,False
 ftir_platereader:4921c0b05f0ee25bd061,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_122,cellulose,False
+ftir_platereader:ab18d0ba51238642edd2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_302,silk,False
+ftir_platereader:83c56f1999308ac8ffcf,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_302,silk,False
+ftir_platereader:b2e2b8ac6893e17c987f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_302,silk,False
+ftir_platereader:b1ee553f87b9370f9e6b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_302,silk,False
 ftir_platereader:db4cba61a36047259037,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_218,other polymer,False
 ftir_platereader:934597f502fb13e14bce,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_218,other polymer,False
 ftir_platereader:6df3cc8e42a79014f720,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_218,other polymer,False
@@ -11451,10 +11472,10 @@ ftir_platereader:c8407b6fe447203cbe30,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:ed108660c218f0b1ee6f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_4,other polymer,False
 ftir_platereader:0bfa583b594b832d000f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_4,other polymer,False
 ftir_platereader:2e57348c0da82a4c71f9,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_4,other polymer,False
-ftir_platereader:455ccc9f6cbc9bf3eef8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA (type not stated),False
-ftir_platereader:7613ce45018b82998c78,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA (type not stated),False
-ftir_platereader:7a515abdf18ce3eee32f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA (type not stated),False
-ftir_platereader:5b8102fdb78a7a990489,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA (type not stated),False
+ftir_platereader:455ccc9f6cbc9bf3eef8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA6,False
+ftir_platereader:7613ce45018b82998c78,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA6,False
+ftir_platereader:7a515abdf18ce3eee32f,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA6,False
+ftir_platereader:5b8102fdb78a7a990489,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_155,PA6,False
 ftir_platereader:3bfd2930aeb88607d89a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_156,PA6,False
 ftir_platereader:f156ef1dddd36a4e87f2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_156,PA6,False
 ftir_platereader:a50e45596e830010611d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_156,PA6,False
@@ -11511,6 +11532,10 @@ ftir_platereader:1e04236692f129437753,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:ac568c13983c9583931e,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_313,other polymer,False
 ftir_platereader:182da7d1182676972730,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_313,other polymer,False
 ftir_platereader:1462bf90624eb748c89a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_313,other polymer,False
+ftir_platereader:3c770d2ff3b284006165,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_126,other polymer,False
+ftir_platereader:09830861109711447334,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_126,other polymer,False
+ftir_platereader:25be14bf5f76aec3dbe8,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_126,other polymer,False
+ftir_platereader:74a98dba664eaea05900,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_126,other polymer,False
 ftir_platereader:bb26dfe2c37920da357b,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_266,other polymer,False
 ftir_platereader:60fa4ab5a5d7b54e3ec5,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_266,other polymer,False
 ftir_platereader:78a0ef4037373c871401,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_266,other polymer,False
@@ -11595,10 +11620,10 @@ ftir_platereader:ad37caabd58a1cf3487d,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:1e63595120b463885382,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_251,other polymer,False
 ftir_platereader:bc233ec0108baebf1983,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_251,other polymer,False
 ftir_platereader:ae9ce0d262dd94c07177,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_251,other polymer,False
-ftir_platereader:ba5f636b40578b7c54ef,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,PET,False
-ftir_platereader:c4bede13d86a46fe53a1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,PET,False
-ftir_platereader:7411896b8d1ceb249926,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,PET,False
-ftir_platereader:8fb60b3d9cde922439b2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,PET,False
+ftir_platereader:ba5f636b40578b7c54ef,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,other polymer,False
+ftir_platereader:c4bede13d86a46fe53a1,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,other polymer,False
+ftir_platereader:7411896b8d1ceb249926,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,other polymer,False
+ftir_platereader:8fb60b3d9cde922439b2,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_164,other polymer,False
 ftir_platereader:e20a34e38a0dd7f2040a,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_244,POM,False
 ftir_platereader:59718f444a2984139144,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_244,POM,False
 ftir_platereader:7a0cacd30bdd47d06b35,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_244,POM,False
@@ -11695,10 +11720,10 @@ ftir_platereader:ab37887f451975861248,train,ftir_platereader,ftir_platereader,"B
 ftir_platereader:318ad00f2941cc52acfa,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_248,PP,False
 ftir_platereader:36b2bdfc9205b16a453d,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_248,PP,False
 ftir_platereader:62e16d856e8d1e4b4957,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_248,PP,False
-ftir_platereader:5a58e44d1898cac61ea3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,PET,False
-ftir_platereader:d418861b1866577b7c06,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,PET,False
-ftir_platereader:5e2959083eaee7cd9267,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,PET,False
-ftir_platereader:1b700794ec0ae2eb6afe,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,PET,False
+ftir_platereader:5a58e44d1898cac61ea3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,other polymer,False
+ftir_platereader:d418861b1866577b7c06,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,other polymer,False
+ftir_platereader:5e2959083eaee7cd9267,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,other polymer,False
+ftir_platereader:1b700794ec0ae2eb6afe,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_163,other polymer,False
 ftir_platereader:5d51c9692d3dd88c7fe7,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_158,PA6,False
 ftir_platereader:373e2f7d6f310177f376,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_158,PA6,False
 ftir_platereader:e40987b2e5b0315ae4e3,train,ftir_platereader,ftir_platereader,"Bruker FTIR + HTS-XT plate reader, transmission",ftir_platereader/particle-primpke_158,PA6,False
@@ -12474,408 +12499,495 @@ ftir_pllatap:3293c416f3aa7af5fc74,validation,ftir_pllatap,ftir_pllatap,PerkinElm
 ftir_pllatap:ed982caef9f69438a729,validation,ftir_pllatap,ftir_pllatap,PerkinElmer FTIR (Spectrum export),ftir_pllatap/TAP0.6,PLA,False
 ftir_pllatap:24a4d92101e069d41aff,validation,ftir_pllatap,ftir_pllatap,PerkinElmer FTIR (Spectrum export),ftir_pllatap/TAP0.8,PLA,False
 ftir_pllatap:daa5daa7388ae1753c5c,validation,ftir_pllatap,ftir_pllatap,PerkinElmer FTIR (Spectrum export),ftir_pllatap/TAP1.0,PLA,False
-ftir_prezero:3af164869751d4e7355e,test,ftir_prezero,ftir_prezero,"ATR-FTIR, model not stated (PreZero recyclate study)",ftir_prezero/Hifax,other polymer,True
-microwpc_ftir:2a00b90a3d749b1f7171,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE,LDPE,True
-microwpc_ftir:55222d57257ff3ef312b,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE,LDPE,True
-microwpc_ftir:2a6ce54a359249b2b69b,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE,LDPE,True
-microwpc_ftir:6021bd994fd7043d9507,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 100h,LDPE,True
-microwpc_ftir:847750d2f8efd094b4df,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 100h,LDPE,True
-microwpc_ftir:acb87310b512e4819b81,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 100h,LDPE,True
-microwpc_ftir:bd6158e089f3b8050ded,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 500h,LDPE,True
-microwpc_ftir:15e40c4b299c7f734a85,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 500h,LDPE,True
-microwpc_ftir:17675e7417a82c5b2c36,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 500h,LDPE,True
-microwpc_ftir:522bc8806f3298adbc85,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 1000h,LDPE,True
-microwpc_ftir:1148e7124676f62bc045,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 1000h,LDPE,True
-microwpc_ftir:b312e6cf4cededf58e1c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 1000h,LDPE,True
-microwpc_ftir:6cb1632c97d7f41c10f7,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE,HDPE,True
-microwpc_ftir:09bdc19a1666bb44fed8,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE,HDPE,True
-microwpc_ftir:6ecf370a7c7816b901af,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE,HDPE,True
-microwpc_ftir:785e4042e69333d78f3c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 100h,HDPE,True
-microwpc_ftir:9c71fb7d27e9aa10cccf,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 100h,HDPE,True
-microwpc_ftir:834849f899856cda26aa,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 100h,HDPE,True
-microwpc_ftir:343b2630088d381e9733,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 500h,HDPE,True
-microwpc_ftir:56505fdf98c733fcdda3,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 500h,HDPE,True
-microwpc_ftir:2ae1a7073455f9a5d751,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 500h,HDPE,True
-microwpc_ftir:aab2636d29448dbfbe4b,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 1000h,HDPE,True
-microwpc_ftir:d26f24567a95edde7f13,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 1000h,HDPE,True
-microwpc_ftir:b3c5e2b12c2a0e18d806,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 1000h,HDPE,True
-microwpc_ftir:c83195b52ac08499d41f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE,LDPE,True
-microwpc_ftir:73511a8bc9a460946261,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE,LDPE,True
-microwpc_ftir:296e89fc557ba9e66830,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE,LDPE,True
-microwpc_ftir:d792bd14617f52a77189,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 100h,LDPE,True
-microwpc_ftir:4d7089b2d5001cc86dc7,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 100h,LDPE,True
-microwpc_ftir:64f4103460833335f1ba,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 100h,LDPE,True
-microwpc_ftir:7f6e89de3b4a3154097c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 500h,LDPE,True
-microwpc_ftir:ff8d8886578c06afad98,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 500h,LDPE,True
-microwpc_ftir:0bc946bae43dcaee3637,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 500h,LDPE,True
-microwpc_ftir:1eda94c9c8cb0019fabb,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 1000h,LDPE,True
-microwpc_ftir:d41d760dd72359a1ed85,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 1000h,LDPE,True
-microwpc_ftir:595e6e68c31086849792,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 1000h,LDPE,True
-microwpc_ftir:a8484b43a3e8624ee67f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1,PP,True
-microwpc_ftir:0530623c267d7a5e7e2c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1,PP,True
-microwpc_ftir:e20a417af210ab871432,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1,PP,True
-microwpc_ftir:2456f47ff4c797d386d5,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 100h,PP,True
-microwpc_ftir:088b5543747e1692924d,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 100h,PP,True
-microwpc_ftir:1b2ac28c767df793a61e,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 100h,PP,True
-microwpc_ftir:6555db6d4c7444b5c2e6,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 500h,PP,True
-microwpc_ftir:ef273cb8ae1f5b4f04a5,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 500h,PP,True
-microwpc_ftir:699474f7dd932d85257d,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 500h,PP,True
-microwpc_ftir:60099b0b76eaf826e85a,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 1000h,PP,True
-microwpc_ftir:b43b877bb4c295370fe9,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 1000h,PP,True
-microwpc_ftir:ba1293ecea523fcc21d0,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 1000h,PP,True
-microwpc_ftir:ae620c3aeca07c4c0b5f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2,PP,True
-microwpc_ftir:b7917dbeba70ee4b0015,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2,PP,True
-microwpc_ftir:c2b4df5f03749de91196,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2,PP,True
-microwpc_ftir:96ae7f2e67e84b999e2f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 100h,PP,True
-microwpc_ftir:df6bd13ad68d67a4c4cb,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 100h,PP,True
-microwpc_ftir:2a673bab2c25c9f5db36,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 100h,PP,True
-microwpc_ftir:10f63c67c76ef83d6413,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 500h,PP,True
-microwpc_ftir:3e6f24bb8b01cda74d65,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 500h,PP,True
-microwpc_ftir:869350514d6fc153ebaa,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 500h,PP,True
-microwpc_ftir:7ea556843f3b868914b8,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 1000h,PP,True
-microwpc_ftir:e8a28dd2cd8ec6000538,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 1000h,PP,True
-microwpc_ftir:40f29a44fe7edfe27d8f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 1000h,PP,True
-mnhn:2f781f70a8afc84353e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200130,other polymer,True
-mnhn:deb7e80ccace40cf0771,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200131,other polymer,True
-mnhn:35d334883c2978e39829,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200132,other polymer,True
-mnhn:5a2642d6eec51af7c598,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170044,other crystalline,True
-mnhn:ecd777ec7f52fe66e073,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100001,other crystalline,True
-mnhn:a06ef15b8a3ddfe9e44b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100002,other crystalline,True
-mnhn:6941a73254435f06c2d3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100003,other crystalline,True
-mnhn:e98e4e19f8121e03e040,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100004,other crystalline,True
-mnhn:8cb01573810270cf1454,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100005,other crystalline,True
-mnhn:774e2e0fe4300a263033,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100007,other crystalline,True
-mnhn:f0296ed1dca0f9876714,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100008,other crystalline,True
-mnhn:ea5cd7601a2bc5ce1a41,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100009,other crystalline,True
-mnhn:bdd41b44aa9881ed1619,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100010,other crystalline,True
-mnhn:d79f0700adba1ed3f947,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100011,other crystalline,True
-mnhn:77d16efebe293bd44189,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150006,other crystalline,True
-mnhn:eae8b1bf4a22acd94cb9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150008,other crystalline,True
-mnhn:d8f0f27ad2db57baf9f9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100012,other crystalline,True
-mnhn:ec3fd1b5993177679c07,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100013,other crystalline,True
-mnhn:afa8440f8524d777d095,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170059,other crystalline,True
-mnhn:85ff0a5e7a5f3ea65da4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170001,TiO2 anatase,True
-mnhn:149df6077e7d66ec13d1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100014,other crystalline,True
-mnhn:b7f94c79a73ed7d9ead8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100015,other crystalline,True
-mnhn:326b96781a60bf5a82e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100016,other crystalline,True
-mnhn:80b634f865dba98784b3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100017,other crystalline,True
-mnhn:c50ebe9c4246c58b8eee,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150013,other crystalline,True
-mnhn:2b2d1b70063cca45c0b6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100018,other crystalline,True
-mnhn:841b625ff4ee74d879dd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100019,other crystalline,True
-mnhn:67115cb0fa72cc860b26,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100020,other crystalline,True
-mnhn:1e5652dc38cab7fafd22,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100021,other crystalline,True
-mnhn:11d81b7b04e84ff538e5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140024,other crystalline,True
-mnhn:9adc159dc4d925a8f0a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150023,other crystalline,True
-mnhn:b908d9410019ded98ff4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100022,other crystalline,True
-mnhn:252da177b40e7d8def63,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100023,other crystalline,True
-mnhn:bd35a9e9aa21ba162c73,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100024,other crystalline,True
-mnhn:cd7ef90c8b55edf578cb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100025,other crystalline,True
-mnhn:6b4ae57a93f6316de376,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100026,other crystalline,True
-mnhn:22e555ae350a4fc94124,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180006,other crystalline,True
-mnhn:014ac6ded0b058820366,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100027,other crystalline,True
-mnhn:d14c534ea0ea4bf42d15,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100028,other crystalline,True
-mnhn:010a522cfd494fa21647,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100029,other crystalline,True
-mnhn:8a628c284ab83b6b6046,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140002,other crystalline,True
-mnhn:c1563344468d00e4be65,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100031,other crystalline,True
-mnhn:1ac2307e8eccd8ed9ba9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100032,other crystalline,True
-mnhn:66cc335a44b1adfd34b6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100033,other crystalline,True
-mnhn:46119bb6e1d90cf80e82,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140020,other crystalline,True
-mnhn:8fcbe063db182fe7e9dc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150032,other crystalline,True
-mnhn:1d71c7f36ced2651b561,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100035,other crystalline,True
-mnhn:e4a7f476b2b03ce607e8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160005,other crystalline,True
-mnhn:5866070cbb683b0c2e64,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100038,other crystalline,True
-mnhn:1f655d38ea02e70788d7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100039,other crystalline,True
-mnhn:d2383df49fba56f07b37,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170041,other crystalline,True
-mnhn:c174dba5041f24510cb2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100040,other crystalline,True
-mnhn:383d4c0940fc59acb74c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100041,other crystalline,True
-mnhn:cd87a96af0472bf6836b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170042,other crystalline,True
-mnhn:7959b9dca69738a50041,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150002,other crystalline,True
-mnhn:118bced22a6e0103d190,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150026,other crystalline,True
-mnhn:f6acf700a88fe9dcba08,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100042,other crystalline,True
-mnhn:f625e1b2b1bf5142828a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150005,other crystalline,True
-mnhn:d1beff838f8bb1f2151d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100043,other crystalline,True
-mnhn:2ab4d10db9ec3f98704c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230001,other crystalline,True
-mnhn:6b1d9b3d4495eba3f540,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230002,other crystalline,True
-mnhn:1a5a78d9b97b1a76cd83,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230003,other crystalline,True
-mnhn:c9f2fb0cb8ebe248c23d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100045,other crystalline,True
-mnhn:fe17eb55a96ff51e4281,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140015,other crystalline,True
-mnhn:14dbcc39268f3d81176d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100047,other crystalline,True
-mnhn:986c973e63570da50aa8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170066,other crystalline,True
-mnhn:9f7f977080ee2866942b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160002,other crystalline,True
-mnhn:1a1a0aafe61db3472eff,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140027,other crystalline,True
-mnhn:f3994cb662c519ef0813,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160014,other crystalline,True
-mnhn:58020be6b61612e7b1a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100049,other crystalline,True
-mnhn:e7d91ba314b84d953bdf,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140007,other crystalline,True
-mnhn:c12bae46d2d60555fa0f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140018,calcite,True
-mnhn:6027f2cdb1f7291729a1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140005,calcite,True
-mnhn:cf0e129eeda3cc2e547a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140004,calcite,True
-mnhn:cdd6a3fb26ff56ecadc5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100050,calcite,True
-mnhn:7de81e79b41006055430,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100051,calcite,True
-mnhn:fddbb0431a0a29d78f2b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140010,calcite,True
-mnhn:e9b23d8853b4d8b92930,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170002,other crystalline,True
-mnhn:a8ee4cbe2954ec39a49b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100052,other crystalline,True
-mnhn:6e8b001657f568283c6c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100053,other crystalline,True
-mnhn:ddad3b0f5c3b66cc8249,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100054,other crystalline,True
-mnhn:58f79363e2e1f85a5d9b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170003,other crystalline,True
-mnhn:e307f92a3107127bbd17,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170004,other crystalline,True
-mnhn:3f6208a1aaf4530c9031,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100055,other crystalline,True
-mnhn:ed2a4df8158bf4326b97,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160004,other crystalline,True
-mnhn:fbdde7b931a2371c5e3c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170028,other crystalline,True
-mnhn:408071ec50e5774b5d75,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170029,other crystalline,True
-mnhn:3575d8ae374e74fb53b8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170030,other crystalline,True
-mnhn:2664990b472de7d53ff0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100245,other crystalline,True
-mnhn:f6cb6d34bffee132b3c9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100243,other crystalline,True
-mnhn:6360f2010a442ed6930f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100246,other crystalline,True
-mnhn:2c2934af76c0b51cbad2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100247,other crystalline,True
-mnhn:2570479a75c8bda32f73,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100248,other crystalline,True
-mnhn:83916d55bf1b88ea8951,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170005,other crystalline,True
-mnhn:39e40bef6b1193f5548a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180007,other crystalline,True
-mnhn:2cc5e8bc14c70b651812,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100238,other crystalline,True
-mnhn:452b521dd1c03a20cfdc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100057,other crystalline,True
-mnhn:db654320a1acbef408e4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100058,other crystalline,True
-mnhn:a5c55fc37af83a3c4536,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170006,other crystalline,True
-mnhn:4bfbdcb9216efb65c6e0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100060,other crystalline,True
-mnhn:d4816ea556a8c7986132,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100061,other crystalline,True
-mnhn:ae47d20cc6f61c5fd3cd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150020,other crystalline,True
-mnhn:b66187dee3b156c05ad9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100062,other crystalline,True
-mnhn:a41a2fb3f64ba2abe571,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170007,other crystalline,True
-mnhn:a08ea30f6741bb979fbc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100063,other crystalline,True
-mnhn:376a83a3d8fa1f608ece,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100064,other crystalline,True
-mnhn:e5f41b3475fd385e8934,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170008,other crystalline,True
-mnhn:506090b870089b1458d2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100065,other crystalline,True
-mnhn:7c0d7ebe30ebdf8f542a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180001,other crystalline,True
-mnhn:3cd63311482b1b790408,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170009,other crystalline,True
-mnhn:7e88a72e77e1c9474739,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100066,other crystalline,True
-mnhn:ced3df129140b79d449a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100067,other crystalline,True
-mnhn:1d02c96d8ff140328e31,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100068,other crystalline,True
-mnhn:a48344e6ece766debfa0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100070,other crystalline,True
-mnhn:856db17038f7f03e4b13,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100071,other crystalline,True
-mnhn:0427c04de6e80aafde8c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170010,other crystalline,True
-mnhn:604b337ef01d6092f0c4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100072,other crystalline,True
-mnhn:ad04725f33dc5df68a0c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180008,other crystalline,True
-mnhn:2c208c0ee2de36a445eb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100073,other crystalline,True
-mnhn:6af2d68fb44245817a1e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100075,other crystalline,True
-mnhn:03c9f8ca42ac69a54a60,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140014,other crystalline,True
-mnhn:e14ca5c7dbd4f9e07d12,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150031,other crystalline,True
-mnhn:0cd3130e8270ca90e72e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150036,other crystalline,True
-mnhn:5bf34ab97c51d9415cb5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100076,other crystalline,True
-mnhn:c4cb2f40a29970107128,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160009,other crystalline,True
-mnhn:b917c958137ad010d59e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100077,other crystalline,True
-mnhn:b389f04b5c78c62e5f95,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150003,other crystalline,True
-mnhn:2362848600ef5a7e7aad,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160007,other crystalline,True
-mnhn:fed3bc8f4d7a4de1df01,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170011,other crystalline,True
-mnhn:b7033664d54fe8aa8fd0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100078,other crystalline,True
-mnhn:de6cae47722fd23e00d2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140013,other crystalline,True
-mnhn:61c61a93bc15b31a3494,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100079,other crystalline,True
-mnhn:99b676de9a209fc918db,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100080,other crystalline,True
-mnhn:cfa26cc7468cfc7ffe99,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170012,other crystalline,True
-mnhn:f9bfd6a19e469c6b82dc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230004,other crystalline,True
-mnhn:abadff89982b67a9fde0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150062,other crystalline,True
-mnhn:39b8b1cb4aee9ea00989,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100081,other crystalline,True
-mnhn:25661543aea1304d0bd3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100082,other crystalline,True
-mnhn:c74956fc683a4cd00102,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140003,other crystalline,True
-mnhn:35c28bbce19ba11e70ce,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100084,iron oxide,True
-mnhn:a90d3feafbfe8210b349,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100085,iron oxide,True
-mnhn:9485ed1790e1ec01a41d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150061,iron oxide,True
-mnhn:307a1847224858b8b879,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170013,iron oxide,True
-mnhn:8709d58a697400de3726,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100087,other crystalline,True
-mnhn:91f95de8622845f3928e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100089,other crystalline,True
-mnhn:2a0adf3fd08e359744b3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100090,other crystalline,True
-mnhn:539d7fc05c470c7b27d7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140023,other crystalline,True
-mnhn:cfaa0016818c9484eba4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100091,other crystalline,True
-mnhn:83fd839dce5103744b74,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100092,other crystalline,True
-mnhn:20abe3b7e895e047700f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100093,other crystalline,True
-mnhn:183fd68ace011e62dd5c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150011,other crystalline,True
-mnhn:b4a7c0fbd8e679bd300b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100094,other crystalline,True
-mnhn:af70d11044f32132ac20,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140016,other crystalline,True
-mnhn:9514e1bda779e6efc001,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100095,other crystalline,True
-mnhn:0d1b8a706b759936c8a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100096,iron oxide,True
-mnhn:6e2e45ff70b6750515af,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100097,iron oxide,True
-mnhn:ae863a86208d2e04bc72,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100098,iron oxide,True
-mnhn:7943ad2173fd7a281bc3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100100,other crystalline,True
-mnhn:347f5486646b4b280127,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170058,other crystalline,True
-mnhn:c5e54dbcb0ea2173acf4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100101,other crystalline,True
-mnhn:ef0421bc2d27ecf8a982,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100102,other crystalline,True
-mnhn:7543ddd216c763b3f254,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100103,other crystalline,True
-mnhn:801db92bdc34cdc2945b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150027,other crystalline,True
-mnhn:458c7b3ffaeaca8e9eae,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100104,other crystalline,True
-mnhn:da87840b1f33c3da5689,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170014,other crystalline,True
-mnhn:46d203075548a550b10a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100106,other crystalline,True
-mnhn:5a2ddf782b00cbdad459,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100107,other crystalline,True
-mnhn:9efad89ec7820ad7e4ba,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100108,other crystalline,True
-mnhn:03c502dd70669d8ced2d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100099,other crystalline,True
-mnhn:377197d33e64cd95f1d8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100109,other crystalline,True
-mnhn:309995321b59627020f2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100110,other crystalline,True
-mnhn:7acb21e9bf35c93aa482,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100111,other crystalline,True
-mnhn:0fc9cd5a4785f4be7806,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170015,other crystalline,True
-mnhn:6831d1098ffec27e018c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100113,other crystalline,True
-mnhn:ffcf97f191dab4c2cf44,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100115,other crystalline,True
-mnhn:161988aa2aaa9e7c18bd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100116,other crystalline,True
-mnhn:0de7e4db45456f62ea71,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100112,other crystalline,True
-mnhn:3074b3da61937c5af4fb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100114,other crystalline,True
-mnhn:a3024ca3391a5a034e43,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100117,other crystalline,True
-mnhn:3517bc16408efa7f16e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100118,other crystalline,True
-mnhn:2172e5253da42bac8158,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100119,other crystalline,True
-mnhn:fb57a29a09257d27fb32,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150010,other crystalline,True
-mnhn:6bbffbc329f12dbf07d1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150016,other crystalline,True
-mnhn:401b6715f6b0d8172096,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150017,other crystalline,True
-mnhn:9cbae0e1ffc89f4413ac,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150018,other crystalline,True
-mnhn:3f27095e75300005d53e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100074,other crystalline,True
-mnhn:81c3afe6841793eb42e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100120,other crystalline,True
-mnhn:113b6d97ebf7389197b8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100121,other crystalline,True
-mnhn:a606c60b0a3f181d6242,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100122,other crystalline,True
-mnhn:46a0f118a85262f74909,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100123,other crystalline,True
-mnhn:5a2e47f7dee4499a8350,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170061,other crystalline,True
-mnhn:08cf01a6ad39dcdf9854,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100124,other crystalline,True
-mnhn:9f49ca0aad6736b3bee8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160001,other crystalline,True
-mnhn:662499af76c24ee8acdd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200001,other crystalline,True
-mnhn:d2d1d97979765be17fb4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200002,other crystalline,True
-mnhn:d77588f1e4200a52c9f8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170054,iron oxide,True
-mnhn:88a8b8c4175e5afbeee1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100128,other crystalline,True
-mnhn:49a441d8370ac1346712,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170062,other crystalline,True
-mnhn:00dee92404bbacf4a12d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150060,other crystalline,True
-mnhn:f21b5995563e142fcb83,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100129,other crystalline,True
-mnhn:1f3e1de3611659579f62,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200003,other crystalline,True
-mnhn:82ba656721ddcd90ef76,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140019,iron oxide,True
-mnhn:3f6d9d3f5fcb6cc4e862,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150035,other crystalline,True
-mnhn:f3d6d76c3c5b8ad2357f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100130,iron oxide,True
-mnhn:7291cfdb54ac37e68093,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100131,iron oxide,True
-mnhn:b38d7eee1cc49f60701d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170016,iron oxide,True
-mnhn:5beb3cfdb9fa5d534966,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150064,other crystalline,True
-mnhn:c04e6f160ed1ac027710,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100134,other crystalline,True
-mnhn:4c6281ceca6467544fca,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100136,other crystalline,True
-mnhn:772b3f1c841f9b97d7d2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170017,other crystalline,True
-mnhn:50256d583c763ac020bb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140028,other crystalline,True
-mnhn:778b13005516d7ca6a3a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100138,other crystalline,True
-mnhn:93aa8efc2e00d3f63120,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100139,other crystalline,True
-mnhn:86c0ea030fb9e18d3965,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100140,other crystalline,True
-mnhn:08212a1af45df9704361,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100141,other crystalline,True
-mnhn:ca75416c3ee59651435f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100142,other crystalline,True
-mnhn:1857da57ce6d72fe4878,test,mnhn,mnhn,Vector 22 Bruker ATR (MNHN),mnhn/240050,other crystalline,True
-mnhn:6b04d58120f84fcd39b7,test,mnhn,mnhn,Vector 22 Bruker ATR (MNHN),mnhn/240049,other crystalline,True
-mnhn:628f9038b886df9958d5,test,mnhn,mnhn,Vector 22 Bruker ATR (MNHN),mnhn/240047,other crystalline,True
-mnhn:f77e4e58b899a2a78f58,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100143,other crystalline,True
-mnhn:f1641da13b86117e29ef,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140022,other crystalline,True
-mnhn:117c58695318c748c418,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100145,other crystalline,True
-mnhn:29f367560f06bcc13273,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100146,other crystalline,True
-mnhn:08e00e75493776f2040c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100147,other crystalline,True
-mnhn:6de62f2b9676f2471c6a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100149,other crystalline,True
-mnhn:9bf89bbf7a27f510b411,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140017,other crystalline,True
-mnhn:366eb8c48854eb23b22d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170060,other crystalline,True
-mnhn:bf6e9e88fb293d283d76,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100150,other crystalline,True
-mnhn:72db2a5024d084465c1e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140012,other crystalline,True
-mnhn:6e6e59d3615dbd4e8c03,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100152,other crystalline,True
-mnhn:09fa5cfe6741c79874a6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100153,other crystalline,True
-mnhn:f141e9b4da92bc18a90d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100155,other crystalline,True
-mnhn:c0eebe70958554082bac,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100156,other crystalline,True
-mnhn:1c0e3b85ba1ecfa8dc98,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100158,other crystalline,True
-mnhn:74ff567a21f91b9d621e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100159,other crystalline,True
-mnhn:23aa6ccbcc362e229c02,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100160,other crystalline,True
-mnhn:03614b876521b3005fdf,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100161,other crystalline,True
-mnhn:8b8738c0a1248ba4a236,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100162,other crystalline,True
-mnhn:f7e16c6794629fad9602,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100163,other crystalline,True
-mnhn:25c9ad13351cbdb9f4b9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100164,other crystalline,True
-mnhn:a850095c4139ff84fd73,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160013,other crystalline,True
-mnhn:0102933821c70b2145e7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100165,other crystalline,True
-mnhn:c25743e779c974f37525,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100166,other crystalline,True
-mnhn:cc7e33f11eec6e26c743,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100167,other crystalline,True
-mnhn:722c5e12025e2c16432b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100168,other crystalline,True
-mnhn:233482308db4b6594c4d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170063,other crystalline,True
-mnhn:b0cf0a8d3c9a8df91e20,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100169,other crystalline,True
-mnhn:5a7f8f09f96f52b42101,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100240,other crystalline,True
-mnhn:1da8e8aa9ce211845b1a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100171,other crystalline,True
-mnhn:40920ebd87686e292113,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100170,other crystalline,True
-mnhn:894c8f93d67e3d31f10c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170019,other crystalline,True
-mnhn:f1a3cbe5f5cce06a84db,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100172,other crystalline,True
-mnhn:984d33595cc42934b469,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100173,other crystalline,True
-mnhn:d452e7d8d231be64a572,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100174,other crystalline,True
-mnhn:4feb61c09f6b8a87761f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150019,other crystalline,True
-mnhn:dcaecad5b68f9300aab1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100175,other crystalline,True
-mnhn:fbf1acd97bd0f5567ddb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100176,other crystalline,True
-mnhn:c8f846a84e4c279097ca,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140001,other crystalline,True
-mnhn:567829a7337d6238541a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150037,other crystalline,True
-mnhn:661a2867ac97953db888,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170020,other crystalline,True
-mnhn:0faf0cc9c623cd709df8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100177,other crystalline,True
-mnhn:5f72c0e73f9a661dba6d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100178,other crystalline,True
-mnhn:b63a8d625dc8803992a5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100179,other crystalline,True
-mnhn:8f6dec7617d7a0cb7c2d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100180,other crystalline,True
-mnhn:f44f91e9a875c7b1556f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100181,other crystalline,True
-mnhn:9a1a95c0b8183235a86a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100182,other crystalline,True
-mnhn:5436db38693eba7821e7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100183,other crystalline,True
-mnhn:ab75d56f55b0a8e10d4f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100184,other crystalline,True
-mnhn:0e01b3c75d8e42e1a1dd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170021,other crystalline,True
-mnhn:effe69ab8cd3e3dde2a1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100185,quartz,True
-mnhn:90d7e39d3302fbc1ef51,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150028,quartz,True
-mnhn:4309326cfb86b94cefee,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160006,quartz,True
-mnhn:1ae7220aad1ebf5131fa,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100186,other crystalline,True
-mnhn:beb034ef096244ba520b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100187,other crystalline,True
-mnhn:79526c4800fa328af4ac,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100188,other crystalline,True
-mnhn:164185f10c32ac2bca8a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100189,TiO2 rutile,True
-mnhn:4dbc73b7b39953166dc6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150030,TiO2 rutile,True
-mnhn:fe2bdd7bf4d1a312bdbb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100190,other crystalline,True
-mnhn:43ec8841dc7da693221f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100191,other crystalline,True
-mnhn:be9223e8824945852c89,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100192,other crystalline,True
-mnhn:193f6179d8d147fe52ad,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170056,other crystalline,True
-mnhn:8389d14d132ba6383e4c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100193,other crystalline,True
-mnhn:9b03c255ae0924619441,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170065,other crystalline,True
-mnhn:c6a6d083fe3283251c1e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100194,other crystalline,True
-mnhn:29a934a390e486910f40,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170023,other crystalline,True
-mnhn:553aadd22c483a8e7aaa,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100198,other crystalline,True
-mnhn:c19dbcaa54aa88fda6a8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150033,other crystalline,True
-mnhn:848fadfad22d50c79cb4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100200,other crystalline,True
-mnhn:459d81e62edf0b014106,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100201,other crystalline,True
-mnhn:e198c23f53f4b7445f3f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170024,other crystalline,True
-mnhn:252edc94523633e1f31f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100202,other crystalline,True
-mnhn:ecc45a70a0b37fb4e5bc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100203,other crystalline,True
-mnhn:245d6e323cdde7d96831,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100204,other crystalline,True
-mnhn:df13c3ecc04f83ac1d16,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170067,other crystalline,True
-mnhn:089e607867811bc6eef3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100205,other crystalline,True
-mnhn:b67d16a1cabd5c66bf71,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140025,other crystalline,True
-mnhn:7229df65ff3c18a1ad62,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100206,talc,True
-mnhn:fdecfd36658603fdccf7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100207,talc,True
-mnhn:3060243e1cfce172429e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140021,other crystalline,True
-mnhn:64acdd79e8234642245a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170027,other crystalline,True
-mnhn:3e2dc432f09e76ddd32a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140026,other crystalline,True
-mnhn:9fe661b0aa156ef05481,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100209,other crystalline,True
-mnhn:b510aad83a8a13fc2f41,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140011,other crystalline,True
-mnhn:eb4364f523fbeb5df33f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100210,other crystalline,True
-mnhn:21ba875dafef4cac167a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100211,other crystalline,True
-mnhn:9eccb6892d478af4bf6b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100212,other crystalline,True
-mnhn:6814aa7fe95848a51ca0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100213,other crystalline,True
-mnhn:6e09a05c914070ba86f9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100216,other crystalline,True
-mnhn:0e5c0900026548ddeabc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100217,other crystalline,True
-mnhn:2a1c64b840382d9e5fbe,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100218,other crystalline,True
-mnhn:ea21aa577ab870bd87d1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150024,other crystalline,True
-mnhn:f45291144ca0c6c9be8a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100219,other crystalline,True
-mnhn:710458dc51886a6a7c21,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140009,other crystalline,True
-mnhn:26e1c1845505b8d1bca2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100220,other crystalline,True
-mnhn:a0d8f5815bd75437103a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100221,other crystalline,True
-mnhn:ffabd4c8a61d608537da,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100222,other crystalline,True
-mnhn:23bda5c1b203d020feb2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100223,other crystalline,True
-mnhn:27fc7ce75727389289ab,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100224,other crystalline,True
-mnhn:320c939e08b673965505,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100226,other crystalline,True
-mnhn:8e2cc63ca411ad99aeaa,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100227,other crystalline,True
-mnhn:2720fc446ed5e4e682f4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100225,other crystalline,True
-mnhn:70d8daf73b0fb80e0681,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100228,other crystalline,True
-mnhn:bef2525a573a899a51a7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100229,other crystalline,True
-mnhn:ff745af4dd1078e7bb56,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100230,other crystalline,True
-mnhn:9c65d82ed571cbe4ea48,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100231,other crystalline,True
-mnhn:b3eb1f1e6d00a78d51d7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100232,other crystalline,True
-mnhn:83e405bfe681d710d6f8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100241,other crystalline,True
-mnhn:6df345f1b957c04ab59b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100233,other crystalline,True
-mnhn:78cbe13b5519e6e1bd33,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100234,other crystalline,True
-mnhn:0d9dbfe8481b38cc99b4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100235,other crystalline,True
-mnhn:b4e9eff9b08b2c4983b6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100236,other crystalline,True
-mnhn:5d63124ec92acee747a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100237,other crystalline,True
-mnhn:7064c65c8239b9a7443a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200127,other polymer,True
-mnhn:78c8c6f071dea3abcd81,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200128,other polymer,True
-mnhn:07fac2282d87dbb5bf3e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200129,other polymer,True
-mnhn:31a29a06a95be7b50d57,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200067,epoxy,True
+ftir_prezero:3af164869751d4e7355e,test,ftir_prezero,ftir_prezero,"ATR-FTIR, model not stated (PreZero recyclate study)",ftir_prezero/Hifax,other polymer,False
+hdpe_waste:24ffb32eadda12665b56,test,hdpe_waste,hdpe_waste,"FTIR, model not stated (Subtech polyolefin waste study)",hdpe_waste/recycled product,HDPE,True
+hips_yogurt:31b74f1d07e05a5396bc,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPSv,PS,True
+hips_yogurt:70a7765f24ba941e3d6d,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-Y30,PS,True
+hips_yogurt:922c344776a8838c3c7f,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-Y40,PS,True
+hips_yogurt:ed4e865c5742ec3f614d,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-Y50,PS,True
+hips_yogurt:eb6ed225107b0136588e,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-RP-30,PS,True
+hips_yogurt:4733e65ca5f09e96b236,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-RP-40,PS,True
+hips_yogurt:e74afebd24dde3fa8080,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-RP-50,PS,True
+hips_yogurt:11210453da63b57570b8,train,hips_yogurt,hips_yogurt,"FTIR, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-RP-100,PS,True
+microwpc_ftir:2a00b90a3d749b1f7171,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE,LDPE,False
+microwpc_ftir:55222d57257ff3ef312b,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE,LDPE,False
+microwpc_ftir:2a6ce54a359249b2b69b,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE,LDPE,False
+microwpc_ftir:6021bd994fd7043d9507,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 100h,LDPE,False
+microwpc_ftir:847750d2f8efd094b4df,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 100h,LDPE,False
+microwpc_ftir:acb87310b512e4819b81,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 100h,LDPE,False
+microwpc_ftir:bd6158e089f3b8050ded,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 500h,LDPE,False
+microwpc_ftir:15e40c4b299c7f734a85,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 500h,LDPE,False
+microwpc_ftir:17675e7417a82c5b2c36,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 500h,LDPE,False
+microwpc_ftir:522bc8806f3298adbc85,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 1000h,LDPE,False
+microwpc_ftir:1148e7124676f62bc045,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 1000h,LDPE,False
+microwpc_ftir:b312e6cf4cededf58e1c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LDPE 1000h,LDPE,False
+microwpc_ftir:6cb1632c97d7f41c10f7,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE,HDPE,False
+microwpc_ftir:09bdc19a1666bb44fed8,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE,HDPE,False
+microwpc_ftir:6ecf370a7c7816b901af,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE,HDPE,False
+microwpc_ftir:785e4042e69333d78f3c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 100h,HDPE,False
+microwpc_ftir:9c71fb7d27e9aa10cccf,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 100h,HDPE,False
+microwpc_ftir:834849f899856cda26aa,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 100h,HDPE,False
+microwpc_ftir:343b2630088d381e9733,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 500h,HDPE,False
+microwpc_ftir:56505fdf98c733fcdda3,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 500h,HDPE,False
+microwpc_ftir:2ae1a7073455f9a5d751,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 500h,HDPE,False
+microwpc_ftir:aab2636d29448dbfbe4b,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 1000h,HDPE,False
+microwpc_ftir:d26f24567a95edde7f13,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 1000h,HDPE,False
+microwpc_ftir:b3c5e2b12c2a0e18d806,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/HDPE 1000h,HDPE,False
+microwpc_ftir:c83195b52ac08499d41f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE,LDPE,False
+microwpc_ftir:73511a8bc9a460946261,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE,LDPE,False
+microwpc_ftir:296e89fc557ba9e66830,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE,LDPE,False
+microwpc_ftir:d792bd14617f52a77189,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 100h,LDPE,False
+microwpc_ftir:4d7089b2d5001cc86dc7,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 100h,LDPE,False
+microwpc_ftir:64f4103460833335f1ba,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 100h,LDPE,False
+microwpc_ftir:7f6e89de3b4a3154097c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 500h,LDPE,False
+microwpc_ftir:ff8d8886578c06afad98,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 500h,LDPE,False
+microwpc_ftir:0bc946bae43dcaee3637,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 500h,LDPE,False
+microwpc_ftir:1eda94c9c8cb0019fabb,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 1000h,LDPE,False
+microwpc_ftir:d41d760dd72359a1ed85,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 1000h,LDPE,False
+microwpc_ftir:595e6e68c31086849792,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/LLDPE 1000h,LDPE,False
+microwpc_ftir:a8484b43a3e8624ee67f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1,PP,False
+microwpc_ftir:0530623c267d7a5e7e2c,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1,PP,False
+microwpc_ftir:e20a417af210ab871432,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1,PP,False
+microwpc_ftir:2456f47ff4c797d386d5,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 100h,PP,False
+microwpc_ftir:088b5543747e1692924d,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 100h,PP,False
+microwpc_ftir:1b2ac28c767df793a61e,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 100h,PP,False
+microwpc_ftir:6555db6d4c7444b5c2e6,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 500h,PP,False
+microwpc_ftir:ef273cb8ae1f5b4f04a5,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 500h,PP,False
+microwpc_ftir:699474f7dd932d85257d,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 500h,PP,False
+microwpc_ftir:60099b0b76eaf826e85a,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 1000h,PP,False
+microwpc_ftir:b43b877bb4c295370fe9,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 1000h,PP,False
+microwpc_ftir:ba1293ecea523fcc21d0,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP1 1000h,PP,False
+microwpc_ftir:ae620c3aeca07c4c0b5f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2,PP,False
+microwpc_ftir:b7917dbeba70ee4b0015,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2,PP,False
+microwpc_ftir:c2b4df5f03749de91196,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2,PP,False
+microwpc_ftir:96ae7f2e67e84b999e2f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 100h,PP,False
+microwpc_ftir:df6bd13ad68d67a4c4cb,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 100h,PP,False
+microwpc_ftir:2a673bab2c25c9f5db36,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 100h,PP,False
+microwpc_ftir:10f63c67c76ef83d6413,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 500h,PP,False
+microwpc_ftir:3e6f24bb8b01cda74d65,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 500h,PP,False
+microwpc_ftir:869350514d6fc153ebaa,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 500h,PP,False
+microwpc_ftir:7ea556843f3b868914b8,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 1000h,PP,False
+microwpc_ftir:e8a28dd2cd8ec6000538,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 1000h,PP,False
+microwpc_ftir:40f29a44fe7edfe27d8f,validation,microwpc_ftir,microwpc_ftir,"ATR-FTIR, model not stated (MicroWPC project)",microwpc_ftir/PP2 1000h,PP,False
+mnhn:2f781f70a8afc84353e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200130,other polymer,False
+mnhn:deb7e80ccace40cf0771,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200131,other polymer,False
+mnhn:35d334883c2978e39829,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200132,other polymer,False
+mnhn:5a2642d6eec51af7c598,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170044,other crystalline,False
+mnhn:ecd777ec7f52fe66e073,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100001,other crystalline,False
+mnhn:a06ef15b8a3ddfe9e44b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100002,other crystalline,False
+mnhn:6941a73254435f06c2d3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100003,other crystalline,False
+mnhn:e98e4e19f8121e03e040,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100004,other crystalline,False
+mnhn:8cb01573810270cf1454,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100005,other crystalline,False
+mnhn:774e2e0fe4300a263033,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100007,other crystalline,False
+mnhn:f0296ed1dca0f9876714,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100008,other crystalline,False
+mnhn:ea5cd7601a2bc5ce1a41,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100009,other crystalline,False
+mnhn:bdd41b44aa9881ed1619,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100010,other crystalline,False
+mnhn:d79f0700adba1ed3f947,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100011,other crystalline,False
+mnhn:77d16efebe293bd44189,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150006,other crystalline,False
+mnhn:eae8b1bf4a22acd94cb9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150008,other crystalline,False
+mnhn:d8f0f27ad2db57baf9f9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100012,other crystalline,False
+mnhn:ec3fd1b5993177679c07,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100013,other crystalline,False
+mnhn:afa8440f8524d777d095,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170059,other crystalline,False
+mnhn:85ff0a5e7a5f3ea65da4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170001,TiO2 anatase,False
+mnhn:149df6077e7d66ec13d1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100014,other crystalline,False
+mnhn:b7f94c79a73ed7d9ead8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100015,other crystalline,False
+mnhn:326b96781a60bf5a82e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100016,other crystalline,False
+mnhn:80b634f865dba98784b3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100017,other crystalline,False
+mnhn:c50ebe9c4246c58b8eee,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150013,other crystalline,False
+mnhn:2b2d1b70063cca45c0b6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100018,other crystalline,False
+mnhn:841b625ff4ee74d879dd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100019,other crystalline,False
+mnhn:67115cb0fa72cc860b26,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100020,other crystalline,False
+mnhn:1e5652dc38cab7fafd22,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100021,other crystalline,False
+mnhn:11d81b7b04e84ff538e5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140024,other crystalline,False
+mnhn:9adc159dc4d925a8f0a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150023,other crystalline,False
+mnhn:b908d9410019ded98ff4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100022,other crystalline,False
+mnhn:252da177b40e7d8def63,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100023,other crystalline,False
+mnhn:bd35a9e9aa21ba162c73,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100024,other crystalline,False
+mnhn:cd7ef90c8b55edf578cb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100025,other crystalline,False
+mnhn:6b4ae57a93f6316de376,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100026,other crystalline,False
+mnhn:22e555ae350a4fc94124,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180006,other crystalline,False
+mnhn:014ac6ded0b058820366,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100027,other crystalline,False
+mnhn:d14c534ea0ea4bf42d15,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100028,other crystalline,False
+mnhn:010a522cfd494fa21647,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100029,other crystalline,False
+mnhn:8a628c284ab83b6b6046,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140002,other crystalline,False
+mnhn:c1563344468d00e4be65,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100031,other crystalline,False
+mnhn:1ac2307e8eccd8ed9ba9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100032,other crystalline,False
+mnhn:66cc335a44b1adfd34b6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100033,other crystalline,False
+mnhn:46119bb6e1d90cf80e82,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140020,other crystalline,False
+mnhn:8fcbe063db182fe7e9dc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150032,other crystalline,False
+mnhn:1d71c7f36ced2651b561,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100035,other crystalline,False
+mnhn:e4a7f476b2b03ce607e8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160005,other crystalline,False
+mnhn:5866070cbb683b0c2e64,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100038,other crystalline,False
+mnhn:1f655d38ea02e70788d7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100039,other crystalline,False
+mnhn:d2383df49fba56f07b37,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170041,other crystalline,False
+mnhn:c174dba5041f24510cb2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100040,other crystalline,False
+mnhn:383d4c0940fc59acb74c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100041,other crystalline,False
+mnhn:cd87a96af0472bf6836b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170042,other crystalline,False
+mnhn:7959b9dca69738a50041,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150002,other crystalline,False
+mnhn:118bced22a6e0103d190,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150026,other crystalline,False
+mnhn:f6acf700a88fe9dcba08,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100042,other crystalline,False
+mnhn:f625e1b2b1bf5142828a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150005,other crystalline,False
+mnhn:d1beff838f8bb1f2151d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100043,other crystalline,False
+mnhn:2ab4d10db9ec3f98704c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230001,other crystalline,False
+mnhn:6b1d9b3d4495eba3f540,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230002,other crystalline,False
+mnhn:1a5a78d9b97b1a76cd83,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230003,other crystalline,False
+mnhn:c9f2fb0cb8ebe248c23d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100045,other crystalline,False
+mnhn:fe17eb55a96ff51e4281,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140015,other crystalline,False
+mnhn:14dbcc39268f3d81176d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100047,other crystalline,False
+mnhn:986c973e63570da50aa8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170066,other crystalline,False
+mnhn:9f7f977080ee2866942b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160002,other crystalline,False
+mnhn:1a1a0aafe61db3472eff,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140027,other crystalline,False
+mnhn:f3994cb662c519ef0813,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160014,other crystalline,False
+mnhn:58020be6b61612e7b1a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100049,other crystalline,False
+mnhn:e7d91ba314b84d953bdf,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140007,other crystalline,False
+mnhn:c12bae46d2d60555fa0f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140018,calcite,False
+mnhn:6027f2cdb1f7291729a1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140005,calcite,False
+mnhn:cf0e129eeda3cc2e547a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140004,calcite,False
+mnhn:cdd6a3fb26ff56ecadc5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100050,calcite,False
+mnhn:7de81e79b41006055430,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100051,calcite,False
+mnhn:fddbb0431a0a29d78f2b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140010,calcite,False
+mnhn:e9b23d8853b4d8b92930,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170002,other crystalline,False
+mnhn:a8ee4cbe2954ec39a49b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100052,other crystalline,False
+mnhn:6e8b001657f568283c6c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100053,other crystalline,False
+mnhn:ddad3b0f5c3b66cc8249,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100054,other crystalline,False
+mnhn:58f79363e2e1f85a5d9b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170003,other crystalline,False
+mnhn:e307f92a3107127bbd17,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170004,other crystalline,False
+mnhn:3f6208a1aaf4530c9031,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100055,other crystalline,False
+mnhn:ed2a4df8158bf4326b97,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160004,other crystalline,False
+mnhn:fbdde7b931a2371c5e3c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170028,other crystalline,False
+mnhn:408071ec50e5774b5d75,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170029,other crystalline,False
+mnhn:3575d8ae374e74fb53b8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170030,other crystalline,False
+mnhn:2664990b472de7d53ff0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100245,other crystalline,False
+mnhn:f6cb6d34bffee132b3c9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100243,other crystalline,False
+mnhn:6360f2010a442ed6930f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100246,other crystalline,False
+mnhn:2c2934af76c0b51cbad2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100247,other crystalline,False
+mnhn:2570479a75c8bda32f73,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100248,other crystalline,False
+mnhn:83916d55bf1b88ea8951,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170005,other crystalline,False
+mnhn:39e40bef6b1193f5548a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180007,other crystalline,False
+mnhn:2cc5e8bc14c70b651812,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100238,other crystalline,False
+mnhn:452b521dd1c03a20cfdc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100057,other crystalline,False
+mnhn:db654320a1acbef408e4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100058,other crystalline,False
+mnhn:a5c55fc37af83a3c4536,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170006,other crystalline,False
+mnhn:4bfbdcb9216efb65c6e0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100060,other crystalline,False
+mnhn:d4816ea556a8c7986132,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100061,other crystalline,False
+mnhn:ae47d20cc6f61c5fd3cd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150020,other crystalline,False
+mnhn:b66187dee3b156c05ad9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100062,other crystalline,False
+mnhn:a41a2fb3f64ba2abe571,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170007,other crystalline,False
+mnhn:a08ea30f6741bb979fbc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100063,other crystalline,False
+mnhn:376a83a3d8fa1f608ece,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100064,other crystalline,False
+mnhn:e5f41b3475fd385e8934,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170008,other crystalline,False
+mnhn:506090b870089b1458d2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100065,other crystalline,False
+mnhn:7c0d7ebe30ebdf8f542a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180001,other crystalline,False
+mnhn:3cd63311482b1b790408,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170009,other crystalline,False
+mnhn:7e88a72e77e1c9474739,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100066,other crystalline,False
+mnhn:ced3df129140b79d449a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100067,other crystalline,False
+mnhn:1d02c96d8ff140328e31,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100068,other crystalline,False
+mnhn:a48344e6ece766debfa0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100070,other crystalline,False
+mnhn:856db17038f7f03e4b13,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100071,other crystalline,False
+mnhn:0427c04de6e80aafde8c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170010,other crystalline,False
+mnhn:604b337ef01d6092f0c4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100072,other crystalline,False
+mnhn:ad04725f33dc5df68a0c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/180008,other crystalline,False
+mnhn:2c208c0ee2de36a445eb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100073,other crystalline,False
+mnhn:6af2d68fb44245817a1e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100075,other crystalline,False
+mnhn:03c9f8ca42ac69a54a60,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140014,other crystalline,False
+mnhn:e14ca5c7dbd4f9e07d12,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150031,other crystalline,False
+mnhn:0cd3130e8270ca90e72e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150036,other crystalline,False
+mnhn:5bf34ab97c51d9415cb5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100076,other crystalline,False
+mnhn:c4cb2f40a29970107128,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160009,other crystalline,False
+mnhn:b917c958137ad010d59e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100077,other crystalline,False
+mnhn:b389f04b5c78c62e5f95,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150003,other crystalline,False
+mnhn:2362848600ef5a7e7aad,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160007,other crystalline,False
+mnhn:fed3bc8f4d7a4de1df01,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170011,other crystalline,False
+mnhn:b7033664d54fe8aa8fd0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100078,other crystalline,False
+mnhn:de6cae47722fd23e00d2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140013,other crystalline,False
+mnhn:61c61a93bc15b31a3494,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100079,other crystalline,False
+mnhn:99b676de9a209fc918db,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100080,other crystalline,False
+mnhn:cfa26cc7468cfc7ffe99,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170012,other crystalline,False
+mnhn:f9bfd6a19e469c6b82dc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/230004,other crystalline,False
+mnhn:abadff89982b67a9fde0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150062,other crystalline,False
+mnhn:39b8b1cb4aee9ea00989,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100081,other crystalline,False
+mnhn:25661543aea1304d0bd3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100082,other crystalline,False
+mnhn:c74956fc683a4cd00102,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140003,other crystalline,False
+mnhn:35c28bbce19ba11e70ce,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100084,iron oxide,False
+mnhn:a90d3feafbfe8210b349,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100085,iron oxide,False
+mnhn:9485ed1790e1ec01a41d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150061,iron oxide,False
+mnhn:307a1847224858b8b879,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170013,iron oxide,False
+mnhn:8709d58a697400de3726,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100087,other crystalline,False
+mnhn:91f95de8622845f3928e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100089,other crystalline,False
+mnhn:2a0adf3fd08e359744b3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100090,other crystalline,False
+mnhn:539d7fc05c470c7b27d7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140023,other crystalline,False
+mnhn:cfaa0016818c9484eba4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100091,other crystalline,False
+mnhn:83fd839dce5103744b74,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100092,other crystalline,False
+mnhn:20abe3b7e895e047700f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100093,other crystalline,False
+mnhn:183fd68ace011e62dd5c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150011,other crystalline,False
+mnhn:b4a7c0fbd8e679bd300b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100094,other crystalline,False
+mnhn:af70d11044f32132ac20,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140016,other crystalline,False
+mnhn:9514e1bda779e6efc001,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100095,other crystalline,False
+mnhn:0d1b8a706b759936c8a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100096,iron oxide,False
+mnhn:6e2e45ff70b6750515af,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100097,iron oxide,False
+mnhn:ae863a86208d2e04bc72,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100098,iron oxide,False
+mnhn:7943ad2173fd7a281bc3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100100,other crystalline,False
+mnhn:347f5486646b4b280127,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170058,other crystalline,False
+mnhn:c5e54dbcb0ea2173acf4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100101,other crystalline,False
+mnhn:ef0421bc2d27ecf8a982,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100102,other crystalline,False
+mnhn:7543ddd216c763b3f254,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100103,other crystalline,False
+mnhn:801db92bdc34cdc2945b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150027,other crystalline,False
+mnhn:458c7b3ffaeaca8e9eae,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100104,other crystalline,False
+mnhn:da87840b1f33c3da5689,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170014,other crystalline,False
+mnhn:46d203075548a550b10a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100106,other crystalline,False
+mnhn:5a2ddf782b00cbdad459,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100107,other crystalline,False
+mnhn:9efad89ec7820ad7e4ba,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100108,other crystalline,False
+mnhn:03c502dd70669d8ced2d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100099,other crystalline,False
+mnhn:377197d33e64cd95f1d8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100109,other crystalline,False
+mnhn:309995321b59627020f2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100110,other crystalline,False
+mnhn:7acb21e9bf35c93aa482,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100111,other crystalline,False
+mnhn:0fc9cd5a4785f4be7806,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170015,other crystalline,False
+mnhn:6831d1098ffec27e018c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100113,other crystalline,False
+mnhn:ffcf97f191dab4c2cf44,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100115,other crystalline,False
+mnhn:161988aa2aaa9e7c18bd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100116,other crystalline,False
+mnhn:0de7e4db45456f62ea71,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100112,other crystalline,False
+mnhn:3074b3da61937c5af4fb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100114,other crystalline,False
+mnhn:a3024ca3391a5a034e43,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100117,other crystalline,False
+mnhn:3517bc16408efa7f16e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100118,other crystalline,False
+mnhn:2172e5253da42bac8158,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100119,other crystalline,False
+mnhn:fb57a29a09257d27fb32,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150010,other crystalline,False
+mnhn:6bbffbc329f12dbf07d1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150016,other crystalline,False
+mnhn:401b6715f6b0d8172096,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150017,other crystalline,False
+mnhn:9cbae0e1ffc89f4413ac,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150018,other crystalline,False
+mnhn:3f27095e75300005d53e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100074,other crystalline,False
+mnhn:81c3afe6841793eb42e9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100120,other crystalline,False
+mnhn:113b6d97ebf7389197b8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100121,other crystalline,False
+mnhn:a606c60b0a3f181d6242,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100122,other crystalline,False
+mnhn:46a0f118a85262f74909,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100123,other crystalline,False
+mnhn:5a2e47f7dee4499a8350,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170061,other crystalline,False
+mnhn:08cf01a6ad39dcdf9854,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100124,other crystalline,False
+mnhn:9f49ca0aad6736b3bee8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160001,other crystalline,False
+mnhn:662499af76c24ee8acdd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200001,other crystalline,False
+mnhn:d2d1d97979765be17fb4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200002,other crystalline,False
+mnhn:d77588f1e4200a52c9f8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170054,iron oxide,False
+mnhn:88a8b8c4175e5afbeee1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100128,other crystalline,False
+mnhn:49a441d8370ac1346712,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170062,other crystalline,False
+mnhn:00dee92404bbacf4a12d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150060,other crystalline,False
+mnhn:f21b5995563e142fcb83,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100129,other crystalline,False
+mnhn:1f3e1de3611659579f62,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200003,other crystalline,False
+mnhn:82ba656721ddcd90ef76,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140019,iron oxide,False
+mnhn:3f6d9d3f5fcb6cc4e862,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150035,other crystalline,False
+mnhn:f3d6d76c3c5b8ad2357f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100130,iron oxide,False
+mnhn:7291cfdb54ac37e68093,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100131,iron oxide,False
+mnhn:b38d7eee1cc49f60701d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170016,iron oxide,False
+mnhn:5beb3cfdb9fa5d534966,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150064,other crystalline,False
+mnhn:c04e6f160ed1ac027710,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100134,other crystalline,False
+mnhn:4c6281ceca6467544fca,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100136,other crystalline,False
+mnhn:772b3f1c841f9b97d7d2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170017,other crystalline,False
+mnhn:50256d583c763ac020bb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140028,other crystalline,False
+mnhn:778b13005516d7ca6a3a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100138,other crystalline,False
+mnhn:93aa8efc2e00d3f63120,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100139,other crystalline,False
+mnhn:86c0ea030fb9e18d3965,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100140,other crystalline,False
+mnhn:08212a1af45df9704361,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100141,other crystalline,False
+mnhn:ca75416c3ee59651435f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100142,other crystalline,False
+mnhn:1857da57ce6d72fe4878,test,mnhn,mnhn,Vector 22 Bruker ATR (MNHN),mnhn/240050,other crystalline,False
+mnhn:6b04d58120f84fcd39b7,test,mnhn,mnhn,Vector 22 Bruker ATR (MNHN),mnhn/240049,other crystalline,False
+mnhn:628f9038b886df9958d5,test,mnhn,mnhn,Vector 22 Bruker ATR (MNHN),mnhn/240047,other crystalline,False
+mnhn:f77e4e58b899a2a78f58,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100143,other crystalline,False
+mnhn:f1641da13b86117e29ef,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140022,other crystalline,False
+mnhn:117c58695318c748c418,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100145,other crystalline,False
+mnhn:29f367560f06bcc13273,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100146,other crystalline,False
+mnhn:08e00e75493776f2040c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100147,other crystalline,False
+mnhn:6de62f2b9676f2471c6a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100149,other crystalline,False
+mnhn:9bf89bbf7a27f510b411,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140017,other crystalline,False
+mnhn:366eb8c48854eb23b22d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170060,other crystalline,False
+mnhn:bf6e9e88fb293d283d76,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100150,other crystalline,False
+mnhn:72db2a5024d084465c1e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140012,other crystalline,False
+mnhn:6e6e59d3615dbd4e8c03,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100152,other crystalline,False
+mnhn:09fa5cfe6741c79874a6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100153,other crystalline,False
+mnhn:f141e9b4da92bc18a90d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100155,other crystalline,False
+mnhn:c0eebe70958554082bac,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100156,other crystalline,False
+mnhn:1c0e3b85ba1ecfa8dc98,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100158,other crystalline,False
+mnhn:74ff567a21f91b9d621e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100159,other crystalline,False
+mnhn:23aa6ccbcc362e229c02,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100160,other crystalline,False
+mnhn:03614b876521b3005fdf,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100161,other crystalline,False
+mnhn:8b8738c0a1248ba4a236,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100162,other crystalline,False
+mnhn:f7e16c6794629fad9602,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100163,other crystalline,False
+mnhn:25c9ad13351cbdb9f4b9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100164,other crystalline,False
+mnhn:a850095c4139ff84fd73,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160013,other crystalline,False
+mnhn:0102933821c70b2145e7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100165,other crystalline,False
+mnhn:c25743e779c974f37525,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100166,other crystalline,False
+mnhn:cc7e33f11eec6e26c743,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100167,other crystalline,False
+mnhn:722c5e12025e2c16432b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100168,other crystalline,False
+mnhn:233482308db4b6594c4d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170063,other crystalline,False
+mnhn:b0cf0a8d3c9a8df91e20,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100169,other crystalline,False
+mnhn:5a7f8f09f96f52b42101,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100240,other crystalline,False
+mnhn:1da8e8aa9ce211845b1a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100171,other crystalline,False
+mnhn:40920ebd87686e292113,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100170,other crystalline,False
+mnhn:894c8f93d67e3d31f10c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170019,other crystalline,False
+mnhn:f1a3cbe5f5cce06a84db,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100172,other crystalline,False
+mnhn:984d33595cc42934b469,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100173,other crystalline,False
+mnhn:d452e7d8d231be64a572,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100174,other crystalline,False
+mnhn:4feb61c09f6b8a87761f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150019,other crystalline,False
+mnhn:dcaecad5b68f9300aab1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100175,other crystalline,False
+mnhn:fbf1acd97bd0f5567ddb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100176,other crystalline,False
+mnhn:c8f846a84e4c279097ca,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140001,other crystalline,False
+mnhn:567829a7337d6238541a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150037,other crystalline,False
+mnhn:661a2867ac97953db888,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170020,other crystalline,False
+mnhn:0faf0cc9c623cd709df8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100177,other crystalline,False
+mnhn:5f72c0e73f9a661dba6d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100178,other crystalline,False
+mnhn:b63a8d625dc8803992a5,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100179,other crystalline,False
+mnhn:8f6dec7617d7a0cb7c2d,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100180,other crystalline,False
+mnhn:f44f91e9a875c7b1556f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100181,other crystalline,False
+mnhn:9a1a95c0b8183235a86a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100182,other crystalline,False
+mnhn:5436db38693eba7821e7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100183,other crystalline,False
+mnhn:ab75d56f55b0a8e10d4f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100184,other crystalline,False
+mnhn:0e01b3c75d8e42e1a1dd,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170021,other crystalline,False
+mnhn:effe69ab8cd3e3dde2a1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100185,quartz,False
+mnhn:90d7e39d3302fbc1ef51,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150028,quartz,False
+mnhn:4309326cfb86b94cefee,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/160006,quartz,False
+mnhn:1ae7220aad1ebf5131fa,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100186,other crystalline,False
+mnhn:beb034ef096244ba520b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100187,other crystalline,False
+mnhn:79526c4800fa328af4ac,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100188,other crystalline,False
+mnhn:164185f10c32ac2bca8a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100189,TiO2 rutile,False
+mnhn:4dbc73b7b39953166dc6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150030,TiO2 rutile,False
+mnhn:fe2bdd7bf4d1a312bdbb,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100190,other crystalline,False
+mnhn:43ec8841dc7da693221f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100191,other crystalline,False
+mnhn:be9223e8824945852c89,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100192,other crystalline,False
+mnhn:193f6179d8d147fe52ad,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170056,other crystalline,False
+mnhn:8389d14d132ba6383e4c,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100193,other crystalline,False
+mnhn:9b03c255ae0924619441,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170065,other crystalline,False
+mnhn:c6a6d083fe3283251c1e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100194,other crystalline,False
+mnhn:29a934a390e486910f40,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170023,other crystalline,False
+mnhn:553aadd22c483a8e7aaa,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100198,other crystalline,False
+mnhn:c19dbcaa54aa88fda6a8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150033,other crystalline,False
+mnhn:848fadfad22d50c79cb4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100200,other crystalline,False
+mnhn:459d81e62edf0b014106,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100201,other crystalline,False
+mnhn:e198c23f53f4b7445f3f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170024,other crystalline,False
+mnhn:252edc94523633e1f31f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100202,other crystalline,False
+mnhn:ecc45a70a0b37fb4e5bc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100203,other crystalline,False
+mnhn:245d6e323cdde7d96831,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100204,other crystalline,False
+mnhn:df13c3ecc04f83ac1d16,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170067,other crystalline,False
+mnhn:089e607867811bc6eef3,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100205,other crystalline,False
+mnhn:b67d16a1cabd5c66bf71,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140025,other crystalline,False
+mnhn:7229df65ff3c18a1ad62,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100206,talc,False
+mnhn:fdecfd36658603fdccf7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100207,talc,False
+mnhn:3060243e1cfce172429e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140021,other crystalline,False
+mnhn:64acdd79e8234642245a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/170027,other crystalline,False
+mnhn:3e2dc432f09e76ddd32a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140026,other crystalline,False
+mnhn:9fe661b0aa156ef05481,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100209,other crystalline,False
+mnhn:b510aad83a8a13fc2f41,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140011,other crystalline,False
+mnhn:eb4364f523fbeb5df33f,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100210,other crystalline,False
+mnhn:21ba875dafef4cac167a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100211,other crystalline,False
+mnhn:9eccb6892d478af4bf6b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100212,other crystalline,False
+mnhn:6814aa7fe95848a51ca0,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100213,other crystalline,False
+mnhn:6e09a05c914070ba86f9,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100216,other crystalline,False
+mnhn:0e5c0900026548ddeabc,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100217,other crystalline,False
+mnhn:2a1c64b840382d9e5fbe,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100218,other crystalline,False
+mnhn:ea21aa577ab870bd87d1,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/150024,other crystalline,False
+mnhn:f45291144ca0c6c9be8a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100219,other crystalline,False
+mnhn:710458dc51886a6a7c21,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/140009,other crystalline,False
+mnhn:26e1c1845505b8d1bca2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100220,other crystalline,False
+mnhn:a0d8f5815bd75437103a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100221,other crystalline,False
+mnhn:ffabd4c8a61d608537da,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100222,other crystalline,False
+mnhn:23bda5c1b203d020feb2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100223,other crystalline,False
+mnhn:27fc7ce75727389289ab,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100224,other crystalline,False
+mnhn:320c939e08b673965505,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100226,other crystalline,False
+mnhn:8e2cc63ca411ad99aeaa,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100227,other crystalline,False
+mnhn:2720fc446ed5e4e682f4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100225,other crystalline,False
+mnhn:70d8daf73b0fb80e0681,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100228,other crystalline,False
+mnhn:bef2525a573a899a51a7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100229,other crystalline,False
+mnhn:ff745af4dd1078e7bb56,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100230,other crystalline,False
+mnhn:9c65d82ed571cbe4ea48,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100231,other crystalline,False
+mnhn:b3eb1f1e6d00a78d51d7,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100232,other crystalline,False
+mnhn:83e405bfe681d710d6f8,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100241,other crystalline,False
+mnhn:6df345f1b957c04ab59b,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100233,other crystalline,False
+mnhn:78cbe13b5519e6e1bd33,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100234,other crystalline,False
+mnhn:0d9dbfe8481b38cc99b4,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100235,other crystalline,False
+mnhn:b4e9eff9b08b2c4983b6,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100236,other crystalline,False
+mnhn:5d63124ec92acee747a2,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/100237,other crystalline,False
+mnhn:7064c65c8239b9a7443a,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200127,other polymer,False
+mnhn:78c8c6f071dea3abcd81,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200128,other polymer,False
+mnhn:07fac2282d87dbb5bf3e,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200129,other polymer,False
+mnhn:31a29a06a95be7b50d57,test,mnhn,mnhn,"Bruker Vertex 70, ATR (MNHN)",mnhn/200067,epoxy,False
 nanocellulose:d070a9d48f3cd212435a,test,nanocellulose,nanocellulose,"FTIR, model not stated (nanocellulose study)",nanocellulose/BNC 2 naphthoate,other polymer,False
 nanocellulose:4e07ab683f6612fd4d05,test,nanocellulose,nanocellulose,"FTIR, model not stated (nanocellulose study)",nanocellulose/BNC benzoate,other polymer,False
 nanocellulose:6db7562e5dd9cf9b39b8,test,nanocellulose,nanocellulose,"FTIR, model not stated (nanocellulose study)",nanocellulose/BNC Laurate,other polymer,False
 nanocellulose:0055d5ee2d4ec46710c6,test,nanocellulose,nanocellulose,"FTIR, model not stated (nanocellulose study)",nanocellulose/BNC octanoate,other polymer,False
 nanocellulose:0f1cd849bb212e406cd8,test,nanocellulose,nanocellulose,"FTIR, model not stated (nanocellulose study)",nanocellulose/BNC,cellulose,False
+nrel_ftir:ff0e58425496b30a7d50,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/ABS-1,ABS,True
+nrel_ftir:359f31e9349ab425a5cc,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/ABS-2,ABS,True
+nrel_ftir:22e76fdd17bf82161fcd,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/ABS-3,ABS,True
+nrel_ftir:e568b92d200aca11736c,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVA-1,other polymer,True
+nrel_ftir:9da0a6c54718c2162d1a,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVA-2,other polymer,True
+nrel_ftir:b44bb44f8c5c2a4f6a7e,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVA-3,other polymer,True
+nrel_ftir:58e8319273517c2d52f4,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVOH-1,other polymer,True
+nrel_ftir:6ebe9c9bc9288b56d97d,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVOH-2,other polymer,True
+nrel_ftir:1f4b0279db9f9a69dbe7,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVOH-3,other polymer,True
+nrel_ftir:96d75409099f13e43dcb,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVOH-4,other polymer,True
+nrel_ftir:c05c19324905482c9944,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/EVOH-5,other polymer,True
+nrel_ftir:2e45ba4c31e71c0ccb6a,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/Nylon-6,PA6,True
+nrel_ftir:5c10c4467e8c68833ae3,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/Nylon-66,PA66,True
+nrel_ftir:79b9531582bddeec286a,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PAN-1,other polymer,True
+nrel_ftir:15bf483adb20c0fc9f26,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PBT-1,other polymer,True
+nrel_ftir:e502ab3c029931fe1ab3,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PC-1,PC,True
+nrel_ftir:a047883a3a0abe0a467f,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-1,HDPE,True
+nrel_ftir:6e9c490f41239665a06c,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-10,HDPE,True
+nrel_ftir:b4f9fdcc1296e0bec612,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-11,HDPE,True
+nrel_ftir:e9e9b7b39fc8825fdf2e,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-2,HDPE,True
+nrel_ftir:a948e5646b0e46f44f71,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-3,PE (grade not stated),True
+nrel_ftir:1c536abe8a60c4811fa4,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-4,LDPE,True
+nrel_ftir:ea93a810fd3d14e16fdb,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-5,LDPE,True
+nrel_ftir:e7102fdd9ffce0897a3d,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-6,HDPE,True
+nrel_ftir:fdf0c2f580afa42173af,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-7,HDPE,True
+nrel_ftir:6858036b78a2d7ef76cb,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-8,LDPE,True
+nrel_ftir:9a50e8b0993064ff6faf,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PE-9,LDPE,True
+nrel_ftir:cb2b88a0e077fe3181a0,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PET-1,PET,True
+nrel_ftir:d8dc8057494afc25bf6d,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PET-2,PET,True
+nrel_ftir:945eb3c584cc945784c1,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PET-3,PET,True
+nrel_ftir:4b5e3a62a4bfc58b09d4,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PHB-1,other polymer,True
+nrel_ftir:c6c881862dad7a2ef4e8,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PLA-1,PLA,True
+nrel_ftir:841999ed546f1285cb19,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PMMA-1,PMMA,True
+nrel_ftir:d46b403ebb71f838c0e2,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PMMA-2,PMMA,True
+nrel_ftir:0fb0de74a4cd269b93b0,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PMMA-3,PMMA,True
+nrel_ftir:a015c642caab7bd90438,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PMMA-4,PMMA,True
+nrel_ftir:861e4554d4bc05e03bb7,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PMMA-5,PMMA,True
+nrel_ftir:21e275787610c1631aaf,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PMMA-6,PMMA,True
+nrel_ftir:ffddc12c1b6012e3548e,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-1,PP,True
+nrel_ftir:bf90e623e5ce5037aac8,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-2,PP,True
+nrel_ftir:0bd867243f8b1d64deae,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-3,PP,True
+nrel_ftir:46089fc70894e5ae94a7,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-4,PP,True
+nrel_ftir:c486892de490936e8fd7,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-5,PP,True
+nrel_ftir:ec2d583f90fa2b9a386e,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-6,PP,True
+nrel_ftir:cc6b11c2c88708482cf9,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PP-7,PP,True
+nrel_ftir:55bcad5c1018b37f6012,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PS-1,PS,True
+nrel_ftir:6f34bfa0e4dd07dd0803,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PS-2,PS,True
+nrel_ftir:e0ffabc9327a09e3b355,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PS-3,PS,True
+nrel_ftir:451eccfe180fd715393a,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PS-4,PS,True
+nrel_ftir:1ac1883214946ea0ad99,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PS-5,PS,True
+nrel_ftir:80d1774b03eaeb3e9ac2,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PU-1,PU,True
+nrel_ftir:18ec07cdab4b1e244d57,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PVC-1,PVC,True
+nrel_ftir:44d6b68f5ed9abbc6ca9,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PVC-2,PVC,True
+nrel_ftir:4d705609964f9b40f902,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PVOH-1,other polymer,True
+nrel_ftir:03134e3e4acfa70c2da9,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PVOH-2,other polymer,True
+nrel_ftir:9b05d3b289d799c62829,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/PVOH-3,other polymer,True
+nrel_ftir:3d91e1f8c69f33654943,validation,nrel_ftir,nrel_ftir,"FTIR, ATR (NREL plastics)",nrel_ftir/SAN-1,other polymer,True
+nylon6_yarn:0b915b4b521f2bb78e18,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_White_0 weeks,PA6,True
+nylon6_yarn:96ecc6aa13eb840305dc,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Light blue_0weeks,PA6,True
+nylon6_yarn:34074562d9cd91cdaef7,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Dark blue_0 weeks,PA6,True
+nylon6_yarn:a3f392fb69540736f1ca,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Purple_0 weeks,PA6,True
+nylon6_yarn:25ddab2665a23ebe30ab,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_White_1 weeks,PA6,True
+nylon6_yarn:4254e260be0928774409,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Light blue_1 weeks,PA6,True
+nylon6_yarn:0eb35c70b2e54b5217a7,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Dark blue_1 week,PA6,True
+nylon6_yarn:98f4a2611a2dbd733d09,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Purple_1 weeks,PA6,True
+nylon6_yarn:cb45c439e4ba03d03bd2,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_White_2 weeks,PA6,True
+nylon6_yarn:32188a43094b75fac4d4,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Light blue_2 weeks,PA6,True
+nylon6_yarn:9804b723b68e3e3a9675,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Dark blue_2 weeks,PA6,True
+nylon6_yarn:dbdf09a728254d591b7e,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Classic_Purple_2 weeks,PA6,True
+nylon6_yarn:41a7f250d154f146a776,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Yellow_0 weeks,PA6,True
+nylon6_yarn:a7431bd9024537a04768,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Light blue_0 weeks,PA6,True
+nylon6_yarn:1851cf7be31c4e7b5431,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Purple_0 weeks,PA6,True
+nylon6_yarn:8a795fd2ecf28e7c4c41,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Yellow_1 week,PA6,True
+nylon6_yarn:2804dfa48517dd17a7a6,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Light blue_1 week,PA6,True
+nylon6_yarn:c81a7d1b2c1ec76a8855,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Purple_1 week,PA6,True
+nylon6_yarn:953518da51699e9e570e,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Yellow_2 weeks,PA6,True
+nylon6_yarn:fe89c62300b6860a6404,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Light blue_2 weeks,PA6,True
+nylon6_yarn:1b2dbd9e686e83c482da,test,nylon6_yarn,nylon6_yarn,"FTIR, model not stated (dyed nylon 6 yarn study)",nylon6_yarn/Dry_Purple_2 weeks,PA6,True
 os_adamopoulou:dfeef332cd5b801d6d45,test,os_adamopoulou,os_adamopoulou,"not stated (Adamopoulou, via Open Specy)",os_adamopoulou/column 43642,PP,False
 os_adamopoulou:c5dd35f4ca19cab9c8d9,test,os_adamopoulou,os_adamopoulou,"not stated (Adamopoulou, via Open Specy)",os_adamopoulou/column 43643,PP,False
 os_adamopoulou:b05db40d91a8195ef9f8,test,os_adamopoulou,os_adamopoulou,"not stated (Adamopoulou, via Open Specy)",os_adamopoulou/column 43644,PP,False
@@ -15853,25 +15965,48 @@ os_moore:d45c216611f2dd68a84f,validation,os_moore,os_moore,"not stated (Moore In
 os_moore:1dd0dbcfae989fb32db1,validation,os_moore,os_moore,"not stated (Moore Institute, via Open Specy)",os_moore/column 39055,LDPE,False
 os_moore:2245f9e0529436c33edb,validation,os_moore,os_moore,"not stated (Moore Institute, via Open Specy)",os_moore/column 39056,LDPE,False
 os_moore:95532ab5a70d596f3c2b,validation,os_moore,os_moore,"not stated (Moore Institute, via Open Specy)",os_moore/column 39057,LDPE,False
-pasuruan:34ef2cb286bf97e780ec,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S08,PP,True
-pasuruan:38c931e4f2fc02f89734,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S02,PP,True
-pasuruan:6e70c195304ec9bc81c4,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S14,PP,True
-pasuruan:c7f26a5f90b84ae0b2c9,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S09,PE (grade not stated),True
-pasuruan:8fca14d24d5e9ec6c746,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S05,PET,True
-pasuruan:6edc4a2e598f4167b4f6,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S07,PE (grade not stated),True
-pasuruan:1a44f5d9434876e671b4,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S03,PP,True
-pasuruan:e0ea6ade59fb2534b8d1,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S11,PE (grade not stated),True
-pasuruan:d3e653b75e9e33dcd8c4,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S04,PE (grade not stated),True
-pasuruan:3628742de45382894034,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S01,PE (grade not stated),True
-pasuruan:769cfacc5ba1f2a82fab,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S12,PE (grade not stated),True
-pasuruan:e43fbbc70d20f0a76fee,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S06,PP,True
-pasuruan:ed6585c5f889324bb0cc,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S13,PP,True
+p3hb_fibres:0438ed634557e8cb36be,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-10g,other polymer,True
+p3hb_fibres:b9063b1c0de36ad18fe9,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-15g,other polymer,True
+p3hb_fibres:7de2bf9643bb7ba21d2e,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-1g,other polymer,True
+p3hb_fibres:f538459d287661fde895,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-20g,other polymer,True
+p3hb_fibres:d27a21fc0e646e6677bb,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-115-1g,other polymer,True
+p3hb_fibres:f47ff128eec6e72691a1,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-130-1g,other polymer,True
+p3hb_fibres:3ddf04498d21ebf2ea3a,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-80-1g,other polymer,True
+p3hb_fibres:7975048eb2d32ad8e354,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-10g,other polymer,True
+p3hb_fibres:bbcd60f14f049d5ee1f3,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-15g,other polymer,True
+p3hb_fibres:3a9029922f124514a329,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-1g,other polymer,True
+p3hb_fibres:537d1229e2af717502f1,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-100-20g,other polymer,True
+p3hb_fibres:62bfb0660015dda45a9e,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-115-1g,other polymer,True
+p3hb_fibres:7bbad2b0175a0bba3ccf,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-130-1g,other polymer,True
+p3hb_fibres:ae872a52b032d22966e1,validation,pet_pa6_fil,p3hb_fibres,"Bruker FTIR, ATR (Empa fibres)",p3hb_fibres/974-80-1g,other polymer,True
+pasuruan:34ef2cb286bf97e780ec,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S08,PP,False
+pasuruan:38c931e4f2fc02f89734,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S02,PP,False
+pasuruan:6e70c195304ec9bc81c4,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S14,PP,False
+pasuruan:c7f26a5f90b84ae0b2c9,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S09,PE (grade not stated),False
+pasuruan:8fca14d24d5e9ec6c746,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S05,PET,False
+pasuruan:6edc4a2e598f4167b4f6,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S07,PE (grade not stated),False
+pasuruan:1a44f5d9434876e671b4,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S03,PP,False
+pasuruan:e0ea6ade59fb2534b8d1,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S11,PE (grade not stated),False
+pasuruan:d3e653b75e9e33dcd8c4,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S04,PE (grade not stated),False
+pasuruan:3628742de45382894034,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S01,PE (grade not stated),False
+pasuruan:769cfacc5ba1f2a82fab,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S12,PE (grade not stated),False
+pasuruan:e43fbbc70d20f0a76fee,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S06,PP,False
+pasuruan:ed6585c5f889324bb0cc,train,pasuruan,pasuruan,"Shimadzu IRSpirit-T, ATR",pasuruan/S13,PP,False
+pbat_tdca:6ff4316578594c7c6e12,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/1,other polymer,True
+pbat_tdca:f4cbb59eef39f5f0a44f,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/10,other polymer,True
+pbat_tdca:59fcd0806a3b50b2453b,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/11,other polymer,True
+pbat_tdca:d51684b53306784b7275,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/12,other polymer,True
+pbat_tdca:f8569828a80d7cdb83bd,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/13,other polymer,True
+pbat_tdca:48e29d117bdca78d886a,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/8,other polymer,True
+pbat_tdca:eb4d850cdf5b015eb3c3,train,pbat_tdca,pbat_tdca,Shimadzu FTIR (PBAT copolyester study),pbat_tdca/9,other polymer,True
 pc_fibres:0e8998cb945819436d1e,test,pc_fibres,pc_fibres,Thermo Nicolet iS5,pc_fibres/PC+_specimen1,PC,False
 pc_fibres:6a2f71b2d311c987b59a,test,pc_fibres,pc_fibres,Thermo Nicolet iS5,pc_fibres/PC+_specimen2,PC,False
 pc_fibres:c36551c03c4d614cc901,test,pc_fibres,pc_fibres,Thermo Nicolet iS5,pc_fibres/PC+_specimen3,PC,False
 pc_fibres:b6f4d0ceef3c07cfd38c,test,pc_fibres,pc_fibres,Thermo Nicolet iS5,pc_fibres/PC-_specimen1,PC,False
 pc_fibres:c9bdc4a0a32a2697f1e3,test,pc_fibres,pc_fibres,Thermo Nicolet iS5,pc_fibres/PC-_specimen2,PC,False
 pc_fibres:575137b1726b875e1500,test,pc_fibres,pc_fibres,Thermo Nicolet iS5,pc_fibres/PC-_specimen3,PC,False
+pcl_peo_peg:3639c8e25ea6ad5f1b9f,test,pcl_peo_peg,pcl_peo_peg,"FTIR, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PCL AME,other polymer,True
+pcl_peo_peg:61924644ffebb4655585,test,pcl_peo_peg,pcl_peo_peg,"FTIR, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PCL BME,other polymer,True
 pe_rotomould:68c01c1d766303ce51db,validation,pe_rotomould,pe_rotomould,"FTIR, model not stated (coffee grounds rotomoulding study)",pe_rotomould/PE-RM_200g-250oC_AA-UV100hIN_OUT,LDPE,False
 pe_rotomould:22a298cea9116f0ab4ac,validation,pe_rotomould,pe_rotomould,"FTIR, model not stated (coffee grounds rotomoulding study)",pe_rotomould/PE-RM_200g-250oC_AA-UV100hIN_IN,LDPE,False
 pe_rotomould:1ad86ad1e096d87e5bad,validation,pe_rotomould,pe_rotomould,"FTIR, model not stated (coffee grounds rotomoulding study)",pe_rotomould/PE-RM_200g-225oC_AA-UV100hIN_OUT,LDPE,False
@@ -16277,6 +16412,17 @@ pet_interlab:edaa5654094e3cd458b4,train,pet_interlab,pet_interlab,"micro-FTIR, l
 pet_interlab:de31817f81406f154fed,train,pet_interlab,pet_interlab,"micro-FTIR, laboratory not stated (PlasticTrace)",pet_interlab/PET 3457,PET,False
 pet_interlab:5a3e1f13f3ded875e093,train,pet_interlab,pet_interlab,"micro-FTIR, laboratory not stated (PlasticTrace)",pet_interlab/PET 3461,PET,False
 pet_interlab:e6f9a90c9d664f0ca122,train,pet_interlab,pet_interlab,"micro-FTIR, laboratory not stated (PlasticTrace)",pet_interlab/PET 3474,PET,False
+pet_pa6_fil:c4291334552bd922a973,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR1,PET,True
+pet_pa6_fil:3c567f928ee6ff60cb04,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR1,PET,True
+pet_pa6_fil:95b1dd99f244cd2c508c,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR1,PET,True
+pet_pa6_fil:56b9dcbdb2f34f662d11,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR2,PET,True
+pet_pa6_fil:ea893747dcd2927d1081,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR2,PET,True
+pet_pa6_fil:25955bd28e4df9cbd1fb,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR2,PET,True
+pet_pa6_fil:69be3bbcbae978ae2698,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR4,PET,True
+pet_pa6_fil:a6f06324dbadd1e7d788,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR4,PET,True
+pet_pa6_fil:943977cdfc6c36a8de10,validation,pet_pa6_fil,pet_pa6_fil,"Bruker FTIR, ATR (Empa fibres)",pet_pa6_fil/DR4,PET,True
+phbv_eva:f6d71ff008239c12bdd0,test,phbv_eva,phbv_eva,"PerkinElmer FTIR, KBr pellet (PHBV/EVA study)",phbv_eva/E,other polymer,True
+phbv_eva:58059e1c64139131171a,test,phbv_eva,phbv_eva,"PerkinElmer FTIR, KBr pellet (PHBV/EVA study)",phbv_eva/P,other polymer,True
 phbv_rhodo:2566fa7e195a82e00972,train,phbv_rhodo,phbv_rhodo,"FTIR, model not stated (Rhodococcus PHBV study)",phbv_rhodo/PHBV,other polymer,False
 piezo_pla:d312cf2a54983ba2510d,validation,piezo_pla,piezo_pla,"FTIR, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw1,PLA,False
 piezo_pla:b3838c6153b78acb5388,validation,piezo_pla,piezo_pla,"FTIR, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw2,PLA,False
@@ -16405,7 +16551,7 @@ pmc_11161517:f5abbe41d08142844405,test,pmc_11161517,pmc_11161517,Vertex 70 (10.1
 pmc_11161517:f86a938687393e7da547,test,pmc_11161517,pmc_11161517,Vertex 70 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | 140 ℃",epoxy,False
 pmc_11189494:4b54cb5ba6000471b6d4,train,pmc_11189494,pmc_11189494,Nicolet iS10 (10.1038/s41467-024-49247-4),pmc_11189494/Cu2O | Cu2O,other crystalline,False
 pmc_11455960:a37a2ebdacfb90c943e3,test,pmc_11455960,pmc_11455960,Nicolet 6700 (10.1038/s41467-024-53042-6),pmc_11455960/PVDF | PVDF,other polymer,False
-pmc_11455960:a52df83f5d03f959b0ad,test,pmc_11455960,pmc_11455960,Nicolet 6700 (10.1038/s41467-024-53042-6),pmc_11455960/silk nanofibres | SNF,other polymer,False
+pmc_11455960:a52df83f5d03f959b0ad,test,pmc_11455960,pmc_11455960,Nicolet 6700 (10.1038/s41467-024-53042-6),pmc_11455960/silk nanofibres | SNF,silk,False
 pmc_12279941:88aaceebe8c5b51c72c6,test,pmc_12279941,pmc_12279941,Bruker Tensor (10.1038/s41467-025-61899-4),pmc_12279941/PNIPAM (polyacrylamide type) | PNIPAM,other polymer,False
 pmc_12279941:9422c4184baad612e10b,test,pmc_12279941,pmc_12279941,Bruker Tensor (10.1038/s41467-025-61899-4),pmc_12279941/PNIPAM (polyacrylamide type) | PNIPAM,other polymer,False
 pmc_12343928:e649251c826505eb77c5,train,pmc_12343928,pmc_12343928,Nicolet iS50 (10.1038/s41467-025-62880-x),pmc_12343928/gelatin | Gelatin,other polymer,False
@@ -16418,7 +16564,7 @@ pmc_12594329:c4d830b66207cf8b30c3,validation,pmc_12594329,pmc_12594329,not state
 pmc_12594329:ca4ca2354ecd88cafb60,validation,pmc_12594329,pmc_12594329,not stated (10.1371/journal.pone.0334552),pmc_12594329/silicone oil | 20d,silicone,False
 pmc_12594329:97791f9ae55f764f4fa0,validation,pmc_12594329,pmc_12594329,not stated (10.1371/journal.pone.0334552),pmc_12594329/silicone oil | 25d,silicone,False
 pmc_12594329:a7c2f4867d6dabe80ae9,validation,pmc_12594329,pmc_12594329,not stated (10.1371/journal.pone.0334552),pmc_12594329/silicone oil | 30d,silicone,False
-pmc_12594361:7f88d52efe3b6f3a8ba8,train,pmc_12594361,pmc_12594361,Shimadzu (10.1371/journal.pone.0335864),pmc_12594361/silk cocoon | Cocoon-A,other polymer,False
+pmc_12594361:7f88d52efe3b6f3a8ba8,train,pmc_12594361,pmc_12594361,Shimadzu (10.1371/journal.pone.0335864),pmc_12594361/silk cocoon | Cocoon-A,silk,False
 pmc_12700423:5e2c9d18a6cb81b678d0,train,pmc_12700423,pmc_12700423,Tensor 27 (10.1371/journal.pone.0337694),pmc_12700423/PS | FTIR,PS,False
 pmc_12753306:cf826617d6c42212d89e,train,pmc_12753306,pmc_12753306,Spectrum Two (10.1093/ismejo/wraf276),"pmc_12753306/PE (low molar mass, oxidised) LMWPE | Table S2B",PE (grade not stated),False
 pmc_12913984:81b7cf4f42b812f80a5e,test,pmc_12913984,pmc_12913984,not stated (10.1038/s41467-026-69002-1),pmc_12913984/SBR | SBR,other polymer,False
@@ -16557,7 +16703,7 @@ pmc_9831301:6dbdf07c2680c4feb17a,test,pmc_9831301,pmc_9831301,Nicolet iS5 (10.13
 pmc_9831301:f960a78c8fbd59484509,test,pmc_9831301,pmc_9831301,Nicolet iS5 (10.1371/journal.pone.0271478),pmc_9831301/phenol-formaldehyde resin | PF7,other polymer,False
 pmc_9831301:6542be352c14e2818f49,test,pmc_9831301,pmc_9831301,Nicolet iS5 (10.1371/journal.pone.0271478),pmc_9831301/phenol-formaldehyde resin | PF8,other polymer,False
 pmc_9831301:2f0a5b0b6496abc6437c,test,pmc_9831301,pmc_9831301,Nicolet iS5 (10.1371/journal.pone.0271478),pmc_9831301/phenol-formaldehyde resin | PF9,other polymer,False
-pmc_9839706:4bc0b87ea58784cee1e4,train,pmc_9839706,pmc_9839706,JASCO (10.1038/s41467-023-35807-7),pmc_9839706/silk | Raw silk,other polymer,False
+pmc_9839706:4bc0b87ea58784cee1e4,train,pmc_9839706,pmc_9839706,JASCO (10.1038/s41467-023-35807-7),pmc_9839706/silk | Raw silk,silk,False
 pmc_9845336:a1fabcf28a8b128a520d,test,pmc_9845336,pmc_9845336,not stated (10.1038/s41467-023-35935-0),pmc_9845336/PVA | PVA,other polymer,False
 pmc_9895034:483896326f6fc14fd97b,test,pmc_9895034,pmc_9895034,Nicolet (10.1007/s11356-022-22599-4),pmc_9895034/PE | Pristine,PE (grade not stated),False
 pmc_9895034:dce122d0470e2565e231,test,pmc_9895034,pmc_9895034,Nicolet (10.1007/s11356-022-22599-4),pmc_9895034/PE | H2O2,PE (grade not stated),False
@@ -16576,6 +16722,20 @@ pmc_9918487:19f4d4db06ae5e6510b0,train,pmc_9918487,pmc_9918487,Alpha (10.1038/s4
 pmc_9918487:dc680b86419c64587d81,train,pmc_9918487,pmc_9918487,Alpha (10.1038/s41467-023-36438-8),pmc_9918487/PVA | PVA,other polymer,False
 pmc_9925792:c92df81d1e2f7b105d59,train,pmc_9925792,pmc_9925792,Spectrum 100 (10.1038/s41467-023-36532-x),pmc_9925792/PAA | PAA,other polymer,False
 pmc_9925792:c34e6a1cf920fb4ddfa6,train,pmc_9925792,pmc_9925792,Spectrum 100 (10.1038/s41467-023-36532-x),pmc_9925792/PAM | PAM,other polymer,False
+pom_aged:bea58d3d1af9229bde86,train,pom_aged,pom_aged,"FTIR, model not stated (POM ageing study)",pom_aged/aged 0 days,POM,True
+pom_aged:2763311956dc83e3862f,train,pom_aged,pom_aged,"FTIR, model not stated (POM ageing study)",pom_aged/aged 3 days,POM,True
+pom_aged:69fba5ba1a5f997e01f5,train,pom_aged,pom_aged,"FTIR, model not stated (POM ageing study)",pom_aged/aged 10 days,POM,True
+pom_aged:d48b303c3b1c87de1900,train,pom_aged,pom_aged,"FTIR, model not stated (POM ageing study)",pom_aged/aged 21 days,POM,True
+pp_grid:6202a10f091f1dba7a8f,test,pp_grid,pp_grid,PerkinElmer Frontier FTIR (polypropylene grid study),pp_grid/RP,PP,True
+pp_grid:807ec66b112bb4f225c2,test,pp_grid,pp_grid,PerkinElmer Frontier FTIR (polypropylene grid study),pp_grid/RP,PP,True
+pp_grid:020f2ebad992ad6538e3,test,pp_grid,pp_grid,PerkinElmer Frontier FTIR (polypropylene grid study),pp_grid/RP,PP,True
+pp_grid:456c04f39f5840873241,test,pp_grid,pp_grid,PerkinElmer Frontier FTIR (polypropylene grid study),pp_grid/VP,PP,True
+pp_recycled_nzeh:3f6830f2a7ffc6049dd0,train,pp_recycled_nzeh,pp_recycled_nzeh,Thermo Nicolet FTIR (recycled polypropylene study),pp_recycled_nzeh/PP1,PP,True
+pp_recycled_nzeh:06264aa7e6141816ccd3,train,pp_recycled_nzeh,pp_recycled_nzeh,Thermo Nicolet FTIR (recycled polypropylene study),pp_recycled_nzeh/PP1 film,PP,True
+pp_recycled_nzeh:e05aabecd102b521effe,train,pp_recycled_nzeh,pp_recycled_nzeh,Thermo Nicolet FTIR (recycled polypropylene study),pp_recycled_nzeh/PP1,PP,True
+pp_recycled_nzeh:ab72a53895bf41bca383,train,pp_recycled_nzeh,pp_recycled_nzeh,Thermo Nicolet FTIR (recycled polypropylene study),pp_recycled_nzeh/PP1 film,PP,True
+pp_recycled_nzeh:9a85991ecd6bf9d66e0e,train,pp_recycled_nzeh,pp_recycled_nzeh,Thermo Nicolet FTIR (recycled polypropylene study),pp_recycled_nzeh/PP1,PP,True
+pp_recycled_nzeh:57d33f4168a434c76c13,train,pp_recycled_nzeh,pp_recycled_nzeh,Thermo Nicolet FTIR (recycled polypropylene study),pp_recycled_nzeh/PP1 film,PP,True
 ps_lids:6b5891373c02d461711f,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (Sutton Bonington weathering study)",ps_lids/lids,PS,False
 ps_lids:fa35c9cc2cb2450d4548,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (Sutton Bonington weathering study)",ps_lids/lids,PS,False
 ps_lids:5b240c075ddafb37ac64,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (Sutton Bonington weathering study)",ps_lids/lids,PS,False
@@ -17703,15 +17863,15 @@ ps_lids:aefc01225ba6f9bfdde0,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (S
 ps_lids:6d9b66d9bddcd2dbfd56,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (Sutton Bonington weathering study)",ps_lids/lids,PS,False
 ps_lids:0dd259a4288e41f5acce,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (Sutton Bonington weathering study)",ps_lids/lids,PS,False
 ps_lids:c93313d12299e0e5a197,test,ps_lids,ps_lids,"ATR-FTIR, model not stated (Sutton Bonington weathering study)",ps_lids/lids,PS,False
-pvc_waste:6deaeb79c78b83ebd5e1,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/crushed_waste,PVC,True
-pvc_waste:e765e21f41a43956eda6,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/filament,PVC,True
-pvc_waste:a1fb6a3d236017e7b322,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_0h,PVC,True
-pvc_waste:b38f349c8e38aac0baf1,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_163h,PVC,True
-pvc_waste:9d20b7b240a655e8b7a0,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_246h,PVC,True
-pvc_waste:5c331945189ab214aca0,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_460h,PVC,True
-pvc_waste:57348475a143e7943efb,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_627h,PVC,True
-pvc_waste:644a19c6a08d545240a5,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_757h,PVC,True
-pvc_waste:bb6ca3a4670877ba8698,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_995h,PVC,True
+pvc_waste:6deaeb79c78b83ebd5e1,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/crushed_waste,PVC,False
+pvc_waste:e765e21f41a43956eda6,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/filament,PVC,False
+pvc_waste:a1fb6a3d236017e7b322,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_0h,PVC,False
+pvc_waste:b38f349c8e38aac0baf1,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_163h,PVC,False
+pvc_waste:9d20b7b240a655e8b7a0,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_246h,PVC,False
+pvc_waste:5c331945189ab214aca0,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_460h,PVC,False
+pvc_waste:57348475a143e7943efb,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_627h,PVC,False
+pvc_waste:644a19c6a08d545240a5,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_757h,PVC,False
+pvc_waste:bb6ca3a4670877ba8698,train,pvc_waste,pvc_waste,"Thermo FTIR spectrometer (.SPA), model not stated (PVC waste study)",pvc_waste/p_995h,PVC,False
 seidb:f88accae7b8cdfc3d25c,test,seidb,seidb,"infrared, model not stated (battery interphase database)",seidb/CH3COOLi (lithium acetate),other crystalline,False
 seidb:53ab01f88f0ff121d1b6,test,seidb,seidb,"infrared, model not stated (battery interphase database)",seidb/Li2CO3 (lithium carbonate),other crystalline,False
 seidb:619eaf4e6c4c1be7e6a3,test,seidb,seidb,"infrared, model not stated (battery interphase database)",seidb/6LiF (lithium fluoride),other crystalline,False
@@ -17722,6 +17882,17 @@ seidb:37f06859b259cb8dc1d2,test,seidb,seidb,"infrared, model not stated (battery
 seidb:707673f55b727633a9cc,test,seidb,seidb,"infrared, model not stated (battery interphase database)",seidb/MnF2 (manganese(II) fluoride),other crystalline,False
 seidb:48138537c39bd5ce75a1,test,seidb,seidb,"infrared, model not stated (battery interphase database)",seidb/NiF2 (nickel(II) fluoride),other crystalline,False
 seidb:fb26de0f95623e2043b9,test,seidb,seidb,"infrared, model not stated (battery interphase database)",seidb/H(OCH2CH2)nOH (PEO),other polymer,False
+sequential_poly:a21cc28a97b629c4232a,test,sequential_poly,sequential_poly,PerkinElmer FTIR (EPFL sequential polymerisation),sequential_poly/PLA,PLA,True
+sequential_poly:72af34e43100508cb61a,test,sequential_poly,sequential_poly,PerkinElmer FTIR (EPFL sequential polymerisation),sequential_poly/PPDL,other polymer,True
+sequential_poly:c695d5834732f0140879,test,sequential_poly,sequential_poly,PerkinElmer FTIR (EPFL sequential polymerisation),sequential_poly/PDTC,other polymer,True
+textile_ftir:70b392067776aaf309ec,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Cotton,cellulose,True
+textile_ftir:975d57c58b3d83f8b3d7,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Linen,cellulose,True
+textile_ftir:390e7fe2d79b5148a9fc,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Poliacryle,other polymer,True
+textile_ftir:906d6685bf123db2eb8e,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Polyamide,PA (type not stated),True
+textile_ftir:828ef2665e7aae001d94,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Polyester,PET,True
+textile_ftir:afd91e51ca3227800545,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Tencel,cellulose,True
+textile_ftir:68c43259e51ed7db00b8,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Viscose,cellulose,True
+textile_ftir:08b7f31e46df45d35329,train,textile_ftir,textile_ftir,"FTIR, model not stated (textile solvolysis study)",textile_ftir/Wool,other polymer,True
 tpu_lignin:fd6a29d5ef03e38dbada,train,tpu_lignin,tpu_lignin,"FTIR, model not stated (lignin/TPU fibre study)",tpu_lignin/100% PU,PU,False
 tpu_lignin:d117b8c928c735622bb3,train,tpu_lignin,tpu_lignin,"FTIR, model not stated (lignin/TPU fibre study)",tpu_lignin/100% TcA,other polymer,False
 tpu_lignin:1ba5cfa0e4f0827e3aee,train,tpu_lignin,tpu_lignin,"FTIR, model not stated (lignin/TPU fibre study)",tpu_lignin/100% TcC,other polymer,False

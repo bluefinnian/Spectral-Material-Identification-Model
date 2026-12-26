@@ -1,6 +1,6 @@
 # Sources
 
-Generated 2026-12-25 by `python -m agents.document`. Licence words are copied from the source's own record, saved under `data/licences/`. The set checksum is the SHA-256 of the sorted per-file SHA-256 values; every single file's URL, size and checksum is in `data/manifest.jsonl`.
+Generated 2026-12-26 by `python -m agents.document`. Licence words are copied from the source's own record, saved under `data/licences/`. The set checksum is the SHA-256 of the sorted per-file SHA-256 values; every single file's URL, size and checksum is in `data/manifest.jsonl`.
 
 Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commercial project but not in anything sold. `dsc_al6xxx` is under GPL-3.0-or-later, which is unusual for data: redistributing it means passing the same licence on.
 
@@ -18,7 +18,7 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | raman_raspi | https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/8UQQQN | CC-BY-4.0 | "license": {"name": "CC-BY 4.0", "uri": "http://creativecommons.org/licenses/by/4.0"} | Dataverse API | 2026-12-24 | 6 | 49,630,603 | 401 | `699dd6458d4b42de590e87fb8ba21ae61904a7ffabbb91659cb2ddd3d88caa85` |
 | raman_agh | https://agh.rodbuk.pl/dataset.xhtml?persistentId=doi:10.58032/AGH/TMVFSS | CC-BY-NC-4.0 | "license": {"name": "CC BY-NC 4.0", "uri": "http://creativecommons.org/licenses/by-nc/4.0"} | Dataverse API | 2026-12-24 | 11 | 224,232,461 | 3000 | `13bcd36ec0e8c70d9308e9507420de320f02b280257b335b31dc53a1e01548b4` |
 | raman_mpsl | https://zenodo.org/records/17710809 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 1 | 326,545 | 30 | `22ac28bbfd4235bc8cbbd2c457daa7342dfbddc2ea3edd157f75612864a9cf6c` |
-| raman_selfbuilt | https://zenodo.org/records/21536105 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 32 | 2,895,466 | 32 | `682e96589d35ba39b7ad888ca10e6d09cb1007d9b9cc2570bd7958c56c8b9ae0` |
+| raman_selfbuilt | https://zenodo.org/records/21536105 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 32 | 2,895,466 | 51 | `682e96589d35ba39b7ad888ca10e6d09cb1007d9b9cc2570bd7958c56c8b9ae0` |
 | rod | https://solsa.crystallography.net/rod/ | CC0-1.0 | All data in the ROD and the database itself are dedicated to the public domain and licensed under the CC0 License . | site front page | 2026-12-24 | 1133 | 55,529,820 | 1129 | `8603d230a191c300ce349057ed086f2670daea9daa787465647835443bbe2496` |
 | refl_vnir_mp | https://zenodo.org/records/20180898 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 3 | 194,556,638 | 1782 | `0ee2456835d64313989831fab0b47f7bd5bf369498a089d9593bd71a34a1bd64` |
 | refl_mixtures | https://zenodo.org/records/14233290 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 2 | 6,799,012 | 228 | `fc415eef487084f735ec044107c40aaeb88e4d978e1303d7c0e26454557952b6` |
@@ -33,7 +33,7 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | dsc_pla_stereo | https://zenodo.org/records/17288962 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 3 | 14,673,579 | 35 | `9c09ee8f3b893b90d9dfe873e642e984e07331255f66c4d799b055b6f5eed06b` |
 | dsc_pdlla15k | https://zenodo.org/records/17294879 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 1 | 1,124,027 | 1 | `14c2d00a2fe64ea8061034fd834f8f38ee5e70ed5f72192ebf99c87e5759a1ef` |
 | dsc_p3ht | https://zenodo.org/records/17208100 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 1 | 200,258 | 12 | `c2f06e3188f2d92abf3d607c59cd27f11b65c33eb2615b6ca688b32dea2729dc` |
-| dsc_pepp_env | https://zenodo.org/records/13222145 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 16 | 2,715,733 | 75 | `90d171ab70db676cbd447f6d0c3b72b2aa3aac26d9b65caf0fb46be6939e2b84` |
+| dsc_pepp_env | https://zenodo.org/records/13222145 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 16 | 2,715,733 | 71 | `90d171ab70db676cbd447f6d0c3b72b2aa3aac26d9b65caf0fb46be6939e2b84` |
 | dsc_cups | https://zenodo.org/records/15149312 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 18 | 1,599,589 | 30 | `a8c8e2e065a13041115d38e4ba9e61214a290e45413657c8a8c4a34cfa015235` |
 | dsc_pet_enz | https://zenodo.org/records/5657200 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 3 | 99,525 | 4 | `f660b51526983b1a1799e0021dd141db82a03d107cae20409e68169402e376bf` |
 | dsc_sodis_pp | https://zenodo.org/records/5896846 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-24 | 1 | 47,735 | 8 | `244adda83e557f5f7caca39625c8924b0d072033f5199bb284936c555287eb0a` |
@@ -335,6 +335,58 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | pmc_9925792 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9925792/ | CC-BY-4.0 | license_code: CC BY | PubMed Central record of the article | 2026-12-25 | 1 | 3,293,297 | 2 | `e931ee7da1ce99d7f980dba6c3ca848d31c92639cd7c3e9d827a15a763b890f0` |
 | pmc_9985615 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9985615/ | CC-BY-4.0 | license_code: CC BY | PubMed Central record of the article | 2026-12-25 | 1 | 1,222,930 | 1 | `cd16d882c826ac711eb78e036ce2efbbd8fbf3904c33eb9e2481d883839b4f84` |
 | miller_2022 | https://osf.io/7cqv4 | CC-BY-4.0 | "rights":"Creative Commons Attribution 4.0 International" | DataCite record of the DOI | 2026-12-25 | 2 | 21,373,182 | 84 | `e14f65a72ca25e7d6b1760b830f4f488975e7697a245743d38e5eefb2ac4eafb` |
+| umn_hdpe_ipp | https://hdl.handle.net/11299/255641 | CC0-1.0 | dc.rights: CC0 1.0 Universal; dc.rights.uri: http://creativecommons.org/publicdomain/zero/1.0/ | repository record | 2026-12-25 | 1 | 56,378,476 | 25 | `4be77c995779bab7ff6dbc6e776956f1c72ea9f9b7704d294004a9236fdf464d` |
+| umn_hdpe_ipp2 | https://hdl.handle.net/11299/271650 | CC0-1.0 | dc.rights: CC0 1.0 Universal; dc.rights.uri: http://creativecommons.org/publicdomain/zero/1.0/ | repository record | 2026-12-25 | 1 | 55,882,253 | 32 | `29bd49da4d27e05a61415f4115308a87b44c95b646794eeeaa4e365ee9dbc624` |
+| umn_ipp_ps | https://hdl.handle.net/11299/277781 | CC0-1.0 | dc.rights: CC0 1.0 Universal; dc.rights.uri: http://creativecommons.org/publicdomain/zero/1.0/ | repository record | 2026-12-25 | 1 | 295,088,942 | 34 | `d34ab6f0230195071bd2391a1b049b4489dc1c73335d0d1e891798b2a7c9e985` |
+| pcl_peo_peg | https://data.mendeley.com/datasets/777jmn49br/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 4 | 3,339,596 | 35 | `dbf889d8c24305e4814d7d6e14563ce6d5aeb5bd65d574efb6d31e15732a8369` |
+| phbv_eva | https://data.mendeley.com/datasets/t9mwy5vm3v/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 26 | 20,255,649 | 66 | `66b568230ef8cdfff8098a1647a8cbea587b5a63715f4a8877d516ffa5dd457e` |
+| phbv_eva_xrd | https://data.mendeley.com/datasets/wbk7z53pnk/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 10 | 158,015 | 10 | `ca075d10e6c1078d3557c4d2582b2bf8863bb0badedb776b9c2ceff3d97754df` |
+| textile_ftir | https://zenodo.org/records/18478872 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-25 | 13 | 3,895,948 | 13 | `35ffccbc019eb4dda2590bac6c4aa23601e1836015c7301b8a7a7bdc0c4a0362` |
+| pla_peg_smp | https://zenodo.org/records/18456739 | CC0-1.0 | "license": {"id": "cc-zero"} | Zenodo record API | 2026-12-25 | 1 | 3,110,636 | 4 | `1388981a2b0b7a4d5dd61a75588987e64f72c0b17dbd50ea5866d367fedc2d43` |
+| hips_yogurt | https://data.mendeley.com/datasets/6kws9nhrgj/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 3 | 908,007 | 32 | `165b574bcd6432bc57537bb4f4c03088dc89971f2a090d2d81b773731e6e5f16` |
+| fdm_space | https://zenodo.org/records/25635305 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-25 | 1 | 1,401,884 | 9 | `e6f32e4d8f6712b875dd45f4581646bdefb35ddcb765d38adcd7a61eb94ea58d` |
+| pom_aged | https://zenodo.org/records/4968928 | CC0-1.0 | "license": {"id": "cc-zero"} | Zenodo record API | 2026-12-25 | 1 | 1,221,351 | 8 | `292dcba3ea1f4e5df23a5d951884609a43a2a68a8764e854d783898bf35454a4` |
+| nylon6_yarn | https://data.mendeley.com/datasets/t8j4fnmwww/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 1 | 436,725 | 21 | `4535b3bc0f30ce82908d8a5d9dbb7ce45aa70175d9fdea408634ce99fd18705b` |
+| hdpe_waste | https://zenodo.org/records/18416672 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-25 | 1 | 19,934,564 | 1 | `4545bf356f336bf903035820f5984dd9a298f8baef2e6ca9cba4d8c5f7ed7c84` |
+| pp_recycled_nzeh | https://data.paradim.org/doi/k1mm-cf38/ | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | 2026-12-25 | 47 | 4,089,906 | 45 | `e1a118841ebb1873db13d3be79ce76b0acca8de7a7f03594cced08c4b4047178` |
+| pp_grid | https://data.mendeley.com/datasets/tnzb85wcdh/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 37 | 2,945,861 | 35 | `1758a2b004a044bb2ff35c36bf08f1ebc7e77d4d28dee031112b02a3cc5560f0` |
+| pla_annealed | https://data.mendeley.com/datasets/tmt5x98p8h/5 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 33 | 1,245,733 | 32 | `1c5a2d317ffbd2c2bf7958cfe49d650a122a8942a8df040c69faca01e7788a70` |
+| pla_dsc_rates | https://data.mendeley.com/datasets/5xry9k47b3/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 1 | 45,131 | 8 | `7313894e127cb1c1c5709e39ed7ec609559511abc03c3d045e7a760d60620e91` |
+| pla_printed_waxs | https://data.mendeley.com/datasets/cpcx98z8bp/2 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 3 | 479,469 | 32 | `563fa2f47b55479c0413847e7d7f3e3732c9a09554d0f26872fd4a175f61f698` |
+| pbat_tdca | https://data.mendeley.com/datasets/bgsfv5w7sr/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 1 | 24,986,638 | 28 | `c27cd76b7edf3ef9ca35f6956b3af213ab306aa0e5d2c8cec1c19ceabe3d7f16` |
+| p3hb_fibres | https://data.mendeley.com/datasets/cpdyrdfx9y/1 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 186 | 13,095,515 | 31 | `54cce62f586fe0e4f3de1394280de657077a2e759e43377ac4c152484506f717` |
+| pcl_polymer | https://data.mendeley.com/datasets/rb64282x5p/2 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 2 | 28,558 | 3 | `b4cc3439ce423b2095d757940ea16bd29351070fdb347beafc6ea584ddd22582` |
+| pet_pa6_fil | https://data.mendeley.com/datasets/gx9mbxvnf2/2 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 10 | 694,824 | 10 | `dcd801639ebfabc5a03fa6f17d5fd64c2e876d60072b2f54312a60b28951f3a8` |
+| raman_weathered_mp | https://data.mendeley.com/datasets/kpygrf9fg6/2 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 174 | 6,103,900 | 164 | `84d5efcf8ce5f0d1973979ecf437814b90f518dd39479bd28048aeb5eb607eaf` |
+| pvc_flooring | https://data.mendeley.com/datasets/s4g2y7c7c7/2 | CC-BY-4.0 | CC BY 4.0, http://creativecommons.org/licenses/by/4.0 | Mendeley Data API | 2026-12-25 | 1 | 55,173,763 | 394 | `5784bb1c3347462cb5e9acd42094b460bbacc74343daf18654d10e19592937c2` |
+| sequential_poly | https://zenodo.org/records/17583703 | CC-BY-4.0 | "license": {"id": "cc-by-4.0"} | Zenodo record API | 2026-12-25 | 3 | 11,876,285 | 12 | `c93ac19ea824ad092a3701e8ccee81fb6998895f0fb15c44db3e23d0c32024b8` |
+| nrel_ftir | https://figshare.com/articles/dataset/_/24593022 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | 2026-12-25 | 59 | 2,957,325 | 59 | `38211248391b2dc28f0153ff22b25a7c6aa90d6c0ab61789d5bfc42417161bf6` |
+| ramses_vib | https://rodare.hzdr.de/record/2448 | CC-BY-4.0 | see https://rodare.hzdr.de/record/2448 | publication | - | 0 | 0 | 45 | `-` |
+| metal_aa2024_chips | https://doi.org/10.17632/zx3nwcmd8h.1 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 5 | `-` |
+| metal_al_cu_fe_ce | https://zenodo.org/records/4757483 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 5 | `-` |
+| metal_al_cu_mn | https://zenodo.org/records/24167240 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 8 | `-` |
+| metal_alsi10mg | https://zenodo.org/records/11548743 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_b319_ce | https://doi.org/10.17632/cvxgw3mm9w.1 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_ca60_nitrided | https://zenodo.org/records/24510895 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 9 | `-` |
+| metal_cu_al_ni | https://zenodo.org/records/17776653 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 8 | `-` |
+| metal_duplex_neutron | https://zenodo.org/records/24750547 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 6 | `-` |
+| metal_feconi_bsibe | https://zenodo.org/records/20464467 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 2 | `-` |
+| metal_fecral_ods | https://zenodo.org/records/10468686 | odc-odbl | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_femnsicu | https://zenodo.org/records/14672893 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 6 | `-` |
+| metal_hea_be | https://zenodo.org/records/21206290 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 2 | `-` |
+| metal_hea_mn_al | https://zenodo.org/records/14726536 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_in718_powder | https://zenodo.org/records/23383351 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 9 | `-` |
+| metal_m300_aged | https://zenodo.org/records/21371647 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 52 | `-` |
+| metal_maraging_powder | https://zenodo.org/records/14626460 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 7 | `-` |
+| metal_ss316l_oxid | https://zenodo.org/records/17579440 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 9 | `-` |
+| metal_ta_ti_v_w | https://zenodo.org/records/20704112 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 9 | `-` |
+| metal_ti64_anodised | https://zenodo.org/records/7155318 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 2 | `-` |
+| metal_ti64_cu | https://zenodo.org/records/15061711 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 3 | `-` |
+| metal_ti834_laser | https://zenodo.org/records/20666990 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 5 | `-` |
+| metal_ti_hydrogen | https://zenodo.org/records/10405938 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 11 | `-` |
+| metal_ti_nb_fe_sn | https://zenodo.org/records/21993514 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 4 | `-` |
+| metal_ti_nitride | https://zenodo.org/records/18504063 | cc-zero | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 18 | `-` |
+| metal_w_hea | https://zenodo.org/records/16916478 | cc-by-4.0 | as copied into the metals table from the deposit's record | agents/metals.py | - | 0 | 0 | 5 | `-` |
 
 ## Papers read for the table of known values
 
@@ -380,7 +432,6 @@ Nothing from these is in the corpus.
 | figshare_25661520 | https://doi.org/10.6084/m9.figshare.25661520 | none found | The API returns no licence. |
 | figshare_29664659 | https://doi.org/10.6084/m9.figshare.29664659 | none found | The API returns no licence. |
 | figshare_28816238 | https://doi.org/10.6084/m9.figshare.28816238 | none found | The API returns no licence. |
-| mendeley_kpygrf9fg6 | https://data.mendeley.com/datasets/kpygrf9fg6 | embargoed | Under embargo. |
 | zenodo_13822606 | https://zenodo.org/records/13822606 | restricted | Restricted access (also 13822577). |
 | xas_cgxas | https://zenodo.org/records/17356346 | CC-BY-4.0 | Says CC BY 4.0, but the record describes its spectra as mainly collected from published datasets and articles, so the depositor may not hold the right to relicense them. Not used. |
 

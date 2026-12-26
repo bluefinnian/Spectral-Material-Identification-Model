@@ -17,7 +17,7 @@ COMMON = ["HDPE", "LDPE", "PP", "PS", "PET", "PVC", "PMMA", "PC", "ABS", "PA6", 
 VIEW_ONLY = {  # second sentence per channel: what is in the count above, against what can only be looked at
     "infrared": "All of these can be held; SDBS, NIST WebBook, INFRA-ART, IRUG and the paid libraries can only be looked at, or used after permission.",
     "infrared_near": "All of these can be held.",
-    "raman": "All of these can be held; RRUFF can be looked at but not kept until its owners answer; the Miller 2022 set (CC BY 4.0) came by hand after version 3 and joins in version 4.",
+    "raman": "All of these can be held; RRUFF can be looked at but not kept until its owners answer; the Miller 2022 set (CC BY 4.0) came by hand.",
     "reflectance": "All of these can be held; ECOSTRESS can only be looked at.",
     "DSC/TGA, polymer": "All of these can be held; NETZSCH Identify / KIMW, ATHAS and the figures in papers can only be looked at.",
     "xrd": "All of these can be held; the ICDD Powder Diffraction File is sold under licence and can only be looked at where the university has it.",

@@ -61,9 +61,7 @@ ftir_platereader,infrared,ethylene_ethyl_acrylate,unmapped,8
 ftir_platereader,infrared,feather,unmapped,8
 ftir_platereader,infrared,fibre_cocoanut,unmapped,8
 ftir_platereader,infrared,fibre_grass,unmapped,8
-ftir_platereader,infrared,fibre_mulberry_silk,unmapped,8
 ftir_platereader,infrared,fibre_turf,unmapped,8
-ftir_platereader,infrared,fibre_tussah_silk,unmapped,8
 ftir_platereader,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,8
 ftir_platereader,infrared,fur_alpaca,unmapped,8
 ftir_platereader,infrared,fur_angora_rabbit,unmapped,8
@@ -80,7 +78,6 @@ ftir_platereader,infrared,honeycomb_freshly_removed,unmapped,8
 ftir_platereader,infrared,honeycomb_freshly_removed_with_nectar,unmapped,8
 ftir_platereader,infrared,honeycomb_middle_wall,unmapped,8
 ftir_platereader,infrared,honeycomb_top_bar,unmapped,8
-ftir_platereader,infrared,merino_scoured_wool_made_rough,unmapped,8
 ftir_platereader,infrared,scoured wool_ not_made_rough,unmapped,8
 raman_aspex,raman,Honigwachs Mittelland weiss,unmapped,7
 raman_aged,raman,"PET, thermally degraded (category 4)",unmapped,7
@@ -241,10 +238,10 @@ usgs_splib07,reflectance,trans-beta-Methylstyrene_85K,unmapped,2
 thermal_pha,dsc,"poly(3-hydroxy-2,2-dimethylbutyrate)",unmapped,2
 thermal_pha,dsc,poly(5-hydroxyvalerate),unmapped,2
 tahoe_litter,infrared,Poly(vinyl butyral),unmapped,2
+raman_selfbuilt,raman,chloroform,unmapped,2
 raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,2
 raman_aspex,raman,Merck Quartz fine granular,unmapped,2
 raman_aspex,raman,ORBITA FILM Low Densitiy Polyethylen,unmapped,2
-raman_aspex,raman,PKSD 58 poly(ethylene glycol) flakes,unmapped,2
 os_gorzsas,raman,"Pectin, citrus",unmapped,2
 os_davidson,infrared,Poly(vinyl.butyral),unmapped,2
 mnhn,infrared,Amber,unmapped,2
@@ -1169,7 +1166,10 @@ refl_mixtures,reflectance,V__0,substrate,1
 refl_mixtures,reflectance,W6__0,substrate,1
 raman_selfbuilt,raman,SRTT175,unmapped,1
 raman_selfbuilt,raman,UHPS,unmapped,1
-raman_aspex,raman,BASF Polyamid 6,unmapped,1
+raman_selfbuilt,raman,acetone,unmapped,1
+raman_selfbuilt,raman,cyclohexane,unmapped,1
+raman_selfbuilt,raman,ethanol,unmapped,1
+raman_selfbuilt,raman,methanol,unmapped,1
 raman_aspex,raman,BASF Polyamid 66,unmapped,1
 raman_aspex,raman,BENE Polypropylen Klarsichth├╝lle,unmapped,1
 raman_aspex,raman,DEUREX Polyethylenwachs E08 K├╝gelchen,unmapped,1
@@ -1185,7 +1185,6 @@ raman_aspex,raman,Holzleim Ponal wei├ƒ,unmapped,1
 raman_aspex,raman,Honigwachs ausgebr├╝tet hellbraun,unmapped,1
 raman_aspex,raman,Kunstfaser Acetat,unmapped,1
 raman_aspex,raman,Merck Paraffin dickfl├╝ssig,unmapped,1
-raman_aspex,raman,Naturfaser Seide Kammzug,unmapped,1
 raman_aspex,raman,Norflex Polystyrol antistatisch beschichtet,unmapped,1
 raman_aspex,raman,ORBITA FILM Linear Low Densitiy Polyethylen,unmapped,1
 raman_aspex,raman,PKSD 100 zein purified powder,unmapped,1
@@ -1203,6 +1202,7 @@ raman_aspex,raman,"PKSD 51 polyethylene, 25% chlorinated powder",unmapped,1
 raman_aspex,raman,"PKSD 52 polyethylene, 36% chlorinated powder",unmapped,1
 raman_aspex,raman,"PKSD 53 polyethylene, 42% chlorinated powder",unmapped,1
 raman_aspex,raman,"PKSD 54 polyethylene, 43% chlorosulfonated chunks",unmapped,1
+raman_aspex,raman,PKSD 58 poly(ethylene glycol) flakes,unmapped,1
 raman_aspex,raman,PKSD 62 poly(isobutyl methacrylate) powder,unmapped,1
 raman_aspex,raman,PKSD 67 poly(phenylene sulfide) powder,unmapped,1
 raman_aspex,raman,PKSD 76 poly(vinyl butyral) powder,unmapped,1
@@ -1216,20 +1216,15 @@ raman_aspex,raman,PKSD 96 vinyl chloride,unmapped,1
 raman_aspex,raman,PKSD 99 N-vinylpyrrolidone,unmapped,1
 raman_aspex,raman,PSKD 11 ethylene/ethyl acrylate copolymer beads,unmapped,1
 raman_aspex,raman,Poly(butyl methacrylate),unmapped,1
-raman_aspex,raman,Protein [Silk],unmapped,1
 raman_aspex,raman,P├╝tz Folien Polymilchs├ñure,unmapped,1
 raman_aspex,raman,SafeGrip Nitril Handschuh blau,unmapped,1
 raman_aspex,raman,Sand frei von organischer Substanz,unmapped,1
 raman_aspex,raman,Schaetti Copolyamid 100-500 um,unmapped,1
 raman_aspex,raman,Schaetti Polyamid 80-200 um,unmapped,1
 raman_aspex,raman,TECNAR Lignin ARBOFORM LV100 Pellets,unmapped,1
-raman_aspex,raman,Tierfaser Cashmere Kasachstan,unmapped,1
-raman_aspex,raman,Tierfaser Merino Waschwolle aufgekratzt,unmapped,1
 raman_aspex,raman,Tierfaser Schafwolle supersoft,unmapped,1
 raman_aspex,raman,Tierfaser Wolle,unmapped,1
 raman_aspex,raman,White Petroleum Jelly,unmapped,1
-raman_aspex,raman,"mf folien Polyamid 6, 30um",unmapped,1
-raman_aspex,raman,"mf folien Polyamid 6, 60um",unmapped,1
 raman_aspex,raman,"mf folien Polyethylene Polyamid Polyethylen, 22um",unmapped,1
 pmc_9918487,infrared,ANF,unmapped,1
 pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA/BSA/Hap],unmapped,1
@@ -1542,6 +1537,8 @@ os_chsos,raman,Viridian 44250 532,unmapped,1
 os_chsos,raman,Yellow ochre 40010 532,unmapped,1
 os_chsos,raman,Yellow ochre 40010 785,unmapped,1
 os_chsos,raman,Zinc white 46300 532,unmapped,1
+nrel_ftir,infrared,PVAc,unmapped,1
+nrel_ftir,infrared,polyketone,unmapped,1
 mnhn,infrared,"Amber (Archingeay-les-Nouillers - France, Cretaceous)",unmapped,1
 mnhn,infrared,"Amber (Baltic sea, Eocene)",unmapped,1
 mnhn,infrared,Archaeological clay agglomerate (B6),unmapped,1

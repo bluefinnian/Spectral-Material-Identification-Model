@@ -4,7 +4,7 @@ import pandas as pd
 
 from .harvest import OUT
 
-COLS = ["record_id", "material_label", "material_family", "measurement_type", "instrument", "sample_id", "source_id", "licence_id", "simulated_flag",
+COLS = ["record_id", "material_label", "grade", "material_family", "measurement_type", "instrument", "sample_id", "source_id", "licence_id", "simulated_flag",
         "label_basis", "components", "mixture_kind", "conditions", "material_raw", "value_kind",
         "phase", "form", "solvent", "temperature_C", "preparation", "paper"]
 THERMAL = ["dsc", "tga", "dsc_isothermal", "dsc_oxidation"]

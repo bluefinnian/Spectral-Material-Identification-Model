@@ -1,0 +1,279 @@
+{
+ "id": "c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e",
+ "uuid": "c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e",
+ "name": "Supporting Data for Compatibilization of iPP/PS Blends with Diblock and Triblock Copolymers",
+ "handle": "11299/277781",
+ "metadata": {
+  "dc.contributor.author": [
+   {
+    "value": "Jeong, Daun",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   },
+   {
+    "value": "Cui, Shuquan",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 1
+   },
+   {
+    "value": "Jahan, Nusrat",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 2
+   },
+   {
+    "value": "Ellison, Christopher J",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 3
+   },
+   {
+    "value": "Bates, Frank S",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 4
+   }
+  ],
+  "dc.contributor.group": [
+   {
+    "value": "Department of Chemical Engineering and Materials Science",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.accessioned": [
+   {
+    "value": "2026-01-08T19:21:48Z",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.collectedbegin": [
+   {
+    "value": "2024-06-01",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.collectedend": [
+   {
+    "value": "2024-12-23",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.completed": [
+   {
+    "value": "2025-02-01",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.date.issued": [
+   {
+    "value": "2026-01-08",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description": [
+   {
+    "value": "The data folder contains all data of the figures in the article and SI appendix, including nuclear magnetic resonance (NMR), size exclusion chromatography (SEC), differential scanning calorimetry (DSC), and stress-strain data. See the readme.txt file for further details.",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.abstract": [
+   {
+    "value": "Mechanical recycling of plastics benefits from block copolymer compatibilizers, yet a limited understanding of optimal polymer design hinders widespread applications. In this study, we synthesized poly(styrene)-block-poly(ethylene-ran-ethylethylene) (SX) diblock and SXS triblock copolymers via sequential anionic polymerization followed by catalytic hydrogenation and investigated their effectiveness in compatibilizing semicrystalline isotactic polypropylene (iPP) blended with glassy polystyrene (PS). By tuning the S block molecular weight (10\u201380 kDa) and block architecture (diblock vs. triblock), we probed the underlying compatibilization mechanisms. Our findings corroborate the recently proposed \u201cthreading-the-needle\u201d mechanism of engagement between the X block and iPP. A new mechanism for creating ductility in the semicrystalline iPP matrix without stress transfer across the phase-separated interface with PS is demonstrated with SX diblock copolymer. Remarkably, incorporating just 0.1 wt % SX diblock enhances ductility in blends containing 20% PS (strain at break \u03b5b > 400%) through dissipating strain energy thereby suppressing void formation upon deformation. This study provides fresh insights into the design of block copolymers for blend compatibilization and toughening.",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.sponsorship": [
+   {
+    "value": "This work was supported by the National Science Foundation under grant DMR-2304179. Parts of this work were carried out in the Characterization Facility, University of Minnesota, which receives partial support from the NSF through the MRSEC (Award Number DMR-2011401) and the NNCI (Award Number ECCS-2025124) programs. Parts of this work were carried out in the Polymer Characterization and Processing Facility, University of Minnesota, which has received capital equipment funding from the National Science Foundation through the UMN MRSEC under Award Number DMR-2011401. 1H NMR spectra were collected on a Bruker Avance II HD 400 MHz spectrometer purchased by the Office of the Vice President of Research, the College of Science of and Engineering, and the Department of Chemistry at the University of Minnesota.",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.description.suggestedcitation": [
+   {
+    "value": "Jeong, Daun; Cui, Shuquan; Jahan, Nusrat; Ellison, Christopher J; Bates, Frank S. (2026). Supporting Data for Compatibilization of iPP/PS Blends with Diblock and Triblock Copolymers. Retrieved from the Data Repository for the University of Minnesota (DRUM), https://doi.org/10.13020/z963-ve42.",
+    "language": "en_US",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.doi": [
+   {
+    "value": "https://doi.org/10.13020/z963-ve42",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.identifier.uri": [
+   {
+    "value": "https://hdl.handle.net/11299/277781",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.relation.isreferencedby": [
+   {
+    "value": "https://doi.org/10.1021/acs.macromol.5c01877",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.rights": [
+   {
+    "value": "CC0 1.0 Universal",
+    "language": "en",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.rights.uri": [
+   {
+    "value": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.subject": [
+   {
+    "value": "block copolymer",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   },
+   {
+    "value": "compatibilization",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 1
+   },
+   {
+    "value": "chain entanglement",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 2
+   },
+   {
+    "value": "chain pullout",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 3
+   }
+  ],
+  "dc.title": [
+   {
+    "value": "Supporting Data for Compatibilization of iPP/PS Blends with Diblock and Triblock Copolymers",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.type": [
+   {
+    "value": "Dataset",
+    "language": "",
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ],
+  "dc.type.dataset": [
+   {
+    "value": "Experimental Data",
+    "language": null,
+    "authority": null,
+    "confidence": -1,
+    "place": 0
+   }
+  ]
+ },
+ "inArchive": true,
+ "discoverable": true,
+ "withdrawn": false,
+ "lastModified": "2026-02-03T18:37:11.871495Z",
+ "entityType": null,
+ "type": "item",
+ "uniqueType": "core.item",
+ "_links": {
+  "accessStatus": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/accessStatus"
+  },
+  "bundles": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/bundles"
+  },
+  "identifiers": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/identifiers"
+  },
+  "mappedCollections": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/mappedCollections"
+  },
+  "owningCollection": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/owningCollection"
+  },
+  "relationships": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/relationships"
+  },
+  "version": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/version"
+  },
+  "templateItemOf": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/templateItemOf"
+  },
+  "thumbnail": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/thumbnail"
+  },
+  "submitter": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e/submitter"
+  },
+  "self": {
+   "href": "https://conservancy.umn.edu/server/api/core/items/c9e970cc-4a6f-4864-aad0-24ad4e0dcd3e"
+  }
+ }
+}

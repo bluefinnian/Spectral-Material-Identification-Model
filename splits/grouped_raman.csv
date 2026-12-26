@@ -36,6 +36,43 @@ dsc_rpp:82cbf2efb9331e7b1cb4,validation,dsc_rpp,dsc_rpp,"Raman, model not stated
 dsc_rpp:c5fe8a1feebf0eceb029,validation,dsc_rpp,dsc_rpp,"Raman, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP,False
 dsc_rpp:9788a5489470bca20550,validation,dsc_rpp,dsc_rpp,"Raman, model not stated (recycled PP printing study)",dsc_rpp/Tb80,PP,False
 dsc_rpp:ab3eef1c310ff57afd99,validation,dsc_rpp,dsc_rpp,"Raman, model not stated (recycled PP printing study)",dsc_rpp/Tb100,PP,False
+miller_2022:cda58c32014eb9bfd9b9,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/BIOL012,other polymer,True
+miller_2022:532460016e3b06944970,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/BIOL014,other crystalline,True
+miller_2022:5cbd544c4126bff2c1da,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/BIOL014,other crystalline,True
+miller_2022:49b62f05ef33331ed124,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/BIOL025,calcite,True
+miller_2022:d0e41780e5dc4f63a624,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS084,PE (grade not stated),True
+miller_2022:0d4f3c531fecd91a28ff,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS096,PA (type not stated),True
+miller_2022:63d50a88781de94785e7,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS100,PA (type not stated),True
+miller_2022:d7150870fe84fab60edc,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS104,PS,True
+miller_2022:667bd756f88651a567ce,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS140,other polymer,True
+miller_2022:a56099853acae8fe636e,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS158,LDPE,True
+miller_2022:9cb9976d0d81e955721a,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS189,other polymer,True
+miller_2022:63d8167fba83456b93b7,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/PLAS191,other polymer,True
+miller_2022:36171bb6965941a2bd96,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS193,ABS,True
+miller_2022:0029f627b0e68aaa21aa,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS194,other polymer,True
+miller_2022:df2741e59c9bc03cdfc5,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS195,PMMA,True
+miller_2022:cc86784c3e388cf7f818,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/PLAS197,other polymer,True
+miller_2022:dcc747dd765348776d67,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/PLAS198,other polymer,True
+miller_2022:c768cb1682152d7851ac,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS199,other polymer,True
+miller_2022:8676ae683b8e5a143bef,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS201,PTFE,True
+miller_2022:dfdb5215ba9180d39ef6,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS206,other polymer,True
+miller_2022:4d377c52f88f13fdf8a1,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS213,other polymer,True
+miller_2022:40fc8a43fdaa1574b8e7,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS214,other polymer,True
+miller_2022:dc9845dd911b6478ffdf,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS218,PE (grade not stated),True
+miller_2022:cea9e22c1bf337f18c6e,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS258,PE (grade not stated),True
+miller_2022:903c4060ff936c7f86c5,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/PLAS259,other polymer,True
+miller_2022:075158e1000e94f485da,train,miller_2022,miller_2022,Thermo Scientific DXR Raman microscope (S&N Labs),miller_2022/PLAS260,HDPE,True
+miller_2022:01d1d5184f50daff4376,train,miller_2022,miller_2022,HORIBA XploRA PLUS (S&N Labs),miller_2022/PLAS260,HDPE,True
+miller_2022:d65ad4ba0ad7cbfacbef,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/BIOL003,other crystalline,True
+miller_2022:c30a317f4b166b39737f,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/BIOL010,other polymer,True
+miller_2022:1b21dee6f55c5ebf757f,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS055,PP,True
+miller_2022:a576d51c0a0d22d305ea,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS102,PS,True
+miller_2022:2121cd0170d9609ea6c8,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS143,other polymer,True
+miller_2022:713caff386824394831c,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS187,PS,True
+miller_2022:875969a3ed2312f3dceb,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS188,HDPE,True
+miller_2022:d472c7699b11970b231b,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS190,PA (type not stated),True
+miller_2022:d4c282523e38e0f5bc81,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS223,PP,True
+miller_2022:0ae6fab1be229c2e2113,train,miller_2022,miller_2022,"Raman microscope, one of two (S&N Labs)",miller_2022/PLAS232,POM,True
 os_chsos:e576c537f61f235c028e,validation,os_chsos,os_chsos,"not stated (CHSOS pigments, via Open Specy)",os_chsos/column 4875,calcite,False
 os_chsos:000a298991f40833a0da,validation,os_chsos,os_chsos,"not stated (CHSOS pigments, via Open Specy)",os_chsos/column 4876,calcite,False
 os_chsos:45d024736a54204851f8,validation,os_chsos,os_chsos,"not stated (CHSOS pigments, via Open Specy)",os_chsos/column 4897,other crystalline,False
@@ -325,7 +362,7 @@ pmc_12201965:a067ae26b3f2d988f0e5,test,pmc_12201965,pmc_12201965,not stated (10.
 pmc_12201965:77eb3e8fdd2970251d34,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/Rayon | Rayon*,cellulose,False
 pmc_12201965:60131ab9750e2786108c,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/Cotton | Cotton,cellulose,False
 pmc_12201965:d6b8760a53a2707fdf9b,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/Linen | Linen,cellulose,False
-pmc_12201965:16c6b2ee2e18360e9008,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/Silk | Silk,other polymer,False
+pmc_12201965:16c6b2ee2e18360e9008,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/Silk | Silk,silk,False
 pmc_12201965:0c7ba31133b5a8b76a0e,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/Wool | Wool*,other polymer,False
 pmc_12201965:38d9d9171de2aca0fdeb,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/HDPE | Mild,HDPE,False
 pmc_12201965:6dcbe7375b1c37997c00,test,pmc_12201965,pmc_12201965,not stated (10.1016/j.eti.2025.104106),pmc_12201965/HDPE | Severe,HDPE,False
@@ -3503,6 +3540,7 @@ raman_aspex:6537b1c515635748906e,validation,raman_aspex,raman_aspex,"micro-Raman
 raman_aspex:d45c018d710c9fdbb810,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Betec Polyester-Epoxy RAL1013,epoxy,False
 raman_aspex:40ec84124afb835d3338,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Betec Polyester-Epoxy farblos,epoxy,False
 raman_aspex:3bd69eaa208529bf26ec,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-BIOMER Polyhydroxybutters├ñure Pellets,other polymer,False
+raman_aspex:696417fcc27eccd079e2,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Tierfaser Cashmere Kasachstan,other polymer,False
 raman_aspex:bf47abdd882c7371544f,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 4 cellulose particles 20um,cellulose,False
 raman_aspex:48116e9f9f069d0dbae6,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 5 cellulose acetate powder,other polymer,False
 raman_aspex:00a0baef806816725eed,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 6 cellulose acetate butyrate fibrous solid,other polymer,False
@@ -3528,20 +3566,24 @@ raman_aspex:fbcd8e1ce70e1080f9cc,validation,raman_aspex,raman_aspex,"micro-Raman
 raman_aspex:c5240bfc0d86d8f8dd97,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-RSH Polymere LDPE Regranulat natur,LDPE,False
 raman_aspex:4605a5c3ee5ddd8410ab,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-ORBITA FILM High Density Polyethylen Lupolen,HDPE,False
 raman_aspex:7b84639ff29080685e24,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Matt Varnish alkyd varnish Vallejo hellgelb,other polymer,False
+raman_aspex:b7483bba956932ee9c95,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Tierfaser Merino Waschwolle aufgekratzt,other polymer,False
 raman_aspex:550811c4e7ba3634a36f,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Metall Schutzlack Alkydharz Hammerite dunkelgr├╝n,other polymer,False
 raman_aspex:f1898df1e690d32333ac,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 24 methyl cellulose powder,other polymer,False
-raman_aspex:1088de0b9c7d89b1343f,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 28 nylon 6(3)T pellets,PA (type not stated),False
-raman_aspex:ac40e4225ca3ea3c9f47,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 27 nylon 6 pellets,PA (type not stated),False
-raman_aspex:d38002be70452e11f6fd,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 29 nylon 6 6,PA (type not stated),False
-raman_aspex:3813941f6f2a8eab6801,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 30 nylon 6 9,PA (type not stated),False
-raman_aspex:93ae7d98a0d78b07d440,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 31 nylon 6 12,PA (type not stated),False
-raman_aspex:ca4224a8cf0cdcdbbe21,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 32 nylon 11 pellets,PA (type not stated),False
-raman_aspex:c6ebc41c84768c567c03,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 33 nylon 12 pellets,PA (type not stated),False
-raman_aspex:aed916b73a0e78c4c996,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Kunstfaser Polyamid 6 (un-)verstreckt,PA (type not stated),False
-raman_aspex:03f29092a1cd5368c3ba,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Kunstfaser Polyamid 6,PA (type not stated),False
-raman_aspex:b1352a8ab2f5b6d66bb9,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Kunstfaser Polyamid 6 Polyamid 6,PA (type not stated),False
-raman_aspex:de14740801bd4cdbcd08,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)","raman_aspex/reference-mf folien Polybutylene Terephtalat, 25um",PET,False
-raman_aspex:ce7cfa4f94f89570582a,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-BASF Polybutylene Terephtalat,PET,False
+raman_aspex:1088de0b9c7d89b1343f,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 28 nylon 6(3)T pellets,other polymer,False
+raman_aspex:ac40e4225ca3ea3c9f47,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 27 nylon 6 pellets,PA6,False
+raman_aspex:d38002be70452e11f6fd,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 29 nylon 6 6,PA66,False
+raman_aspex:3813941f6f2a8eab6801,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 30 nylon 6 9,other polymer,False
+raman_aspex:93ae7d98a0d78b07d440,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 31 nylon 6 12,other polymer,False
+raman_aspex:ca4224a8cf0cdcdbbe21,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 32 nylon 11 pellets,other polymer,False
+raman_aspex:c6ebc41c84768c567c03,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 33 nylon 12 pellets,other polymer,False
+raman_aspex:aed916b73a0e78c4c996,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Kunstfaser Polyamid 6 (un-)verstreckt,PA6,False
+raman_aspex:03f29092a1cd5368c3ba,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Kunstfaser Polyamid 6,PA6,False
+raman_aspex:66ab5aac14aba5cc7221,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)","raman_aspex/reference-mf folien Polyamid 6, 30um",PA6,False
+raman_aspex:bef1abb9430a36d847c4,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)","raman_aspex/reference-mf folien Polyamid 6, 60um",PA6,False
+raman_aspex:ad979348d9e547d67989,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-BASF Polyamid 6,PA6,False
+raman_aspex:b1352a8ab2f5b6d66bb9,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Kunstfaser Polyamid 6 Polyamid 6,PA6,False
+raman_aspex:de14740801bd4cdbcd08,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)","raman_aspex/reference-mf folien Polybutylene Terephtalat, 25um",other polymer,False
+raman_aspex:ce7cfa4f94f89570582a,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-BASF Polybutylene Terephtalat,other polymer,False
 raman_aspex:9bad2d084cc5a10dc797,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-P├╝tz Folien Polyester,other polymer,False
 raman_aspex:e0ca03f7b17d9e9268c3,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-P├╝tz Folien Polyethylenterephtalat 500 um,PET,False
 raman_aspex:d7d9289cb06b3c2ba1c9,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Folienwerk Wolfen Polyethylen Terephtalat amorph,PET,False
@@ -3552,7 +3594,8 @@ raman_aspex:affeac8028059f456a4a,validation,raman_aspex,raman_aspex,"micro-Raman
 raman_aspex:fa5f3c8110c04d35b11d,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 61 poly(2-hydroxyethyl methacrylate) granular,other polymer,False
 raman_aspex:eabdbc94ecfe9dc89f7d,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)","raman_aspex/reference-PKSD 49 poly(4,4'-dipropoxy-2,2'-diphenyl propane fumarate) granular",other polymer,False
 raman_aspex:5a375de0eee62d7f3d7c,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 65 poly(4-methyl-1-pentene) beads,other polymer,False
-raman_aspex:9e7575abd32e6afaa3a9,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 42 poly(butylene terephtalate) pellets,PET,False
+raman_aspex:9e7575abd32e6afaa3a9,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 42 poly(butylene terephtalate) pellets,other polymer,False
+raman_aspex:78f85961c23f01f80fa3,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 58 poly(ethylene glycol) flakes,other polymer,False
 raman_aspex:0ffe2c73606a5a59b5e0,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 59 poly(ethylene oxide) powder,other polymer,False
 raman_aspex:90fd872f97666f9ace1f,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 60 poly(ethylene terephtalate) pellets,PET,False
 raman_aspex:90bad42fb22fbee6548a,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 64 poly(methyl methacrylate) powder,PMMA,False
@@ -3601,6 +3644,7 @@ raman_aspex:2e9fd3f65e2a4fff3d44,validation,raman_aspex,raman_aspex,"micro-Raman
 raman_aspex:0ef4543f9c49c183988a,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Schaetti Polyurethan 100-500 um,PU,False
 raman_aspex:617b03f57c85dce33ffe,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Schaetti Polyurethan 0-80 um,PU,False
 raman_aspex:9249455758d76f739557,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Silikondichtung Reaktor Fragment,silicone,False
+raman_aspex:eb1db9a3622ac645707e,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Naturfaser Seide Kammzug,silk,False
 raman_aspex:713749c72a6bd1a91804,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 84 styrene acrylonitrile copolymer,other polymer,False
 raman_aspex:0cf0532429adaf85081a,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 85 styrene allyl alccohol,other polymer,False
 raman_aspex:5f9f1416728bc93e00c1,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 86 styrene butadiene copolymer,other polymer,False
@@ -3611,7 +3655,7 @@ raman_aspex:2e4aeadbc930b6a99c5c,validation,raman_aspex,raman_aspex,"micro-Raman
 raman_aspex:bf6d1dc6fff4835a9e2d,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-PKSD 97 vinylidene chloride,other polymer,False
 raman_aspex:fd9aa2a083cfc43aaff8,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Zigarettenfilter Celluloseacetat,other polymer,False
 raman_aspex:21e5bad7e2f8887b09c2,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Latex_Handschuh,other polymer,False
-raman_aspex:08261cceed2acf45f474,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Folienwerk Wolfen Polyethylen Terephtalat Glycol mod.,PET,False
+raman_aspex:08261cceed2acf45f474,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-Folienwerk Wolfen Polyethylen Terephtalat Glycol mod.,other polymer,False
 raman_aspex:5fae1cde0228ed8690ba,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-NOVAMONT Polyester,other polymer,False
 raman_aspex:618806cce027858ec061,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-P├╝tz Folien Polyethylenterephtalat 50 um,PET,False
 raman_aspex:2300d31df3cb40594127,validation,raman_aspex,raman_aspex,"micro-Raman, model not stated (ASPEx study)",raman_aspex/reference-P├╝tz Folien Polypropylen TSS,PP,False
@@ -4278,13 +4322,26 @@ raman_raspi:ecb2b82e4c63235c8618,validation,raman_raspi,raman_raspi,"Renishaw in
 raman_selfbuilt:1264000d477bb6285f2a,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/EVA,other polymer,False
 raman_selfbuilt:79e167e0cffdfea61a9f,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/EVA,other polymer,False
 raman_selfbuilt:71a87a8ca59e19d25b8a,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/L-SBR,other polymer,False
+raman_selfbuilt:3902c12d76e555ab0c7e,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PA6,PA6,False
 raman_selfbuilt:36fcf616f55eaa1c00d2,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PA6,PA6,False
 raman_selfbuilt:eadb07bb5f98406d10b5,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PC,PC,False
 raman_selfbuilt:d4ee7987834f45404779,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PC,PC,False
+raman_selfbuilt:2d729fdbb49863b02aeb,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PE,PE (grade not stated),False
 raman_selfbuilt:d04330985a8fe5c44c15,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PE,PE (grade not stated),False
+raman_selfbuilt:80f147414d33f8863220,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PET,PET,False
+raman_selfbuilt:5ee16cb4b85208fbcd48,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PF,other polymer,False
+raman_selfbuilt:a6f4a4210f67defcc74a,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PMMA,PMMA,False
+raman_selfbuilt:5afe5d13eb92ff134a65,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PMMA,PMMA,False
+raman_selfbuilt:c0c3cf461401e58d12aa,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PP,PP,False
+raman_selfbuilt:9495c3098338f6cf47be,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PS,PS,False
+raman_selfbuilt:b1ad90f2f536c681aca8,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PS,PS,False
 raman_selfbuilt:56d0910f725ec05a7047,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PS,PS,False
+raman_selfbuilt:79575e56458cff6c4147,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PVC,PVC,False
 raman_selfbuilt:2cc1c45bfde005c1d094,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/SBR,other polymer,False
 raman_selfbuilt:faf465ea08186dc90b9b,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/UHMWPE,HDPE,False
+raman_selfbuilt:d8c7ce2a4f15d9e85dee,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/L-SBR,other polymer,False
+raman_selfbuilt:69671cffd22e796bbc1a,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/ULTRA.HIGH.PE,HDPE,False
+raman_selfbuilt:b16dbed5720800cb2fc7,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/ULTRA.HIGH.PE,HDPE,False
 raman_selfbuilt:e39f68fe1816bcfb9d22,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/UP,other polymer,False
 raman_selfbuilt:47882975a9d8f8e85e36,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PA8,other polymer,False
 raman_selfbuilt:d2604e3987826fc1f88d,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PVDF,other polymer,False
@@ -4305,6 +4362,46 @@ raman_selfbuilt:610b813b4f37d9310f91,train,raman_selfbuilt,raman_selfbuilt,self-
 raman_selfbuilt:f919913b51227fe53681,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/PE,PE (grade not stated),False
 raman_selfbuilt:98e24c5b7f0c9c1f74fc,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/L-SBR,other polymer,False
 raman_selfbuilt:5b0d4db95a88d098886d,train,raman_selfbuilt,raman_selfbuilt,self-built Raman spectrometer (Zenodo 21536105),raman_selfbuilt/UHMWPE,HDPE,False
+raman_weathered_mp:2207ce55c2ec5ce1b676,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-1,PE (grade not stated),True
+raman_weathered_mp:1f45866440cbbe46ef81,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-10,PVC,True
+raman_weathered_mp:eaf49d982fda698e2a39,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-11,PE (grade not stated),True
+raman_weathered_mp:0aa5d9bb45a686f8146f,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-12,PS,True
+raman_weathered_mp:c0e0f3a3338df59aacbe,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-13,PC,True
+raman_weathered_mp:6dfae10a8d721f002a7d,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-14,PA (type not stated),True
+raman_weathered_mp:dee1015e8bde41e405cc,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-15,PET,True
+raman_weathered_mp:e65e0d47015a214a3e9a,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-16,PA (type not stated),True
+raman_weathered_mp:31786afe63c648663db9,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-18,PVC,True
+raman_weathered_mp:cae68f3d2b6d86b5c8d8,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-2,PET,True
+raman_weathered_mp:3ad97f63a5854b2f3b2c,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-3,PET,True
+raman_weathered_mp:02ea703d6c7484630857,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-4,PET,True
+raman_weathered_mp:3f8188b3fc5285a9b91e,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-5,PET,True
+raman_weathered_mp:2e4f4e09537b67bce25a,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-6,PP,True
+raman_weathered_mp:39fc1820f36d9dac2461,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-7,PET,True
+raman_weathered_mp:b87f428227479676989d,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-8,PP,True
+raman_weathered_mp:cbed0159e2f26d33637f,train,raman_weathered_mp,raman_weathered_mp,Raman microscope (Laizhou microplastics),raman_weathered_mp/sta-9,PP,True
+ramses_vib:31cfed4630ef58f23892,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/ABS_std1,ABS,True
+ramses_vib:4f0e35b55e3e4ed7d90d,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/ABS_std2,ABS,True
+ramses_vib:92805e236d28adf64151,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/ABS_std3,ABS,True
+ramses_vib:50d89bff190406126e6f,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PC_std1,PC,True
+ramses_vib:35f162a1131782c13aff,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PC_std2,PC,True
+ramses_vib:ae2dafd512cdd388fb46,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PET_std1,PET,True
+ramses_vib:5b33ff2fbf5dab1f4343,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PET_std2,PET,True
+ramses_vib:33654870e74dc6577ce1,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PE_HD_std1,HDPE,True
+ramses_vib:1fb4b1aec1443b15eed3,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PE_HD_std2,HDPE,True
+ramses_vib:79cb8408f5b4946315e3,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PE_HD_std3,HDPE,True
+ramses_vib:7aae58cdcff5a90698a1,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PE_HD_std4,HDPE,True
+ramses_vib:4eb5fcd6ecff3fdbb877,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PE_LD_std1,LDPE,True
+ramses_vib:0a16534df04665c81efa,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PE_UHMW_std1,HDPE,True
+ramses_vib:e92a03fb8d7d8831c10d,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PMMA_std1,PMMA,True
+ramses_vib:09d2b7b5bc45ded4582a,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PP_std1,PP,True
+ramses_vib:e0419949d6af3e5fd49e,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PP_std2,PP,True
+ramses_vib:160024fe8f3fc1b1cf95,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PP_std3,PP,True
+ramses_vib:5f6a0943ed479d603f4c,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PS_std1,PS,True
+ramses_vib:f4bd3e44966e4c698e41,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PTFE_std1,PTFE,True
+ramses_vib:62b88be12d443400fe50,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PTFE_std2,PTFE,True
+ramses_vib:900fb5713b25f6245b11,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PVC_std1,PVC,True
+ramses_vib:abc88751032d9e036ab7,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PVC_std2,PVC,True
+ramses_vib:ae32062cdfbc020b0534,test,ramses_vib,ramses_vib,Horiba LabRam ARAMIS (RAMSES),ramses_vib/PVC_std3,PVC,True
 rod:cace072b10569ad1275d,test,rod,rod,HORIBA Jobin Yvon T64000 @ IMMM Maine university,rod/1000000,iron oxide,False
 rod:52de250483921d276f5a,test,rod,rod,HORIBA Jobin Yvon T64000 @ IMMM Maine university,rod/1000001,iron oxide,False
 rod:038572e19d193a6c7452,test,rod,rod,HORIBA Jobin Yvon T64000 @ IMMM Maine university,rod/1000002,other crystalline,False

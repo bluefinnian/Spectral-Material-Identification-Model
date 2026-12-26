@@ -294,7 +294,7 @@ dsc_pepp_env,dsc,PP,PP,polymer,6
 dsc_pepp_env,infrared,PE,PE (grade not stated),polymer,44
 dsc_pepp_env,infrared,PP,PP,polymer,5
 dsc_pepp_env,tga,PE,PE (grade not stated),polymer,3
-dsc_pepp_env,tga,PP,PP,polymer,8
+dsc_pepp_env,tga,PP,PP,polymer,4
 dsc_pet_enz,dsc,PET,PET,polymer,4
 dsc_petpc,dsc,PBT,other polymer,polymer,2
 dsc_petpc,dsc,PBT-PC,mixture,polymer,6
@@ -614,6 +614,15 @@ eds_nist,eds,Zn2SiO4,other crystalline,crystalline,2
 eds_nist,eds,ZnS,other crystalline,crystalline,16
 eds_nist,eds,Zr,other crystalline,crystalline,1
 eds_nist,eds,ZrSiO4,other crystalline,crystalline,2
+fdm_space,dsc,PA12 with carbon fibre,mixture,polymer,1
+fdm_space,dsc,PC/PBT blend,mixture,polymer,1
+fdm_space,dsc,PETG with carbon fibre,mixture,polymer,1
+fdm_space,dsc,"polyamide filament sold as PA6, melts at 241 C",PA (type not stated),polymer,1
+fdm_space,infrared,PA12 with carbon fibre,mixture,polymer,1
+fdm_space,infrared,PC/PBT blend,mixture,polymer,1
+fdm_space,infrared,PETG with carbon fibre,mixture,polymer,1
+fdm_space,infrared,"polyamide filament sold as PA6, melts at 241 C",PA (type not stated),polymer,1
+fdm_space,tga,PETG with carbon fibre,mixture,polymer,1
 feldspar_vtir,infrared,albite,other crystalline,crystalline,6
 feldspar_vtir,infrared,amazonite,other crystalline,crystalline,3
 feldspar_vtir,infrared,bytownite,other crystalline,crystalline,3
@@ -749,7 +758,7 @@ ftir_platereader,infrared,PVA,other polymer,polymer,12
 ftir_platereader,infrared,PVC,PVC,polymer,22
 ftir_platereader,infrared,Paraffin,unmapped,unmapped,24
 ftir_platereader,infrared,Plastic,unmapped,unmapped,64
-ftir_platereader,infrared,Polybutyratadipat-Terephthalat,PET,polymer,8
+ftir_platereader,infrared,Polybutyratadipat-Terephthalat,other polymer,polymer,8
 ftir_platereader,infrared,Polyepichlorhyolrin rubber,other polymer,polymer,8
 ftir_platereader,infrared,Polyester,other polymer,polymer,8
 ftir_platereader,infrared,Polyethylenterephthalat,PET,polymer,32
@@ -806,10 +815,10 @@ ftir_platereader,infrared,fibre_indian_raw_cotton,cellulose,polymer,8
 ftir_platereader,infrared,fibre_jute,cellulose,polymer,8
 ftir_platereader,infrared,fibre_kapok,cellulose,polymer,8
 ftir_platereader,infrared,fibre_linen,cellulose,polymer,16
-ftir_platereader,infrared,fibre_mulberry_silk,unmapped,unmapped,8
+ftir_platereader,infrared,fibre_mulberry_silk,silk,polymer,8
 ftir_platereader,infrared,fibre_polyactide,PLA,polymer,8
 ftir_platereader,infrared,fibre_polyamide_6,PA6,polymer,8
-ftir_platereader,infrared,fibre_polyamide_6_(not)stretched,PA (type not stated),polymer,8
+ftir_platereader,infrared,fibre_polyamide_6_(not)stretched,PA6,polymer,8
 ftir_platereader,infrared,fibre_polyamide_6_P6.6,PA66,polymer,8
 ftir_platereader,infrared,fibre_polyester,other polymer,polymer,16
 ftir_platereader,infrared,fibre_polyetheretherketone,other polymer,polymer,8
@@ -818,10 +827,10 @@ ftir_platereader,infrared,fibre_polypropylene_dyed,PP,polymer,8
 ftir_platereader,infrared,fibre_polyvinyl_alcohol,other polymer,polymer,8
 ftir_platereader,infrared,fibre_poplar_down,unmapped,unmapped,16
 ftir_platereader,infrared,fibre_roasted_flax,cellulose,polymer,8
-ftir_platereader,infrared,fibre_silk_slubbing,other polymer,polymer,8
+ftir_platereader,infrared,fibre_silk_slubbing,silk,polymer,8
 ftir_platereader,infrared,fibre_thermoplastic_elastomere,other polymer,polymer,8
 ftir_platereader,infrared,fibre_turf,unmapped,unmapped,8
-ftir_platereader,infrared,fibre_tussah_silk,unmapped,unmapped,8
+ftir_platereader,infrared,fibre_tussah_silk,silk,polymer,8
 ftir_platereader,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,unmapped,8
 ftir_platereader,infrared,fibre_viscose,cellulose,polymer,11
 ftir_platereader,infrared,fibre_viscose_dyed,cellulose,polymer,8
@@ -845,24 +854,24 @@ ftir_platereader,infrared,honeycomb_top_bar,unmapped,unmapped,8
 ftir_platereader,infrared,hydrolierter Acrylnitril-Butadien-rubber,other polymer,polymer,8
 ftir_platereader,infrared,linear low density polyethylene,LDPE,polymer,8
 ftir_platereader,infrared,low density polyethylene,LDPE,polymer,24
-ftir_platereader,infrared,merino_scoured_wool_made_rough,unmapped,unmapped,8
+ftir_platereader,infrared,merino_scoured_wool_made_rough,other polymer,polymer,8
 ftir_platereader,infrared,natural rubber,other polymer,polymer,32
 ftir_platereader,infrared,nitrile-butadien-rubber,other polymer,polymer,8
 ftir_platereader,infrared,not stated,unmapped,unmapped,234
-ftir_platereader,infrared,nylon_11,PA (type not stated),polymer,8
-ftir_platereader,infrared,nylon_12,PA (type not stated),polymer,8
+ftir_platereader,infrared,nylon_11,other polymer,polymer,8
+ftir_platereader,infrared,nylon_12,other polymer,polymer,8
 ftir_platereader,infrared,nylon_6,PA6,polymer,8
-ftir_platereader,infrared,nylon_6_(3)_ T,PA (type not stated),polymer,8
-ftir_platereader,infrared,nylon_6_12,PA (type not stated),polymer,8
-ftir_platereader,infrared,nylon_6_6,PA (type not stated),polymer,8
-ftir_platereader,infrared,nylon_6_9,PA (type not stated),polymer,8
+ftir_platereader,infrared,nylon_6_(3)_ T,other polymer,polymer,8
+ftir_platereader,infrared,nylon_6_12,other polymer,polymer,8
+ftir_platereader,infrared,nylon_6_6,PA66,polymer,8
+ftir_platereader,infrared,nylon_6_9,other polymer,polymer,8
 ftir_platereader,infrared,paint,unmapped,unmapped,80
 ftir_platereader,infrared,phenoxy_resin,other polymer,polymer,8
 ftir_platereader,infrared,poly(1_butene)_isotactic,other polymer,polymer,8
 ftir_platereader,infrared,poly(2_hydroxyethyl_methacrylate),other polymer,polymer,8
 ftir_platereader,infrared,poly(4_4'_dipropoxy_2_2'_diphenyl_propane_fumarate),other polymer,polymer,8
 ftir_platereader,infrared,poly(4_methyl_1_pentene),other polymer,polymer,8
-ftir_platereader,infrared,poly(butylene_terephthalate),PET,polymer,8
+ftir_platereader,infrared,poly(butylene_terephthalate),other polymer,polymer,8
 ftir_platereader,infrared,poly(ethylene_terephthalate),PET,polymer,8
 ftir_platereader,infrared,poly(p_phenylene_ether_sulphone),other polymer,polymer,8
 ftir_platereader,infrared,poly(vinyl_acetate),other polymer,polymer,8
@@ -872,7 +881,7 @@ ftir_platereader,infrared,polyamide,PA (type not stated),polymer,8
 ftir_platereader,infrared,polyamide_6,PA6,polymer,16
 ftir_platereader,infrared,polyamide_66,PA66,polymer,8
 ftir_platereader,infrared,polyamide_resin,PA (type not stated),polymer,8
-ftir_platereader,infrared,polybuthylene_terephthalate,PET,polymer,16
+ftir_platereader,infrared,polybuthylene_terephthalate,other polymer,polymer,16
 ftir_platereader,infrared,polycaprolactone,other polymer,polymer,8
 ftir_platereader,infrared,polycarbonate,PC,polymer,32
 ftir_platereader,infrared,polyester,other polymer,polymer,32
@@ -948,8 +957,77 @@ ftir_rusanda,infrared,pp 9. green fragment,PP,polymer,2
 ftir_rusanda,infrared,ps,PS,polymer,1
 ftir_rusanda,infrared,trilithionite,other crystalline,crystalline,3
 ftir_rusanda,infrared,zwieselite,unmapped,unmapped,1
+hdpe_waste,infrared,"HDPE, recycled packaging waste",HDPE,polymer,1
+hips_yogurt,dsc,"HIPS, recycled yogurt cups",PS,polymer,3
+hips_yogurt,dsc,"HIPS, virgin",PS,polymer,6
+hips_yogurt,dsc,"HIPS, virgin with 30 wt% recycled",PS,polymer,3
+hips_yogurt,dsc,"HIPS, virgin with 40 wt% recycled",PS,polymer,3
+hips_yogurt,dsc,"HIPS, virgin with 50 wt% recycled",PS,polymer,3
+hips_yogurt,infrared,"HIPS, recycled yogurt cups",PS,polymer,1
+hips_yogurt,infrared,"HIPS, virgin",PS,polymer,1
+hips_yogurt,infrared,"HIPS, virgin with 30 wt% recycled",PS,polymer,2
+hips_yogurt,infrared,"HIPS, virgin with 40 wt% recycled",PS,polymer,2
+hips_yogurt,infrared,"HIPS, virgin with 50 wt% recycled",PS,polymer,2
+hips_yogurt,tga,"HIPS, recycled yogurt cups",PS,polymer,1
+hips_yogurt,tga,"HIPS, virgin",PS,polymer,2
+hips_yogurt,tga,"HIPS, virgin with 30 wt% recycled",PS,polymer,1
+hips_yogurt,tga,"HIPS, virgin with 40 wt% recycled",PS,polymer,1
+hips_yogurt,tga,"HIPS, virgin with 50 wt% recycled",PS,polymer,1
 macfp_pmma,dsc,PMMA,PMMA,polymer,72
 macfp_pmma,tga,PMMA,PMMA,polymer,77
+metal_aa2024_chips,xrd,AA2024,Al (fcc),crystalline,5
+metal_al_cu_fe_ce,xrd,Al63Cu25Fe12,other crystalline,crystalline,5
+metal_al_cu_mn,xrd,Al-5Cu-0.8Mn,Al (fcc),crystalline,8
+metal_alsi10mg,xrd,AlSi10Mg,Al (fcc),crystalline,4
+metal_b319_ce,xrd,B319,Al (fcc),crystalline,4
+metal_ca60_nitrided,xrd,CA-60 steel,ferrite,crystalline,1
+metal_ca60_nitrided,xrd,CA-60 steel,other crystalline,crystalline,8
+metal_cu_al_ni,xrd,Cu81.6Al14.4Ni4,other crystalline,crystalline,8
+metal_duplex_neutron,xrd,super duplex stainless steel,ferrite,crystalline,6
+metal_feconi_bsibe,xrd,FeCoNiB0.7Si0.3Be,other crystalline,crystalline,2
+metal_fecral_ods,xrd,FeCrAl with yttria,ferrite,crystalline,4
+metal_femnsicu,xrd,FeMnSiCu,other crystalline,crystalline,6
+metal_hea_be,xrd,CoCrFeNiMnBe,other crystalline,crystalline,2
+metal_hea_mn_al,xrd,CoCrFeNiMn10Al10,other crystalline,crystalline,1
+metal_hea_mn_al,xrd,CoCrFeNiMn15Al5,other crystalline,crystalline,1
+metal_hea_mn_al,xrd,CoCrFeNiMn5Al15,other crystalline,crystalline,1
+metal_in718_powder,xrd,Inconel 718,Ni superalloy,crystalline,9
+metal_m300_aged,xrd,18Ni-300 maraging steel,martensite/bainite,crystalline,52
+metal_maraging_powder,xrd,maraging steel,martensite/bainite,crystalline,7
+metal_ss316l_oxid,xrd,316L,austenite,crystalline,3
+metal_ss316l_oxid,xrd,316L,other crystalline,crystalline,6
+metal_ta_ti_v_w,xrd,Ta25V25Ti20W30,other crystalline,crystalline,3
+metal_ta_ti_v_w,xrd,Ta25V25Ti25W25,other crystalline,crystalline,2
+metal_ta_ti_v_w,xrd,Ta25V25Ti30W20,beta-Ti,crystalline,2
+metal_ta_ti_v_w,xrd,Ta25V25Ti35W15,beta-Ti,crystalline,2
+metal_ti64_anodised,xrd,Ti-6Al-4V,other crystalline,crystalline,2
+metal_ti64_cu,xrd,Ti-6Al-4V,alpha-Ti,crystalline,1
+metal_ti64_cu,xrd,Ti-6Al-4V + Cu,other crystalline,crystalline,1
+metal_ti64_cu,xrd,copper powder,Cu,crystalline,1
+metal_ti834_laser,xrd,Timetal 834,alpha-Ti,crystalline,5
+metal_ti_hydrogen,xrd,Ti grade 1,alpha-Ti,crystalline,1
+metal_ti_hydrogen,xrd,Ti grade 1,other crystalline,crystalline,4
+metal_ti_hydrogen,xrd,Ti grade 2,alpha-Ti,crystalline,1
+metal_ti_hydrogen,xrd,Ti grade 2,other crystalline,crystalline,1
+metal_ti_hydrogen,xrd,Ti-5553,beta-Ti,crystalline,1
+metal_ti_hydrogen,xrd,Ti-5553,other crystalline,crystalline,1
+metal_ti_hydrogen,xrd,Ti-6Al-4V,alpha-Ti,crystalline,1
+metal_ti_hydrogen,xrd,Ti-6Al-4V,other crystalline,crystalline,1
+metal_ti_nb_fe_sn,xrd,Ti23Nb3Fe4Sn,beta-Ti,crystalline,1
+metal_ti_nb_fe_sn,xrd,Ti26Nb2Fe4Sn,beta-Ti,crystalline,1
+metal_ti_nb_fe_sn,xrd,Ti29Nb1Fe4Sn,beta-Ti,crystalline,1
+metal_ti_nb_fe_sn,xrd,Ti32Nb4Sn,beta-Ti,crystalline,1
+metal_ti_nitride,xrd,Ti grade 1,alpha-Ti,crystalline,1
+metal_ti_nitride,xrd,Ti grade 1,other crystalline,crystalline,5
+metal_ti_nitride,xrd,Ti-5553,beta-Ti,crystalline,1
+metal_ti_nitride,xrd,Ti-5553,other crystalline,crystalline,5
+metal_ti_nitride,xrd,Ti-6Al-4V,alpha-Ti,crystalline,1
+metal_ti_nitride,xrd,Ti-6Al-4V,other crystalline,crystalline,5
+metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W0.25),other crystalline,crystalline,1
+metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W0.50),other crystalline,crystalline,1
+metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W0.75),other crystalline,crystalline,1
+metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W1.00),other crystalline,crystalline,1
+metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W1.25),other crystalline,crystalline,1
 microwpc_ftir,infrared,HDPE,HDPE,polymer,12
 microwpc_ftir,infrared,LDPE,LDPE,polymer,12
 microwpc_ftir,infrared,LLDPE,LDPE,polymer,12
@@ -1641,6 +1719,31 @@ nb_minerals,xrd,"cerianite, Nb-doped",other crystalline,crystalline,1
 nb_minerals,xrd,"goethite, Nb-doped",iron oxide,crystalline,1
 nb_minerals,xrd,"hematite, Nb-doped",iron oxide,crystalline,1
 nb_minerals,xrd,"rutile, Nb-doped",TiO2 rutile,crystalline,1
+nrel_ftir,infrared,ABS,ABS,polymer,3
+nrel_ftir,infrared,EVA,other polymer,polymer,3
+nrel_ftir,infrared,EVOH,other polymer,polymer,5
+nrel_ftir,infrared,HDPE,HDPE,polymer,6
+nrel_ftir,infrared,LDPE,LDPE,polymer,4
+nrel_ftir,infrared,PA6,PA6,polymer,1
+nrel_ftir,infrared,PA66,PA66,polymer,1
+nrel_ftir,infrared,PAN,other polymer,polymer,1
+nrel_ftir,infrared,PBT,other polymer,polymer,1
+nrel_ftir,infrared,PC,PC,polymer,1
+nrel_ftir,infrared,PE,PE (grade not stated),polymer,1
+nrel_ftir,infrared,PET,PET,polymer,3
+nrel_ftir,infrared,PHB,other polymer,polymer,1
+nrel_ftir,infrared,PLA,PLA,polymer,1
+nrel_ftir,infrared,PMMA,PMMA,polymer,6
+nrel_ftir,infrared,PP,PP,polymer,7
+nrel_ftir,infrared,PS,PS,polymer,5
+nrel_ftir,infrared,PU,PU,polymer,1
+nrel_ftir,infrared,PVAc,unmapped,unmapped,1
+nrel_ftir,infrared,PVC,PVC,polymer,2
+nrel_ftir,infrared,PVOH,other polymer,polymer,3
+nrel_ftir,infrared,SAN,other polymer,polymer,1
+nrel_ftir,infrared,polyketone,unmapped,unmapped,1
+nylon6_yarn,infrared,PA6 dyed yarn,PA6,polymer,12
+nylon6_yarn,infrared,"PA6 dyed yarn, hydrophobic coating",PA6,polymer,9
 opxrd,xrd,Ag27S,other crystalline,crystalline,1
 opxrd,xrd,Ag2MoO4,other crystalline,crystalline,1
 opxrd,xrd,Ag2O8P2V,other crystalline,crystalline,1
@@ -3314,13 +3417,48 @@ os_slopp,raman,Ps-pvc,mixture,polymer,1
 os_slopp,raman,Styrene/isoprene,other polymer,polymer,1
 os_slopp,raman,Styrene/isoprene copolymer,other polymer,polymer,2
 os_slopp,raman,Tall oil rosin,unmapped,unmapped,1
+p3hb_fibres,dsc,PHB,other polymer,polymer,17
+p3hb_fibres,infrared,PHB,other polymer,polymer,14
 pasuruan,infrared,PE,PE (grade not stated),polymer,4
 pasuruan,infrared,PE-like (weak CH2 bands only),PE (grade not stated),polymer,2
 pasuruan,infrared,PET,PET,polymer,1
 pasuruan,infrared,PP,PP,polymer,6
 pasuruan,infrared,unidentified,unmapped,unmapped,1
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 10; ratio not in the file),other polymer,polymer,3
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 11; ratio not in the file),other polymer,polymer,3
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 12; ratio not in the file),other polymer,polymer,3
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 13; ratio not in the file),other polymer,polymer,3
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 1; ratio not in the file),other polymer,polymer,3
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 8; ratio not in the file),other polymer,polymer,3
+pbat_tdca,dsc,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 9; ratio not in the file),other polymer,polymer,3
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 10; ratio not in the file),other polymer,polymer,1
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 11; ratio not in the file),other polymer,polymer,1
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 12; ratio not in the file),other polymer,polymer,1
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 13; ratio not in the file),other polymer,polymer,1
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 1; ratio not in the file),other polymer,polymer,1
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 8; ratio not in the file),other polymer,polymer,1
+pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 9; ratio not in the file),other polymer,polymer,1
 pc_fibres,dsc,PC,PC,polymer,30
 pc_fibres,infrared,PC,PC,polymer,6
+pcl_peo_peg,dsc,PCL,other polymer,polymer,4
+pcl_peo_peg,dsc,PCL-PEG,mixture,polymer,4
+pcl_peo_peg,dsc,PCL-PEO,mixture,polymer,4
+pcl_peo_peg,dsc,PCL-PEO-PEG,mixture,polymer,4
+pcl_peo_peg,dsc,PEG,other polymer,polymer,2
+pcl_peo_peg,dsc,PEO,other polymer,polymer,2
+pcl_peo_peg,infrared,PCL,other polymer,polymer,2
+pcl_peo_peg,infrared,PCL-PEG,mixture,polymer,2
+pcl_peo_peg,infrared,PCL-PEO,mixture,polymer,2
+pcl_peo_peg,infrared,PCL-PEO-PEG,mixture,polymer,2
+pcl_peo_peg,xrd,PCL,other polymer,polymer,1
+pcl_peo_peg,xrd,PCL-PEG,mixture,polymer,1
+pcl_peo_peg,xrd,PCL-PEO,mixture,polymer,1
+pcl_peo_peg,xrd,PCL-PEO-PEG,mixture,polymer,1
+pcl_peo_peg,xrd,PEG,other polymer,polymer,1
+pcl_peo_peg,xrd,PEO,other polymer,polymer,1
+pcl_peo_peg,xrd,PEO-PEG,other polymer,polymer,1
+pcl_polymer,dsc,PCL,other polymer,polymer,2
+pcl_polymer,tga,PCL,other polymer,polymer,1
 pe_cell,xrd,PE (grade not stated),PE (grade not stated),polymer,1
 pe_rotomould,dsc_oxidation,PE,LDPE,polymer,6
 pe_rotomould,dsc_oxidation,PE with 5 % spent coffee grounds,mixture,polymer,6
@@ -3850,8 +3988,36 @@ pet_interlab,infrared,non PET 63,unmapped,unmapped,1
 pet_interlab,infrared,non PET 68,unmapped,unmapped,1
 pet_interlab,infrared,non PET 69,unmapped,unmapped,1
 pet_interlab,infrared,non PET 75,unmapped,unmapped,1
+pet_pa6_fil,infrared,PET,PET,polymer,9
+pet_pa6_fil,infrared,PET/PA6 core-sheath filament,mixture,polymer,1
 pet_powder,dsc,PET,PET,polymer,12
 pet_powder,raman,PET,PET,polymer,2
+phbv_eva,dsc,EVA,other polymer,polymer,5
+phbv_eva,dsc,PHBV,other polymer,polymer,5
+phbv_eva,dsc,PHBV/EVA 25/75,mixture,polymer,5
+phbv_eva,dsc,PHBV/EVA 25/75 with rGO-ZnO,mixture,polymer,10
+phbv_eva,dsc,PHBV/EVA 50/50,mixture,polymer,5
+phbv_eva,dsc,PHBV/EVA 50/50 with rGO-ZnO,mixture,polymer,10
+phbv_eva,dsc,PHBV/EVA 75/25,mixture,polymer,5
+phbv_eva,dsc,PHBV/EVA 75/25 with rGO-ZnO,mixture,polymer,10
+phbv_eva,infrared,EVA,other polymer,polymer,1
+phbv_eva,infrared,PHBV,other polymer,polymer,1
+phbv_eva,infrared,PHBV/EVA 25/75,mixture,polymer,1
+phbv_eva,infrared,PHBV/EVA 25/75 with rGO-ZnO,mixture,polymer,2
+phbv_eva,infrared,PHBV/EVA 50/50,mixture,polymer,1
+phbv_eva,infrared,PHBV/EVA 50/50 with rGO-ZnO,mixture,polymer,2
+phbv_eva,infrared,PHBV/EVA 75/25,mixture,polymer,1
+phbv_eva,infrared,PHBV/EVA 75/25 with rGO-ZnO,mixture,polymer,2
+phbv_eva_xrd,xrd,EVA,other polymer,polymer,1
+phbv_eva_xrd,xrd,EVA with rGO-ZnO,other polymer,polymer,1
+phbv_eva_xrd,xrd,PHBV,other polymer,polymer,1
+phbv_eva_xrd,xrd,PHBV with rGO-ZnO,other polymer,polymer,1
+phbv_eva_xrd,xrd,PHBV/EVA 50/50 (sample B),mixture,polymer,1
+phbv_eva_xrd,xrd,PHBV/EVA 50/50 (sample B7A),mixture,polymer,1
+phbv_eva_xrd,xrd,PHBV/EVA 50/50 (sample BC),mixture,polymer,1
+phbv_eva_xrd,xrd,PHBV/EVA 50/50 (sample B_10IL),mixture,polymer,1
+phbv_eva_xrd,xrd,PHBV/EVA 50/50 (sample B_13IL),mixture,polymer,1
+phbv_eva_xrd,xrd,PHBV/EVA 50/50 (sample B_7IL),mixture,polymer,1
 phbv_rhodo,infrared,PHBV,other polymer,polymer,1
 phbv_rhodo,infrared,bacterial triacylglycerols,unmapped,unmapped,1
 phbv_rhodo,infrared,residue of depolymerised PET,unmapped,unmapped,3
@@ -3862,6 +4028,9 @@ piezo_pla,infrared,PLA 2003D,PLA,polymer,6
 piezo_pla,infrared,PLA 4032D,PLA,polymer,6
 piezo_pla,xrd,PLA 2003D,PLA,polymer,6
 piezo_pla,xrd,PLA 4032D,PLA,polymer,6
+pla_annealed,dsc,PLA,PLA,polymer,15
+pla_annealed,xrd,PLA,PLA,polymer,17
+pla_dsc_rates,dsc,PLA,PLA,polymer,8
 pla_ldh,dsc,"PLA/LDH 0,6gdh_pms_1.tx",mixture,polymer,3
 pla_ldh,dsc,"PLA/LDH 0,6gdh_pms_2.tx",mixture,polymer,3
 pla_ldh,dsc,"PLA/LDH 0,6gdh_pms_3.tx",mixture,polymer,3
@@ -4131,6 +4300,12 @@ pla_ldh,xrd,x4_b,mixture,polymer,1
 pla_ldh,xrd,x5_b,mixture,polymer,1
 pla_ldh,xrd,xd2,mixture,polymer,1
 pla_ldh,xrd,xd3,mixture,polymer,1
+pla_peg_smp,dsc,PLA,PLA,polymer,1
+pla_peg_smp,dsc,PLA/PEG 90/10,mixture,polymer,1
+pla_peg_smp,dsc,PLA/PEG 92/8,mixture,polymer,1
+pla_peg_smp,dsc,PLA/PEG 94/6,mixture,polymer,1
+pla_printed_waxs,dsc,PLA,PLA,polymer,12
+pla_printed_waxs,xrd,PLA,PLA,polymer,20
 pmc_10023783,infrared,PVC (plasticised gel) [PVCg],PVC,polymer,1
 pmc_10023783,xrd,PVC (plasticised gel) [PVCg],PVC,polymer,1
 pmc_10063643,infrared,PAA (polyacrylic acid),other polymer,polymer,1
@@ -4315,7 +4490,7 @@ pmc_11271590,xrd,Ag [Ag powder],other crystalline,crystalline,2
 pmc_11282276,xrd,magnetite (Fe3O4),iron oxide,crystalline,1
 pmc_11364766,xrd,CeO2,other crystalline,crystalline,1
 pmc_11455960,infrared,PVDF,other polymer,polymer,1
-pmc_11455960,infrared,silk nanofibres [SNF],other polymer,polymer,1
+pmc_11455960,infrared,silk nanofibres [SNF],silk,polymer,1
 pmc_11541988,raman,graphene oxide [GO],other crystalline,crystalline,1
 pmc_11541988,xrd,graphene oxide [GO],other crystalline,crystalline,2
 pmc_11589784,xrd,Ti3AlC2,other crystalline,crystalline,1
@@ -4357,7 +4532,7 @@ pmc_12201965,raman,PS,PS,polymer,1
 pmc_12201965,raman,PS [Mild*],PS,polymer,1
 pmc_12201965,raman,Polyacrylonitrile (Acrylic),other polymer,polymer,1
 pmc_12201965,raman,Rayon [Rayon*],cellulose,polymer,1
-pmc_12201965,raman,Silk,other polymer,polymer,1
+pmc_12201965,raman,Silk,silk,polymer,1
 pmc_12201965,raman,Wool [Wool*],other polymer,polymer,1
 pmc_12201965,raman,calcite [Unstained Particle],calcite,crystalline,1
 pmc_12279941,infrared,PNIPAM (polyacrylamide type),other polymer,polymer,2
@@ -4380,7 +4555,7 @@ pmc_12594329,infrared,silicone oil [30d],silicone,polymer,1
 pmc_12594329,infrared,silicone oil [5d],silicone,polymer,1
 pmc_12594329,infrared,silicone oil [6h],silicone,polymer,1
 pmc_12594329,infrared,silicone oil [H2],silicone,polymer,1
-pmc_12594361,infrared,silk cocoon [Cocoon-A],other polymer,polymer,1
+pmc_12594361,infrared,silk cocoon [Cocoon-A],silk,polymer,1
 pmc_12658212,dsc,LLDPE,LDPE,polymer,3
 pmc_12658212,dsc,PE with multiblock compatibiliser [HDPE + MBCP],mixture,polymer,1
 pmc_12658212,dsc,PE with multiblock compatibiliser [LLDPE + MBCP],mixture,polymer,2
@@ -4395,8 +4570,8 @@ pmc_13031842,infrared,PI (Matrimid polyimide) [Pure Matrimid],other polymer,poly
 pmc_13031842,tga,PI (Matrimid polyimide) [Pure Matrimid],other polymer,polymer,1
 pmc_13031842,xrd,PI (Matrimid polyimide) [Pure Matrimid],other polymer,polymer,1
 pmc_13149638,infrared,PTFE,PTFE,polymer,1
-pmc_13176337,xrd,Au,other crystalline,crystalline,1
-pmc_13176337,xrd,Cu,Cu,crystalline,1
+pmc_13176337,xrd,Au with nickel (nickel lines are the strongest in the pattern),mixture,crystalline,1
+pmc_13176337,xrd,Cu with nickel (nickel lines are the strongest in the pattern),mixture,crystalline,1
 pmc_13194742,infrared,PEDOT:PSS (polythiophene with polystyrene sulfonate),other polymer,polymer,1
 pmc_13194742,raman,PEDOT:PSS (polythiophene with polystyrene sulfonate),other polymer,polymer,1
 pmc_13280842,infrared,Lignin,other polymer,polymer,1
@@ -4635,7 +4810,7 @@ pmc_9831301,infrared,phenol-formaldehyde resin [PF7],other polymer,polymer,2
 pmc_9831301,infrared,phenol-formaldehyde resin [PF8],other polymer,polymer,2
 pmc_9831301,infrared,phenol-formaldehyde resin [PF9],other polymer,polymer,2
 pmc_9834297,xrd,graphite [graphite powder],other crystalline,crystalline,1
-pmc_9839706,infrared,silk [Raw silk],other polymer,polymer,1
+pmc_9839706,infrared,silk [Raw silk],silk,polymer,1
 pmc_9842651,raman,PS [PS fiber],PS,polymer,1
 pmc_9842651,xrd,CsPbBr3,other crystalline,crystalline,1
 pmc_9845336,infrared,PVA,other polymer,polymer,1
@@ -4661,7 +4836,45 @@ pmc_9921971,infrared,Rayon [Sample 017 By Administrator Date Monday],cellulose,p
 pmc_9925792,infrared,PAA,other polymer,polymer,1
 pmc_9925792,infrared,PAM,other polymer,polymer,1
 pmc_9985615,xrd,TiO2 [TiO2 powder],other crystalline,crystalline,1
+pom_aged,infrared,POM copolymer,POM,polymer,4
+pom_aged,xrd,POM copolymer,POM,polymer,4
+pp_grid,infrared,PP,PP,polymer,1
+pp_grid,infrared,"PP, recycled",PP,polymer,3
+pp_grid,infrared,"PP, recycled, with the filler coded C12",mixture,polymer,3
+pp_grid,infrared,"PP, recycled, with the filler coded C6",mixture,polymer,3
+pp_grid,infrared,"PP, recycled, with the filler coded G15",mixture,polymer,3
+pp_grid,infrared,"PP, recycled, with the filler coded G30",mixture,polymer,3
+pp_grid,tga,PP,PP,polymer,2
+pp_grid,tga,"PP, recycled",PP,polymer,2
+pp_grid,tga,"PP, recycled, with the filler coded C1",mixture,polymer,1
+pp_grid,tga,"PP, recycled, with the filler coded C13",mixture,polymer,2
+pp_grid,tga,"PP, recycled, with the filler coded C2",mixture,polymer,1
+pp_grid,tga,"PP, recycled, with the filler coded C23",mixture,polymer,1
+pp_grid,tga,"PP, recycled, with the filler coded G1",mixture,polymer,1
+pp_grid,tga,"PP, recycled, with the filler coded G13",mixture,polymer,1
+pp_grid,tga,"PP, recycled, with the filler coded G2",mixture,polymer,1
+pp_grid,tga,"PP, recycled, with the filler coded G23",mixture,polymer,1
+pp_grid,xrd,PP,PP,polymer,1
+pp_grid,xrd,"PP, recycled",PP,polymer,1
+pp_grid,xrd,"PP, recycled, with the filler coded C1",mixture,polymer,1
+pp_grid,xrd,"PP, recycled, with the filler coded C2",mixture,polymer,1
+pp_grid,xrd,"PP, recycled, with the filler coded G1",mixture,polymer,1
+pp_grid,xrd,"PP, recycled, with the filler coded G2",mixture,polymer,1
+pp_recycled_nzeh,dsc,"PP with PE, industrial recyclate PP1, light white flakes",mixture,polymer,3
+pp_recycled_nzeh,dsc,"PP with PE, industrial recyclate PP2, film",mixture,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), blue flakes",PP,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), brown flakes",PP,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), deep black flakes",PP,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), deep white flakes",PP,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), film",PP,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), green flakes",PP,polymer,3
+pp_recycled_nzeh,dsc,"PP, industrial recyclate PP1 (may hold some PE), grey flakes",PP,polymer,3
+pp_recycled_nzeh,infrared,"PP with PE, industrial recyclate PP2",mixture,polymer,6
+pp_recycled_nzeh,infrared,"PP, industrial recyclate PP1 (may hold some PE)",PP,polymer,6
+pp_recycled_nzeh,tga,"PP with PE, industrial recyclate PP2",mixture,polymer,3
+pp_recycled_nzeh,tga,"PP, industrial recyclate PP1 (may hold some PE)",PP,polymer,3
 ps_lids,infrared,PS,PS,polymer,1127
+pvc_flooring,infrared,"PVC flooring (plasticised, filled)",mixture,polymer,394
 pvc_waste,dsc,PVC filament from waste (may hold PVAc),PVC,polymer,8
 pvc_waste,dsc,"PVC waste (recycled material, may hold PVAc)",PVC,polymer,5
 pvc_waste,infrared,PVC filament from waste (may hold PVAc),PVC,polymer,8
@@ -4705,9 +4918,9 @@ raman_agh,raman,PVC,PVC,polymer,300
 raman_aspex,raman,Alroko Polyethylenwachs CWF 101 Powder,unmapped,unmapped,4
 raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,unmapped,2
 raman_aspex,raman,Alroko Polyethylenwachs CWO 312 Powder,unmapped,unmapped,8
-raman_aspex,raman,BASF Polyamid 6,unmapped,unmapped,1
+raman_aspex,raman,BASF Polyamid 6,PA6,polymer,1
 raman_aspex,raman,BASF Polyamid 66,unmapped,unmapped,1
-raman_aspex,raman,BASF Polybutylene Terephtalat,PET,polymer,4
+raman_aspex,raman,BASF Polybutylene Terephtalat,other polymer,polymer,4
 raman_aspex,raman,BASF Polyoxymethylen,unmapped,unmapped,3
 raman_aspex,raman,BASF Polyphenylsulfon,other polymer,polymer,3
 raman_aspex,raman,BAYER Polyesterurethan Folie,other polymer,polymer,1
@@ -4730,7 +4943,7 @@ raman_aspex,raman,Ethylen Vinylakohol 18%,unmapped,unmapped,1
 raman_aspex,raman,Expandable polystyrene weiss,unmapped,unmapped,16
 raman_aspex,raman,Fluka AG Chitin,unmapped,unmapped,1
 raman_aspex,raman,Folienwerk Wolfen Polycarbonat,unmapped,unmapped,1
-raman_aspex,raman,Folienwerk Wolfen Polyethylen Terephtalat Glycol mod.,PET,polymer,1
+raman_aspex,raman,Folienwerk Wolfen Polyethylen Terephtalat Glycol mod.,other polymer,polymer,1
 raman_aspex,raman,Folienwerk Wolfen Polyethylen Terephtalat amorph,PET,polymer,1
 raman_aspex,raman,Folienwerk Wolfen Polymilchs├ñure,unmapped,unmapped,1
 raman_aspex,raman,Hochglanzlack 840 Alkydharzlack Brillux blau,other polymer,polymer,7
@@ -4743,9 +4956,9 @@ raman_aspex,raman,Klarlack Polyurethan-acrylharzlack Krautol weiß,PU,polymer,20
 raman_aspex,raman,Klarlack Polyurethan-acrylharzlack Krautol wei├ƒ,PU,polymer,1
 raman_aspex,raman,Kunstfaser Acetat,unmapped,unmapped,1
 raman_aspex,raman,Kunstfaser Polyactide,PLA,polymer,1
-raman_aspex,raman,Kunstfaser Polyamid 6,PA (type not stated),polymer,1
-raman_aspex,raman,Kunstfaser Polyamid 6 (un-)verstreckt,PA (type not stated),polymer,1
-raman_aspex,raman,Kunstfaser Polyamid 6 Polyamid 6,PA (type not stated),polymer,1
+raman_aspex,raman,Kunstfaser Polyamid 6,PA6,polymer,1
+raman_aspex,raman,Kunstfaser Polyamid 6 (un-)verstreckt,PA6,polymer,1
+raman_aspex,raman,Kunstfaser Polyamid 6 Polyamid 6,PA6,polymer,1
 raman_aspex,raman,Kunstfaser Polyester,other polymer,polymer,1
 raman_aspex,raman,Kunstfaser Polyester PET,other polymer,polymer,1
 raman_aspex,raman,Kunstfaser Polypropylen blau,PP,polymer,6
@@ -4773,7 +4986,7 @@ raman_aspex,raman,Naturfaser Baumwolle ÔÇô Uzbekistan,cellulose,polymer,1
 raman_aspex,raman,Naturfaser Baumwolle ÔÇô combers,cellulose,polymer,1
 raman_aspex,raman,Naturfaser Baumwolle – Uzbekistan,cellulose,polymer,103
 raman_aspex,raman,Naturfaser Baumwolle – combers,cellulose,polymer,4
-raman_aspex,raman,Naturfaser Seide Kammzug,unmapped,unmapped,1
+raman_aspex,raman,Naturfaser Seide Kammzug,silk,polymer,1
 raman_aspex,raman,Norflex Polystyrol antistatisch beschichtet,unmapped,unmapped,1
 raman_aspex,raman,Norflex Polystyrol ohne Beschichtung,unmapped,unmapped,3
 raman_aspex,raman,Norflex Styrol Acrylnitril,other polymer,polymer,1
@@ -4802,14 +5015,14 @@ raman_aspex,raman,PKSD 23 hydroxypropyl methyl cellulose powder,other polymer,po
 raman_aspex,raman,PKSD 24 methyl cellulose powder,other polymer,polymer,1
 raman_aspex,raman,PKSD 25 methyl vinyl ether,unmapped,unmapped,1
 raman_aspex,raman,PKSD 26 methyl vinyl ether,unmapped,unmapped,1
-raman_aspex,raman,PKSD 27 nylon 6 pellets,PA (type not stated),polymer,1
-raman_aspex,raman,PKSD 28 nylon 6(3)T pellets,PA (type not stated),polymer,1
-raman_aspex,raman,PKSD 29 nylon 6 6,PA (type not stated),polymer,1
+raman_aspex,raman,PKSD 27 nylon 6 pellets,PA6,polymer,1
+raman_aspex,raman,PKSD 28 nylon 6(3)T pellets,other polymer,polymer,1
+raman_aspex,raman,PKSD 29 nylon 6 6,PA66,polymer,1
 raman_aspex,raman,PKSD 3 butylmethacrylate,unmapped,unmapped,1
-raman_aspex,raman,PKSD 30 nylon 6 9,PA (type not stated),polymer,1
-raman_aspex,raman,PKSD 31 nylon 6 12,PA (type not stated),polymer,1
-raman_aspex,raman,PKSD 32 nylon 11 pellets,PA (type not stated),polymer,1
-raman_aspex,raman,PKSD 33 nylon 12 pellets,PA (type not stated),polymer,1
+raman_aspex,raman,PKSD 30 nylon 6 9,other polymer,polymer,1
+raman_aspex,raman,PKSD 31 nylon 6 12,other polymer,polymer,1
+raman_aspex,raman,PKSD 32 nylon 11 pellets,other polymer,polymer,1
+raman_aspex,raman,PKSD 33 nylon 12 pellets,other polymer,polymer,1
 raman_aspex,raman,PKSD 34 phenoxy resin pellets,other polymer,polymer,1
 raman_aspex,raman,PKSD 35 polyacetal pellets,POM,polymer,1
 raman_aspex,raman,PKSD 36 polyacrylamide granular,other polymer,polymer,1
@@ -4819,7 +5032,7 @@ raman_aspex,raman,PKSD 39 polyamide resin pellets,PA (type not stated),polymer,2
 raman_aspex,raman,PKSD 4 cellulose particles 20um,cellulose,polymer,1
 raman_aspex,raman,"PKSD 40 1,2,-polybutadiene beads",other polymer,polymer,1
 raman_aspex,raman,"PKSD 41 poly(1-butadiene), isotactic pellets",other polymer,polymer,1
-raman_aspex,raman,PKSD 42 poly(butylene terephtalate) pellets,PET,polymer,1
+raman_aspex,raman,PKSD 42 poly(butylene terephtalate) pellets,other polymer,polymer,1
 raman_aspex,raman,PKSD 43 poly(n-butyl methacrylate) beads,unmapped,unmapped,1
 raman_aspex,raman,PKSD 44 polycaprolactone pellets,other polymer,polymer,1
 raman_aspex,raman,PKSD 47 poly(diallyl isophtalate) powder,unmapped,unmapped,1
@@ -4834,7 +5047,8 @@ raman_aspex,raman,"PKSD 54 polyethylene, 43% chlorosulfonated chunks",unmapped,u
 raman_aspex,raman,"PKSD 55 polyethylene, high density pellets",HDPE,polymer,1
 raman_aspex,raman,"PKSD 56 polyethylene, low density pellets",LDPE,polymer,4
 raman_aspex,raman,"PKSD 57 polyethylene, oxidized pellets",other polymer,polymer,2
-raman_aspex,raman,PKSD 58 poly(ethylene glycol) flakes,unmapped,unmapped,2
+raman_aspex,raman,PKSD 58 poly(ethylene glycol) flakes,other polymer,polymer,1
+raman_aspex,raman,PKSD 58 poly(ethylene glycol) flakes,unmapped,unmapped,1
 raman_aspex,raman,PKSD 59 poly(ethylene oxide) powder,other polymer,polymer,1
 raman_aspex,raman,PKSD 6 cellulose acetate butyrate fibrous solid,other polymer,polymer,1
 raman_aspex,raman,PKSD 60 poly(ethylene terephtalate) pellets,PET,polymer,1
@@ -4899,7 +5113,7 @@ raman_aspex,raman,Polytetrafluoroethylene Dichtband,PTFE,polymer,5
 raman_aspex,raman,Polyurethane Matt Varnish Polyurethan Polymer Dispersion Vallejo wei├ƒ,PU,polymer,1
 raman_aspex,raman,Polyvinylchlorid ohne Weichmacher Folie blau,PVC,polymer,1
 raman_aspex,raman,Polyvinylchlorid weichmacherfrei pink,PVC,polymer,1
-raman_aspex,raman,Protein [Silk],unmapped,unmapped,1
+raman_aspex,raman,Protein [Silk],silk,polymer,1
 raman_aspex,raman,Pütz Folien Cellulose Acetat,other polymer,polymer,156
 raman_aspex,raman,Pütz Folien Polyester,other polymer,polymer,1
 raman_aspex,raman,Pütz Folien Polyethylenterephtalat 350 um,PET,polymer,1
@@ -4940,18 +5154,18 @@ raman_aspex,raman,Schaetti Polyurethan 50-200 um,PU,polymer,1
 raman_aspex,raman,Silikondichtung Reaktor Fragment,silicone,polymer,1
 raman_aspex,raman,Spezial Haftgrund Harzdispersion Hammerite rot,unmapped,unmapped,6
 raman_aspex,raman,TECNAR Lignin ARBOFORM LV100 Pellets,unmapped,unmapped,1
-raman_aspex,raman,Tierfaser Cashmere Kasachstan,unmapped,unmapped,1
-raman_aspex,raman,Tierfaser Merino Waschwolle aufgekratzt,unmapped,unmapped,1
+raman_aspex,raman,Tierfaser Cashmere Kasachstan,other polymer,polymer,1
+raman_aspex,raman,Tierfaser Merino Waschwolle aufgekratzt,other polymer,polymer,1
 raman_aspex,raman,Tierfaser Schafwolle supersoft,unmapped,unmapped,1
 raman_aspex,raman,Tierfaser Wolle,unmapped,unmapped,1
 raman_aspex,raman,Viscose,cellulose,polymer,7
 raman_aspex,raman,WACKER Silicon ELASTOSIL RT 625,unmapped,unmapped,5
 raman_aspex,raman,White Petroleum Jelly,unmapped,unmapped,1
 raman_aspex,raman,Zigarettenfilter Celluloseacetat,other polymer,polymer,1
-raman_aspex,raman,"mf folien Polyamid 6, 30um",unmapped,unmapped,1
-raman_aspex,raman,"mf folien Polyamid 6, 60um",unmapped,unmapped,1
+raman_aspex,raman,"mf folien Polyamid 6, 30um",PA6,polymer,1
+raman_aspex,raman,"mf folien Polyamid 6, 60um",PA6,polymer,1
 raman_aspex,raman,"mf folien Polyamid 66, 60um",unmapped,unmapped,6
-raman_aspex,raman,"mf folien Polybutylene Terephtalat, 25um",PET,polymer,5
+raman_aspex,raman,"mf folien Polybutylene Terephtalat, 25um",other polymer,polymer,5
 raman_aspex,raman,"mf folien Polyethylene Polyamid Polyethylen, 22um",unmapped,unmapped,1
 raman_aspex,raman,rotiprotect Latex Handschuh weiss,unmapped,unmapped,53
 raman_duv,raman,HDPE,HDPE,polymer,51
@@ -5221,24 +5435,71 @@ raman_selfbuilt,raman,CI,other polymer,polymer,1
 raman_selfbuilt,raman,EPDM,other polymer,polymer,1
 raman_selfbuilt,raman,EVA,other polymer,polymer,3
 raman_selfbuilt,raman,L-SBR,other polymer,polymer,2
-raman_selfbuilt,raman,PA6,PA6,polymer,2
+raman_selfbuilt,raman,PA6,PA6,polymer,3
 raman_selfbuilt,raman,PA8,other polymer,polymer,1
 raman_selfbuilt,raman,PBTPC,other polymer,polymer,1
 raman_selfbuilt,raman,PC,PC,polymer,3
 raman_selfbuilt,raman,PC0,PC,polymer,1
-raman_selfbuilt,raman,PE,PE (grade not stated),polymer,2
+raman_selfbuilt,raman,PE,PE (grade not stated),polymer,3
+raman_selfbuilt,raman,PET,PET,polymer,1
+raman_selfbuilt,raman,PF,other polymer,polymer,1
+raman_selfbuilt,raman,PMMA,PMMA,polymer,2
 raman_selfbuilt,raman,POM,POM,polymer,1
+raman_selfbuilt,raman,PP,PP,polymer,1
 raman_selfbuilt,raman,PPSU,other polymer,polymer,1
-raman_selfbuilt,raman,PS,PS,polymer,2
+raman_selfbuilt,raman,PS,PS,polymer,4
 raman_selfbuilt,raman,PSU,other polymer,polymer,1
-raman_selfbuilt,raman,PVC,PVC,polymer,1
+raman_selfbuilt,raman,PVC,PVC,polymer,2
 raman_selfbuilt,raman,PVDF,other polymer,polymer,1
 raman_selfbuilt,raman,SBR,other polymer,polymer,1
 raman_selfbuilt,raman,SRTT175,unmapped,unmapped,1
 raman_selfbuilt,raman,UHMWPE,HDPE,polymer,2
 raman_selfbuilt,raman,UHPS,unmapped,unmapped,1
 raman_selfbuilt,raman,UP,other polymer,polymer,1
+raman_selfbuilt,raman,acetone,unmapped,unmapped,1
+raman_selfbuilt,raman,chloroform,unmapped,unmapped,2
+raman_selfbuilt,raman,cyclohexane,unmapped,unmapped,1
+raman_selfbuilt,raman,ethanol,unmapped,unmapped,1
+raman_selfbuilt,raman,l-sbr,other polymer,polymer,1
+raman_selfbuilt,raman,methanol,unmapped,unmapped,1
+raman_selfbuilt,raman,ultra.high.PE,HDPE,polymer,2
 raman_selfbuilt,raman,up,other polymer,polymer,1
+raman_weathered_mp,raman,"ABS, weathered microplastic",ABS,polymer,1
+raman_weathered_mp,raman,PA,PA (type not stated),polymer,2
+raman_weathered_mp,raman,"PA, weathered microplastic",PA (type not stated),polymer,4
+raman_weathered_mp,raman,PC,PC,polymer,1
+raman_weathered_mp,raman,"PC, weathered microplastic",PC,polymer,1
+raman_weathered_mp,raman,PE,PE (grade not stated),polymer,2
+raman_weathered_mp,raman,"PE, weathered microplastic",PE (grade not stated),polymer,72
+raman_weathered_mp,raman,PET,PET,polymer,6
+raman_weathered_mp,raman,"PET, weathered microplastic",PET,polymer,10
+raman_weathered_mp,raman,PP,PP,polymer,3
+raman_weathered_mp,raman,"PP, weathered microplastic",PP,polymer,51
+raman_weathered_mp,raman,PS,PS,polymer,1
+raman_weathered_mp,raman,"PS, weathered microplastic",PS,polymer,1
+raman_weathered_mp,raman,PVC,PVC,polymer,2
+raman_weathered_mp,raman,"PVC, weathered microplastic",PVC,polymer,7
+ramses_vib,raman,ABS,ABS,polymer,3
+ramses_vib,raman,HDPE,HDPE,polymer,4
+ramses_vib,raman,LDPE,LDPE,polymer,1
+ramses_vib,raman,PC,PC,polymer,2
+ramses_vib,raman,PET,PET,polymer,2
+ramses_vib,raman,PMMA,PMMA,polymer,1
+ramses_vib,raman,PP,PP,polymer,3
+ramses_vib,raman,PS,PS,polymer,1
+ramses_vib,raman,PTFE,PTFE,polymer,2
+ramses_vib,raman,PVC,PVC,polymer,3
+ramses_vib,raman,UHMWPE,HDPE,polymer,1
+ramses_vib,reflectance,ABS,ABS,polymer,3
+ramses_vib,reflectance,HDPE,HDPE,polymer,4
+ramses_vib,reflectance,LDPE,LDPE,polymer,1
+ramses_vib,reflectance,PC,PC,polymer,2
+ramses_vib,reflectance,PET,PET,polymer,2
+ramses_vib,reflectance,PMMA,PMMA,polymer,1
+ramses_vib,reflectance,PP,PP,polymer,3
+ramses_vib,reflectance,PS,PS,polymer,1
+ramses_vib,reflectance,PTFE,PTFE,polymer,2
+ramses_vib,reflectance,PVC,PVC,polymer,3
 refl_mixtures,reflectance,Bu5_PET_0X15,mixture,polymer,1
 refl_mixtures,reflectance,Bu5_PET_0X5,mixture,polymer,1
 refl_mixtures,reflectance,Bu5_PET_15,mixture,polymer,1
@@ -5955,6 +6216,15 @@ seidb,xrd,LiPF6 (lithium hexafluoroph...),other crystalline,crystalline,1
 seidb,xrd,MnF2 (manganese(II) fluoride),other crystalline,crystalline,1
 seidb,xrd,NiF2 (nickel fluoride),other crystalline,crystalline,1
 seidb,xrd,poly(ethylene oxide),other polymer,polymer,1
+sequential_poly,dsc,PLA,PLA,polymer,2
+sequential_poly,dsc,"poly(2,2-dimethyltrimethylene carbonate)",other polymer,polymer,2
+sequential_poly,dsc,poly(pentadecalactone),other polymer,polymer,2
+sequential_poly,infrared,PLA,PLA,polymer,1
+sequential_poly,infrared,"poly(2,2-dimethyltrimethylene carbonate)",other polymer,polymer,1
+sequential_poly,infrared,poly(pentadecalactone),other polymer,polymer,1
+sequential_poly,tga,PLA,PLA,polymer,1
+sequential_poly,tga,"poly(2,2-dimethyltrimethylene carbonate)",other polymer,polymer,1
+sequential_poly,tga,poly(pentadecalactone),other polymer,polymer,1
 tahoe_litter,infrared,ABS,ABS,polymer,11
 tahoe_litter,infrared,Alkyd Resin,other polymer,polymer,3
 tahoe_litter,infrared,EVA,other polymer,polymer,2
@@ -5971,6 +6241,19 @@ tahoe_litter,infrared,Poly(Vinyl Acetate:Ethylene),other polymer,polymer,1
 tahoe_litter,infrared,Poly(Vinylidene Fluoride),other polymer,polymer,1
 tahoe_litter,infrared,Poly(vinyl butyral),unmapped,unmapped,2
 tahoe_litter,infrared,Unknown,unmapped,unmapped,117
+textile_ftir,infrared,58 polyester 42 wool,mixture,polymer,1
+textile_ftir,infrared,80 polyacryle 20 bamboo fibre,mixture,polymer,1
+textile_ftir,infrared,90 polyamide 10 elastane,mixture,polymer,1
+textile_ftir,infrared,92 polyamide 8 elastane,mixture,polymer,1
+textile_ftir,infrared,95 polyamide 5 elastane,mixture,polymer,1
+textile_ftir,infrared,Cotton,cellulose,polymer,1
+textile_ftir,infrared,Linen,cellulose,polymer,1
+textile_ftir,infrared,Poliacryle,other polymer,polymer,1
+textile_ftir,infrared,Polyamide,PA (type not stated),polymer,1
+textile_ftir,infrared,Polyester,PET,polymer,1
+textile_ftir,infrared,Tencel,cellulose,polymer,1
+textile_ftir,infrared,Viscose,cellulose,polymer,1
+textile_ftir,infrared,Wool,other polymer,polymer,1
 tga_biochar,tga,PLA neat,PLA,polymer,1
 tga_biochar,tga,PLA/SWP550 1%,mixture,polymer,1
 tga_biochar,tga,PLA/SWP550 2.5%,mixture,polymer,1
@@ -6126,6 +6409,53 @@ tpu_lignin,tga,60TcA-40PU,mixture,polymer,1
 tpu_lignin,tga,60TcC-40PU,mixture,polymer,1
 tpu_lignin,tga,70TcA-30PU,mixture,polymer,1
 tpu_lignin,tga,70TcC-30PU,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE,HDPE,polymer,5
+umn_hdpe_ipp,dsc,HDPE/E35 50/50,mixture,polymer,2
+umn_hdpe_ipp,dsc,HDPE/E35 75/25,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/E65 50/50,mixture,polymer,2
+umn_hdpe_ipp,dsc,HDPE/E65 75/25,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 30/70,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 30/70 with a little E28X34E28 block copolymer,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 30/70 with a little E65X88E65 block copolymer,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 30/70 with a little E91X93 block copolymer,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 70/30,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 70/30 with a little E28X34E28 block copolymer,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 70/30 with a little E65X88E65 block copolymer,mixture,polymer,1
+umn_hdpe_ipp,dsc,HDPE/iPP 70/30 with a little E91X93 block copolymer,mixture,polymer,1
+umn_hdpe_ipp,dsc,PP,PP,polymer,4
+umn_hdpe_ipp,dsc,hydrogenated polybutadiene E35,other polymer,polymer,1
+umn_hdpe_ipp,dsc,hydrogenated polybutadiene E65,other polymer,polymer,1
+umn_hdpe_ipp2,dsc,HDPE,HDPE,polymer,4
+umn_hdpe_ipp2,dsc,HDPE/E12 50/50,mixture,polymer,1
+umn_hdpe_ipp2,dsc,HDPE/E12 75/25,mixture,polymer,1
+umn_hdpe_ipp2,dsc,HDPE/E19 50/50,mixture,polymer,1
+umn_hdpe_ipp2,dsc,HDPE/E19 75/25,mixture,polymer,1
+umn_hdpe_ipp2,dsc,HDPE/E30 50/50,mixture,polymer,1
+umn_hdpe_ipp2,dsc,HDPE/E30 75/25,mixture,polymer,1
+umn_hdpe_ipp2,dsc,HDPE/iPP 70/30,mixture,polymer,6
+umn_hdpe_ipp2,dsc,HDPE/iPP 70/30 with 1 wt% EXE14 block copolymer,mixture,polymer,5
+umn_hdpe_ipp2,dsc,HDPE/iPP 70/30 with 1 wt% EXE6 block copolymer,mixture,polymer,5
+umn_hdpe_ipp2,dsc,PP,PP,polymer,3
+umn_hdpe_ipp2,dsc,hydrogenated polybutadiene E12,other polymer,polymer,1
+umn_hdpe_ipp2,dsc,hydrogenated polybutadiene E19,other polymer,polymer,1
+umn_hdpe_ipp2,dsc,hydrogenated polybutadiene E30,other polymer,polymer,1
+umn_ipp_ps,dsc,PP,PP,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 0.1 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 0.3 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 0.5 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 1 wt% S11X62S10 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 1 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 1 wt% S52X56S47 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 2 wt% S11X62S10 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 2 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 2 wt% S52X56S47 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 3 wt% S11X62S10 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 3 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 3 wt% S52X56S47 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 5 wt% S11X62S10 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 5 wt% S46X56 block copolymer,mixture,polymer,2
+umn_ipp_ps,dsc,iPP/PS 80/20 with 5 wt% S52X56S47 block copolymer,mixture,polymer,2
 usgs_splib07,reflectance,1-2-3-Trimethylbenzene_85K,unmapped,unmapped,2
 usgs_splib07,reflectance,2-3-Benzanthracene_SA-B2403,unmapped,unmapped,1
 usgs_splib07,reflectance,2-4-Diaminopyrimidine_468231,unmapped,unmapped,2
@@ -8038,7 +8368,7 @@ weddell,infrared,nitrile_rubber,other polymer,polymer,2
 weddell,infrared,nylon_6_6,PA (type not stated),polymer,4
 weddell,infrared,phenoxy_resin,other polymer,polymer,114
 weddell,infrared,poly(acrylic_acid),unmapped,unmapped,1
-weddell,infrared,poly(butylene_terephthalate),PET,polymer,5
+weddell,infrared,poly(butylene_terephthalate),other polymer,polymer,5
 weddell,infrared,poly(diallyl_isophthalate),unmapped,unmapped,5
 weddell,infrared,poly(ethylene_terephthalate),PET,polymer,4
 weddell,infrared,poly(isobutyl_methacrylate),unmapped,unmapped,1

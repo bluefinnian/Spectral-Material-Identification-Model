@@ -4,7 +4,7 @@ import numpy as np, pandas as pd, pytest
 
 from agents.common import corpus, with_channels
 from agents.harvest import OUT, ROOT, SCHEMA, Sink, xy
-from agents.registry import SOURCES
+from agents.version4 import SOURCES  # the registry with the sources of version 4
 from agents.vocab import PHASES, POLYMERS, classify
 
 
@@ -87,7 +87,7 @@ def test_state_columns(d):
 
 
 def test_earlier_sources_keep_their_part():
-    v1 = pd.read_csv(ROOT / "data/version2_parts.csv")
+    v1 = pd.read_csv(ROOT / "data/version3_parts.csv")
     for ch, q in v1.groupby("channel"):
         s = pd.read_csv(ROOT / f"splits/grouped_{ch}.csv").drop_duplicates("source_id").merge(q, on="source_id")
         assert len(s) and (s.part_x == s.part_y).all()
@@ -146,3 +146,17 @@ def test_nylon_structures():
     for r in rows.values():  # the two strong lines every alpha nylon shows
         two = sorted(np.asarray(r["two_theta"])[np.argsort(r["intensity"])[-3:]])
         assert abs(two[0] - 20.2) < 0.4 and 23.5 < two[1] < 24.5
+
+
+def test_grade_agrees_with_class(d):
+    c = {"HDPE": "HDPE", "LLDPE": "LDPE", "LDPE": "LDPE", "PA6": "PA6", "PA66": "PA66", "PET": "PET", "HIPS": "PS", "ABS": "ABS"}
+    g = d[d.grade.isin(c)]
+    assert (g.grade.map(c) == g.material_label).all()
+    assert d[d.material_label == "mixture"].grade.isna().all()
+    assert not (d.grade.isin(["PBT", "PBAT", "PETG"]) & (d.material_label == "PET")).any()
+
+
+def test_mass_curves_start_near_100(d):
+    t = corpus(["measurement_type", "values", "source_id"])
+    first = t[(t.measurement_type == "tga") & t.source_id.isin(["dsc_pepp_env", "dsc_cups"])]["values"].map(lambda v: v[0])
+    assert first.between(95, 105).all()

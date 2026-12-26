@@ -1,7 +1,7 @@
 record_id,part,group,source_id,instrument,sample_id,material_label,new_source
-cellulose_ma:3f08ad311da91a8bdc3c,train,cellulose_ma,cellulose_ma,"DSC, model not stated (myristic acid textile study)",cellulose_ma/Plain Cellulose,cellulose,True
-cellulose_ma:d4a9e4ca4a54453195f3,test,cellulose_ma,cellulose_ma,"DSC, model not stated (myristic acid textile study)",cellulose_ma/Plain Cellulose,cellulose,True
-cellulose_ma:ce31ab53dfb77bcbea28,train,cellulose_ma,cellulose_ma,"TGA, model not stated (myristic acid textile study)",cellulose_ma/Plain cellulose,cellulose,True
+cellulose_ma:3f08ad311da91a8bdc3c,train,cellulose_ma,cellulose_ma,"DSC, model not stated (myristic acid textile study)",cellulose_ma/Plain Cellulose,cellulose,False
+cellulose_ma:d4a9e4ca4a54453195f3,test,cellulose_ma,cellulose_ma,"DSC, model not stated (myristic acid textile study)",cellulose_ma/Plain Cellulose,cellulose,False
+cellulose_ma:ce31ab53dfb77bcbea28,train,cellulose_ma,cellulose_ma,"TGA, model not stated (myristic acid textile study)",cellulose_ma/Plain cellulose,cellulose,False
 dsc_agriplast:f749fa5ebe745378ce07,train,dsc_agriplast,dsc_agriplast,Mettler Toledo TGA (mulch film study),dsc_agriplast/M_PE1_15_black_A0,PE (grade not stated),False
 dsc_agriplast:3160368d2ff2516f6c00,validation,dsc_agriplast,dsc_agriplast,Mettler Toledo TGA (mulch film study),dsc_agriplast/M_PE2_15_black_A0,PE (grade not stated),False
 dsc_agriplast:15d2f22651761b62791e,train,dsc_agriplast,dsc_agriplast,Mettler Toledo TGA (mulch film study),dsc_agriplast/M_PENL_50_black_0,PE (grade not stated),False
@@ -188,7 +188,7 @@ dsc_cups:e3ef6e5bb336a9ee157a,test,dsc_cups,dsc_cups,"Mettler Toledo (STARe expo
 dsc_cups:2b935f0b660b13b2b4b6,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PLA Cup,PLA,False
 dsc_cups:534f82bd5ade29d58d36,test,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP,False
 dsc_cups:716ed736f3d737e9dfbc,validation,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP,False
-dsc_cups:a3a2d6df498d308ec937,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP,False
+dsc_cups:87b7e92c1254a37e6c91,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 1000h,PP,False
 dsc_cups:2c9e9cb606f7e3727df4,test,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 500h,PP,False
 dsc_cups:b4658253f41de8127e33,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 500h,PP,False
 dsc_cups:9759c8f410e67f8bfd93,train,dsc_cups,dsc_cups,"Mettler Toledo (STARe export), cup ageing study",dsc_cups/PP Cup 500h,PP,False
@@ -360,112 +360,108 @@ dsc_pepp_env:20f5286b58c85c800c7d,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toled
 dsc_pepp_env:6079d095629e46a59d9e,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PP Virgin Tub,PP,False
 dsc_pepp_env:4417e3d88ebaaae9a10e,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
 dsc_pepp_env:9f0e1b3774be4c9ebade,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
-dsc_pepp_env:ab728e816606732a4775,test,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
-dsc_pepp_env:7ff1a9c66caf5ff112f9,validation,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
-dsc_pepp_env:89fa2649338d3b254c3b,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
-dsc_pepp_env:ba398832e4da295aa0b1,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
+dsc_pepp_env:89fa2649338d3b254c3b,test,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
 dsc_pepp_env:9290861b092d4930a323,validation,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
-dsc_pepp_env:45bbe339b1c8de7576ff,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/Degraded PP,PP,False
 dsc_pepp_env:3062e64332566a56b30f,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 1983,PE (grade not stated),False
-dsc_pepp_env:2b520a3a56067cfc210e,test,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2003,PE (grade not stated),False
+dsc_pepp_env:2b520a3a56067cfc210e,train,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2003,PE (grade not stated),False
 dsc_pepp_env:db955e8d5d262ed448e8,validation,dsc_pepp_env,dsc_pepp_env,"Mettler Toledo (STARe export), environmental PE/PP study",dsc_pepp_env/PE 2007,PE (grade not stated),False
 dsc_pet_enz:7e48b660af9da72330d2,train,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_Control,PET,False
 dsc_pet_enz:704e7b62efae664010e9,train,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_Control,PET,False
-dsc_pet_enz:ac7a1866d6379e7a8d9b,train,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_PET96h,PET,False
-dsc_pet_enz:610b58d6956a61ddfad9,train,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_PET96h,PET,False
-dsc_petpc:9bc4255bb4e5d311d214,validation,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PC-reference,PC,False
-dsc_petpc:87799a5f8f53ac2bf499,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PC-reference,PC,False
+dsc_pet_enz:ac7a1866d6379e7a8d9b,test,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_PET96h,PET,False
+dsc_pet_enz:610b58d6956a61ddfad9,validation,dsc_pet_enz,dsc_pet_enz,"DSC, model not stated (PET enzymatic study)",dsc_pet_enz/DSC_PET96h,PET,False
+dsc_petpc:9bc4255bb4e5d311d214,train,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PC-reference,PC,False
+dsc_petpc:87799a5f8f53ac2bf499,train,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PC-reference,PC,False
 dsc_petpc:c762ccbd0e315843f772,train,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PET-reference,PET,False
 dsc_petpc:989eccbaa41edbd60555,train,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PET-reference,PET,False
-dsc_petpc:85311613014ee3e03031,train,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PBT-reference,other polymer,False
-dsc_petpc:fadb2d27463fdeed6bd9,train,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PBT-reference,other polymer,False
+dsc_petpc:85311613014ee3e03031,validation,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PBT-reference,other polymer,False
+dsc_petpc:fadb2d27463fdeed6bd9,test,dsc_petpc,dsc_petpc,"DSC, model not stated (PET/PC overmoulding study)",dsc_petpc/PBT-reference,other polymer,False
 dsc_pha_unsat:bacfa80f6c33efdeb8ed,train,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer,False
-dsc_pha_unsat:3d5b01b296b8922fc408,test,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer,False
+dsc_pha_unsat:3d5b01b296b8922fc408,train,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer,False
 dsc_pha_unsat:0aff15c5460088c97158,train,dsc_pla_stereo,dsc_pha_unsat,TA Instruments DSC Q20,dsc_pha_unsat/PHA-10-unsat,other polymer,False
 dsc_pine:0f13fd76ccd2512193f7,train,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA,False
 dsc_pine:37ea682aeb525448b45a,train,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA,False
-dsc_pine:b2053ce918c461081f5d,train,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA,False
+dsc_pine:b2053ce918c461081f5d,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_AM,PLA,False
 dsc_pine:bffc6020acba3f90a097,train,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA,False
 dsc_pine:1ec06772d32bc6762010,train,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA,False
-dsc_pine:4946fdcb76d56bb4dd90,test,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA,False
+dsc_pine:4946fdcb76d56bb4dd90,train,dsc_pine,dsc_pine,NETZSCH DSC (PLA needle-filler study),dsc_pine/PLA_CR,PLA,False
 dsc_pla_stereo:7ffb4e4bcf3cbe33deb7,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA,False
-dsc_pla_stereo:bcd1a2a1eac3db1c3585,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA,False
+dsc_pla_stereo:bcd1a2a1eac3db1c3585,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA,False
 dsc_pla_stereo:1f1e330fb2d7dcdb6aae,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA,False
-dsc_pla_stereo:9ffd9cedfa1bd873b722,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA,False
+dsc_pla_stereo:9ffd9cedfa1bd873b722,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_25K,PLA,False
 dsc_pla_stereo:e2b563370ddf9b7f8052,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA,False
-dsc_pla_stereo:158b1367301d40978fe8,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA,False
+dsc_pla_stereo:158b1367301d40978fe8,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA,False
 dsc_pla_stereo:e961ec7244de23c762f6,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA,False
 dsc_pla_stereo:b2f8290b175f7cd03b6c,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLA_50K,PLA,False
 dsc_pla_stereo:1d635a625407ac2c462d,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
 dsc_pla_stereo:777e68b7edfa790331bc,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
-dsc_pla_stereo:ac012afc53bca813cf9e,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA,False
-dsc_pla_stereo:8e8006b286a3cd3189df,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
-dsc_pla_stereo:73f55dd0b07ef9acfb96,validation,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
-dsc_pla_stereo:eb04e86cdb4b33643d53,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
-dsc_pla_stereo:378e4ac073849ddd3427,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
-dsc_pla_stereo:5ced2bcf37350fe833b7,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
-dsc_pla_stereo:c3f9c020f972fb93db23,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
-dsc_pla_stereo:854a8ad2854d23c77071,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA,False
+dsc_pla_stereo:ac012afc53bca813cf9e,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA,False
+dsc_pla_stereo:8e8006b286a3cd3189df,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
+dsc_pla_stereo:73f55dd0b07ef9acfb96,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
+dsc_pla_stereo:eb04e86cdb4b33643d53,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_10K,PLA,False
+dsc_pla_stereo:378e4ac073849ddd3427,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
+dsc_pla_stereo:5ced2bcf37350fe833b7,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
+dsc_pla_stereo:c3f9c020f972fb93db23,validation,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_25K,PLA,False
+dsc_pla_stereo:854a8ad2854d23c77071,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA,False
 dsc_pla_stereo:82014951a571e775ac13,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA,False
 dsc_pla_stereo:d553bc66c645d79dad4e,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PDLLA_50K,PLA,False
 dsc_pla_stereo:837855ceb776492f9367,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA,False
 dsc_pla_stereo:da39f0e825c40af16ede,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA,False
 dsc_pla_stereo:d40531425c8e9048dc49,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA,False
 dsc_pla_stereo:2e16bc2ffd294dde1c3d,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
-dsc_pla_stereo:2b88609e8eccaf8d3c29,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
+dsc_pla_stereo:2b88609e8eccaf8d3c29,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
 dsc_pla_stereo:67e05fd7cbf6b1035170,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
 dsc_pla_stereo:8e918d6fd494d13ba001,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
 dsc_pla_stereo:ba1903448de0336a39a4,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
-dsc_pla_stereo:0a6b3bcf5ba3303de990,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
+dsc_pla_stereo:0a6b3bcf5ba3303de990,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
 dsc_pla_stereo:880f884f6e1c67046430,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA,False
 dsc_pla_stereo:145f03893a09db8f1031,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_10K,PLA,False
 dsc_pla_stereo:2129b7c7d87b948d8cf5,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
-dsc_pla_stereo:34f644d35902f959c0a1,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
+dsc_pla_stereo:34f644d35902f959c0a1,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_25K,PLA,False
 dsc_pla_stereo:83489a2aa31d8d4c9648,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
-dsc_pla_stereo:81e872b1290fd53da756,test,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
+dsc_pla_stereo:81e872b1290fd53da756,train,dsc_pla_stereo,dsc_pla_stereo,TA Instruments DSC Q20,dsc_pla_stereo/PLLA_50K,PLA,False
 dsc_plapbsu:741ee5960ae131eb1296,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA,PLA,False
-dsc_plapbsu:f01cd2d42b3d74907c3d,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 1,other polymer,False
-dsc_plapbsu:52e8e519cf5d2836b59f,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 2.5,other polymer,False
+dsc_plapbsu:f01cd2d42b3d74907c3d,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 1,other polymer,False
+dsc_plapbsu:52e8e519cf5d2836b59f,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 2.5,other polymer,False
 dsc_plapbsu:b27e27858d1a44cff047,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 5,other polymer,False
 dsc_plapbsu:4c4f17fd173beb9e0de2,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 10,other polymer,False
-dsc_plapbsu:c5ee69fec5a51b960984,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 15,other polymer,False
+dsc_plapbsu:c5ee69fec5a51b960984,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/PLA PBSu 0.22-PLA-PBSu0.22 15,other polymer,False
 dsc_plapbsu:a429b2506dc8d86090b0,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA,PLA,False
-dsc_plapbsu:786e8a5f213c6efa2592,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 1,other polymer,False
+dsc_plapbsu:786e8a5f213c6efa2592,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 1,other polymer,False
 dsc_plapbsu:eef3fbbeb2befb72fc33,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 2.5,other polymer,False
-dsc_plapbsu:74c88610b3271dd8366e,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 5,other polymer,False
+dsc_plapbsu:74c88610b3271dd8366e,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 5,other polymer,False
 dsc_plapbsu:3e0c5734e88ff0b8a6da,test,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 10,other polymer,False
 dsc_plapbsu:b6308ed7b678bb3abff1,train,tga_plapbsu,dsc_plapbsu,"PerkinElmer-type DSC, model not stated (PLA-co-PBSu study)",dsc_plapbsu/Sheet2-PLA-PBSu0.38 15,other polymer,False
-dsc_plapha:bf91e1115fb74f3bfd7d,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA,False
-dsc_plapha:2f7daf1e3007a2ebdd8e,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA,False
-dsc_plapha:e7dce62c5ce48a2c58eb,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA,False
+dsc_plapha:bf91e1115fb74f3bfd7d,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA,False
+dsc_plapha:2f7daf1e3007a2ebdd8e,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA,False
+dsc_plapha:e7dce62c5ce48a2c58eb,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA,False
 dsc_plapha:b6a4bc310c8cfe636f43,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA,False
-dsc_plapha:a5e7714aa581ccbb1b20,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA,False
-dsc_plapha:f4e21959d48ecd8c81e9,validation,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA,False
-dsc_plapha:73f41566211e853ec78f,validation,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA,False
+dsc_plapha:a5e7714aa581ccbb1b20,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA,False
+dsc_plapha:f4e21959d48ecd8c81e9,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA,False
+dsc_plapha:73f41566211e853ec78f,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA,False
 dsc_plapha:4cf299c0d36e946eda86,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA,False
-dsc_plapha:45846876b32d91c35d33,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA,False
-dsc_plapha:a610f9931c856c96c839,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA,False
-dsc_plapha:1c13e96afcc6d89b0769,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA,False
+dsc_plapha:45846876b32d91c35d33,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA,False
+dsc_plapha:a610f9931c856c96c839,validation,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA,False
+dsc_plapha:1c13e96afcc6d89b0769,validation,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA,False
 dsc_plapha:d69f44872e082326c290,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA,False
-dsc_plapha:b1fbcde95f303e8c2365,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA,False
+dsc_plapha:b1fbcde95f303e8c2365,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-bottom,PLA,False
 dsc_plapha:4a54f4d449db3fbad21e,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-bottom,PLA,False
 dsc_plapha:950b119f011c373bf232,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-bottom,PLA,False
-dsc_plapha:213feae037980d4073a8,test,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA,False
+dsc_plapha:213feae037980d4073a8,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-60Cdeg-top,PLA,False
 dsc_plapha:a73129f7bd0f045971b0,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-90Cdeg-top,PLA,False
 dsc_plapha:1da73fd66c2115aaff52,train,dsc_plapha,dsc_plapha,NETZSCH DSC (PLA/PHA printing study),dsc_plapha/PLA-115Cdeg-top,PLA,False
 dsc_plapha:cbb730518ab29749eaeb,train,dsc_plapha,dsc_plapha,"TGA, model not stated (PLA/PHA printing study)",dsc_plapha/PLA,PLA,False
-dsc_plaphsq:acf756c20ceb1a8e2a19,train,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA,False
+dsc_plaphsq:acf756c20ceb1a8e2a19,test,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA,False
 dsc_plaphsq:20d55ac01c52005446e5,train,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA,False
 dsc_plaphsq:f17ef0907ab0b8df5e4a,train,dsc_plaphsq,dsc_plaphsq,NETZSCH DSC (PLA/phSQ study),dsc_plaphsq/PLA,PLA,False
 dsc_plaphsq:a1aefa9f39e5f1e98e7f,train,dsc_plaphsq,dsc_plaphsq,NETZSCH TGA (PLA/phSQ study),dsc_plaphsq/PLA,PLA,False
 dsc_pllatap:4d7fc626416953409a4b,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/PLLA,PLA,False
 dsc_pllatap:edf7842aebd012de73fe,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 01,PLA,False
-dsc_pllatap:d8013aa2f799de961ce9,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 02,PLA,False
-dsc_pllatap:cc0efb2ac16854daffa6,test,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 04,PLA,False
+dsc_pllatap:d8013aa2f799de961ce9,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 02,PLA,False
+dsc_pllatap:cc0efb2ac16854daffa6,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 04,PLA,False
 dsc_pllatap:e7526043d831dbf65f25,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 06,PLA,False
 dsc_pllatap:64e3af074a94b0cfee0b,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 08,PLA,False
-dsc_pllatap:27680a3f92fd524677c7,train,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 1,PLA,False
-dsc_ppcf:b2652660efc4efb5b4f5,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PP-g-MAH,PP,False
+dsc_pllatap:27680a3f92fd524677c7,validation,dsc_pllatap,dsc_pllatap,"DSC, model not stated (PLLA/TAP study)",dsc_pllatap/TAP 1,PLA,False
+dsc_ppcf:b2652660efc4efb5b4f5,test,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PP-g-MAH,PP,False
 dsc_ppcf:96256ed6cf3a9a13faf9,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PP-g-MAH,PP,False
 dsc_ppcf:d1020ee944f6ff06c762,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-0.5,PP,False
 dsc_ppcf:5fcd0730b9d03adc4289,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Faculty of Polymer Technology),dsc_ppcf/PPV-0.5,PP,False
@@ -476,57 +472,57 @@ dsc_ppcf:c71e1be1bbc834405261,train,dsc_ppcf,dsc_ppcf,Mettler Toledo DSC 2 (Facu
 dsc_ppcf:49baad8424ab2b0b89b1,train,dsc_ppcf,dsc_ppcf,Mettler Toledo TGA (Faculty of Polymer Technology),dsc_ppcf/PP-g-MAH,PP,False
 dsc_ppcf:b24f437c1f1f24470ab3,train,dsc_ppcf,dsc_ppcf,Mettler Toledo TGA (Faculty of Polymer Technology),dsc_ppcf/PPV-0.5,PP,False
 dsc_ppcf:482a92dbafe5cb7637e7,train,dsc_ppcf,dsc_ppcf,Mettler Toledo TGA (Faculty of Polymer Technology),dsc_ppcf/PPV-0.75,PP,False
-dsc_ppcf:2f52323ab688e045d2d7,test,dsc_ppcf,dsc_ppcf,Mettler Toledo TGA (Faculty of Polymer Technology),dsc_ppcf/PPV-1.0,PP,False
-dsc_ptt_sspc:3e8eef9e691d90335bf8,validation,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 Oct 19-1,other polymer,False
+dsc_ppcf:2f52323ab688e045d2d7,train,dsc_ppcf,dsc_ppcf,Mettler Toledo TGA (Faculty of Polymer Technology),dsc_ppcf/PPV-1.0,PP,False
+dsc_ptt_sspc:3e8eef9e691d90335bf8,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 Oct 19-1,other polymer,False
 dsc_ptt_sspc:43e22bdc26736afb052a,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 Oct 21-2,other polymer,False
 dsc_ptt_sspc:5bbeaa22c23f7cd0f77a,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 SnO 19-1,other polymer,False
-dsc_ptt_sspc:732cb704b5369a6a9f08,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 SnO 21-1,other polymer,False
+dsc_ptt_sspc:732cb704b5369a6a9f08,test,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 SnO 21-1,other polymer,False
 dsc_ptt_sspc:98edaffcb15034c3026f,validation,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 SnO 21-2,other polymer,False
 dsc_ptt_sspc:680a251f3266dcdc9f0c,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 Zr 19-1,other polymer,False
 dsc_ptt_sspc:04ca8fc9a0b5de400b73,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 Zr 21-1,other polymer,False
 dsc_ptt_sspc:0a08321321dd760025ae,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4 Zr 21-2,other polymer,False
-dsc_ptt_sspc:c877fdfbf6c40263b100,test,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 19-21-15V,other polymer,False
-dsc_ptt_sspc:320ef29fc239aef8c09b,test,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4-19-21,other polymer,False
+dsc_ptt_sspc:c877fdfbf6c40263b100,validation,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 19-21-15V,other polymer,False
+dsc_ptt_sspc:320ef29fc239aef8c09b,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4-19-21,other polymer,False
 dsc_ptt_sspc:d85ce83d6ffb935dd0f8,train,dsc_ptt_sspc,dsc_ptt_sspc,"Mettler Toledo DSC (STARe export), model not stated (Kricheldorf/Weidner)",dsc_ptt_sspc/PTT 4-or,other polymer,False
 dsc_rpp:880ad95c76ce1f229c8b,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Filament,PP,False
-dsc_rpp:28b740a986eeab83dbdb,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/PP Grinded,PP,False
-dsc_rpp:8067c016cdc83449f1e7,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T0,PP,False
-dsc_rpp:18db96dc3a7ab6d670e2,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T1,PP,False
+dsc_rpp:28b740a986eeab83dbdb,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/PP Grinded,PP,False
+dsc_rpp:8067c016cdc83449f1e7,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T0,PP,False
+dsc_rpp:18db96dc3a7ab6d670e2,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T1,PP,False
 dsc_rpp:57be673243571a07608b,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T2,PP,False
 dsc_rpp:55a2c0e2b0ed6a9c18cf,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn170,PP,False
-dsc_rpp:a6d11d80388217cdfb6e,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn210,PP,False
-dsc_rpp:a30fc9ba4623d35d2dda,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs25,PP,False
-dsc_rpp:5eff0ae60c9f3f1a8e75,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP,False
+dsc_rpp:a6d11d80388217cdfb6e,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn210,PP,False
+dsc_rpp:a30fc9ba4623d35d2dda,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs25,PP,False
+dsc_rpp:5eff0ae60c9f3f1a8e75,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP,False
 dsc_rpp:725822326c0d0af46d95,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb80,PP,False
-dsc_rpp:ae5f6581cefdc47e9b0c,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb100,PP,False
-dsc_rpp:9b9ce3a548e028aee8e3,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T0,PP,False
-dsc_rpp:2b90213bd64d0d5fb5ac,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T1,PP,False
-dsc_rpp:33e6dcf4bf19c52653cd,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T2,PP,False
-dsc_rpp:9c445ebcc705a523b557,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn170,PP,False
-dsc_rpp:7daf902178eefd48560d,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn210,PP,False
+dsc_rpp:ae5f6581cefdc47e9b0c,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb100,PP,False
+dsc_rpp:9b9ce3a548e028aee8e3,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T0,PP,False
+dsc_rpp:2b90213bd64d0d5fb5ac,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T1,PP,False
+dsc_rpp:33e6dcf4bf19c52653cd,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/T2,PP,False
+dsc_rpp:9c445ebcc705a523b557,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn170,PP,False
+dsc_rpp:7daf902178eefd48560d,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tn210,PP,False
 dsc_rpp:1d32e75d88f91cb22c2f,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs25,PP,False
-dsc_rpp:65601a1dc83db9f358f2,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP,False
+dsc_rpp:65601a1dc83db9f358f2,test,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Cs100,PP,False
 dsc_rpp:c0adb4b190807c143f8a,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb60,PP,False
-dsc_rpp:23a8f1cf6cea5e434f78,validation,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb80,PP,False
+dsc_rpp:23a8f1cf6cea5e434f78,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb80,PP,False
 dsc_rpp:d0241aa1e63e0434727a,train,dsc_rpp,dsc_rpp,"DSC, model not stated (recycled PP printing study)",dsc_rpp/Tb100,PP,False
-dsc_sodis_pp:580eaffab4d6daee4d70,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 0)",PP,False
+dsc_sodis_pp:580eaffab4d6daee4d70,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 0)",PP,False
 dsc_sodis_pp:912a0448f560edbda838,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 3)",PP,False
-dsc_sodis_pp:8aeafe081a152f35e1eb,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 6)",PP,False
+dsc_sodis_pp:8aeafe081a152f35e1eb,validation,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 6)",PP,False
 dsc_sodis_pp:bcc70bcdfddd9a03f6a7,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(1, 12)",PP,False
-dsc_sodis_pp:94ea9ba9b27aeb2d89e2,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 0)",PP,False
+dsc_sodis_pp:94ea9ba9b27aeb2d89e2,test,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 0)",PP,False
 dsc_sodis_pp:3781e4f7a4892a08bcc9,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 3)",PP,False
 dsc_sodis_pp:5cbecf762b281531f6ab,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 6)",PP,False
 dsc_sodis_pp:a50571662bbcc42ae050,train,dsc_sodis_pp,dsc_sodis_pp,"DSC, model not stated (SODIS PP study)","dsc_sodis_pp/(2, 12)",PP,False
-dsc_trex:4b1fd61ba88bb5a7682e,test,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET,False
+dsc_trex:4b1fd61ba88bb5a7682e,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET,False
 dsc_trex:f0e46b52f152caddec7f,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET,False
 dsc_trex:c70e7a5a61df2502475d,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-chemically-Granulat-01,PET,False
-dsc_trex:a6b427849c9048d89b68,validation,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET,False
-dsc_trex:3c9aa9a45464468db6c0,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET,False
+dsc_trex:a6b427849c9048d89b68,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET,False
+dsc_trex:3c9aa9a45464468db6c0,test,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET,False
 dsc_trex:ea21b88045610a14b172,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-01,PET,False
 dsc_trex:2288cd97a5eda42e21e8,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET,False
-dsc_trex:feec2ecacbd954b67325,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET,False
+dsc_trex:feec2ecacbd954b67325,validation,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET,False
 dsc_trex:044c1c6ff041c133f4c8,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-mechanically-Granulat-01,PET,False
-dsc_trex:03a02e3d6c2f77b9acca,test,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET,False
+dsc_trex:03a02e3d6c2f77b9acca,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET,False
 dsc_trex:16dc32416f4b2c1cc7c1,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET,False
 dsc_trex:94e5c734b767de18a855,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-virgin-Granulat-01,PET,False
 dsc_trex:8db1389943a7c83bbe0f,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-02,PET,False
@@ -534,447 +530,627 @@ dsc_trex:4976e324a031fb44a4f3,test,dsc_trex,dsc_trex,TA Instruments Discovery DS
 dsc_trex:993326fa83aaffd98037,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-02,PET,False
 dsc_trex:d04971cb120bfa75e169,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET,False
 dsc_trex:53e341c99e1dc2253a69,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET,False
-dsc_trex:004a6c318c3d76aec629,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET,False
-dsc_trex:7e1d647e3a42fb628c19,test,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET,False
+dsc_trex:004a6c318c3d76aec629,test,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/Granulat-pre-SSP-Cure-03,PET,False
+dsc_trex:7e1d647e3a42fb628c19,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET,False
 dsc_trex:d8a1d6b2fc89702e0f6d,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET,False
-dsc_trex:c37f19237accd3c968c6,validation,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET,False
-dsc_vitrimer:4ec05617ee20acb15052,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-1 day,other polymer,False
-dsc_vitrimer:22bddbf35ae83d220495,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-2 days,other polymer,False
-dsc_vitrimer:9e1534918302a6ad8bef,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-5 days,other polymer,False
-dsc_vitrimer:d4ae22479ff29fd45df6,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-10 days,other polymer,False
+dsc_trex:c37f19237accd3c968c6,train,dsc_trex,dsc_trex,TA Instruments Discovery DSC2A-00651,dsc_trex/CuRe rPET-Rezyklat-aus-Textilien-Granulat-01,PET,False
+dsc_vitrimer:4ec05617ee20acb15052,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-1 day,other polymer,False
+dsc_vitrimer:22bddbf35ae83d220495,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-2 days,other polymer,False
+dsc_vitrimer:9e1534918302a6ad8bef,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-5 days,other polymer,False
+dsc_vitrimer:d4ae22479ff29fd45df6,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1a-10 days,other polymer,False
 dsc_vitrimer:e57e0183a8cd56734708,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-1 day,other polymer,False
-dsc_vitrimer:9fa9ceb62623a72796f4,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-2 days,other polymer,False
+dsc_vitrimer:9fa9ceb62623a72796f4,validation,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-2 days,other polymer,False
 dsc_vitrimer:14c643a191717289649f,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-5 days,other polymer,False
 dsc_vitrimer:2a66b5d1e75b60b7845d,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1b-10 days,other polymer,False
-dsc_vitrimer:bf67312af040609cde45,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-1 day,other polymer,False
+dsc_vitrimer:bf67312af040609cde45,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-1 day,other polymer,False
 dsc_vitrimer:b842e7b5f358b479e97a,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-2 days,other polymer,False
-dsc_vitrimer:4c482a0cd789d9162950,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-5 days,other polymer,False
+dsc_vitrimer:4c482a0cd789d9162950,test,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-5 days,other polymer,False
 dsc_vitrimer:7b3abb33ed2fb18c0cda,train,dsc_vitrimer,dsc_vitrimer,"DSC, model not stated (vitrimer study)",dsc_vitrimer/FigA1c-10 days,other polymer,False
-macfp_pmma:59f3a60a9100b20acdba,train,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_DSC_N2_20K_1,PMMA,True
-macfp_pmma:2a0787b7a2c3bcbad146,train,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_DSC_N2_20K_2,PMMA,True
-macfp_pmma:d6087ce451a8337ee3f1,train,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_DSC_N2_20K_3,PMMA,True
-macfp_pmma:130f5ccdba91545d2668,train,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_TGA_N2_20K_1,PMMA,True
-macfp_pmma:20112bc662075743d25a,test,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_TGA_N2_20K_2,PMMA,True
-macfp_pmma:19ccc81ba7cae8da033c,test,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_TGA_N2_20K_3,PMMA,True
-macfp_pmma:9aea779e86f93ed4aecd,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_10K_1,PMMA,True
-macfp_pmma:0a68b9a55713c7ed0bea,validation,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_10K_2,PMMA,True
-macfp_pmma:5a1146a23bbe217f0606,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_10K_3,PMMA,True
-macfp_pmma:a9599d91f1b3d9084cff,validation,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_20K_1,PMMA,True
-macfp_pmma:7bf10687b88f8f4b42c9,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_20K_2,PMMA,True
-macfp_pmma:c75b0981842e95e82117,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_20K_3,PMMA,True
-macfp_pmma:153ae592ec80acbd0749,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_30K_1,PMMA,True
-macfp_pmma:bf2aafecaccd5bbecc4a,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_30K_2,PMMA,True
-macfp_pmma:12da177630ff8ed91c56,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_30K_3,PMMA,True
-macfp_pmma:30400f0293e774e301aa,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_3K_1,PMMA,True
-macfp_pmma:2f798053a446374d13f4,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_10K_1,PMMA,True
-macfp_pmma:bf16aacd9c7acbd0129c,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_10K_2,PMMA,True
-macfp_pmma:34d7affd7fea4f0de0b4,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_10K_3,PMMA,True
-macfp_pmma:dc434a99690f21cfa06d,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_20K_1,PMMA,True
-macfp_pmma:08460dfbac3ab32889cb,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_20K_2,PMMA,True
-macfp_pmma:880bfe0d269fb5d2fe4d,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_20K_3,PMMA,True
-macfp_pmma:90b5cb9b129f150a9f94,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_30K_1,PMMA,True
-macfp_pmma:d852849be6d6909165b9,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_30K_2,PMMA,True
-macfp_pmma:4e8403712b6a1a7c7635,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_30K_3,PMMA,True
-macfp_pmma:3a9834e26cdc52e6da71,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_3K_1,PMMA,True
-macfp_pmma:1df76016c2f0f6621c31,validation,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_N2_10K_1,PMMA,True
-macfp_pmma:a4237d61f0f9fe2fdc9c,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_N2_10K_2,PMMA,True
-macfp_pmma:21169c09410703435329,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-10_10K_1,PMMA,True
-macfp_pmma:6a2625da27b48022acc2,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-10_10K_2,PMMA,True
-macfp_pmma:e6bc6ddcfa58af5fbb5c,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_1,PMMA,True
-macfp_pmma:c62f7580ac0138cd612f,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_2,PMMA,True
-macfp_pmma:7c51f59a5e9260a7e23f,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_3,PMMA,True
-macfp_pmma:39c3064883c6b7ca8e3b,validation,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_4,PMMA,True
-macfp_pmma:e2f6e7735fb3bda257eb,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_N2_10K_1,PMMA,True
-macfp_pmma:76a91e0f439cc7ea85fd,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_N2_10K_2,PMMA,True
-macfp_pmma:235b7aa7ef7b1c768fe2,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-10_10K_1,PMMA,True
-macfp_pmma:23d263b348755bf4ced2,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-10_10K_2,PMMA,True
-macfp_pmma:f970854bdef94bc167ba,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_1,PMMA,True
-macfp_pmma:aa0f48ba22a49dc1fd3a,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_2,PMMA,True
-macfp_pmma:b9c38d47b10e655cbd0d,validation,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_3,PMMA,True
-macfp_pmma:1f5ae2f48e43afb17c10,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_4,PMMA,True
-macfp_pmma:eb52b3e30a7c1091bd1d,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_N2_10K_1,PMMA,True
-macfp_pmma:655d5440b3b58f66c5e9,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_N2_10K_2,PMMA,True
-macfp_pmma:76a63c5bf2c08bdcba80,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_O2-21_10K_1,PMMA,True
-macfp_pmma:2472a75aed36ee7791cd,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_O2-21_10K_2,PMMA,True
-macfp_pmma:25b7e3a6336d36bafaf3,validation,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_N2_10K_1,PMMA,True
-macfp_pmma:1c165372718996e7ace4,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_N2_10K_2,PMMA,True
-macfp_pmma:acf47461602daa4a22e3,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_O2-21_10K_1,PMMA,True
-macfp_pmma:a32548373dda37b4d5a3,validation,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_O2-21_10K_2,PMMA,True
-macfp_pmma:cd0b3a25d43e99dc20f0,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_10K_1,PMMA,True
-macfp_pmma:a27cab12f39bc0528c6a,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_10K_2,PMMA,True
-macfp_pmma:0ad66d45a30486b27b55,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_10K_3,PMMA,True
-macfp_pmma:2a9d3ce2df31be4077d6,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_15K_1,PMMA,True
-macfp_pmma:0ca9f2a78bd757a0e791,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_15K_2,PMMA,True
-macfp_pmma:cb2f3444bd351b3cfe64,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_15K_3,PMMA,True
-macfp_pmma:f8b1978b4c7ee053cfa2,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_2-5K_1,PMMA,True
-macfp_pmma:3f031bda51d4d6c106a3,test,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_2-5K_2,PMMA,True
-macfp_pmma:0c14ed56e236598bc2fc,test,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_2-5K_3,PMMA,True
-macfp_pmma:a1bad1ace7b3c40f4806,test,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_20K_1,PMMA,True
-macfp_pmma:14f99b320d0a1ed4b9b0,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_5K_1,PMMA,True
-macfp_pmma:d3ca2ad10340aa9dfe8d,test,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_5K_2,PMMA,True
-macfp_pmma:59cfb30b18c85616d279,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_5K_3,PMMA,True
-macfp_pmma:f39cd4cf146dbb66bd2e,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_1,PMMA,True
-macfp_pmma:3b668b57a47012cc6deb,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_2,PMMA,True
-macfp_pmma:922ae16ee3d5ca3848dd,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_3,PMMA,True
-macfp_pmma:a8302b4c86b9438a6690,validation,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_4,PMMA,True
-macfp_pmma:54653378c908fe0db076,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_5,PMMA,True
-macfp_pmma:45840b9db4dc04088abd,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_1,PMMA,True
-macfp_pmma:0ee868d364eda2eb2cfd,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_2,PMMA,True
-macfp_pmma:9978f6308bc1f7e9f17e,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_3,PMMA,True
-macfp_pmma:de475d9fcf8800d77383,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_4,PMMA,True
-macfp_pmma:f0b53d684e437daf49de,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_5,PMMA,True
-macfp_pmma:edbd920a11cf37010e69,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_10K_1,PMMA,True
-macfp_pmma:b498fd46f75ebb0ddc75,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_10K_2,PMMA,True
-macfp_pmma:138c1c4a6dbaa931d1d6,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_1K_1,PMMA,True
-macfp_pmma:e9e770a29ed7296e253d,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_50K_1,PMMA,True
-macfp_pmma:3b076785e85f9f2c5254,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_50K_2,PMMA,True
-macfp_pmma:4e8d819d5e316a3f82d9,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_50K_3,PMMA,True
-macfp_pmma:33cdfe8416f0e6201b41,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_10K_1,PMMA,True
-macfp_pmma:04882a952b71dae5c6cc,test,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_10K_2,PMMA,True
-macfp_pmma:52007c152d00843cbb69,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_1K_1,PMMA,True
-macfp_pmma:b3b71ae6550f425e3ca3,test,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_50K_1,PMMA,True
-macfp_pmma:d8005fdc16c31dc29667,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_50K_2,PMMA,True
-macfp_pmma:1712394305ea56ccf6e5,test,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_50K_3,PMMA,True
-macfp_pmma:9bf36d2e0ff1c84ad007,test,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_1,PMMA,True
-macfp_pmma:6f905a017561c0b8bdd1,test,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_2,PMMA,True
-macfp_pmma:da5ab93aeda7787594ef,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_4,PMMA,True
-macfp_pmma:b12f3103236109b84f25,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_5,PMMA,True
-macfp_pmma:bdbd6617f752ef1c63ca,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_6,PMMA,True
-macfp_pmma:f8f287c138f9b3765cea,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_7,PMMA,True
-macfp_pmma:e7366f50fb6c767b478d,test,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_8,PMMA,True
-macfp_pmma:fdebddc4890af885b61d,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_9,PMMA,True
-macfp_pmma:4c2e9fef31e4d1309383,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_O2-21_10K_1,PMMA,True
-macfp_pmma:d3aad73afb1a8492da25,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_O2-21_10K_2,PMMA,True
-macfp_pmma:0855d3e19527b61fe9fc,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_1,PMMA,True
-macfp_pmma:e376e7ce4e50cb338daa,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_2,PMMA,True
-macfp_pmma:e557d2fce59875d01556,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_4,PMMA,True
-macfp_pmma:b950ea24e73327c4d10d,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_5,PMMA,True
-macfp_pmma:e7facb6a05037cf6a638,validation,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_6,PMMA,True
-macfp_pmma:21e640c06b942dfe8c42,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_7,PMMA,True
-macfp_pmma:ca05d8af5527e339b6ad,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_8,PMMA,True
-macfp_pmma:b8da744d92d75e4f946f,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_9,PMMA,True
-macfp_pmma:8ee22e915d568716a49e,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_O2-21_10K_1,PMMA,True
-macfp_pmma:703f4e424a9df84bcf6b,validation,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_O2-21_10K_2,PMMA,True
-macfp_pmma:542480be2536ea8a01c2,train,macfp_pmma,macfp_pmma,thermal analyser of UClan (MaCFP round robin),macfp_pmma/UClan-UClan_DSC_N2_10K,PMMA,True
-macfp_pmma:be398ff5633176ec9e55,train,macfp_pmma,macfp_pmma,thermal analyser of UClan (MaCFP round robin),macfp_pmma/UClan-UClan_TGA_N2_10K,PMMA,True
-macfp_pmma:283b598606a0eda39874,train,macfp_pmma,macfp_pmma,thermal analyser of UDRI (MaCFP round robin),macfp_pmma/UDRI-UDRI_TGA_N2_10K_1,PMMA,True
-macfp_pmma:cab5f1e8d5a0e0b7961c,train,macfp_pmma,macfp_pmma,thermal analyser of UDRI (MaCFP round robin),macfp_pmma/UDRI-UDRI_TGA_N2_10K_2,PMMA,True
-macfp_pmma:00584285650920115fc1,train,macfp_pmma,macfp_pmma,thermal analyser of UDRI (MaCFP round robin),macfp_pmma/UDRI-UDRI_TGA_N2_10K_3,PMMA,True
-macfp_pmma:6207ab06f0b8f9435a97,train,macfp_pmma,macfp_pmma,thermal analyser of UMD (MaCFP round robin),macfp_pmma/UMD-UMD_DSC_N2_10K,PMMA,True
-macfp_pmma:f0a8a82f5793ebf086af,train,macfp_pmma,macfp_pmma,thermal analyser of UMD (MaCFP round robin),macfp_pmma/UMD-UMD_TGA_N2_10K,PMMA,True
-macfp_pmma:017bb1aa2d6eef109d2e,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,True
-macfp_pmma:5132574294cf46be046f,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,True
-macfp_pmma:f93683d67f7aa0c20ddd,validation,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,True
-macfp_pmma:6ec75d1c7b6ffc233a23,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,True
-macfp_pmma:a766f91edbf2257da2fb,validation,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,True
-macfp_pmma:fa2cbfda1ad8a8f8b655,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,True
-macfp_pmma:b7defc8628f4179ad8eb,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,True
-macfp_pmma:7d2ae029fb187503e333,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,True
-macfp_pmma:5dddd8dd4222001fae60,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,True
-macfp_pmma:33c1eff29e648a3b25a7,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,True
-macfp_pmma:7ff11bd990c0bb5b3d5e,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,True
-macfp_pmma:e95edf8787158e6719d6,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,True
-macfp_pmma:e433cca27dfe22d766cb,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,True
-macfp_pmma:738f98260bc1dfd5e137,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,True
-macfp_pmma:af1fb57ea5e95b4a9f01,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,True
-macfp_pmma:7b1ebf5e47e5bff44dcf,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,True
-macfp_pmma:dbae731092e1ff058957,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,True
-macfp_pmma:c057875cbb41ac437a58,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,True
-macfp_pmma:b0b156410055eef2e964,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,True
-macfp_pmma:3aea2332989346064868,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,True
-macfp_pmma:599edad31cafd755126d,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,True
-macfp_pmma:bc8389010a2a98c44f14,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,True
-macfp_pmma:df50220e692816f4dc18,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,True
-macfp_pmma:8b4290588c37ce9a85bf,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,True
-macfp_pmma:c7782759c90e0504eb55,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_100K_1,PMMA,True
-macfp_pmma:62d5a9b63ece18809759,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_10K_1,PMMA,True
-macfp_pmma:769541d763a5e71e3497,validation,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_1K_1,PMMA,True
-macfp_pmma:10a1f67fa7ba265817dd,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_20K_1,PMMA,True
-macfp_pmma:0acc82452ea8339f4b15,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_2K_1,PMMA,True
-macfp_pmma:4fe092d75bc5250437b4,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_50K_1,PMMA,True
-macfp_pmma:d39582b07fb8dc9c5384,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_5K_1,PMMA,True
-macfp_pmma:5f3d5bfa60c7fd449953,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_N2_10K_1,PMMA,True
-macfp_pmma:5d90296390ebed0accbc,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_N2_10K_2,PMMA,True
-macfp_pmma:95a956f8e700f0ff004f,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_N2_10K_3,PMMA,True
-macfp_pmma:54c0ac28e8db75b2ab12,validation,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_O2-21_10K_1,PMMA,True
-macfp_pmma:f2f1ffa16e35773aa9e1,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_O2-21_10K_2,PMMA,True
-macfp_pmma:57de9b48b1f0d9a0f2e6,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_O2-21_10K_3,PMMA,True
-nanocellulose:6d52a3c2e5e2a7228753,test,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC 2 naphthoate,other polymer,False
+fdm_space:d53170474bfdf541312d,train,fdm_space,fdm_space,NETZSCH DSC (spacecraft filament study),fdm_space/PA6,PA (type not stated),True
+hips_yogurt:6e076f71b2b58685bbd2,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/PLT-HIPSv,PS,True
+hips_yogurt:85ea0a9b5cc459b5f91f,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/PLT-HIPSv,PS,True
+hips_yogurt:eb026baec104588b2eb1,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/PLT-HIPSv,PS,True
+hips_yogurt:18cf67dd92a8b9ec760b,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/PLT-HIPS-Y,PS,True
+hips_yogurt:2d971f5971ae87bbbad9,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/PLT-HIPS-Y,PS,True
+hips_yogurt:61decada72a3416f37d4,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/PLT-HIPS-Y,PS,True
+hips_yogurt:f256cb3a5b0b398030bb,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPSv,PS,True
+hips_yogurt:623ad7eac87dcbff46ef,test,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPSv,PS,True
+hips_yogurt:a3d6528b27bc7ab8865f,test,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPSv,PS,True
+hips_yogurt:cd621e5c3b0bcd097805,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-30,PS,True
+hips_yogurt:e343967cf8c7ccf1967b,validation,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-30,PS,True
+hips_yogurt:e3b1adf1f70ac546f14b,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-30,PS,True
+hips_yogurt:6e7dc0234898ce4bdb76,validation,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-40,PS,True
+hips_yogurt:e8ffa3a0d3b74dbf95be,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-40,PS,True
+hips_yogurt:e02b252e94495f8c13d5,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-40,PS,True
+hips_yogurt:6c4717ad3a1a2528de98,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-50,PS,True
+hips_yogurt:b0e13a9cc748b72db0ec,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-50,PS,True
+hips_yogurt:1c4e49dd65e20d00bfca,train,hips_yogurt,hips_yogurt,Mettler Toledo DSC (HIPS yogurt cup study),hips_yogurt/INY-HIPS-Y-50,PS,True
+hips_yogurt:1f4b1466a31a6e4c80ed,train,hips_yogurt,hips_yogurt,"TGA, model not stated (HIPS yogurt cup study)",hips_yogurt/PLT-HIPSv,PS,True
+hips_yogurt:d8e1cdac74f174cd0ba2,train,hips_yogurt,hips_yogurt,"TGA, model not stated (HIPS yogurt cup study)",hips_yogurt/PLT-HIPS-Y,PS,True
+hips_yogurt:2a0ec15b38490542931f,train,hips_yogurt,hips_yogurt,"TGA, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPSv,PS,True
+hips_yogurt:c733ca33d5386e664eef,train,hips_yogurt,hips_yogurt,"TGA, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-Y30,PS,True
+hips_yogurt:8a691efa95987be7aa03,train,hips_yogurt,hips_yogurt,"TGA, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-Y40,PS,True
+hips_yogurt:da6f78ba5e494ee9545f,train,hips_yogurt,hips_yogurt,"TGA, model not stated (HIPS yogurt cup study)",hips_yogurt/INY-HIPS-Y-50,PS,True
+macfp_pmma:59f3a60a9100b20acdba,test,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_DSC_N2_20K_1,PMMA,False
+macfp_pmma:2a0787b7a2c3bcbad146,test,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_DSC_N2_20K_2,PMMA,False
+macfp_pmma:d6087ce451a8337ee3f1,test,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_DSC_N2_20K_3,PMMA,False
+macfp_pmma:130f5ccdba91545d2668,train,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_TGA_N2_20K_1,PMMA,False
+macfp_pmma:20112bc662075743d25a,train,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_TGA_N2_20K_2,PMMA,False
+macfp_pmma:19ccc81ba7cae8da033c,validation,macfp_pmma,macfp_pmma,thermal analyser of DBI_Lund (MaCFP round robin),macfp_pmma/DBI_Lund-DBI_Lund_TGA_N2_20K_3,PMMA,False
+macfp_pmma:9aea779e86f93ed4aecd,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_10K_1,PMMA,False
+macfp_pmma:0a68b9a55713c7ed0bea,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_10K_2,PMMA,False
+macfp_pmma:5a1146a23bbe217f0606,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_10K_3,PMMA,False
+macfp_pmma:a9599d91f1b3d9084cff,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_20K_1,PMMA,False
+macfp_pmma:7bf10687b88f8f4b42c9,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_20K_2,PMMA,False
+macfp_pmma:c75b0981842e95e82117,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_20K_3,PMMA,False
+macfp_pmma:153ae592ec80acbd0749,validation,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_30K_1,PMMA,False
+macfp_pmma:bf2aafecaccd5bbecc4a,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_30K_2,PMMA,False
+macfp_pmma:12da177630ff8ed91c56,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_30K_3,PMMA,False
+macfp_pmma:30400f0293e774e301aa,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_DSC_N2_3K_1,PMMA,False
+macfp_pmma:2f798053a446374d13f4,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_10K_1,PMMA,False
+macfp_pmma:bf16aacd9c7acbd0129c,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_10K_2,PMMA,False
+macfp_pmma:34d7affd7fea4f0de0b4,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_10K_3,PMMA,False
+macfp_pmma:dc434a99690f21cfa06d,validation,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_20K_1,PMMA,False
+macfp_pmma:08460dfbac3ab32889cb,test,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_20K_2,PMMA,False
+macfp_pmma:880bfe0d269fb5d2fe4d,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_20K_3,PMMA,False
+macfp_pmma:90b5cb9b129f150a9f94,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_30K_1,PMMA,False
+macfp_pmma:d852849be6d6909165b9,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_30K_2,PMMA,False
+macfp_pmma:4e8403712b6a1a7c7635,train,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_30K_3,PMMA,False
+macfp_pmma:3a9834e26cdc52e6da71,validation,macfp_pmma,macfp_pmma,thermal analyser of FSRI (MaCFP round robin),macfp_pmma/FSRI-FSRI_TGA_N2_3K_1,PMMA,False
+macfp_pmma:1df76016c2f0f6621c31,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_N2_10K_1,PMMA,False
+macfp_pmma:a4237d61f0f9fe2fdc9c,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_N2_10K_2,PMMA,False
+macfp_pmma:21169c09410703435329,validation,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-10_10K_1,PMMA,False
+macfp_pmma:6a2625da27b48022acc2,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-10_10K_2,PMMA,False
+macfp_pmma:e6bc6ddcfa58af5fbb5c,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_1,PMMA,False
+macfp_pmma:c62f7580ac0138cd612f,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_2,PMMA,False
+macfp_pmma:7c51f59a5e9260a7e23f,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_3,PMMA,False
+macfp_pmma:39c3064883c6b7ca8e3b,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_DSC_O2-21_10K_4,PMMA,False
+macfp_pmma:e2f6e7735fb3bda257eb,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_N2_10K_1,PMMA,False
+macfp_pmma:76a91e0f439cc7ea85fd,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_N2_10K_2,PMMA,False
+macfp_pmma:235b7aa7ef7b1c768fe2,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-10_10K_1,PMMA,False
+macfp_pmma:23d263b348755bf4ced2,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-10_10K_2,PMMA,False
+macfp_pmma:f970854bdef94bc167ba,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_1,PMMA,False
+macfp_pmma:aa0f48ba22a49dc1fd3a,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_2,PMMA,False
+macfp_pmma:b9c38d47b10e655cbd0d,test,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_3,PMMA,False
+macfp_pmma:1f5ae2f48e43afb17c10,train,macfp_pmma,macfp_pmma,thermal analyser of GIDAZE+ (MaCFP round robin),macfp_pmma/GIDAZE+-GIDAZE+_TGA_O2-21_10K_4,PMMA,False
+macfp_pmma:eb52b3e30a7c1091bd1d,test,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_N2_10K_1,PMMA,False
+macfp_pmma:655d5440b3b58f66c5e9,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_N2_10K_2,PMMA,False
+macfp_pmma:76a63c5bf2c08bdcba80,test,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_O2-21_10K_1,PMMA,False
+macfp_pmma:2472a75aed36ee7791cd,validation,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_DSC_O2-21_10K_2,PMMA,False
+macfp_pmma:25b7e3a6336d36bafaf3,test,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_N2_10K_1,PMMA,False
+macfp_pmma:1c165372718996e7ace4,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_N2_10K_2,PMMA,False
+macfp_pmma:acf47461602daa4a22e3,test,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_O2-21_10K_1,PMMA,False
+macfp_pmma:a32548373dda37b4d5a3,train,macfp_pmma,macfp_pmma,thermal analyser of Hong Kong Polytechnic University (MaCFP round robin),macfp_pmma/HKPolyU-HKPolyU_TGA_O2-21_10K_2,PMMA,False
+macfp_pmma:cd0b3a25d43e99dc20f0,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_10K_1,PMMA,False
+macfp_pmma:a27cab12f39bc0528c6a,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_10K_2,PMMA,False
+macfp_pmma:0ad66d45a30486b27b55,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_10K_3,PMMA,False
+macfp_pmma:2a9d3ce2df31be4077d6,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_15K_1,PMMA,False
+macfp_pmma:0ca9f2a78bd757a0e791,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_15K_2,PMMA,False
+macfp_pmma:cb2f3444bd351b3cfe64,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_15K_3,PMMA,False
+macfp_pmma:f8b1978b4c7ee053cfa2,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_2-5K_1,PMMA,False
+macfp_pmma:3f031bda51d4d6c106a3,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_2-5K_2,PMMA,False
+macfp_pmma:0c14ed56e236598bc2fc,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_2-5K_3,PMMA,False
+macfp_pmma:a1bad1ace7b3c40f4806,test,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_20K_1,PMMA,False
+macfp_pmma:14f99b320d0a1ed4b9b0,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_5K_1,PMMA,False
+macfp_pmma:d3ca2ad10340aa9dfe8d,test,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_5K_2,PMMA,False
+macfp_pmma:59cfb30b18c85616d279,train,macfp_pmma,macfp_pmma,thermal analyser of LCPP (MaCFP round robin),macfp_pmma/LCPP-LCPP_TGA_N2_5K_3,PMMA,False
+macfp_pmma:f39cd4cf146dbb66bd2e,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_1,PMMA,False
+macfp_pmma:3b668b57a47012cc6deb,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_2,PMMA,False
+macfp_pmma:922ae16ee3d5ca3848dd,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_3,PMMA,False
+macfp_pmma:a8302b4c86b9438a6690,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_4,PMMA,False
+macfp_pmma:54653378c908fe0db076,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_DSC_N2_10K_5,PMMA,False
+macfp_pmma:45840b9db4dc04088abd,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_1,PMMA,False
+macfp_pmma:0ee868d364eda2eb2cfd,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_2,PMMA,False
+macfp_pmma:9978f6308bc1f7e9f17e,test,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_3,PMMA,False
+macfp_pmma:de475d9fcf8800d77383,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_4,PMMA,False
+macfp_pmma:f0b53d684e437daf49de,train,macfp_pmma,macfp_pmma,thermal analyser of NIST (MaCFP round robin),macfp_pmma/NIST-NIST_TGA_N2_10K_5,PMMA,False
+macfp_pmma:edbd920a11cf37010e69,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_10K_1,PMMA,False
+macfp_pmma:b498fd46f75ebb0ddc75,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_10K_2,PMMA,False
+macfp_pmma:138c1c4a6dbaa931d1d6,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_1K_1,PMMA,False
+macfp_pmma:e9e770a29ed7296e253d,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_50K_1,PMMA,False
+macfp_pmma:3b076785e85f9f2c5254,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_50K_2,PMMA,False
+macfp_pmma:4e8d819d5e316a3f82d9,validation,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_DSC_Ar_50K_3,PMMA,False
+macfp_pmma:33cdfe8416f0e6201b41,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_10K_1,PMMA,False
+macfp_pmma:04882a952b71dae5c6cc,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_10K_2,PMMA,False
+macfp_pmma:52007c152d00843cbb69,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_1K_1,PMMA,False
+macfp_pmma:b3b71ae6550f425e3ca3,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_50K_1,PMMA,False
+macfp_pmma:d8005fdc16c31dc29667,validation,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_50K_2,PMMA,False
+macfp_pmma:1712394305ea56ccf6e5,train,macfp_pmma,macfp_pmma,thermal analyser of Sandia (MaCFP round robin),macfp_pmma/Sandia-Sandia_TGA_Ar_50K_3,PMMA,False
+macfp_pmma:9bf36d2e0ff1c84ad007,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_1,PMMA,False
+macfp_pmma:6f905a017561c0b8bdd1,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_2,PMMA,False
+macfp_pmma:da5ab93aeda7787594ef,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_4,PMMA,False
+macfp_pmma:b12f3103236109b84f25,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_5,PMMA,False
+macfp_pmma:bdbd6617f752ef1c63ca,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_6,PMMA,False
+macfp_pmma:f8f287c138f9b3765cea,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_7,PMMA,False
+macfp_pmma:e7366f50fb6c767b478d,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_8,PMMA,False
+macfp_pmma:fdebddc4890af885b61d,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_N2_10K_9,PMMA,False
+macfp_pmma:4c2e9fef31e4d1309383,validation,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_O2-21_10K_1,PMMA,False
+macfp_pmma:d3aad73afb1a8492da25,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_DSC_O2-21_10K_2,PMMA,False
+macfp_pmma:0855d3e19527b61fe9fc,validation,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_1,PMMA,False
+macfp_pmma:e376e7ce4e50cb338daa,test,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_2,PMMA,False
+macfp_pmma:e557d2fce59875d01556,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_4,PMMA,False
+macfp_pmma:b950ea24e73327c4d10d,test,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_5,PMMA,False
+macfp_pmma:e7facb6a05037cf6a638,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_6,PMMA,False
+macfp_pmma:21e640c06b942dfe8c42,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_7,PMMA,False
+macfp_pmma:ca05d8af5527e339b6ad,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_8,PMMA,False
+macfp_pmma:b8da744d92d75e4f946f,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_N2_10K_9,PMMA,False
+macfp_pmma:8ee22e915d568716a49e,test,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_O2-21_10K_1,PMMA,False
+macfp_pmma:703f4e424a9df84bcf6b,train,macfp_pmma,macfp_pmma,thermal analyser of TIFP (MaCFP round robin),macfp_pmma/TIFP-TIFP_TGA_O2-21_10K_2,PMMA,False
+macfp_pmma:542480be2536ea8a01c2,train,macfp_pmma,macfp_pmma,thermal analyser of UClan (MaCFP round robin),macfp_pmma/UClan-UClan_DSC_N2_10K,PMMA,False
+macfp_pmma:be398ff5633176ec9e55,train,macfp_pmma,macfp_pmma,thermal analyser of UClan (MaCFP round robin),macfp_pmma/UClan-UClan_TGA_N2_10K,PMMA,False
+macfp_pmma:283b598606a0eda39874,train,macfp_pmma,macfp_pmma,thermal analyser of UDRI (MaCFP round robin),macfp_pmma/UDRI-UDRI_TGA_N2_10K_1,PMMA,False
+macfp_pmma:cab5f1e8d5a0e0b7961c,train,macfp_pmma,macfp_pmma,thermal analyser of UDRI (MaCFP round robin),macfp_pmma/UDRI-UDRI_TGA_N2_10K_2,PMMA,False
+macfp_pmma:00584285650920115fc1,train,macfp_pmma,macfp_pmma,thermal analyser of UDRI (MaCFP round robin),macfp_pmma/UDRI-UDRI_TGA_N2_10K_3,PMMA,False
+macfp_pmma:6207ab06f0b8f9435a97,train,macfp_pmma,macfp_pmma,thermal analyser of UMD (MaCFP round robin),macfp_pmma/UMD-UMD_DSC_N2_10K,PMMA,False
+macfp_pmma:f0a8a82f5793ebf086af,train,macfp_pmma,macfp_pmma,thermal analyser of UMD (MaCFP round robin),macfp_pmma/UMD-UMD_TGA_N2_10K,PMMA,False
+macfp_pmma:017bb1aa2d6eef109d2e,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,False
+macfp_pmma:5132574294cf46be046f,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,False
+macfp_pmma:f93683d67f7aa0c20ddd,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,False
+macfp_pmma:6ec75d1c7b6ffc233a23,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,False
+macfp_pmma:a766f91edbf2257da2fb,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_1,PMMA,False
+macfp_pmma:fa2cbfda1ad8a8f8b655,validation,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,False
+macfp_pmma:b7defc8628f4179ad8eb,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,False
+macfp_pmma:7d2ae029fb187503e333,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,False
+macfp_pmma:5dddd8dd4222001fae60,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,False
+macfp_pmma:33c1eff29e648a3b25a7,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_10K_2,PMMA,False
+macfp_pmma:7ff11bd990c0bb5b3d5e,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,False
+macfp_pmma:e95edf8787158e6719d6,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,False
+macfp_pmma:e433cca27dfe22d766cb,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,False
+macfp_pmma:738f98260bc1dfd5e137,validation,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,False
+macfp_pmma:af1fb57ea5e95b4a9f01,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_1,PMMA,False
+macfp_pmma:7b1ebf5e47e5bff44dcf,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,False
+macfp_pmma:dbae731092e1ff058957,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,False
+macfp_pmma:c057875cbb41ac437a58,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,False
+macfp_pmma:b0b156410055eef2e964,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,False
+macfp_pmma:3aea2332989346064868,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_20K_2,PMMA,False
+macfp_pmma:599edad31cafd755126d,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,False
+macfp_pmma:bc8389010a2a98c44f14,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,False
+macfp_pmma:df50220e692816f4dc18,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,False
+macfp_pmma:8b4290588c37ce9a85bf,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_DSC_N2_3K_1,PMMA,False
+macfp_pmma:c7782759c90e0504eb55,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_100K_1,PMMA,False
+macfp_pmma:62d5a9b63ece18809759,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_10K_1,PMMA,False
+macfp_pmma:769541d763a5e71e3497,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_1K_1,PMMA,False
+macfp_pmma:10a1f67fa7ba265817dd,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_20K_1,PMMA,False
+macfp_pmma:0acc82452ea8339f4b15,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_2K_1,PMMA,False
+macfp_pmma:4fe092d75bc5250437b4,test,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_50K_1,PMMA,False
+macfp_pmma:d39582b07fb8dc9c5384,train,macfp_pmma,macfp_pmma,thermal analyser of UMET (MaCFP round robin),macfp_pmma/UMET-UMET_TGA_N2_5K_1,PMMA,False
+macfp_pmma:5f3d5bfa60c7fd449953,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_N2_10K_1,PMMA,False
+macfp_pmma:5d90296390ebed0accbc,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_N2_10K_2,PMMA,False
+macfp_pmma:95a956f8e700f0ff004f,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_N2_10K_3,PMMA,False
+macfp_pmma:54c0ac28e8db75b2ab12,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_O2-21_10K_1,PMMA,False
+macfp_pmma:f2f1ffa16e35773aa9e1,test,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_O2-21_10K_2,PMMA,False
+macfp_pmma:57de9b48b1f0d9a0f2e6,train,macfp_pmma,macfp_pmma,thermal analyser of UQ (MaCFP round robin),macfp_pmma/UQ-UQ_TGA_O2-21_10K_3,PMMA,False
+nanocellulose:6d52a3c2e5e2a7228753,train,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC 2 naphthoate,other polymer,False
 nanocellulose:3aa33f3efc1c4a9fa128,train,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC benzoate,other polymer,False
-nanocellulose:e9a1bfdd92bbaa7324f1,train,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC laurate,other polymer,False
-nanocellulose:aa90418d0ed74ecd83e7,test,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC octanoate,other polymer,False
-nanocellulose:a1e34c177a3aa7b6bf13,test,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC,cellulose,False
+nanocellulose:e9a1bfdd92bbaa7324f1,test,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC laurate,other polymer,False
+nanocellulose:aa90418d0ed74ecd83e7,train,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC octanoate,other polymer,False
+nanocellulose:a1e34c177a3aa7b6bf13,validation,nanocellulose,nanocellulose,"TGA, model not stated (nanocellulose study)",nanocellulose/BNC,cellulose,False
+p3hb_fibres:d77ac0f0473f12866734,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber1-115C-1g,other polymer,True
+p3hb_fibres:e3059e85a71e7c6d2724,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber1-130C-1g,other polymer,True
+p3hb_fibres:265823faf31ab9eec90f,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber1-80C-10g,other polymer,True
+p3hb_fibres:3b2c350a8057310b8faa,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber1-80C-1g,other polymer,True
+p3hb_fibres:9eb30b8cf749af417347,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber1-80C-20g,other polymer,True
+p3hb_fibres:7bc04d3d89e97e5c6def,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-100-16g,other polymer,True
+p3hb_fibres:59b6461ac51dc7ecac8b,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-100-18g,other polymer,True
+p3hb_fibres:2b2e8bb45e6b862a907a,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-100C-12g,other polymer,True
+p3hb_fibres:3aaa062cbe5d4c930c93,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-100C-1g,other polymer,True
+p3hb_fibres:0f1eda9069acabc6def5,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-115C-10g,other polymer,True
+p3hb_fibres:6c3af8312ad7e758f82d,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-115C-1g,other polymer,True
+p3hb_fibres:a17fad6c51469cbad61c,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-115C-5g,other polymer,True
+p3hb_fibres:7a9ae5286fcf3d4cbc82,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-130C-5g,other polymer,True
+p3hb_fibres:cfb2e137aa5e88f336b6,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-80C-10g,other polymer,True
+p3hb_fibres:666c7d406f3dfa48ef96,test,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-80C-1g,other polymer,True
+p3hb_fibres:4e61a9cc92959bab6875,validation,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-80C-21g,other polymer,True
+p3hb_fibres:220db399ee85c6b3f996,train,pcl_polymer,p3hb_fibres,NETZSCH DSC (Empa fibres),p3hb_fibres/Fiber2-original,other polymer,True
+pbat_tdca:9078cfed2b3f8dfaf17c,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/1,other polymer,True
+pbat_tdca:1ab91a5279adbfaea7ac,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/1,other polymer,True
+pbat_tdca:70b3d46937847a29f1b7,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/1,other polymer,True
+pbat_tdca:fecabd7c4c56a0342a89,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/10,other polymer,True
+pbat_tdca:1ff5ca4d41a3eb014cf5,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/10,other polymer,True
+pbat_tdca:61eebc6b87efd2b90cb5,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/10,other polymer,True
+pbat_tdca:9de21154e4bf3535e2eb,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/11,other polymer,True
+pbat_tdca:f19c971871b30f7523d3,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/11,other polymer,True
+pbat_tdca:9cdabb6808e90952801e,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/11,other polymer,True
+pbat_tdca:4ee18e50c66e70671ade,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/12,other polymer,True
+pbat_tdca:8728d54de3be1972db87,validation,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/12,other polymer,True
+pbat_tdca:19aa0d7c711fa79d3e97,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/12,other polymer,True
+pbat_tdca:8cc8c75a55f3f149e8f7,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/13,other polymer,True
+pbat_tdca:2fe6c3e27318416d8e22,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/13,other polymer,True
+pbat_tdca:08c5301cd14cb8b3268b,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/13,other polymer,True
+pbat_tdca:6532e7edc1976a43f6e3,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/8,other polymer,True
+pbat_tdca:80c289af7ce10bf184f6,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/8,other polymer,True
+pbat_tdca:aa53065a4896e25abf16,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/8,other polymer,True
+pbat_tdca:7080994bf653ade531c6,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/9,other polymer,True
+pbat_tdca:769f1e07b097caf74afa,train,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/9,other polymer,True
+pbat_tdca:d15f5cb413c371e295d5,test,pbat_tdca,pbat_tdca,Mettler Toledo DSC (PBAT copolyester study),pbat_tdca/9,other polymer,True
 pc_fibres:380a16fe3dc1f86127f9,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
 pc_fibres:a02b94ac3ca603905d88,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
-pc_fibres:46416a1bc856d063919a,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
+pc_fibres:46416a1bc856d063919a,validation,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
 pc_fibres:400fca36c3ee2489cf9f,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
-pc_fibres:50d02af940432e65d94d,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
+pc_fibres:50d02af940432e65d94d,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen1,PC,False
 pc_fibres:2cccb66137d851b10e56,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
-pc_fibres:1da3c9e9b504c23b5ba3,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
+pc_fibres:1da3c9e9b504c23b5ba3,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
 pc_fibres:841952934e2a21913d16,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
 pc_fibres:786bc1ac2c564c5d83f3,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
-pc_fibres:78263b1d602338bdc3e3,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
+pc_fibres:78263b1d602338bdc3e3,validation,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen2,PC,False
 pc_fibres:5b75e2d7d4c271bdf9df,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
-pc_fibres:5f8793f8984043ab0a59,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
-pc_fibres:82a7ac6be60960d3f571,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
-pc_fibres:8e2abe6d38bb41c53ec2,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
-pc_fibres:b123f163ccb35b1b6399,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
-pc_fibres:8ca4350cfb5cd5ad54b4,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
+pc_fibres:5f8793f8984043ab0a59,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
+pc_fibres:82a7ac6be60960d3f571,validation,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
+pc_fibres:8e2abe6d38bb41c53ec2,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
+pc_fibres:b123f163ccb35b1b6399,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC+_specimen3,PC,False
+pc_fibres:8ca4350cfb5cd5ad54b4,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
 pc_fibres:fa99e6c2dd88406cdda5,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
 pc_fibres:b651d82bd697f5474fd6,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
-pc_fibres:fc48a6f8f34eb0a5fef8,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
-pc_fibres:f20e70e5ba2fdf9224ea,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
-pc_fibres:e5aeb1614bc5ab9bb3ee,validation,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
+pc_fibres:fc48a6f8f34eb0a5fef8,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
+pc_fibres:f20e70e5ba2fdf9224ea,validation,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen1,PC,False
+pc_fibres:e5aeb1614bc5ab9bb3ee,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
 pc_fibres:d1f04bd7cc33ee4e60ff,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
 pc_fibres:97de8163ff84ae5b81e2,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
-pc_fibres:cb03fdfef5b71ab73260,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
+pc_fibres:cb03fdfef5b71ab73260,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
 pc_fibres:e50a3129666cefce1ca2,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen2,PC,False
 pc_fibres:864f353bc61d44c57969,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
-pc_fibres:c44a79b69f0edfce7cac,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
-pc_fibres:b8270802f9cc420fd315,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
-pc_fibres:c3df5d11df72dd93bad1,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
-pc_fibres:8114f15801a471c13003,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
-pe_rotomould:3eb5f0777c547b5f05f8,train,pe_rotomould,pe_rotomould,"TGA, model not stated (coffee grounds rotomoulding study)",pe_rotomould/PE-PWD_TG,LDPE,False
-peo_pvdfhfp:49379eab9904b9809831,test,peo_pvdfhfp,peo_pvdfhfp,"DSC, model not stated (solvent-free electrolyte study)",peo_pvdfhfp/PVDF-HFP,other polymer,False
+pc_fibres:c44a79b69f0edfce7cac,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
+pc_fibres:b8270802f9cc420fd315,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
+pc_fibres:c3df5d11df72dd93bad1,test,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
+pc_fibres:8114f15801a471c13003,train,pc_fibres,pc_fibres,Mettler Toledo DSC 3,pc_fibres/PC-_specimen3,PC,False
+pcl_peo_peg:e9f52a4f282f25d9f1b1,test,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PCL BME,other polymer,True
+pcl_peo_peg:bb4c37a2829ef9734952,train,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PEO BME,other polymer,True
+pcl_peo_peg:936dbce225d3467bdd40,train,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PEG BME,other polymer,True
+pcl_peo_peg:639387a004f2ff6b8634,train,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PCL AME,other polymer,True
+pcl_peo_peg:c59f6b7bb6030aad34c0,test,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PCL BME,other polymer,True
+pcl_peo_peg:e3261b2728621680e543,train,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PEG BME,other polymer,True
+pcl_peo_peg:4556bd81761dd544ded3,train,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PEO BME,other polymer,True
+pcl_peo_peg:a97a85cb541f4274eb7b,test,pcl_peo_peg,pcl_peo_peg,"DSC, model not stated (PCL/PEO/PEG study)",pcl_peo_peg/PCL AME,other polymer,True
+pcl_polymer:84bcdc6fd8bc9b04a0d7,test,pcl_polymer,pcl_polymer,NETZSCH DSC (Empa fibres),pcl_polymer/PCL granulate,other polymer,True
+pcl_polymer:05ec16330c80fb633289,train,pcl_polymer,pcl_polymer,NETZSCH DSC (Empa fibres),pcl_polymer/PCL granulate,other polymer,True
+pcl_polymer:ba259e872f6034137c4b,train,pcl_polymer,pcl_polymer,NETZSCH TGA (Empa fibres),pcl_polymer/PCL granulate,other polymer,True
+pe_rotomould:3eb5f0777c547b5f05f8,validation,pe_rotomould,pe_rotomould,"TGA, model not stated (coffee grounds rotomoulding study)",pe_rotomould/PE-PWD_TG,LDPE,False
+peo_pvdfhfp:49379eab9904b9809831,train,peo_pvdfhfp,peo_pvdfhfp,"DSC, model not stated (solvent-free electrolyte study)",peo_pvdfhfp/PVDF-HFP,other polymer,False
 pet_powder:7eab481bc76b161dbc38,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
 pet_powder:dec9d1256f65fb9bc87e,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 3,PET,False
 pet_powder:ba7e510c87b13237fdae,test,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 3,PET,False
-pet_powder:71f4130b03c38e2eb94d,test,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 3,PET,False
-pet_powder:a75ce3f393891f814e1e,validation,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
-pet_powder:1a06b5fb33357b83eaca,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 2,PET,False
+pet_powder:71f4130b03c38e2eb94d,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 3,PET,False
+pet_powder:a75ce3f393891f814e1e,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
+pet_powder:1a06b5fb33357b83eaca,validation,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 2,PET,False
 pet_powder:1ef93714659562b0799b,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 2,PET,False
 pet_powder:c92e5107e304e8def463,test,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 2,PET,False
 pet_powder:e884968918e2804b8cf3,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 3,PET,False
-pet_powder:80ab85854c0d2b94ba69,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
+pet_powder:80ab85854c0d2b94ba69,test,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
 pet_powder:40331af076b8b050b4b0,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 2,PET,False
-pet_powder:fe2d9fd4ebaf6808e8ef,train,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
-piezo_pla:e96cb0457b78b6a54aab,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw1,PLA,False
-piezo_pla:5584e19f248e50c5ecb8,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw2,PLA,False
-piezo_pla:ea6720ea31d3449db792,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw3,PLA,False
-piezo_pla:b6b31a52334810cb30fa,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw4,PLA,False
+pet_powder:fe2d9fd4ebaf6808e8ef,validation,pet_powder,pet_powder,NETZSCH DSC 204F1 Phoenix,pet_powder/PET 1,PET,False
+phbv_eva:50337c9e90030202b811,validation,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/E,other polymer,True
+phbv_eva:aedc26acefdc5dfaf23c,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/E,other polymer,True
+phbv_eva:52b6d5d5763c090a5215,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/E,other polymer,True
+phbv_eva:a8164fcf73932514e2d4,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/E,other polymer,True
+phbv_eva:32828eaf768317197810,test,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/E,other polymer,True
+phbv_eva:1325c8741f99e643ea2c,test,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/P,other polymer,True
+phbv_eva:cf66ec29c1eb47e82215,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/P,other polymer,True
+phbv_eva:83d5375859a7111e1459,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/P,other polymer,True
+phbv_eva:313182db067414c2679e,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/P,other polymer,True
+phbv_eva:89df0c99721c3808926e,train,phbv_eva,phbv_eva,TA Instruments Q1000 DSC (PHBV/EVA study),phbv_eva/P,other polymer,True
+piezo_pla:e96cb0457b78b6a54aab,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw1,PLA,False
+piezo_pla:5584e19f248e50c5ecb8,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw2,PLA,False
+piezo_pla:ea6720ea31d3449db792,validation,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw3,PLA,False
+piezo_pla:b6b31a52334810cb30fa,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw4,PLA,False
 piezo_pla:81f63bfe9a3b68625717,validation,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw5,PLA,False
 piezo_pla:38817e88e02cdb33bc4a,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 2003D-draw6,PLA,False
 piezo_pla:80b1fe00b9b037bc696f,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw1,PLA,False
-piezo_pla:c24db0a46875edaa54f0,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw2,PLA,False
+piezo_pla:c24db0a46875edaa54f0,validation,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw2,PLA,False
 piezo_pla:89a418cf7d66e8e21066,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw3,PLA,False
-piezo_pla:5529f1e746c1e56f7658,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw4,PLA,False
-piezo_pla:1c9e883f765363ce9f3a,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw5,PLA,False
+piezo_pla:5529f1e746c1e56f7658,test,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw4,PLA,False
+piezo_pla:1c9e883f765363ce9f3a,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw5,PLA,False
 piezo_pla:4284b4cee096d7c4c7eb,train,piezo_pla,piezo_pla,"DSC, model not stated (BIOHARV)",piezo_pla/PLA 4032D-draw6,PLA,False
-pla_ldh:67a40d47ba9676d486af,test,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-ng,PLA,False
-pla_ldh:5e2779e7809199944ac7,train,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-g,PLA,False
-pla_ldh:0214485d8e921a02e598,test,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-ng,PLA,False
-pla_ldh:129d01468d7e8894560e,train,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-g,PLA,False
+pla_annealed:7ae91ab90a05ba5199c9,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/1,PLA,True
+pla_annealed:f40f43d3742dbd3682ed,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/2,PLA,True
+pla_annealed:50e5f282cb647fc8e25a,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/3,PLA,True
+pla_annealed:3231d37314eb706bc0e5,test,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/A,PLA,True
+pla_annealed:8f0572caaee0c299d7a4,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/A,PLA,True
+pla_annealed:337206af72d802347762,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/A,PLA,True
+pla_annealed:f1c9103f421b6fc07444,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/B,PLA,True
+pla_annealed:784556dd3635d37416bb,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/C,PLA,True
+pla_annealed:ff4e3ca440013427e45e,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/D,PLA,True
+pla_annealed:fe825a4ee5f9ddc93a9f,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/E,PLA,True
+pla_annealed:74ef438ff47bb5a734e3,test,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/F,PLA,True
+pla_annealed:17138594ba36e2f1dd8f,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/G,PLA,True
+pla_annealed:8c003f6986fe5e8e0f64,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/H,PLA,True
+pla_annealed:4a7fd5c001bc192d619d,test,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/I,PLA,True
+pla_annealed:4e70ed3dc6e04d276dbb,train,pla_annealed,pla_annealed,NETZSCH DSC 204F1 Phoenix (printed PLA annealing study),pla_annealed/J,PLA,True
+pla_dsc_rates:9db3137a56238bb50468,train,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 5 K/min,PLA,True
+pla_dsc_rates:39b81469943e11041227,test,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 7.5 K/min,PLA,True
+pla_dsc_rates:6b77e71fc1cf012bf022,test,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 10 K/min,PLA,True
+pla_dsc_rates:fbc778387c725d8eea37,validation,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 12.5 K/min,PLA,True
+pla_dsc_rates:edc85d97533a276c9f53,train,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 5 K/min,PLA,True
+pla_dsc_rates:4a692f92014d32002067,train,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 7.5 K/min,PLA,True
+pla_dsc_rates:031b28edcd9b5ffc18af,test,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 10 K/min,PLA,True
+pla_dsc_rates:6e5aaea4e0254248e88f,test,pla_dsc_rates,pla_dsc_rates,"DSC, model not stated (PLA heating rate study)",pla_dsc_rates/PLA 12.5 K/min,PLA,True
+pla_ldh:67a40d47ba9676d486af,train,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-ng,PLA,False
+pla_ldh:5e2779e7809199944ac7,test,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-g,PLA,False
+pla_ldh:0214485d8e921a02e598,train,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-ng,PLA,False
+pla_ldh:129d01468d7e8894560e,test,pla_ldh,pla_ldh,"Mettler Toledo TGA, model not stated (PLA/LDH study)",pla_ldh/0LDH-g,PLA,False
 pla_ldh:98ca9e3258b7d040023d,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_1,PLA,False
-pla_ldh:7d8ac3ee7641fba280b8,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_1,PLA,False
+pla_ldh:7d8ac3ee7641fba280b8,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_1,PLA,False
 pla_ldh:df246a4ddc0db2caa29b,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_1,PLA,False
 pla_ldh:9a2f3da3aa8398ddf62c,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_2,PLA,False
 pla_ldh:32eb727e355d37e6d168,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_2,PLA,False
-pla_ldh:10cbd44adeef68d5b439,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_2,PLA,False
+pla_ldh:10cbd44adeef68d5b439,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_2,PLA,False
 pla_ldh:6513961cdb3a78a2fde1,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_3,PLA,False
-pla_ldh:7e384827be80340c4798,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_3,PLA,False
-pla_ldh:7d93c61c38c589a6cfbc,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_3,PLA,False
-pla_ldh:0b9f05d62ea4d570f714,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_4,PLA,False
-pla_ldh:b4d64db36ca1c2016b7e,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_4,PLA,False
-pla_ldh:c509d134ded5c8dd1bd5,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_4,PLA,False
-pla_ldh:5171a7eaa0ae5e58774e,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_5,PLA,False
+pla_ldh:7e384827be80340c4798,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_3,PLA,False
+pla_ldh:7d93c61c38c589a6cfbc,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_3,PLA,False
+pla_ldh:0b9f05d62ea4d570f714,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_4,PLA,False
+pla_ldh:b4d64db36ca1c2016b7e,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_4,PLA,False
+pla_ldh:c509d134ded5c8dd1bd5,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_4,PLA,False
+pla_ldh:5171a7eaa0ae5e58774e,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_5,PLA,False
 pla_ldh:5eab79e86c0476e272b0,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_5,PLA,False
 pla_ldh:9861cca6d578fffb825c,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-central-0gdh_pms2_5,PLA,False
 pla_ldh:dd7587d82ad8d477aaf0,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_1,PLA,False
-pla_ldh:0cecb2ce7a42c8adff6b,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_1,PLA,False
-pla_ldh:2c3cce343e751e1c0ba6,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_1,PLA,False
-pla_ldh:76d82938c0f20ee6b7b4,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_2,PLA,False
+pla_ldh:0cecb2ce7a42c8adff6b,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_1,PLA,False
+pla_ldh:2c3cce343e751e1c0ba6,validation,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_1,PLA,False
+pla_ldh:76d82938c0f20ee6b7b4,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_2,PLA,False
 pla_ldh:f25307ea29d3408a1aad,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_2,PLA,False
-pla_ldh:5b5962c206450b2c46f0,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_2,PLA,False
-pla_ldh:8657a371e85cc7a6bb6c,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_3,PLA,False
+pla_ldh:5b5962c206450b2c46f0,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_2,PLA,False
+pla_ldh:8657a371e85cc7a6bb6c,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_3,PLA,False
 pla_ldh:26866fe4b990bdfaa0d1,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_3,PLA,False
 pla_ldh:2ad3e62975f36e42533c,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_3,PLA,False
 pla_ldh:2ab9817e13f4d8b3d24d,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_4,PLA,False
-pla_ldh:c48737a79ca60d5b4605,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_4,PLA,False
+pla_ldh:c48737a79ca60d5b4605,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_4,PLA,False
 pla_ldh:990b64aa09c143da80d6,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_4,PLA,False
-pla_ldh:b6da23a7cf0a2268c042,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_5,PLA,False
+pla_ldh:b6da23a7cf0a2268c042,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_5,PLA,False
 pla_ldh:09b9e54c5900d3196b8c,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_5,PLA,False
-pla_ldh:2d440f24a00e28ec7f90,test,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_5,PLA,False
-pmc_10628284:a6785efc6a457984e82b,train,pmc_10628284,pmc_10628284,DSC-2500 (10.1038/s41467-023-42795-1),"pmc_10628284/EVA, crosslinked, with anthracene groups | TSFF",other polymer,False
+pla_ldh:2d440f24a00e28ec7f90,train,pla_ldh,pla_ldh,"PerkinElmer DSC, model not stated (PLA/LDH study)",pla_ldh/filament-screening-00ldh_pla_5,PLA,False
+pla_peg_smp:3975b96d70fc6c7d38da,train,pla_peg_smp,pla_peg_smp,"DSC, model not stated (PLA/PEG shape memory study)",pla_peg_smp/PLA,PLA,True
+pla_printed_waxs:2d0d8f7b2dfaf65eb9d8,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA0,PLA,True
+pla_printed_waxs:f2d567217a593978511c,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA30,PLA,True
+pla_printed_waxs:ae0705d04ee4b41cafb6,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA60,PLA,True
+pla_printed_waxs:0d5a04a6ea47344e655f,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA90,PLA,True
+pla_printed_waxs:39f6f1c7e0e1d337f312,validation,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA120,PLA,True
+pla_printed_waxs:bd31e60a7af22f112b0b,validation,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA150,PLA,True
+pla_printed_waxs:60a5d012838926dcfa91,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA180,PLA,True
+pla_printed_waxs:b73f2cd0bf911c6ecef5,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA210,PLA,True
+pla_printed_waxs:d17e245a3da61ad0c132,test,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA240,PLA,True
+pla_printed_waxs:65b24ff61bf991ba549d,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA270,PLA,True
+pla_printed_waxs:b64229cae04bb60a4146,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA720,PLA,True
+pla_printed_waxs:27e2b39f874058e19733,train,pla_printed_waxs,pla_printed_waxs,"DSC, model not stated (printed PLA condensed structure study)",pla_printed_waxs/PLA1440,PLA,True
+pmc_10628284:a6785efc6a457984e82b,test,pmc_10628284,pmc_10628284,DSC-2500 (10.1038/s41467-023-42795-1),"pmc_10628284/EVA, crosslinked, with anthracene groups | TSFF",other polymer,False
 pmc_10628284:df2d831365b5f44e99ca,train,pmc_10628284,pmc_10628284,DSC-2500 (10.1038/s41467-023-42795-1),"pmc_10628284/EVA, crosslinked, with anthracene groups | TSFF",other polymer,False
 pmc_10628284:923beb537ca72d8198b0,train,pmc_10628284,pmc_10628284,DSC-2500 (10.1038/s41467-023-42795-1),"pmc_10628284/EVA, crosslinked | cEVA",other polymer,False
-pmc_10628284:9419c3c3067e16fc652b,test,pmc_10628284,pmc_10628284,DSC-2500 (10.1038/s41467-023-42795-1),"pmc_10628284/EVA, crosslinked | cEVA",other polymer,False
+pmc_10628284:9419c3c3067e16fc652b,train,pmc_10628284,pmc_10628284,DSC-2500 (10.1038/s41467-023-42795-1),"pmc_10628284/EVA, crosslinked | cEVA",other polymer,False
 pmc_10881973:6194c15e27ae1d8e0ad6,train,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.25-1k",PU,False
 pmc_10881973:3452021ff481b4dabb43,train,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.5-1k",PU,False
 pmc_10881973:4d2aced49bf99b99601c,test,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.25-2k",PU,False
-pmc_10881973:688983a4c376d02eb3c9,test,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.5-2k",PU,False
+pmc_10881973:688983a4c376d02eb3c9,train,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.5-2k",PU,False
 pmc_10881973:899eb2d7604d68d622b2,train,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.25-4k",PU,False
 pmc_10881973:b1ac8d90e8cd094bcf06,train,pmc_10881973,pmc_10881973,DSC-Q2000 (10.1038/s41467-024-45938-0),"pmc_10881973/PU, photocurable | DTPU-0.5-4k",PU,False
-pmc_11004134:85d3fee68d9ac929d3d4,validation,pmc_11004134,pmc_11004134,TA Instrument Q2000 (10.1038/s41467-024-47432-z),pmc_11004134/UHMWPE | U-PE-2,HDPE,False
+pmc_11004134:85d3fee68d9ac929d3d4,train,pmc_11004134,pmc_11004134,TA Instrument Q2000 (10.1038/s41467-024-47432-z),pmc_11004134/UHMWPE | U-PE-2,HDPE,False
 pmc_11004134:a582c6b0502c0807ba89,train,pmc_11004134,pmc_11004134,Perkin Elmer Pyris 1 (10.1038/s41467-024-47432-z),pmc_11004134/UHMWPE | TGA curves of composite films with different contents,HDPE,False
-pmc_11045766:27b0231e49a219fabd9d,train,pmc_11045766,pmc_11045766,Q2000 (10.1038/s41467-024-47810-7),pmc_11045766/PVDF | DSC data of PVDF as-spun nanoya,other polymer,False
+pmc_11045766:27b0231e49a219fabd9d,validation,pmc_11045766,pmc_11045766,Q2000 (10.1038/s41467-024-47810-7),pmc_11045766/PVDF | DSC data of PVDF as-spun nanoya,other polymer,False
 pmc_11045824:5fe5ae10779380be7d1c,train,pmc_11045824,pmc_11045824,TA (10.1038/s41467-024-47988-w),pmc_11045824/PVA | PVA,other polymer,False
-pmc_11099186:560810995523d31495fe,test,pmc_11099186,pmc_11099186,DSC25 (10.1038/s42004-024-01191-6),pmc_11099186/polybutyl methacrylate | H1,other polymer,False
-pmc_11099186:cf8a1971a226b11c7c9b,train,pmc_11099186,pmc_11099186,DSC25 (10.1038/s42004-024-01191-6),pmc_11099186/PMMA (ultra-high molar mass) | H3,PMMA,False
+pmc_11099186:560810995523d31495fe,train,pmc_11099186,pmc_11099186,DSC25 (10.1038/s42004-024-01191-6),pmc_11099186/polybutyl methacrylate | H1,other polymer,False
+pmc_11099186:cf8a1971a226b11c7c9b,test,pmc_11099186,pmc_11099186,DSC25 (10.1038/s42004-024-01191-6),pmc_11099186/PMMA (ultra-high molar mass) | H3,PMMA,False
 pmc_11099186:4261e2503bc17ada3d50,train,pmc_11099186,pmc_11099186,TGA-50 (10.1038/s42004-024-01191-6),pmc_11099186/PMMA (ultra-high molar mass) | wt.%,PMMA,False
-pmc_11161517:9f46698c296d572ae3d6,validation,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-DGEBA",epoxy,False
+pmc_11161517:9f46698c296d572ae3d6,train,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-DGEBA",epoxy,False
 pmc_11161517:a6ce6d7b5f115b8fe845,train,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEP",epoxy,False
-pmc_11161517:fa9cc1eeb4639126645c,test,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEHBP2",epoxy,False
+pmc_11161517:fa9cc1eeb4639126645c,train,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEHBP2",epoxy,False
 pmc_11161517:25f0bd0d77f63f728c46,train,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEHBP5",epoxy,False
-pmc_11161517:5cdf4604eae650b2041e,test,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEHBP7",epoxy,False
+pmc_11161517:5cdf4604eae650b2041e,train,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEHBP7",epoxy,False
 pmc_11161517:153018c29f83bb52dc2e,train,pmc_11161517,pmc_11161517,DSC 214 (10.1038/s41467-024-49272-3),"pmc_11161517/epoxy, supramolecular thermoset | EN-VanEHBP10",epoxy,False
-pmc_11269573:5d087eb914a4408ceddc,validation,pmc_11269573,pmc_11269573,Discovery (10.1038/s41467-024-50702-5),pmc_11269573/PET | Fig. 4a,PET,False
-pmc_12658212:5e51fc37e8b4b58a6fc2,validation,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/LLDPE | LLDPE,LDPE,False
+pmc_11269573:5d087eb914a4408ceddc,train,pmc_11269573,pmc_11269573,Discovery (10.1038/s41467-024-50702-5),pmc_11269573/PET | Fig. 4a,PET,False
+pmc_12658212:5e51fc37e8b4b58a6fc2,train,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/LLDPE | LLDPE,LDPE,False
 pmc_12658212:a3b2f80aa19bea176684,train,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/PP | PP,PP,False
 pmc_12658212:d67e2084a789bc6c220b,train,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/LLDPE | LLDPE,LDPE,False
-pmc_12658212:c29f4c342dca0f2753de,train,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/PP | PP,PP,False
-pmc_12658212:ea4e747c1c54d3072a20,test,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/LLDPE | LLDPE,LDPE,False
-pmc_13031842:d4292272f14dca9b56a0,test,pmc_13031842,pmc_13031842,Q5000 (10.1038/s41467-026-69768-4),pmc_13031842/PI (Matrimid polyimide) | Pure Matrimid,other polymer,False
-pmc_13280842:7ff89d625842511cf175,train,pmc_13280842,pmc_13280842,Mettler Toledo (10.1021/acsomega.6c00738),pmc_13280842/rPET | rPET,PET,False
+pmc_12658212:c29f4c342dca0f2753de,validation,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/PP | PP,PP,False
+pmc_12658212:ea4e747c1c54d3072a20,train,pmc_12658212,pmc_12658212,Discovery DSC 250 (10.1038/s41467-025-65525-1),pmc_12658212/LLDPE | LLDPE,LDPE,False
+pmc_13031842:d4292272f14dca9b56a0,train,pmc_13031842,pmc_13031842,Q5000 (10.1038/s41467-026-69768-4),pmc_13031842/PI (Matrimid polyimide) | Pure Matrimid,other polymer,False
+pmc_13280842:7ff89d625842511cf175,validation,pmc_13280842,pmc_13280842,Mettler Toledo (10.1021/acsomega.6c00738),pmc_13280842/rPET | rPET,PET,False
 pmc_13338230:a67f9f84de6e09369dc1,train,pmc_13338230,pmc_13338230,not stated (10.1038/s42004-026-02051-1),pmc_13338230/PEEK | TGA (wt.%),other polymer,False
 pmc_13345236:3cca69f76bbbf1e31dcc,train,pmc_13345236,pmc_13345236,TA Instruments TGA Q50 (10.1371/journal.pone.0352893),pmc_13345236/lignin | TGA CP Lignin raw,other polymer,False
 pmc_13345236:255e80080cbd67ddc490,train,pmc_13345236,pmc_13345236,TA Instruments TGA Q50 (10.1371/journal.pone.0352893),pmc_13345236/lignin | TGA ESD Lignin raw,other polymer,False
 pmc_13345236:28bd88cfed1550456df4,test,pmc_13345236,pmc_13345236,TA Instruments TGA Q50 (10.1371/journal.pone.0352893),pmc_13345236/lignin | TGA SB Lignin raw,other polymer,False
 pmc_13740254:a1cbb31b705bd914c7c3,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
-pmc_13740254:5158e362cefaefd7d19d,validation,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/CMC | CMC,other polymer,False
-pmc_13740254:24542f0f8e53ebaa2cee,test,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PVDF | PVDF,other polymer,False
-pmc_13740254:49c128d6b377669bf76e,validation,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
-pmc_13740254:adeb2d08ecc3167b7823,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/CMC | CMC,other polymer,False
-pmc_13740254:79fc987456f9cf4aa9b0,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PVDF | PVDF,other polymer,False
-pmc_13740254:b98d8a8ac48416b25509,validation,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
+pmc_13740254:5158e362cefaefd7d19d,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/CMC | CMC,other polymer,False
+pmc_13740254:24542f0f8e53ebaa2cee,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PVDF | PVDF,other polymer,False
+pmc_13740254:49c128d6b377669bf76e,test,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
+pmc_13740254:adeb2d08ecc3167b7823,validation,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/CMC | CMC,other polymer,False
+pmc_13740254:79fc987456f9cf4aa9b0,test,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PVDF | PVDF,other polymer,False
+pmc_13740254:b98d8a8ac48416b25509,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
 pmc_13740254:866989f8a318a8da6dc8,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/CMC | CMC,other polymer,False
-pmc_13740254:5bf5e1cbba339e66b65d,test,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
+pmc_13740254:5bf5e1cbba339e66b65d,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/PAA | PAA,other polymer,False
 pmc_13740254:71d5591a025ccae72946,train,pmc_13740254,pmc_13740254,TA Instruments thermal (10.1038/s41467-026-78215-3),pmc_13740254/CMC | CMC,other polymer,False
 pmc_13873915:bcd465333ec0ae255ea5,train,pmc_13873915,pmc_13873915,Mettler Toledo TGA 1 (10.1038/s41467-026-79005-7),pmc_13873915/PVA | PVA,other polymer,False
 pmc_5367279:5b5fbc65330fbcf081ad,train,pmc_5367279,pmc_5367279,DSC 8000 (10.1098/rsos.160911),pmc_5367279/PCL | Neat PCL,other polymer,False
 pmc_5367279:be99c9a101c2ccdc2d71,train,pmc_5367279,pmc_5367279,DSC 8000 (10.1098/rsos.160911),pmc_5367279/PCL | Neat PCL,other polymer,False
-pmc_5552136:fd43d9ff45bd256eac31,train,pmc_5552136,pmc_5552136,not stated (10.1371/journal.pone.0182929),pmc_5552136/PCL | PCL-Control,other polymer,False
-pmc_6689608:2c529142dc6239885289,test,pmc_6689608,pmc_6689608,Mettler Toledo (10.1098/rsos.190685),pmc_6689608/CMC (carboxymethyl cellulose) | CMC,other polymer,False
-pmc_7428285:96699297bf8f776f30af,train,pmc_7428285,pmc_7428285,Q500 (10.1098/rsos.200457),pmc_7428285/PU adhesive | TGA,PU,False
+pmc_5552136:fd43d9ff45bd256eac31,test,pmc_5552136,pmc_5552136,not stated (10.1371/journal.pone.0182929),pmc_5552136/PCL | PCL-Control,other polymer,False
+pmc_6689608:2c529142dc6239885289,train,pmc_6689608,pmc_6689608,Mettler Toledo (10.1098/rsos.190685),pmc_6689608/CMC (carboxymethyl cellulose) | CMC,other polymer,False
+pmc_7428285:96699297bf8f776f30af,test,pmc_7428285,pmc_7428285,Q500 (10.1098/rsos.200457),pmc_7428285/PU adhesive | TGA,PU,False
 pmc_9120036:02f140b13b4993222daa,train,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC PA_immersed,other polymer,False
 pmc_9120036:20fb0d96f06cf2550a95,train,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC PA_immersed,other polymer,False
-pmc_9120036:688d3b92ffb3e17b1cf5,train,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC PA_vapour hydrated,other polymer,False
+pmc_9120036:688d3b92ffb3e17b1cf5,validation,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC PA_vapour hydrated,other polymer,False
 pmc_9120036:d36f63ee046cf1edbfb2,train,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC PA_vapour hydrated,other polymer,False
 pmc_9120036:d0a89f393a647eca5224,train,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC Dry,other polymer,False
-pmc_9120036:8691f1205d2ea9601d59,test,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC Dry,other polymer,False
+pmc_9120036:8691f1205d2ea9601d59,train,pmc_9120036,pmc_9120036,not stated (10.1038/s41467-022-30555-6),pmc_9120036/aromatic polyamide membrane | DSC Dry,other polymer,False
 pmc_9681837:ff61432e7825a9950e13,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
 pmc_9681837:730766fc409a49db7945,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:a1e22d69da966b040ee5,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:b86defba90fd3e28e706,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:a1e22d69da966b040ee5,validation,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:b86defba90fd3e28e706,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
 pmc_9681837:ad392fae48c2a597fe20,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:9fb29f2231b00e7c3311,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:64c154b0a1c3b1934628,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:b8981526a7f53cf69c46,validation,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:39b4e1defbb8e2481b4e,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:7b52a15f215fc0127a6e,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:5ed93f6aae8ff5c270e6,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:fff64b79716235a9f186,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:9fb29f2231b00e7c3311,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:64c154b0a1c3b1934628,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:b8981526a7f53cf69c46,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:39b4e1defbb8e2481b4e,validation,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:7b52a15f215fc0127a6e,validation,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:5ed93f6aae8ff5c270e6,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:fff64b79716235a9f186,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
 pmc_9681837:94c2cde58c0092227a83,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:f48de65bdc6d51dc7d21,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:10b87c68869af5ad7cc5,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:df98da548b9fda1dcce5,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:4960e70f6076a4c933be,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pmc_9681837:5a55835f5c6cfcb454d8,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
-pvc_waste:28d97fa8bb687481ddc2,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-red,PVC,True
-pvc_waste:9835a0ca23595e5f8a77,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-orange,PVC,True
-pvc_waste:33c0f8c925ecc3eca119,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-blue,PVC,True
-pvc_waste:cf4b2a28635e8087f8bb,validation,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-green,PVC,True
-pvc_waste:02c9aca06644aea56123,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-red,PVC,True
-pvc_waste:b21f0f683a6f348fb8b7,validation,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-orange,PVC,True
-pvc_waste:c14b4d3b3b98a64b412c,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-blue,PVC,True
-pvc_waste:58b73e89abed78447193,test,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-green,PVC,True
-pvc_waste:2355d904d2f8f2ad5fa0,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/crushed_waste,PVC,True
-pvc_waste:dc0773e9a4634ca26bc0,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/filament,PVC,True
-pvc_waste:e60c724749a08d2df806,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_0h,PVC,True
-pvc_waste:0c91a71e47343ceac2aa,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_163h,PVC,True
-pvc_waste:5ce6c90d17c3ff36558b,test,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_246h,PVC,True
-pvc_waste:dc51aafa0e329739dbfe,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_460h,PVC,True
-pvc_waste:4389d7086183b5def295,test,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_627h,PVC,True
-pvc_waste:11eb01f836d3cd6564fb,validation,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_757h,PVC,True
-pvc_waste:bb81bf373d31d9b912ec,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_995h,PVC,True
-pvc_waste:d65ca526e9b4f2622f09,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/filament,PVC,True
-pvc_waste:bc12e7418cb24cca5327,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_0h,PVC,True
-pvc_waste:f397de893bc0fa2f4017,test,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_163h,PVC,True
-pvc_waste:5ce8faa9afb8ad08d089,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_246h,PVC,True
-pvc_waste:7215c4df4670a1fbb6bf,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_460h,PVC,True
-pvc_waste:0cfeacee27eab0011e77,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_627h,PVC,True
-pvc_waste:d7f907c31c7d3c62587e,test,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_757h,PVC,True
-pvc_waste:9a88330ed611593b8085,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_995h,PVC,True
-tga_biochar:4c14ec8ba6e79bf8f1f3,train,tga_biochar,tga_biochar,"TGA, model not stated (biochar composite study)",tga_biochar/PLA neat,PLA,False
-tga_ldpe_pvoh:c0cb24c0557ab50f2bea,train,tga_ldpe_pvoh,tga_ldpe_pvoh,"TA Instruments TGA, model not stated (LDPE/PVOH film study)",tga_ldpe_pvoh/LDPE 450E-DETAIL,LDPE,True
-tga_ldpe_pvoh:d78a021f063e28e28e9d,train,tga_ldpe_pvoh,tga_ldpe_pvoh,"TA Instruments TGA, model not stated (LDPE/PVOH film study)",tga_ldpe_pvoh/PVOH 55218-DETAIL,other polymer,True
+pmc_9681837:f48de65bdc6d51dc7d21,validation,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:10b87c68869af5ad7cc5,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:df98da548b9fda1dcce5,train,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:4960e70f6076a4c933be,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pmc_9681837:5a55835f5c6cfcb454d8,test,pmc_9681837,pmc_9681837,DSC214 polyma (10.1038/s41467-022-34908-z),pmc_9681837/PET | DSC,PET,False
+pp_grid:5cad1223e05579bc533e,test,pp_grid,pp_grid,PerkinElmer TGA (polypropylene grid study),pp_grid/RP,PP,True
+pp_grid:455487c90b8a50e55b86,validation,pp_grid,pp_grid,PerkinElmer TGA (polypropylene grid study),pp_grid/VP,PP,True
+pp_grid:b032ebc9e50535e1e4cb,train,pp_grid,pp_grid,PerkinElmer TGA (polypropylene grid study),pp_grid/RP,PP,True
+pp_grid:053fa01ca77c85bf4456,train,pp_grid,pp_grid,PerkinElmer TGA (polypropylene grid study),pp_grid/VP,PP,True
+pp_recycled_nzeh:a5633d1107b4aa9d562e,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Blue,PP,True
+pp_recycled_nzeh:d332678b02518d846808,test,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Blue,PP,True
+pp_recycled_nzeh:8ef414dd133f3a08f6e0,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Blue,PP,True
+pp_recycled_nzeh:79c45d085a06d656f281,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Brown,PP,True
+pp_recycled_nzeh:51ec36076893ae5e4a96,test,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Brown,PP,True
+pp_recycled_nzeh:f8585b78d3ba04ffe8fa,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Brown,PP,True
+pp_recycled_nzeh:f2e93e93114524f8f2ef,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Deep black,PP,True
+pp_recycled_nzeh:2b6e9b3fc88efe934d7e,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Deep black,PP,True
+pp_recycled_nzeh:9809f4742aab668c57ea,test,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Deep black,PP,True
+pp_recycled_nzeh:71a6b8b2b405775effb6,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Deep white,PP,True
+pp_recycled_nzeh:802bff871b17d3c0c1aa,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Deep white,PP,True
+pp_recycled_nzeh:b33ea8fd91cbd07ba614,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Deep white,PP,True
+pp_recycled_nzeh:50f351485b3b0f531d71,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Green,PP,True
+pp_recycled_nzeh:c5571a7f72b9aa6c096e,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Green,PP,True
+pp_recycled_nzeh:11860bf4ccd2ede3202c,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Green,PP,True
+pp_recycled_nzeh:1ebdc45bcf159f2add90,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Grey,PP,True
+pp_recycled_nzeh:50f7a3dec596deb1dbd6,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Grey,PP,True
+pp_recycled_nzeh:dbfb2877097efe951d66,test,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 Grey,PP,True
+pp_recycled_nzeh:046c528acdaba1278a1c,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 film,PP,True
+pp_recycled_nzeh:99e12fb0cdd5f4cb52fb,test,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 film,PP,True
+pp_recycled_nzeh:7d726f1603e69264530d,train,pp_recycled_nzeh,pp_recycled_nzeh,Mettler Toledo DSC (recycled polypropylene study),pp_recycled_nzeh/PP1 film,PP,True
+pp_recycled_nzeh:87376ddd345b27b24b99,train,pp_recycled_nzeh,pp_recycled_nzeh,"TGA, model not stated (recycled polypropylene study)",pp_recycled_nzeh/PP1,PP,True
+pp_recycled_nzeh:d2c35e15f2da76bb2a93,train,pp_recycled_nzeh,pp_recycled_nzeh,"TGA, model not stated (recycled polypropylene study)",pp_recycled_nzeh/PP1,PP,True
+pp_recycled_nzeh:d29af8f93f9548409e10,test,pp_recycled_nzeh,pp_recycled_nzeh,"TGA, model not stated (recycled polypropylene study)",pp_recycled_nzeh/PP1,PP,True
+pvc_waste:28d97fa8bb687481ddc2,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-red,PVC,False
+pvc_waste:9835a0ca23595e5f8a77,validation,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-orange,PVC,False
+pvc_waste:33c0f8c925ecc3eca119,validation,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-blue,PVC,False
+pvc_waste:cf4b2a28635e8087f8bb,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/waste-green,PVC,False
+pvc_waste:02c9aca06644aea56123,test,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-red,PVC,False
+pvc_waste:b21f0f683a6f348fb8b7,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-orange,PVC,False
+pvc_waste:c14b4d3b3b98a64b412c,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-blue,PVC,False
+pvc_waste:58b73e89abed78447193,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/waste-green,PVC,False
+pvc_waste:2355d904d2f8f2ad5fa0,validation,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/crushed_waste,PVC,False
+pvc_waste:dc0773e9a4634ca26bc0,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/filament,PVC,False
+pvc_waste:e60c724749a08d2df806,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_0h,PVC,False
+pvc_waste:0c91a71e47343ceac2aa,test,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_163h,PVC,False
+pvc_waste:5ce6c90d17c3ff36558b,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_246h,PVC,False
+pvc_waste:dc51aafa0e329739dbfe,test,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_460h,PVC,False
+pvc_waste:4389d7086183b5def295,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_627h,PVC,False
+pvc_waste:11eb01f836d3cd6564fb,train,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_757h,PVC,False
+pvc_waste:bb81bf373d31d9b912ec,validation,pvc_waste,pvc_waste,"TA Instruments DSC (.tri), model not stated (PVC waste study)",pvc_waste/p_995h,PVC,False
+pvc_waste:d65ca526e9b4f2622f09,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/filament,PVC,False
+pvc_waste:bc12e7418cb24cca5327,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_0h,PVC,False
+pvc_waste:f397de893bc0fa2f4017,test,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_163h,PVC,False
+pvc_waste:5ce8faa9afb8ad08d089,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_246h,PVC,False
+pvc_waste:7215c4df4670a1fbb6bf,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_460h,PVC,False
+pvc_waste:0cfeacee27eab0011e77,test,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_627h,PVC,False
+pvc_waste:d7f907c31c7d3c62587e,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_757h,PVC,False
+pvc_waste:9a88330ed611593b8085,train,pvc_waste,pvc_waste,"TA Instruments TGA (.tri), model not stated (PVC waste study)",pvc_waste/p_995h,PVC,False
+sequential_poly:87a52e4895a44ed16d05,train,sequential_poly,sequential_poly,Mettler Toledo DSC (EPFL sequential polymerisation),sequential_poly/PDTC,other polymer,True
+sequential_poly:01e8100cb8b6730eca7b,validation,sequential_poly,sequential_poly,Mettler Toledo DSC (EPFL sequential polymerisation),sequential_poly/PDTC,other polymer,True
+sequential_poly:a18185bb1b01343c4175,train,sequential_poly,sequential_poly,Mettler Toledo DSC (EPFL sequential polymerisation),sequential_poly/PLA,PLA,True
+sequential_poly:1929147767100b914b2b,train,sequential_poly,sequential_poly,Mettler Toledo DSC (EPFL sequential polymerisation),sequential_poly/PLA,PLA,True
+sequential_poly:28b4e5599b191e309ad4,validation,sequential_poly,sequential_poly,Mettler Toledo DSC (EPFL sequential polymerisation),sequential_poly/PPDL,other polymer,True
+sequential_poly:c83ca3511bcc045f7663,train,sequential_poly,sequential_poly,Mettler Toledo DSC (EPFL sequential polymerisation),sequential_poly/PPDL,other polymer,True
+sequential_poly:3414089d89e256b32fea,train,sequential_poly,sequential_poly,Mettler Toledo TGA (EPFL sequential polymerisation),sequential_poly/PDTC,other polymer,True
+sequential_poly:51b7832e824d32d3047b,train,sequential_poly,sequential_poly,Mettler Toledo TGA (EPFL sequential polymerisation),sequential_poly/PLA,PLA,True
+sequential_poly:1b2e69e9ab31c7e9f3d5,test,sequential_poly,sequential_poly,Mettler Toledo TGA (EPFL sequential polymerisation),sequential_poly/PPDL,other polymer,True
+tga_biochar:4c14ec8ba6e79bf8f1f3,test,tga_biochar,tga_biochar,"TGA, model not stated (biochar composite study)",tga_biochar/PLA neat,PLA,False
+tga_ldpe_pvoh:c0cb24c0557ab50f2bea,validation,tga_ldpe_pvoh,tga_ldpe_pvoh,"TA Instruments TGA, model not stated (LDPE/PVOH film study)",tga_ldpe_pvoh/LDPE 450E-DETAIL,LDPE,False
+tga_ldpe_pvoh:d78a021f063e28e28e9d,train,tga_ldpe_pvoh,tga_ldpe_pvoh,"TA Instruments TGA, model not stated (LDPE/PVOH film study)",tga_ldpe_pvoh/PVOH 55218-DETAIL,other polymer,False
 tga_pla_stearate:075b59c5e95e0d0b0134,train,tga_pla_stearate,tga_pla_stearate,"TA Instruments SDT, model not stated (PLA stearate study)",tga_pla_stearate/Neat,PLA,False
 tga_plapbsu:4438c61a81affe90f499,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_2,PLA,False
-tga_plapbsu:fb61420f37ba02b6f3d8,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_1%,other polymer,False
-tga_plapbsu:3b816b07a12750d31e87,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_2.5%,other polymer,False
+tga_plapbsu:fb61420f37ba02b6f3d8,validation,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_1%,other polymer,False
+tga_plapbsu:3b816b07a12750d31e87,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_2.5%,other polymer,False
 tga_plapbsu:2d974d3c1d058dc36888,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_5%,other polymer,False
-tga_plapbsu:f93a3b3b7d781d808bf8,validation,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_10%,other polymer,False
-tga_plapbsu:023ed8fff82014cad7c6,validation,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_15%,other polymer,False
+tga_plapbsu:f93a3b3b7d781d808bf8,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_10%,other polymer,False
+tga_plapbsu:023ed8fff82014cad7c6,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PLA_PBSu_2_15%,other polymer,False
 tga_plapbsu:e1d5dceb18c43a95882c,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_2-PBSu_2,other polymer,False
 tga_plapbsu:80cceafe9b62457d0467,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_3,PLA,False
-tga_plapbsu:5c273ac52f381772c47c,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_1%,other polymer,False
+tga_plapbsu:5c273ac52f381772c47c,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_1%,other polymer,False
 tga_plapbsu:64ed8f0c2b56019ed8f5,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_2.5%,other polymer,False
-tga_plapbsu:83c78019cb20f7a1f57e,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_5%,other polymer,False
-tga_plapbsu:45388a027c642b9a34f7,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_10%,other polymer,False
-tga_plapbsu:7c0068bef0fc750f8f31,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_15%,other polymer,False
-tga_plapbsu:c5b1b2e340c80c24224f,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PBSu_3,other polymer,False
-tga_polyisoprene:448c96ce7ebd75810ce8,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
+tga_plapbsu:83c78019cb20f7a1f57e,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_5%,other polymer,False
+tga_plapbsu:45388a027c642b9a34f7,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_10%,other polymer,False
+tga_plapbsu:7c0068bef0fc750f8f31,train,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PLA_PBSu_3_15%,other polymer,False
+tga_plapbsu:c5b1b2e340c80c24224f,test,tga_plapbsu,tga_plapbsu,"TGA, model not stated (PLA-co-PBSu study)",tga_plapbsu/data_PLA_PBSu_3-PBSu_3,other polymer,False
+tga_polyisoprene:448c96ce7ebd75810ce8,validation,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
 tga_polyisoprene:8e33931affa87b127a10,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
-tga_polyisoprene:666fcd7be9cba9228638,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
-tga_polyisoprene:876c1c5c940c10b9e7af,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
-tga_polyisoprene:e6de748c60e9b007afc4,test,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
-tga_polyisoprene:0db20b2aaf02f6f57771,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
-tga_polyisoprene:816e73428661fb33a7f7,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
+tga_polyisoprene:666fcd7be9cba9228638,validation,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
+tga_polyisoprene:876c1c5c940c10b9e7af,test,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-01,other polymer,False
+tga_polyisoprene:e6de748c60e9b007afc4,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
+tga_polyisoprene:0db20b2aaf02f6f57771,test,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
+tga_polyisoprene:816e73428661fb33a7f7,validation,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
 tga_polyisoprene:99b7f66712b1aef68998,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-02,other polymer,False
 tga_polyisoprene:e03f4ad0fd1abfd28e0b,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-03,other polymer,False
 tga_polyisoprene:078ef808891b38a52561,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-03,other polymer,False
-tga_polyisoprene:2ce055c7ca1b3592f447,validation,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-03,other polymer,False
+tga_polyisoprene:2ce055c7ca1b3592f447,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-03,other polymer,False
 tga_polyisoprene:382491d52682a003993a,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-03,other polymer,False
 tga_polyisoprene:405b5979bc6e542409b3,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-04,other polymer,False
-tga_polyisoprene:4c40c84becbabb917a92,test,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-04,other polymer,False
-tga_polyisoprene:16bd015691e85a63e8b8,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-04,other polymer,False
+tga_polyisoprene:4c40c84becbabb917a92,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-04,other polymer,False
+tga_polyisoprene:16bd015691e85a63e8b8,test,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-04,other polymer,False
 tga_polyisoprene:a87cd871c2e750b3908d,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/HBPI-04,other polymer,False
 tga_polyisoprene:90c4851294ab8a3a7e09,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-01,other polymer,False
 tga_polyisoprene:b413b2aaff86301d4ac7,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-01,other polymer,False
 tga_polyisoprene:d815b50d3cd6eefb513d,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-01,other polymer,False
 tga_polyisoprene:eeecae7f4aed31488f75,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-01,other polymer,False
 tga_polyisoprene:f3b0d88376cc7a6076a5,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-02,other polymer,False
-tga_polyisoprene:7d2431eadf7ddad09c14,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-02,other polymer,False
+tga_polyisoprene:7d2431eadf7ddad09c14,test,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-02,other polymer,False
 tga_polyisoprene:3ffbf6ac553ce676f19e,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-02,other polymer,False
 tga_polyisoprene:0a1ec50f679c8116022a,train,tga_polyisoprene,tga_polyisoprene,"PerkinElmer STA (.stad files), model not stated",tga_polyisoprene/LPI-02,other polymer,False
-tga_pu_bio:347be8ad83994b6907c3,train,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/Foma_opt_30-Weight B,PU,True
-tga_pu_bio:b80b3a76704290f4695d,validation,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/Foam_pol100_30%-Weight,PU,True
-tga_pu_bio:bc815905517e70193ef2,train,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/foam_pol100_20%-Weight,PU,True
-tga_pu_bio:bcd3efb235b8b0bda84f,train,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/foam_opt_20-Weight,PU,True
-tga_pu_lignin:bc815905517e70193ef2,validation,tga_pu_lignin,tga_pu_lignin,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_lignin/PU ref-Weight,PU,True
+tga_pu_bio:347be8ad83994b6907c3,train,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/Foma_opt_30-Weight B,PU,False
+tga_pu_bio:b80b3a76704290f4695d,train,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/Foam_pol100_30%-Weight,PU,False
+tga_pu_bio:bc815905517e70193ef2,test,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/foam_pol100_20%-Weight,PU,False
+tga_pu_bio:bcd3efb235b8b0bda84f,validation,tga_pu_bio,tga_pu_bio,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_bio/foam_opt_20-Weight,PU,False
+tga_pu_lignin:bc815905517e70193ef2,train,tga_pu_lignin,tga_pu_lignin,"TGA, model not stated (MOST Spoke 11 polyurethane foams)",tga_pu_lignin/PU ref-Weight,PU,False
 tga_textiles:5402268f88630397d543,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Cotton,cellulose,False
-tga_textiles:05d54639b49fdfa2a1aa,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Linen,cellulose,False
+tga_textiles:05d54639b49fdfa2a1aa,test,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Linen,cellulose,False
 tga_textiles:1ed743bb161ecfc0228e,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Nylon 6.6,PA66,False
-tga_textiles:6c21d1465f3104df8e83,test,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Nylon 6,PA6,False
-tga_textiles:619de844dddb03ee4f9c,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Polyacryle,other polymer,False
+tga_textiles:6c21d1465f3104df8e83,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Nylon 6,PA6,False
+tga_textiles:619de844dddb03ee4f9c,test,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Polyacryle,other polymer,False
 tga_textiles:477b474b2191dff7a7b8,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Polyester,other polymer,False
 tga_textiles:62a665e46d34d850f3cb,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Tencel,cellulose,False
-tga_textiles:324641b2d37bca21291d,test,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Viscose,cellulose,False
-tga_textiles:e10f410f68082f91f262,validation,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Wool,other polymer,False
-tga_textiles:20c63be84be7b2b82f14,test,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/polester polyuretane coated,other polymer,False
+tga_textiles:324641b2d37bca21291d,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Viscose,cellulose,False
+tga_textiles:e10f410f68082f91f262,train,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/Wool,other polymer,False
+tga_textiles:20c63be84be7b2b82f14,validation,tga_textiles,tga_textiles,NETZSCH STA 449F3,tga_textiles/polester polyuretane coated,other polymer,False
 thermal_plastarch:8a2eb6a71f33d9008fde,train,thermal_plastarch,thermal_plastarch,TA Instruments Q500,thermal_plastarch/PLA,PLA,False
-thermal_plastarch:0351e495190e2e2de0ac,train,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
-thermal_plastarch:ec42919ab546d4c24bce,train,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
-thermal_plastarch:1417375e27755f126417,train,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
+thermal_plastarch:0351e495190e2e2de0ac,validation,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
+thermal_plastarch:ec42919ab546d4c24bce,test,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
+thermal_plastarch:1417375e27755f126417,test,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
 thermal_plastarch:d0346100bb50847a82ea,train,thermal_plastarch,thermal_plastarch,PerkinElmer DSC 6,thermal_plastarch/PLA,PLA,False
 thermal_rcf_tape:ef7ec4532772cfd889fa,train,thermal_rcf_tape,thermal_rcf_tape,"Mettler Toledo TGA, model not stated (rCF tape study)",thermal_rcf_tape/!&TGA_Wrapping_filament2_Ei,PA6,False
 thermal_softrobotics:66510a35c9b0cd9d6b85,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 20,silicone,False
-thermal_softrobotics:55b9110cbca9b786aeaa,test,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 20,silicone,False
+thermal_softrobotics:55b9110cbca9b786aeaa,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 20,silicone,False
 thermal_softrobotics:054265b561e51f7f5c7a,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 20,silicone,False
-thermal_softrobotics:5b52f2c32253b19aeb43,test,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-20,silicone,False
+thermal_softrobotics:5b52f2c32253b19aeb43,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-20,silicone,False
 thermal_softrobotics:cab620d5a6c40a7397b6,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-20,silicone,False
-thermal_softrobotics:3546382de3595e671b6a,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-20,silicone,False
-thermal_softrobotics:809a84085788897a5020,validation,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-50,silicone,False
+thermal_softrobotics:3546382de3595e671b6a,validation,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-20,silicone,False
+thermal_softrobotics:809a84085788897a5020,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-50,silicone,False
 thermal_softrobotics:6243a8c724c1a3ff134b,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-50,silicone,False
 thermal_softrobotics:12c3a2483c52be8b69a1,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-50,silicone,False
-thermal_softrobotics:6d09efe2d9498efa7c5a,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
-thermal_softrobotics:3b91ea8359e97d70e95f,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
-thermal_softrobotics:0444c8b98fb17a8f7bce,train,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
-thermal_softrobotics:3a3e33f00f2f59a719ea,validation,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Cheetah,PU,False
-thermal_softrobotics:410685fbd06281465790,test,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 20,silicone,False
-thermal_softrobotics:7f111ff107a364e3a372,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 30,silicone,False
+thermal_softrobotics:6d09efe2d9498efa7c5a,test,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
+thermal_softrobotics:3b91ea8359e97d70e95f,test,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
+thermal_softrobotics:0444c8b98fb17a8f7bce,test,thermal_softrobotics,thermal_softrobotics,"DSC, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
+thermal_softrobotics:3a3e33f00f2f59a719ea,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Cheetah,PU,False
+thermal_softrobotics:410685fbd06281465790,validation,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 20,silicone,False
+thermal_softrobotics:7f111ff107a364e3a372,test,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Dragon Skin 30,silicone,False
 thermal_softrobotics:c35401593951f1503354,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-20,silicone,False
 thermal_softrobotics:f4dcabfcd3d980a15051,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-30,silicone,False
-thermal_softrobotics:7034a45957c991be9640,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-50,silicone,False
-thermal_softrobotics:625cb657ee8e9c645aa9,validation,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Filaflex 60A,PU,False
-thermal_softrobotics:67081bcf058a85d2ad78,validation,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
+thermal_softrobotics:7034a45957c991be9640,test,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Ecoflex 00-50,silicone,False
+thermal_softrobotics:625cb657ee8e9c645aa9,test,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Filaflex 60A,PU,False
+thermal_softrobotics:67081bcf058a85d2ad78,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Max 14NV,silicone,False
 thermal_softrobotics:363bc3bccd57affc6ea4,train,thermal_softrobotics,thermal_softrobotics,"TGA, model not stated (soft robotics elastomer study)",thermal_softrobotics/Mold Star 30,silicone,False
+umn_hdpe_ipp:21be3e8a7e10e7eb8f98,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S17 (a) PE,HDPE,True
+umn_hdpe_ipp:20cc897eacce17222141,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S17 (a) E35,other polymer,True
+umn_hdpe_ipp:04a45967e48ba9a12e98,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S17 (b) E65,other polymer,True
+umn_hdpe_ipp:aaa85ec94231a7e7b37c,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (a) PE,HDPE,True
+umn_hdpe_ipp:d2c5d4fef712ee1a03ed,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (a) iPP,PP,True
+umn_hdpe_ipp:f1cd91e4770d904acb36,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (b) PE,HDPE,True
+umn_hdpe_ipp:e5d9cc5511f8c0384ede,test,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (b) iPP,PP,True
+umn_hdpe_ipp:d6dc50859fb24123faf9,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (c) PE,HDPE,True
+umn_hdpe_ipp:c0a63df887a9ce4d79a6,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (c) iPP,PP,True
+umn_hdpe_ipp:dfed5ebe0c8aaffe26b0,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (d) PE,HDPE,True
+umn_hdpe_ipp:1a769a88a3db628d1864,train,umn_hdpe_ipp2,umn_hdpe_ipp,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp/S20 (d) iPP,PP,True
+umn_hdpe_ipp2:809c31b9b78f5b89b2bd,validation,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/PE_fast,HDPE,True
+umn_hdpe_ipp2:c973375ecf4cbb1e9b89,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/PE_slow,HDPE,True
+umn_hdpe_ipp2:73da0f0729202acc6edf,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/PE_veryfast,HDPE,True
+umn_hdpe_ipp2:b6334a2ecc0d8b2da69b,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/PP_fast,PP,True
+umn_hdpe_ipp2:4276cdee5cc971d48e0c,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/PP_slow,PP,True
+umn_hdpe_ipp2:a5cb5136aaeb663215a8,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/PP_veryfast,PP,True
+umn_hdpe_ipp2:6ed4d5944c3d8a31d888,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/DSC_E12 PE,HDPE,True
+umn_hdpe_ipp2:28bc2b171adcbbd155a3,train,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/DSC_E12 E12,other polymer,True
+umn_hdpe_ipp2:e8dc4abad97d82671132,test,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/DSC_E19 E19,other polymer,True
+umn_hdpe_ipp2:2127f9cbef9637b49ad5,test,umn_hdpe_ipp2,umn_hdpe_ipp2,TA Instruments Q1000 DSC (Minnesota),umn_hdpe_ipp2/DSC_E30 E30,other polymer,True
+umn_ipp_ps:de81563ecfdb3a38f7f5,train,umn_hdpe_ipp2,umn_ipp_ps,TA Instruments Discovery 2500 DSC (Minnesota),umn_ipp_ps/iPP,PP,True
+umn_ipp_ps:206748f2a09d9f52c1d4,train,umn_hdpe_ipp2,umn_ipp_ps,TA Instruments Discovery 2500 DSC (Minnesota),umn_ipp_ps/iPP,PP,True

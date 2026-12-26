@@ -50,11 +50,15 @@ def licence_record(sid, s):
         "hf": lambda: (f"{sid}_README.md", f"https://huggingface.co/datasets/{s['repo']}/raw/main/README.md"),
         "pmc": lambda: (f"{sid}.json", f"{PMC}{s['paper_id']}/{s['paper_id']}.json"),
         "web": lambda: (f"{sid}_licence{s.get('licence_ext', '.json')}", s["licence_url"]),
+        "mendeley": lambda: (f"{sid}.json", f"https://data.mendeley.com/public-api/datasets/{s['rec']}"),
+        "dspace": lambda: (f"{sid}.json", f"https://{s['host']}/server/api/pid/find?id={s['handle']}"),
         "cod": lambda: (f"{sid}.html", s["url"]), "rod": lambda: (f"{sid}.html", s["url"]),
     }[k]()
     p = LIC / name
     if not p.exists():
         b = get(url).read()
+        if k == "dspace":  # without the depositors' contact details
+            b = json.dumps({**(j := json.loads(b)), "metadata": {a: v for a, v in j["metadata"].items() if "contact" not in a}}, indent=1).encode()
         p.write_bytes(re.sub(rb"(?is)<script\b.*?</script>", b"", b) if name.endswith(".html") else b)  # page scripts carry the site's own access tokens
     return p
 
@@ -78,6 +82,20 @@ def plan(sid, s):
                 q = "?format=original" if full.endswith(".tab") else ""
                 out.append((full, f"https://{s['host']}/api/access/datafile/{f['dataFile']['id']}{q}", None))
         return out
+    if s["kind"] == "mendeley":  # every folder is listed on its own; files in folders are named folder/file
+        base, v = f"https://data.mendeley.com/public-api/datasets/{s['rec']}", s["version"]
+        folders = {f["id"]: f for f in json.load(get(f"{base}/folders/{v}"))}
+
+        def path(i):
+            return path(folders[i].get("parent_id")) + folders[i]["name"] + "/" if i in folders else ""
+        return [(path(i) + f["filename"], f["content_details"]["download_url"], None) for i in ["root", *folders]
+                for f in json.load(get(f"{base}/files?folder_id={i}&version={v}")) if keep(path(i) + f["filename"])]
+    if s["kind"] == "dspace":
+        api = f"https://{s['host']}/server/api/core"
+        item = json.loads(p.read_text())["uuid"]
+        return [(f["name"], f"{api}/bitstreams/{f['uuid']}/content", f["checkSum"]["value"] if f["checkSum"]["checkSumAlgorithm"] == "MD5" else None)
+                for b in json.load(get(f"{api}/items/{item}/bundles"))["_embedded"]["bundles"] if b["name"] == "ORIGINAL"
+                for f in json.load(get(f"{api}/bundles/{b['uuid']}/bitstreams?size=200"))["_embedded"]["bitstreams"] if keep(f["name"])]
     if s["kind"] == "sciencebase":
         d = json.load(get(f"https://www.sciencebase.gov/catalog/item/{s['item']}?format=json"))
         return [(f["name"], f["url"], None) for f in d["files"] if keep(f["name"])]
@@ -125,10 +143,11 @@ def fetch_file(sid, name, url, md5):
 
 
 def main(ids):
+    from . import version4  # noqa: F401  adds the sources of version 4
     jobs = []
     for sid in ids or SOURCES:
         s = SOURCES[sid]
-        if s["status"] == "cleared" and s["kind"] not in ("part", "text"):
+        if s["status"] == "cleared" and s["kind"] not in ("part", "text", "table"):
             try:
                 jobs += [(sid, *f) for f in plan(sid, s)]
             except Exception as e:
