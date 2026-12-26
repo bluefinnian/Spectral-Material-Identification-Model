@@ -1,54 +1,54 @@
 part,source_id,patterns,named,right_main,nothing_wrong_listed,family_asked,family_first,family_in_list,list_length,old_route_named
-tuning,in718_powder,9,6,6,6,6,1,4,2.3,0
-tuning,ss316l_oxid,9,8,8,6,8,8,8,3.0,0
+tuning,in718_powder,9,8,8,8,7,1,5,2.4,0
+tuning,ss316l_oxid,9,8,8,6,7,7,7,3.0,0
 held out,ti_hydrogen,4,4,4,4,4,4,4,1.5,2
 held out,ti_nitride,3,3,3,3,3,3,3,1.7,1
 tuning,m300_aged,52,52,52,52,52,51,51,2.0,0
 held out,maraging_powder,7,7,7,7,7,7,7,2.0,0
 held out,ti_nb_fe_sn,4,4,4,4,0,0,0,,0
-held out,ca60_nitrided,9,7,7,6,7,4,4,0.6,0
-held out,duplex_neutron,6,3,3,3,6,6,6,2.0,0
+held out,ca60_nitrided,9,9,9,8,9,6,6,0.7,0
+held out,duplex_neutron,6,4,4,4,6,6,6,2.0,0
 tuning,ta_ti_v_w,9,9,9,9,0,0,0,,0
 held out,fecral_ods,4,4,4,4,4,4,4,1.0,0
 tuning,ti64_cu,2,2,2,2,2,2,2,1.0,1
-held out,ti834_laser,5,5,5,4,5,5,5,1.0,0
+held out,ti834_laser,5,5,5,2,5,5,5,1.0,0
 tuning,al_cu_mn,8,8,8,8,8,8,8,1.0,0
 held out,alsi10mg,4,4,4,4,4,4,4,1.0,0
 held out,hea_be,2,2,2,2,0,0,0,,0
 held out,ti64_anodised,2,2,2,2,2,2,2,1.0,0
-held out,opxrd,1,0,0,0,0,0,0,,0
-held out,opxrd_usc,304,167,164,164,0,0,0,,0
-held out,pmc_10275897,1,1,1,1,1,1,1,1.0,1
-held out,pmc_10344865,5,2,2,2,2,2,2,1.0,1
-held out,pmc_10556094,1,0,0,0,1,1,1,1.0,1
-held out,pmc_11144262,1,0,0,0,0,0,0,,0
-held out,pmc_12069521,1,1,0,0,0,0,0,,0
-held out,pmc_13176337,2,2,2,2,2,0,0,0.5,1
-held out,pmc_9633801,2,2,2,2,2,2,2,1.0,2
-held out,pmc_9755215,1,1,1,1,1,1,1,1.0,1
-"held out, later",aa2024_chips,5,5,5,5,5,5,5,1.0,0
-"held out, later",b319_ce,4,4,4,4,4,4,4,1.0,0
 "held out, second search",ss304l_h2,3,3,3,3,3,3,3,3.0,0
 "held out, second search",h13_printed,3,3,3,3,3,3,3,2.0,0
 "held out, second search",steel_40kh,4,4,4,4,4,4,4,1.0,0
-"held out, second search",martensitic_powder,15,15,15,15,0,0,0,,0
+"held out, second search",martensitic_powder,15,14,14,14,0,0,0,,0
 "held out, second search",tc6_polished,5,5,5,5,5,5,5,1.0,0
 "held out, second search",ti5553_mo,3,3,3,3,3,3,3,3.0,0
 "held out, second search",ti15mo,1,1,1,1,1,0,1,2.0,0
 "held out, second search",zn_mg,10,10,10,10,10,10,10,1.0,1
 "held out, second search",al_cu_li,6,6,6,6,6,6,6,1.0,0
-"held out, second search",al_ti_weld,3,1,1,1,2,2,2,1.0,0
+"held out, second search",al_ti_weld,3,2,2,2,2,2,2,1.0,0
 "held out, second search",ni_foam,1,1,1,1,1,1,1,1.0,1
 "held out, second search",hea_co_free,4,3,3,3,0,0,0,,0
 "held out, second search",hea_eutectic_mn,7,7,7,7,0,0,0,,0
 "held out, second search",heaf_b2,4,1,1,1,0,0,0,,0
-"held out, second search",al_mo_nb_ti_zr,4,2,2,2,0,0,0,,0
-"held out, second search",cr_nb_ti_zr,3,3,0,0,0,0,0,,0
-"held out, second search",cr_nb_ti_zr_2,3,3,0,0,0,0,0,,0
-"held out, second search",al_heat_resistant,1,1,1,1,0,0,0,,0
-"held out, later",alcocrfeni_mo,5,3,0,0,0,0,0,,0
-"held out, later",cofeni_coating,1,0,0,0,0,0,0,,0
+"held out, second search",al_mo_nb_ti_zr,4,4,3,3,0,0,0,,0
+"held out, second search",cr_nb_ti_zr,3,1,1,1,0,0,0,,0
+"held out, second search",cr_nb_ti_zr_2,3,3,3,3,0,0,0,,0
 "held out, later",niti_hvaf,4,4,4,2,4,4,4,1.0,4
+"held out, second search",al_heat_resistant,1,1,1,1,0,0,0,,0
+"held out, later",aa2024_chips,5,5,5,5,5,5,5,1.0,0
+"held out, later",b319_ce,4,4,4,4,4,4,4,1.0,0
+"held out, later",alcocrfeni_mo,5,4,1,1,0,0,0,,0
 "held out, later",niti_etched,13,9,9,8,11,11,11,1.0,4
+"held out, later",cofeni_coating,1,0,0,0,0,0,0,,0
 "held out, later",cu_porous,25,0,0,0,0,0,0,,0
 "held out, later",high_mn_steel,2,2,2,2,2,2,2,1.0,0
+held out,opxrd,1,0,0,0,1,0,0,0.0,0
+held out,opxrd_usc,304,250,246,246,0,0,0,,0
+held out,pmc_10275897,1,1,1,1,1,1,1,1.0,1
+held out,pmc_10344865,5,3,3,2,3,3,3,1.0,1
+held out,pmc_10556094,1,1,1,1,1,1,1,1.0,1
+held out,pmc_11144262,1,1,1,1,1,1,1,1.0,0
+held out,pmc_12069521,1,0,0,0,0,0,0,,0
+held out,pmc_13176337,2,2,2,2,2,0,0,0.5,1
+held out,pmc_9633801,2,2,2,2,2,2,2,1.0,2
+held out,pmc_9755215,1,1,1,1,1,1,1,1.0,1

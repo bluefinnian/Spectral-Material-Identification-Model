@@ -117,3 +117,10 @@ def test_nickel_titanium_martensite_on_simulated_patterns():
     assert f({b2: 1}, ["Ni", "Ti"]) == ["austenite (cubic, B2)"]
     assert f({b2: 1, m: .5}, ["Ni", "Ti"])[0].startswith("austenite") and alloy.MARTENSITE[11] in f({b2: 1, m: .5}, ["Ni", "Ti"])
     assert f({m: 1}, ["Fe", "Cr"]) == [] and f({"cod_snapshot:2310267": 1}, ["Ni", "Ti"]) == []      # Ti2Ni isn't a shape-memory phase
+
+
+def test_bcc_with_one_towering_line_is_not_called_hcp():
+    """Grains lined up along 110, and a few weak lines of a compound that happen to fit an hcp cell of 2.76 A. The bcc answer used to drop out of the comparison unseen. SIMULATED."""
+    P = dict(T=np.array([34.8, 37.5, 41.05, 43., 54.25, 67.85, 80.2, 117.3]), h=np.array([.06, 1, .14, .03, .09, .09, .04, .02]), w=np.full(8, .7), lo=20., hi=140., floor=.01)
+    s = alloy.solve(P, 1.5418)
+    assert "bcc" in [k for k, *_ in s[0][2]] and any({k for k, *_ in r[2]} == {"hcp"} for r in s[1:])      # both are weighed, and bcc wins
