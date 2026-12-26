@@ -1,6 +1,6 @@
 # Metals and alloys: what the tool can name, 25 December 2026
 
-Every score here is on measured data. The settings were chosen on 6 sources ("tuning"); the other 21 were scored once, afterwards. Rows per pattern: `results/metals_xrd.csv`; per source: `results/metals_xrd_by_source.csv`.
+Every score here is on measured data unless it says SIMULATED or nominal. The settings were chosen on 6 sources ("tuning"); the other 21 were scored once, afterwards. Rows per pattern: `results/metals_xrd.csv`; per source: `results/metals_xrd_by_source.csv`.
 
 ## Diffraction
 
@@ -15,6 +15,9 @@ Every score here is on measured data. The settings were chosen on 6 sources ("tu
 - **Family.** With the elements known (we used the nominal ones, as EDS or XRF would give them), the right alloy family was first in the list for 46 of 51 patterns not seen before. The misses: 3 patterns where a nitride layer outweighs the steel, and 2 with a doubtful label (below).
 - **Without the elements** structure and cell leave several families open. Austenitic steel, nickel superalloy and mixed fcc alloys share cells of 3.57 to 3.62 A; aluminium, silver and gold share 4.03 to 4.09 A.
 - **Cell size.** opXRD films: median 0.007 A from the published cell, 122 of 164 within 0.01 A. Noble-metal films, 47 of 103 answered: all within 1 % of the cell expected from their measured composition, median 0.1 %.
+- **Two more aluminium alloys**, supplied after this card was written and scored once with nothing changed: AA2024 chips and milled powder (5 patterns) and cast B319 with 0 to 1 % cerium (4). All 9 got the right structure without elements, and "aluminium alloy" first with the main elements given. They come from two deposits on Mendeley Data (10.17632/zx3nwcmd8h.1 and 10.17632/cvxgw3mm9w.1, both CC BY 4.0) and aren't in the table above.
+  - The answer depends on how many elements you give. With iron and manganese added, as a real measurement of these alloys would show, one B319 pattern got no answer and two patterns (one AA2024, one B319) got metal phases that nothing supports.
+  - Diffraction can't tell 2024 from B319 as metals: both are fcc with a cell near 4.05 A. B319's silicon can, but the search for compounds stays a hint: with the main elements it named silicon in 2 of the 4 B319 patterns and Al2Cu in 1, with the longer list silicon in 3 and Al2Cu in none. The strongest lines of Al2Cu can be read by eye in 3 (20.7 and 42.6 degrees). No cerium compound was named either.
 - **Two phases.** In 18Ni-300 steel (tuning source) the austenite that forms on ageing shows up in all 6 samples aged at 550 or 600 C. In nitrided rebar steel the nitride's fcc metal lattice was seen next to ferrite in 6 of 8 patterns.
 - **Small amounts of compounds**, with elements given, searched in the SIMULATED library: Al2Cu and Al3Zr found in 6 of 8 Al-Cu castings (tuning source). On sources not seen before it is weak: silicon in AlSi10Mg missed in all 4, Fe4N named in 1 of 8. Treat it as a hint.
 - It answers nothing for a quasicrystal alloy (5 of 5), which is right; with the elements given it called one of them bcc.
@@ -47,6 +50,8 @@ The tool gives one of three answers:
 The second row is not a fair test: the residuals steel may hold and the three answers were set after the first row was known, and the added grades include those these alloys needed. Three of the four wrong answers come from the portable X-ray instrument (in 5083, for example, it read 6.2 % magnesium where the others read 4.1 to 5.0); the fourth puts 4130 before 4140. Rows: `results/metals_grades.csv`; rerun with `python -m ident.grade_test <folder>`.
 
 **SIMULATED** compositions, 40 per grade, drawn inside the limits with 5 % error and without carbon: the right grade is among those that fit in 98 %, and is the only one in 59 %. With the grade taken out of the table, the tool wrongly says that another one fits in 39 %. These are mostly twins such as 304 and 303 or 6082 and 6351, so "fits" means "this or a near twin that may not be in the table".
+
+**Russian steel names**: 175 names with nominal compositions (Korotaev 2022, 10.17632/mfhvdv4b8z.1, CC BY 4.0). Nothing in it is measured, so this tests the table only. For 18 names we entered the usual western counterpart ourselves. The right grade came first for 15, and 20X23N18 was "close to" 310S. Two were called 321: 08X18N10 (304), which the data set lists with 0.5 % titanium, and 17X18N9 (301), also listed with titanium. Of the other 157 names, 100 got no answer, 32 "close to" and 25 "fits"; most of the 25 are relatives of 304, 316, 321, 410 and 420. Rows: `results/steel_names.csv`; rerun with `python -m ident.steel_names <file>`.
 
 **Glow discharge** specimens (41, one laboratory): the certificate fits a grade for 13, and the spectrum gave one of those first for 8. Of the 28 that fit none, 7 were said to fit one anyway.
 
