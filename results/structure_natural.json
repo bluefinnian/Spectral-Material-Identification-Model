@@ -1,0 +1,101 @@
+{
+ "cases": {
+  "with a structure": 430,
+  "in the training or validation data": 244,
+  "with a table left out as computed": 151,
+  "tested": 72,
+  "median_heavy_atoms": 17.0
+ },
+ "verdicts": {
+  "a group missing": {
+   "n": 60,
+   "CONSISTENT": 0.016666666666666666,
+   "CONSISTENT, NOT SETTLED": 0.05,
+   "CAN'T TELL": 0.21666666666666667,
+   "ANOTHER FITS BETTER": 0.016666666666666666,
+   "DOESN'T FIT": 0.7,
+   "right_named_better": 0.0,
+   "right_listed": 0.0
+  },
+  "a group too many": {
+   "n": 67,
+   "CONSISTENT": 0.0,
+   "CONSISTENT, NOT SETTLED": 0.04477611940298507,
+   "CAN'T TELL": 0.29850746268656714,
+   "ANOTHER FITS BETTER": 0.0,
+   "DOESN'T FIT": 0.6567164179104478,
+   "right_named_better": 0.0,
+   "right_listed": 0.0
+  },
+  "amide turned round": {
+   "n": 7,
+   "CONSISTENT": 0.0,
+   "CONSISTENT, NOT SETTLED": 0.2857142857142857,
+   "CAN'T TELL": 0.2857142857142857,
+   "ANOTHER FITS BETTER": 0.42857142857142855,
+   "DOESN'T FIT": 0.0,
+   "right_named_better": 0.42857142857142855,
+   "right_listed": 0.5714285714285714
+  },
+  "ester turned round": {
+   "n": 14,
+   "CONSISTENT": 0.0,
+   "CONSISTENT, NOT SETTLED": 0.0,
+   "CAN'T TELL": 0.0,
+   "ANOTHER FITS BETTER": 0.6428571428571429,
+   "DOESN'T FIT": 0.35714285714285715,
+   "right_named_better": 0.8571428571428571,
+   "right_listed": 0.14285714285714285
+  },
+  "most similar real isomer": {
+   "n": 52,
+   "CONSISTENT": 0.09615384615384616,
+   "CONSISTENT, NOT SETTLED": 0.17307692307692307,
+   "CAN'T TELL": 0.2692307692307692,
+   "ANOTHER FITS BETTER": 0.17307692307692307,
+   "DOESN'T FIT": 0.28846153846153844,
+   "right_named_better": 0.11538461538461539,
+   "right_listed": 0.038461538461538464
+  },
+  "moved on the ring": {
+   "n": 21,
+   "CONSISTENT": 0.0,
+   "CONSISTENT, NOT SETTLED": 0.23809523809523808,
+   "CAN'T TELL": 0.09523809523809523,
+   "ANOTHER FITS BETTER": 0.6190476190476191,
+   "DOESN'T FIT": 0.047619047619047616,
+   "right_named_better": 0.6666666666666666,
+   "right_listed": 0.3333333333333333
+  },
+  "moved to the next atom": {
+   "n": 54,
+   "CONSISTENT": 0.0,
+   "CONSISTENT, NOT SETTLED": 0.12962962962962962,
+   "CAN'T TELL": 0.18518518518518517,
+   "ANOTHER FITS BETTER": 0.46296296296296297,
+   "DOESN'T FIT": 0.2222222222222222,
+   "right_named_better": 0.6851851851851852,
+   "right_listed": 0.3148148148148148
+  },
+  "right": {
+   "n": 72,
+   "CONSISTENT": 0.3611111111111111,
+   "CONSISTENT, NOT SETTLED": 0.4722222222222222,
+   "CAN'T TELL": 0.16666666666666666,
+   "ANOTHER FITS BETTER": 0.0,
+   "DOESN'T FIT": 0.0,
+   "right_named_better": 0.0,
+   "right_listed": 0.0
+  },
+  "the other double-bond isomer": {
+   "n": 8,
+   "CONSISTENT": 0.0,
+   "CONSISTENT, NOT SETTLED": 0.75,
+   "CAN'T TELL": 0.125,
+   "ANOTHER FITS BETTER": 0.125,
+   "DOESN'T FIT": 0.0,
+   "right_named_better": 0.125,
+   "right_listed": 0.875
+  }
+ }
+}

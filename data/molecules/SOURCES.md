@@ -20,12 +20,16 @@ PubChem itself measured none of them: it shows what these and other contributors
 
 Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License.
 
+The structure check (`ident/shifts.py`) learned from about half of the papers in the full NMRexp table of 3.37 million spectra; the corpus tables hold only the molecules other sources have too. No spectrum of it is in the repository.
+
 ## Looked at, not used
 
 - **SpectraBase (Wiley)**: PubChem shows pictures of and links to its spectra. Its agreement (section 4e) forbids machine learning use, so it is out even for private training.
 - **SDBS**: Terms cap downloads per day and forbid bulk collection. View only.
 - **NIST WebBook and NIST mass spectral library**: Standard Reference Data. NIST's notice forbids storing it in a retrieval system without permission, so it is out even for private training. The copy on Zenodo (12786324) is not used either.
 - **BMRB metabolomics**: The data policy says free of charge, but gives no licence.
-- **NP-MRD**: CC BY-NC 4.0 and usable, but a natural-products collection. Not taken.
+- **NP-MRD**: "Creative Commons Attribution-NonCommercial 4.0 International License" (its About page). Used only to test the structure check on isolated natural products, never shared. Many of its assignment tables repeat the same shifts across unrelated molecules and look computed, though nothing in them says so; ident/structure_test.py leaves those out.
+- **Chemotion infrared collection**: (10.22000/OGoEQGlsZGElrgst): "Creative Commons Attribution Share Alike 4.0 International", 4,183 measured spectra of organic compounds. Downloaded by hand on 26 December 2026; sets and tests the infrared limits of the structure check. Not in the repository.
+- **Chemotion mass spectrometry collection**: (10.35097/1663): "Creative Commons Attribution Non Commercial Share Alike 4.0 International", 599 sets. The site bars automated downloads, so a person has to fetch it.
 - **Zenodo 18386647 (pyrolysis GC-MS of pristine and aged polymers)**: CC BY-NC-SA 4.0, but the deposit holds one small PDF and no spectra.
 - **Zenodo 12697969 (pyrolysis of plastics in soil)**: No licence in the record.
