@@ -48,7 +48,7 @@ python -m ident.techniques; python -m ident.techniques build      # refractive i
 python -m ident.values; python -m ident.pyrolysis_runs            # density and CHNS as a second measurement; whole pyrolysis runs
 python -m ident.new_laboratory; python -m ident.near_infrared     # laboratories the tool has never seen, one look each
 python -m ident.molecules build && python -m ident.pyrolysis
-python -m agents.metals && python -m agents.metal_cells && python -m ident.metal_report && python -m ident.metal_elements      # metals and alloys
+python -m agents.metals && python -m agents.metal_cells && python -m ident.metal_report && python -m ident.metal_elements && python -m agents.xrf_metals      # metals and alloys
 python -m ident.build && python -m ident.near_infrared && python -m ident.figures && python -m ident.card
 ```
 

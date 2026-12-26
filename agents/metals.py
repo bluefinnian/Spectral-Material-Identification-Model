@@ -90,6 +90,8 @@ HAND = {
     "pd_os": ("https://doi.org/10.18150/WZO3HE", "Palladium-osmium films, in helium and in hydrogen"),
     "cu_porous": ("https://doi.org/10.18150/CUO29S", "Porous copper films on silicon"),
     "high_mn_steel": ("https://doi.org/10.18150/WBWRXJ", "Two high-manganese austenitic steels"),
+    "bainitic_steel": ("https://doi.org/10.17632/7y2p3w6s5w.1", "Low-carbon bainitic steel, austempered in four ways"),
+    "cocrfemnni_coating": ("https://doi.org/10.17632/rbmxf6dg2w.1", "High-entropy CoCrFeMnNi coatings on copper and steel, and their substrates"),
 }
 # Iron-cobalt samples for laser sparks: figshare 21984989, put by hand into data/raw/metals_libs_feco (the record's interface gives no licence value: training only, not shared).
 dec = lambda s: float(str(s).replace(",", "."))
@@ -385,6 +387,20 @@ def rows(name):
             for p in F(rf"^{k}\.csv$"):
                 yield r(*two(p), CO, n, n, comp, "fcc", "source", state="rolled; pattern read from a drawing", other_phases=other)
 
+    elif name == "bainitic_steel":     # 42 to 53 degrees only: one line of the ferrite and two of the austenite. The austenite shares are read off the source's own figure. The sheet gives carbon (0.26 %) and no other element
+        for p, v in zip(F(r"sample [A-D]\.raw$"), (15, 12, 10, 8)):
+            yield r(*rigaku(p), CU, p.stem, "low-carbon bainitic steel", {}, "bcc", "source", state="austempered", other_phases=f"austenite (fcc), {v} % by the source")
+    elif name == "cocrfemnni_coating":  # which sample is which: the labels in the deposit's own figure (xrd.mppz), set beside the curves. 003 and 009 are the ones on copper: 009b shows copper's lines. 003e and 009a are taken as further pieces of 003 and 009; the files don't say so. Structures are ours
+        for p in F(r"\.TXT$"):
+            if p.stem == "Cu":
+                yield r(*two(p), CU, "copper substrate", "copper sheet", {"Cu": 100}, "fcc", state="textured")
+            elif p.stem == "Cu+Ni":
+                yield r(*two(p), CU, "nickel on copper", "nickel plating", {"Ni": 100}, "fcc", state="electrodeposited")
+            elif p.stem == "Fe":       # the file is called Fe only. Its strong lines are austenite's, the weak ones near 44.3 and 81.6 degrees ferrite's or martensite's
+                yield r(*two(p), CU, "steel substrate", "steel, grade not given", {}, "fcc", other_phases="ferrite or martensite (bcc)", state="as named")
+            else:
+                n = p.stem.split()[1]; cu = n[:3] in ("003", "009")
+                yield r(*two(p), CU, p.stem, f"CoCrFeMnNi coating on {'copper' if cu else 'steel'}", {}, "fcc", state="co-deposited with nickel; " + ("powder with nickel" if n[:3] in ("003", "017") else "powder without nickel"), other_phases="copper substrate (fcc)" if cu else "weak lines not named")
     elif name == "ss304l_h2":          # 1.4307, equivalent to AISI 304L, says the deposit
         for p in F(r"\.xy$"):
             yield r(*two(p), CU, p.stem.replace("_exported", ""), "304L", {"Fe": 70, "Cr": 18.5, "Ni": 9, "Mn": 1.5}, "fcc", state="wrought, solution annealed" if "Wrought" in p.stem else "printed, solution annealed" if "SA" in p.stem else "as printed")
@@ -503,6 +519,25 @@ def build_xps():
     d.to_parquet(DEST / "xps.parquet", index=False); print("xps", d.groupby(["source_id", "alloy"]).size().to_dict())
 
 
+def libs_coupons():
+    """Averaged laser-spark spectra of nine steel coupons and 18 emeralds (Mendeley m93gd27cdj, CC BY-NC 3.0: training only) -> corpus/metals/libs.parquet, in the columns of the other emission spectra.
+    The deposit gives makers as numbers and no steel grade. Its treatments H900 and H1150 are those of precipitation-hardening stainless steels, and copper, chromium and nickel lines show: our reading, not the source's."""
+    p = RAW / "metals_libs_coupons/Quantagenetics paper data.xlsx"; out = []
+    s = pd.read_excel(p, sheet_name="LIBS Spectra Steel Coupons", header=None); a = s.iloc[3:, :10].apply(pd.to_numeric, errors="coerce").to_numpy(float)
+    for c in range(1, 10):
+        maker, heat = s.iat[0, c], s.iat[2, c]; n = f"maker {maker}, {'untreated' if heat == 'None' or heat != heat else heat}"
+        out.append(dict(material="stainless steel, grade not stated", material_label="", material_family="metal", formula="", sample=n, specimen=n, notes="Steel type inferred by us from the treatments and the lines; the deposit names no grade.", x=a[:, 0], y=a[:, c]))
+    s = pd.read_excel(p, sheet_name="LIBS Spectra Colombian Emeralds", header=None); a = s.iloc[3:, :19].apply(pd.to_numeric, errors="coerce").to_numpy(float); a = a[np.isfinite(a[:, 0])]
+    for c in range(1, 19):
+        n = f"mine {s.iat[0, c]}, {s.iat[1, c]}"
+        out.append(dict(material="beryl", material_label="other crystalline", material_family="mineral", formula="Be3Al2Si6O18", sample=n, specimen=n, notes="Emerald, Colombia.", x=a[:, 0], y=a[:, c]))
+    d = pd.DataFrame(out); d.insert(0, "record_id", [f"libs_coupons-{i:05d}" for i in range(len(d))])
+    d = d.assign(source_id="libs_coupons", technique="Atomic emission, LIBS", composition="", laboratory="McMillan", conditions="average of several shots, numbers not given", instrument="", authors="McMillan, Nancy", publication="10.1016/j.sab.2018.04.010",
+                 licence_id="cc-by-nc-3.0", url="https://doi.org/10.17632/m93gd27cdj.1", public_ok=False, measured=True, x_unit="nm", y_unit="intensity, scale not given")
+    assert all(np.isfinite(q.x).all() and np.isfinite(q.y).all() and (np.diff(q.x) > 0).all() for q in d.itertuples())
+    d.to_parquet(DEST / "libs.parquet", index=False); print("libs", d.groupby("material").size().to_dict())
+
+
 def build():
     out = []
     for name, url in [(k, f"https://zenodo.org/records/{v[0]}") for k, v in (SOURCES | MORE).items()] + [(k, f"https://doi.org/10.6084/m9.figshare.{v[0]}") for k, v in FIGSHARE.items()] + [(k, v[0]) for k, v in HAND.items()]:
@@ -534,4 +569,4 @@ if __name__ == "__main__":
     if a in ("both", "fetch"):
         fetch(); fetch_more()
     if a in ("both", "build"):
-        build(); build_xps()
+        build(); build_xps(); libs_coupons()
