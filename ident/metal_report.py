@@ -15,15 +15,16 @@ from agents.metals import FIGSHARE, MORE
 from . import alloy, phase
 
 DEV = ["in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged"]
-LATER = ["aa2024_chips", "b319_ce", "alcocrfeni_mo", "niti_etched", "cofeni_coating", "cu_mg", "ag_ti", "pd_os", "cu_porous", "high_mn_steel", "niti_hvaf", "bainitic_steel"]      # came in after the card was written; scored once, with nothing changed
+LATER = ["aa2024_chips", "b319_ce", "alcocrfeni_mo", "niti_etched", "cofeni_coating", "cu_mg", "ag_ti", "pd_os", "cu_porous", "high_mn_steel", "niti_hvaf", "bainitic_steel", "cocrfemnni_coating"]      # came in after the card was written; scored once, with nothing changed
 SECOND = list(MORE | FIGSHARE)           # the second search, scored once, with nothing changed
-ELEMENTS = {"w_hea": "Al Fe Co Cr Ni W", "femnsicu": "Fe Mn Si Cu", "martensitic_powder": "Fe Cr", "al_mo_nb_ti_zr": "Al Mo Nb Ti Zr", "cr_nb_ti_zr": "Cr Nb Ti Zr", "cr_nb_ti_zr_2": "Cr Nb Ti Zr", "bainitic_steel": "Fe C"}    # known, but not their amounts
+ELEMENTS = {"w_hea": "Al Fe Co Cr Ni W", "femnsicu": "Fe Mn Si Cu", "martensitic_powder": "Fe Cr", "al_mo_nb_ti_zr": "Al Mo Nb Ti Zr", "cr_nb_ti_zr": "Cr Nb Ti Zr", "cr_nb_ti_zr_2": "Cr Nb Ti Zr", "bainitic_steel": "Fe C", "CoCrFeMnNi coating on copper": "Co Cr Fe Mn Ni Cu", "CoCrFeMnNi coating on steel": "Co Cr Fe Mn Ni"}    # known, but not their amounts
 TRUE_FAMILY = {  # what each alloy is, in the words of data/metal_families.csv
     "Inconel 718": "nickel superalloy", "316L": "austenitic stainless or high-manganese steel", "18Ni-300 maraging steel": "ferritic or martensitic steel", "maraging steel": "ferritic or martensitic steel",
     "low-carbon bainitic steel": "ferritic or martensitic steel", "CA-60 steel": "ferritic or martensitic steel", "FeCrAl with yttria": "ferritic or martensitic steel", "Ti grade 1": "titanium alloy (alpha)", "Ti grade 2": "titanium alloy (alpha)", "Ti-6Al-4V": "titanium alloy (alpha)",
     "Timetal 834": "titanium alloy (alpha)", "Ti-5553": "titanium alloy (beta)", "Al-5Cu-0.8Mn": "aluminium alloy", "AlSi10Mg": "aluminium alloy", "AA2024": "aluminium alloy", "Al-4.4Cu-1.6Li": "aluminium alloy", "Al-1Mg": "aluminium alloy", "304L": "austenitic stainless or high-manganese steel", "H13 tool steel": "ferritic or martensitic steel", "5140": "ferritic or martensitic steel", "TC6": "titanium alloy (alpha)", "Ti-15Mo": "titanium alloy (beta)", "zinc": "zinc alloy", "Zn-1Mg": "zinc alloy", "Zn-1Mg-1Si": "zinc alloy", "B319": "aluminium alloy", "copper powder": "copper or lean copper alloy", "Cu": "copper or lean copper alloy",
     "Ni": "nickel or nickel-copper", "Ag": "gold or silver alloy", "Au": "gold or silver alloy", "Pt": "platinum-group alloy", "Pd": "platinum-group alloy", "Rh": "platinum-group alloy", "Ru": "ruthenium or rhenium alloy", "Ti": "titanium alloy (alpha)",
     "super duplex stainless steel": "ferritic or martensitic steel", "NiTi": "nickel-titanium shape-memory alloy", "21Mn-1.5Si-4Al-Nb-Ti": "austenitic stainless or high-manganese steel", "23Mn-1.5Si-1Al-Nb-Ti": "austenitic stainless or high-manganese steel",
+    "CoCrFeMnNi coating on copper": "high-entropy or other mixed fcc alloy", "CoCrFeMnNi coating on steel": "high-entropy or other mixed fcc alloy", "copper sheet": "copper or lean copper alloy", "nickel plating": "nickel or nickel-copper",
     "porous copper film": "copper or lean copper alloy"}
 LIB = None
 
@@ -35,7 +36,7 @@ def one(q):
         el.append("Zr")                                            # added through the flux, says the deposit; EDS would show it
     if "nitr" in q["state"]:
         el.append("N")
-    el = ELEMENTS[q["source_id"]].split() if q["source_id"] in ELEMENTS else el
+    el = next((ELEMENTS[k].split() for k in (q["source_id"], q["alloy"]) if k in ELEMENTS), el)
     e = alloy.identify(q["x"], q["y"], q["wavelength_A"], elements=el, probe=q["probe"], library=LIB) if el else None
     m = r["phases"][0] if r["phases"] else {}; n = (e or {}).get("phases") or [{}]
     old = ""

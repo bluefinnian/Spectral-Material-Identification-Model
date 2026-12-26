@@ -91,6 +91,7 @@ HAND = {
     "cu_porous": ("https://doi.org/10.18150/CUO29S", "Porous copper films on silicon"),
     "high_mn_steel": ("https://doi.org/10.18150/WBWRXJ", "Two high-manganese austenitic steels"),
     "bainitic_steel": ("https://doi.org/10.17632/7y2p3w6s5w.1", "Low-carbon bainitic steel, austempered in four ways"),
+    "cocrfemnni_coating": ("https://doi.org/10.17632/rbmxf6dg2w.1", "High-entropy CoCrFeMnNi coatings on copper and steel, and their substrates"),
 }
 # Iron-cobalt samples for laser sparks: figshare 21984989, put by hand into data/raw/metals_libs_feco (the record's interface gives no licence value: training only, not shared).
 dec = lambda s: float(str(s).replace(",", "."))
@@ -389,6 +390,17 @@ def rows(name):
     elif name == "bainitic_steel":     # 42 to 53 degrees only: one line of the ferrite and two of the austenite. The austenite shares are read off the source's own figure. The sheet gives carbon (0.26 %) and no other element
         for p, v in zip(F(r"sample [A-D]\.raw$"), (15, 12, 10, 8)):
             yield r(*rigaku(p), CU, p.stem, "low-carbon bainitic steel", {}, "bcc", "source", state="austempered", other_phases=f"austenite (fcc), {v} % by the source")
+    elif name == "cocrfemnni_coating":  # which sample is which: the labels in the deposit's own figure (xrd.mppz), set beside the curves. 003 and 009 are the ones on copper: 009b shows copper's lines. 003e and 009a are taken as further pieces of 003 and 009; the files don't say so. Structures are ours
+        for p in F(r"\.TXT$"):
+            if p.stem == "Cu":
+                yield r(*two(p), CU, "copper substrate", "copper sheet", {"Cu": 100}, "fcc", state="textured")
+            elif p.stem == "Cu+Ni":
+                yield r(*two(p), CU, "nickel on copper", "nickel plating", {"Ni": 100}, "fcc", state="electrodeposited")
+            elif p.stem == "Fe":       # the file is called Fe only. Its strong lines are austenite's, the weak ones near 44.3 and 81.6 degrees ferrite's or martensite's
+                yield r(*two(p), CU, "steel substrate", "steel, grade not given", {}, "fcc", other_phases="ferrite or martensite (bcc)", state="as named")
+            else:
+                n = p.stem.split()[1]; cu = n[:3] in ("003", "009")
+                yield r(*two(p), CU, p.stem, f"CoCrFeMnNi coating on {'copper' if cu else 'steel'}", {}, "fcc", state="co-deposited with nickel; " + ("powder with nickel" if n[:3] in ("003", "017") else "powder without nickel"), other_phases="copper substrate (fcc)" if cu else "weak lines not named")
     elif name == "ss304l_h2":          # 1.4307, equivalent to AISI 304L, says the deposit
         for p in F(r"\.xy$"):
             yield r(*two(p), CU, p.stem.replace("_exported", ""), "304L", {"Fe": 70, "Cr": 18.5, "Ni": 9, "Mn": 1.5}, "fcc", state="wrought, solution annealed" if "Wrought" in p.stem else "printed, solution annealed" if "SA" in p.stem else "as printed")
