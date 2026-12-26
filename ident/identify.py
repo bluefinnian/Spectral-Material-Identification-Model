@@ -335,6 +335,8 @@ def show_metals(r):
         c = a.get("extras", {}).get("compounds", [])
         if c:
             L.append("  hint, small amounts of: " + ", ".join(f"{q['formula']} ({q['reference']})" for q in c))
+        for form, reference in a.get("shape_memory") or []:
+            L.append(f"  nickel-titanium shape-memory alloy, {form} ({reference}); this check has seen few measured patterns")
         if a["wavelength_assumed"]:
             L.append("  Cu radiation was assumed. With another X-ray tube this is wrong: give --tube.")
     if "grade" in r:
