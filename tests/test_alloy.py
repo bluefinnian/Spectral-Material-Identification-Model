@@ -139,3 +139,14 @@ def test_bcc_with_one_towering_line_is_not_called_hcp():
     P = dict(T=np.array([34.8, 37.5, 41.05, 43., 54.25, 67.85, 80.2, 117.3]), h=np.array([.06, 1, .14, .03, .09, .09, .04, .02]), w=np.full(8, .7), lo=20., hi=140., floor=.01)
     s = alloy.solve(P, 1.5418)
     assert "bcc" in [k for k, *_ in s[0][2]] and any({k for k, *_ in r[2]} == {"hcp"} for r in s[1:])      # both are weighed, and bcc wins
+
+
+def test_xrf_amounts_come_back():
+    """SIMULATED spectrum of a thick sample with known amounts: the fit and the amounts must return them."""
+    pytest.importorskip("xraydb"); from agents import xrf_metals as X
+    import xraydb
+    at = {"Cr": 11, "Mn": 11, "Fe": 12, "Co": 10, "Ni": 55, "Cu": 1}; w = {e: v * xraydb.atomic_mass(e) for e, v in at.items()}; w = {e: v / sum(w.values()) for e, v in w.items()}
+    s = X.sensitivity(w); a = np.array([w[e] * s[e] for e in X.EL]); x = np.arange(2048.)
+    y = X.shapes(x, .0145, .04, .1, .03) @ np.r_[3000 * a / a.max(), 10, 0, 0]
+    area, gain, _ = X.fit(x, np.random.default_rng(0).poisson(np.maximum(y, 0)).astype(float)); got = X.amounts(area)
+    assert abs(gain - .0145) < 1e-4 and all(abs(got[e] - at[e]) < 1.5 for e in at)

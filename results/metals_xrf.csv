@@ -1,0 +1,5 @@
+file,sample,Cr_at,Mn_at,Fe_at,Co_at,Ni_at,Cu_at,largest_shift_if_thin,misfit,basis
+Cu_FeCoCrFeMnNi.spc,CoCrFeMnNi coating on copper,11.5,11.2,11.5,9.8,55.0,1.1,3.8,0.57,"our estimate, no standards"
+Fe_FeCoCrFeMnNi.spc,CoCrFeMnNi coating on steel,5.3,4.4,6.0,4.7,79.2,0.5,2.5,1.56,"our estimate, no standards"
+Fe_FeCoCrFeMnNi_1120_oC_12h_a.spc,"CoCrFeMnNi coating on steel, after 12 h at 1120 C",15.9,0.2,43.3,2.6,37.8,0.2,5.7,0.52,"our estimate, no standards"
+Fe.spc,"steel, grade not given",21.4,1.9,67.1,0.4,7.0,2.3,4.6,1.13,"our estimate, no standards"
