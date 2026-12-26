@@ -13,7 +13,7 @@ from scipy.stats import spearmanr
 from agents.harvest import OUT
 
 from . import mix, thermal
-from .data import load
+from .data import NAMED, UNSEEN, load
 from .preprocess import SPECS, process
 
 
@@ -51,7 +51,7 @@ def infrared():
     t, D = _infrared("dsc_ldpefill")
     ref = lambda c, k=6: np.median(X[(d.y == c) & (d.source != "dsc_ldpefill") & d.dev & (M.mean(1) > .97)], 0)
     pe = np.flatnonzero(t.c.map(len) == 0)
-    names = sorted(set(d.y[d.dev & (M.mean(1) > .97)]) - {"other polymer", "other crystalline"})
+    names = sorted(set(d.y[d.dev & (M.mean(1) > .97)]) - UNSEEN - set(NAMED["infrared"]) - {"silk"})
     lib = np.stack([ref(c) for c in names]); lib /= np.linalg.norm(lib, axis=1, keepdims=True)
     for filler in ("cellulose", "diatomite"):
         k = np.r_[pe, np.flatnonzero(t.c.map(lambda c: filler in c))]

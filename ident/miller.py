@@ -22,7 +22,7 @@ if __name__ == "__main__":
     ch = Channel("raman"); o = dev_predictions(ch, 0); cal = Calibration.fit(o); f = Fitted(ch, ch.dev, 0)
     r = f.raw(np.stack([p[0] for p in P]), np.stack([p[1] for p in P]))
     for m in ("search", "model"):
-        p, best, ans, _, new = cal.decide(r, m)
+        p, best, ans, _, new = cal.decide(r, m, classes=f.classes)
         d[m], d[m + "_answered"] = f.classes[best], ans
     d["both"] = (d.model_answered & (d.search == d.model))
     d["known"] = d.claimed.isin(f.classes)

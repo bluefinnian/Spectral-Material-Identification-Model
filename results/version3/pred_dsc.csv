@@ -1,0 +1,138 @@
+record_id,y,known,source,specimen,search_label,model_label,model_answered
+cellulose_ma:3f08ad311da91a8bdc3c,cellulose,False,cellulose_ma,cellulose_ma|cellulose_ma/Plain Cellulose,PE,PLA,False
+cellulose_ma:d4a9e4ca4a54453195f3,cellulose,False,cellulose_ma,cellulose_ma|cellulose_ma/Plain Cellulose,PMMA,PE,False
+dsc_microwpc:732e6f5d854d9d5f81eb,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-HDPE 0h-3,PP,PP,False
+dsc_microwpc:8f3a8e2c876cdfc07459,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-HDPE 100h-3,PP,PP,False
+dsc_microwpc:0d2148af8447ea8a14e3,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-HDPE 500h-3,PP,PE,False
+dsc_microwpc:36f2633ece22f248193f,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-HDPE 1000h-3,PE,PE,False
+dsc_microwpc:023c1b59e28d872ac401,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LLDPE 0h-3,PP,PP,False
+dsc_microwpc:dd156ffc9b108d4c6c68,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LLDPE 100h-3,PP,PP,False
+dsc_microwpc:015aa6151e0d536d8446,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LLDPE 500h-3,PP,PP,False
+dsc_microwpc:c51e0d9290c5d54a6abf,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LLDPE 1000h-3,PP,PE,False
+dsc_microwpc:ed1a43efd5f12edba635,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LDPE 0h-3,PE,PE,False
+dsc_microwpc:6b5732a73806aecdeff2,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LDPE 100h-3,PP,PE,False
+dsc_microwpc:9cdfe3e0db0b3472ff31,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LDPE 500h-3,PP,PE,False
+dsc_microwpc:7de20e74acc7dda39c74,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-LDPE 1000h-3,PE,PE,False
+dsc_microwpc:a8eeb3728c20d086b7eb,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP1 0h-3,PP,PP,False
+dsc_microwpc:c4a82da763d923f0d0d0,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP1 100h-3,PP,PP,False
+dsc_microwpc:b922c78ce6c1f276dbe3,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP1 500h-3,PP,PP,False
+dsc_microwpc:3d256362db8103cb0c12,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP1 1000h-3,PP,PE,False
+dsc_microwpc:cbd9a7682611671e7965,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP1 1000h - 2-3,PP,PE,False
+dsc_microwpc:fedd88b2125843357b4d,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP2 0h-3,PP,PE,False
+dsc_microwpc:ebd133ba6f447c0522a7,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP2 100h-3,PP,PP,False
+dsc_microwpc:1d0889f9a02beccc3414,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP2 500h-3,PP,PP,False
+dsc_microwpc:25d2194d3e233937a5d0,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set1-PP2 1000h-3,PP,PP,False
+dsc_microwpc:5bb119a47d1730eda59b,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LDPE-3,PE,PE,False
+dsc_microwpc:7c739057a105a0450778,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LDPE 100h-3,PP,PE,False
+dsc_microwpc:57488d935c3f5bb50a3d,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LDPE 500h-3,PP,PE,False
+dsc_microwpc:d19278f66eafc7170e1e,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LDPE 1000h-3,PE,PE,False
+dsc_microwpc:7bb63741677756e0471e,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-HDPE-3,PP,PP,False
+dsc_microwpc:b0b4a1b650bbd810eefe,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-HDPE 100h-3,PP,PP,False
+dsc_microwpc:f94438a5e83c00196024,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-HDPE 500h-3,PP,PE,False
+dsc_microwpc:da17e6146f9d9054ae39,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-HDPE 1000h-3,PE,PE,False
+dsc_microwpc:2b66caab5fb0d1f47b66,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LLDPE-3,PP,PP,False
+dsc_microwpc:7ba48e3f000703d5eb8e,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LLDPE 100h-3,PP,PP,False
+dsc_microwpc:6731914e865b2d0cdf40,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LLDPE 500h-3,PP,PP,False
+dsc_microwpc:e2c34d67721497dc3bab,PE,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-LLDPE 1000h-3,PP,PP,False
+dsc_microwpc:6f83db482d912c110074,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP1-3,PP,PP,False
+dsc_microwpc:fe556e024fa0925307b5,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP1 100h-3,PP,PP,False
+dsc_microwpc:20302acf20d35ca1f58f,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP1 500h-3,PP,PP,False
+dsc_microwpc:07141e6d007d8fc075c3,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP1 1000h-3,PP,PE,False
+dsc_microwpc:e36945a8dd1c8f447858,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP2 100h-3,PP,PP,False
+dsc_microwpc:d65a2fff7a4a2a02aad9,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP2 500h-3,PP,PP,False
+dsc_microwpc:b64b07b7aa3d0425568b,PP,True,dsc_microwpc,dsc_microwpc|dsc_microwpc/DSC_set2-PP2 1000h-3,PP,PP,False
+dsc_papado3:2407fcb35c79be226f41,other polymer,False,dsc_papado3,dsc_papado3|dsc_papado3/PBSu 0d,PE,PLA,False
+dsc_papado3:2cdc53229697e3f494ed,other polymer,False,dsc_papado3,dsc_papado3|dsc_papado3/PBSu 7d,PE,PLA,False
+dsc_papado3:a66db605cdc0cecc40b1,other polymer,False,dsc_papado3,dsc_papado3|dsc_papado3/PBSu 14d,PE,PLA,False
+dsc_papado3:3b7e701cae92e247006f,other polymer,False,dsc_papado3,dsc_papado3|dsc_papado3/PBSu 21d,PE,PLA,False
+dsc_pet_enz:7e48b660af9da72330d2,PET,True,dsc_pet_enz,dsc_pet_enz|dsc_pet_enz/DSC_Control,PET,PET,False
+dsc_pet_enz:704e7b62efae664010e9,PET,True,dsc_pet_enz,dsc_pet_enz|dsc_pet_enz/DSC_Control,PET,PET,False
+dsc_pet_enz:ac7a1866d6379e7a8d9b,PET,True,dsc_pet_enz,dsc_pet_enz|dsc_pet_enz/DSC_PET96h,PET,PET,False
+dsc_pet_enz:610b58d6956a61ddfad9,PET,True,dsc_pet_enz,dsc_pet_enz|dsc_pet_enz/DSC_PET96h,PET,PET,False
+dsc_petpc:9bc4255bb4e5d311d214,PC,True,dsc_petpc,dsc_petpc|dsc_petpc/PC-reference,epoxy,PLA,False
+dsc_petpc:87799a5f8f53ac2bf499,PC,True,dsc_petpc,dsc_petpc|dsc_petpc/PC-reference,PC,PC,False
+dsc_petpc:c762ccbd0e315843f772,PET,True,dsc_petpc,dsc_petpc|dsc_petpc/PET-reference,PET,PET,False
+dsc_petpc:989eccbaa41edbd60555,PET,True,dsc_petpc,dsc_petpc|dsc_petpc/PET-reference,PET,PET,False
+dsc_petpc:85311613014ee3e03031,other polymer,False,dsc_petpc,dsc_petpc|dsc_petpc/PBT-reference,PET,PLA,False
+dsc_petpc:fadb2d27463fdeed6bd9,other polymer,False,dsc_petpc,dsc_petpc|dsc_petpc/PBT-reference,PET,PA,False
+dsc_pine:0f13fd76ccd2512193f7,PLA,True,dsc_pine,dsc_pine|dsc_pine/PLA_AM,PLA,PP,False
+dsc_pine:37ea682aeb525448b45a,PLA,True,dsc_pine,dsc_pine|dsc_pine/PLA_AM,PC,PC,False
+dsc_pine:b2053ce918c461081f5d,PLA,True,dsc_pine,dsc_pine|dsc_pine/PLA_AM,PLA,PLA,False
+dsc_pine:bffc6020acba3f90a097,PLA,True,dsc_pine,dsc_pine|dsc_pine/PLA_CR,PLA,PLA,False
+dsc_pine:1ec06772d32bc6762010,PLA,True,dsc_pine,dsc_pine|dsc_pine/PLA_CR,PC,PC,False
+dsc_pine:4946fdcb76d56bb4dd90,PLA,True,dsc_pine,dsc_pine|dsc_pine/PLA_CR,PLA,PLA,False
+dsc_plaphsq:acf756c20ceb1a8e2a19,PLA,True,dsc_plaphsq,dsc_plaphsq|dsc_plaphsq/PLA,PLA,PLA,False
+dsc_plaphsq:20d55ac01c52005446e5,PLA,True,dsc_plaphsq,dsc_plaphsq|dsc_plaphsq/PLA,PC,PE,False
+dsc_plaphsq:f17ef0907ab0b8df5e4a,PLA,True,dsc_plaphsq,dsc_plaphsq|dsc_plaphsq/PLA,PLA,PLA,False
+dsc_rpp:880ad95c76ce1f229c8b,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Filament,PP,PP,False
+dsc_rpp:28b740a986eeab83dbdb,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/PP Grinded,PP,PP,False
+dsc_rpp:8067c016cdc83449f1e7,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/T0,PP,PP,False
+dsc_rpp:18db96dc3a7ab6d670e2,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/T1,PP,PP,False
+dsc_rpp:57be673243571a07608b,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/T2,PP,PP,False
+dsc_rpp:55a2c0e2b0ed6a9c18cf,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tn170,PLA,PP,False
+dsc_rpp:a6d11d80388217cdfb6e,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tn210,PLA,PP,False
+dsc_rpp:a30fc9ba4623d35d2dda,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Cs25,PLA,PLA,False
+dsc_rpp:5eff0ae60c9f3f1a8e75,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Cs100,PLA,PP,False
+dsc_rpp:725822326c0d0af46d95,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tb80,PLA,PLA,False
+dsc_rpp:ae5f6581cefdc47e9b0c,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tb100,PLA,PLA,False
+dsc_rpp:9b9ce3a548e028aee8e3,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/T0,PLA,PP,False
+dsc_rpp:2b90213bd64d0d5fb5ac,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/T1,PP,PP,False
+dsc_rpp:33e6dcf4bf19c52653cd,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/T2,PP,PP,False
+dsc_rpp:9c445ebcc705a523b557,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tn170,PP,PP,False
+dsc_rpp:7daf902178eefd48560d,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tn210,PP,PP,False
+dsc_rpp:1d32e75d88f91cb22c2f,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Cs25,PLA,PP,False
+dsc_rpp:65601a1dc83db9f358f2,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Cs100,PP,PP,False
+dsc_rpp:c0adb4b190807c143f8a,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tb60,PP,PP,False
+dsc_rpp:23a8f1cf6cea5e434f78,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tb80,PLA,PP,False
+dsc_rpp:d0241aa1e63e0434727a,PP,True,dsc_rpp,dsc_rpp|dsc_rpp/Tb100,PP,PP,False
+dsc_sodis_pp:580eaffab4d6daee4d70,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(1, 0)",PP,PP,False
+dsc_sodis_pp:912a0448f560edbda838,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(1, 3)",PLA,PP,False
+dsc_sodis_pp:8aeafe081a152f35e1eb,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(1, 6)",PP,PP,False
+dsc_sodis_pp:bcc70bcdfddd9a03f6a7,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(1, 12)",PP,PP,False
+dsc_sodis_pp:94ea9ba9b27aeb2d89e2,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(2, 0)",PP,PP,False
+dsc_sodis_pp:3781e4f7a4892a08bcc9,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(2, 3)",PP,PP,False
+dsc_sodis_pp:5cbecf762b281531f6ab,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(2, 6)",PP,PP,False
+dsc_sodis_pp:a50571662bbcc42ae050,PP,True,dsc_sodis_pp,"dsc_sodis_pp|dsc_sodis_pp/(2, 12)",PP,PP,False
+peo_pvdfhfp:49379eab9904b9809831,other polymer,False,peo_pvdfhfp,peo_pvdfhfp|peo_pvdfhfp/PVDF-HFP,PP,PP,False
+pmc_10881973:6194c15e27ae1d8e0ad6,PU,False,pmc_10881973,"pmc_10881973|pmc_10881973/PU, photocurable | DTPU-0.25-1k",epoxy,PLA,False
+pmc_10881973:3452021ff481b4dabb43,PU,False,pmc_10881973,"pmc_10881973|pmc_10881973/PU, photocurable | DTPU-0.5-1k",PMMA,PLA,False
+pmc_10881973:4d2aced49bf99b99601c,PU,False,pmc_10881973,"pmc_10881973|pmc_10881973/PU, photocurable | DTPU-0.25-2k",epoxy,silicone,False
+pmc_10881973:688983a4c376d02eb3c9,PU,False,pmc_10881973,"pmc_10881973|pmc_10881973/PU, photocurable | DTPU-0.5-2k",epoxy,PC,False
+pmc_10881973:899eb2d7604d68d622b2,PU,False,pmc_10881973,"pmc_10881973|pmc_10881973/PU, photocurable | DTPU-0.25-4k",PMMA,silicone,False
+pmc_10881973:b1ac8d90e8cd094bcf06,PU,False,pmc_10881973,"pmc_10881973|pmc_10881973/PU, photocurable | DTPU-0.5-4k",epoxy,PLA,False
+pmc_11004134:85d3fee68d9ac929d3d4,PE,True,pmc_11004134,pmc_11004134|pmc_11004134/UHMWPE | U-PE-2,PE,PE,False
+pmc_11045766:27b0231e49a219fabd9d,other polymer,False,pmc_11045766,pmc_11045766|pmc_11045766/PVDF | DSC data of PVDF as-spun nanoya,PLA,PP,False
+pmc_11045824:5fe5ae10779380be7d1c,other polymer,False,pmc_11045824,pmc_11045824|pmc_11045824/PVA | PVA,PMMA,PMMA,False
+pmc_11099186:560810995523d31495fe,other polymer,False,pmc_11099186,pmc_11099186|pmc_11099186/polybutyl methacrylate | H1,PE,PLA,False
+pmc_11099186:cf8a1971a226b11c7c9b,PMMA,True,pmc_11099186,pmc_11099186|pmc_11099186/PMMA (ultra-high molar mass) | H3,PMMA,PLA,False
+pmc_11269573:5d087eb914a4408ceddc,PET,True,pmc_11269573,pmc_11269573|pmc_11269573/PET | Fig. 4a,PET,PET,False
+pmc_12658212:5e51fc37e8b4b58a6fc2,PE,True,pmc_12658212,pmc_12658212|pmc_12658212/LLDPE | LLDPE,PE,PE,False
+pmc_12658212:a3b2f80aa19bea176684,PP,True,pmc_12658212,pmc_12658212|pmc_12658212/PP | PP,PP,PP,False
+pmc_12658212:d67e2084a789bc6c220b,PE,True,pmc_12658212,pmc_12658212|pmc_12658212/LLDPE | LLDPE,PP,PE,False
+pmc_12658212:c29f4c342dca0f2753de,PP,True,pmc_12658212,pmc_12658212|pmc_12658212/PP | PP,PA,PP,False
+pmc_12658212:ea4e747c1c54d3072a20,PE,True,pmc_12658212,pmc_12658212|pmc_12658212/LLDPE | LLDPE,PP,PP,False
+pmc_13740254:a1cbb31b705bd914c7c3,other polymer,False,pmc_13740254,pmc_13740254|pmc_13740254/PAA | PAA,PMMA,PMMA,False
+pmc_13740254:5158e362cefaefd7d19d,other polymer,False,pmc_13740254,pmc_13740254|pmc_13740254/CMC | CMC,PMMA,PMMA,False
+pmc_13740254:24542f0f8e53ebaa2cee,other polymer,False,pmc_13740254,pmc_13740254|pmc_13740254/PVDF | PVDF,epoxy,PLA,False
+pmc_13740254:5bf5e1cbba339e66b65d,other polymer,False,pmc_13740254,pmc_13740254|pmc_13740254/PAA | PAA,PC,PC,False
+pmc_13740254:71d5591a025ccae72946,other polymer,False,pmc_13740254,pmc_13740254|pmc_13740254/CMC | CMC,PMMA,PMMA,False
+pmc_5367279:5b5fbc65330fbcf081ad,other polymer,False,pmc_5367279,pmc_5367279|pmc_5367279/PCL | Neat PCL,PLA,PLA,False
+pmc_5367279:be99c9a101c2ccdc2d71,other polymer,False,pmc_5367279,pmc_5367279|pmc_5367279/PCL | Neat PCL,PLA,PLA,False
+pmc_6689608:2c529142dc6239885289,other polymer,False,pmc_6689608,pmc_6689608|pmc_6689608/CMC (carboxymethyl cellulose) | CMC,PA,epoxy,False
+pvc_waste:28d97fa8bb687481ddc2,PVC,False,pvc_waste,pvc_waste|pvc_waste/waste-red,epoxy,PLA,False
+pvc_waste:9835a0ca23595e5f8a77,PVC,False,pvc_waste,pvc_waste|pvc_waste/waste-orange,epoxy,PLA,False
+pvc_waste:33c0f8c925ecc3eca119,PVC,False,pvc_waste,pvc_waste|pvc_waste/waste-blue,epoxy,PLA,False
+pvc_waste:cf4b2a28635e8087f8bb,PVC,False,pvc_waste,pvc_waste|pvc_waste/waste-green,epoxy,PLA,False
+pvc_waste:2355d904d2f8f2ad5fa0,PVC,False,pvc_waste,pvc_waste|pvc_waste/crushed_waste,epoxy,PLA,False
+pvc_waste:dc0773e9a4634ca26bc0,PVC,False,pvc_waste,pvc_waste|pvc_waste/filament,epoxy,PLA,False
+pvc_waste:e60c724749a08d2df806,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_0h,epoxy,PLA,False
+pvc_waste:0c91a71e47343ceac2aa,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_163h,epoxy,PLA,False
+pvc_waste:5ce6c90d17c3ff36558b,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_246h,epoxy,PLA,False
+pvc_waste:dc51aafa0e329739dbfe,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_460h,epoxy,PLA,False
+pvc_waste:4389d7086183b5def295,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_627h,PC,PE,False
+pvc_waste:11eb01f836d3cd6564fb,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_757h,epoxy,PLA,False
+pvc_waste:bb81bf373d31d9b912ec,PVC,False,pvc_waste,pvc_waste|pvc_waste/p_995h,epoxy,PLA,False
+thermal_plastarch:0351e495190e2e2de0ac,PLA,True,thermal_plastarch,thermal_plastarch|thermal_plastarch/PLA,PMMA,PLA,False
+thermal_plastarch:ec42919ab546d4c24bce,PLA,True,thermal_plastarch,thermal_plastarch|thermal_plastarch/PLA,PC,PLA,False
+thermal_plastarch:1417375e27755f126417,PLA,True,thermal_plastarch,thermal_plastarch|thermal_plastarch/PLA,PC,PLA,False
+thermal_plastarch:d0346100bb50847a82ea,PLA,True,thermal_plastarch,thermal_plastarch|thermal_plastarch/PLA,PC,PLA,False

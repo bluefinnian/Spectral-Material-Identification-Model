@@ -27,7 +27,10 @@ python -m ident.xrd_benchmark results            # all seeds of the alloy runs a
 python -m ident.seeds results                    # several seeds of training, sweep and infrared mixtures as tables
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
-python -m ident.versions                         # training data of corpus version 2 against version 3
+python -m ident.versions                         # the tool on corpus version 3 against version 4, same held-out records
+python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
+python -m ident.grades && python -m ident.nitrile                 # HDPE or LDPE, PA6 or PA66, PET or PBT; the nitrile line of ABS
+python -m ident.version4                         # laboratories new in version 4, scored once with the version 3 model
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured
 python -m agents.eds_measured && python -m ident.eds_corpus
 python -m ident.miller miller_2022.parquet       # one look at a Raman library nothing was trained on

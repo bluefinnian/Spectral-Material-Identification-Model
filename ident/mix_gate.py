@@ -37,7 +37,7 @@ def main(seed=0, per_pair=6):
                     X += list(B.series(rng, A[rng.integers(len(A))], C[rng.integers(len(C))], FR))
                     tag += [("SYNTHETIC", v) for v in FR]
         X = np.array(X)
-        sure = decide(cal, f.raw(X.astype("f4"), np.ones(X.shape, bool)))["agree"][1]
+        sure = decide(cal, f.raw(X.astype("f4"), np.ones(X.shape, bool)), f.classes)["agree"][1]
         for t, x, k in zip(tag, X, sure):
             rows.append((s, *t, float(np.sort(mix.cls(x, R, own, len(names))[0])[-2]), bool(k)))
     d = pd.DataFrame(rows, columns=["source", "kind", "fraction", "second", "sure"])

@@ -1,38 +1,38 @@
 {
  "channel": "infrared",
- "dev_records": 13410,
- "test_records": 4233,
+ "dev_records": 12940,
+ "test_records": 4267,
  "calibration": {
   "basis": "each dev source predicted by a model that did not see it",
-  "records": 10927,
-  "groups": 9,
+  "records": 10476,
+  "groups": 10,
   "alpha_set": 0.1,
   "alpha_novel": 0.05,
-  "t_search": 16.79038,
-  "t_model": 1.10569,
-  "novel": 0.49945,
+  "t_search": 22.26803,
+  "t_model": 1.19529,
+  "novel": 0.51249,
   "q": {
-   "search": 0.76501,
-   "model": 0.89977
+   "search": 0.74966,
+   "model": 0.68867
   }
  },
  "dev_out_of_source": {
   "search": {
-   "accuracy": 0.81587,
+   "accuracy": 0.86273,
    "accuracy_ci": [
-    0.80091,
-    0.82935
+    0.84748,
+    0.87677
    ],
-   "class_recall": 0.46716,
+   "class_recall": 0.4985,
    "class_recall_ci": [
-    0.43628,
-    0.5147
+    0.47089,
+    0.55238
    ],
-   "source_mean": 0.73871,
-   "records": 10927,
-   "specimens": 4673,
-   "sources": 33,
-   "classes": 14,
+   "source_mean": 0.78523,
+   "records": 10476,
+   "specimens": 4476,
+   "sources": 40,
+   "classes": 16,
    "by_source": {
     "dsc_agriplast": [
      0.33333,
@@ -47,39 +47,47 @@
      4
     ],
     "ftir_plastics": [
-     0.8329,
-     5039
+     0.93548,
+     4526
     ],
     "ftir_platereader": [
-     0.77662,
-     4414
+     0.78469,
+     4375
     ],
     "ftir_pllatap": [
      1.0,
      7
     ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
     "microwpc_ftir": [
      1.0,
      60
     ],
+    "nrel_ftir": [
+     0.90909,
+     44
+    ],
     "os_flopp": [
-     0.84665,
-     313
+     0.86667,
+     315
     ],
     "os_gorzsas": [
      1.0,
      1
     ],
     "os_kozloski": [
-     0.85333,
-     375
+     0.85294,
+     374
     ],
     "os_moore": [
-     0.97119,
-     243
+     0.89773,
+     264
     ],
     "pasuruan": [
-     0.38462,
+     0.46154,
      13
     ],
     "pe_rotomould": [
@@ -87,8 +95,12 @@
      36
     ],
     "pet_interlab": [
-     0.87879,
+     0.86777,
      363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
     ],
     "pla_ldh": [
      1.0,
@@ -100,6 +112,10 @@
     ],
     "pmc_10499202": [
      0.0,
+     2
+    ],
+    "pmc_10628284": [
+     1.0,
      2
     ],
     "pmc_10897479": [
@@ -143,7 +159,7 @@
      2
     ],
     "pmc_8292539": [
-     0.0,
+     1.0,
      5
     ],
     "pmc_8480893": [
@@ -158,9 +174,21 @@
      1.0,
      6
     ],
+    "pom_aged": [
+     0.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
     "pvc_waste": [
      1.0,
      9
+    ],
+    "textile_ftir": [
+     1.0,
+     6
     ],
     "tpu_lignin": [
      1.0,
@@ -169,21 +197,21 @@
    }
   },
   "model": {
-   "accuracy": 0.81157,
+   "accuracy": 0.84956,
    "accuracy_ci": [
-    0.7958,
-    0.82549
+    0.83373,
+    0.86454
    ],
-   "class_recall": 0.47242,
+   "class_recall": 0.5212,
    "class_recall_ci": [
-    0.44257,
-    0.51909
+    0.49376,
+    0.591
    ],
-   "source_mean": 0.81192,
-   "records": 10927,
-   "specimens": 4673,
-   "sources": 33,
-   "classes": 14,
+   "source_mean": 0.83374,
+   "records": 10476,
+   "specimens": 4476,
+   "sources": 40,
+   "classes": 16,
    "by_source": {
     "dsc_agriplast": [
      0.66667,
@@ -198,36 +226,44 @@
      4
     ],
     "ftir_plastics": [
-     0.86089,
-     5039
+     0.95581,
+     4526
     ],
     "ftir_platereader": [
-     0.72655,
-     4414
+     0.72114,
+     4375
     ],
     "ftir_pllatap": [
      1.0,
      7
     ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
     "microwpc_ftir": [
      1.0,
      60
     ],
+    "nrel_ftir": [
+     0.97727,
+     44
+    ],
     "os_flopp": [
-     0.95847,
-     313
+     0.9746,
+     315
     ],
     "os_gorzsas": [
      1.0,
      1
     ],
     "os_kozloski": [
-     0.85333,
-     375
+     0.85294,
+     374
     ],
     "os_moore": [
-     0.97531,
-     243
+     0.95455,
+     264
     ],
     "pasuruan": [
      0.92308,
@@ -238,8 +274,12 @@
      36
     ],
     "pet_interlab": [
-     0.8292,
+     0.82369,
      363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
     ],
     "pla_ldh": [
      1.0,
@@ -251,6 +291,10 @@
     ],
     "pmc_10499202": [
      0.0,
+     2
+    ],
+    "pmc_10628284": [
+     1.0,
      2
     ],
     "pmc_10897479": [
@@ -290,7 +334,7 @@
      4
     ],
     "pmc_7904774": [
-     1.0,
+     0.5,
      2
     ],
     "pmc_8292539": [
@@ -309,9 +353,21 @@
      1.0,
      6
     ],
+    "pom_aged": [
+     1.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
     "pvc_waste": [
      1.0,
      9
+    ],
+    "textile_ftir": [
+     1.0,
+     6
     ],
     "tpu_lignin": [
      1.0,
@@ -322,21 +378,21 @@
  },
  "within": {
   "search": {
-   "accuracy": 0.94344,
+   "accuracy": 0.94704,
    "accuracy_ci": [
-    0.93454,
-    0.95145
+    0.93806,
+    0.95574
    ],
-   "class_recall": 0.82291,
+   "class_recall": 0.82276,
    "class_recall_ci": [
-    0.78469,
-    0.87301
+    0.79538,
+    0.86867
    ],
-   "source_mean": 0.91946,
-   "records": 11050,
-   "specimens": 4775,
-   "sources": 33,
-   "classes": 19,
+   "source_mean": 0.9198,
+   "records": 10575,
+   "specimens": 4575,
+   "sources": 40,
+   "classes": 20,
    "by_source": {
     "dsc_agriplast": [
      0.66667,
@@ -351,36 +407,44 @@
      4
     ],
     "ftir_plastics": [
-     0.99881,
-     5039
+     0.9989,
+     4526
     ],
     "ftir_platereader": [
-     0.87044,
-     4438
+     0.88571,
+     4375
     ],
     "ftir_pllatap": [
      1.0,
      7
     ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
     "microwpc_ftir": [
      1.0,
      60
     ],
+    "nrel_ftir": [
+     0.95455,
+     44
+    ],
     "os_flopp": [
-     0.96166,
-     313
+     0.95873,
+     315
     ],
     "os_gorzsas": [
      1.0,
      1
     ],
     "os_kozloski": [
-     0.97867,
-     375
+     0.96791,
+     374
     ],
     "os_moore": [
-     0.96199,
-     342
+     0.95592,
+     363
     ],
     "pasuruan": [
      0.92308,
@@ -394,6 +458,10 @@
      0.98072,
      363
     ],
+    "pet_pa6_fil": [
+     1.0,
+     9
+    ],
     "pla_ldh": [
      1.0,
      5
@@ -403,6 +471,10 @@
      1
     ],
     "pmc_10499202": [
+     0.5,
+     2
+    ],
+    "pmc_10628284": [
      1.0,
      2
     ],
@@ -462,9 +534,21 @@
      1.0,
      6
     ],
+    "pom_aged": [
+     1.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
     "pvc_waste": [
      1.0,
      9
+    ],
+    "textile_ftir": [
+     1.0,
+     6
     ],
     "tpu_lignin": [
      1.0,
@@ -473,21 +557,21 @@
    }
   },
   "model": {
-   "accuracy": 0.94995,
+   "accuracy": 0.95092,
    "accuracy_ci": [
-    0.9418,
-    0.95765
+    0.94253,
+    0.95881
    ],
-   "class_recall": 0.86433,
+   "class_recall": 0.86979,
    "class_recall_ci": [
-    0.82616,
-    0.90825
+    0.84835,
+    0.91109
    ],
-   "source_mean": 0.90841,
-   "records": 11050,
-   "specimens": 4775,
-   "sources": 33,
-   "classes": 19,
+   "source_mean": 0.89701,
+   "records": 10575,
+   "specimens": 4575,
+   "sources": 40,
+   "classes": 20,
    "by_source": {
     "dsc_agriplast": [
      0.66667,
@@ -502,39 +586,47 @@
      4
     ],
     "ftir_plastics": [
-     0.99385,
-     5039
+     0.99448,
+     4526
     ],
     "ftir_platereader": [
-     0.88891,
-     4438
+     0.89486,
+     4375
     ],
     "ftir_pllatap": [
      1.0,
      7
     ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
     "microwpc_ftir": [
      1.0,
      60
     ],
+    "nrel_ftir": [
+     0.97727,
+     44
+    ],
     "os_flopp": [
-     0.98722,
-     313
+     0.98413,
+     315
     ],
     "os_gorzsas": [
      1.0,
      1
     ],
     "os_kozloski": [
-     0.98667,
-     375
+     0.98663,
+     374
     ],
     "os_moore": [
-     0.97076,
-     342
+     0.97245,
+     363
     ],
     "pasuruan": [
-     1.0,
+     0.92308,
      13
     ],
     "pe_rotomould": [
@@ -542,8 +634,12 @@
      36
     ],
     "pet_interlab": [
-     0.98347,
+     0.98072,
      363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
     ],
     "pla_ldh": [
      1.0,
@@ -554,6 +650,10 @@
      1
     ],
     "pmc_10499202": [
+     1.0,
+     2
+    ],
+    "pmc_10628284": [
      1.0,
      2
     ],
@@ -574,7 +674,7 @@
      1
     ],
     "pmc_13149638": [
-     1.0,
+     0.0,
      1
     ],
     "pmc_13470477": [
@@ -613,9 +713,21 @@
      1.0,
      6
     ],
+    "pom_aged": [
+     1.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
     "pvc_waste": [
      1.0,
      9
+    ],
+    "textile_ftir": [
+     1.0,
+     6
     ],
     "tpu_lignin": [
      1.0,
@@ -626,21 +738,21 @@
  },
  "held_out": {
   "search": {
-   "accuracy": 0.81538,
+   "accuracy": 0.81919,
    "accuracy_ci": [
-    0.65119,
-    0.91537
+    0.65288,
+    0.91126
    ],
-   "class_recall": 0.54214,
+   "class_recall": 0.57609,
    "class_recall_ci": [
-    0.52646,
-    0.72525
+    0.55665,
+    0.75311
    ],
-   "source_mean": 0.80701,
-   "records": 3304,
-   "specimens": 1147,
-   "sources": 41,
-   "classes": 20,
+   "source_mean": 0.83249,
+   "records": 3335,
+   "specimens": 1176,
+   "sources": 47,
+   "classes": 21,
    "by_source": {
     "aged_env_ftir": [
      0.98039,
@@ -671,7 +783,7 @@
      3
     ],
     "dsc_pepp_env": [
-     0.83673,
+     0.85714,
      49
     ],
     "dsc_plamwcnt": [
@@ -682,12 +794,16 @@
      1.0,
      4
     ],
+    "fdm_space": [
+     1.0,
+     1
+    ],
     "ftir_biochar": [
      1.0,
      1
     ],
     "ftir_filter": [
-     0.42889,
+     0.42667,
      900
     ],
     "ftir_metalloid": [
@@ -695,6 +811,10 @@
      48
     ],
     "ftir_plalignin": [
+     1.0,
+     1
+    ],
+    "hdpe_waste": [
      1.0,
      1
     ],
@@ -706,17 +826,25 @@
      1.0,
      1
     ],
+    "nylon6_yarn": [
+     1.0,
+     21
+    ],
     "os_adamopoulou": [
-     0.9646,
+     0.97566,
      452
     ],
     "os_davidson": [
-     0.96644,
-     298
+     0.97667,
+     300
     ],
     "pc_fibres": [
      1.0,
      6
+    ],
+    "phbv_eva": [
+     1.0,
+     1
     ],
     "pmc_10247702": [
      1.0,
@@ -802,77 +930,121 @@
      1.0,
      12
     ],
+    "pp_grid": [
+     1.0,
+     4
+    ],
     "ps_lids": [
      0.9787,
      1127
+    ],
+    "sequential_poly": [
+     1.0,
+     1
     ]
    },
-   "ece": 0.28397,
+   "ece": 0.22872,
    "reliability": [
     [
-     0.27818,
-     0.41994,
-     331
+     0.27504,
+     0.62275,
+     334
     ],
     [
-     0.33211,
-     0.75529,
-     331
+     0.33514,
+     0.84132,
+     334
     ],
     [
-     0.35798,
-     0.82477,
-     331
+     0.37621,
+     0.70359,
+     334
     ],
     [
-     0.38276,
-     0.69184,
-     331
+     0.43684,
+     0.57784,
+     334
     ],
     [
-     0.43046,
-     0.72727,
-     330
+     0.49903,
+     0.69461,
+     334
     ],
     [
-     0.53176,
-     0.81818,
-     330
+     0.62605,
+     0.80781,
+     333
     ],
     [
-     0.62411,
-     0.96061,
-     330
+     0.73931,
+     0.97598,
+     333
     ],
     [
-     0.66643,
-     0.99091,
-     330
+     0.77727,
+     0.997,
+     333
     ],
     [
-     0.73225,
-     0.9697,
-     330
+     0.8473,
+     0.97598,
+     333
     ],
     [
-     0.98031,
-     0.99697,
-     330
+     0.99564,
+     0.997,
+     333
     ]
    ],
    "abstain": {
-    "answered": 0.55357,
+    "answered": 0.72174,
     "answered_ci": [
-     0.29598,
-     0.735
+     0.52883,
+     0.84435
     ],
-    "right_when_answered": 0.93056,
+    "right_when_answered": 0.94807,
     "right_when_answered_ci": [
-     0.7556,
-     0.97649
+     0.86452,
+     0.97919
     ],
-    "answered_records": 1829,
+    "answered_records": 2407,
     "unseen": {
+     "PAN": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PBAT": {
+      "records": 75,
+      "specimens": 16,
+      "abstained": 0.89333,
+      "ci": [
+       0.375,
+       0.96145
+      ]
+     },
+     "PEI": {
+      "records": 60,
+      "specimens": 1,
+      "abstained": 0.35,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PVA": {
+      "records": 66,
+      "specimens": 7,
+      "abstained": 0.92424,
+      "ci": [
+       0.57143,
+       1.0
+      ]
+     },
      "TiO2 anatase": {
       "records": 1,
       "specimens": 1,
@@ -885,7 +1057,7 @@
      "TiO2 rutile": {
       "records": 2,
       "specimens": 2,
-      "abstained": 1.0,
+      "abstained": 0.5,
       "ci": [
        NaN,
        NaN
@@ -894,19 +1066,19 @@
      "other crystalline": {
       "records": 312,
       "specimens": 312,
-      "abstained": 0.74038,
+      "abstained": 0.73718,
       "ci": [
-       0.6891,
-       0.78526
+       0.6859,
+       0.78205
       ]
      },
      "other polymer": {
-      "records": 614,
-      "specimens": 189,
-      "abstained": 0.59283,
+      "records": 415,
+      "specimens": 167,
+      "abstained": 0.64819,
       "ci": [
-       0.39376,
-       0.7455
+       0.4049,
+       0.75193
       ]
      }
     }
@@ -914,64 +1086,64 @@
    "curve": [
     {
      "alpha": 0.01,
-     "answered": 0.03874,
+     "answered": 0.04048,
      "right": 1.0,
-     "unseen_abstained": 0.99892
+     "unseen_abstained": 0.99678
     },
     {
      "alpha": 0.02,
-     "answered": 0.04389,
+     "answered": 0.05277,
      "right": 1.0,
-     "unseen_abstained": 0.99677
+     "unseen_abstained": 0.99678
     },
     {
      "alpha": 0.05,
-     "answered": 0.08747,
-     "right": 0.99654,
-     "unseen_abstained": 0.97417
+     "answered": 0.12474,
+     "right": 0.99279,
+     "unseen_abstained": 0.95279
     },
     {
      "alpha": 0.1,
-     "answered": 0.70763,
-     "right": 0.92601,
-     "unseen_abstained": 0.57804
+     "answered": 0.74033,
+     "right": 0.94289,
+     "unseen_abstained": 0.67597
     },
     {
      "alpha": 0.15,
-     "answered": 0.7612,
-     "right": 0.92326,
-     "unseen_abstained": 0.55759
+     "answered": 0.74903,
+     "right": 0.93275,
+     "unseen_abstained": 0.64485
     },
     {
      "alpha": 0.2,
-     "answered": 0.74092,
-     "right": 0.92851,
-     "unseen_abstained": 0.55221
+     "answered": 0.73103,
+     "right": 0.92576,
+     "unseen_abstained": 0.61373
     },
     {
      "alpha": 0.3,
-     "answered": 0.67948,
-     "right": 0.92695,
-     "unseen_abstained": 0.55651
+     "answered": 0.68666,
+     "right": 0.90873,
+     "unseen_abstained": 0.57403
     }
    ]
   },
   "model": {
-   "accuracy": 0.75636,
+   "accuracy": 0.75802,
    "accuracy_ci": [
-    0.5651,
-    0.87802
+    0.57492,
+    0.86705
    ],
-   "class_recall": 0.42891,
+   "class_recall": 0.49013,
    "class_recall_ci": [
-    0.41759,
-    0.62451
+    0.47679,
+    0.67597
    ],
-   "source_mean": 0.80411,
-   "records": 3304,
-   "specimens": 1147,
-   "sources": 41,
-   "classes": 20,
+   "source_mean": 0.81318,
+   "records": 3335,
+   "specimens": 1176,
+   "sources": 47,
+   "classes": 21,
    "by_source": {
     "aged_env_ftir": [
      1.0,
@@ -1002,7 +1174,7 @@
      3
     ],
     "dsc_pepp_env": [
-     1.0,
+     0.97959,
      49
     ],
     "dsc_plamwcnt": [
@@ -1013,12 +1185,16 @@
      1.0,
      4
     ],
+    "fdm_space": [
+     1.0,
+     1
+    ],
     "ftir_biochar": [
      1.0,
      1
     ],
     "ftir_filter": [
-     0.20222,
+     0.21222,
      900
     ],
     "ftir_metalloid": [
@@ -1026,6 +1202,10 @@
      48
     ],
     "ftir_plalignin": [
+     1.0,
+     1
+    ],
+    "hdpe_waste": [
      1.0,
      1
     ],
@@ -1037,17 +1217,25 @@
      1.0,
      1
     ],
+    "nylon6_yarn": [
+     1.0,
+     21
+    ],
     "os_adamopoulou": [
      0.99558,
      452
     ],
     "os_davidson": [
-     0.94966,
-     298
+     0.97333,
+     300
     ],
     "pc_fibres": [
      1.0,
      6
+    ],
+    "phbv_eva": [
+     1.0,
+     1
     ],
     "pmc_10247702": [
      1.0,
@@ -1086,7 +1274,7 @@
      4
     ],
     "pmc_13385818": [
-     1.0,
+     0.25,
      4
     ],
     "pmc_13488340": [
@@ -1133,77 +1321,121 @@
      1.0,
      12
     ],
+    "pp_grid": [
+     1.0,
+     4
+    ],
     "ps_lids": [
-     0.96894,
+     0.95652,
      1127
+    ],
+    "sequential_poly": [
+     1.0,
+     1
     ]
    },
-   "ece": 0.09278,
+   "ece": 0.06256,
    "reliability": [
     [
-     0.22186,
-     0.1994,
-     331
+     0.22874,
+     0.08982,
+     334
     ],
     [
-     0.40658,
-     0.17523,
-     331
+     0.33755,
+     0.07485,
+     334
     ],
     [
-     0.56738,
-     0.26284,
-     331
+     0.58608,
+     0.46707,
+     334
     ],
     [
-     0.83544,
-     0.9577,
-     331
+     0.94237,
+     0.98204,
+     334
     ],
     [
-     0.91017,
-     0.99394,
-     330
-    ],
-    [
-     0.93015,
-     0.99394,
-     330
-    ],
-    [
-     0.9458,
-     0.99394,
-     330
-    ],
-    [
-     0.96856,
+     0.97627,
      1.0,
-     330
+     334
     ],
     [
-     0.98205,
-     0.99394,
-     330
+     0.9832,
+     0.99399,
+     333
     ],
     [
-     0.9898,
-     0.99697,
-     330
+     0.98699,
+     0.997,
+     333
+    ],
+    [
+     0.99166,
+     0.97898,
+     333
+    ],
+    [
+     0.9953,
+     1.0,
+     333
+    ],
+    [
+     0.99744,
+     1.0,
+     333
     ]
    ],
    "abstain": {
-    "answered": 0.76392,
+    "answered": 0.82759,
     "answered_ci": [
-     0.6246,
-     0.84967
+     0.68892,
+     0.90616
     ],
-    "right_when_answered": 0.93344,
+    "right_when_answered": 0.90217,
     "right_when_answered_ci": [
-     0.83275,
-     0.97586
+     0.78766,
+     0.95531
     ],
-    "answered_records": 2524,
+    "answered_records": 2760,
     "unseen": {
+     "PAN": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PBAT": {
+      "records": 75,
+      "specimens": 16,
+      "abstained": 0.97333,
+      "ci": [
+       0.75,
+       1.0
+      ]
+     },
+     "PEI": {
+      "records": 60,
+      "specimens": 1,
+      "abstained": 0.75,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PVA": {
+      "records": 66,
+      "specimens": 7,
+      "abstained": 0.95455,
+      "ci": [
+       0.42857,
+       0.98485
+      ]
+     },
      "TiO2 anatase": {
       "records": 1,
       "specimens": 1,
@@ -1216,7 +1448,7 @@
      "TiO2 rutile": {
       "records": 2,
       "specimens": 2,
-      "abstained": 1.0,
+      "abstained": 0.5,
       "ci": [
        NaN,
        NaN
@@ -1225,19 +1457,19 @@
      "other crystalline": {
       "records": 312,
       "specimens": 312,
-      "abstained": 0.92628,
+      "abstained": 0.80449,
       "ci": [
-       0.89423,
-       0.95192
+       0.76274,
+       0.84615
       ]
      },
      "other polymer": {
-      "records": 614,
-      "specimens": 189,
-      "abstained": 0.6759,
+      "records": 415,
+      "specimens": 167,
+      "abstained": 0.44578,
       "ci": [
-       0.46502,
-       0.81527
+       0.20795,
+       0.66415
       ]
      }
     }
@@ -1245,55 +1477,62 @@
    "curve": [
     {
      "alpha": 0.01,
-     "answered": 0.07234,
-     "right": 1.0,
-     "unseen_abstained": 0.99677
+     "answered": 0.25097,
+     "right": 0.99403,
+     "unseen_abstained": 0.9603
     },
     {
      "alpha": 0.02,
-     "answered": 0.23002,
-     "right": 0.99737,
-     "unseen_abstained": 0.97632
+     "answered": 0.5937,
+     "right": 0.99495,
+     "unseen_abstained": 0.93562
     },
     {
      "alpha": 0.05,
-     "answered": 0.5566,
-     "right": 0.99619,
-     "unseen_abstained": 0.86437
+     "answered": 0.69775,
+     "right": 0.99527,
+     "unseen_abstained": 0.84549
     },
     {
      "alpha": 0.1,
-     "answered": 0.85593,
-     "right": 0.86351,
-     "unseen_abstained": 0.51238
+     "answered": 0.75472,
+     "right": 0.97775,
+     "unseen_abstained": 0.74142
     },
     {
      "alpha": 0.15,
-     "answered": 0.72669,
-     "right": 0.97459,
-     "unseen_abstained": 0.79871
+     "answered": 0.71514,
+     "right": 0.99539,
+     "unseen_abstained": 0.83047
     },
     {
      "alpha": 0.2,
-     "answered": 0.68251,
-     "right": 0.9929,
-     "unseen_abstained": 0.84392
+     "answered": 0.69055,
+     "right": 0.99566,
+     "unseen_abstained": 0.89378
     },
     {
      "alpha": 0.3,
-     "answered": 0.55478,
-     "right": 0.99564,
-     "unseen_abstained": 0.88052
+     "answered": 0.63598,
+     "right": 0.99529,
+     "unseen_abstained": 0.92918
     }
    ]
   }
  },
  "classes": [
   "ABS",
+  "EVA",
+  "EVOH",
   "PA",
+  "PAN",
+  "PBAT",
+  "PBT",
   "PC",
   "PE",
+  "PEI",
   "PET",
+  "PHB",
   "PLA",
   "PMMA",
   "POM",
@@ -1301,47 +1540,33 @@
   "PS",
   "PTFE",
   "PU",
+  "PVA",
   "PVC",
+  "PVDF",
+  "SAN",
   "calcite",
   "cellulose",
   "epoxy",
   "iron oxide",
   "quartz",
   "silicone",
-  "talc"
+  "silk",
+  "talc",
+  "wool"
  ],
  "model_minus_search": {
-  "difference": -0.05902,
+  "difference": -0.06117,
   "ci": [
-   -0.14556,
-   -0.00889
+   -0.14113,
+   -0.0118
   ]
  },
  "confusions": [
   {
    "true": "PE",
    "called": "PA",
-   "records": 119,
+   "records": 116,
    "specimens": 2,
-   "sources": [
-    "ftir_filter"
-   ]
-  },
-  {
-   "true": "cellulose",
-   "called": "PA",
-   "records": 61,
-   "specimens": 2,
-   "sources": [
-    "ftir_filter",
-    "pmc_10480443"
-   ]
-  },
-  {
-   "true": "PC",
-   "called": "PA",
-   "records": 60,
-   "specimens": 1,
    "sources": [
     "ftir_filter"
    ]
@@ -1356,16 +1581,27 @@
    ]
   },
   {
-   "true": "POM",
-   "called": "PA",
-   "records": 59,
+   "true": "PU",
+   "called": "quartz",
+   "records": 60,
    "specimens": 1,
    "sources": [
     "ftir_filter"
    ]
   },
   {
-   "true": "PET",
+   "true": "cellulose",
+   "called": "PA",
+   "records": 59,
+   "specimens": 3,
+   "sources": [
+    "ftir_filter",
+    "pmc_10480443",
+    "pmc_6506600"
+   ]
+  },
+  {
+   "true": "PC",
    "called": "PA",
    "records": 58,
    "specimens": 1,
@@ -1374,9 +1610,9 @@
    ]
   },
   {
-   "true": "PP",
+   "true": "PET",
    "called": "PA",
-   "records": 57,
+   "records": 55,
    "specimens": 1,
    "sources": [
     "ftir_filter"
@@ -1385,56 +1621,66 @@
   {
    "true": "PVC",
    "called": "PA",
-   "records": 56,
+   "records": 55,
    "specimens": 1,
    "sources": [
     "ftir_filter"
    ]
   },
   {
-   "true": "PMMA",
+   "true": "POM",
    "called": "PA",
-   "records": 49,
-   "specimens": 2,
-   "sources": [
-    "ftir_filter"
-   ]
-  },
-  {
-   "true": "PU",
-   "called": "PA",
-   "records": 47,
+   "records": 54,
    "specimens": 1,
    "sources": [
     "ftir_filter"
    ]
   },
   {
-   "true": "PS",
+   "true": "PP",
    "called": "PA",
-   "records": 29,
-   "specimens": 2,
-   "sources": [
-    "ftir_filter",
-    "ps_lids"
-   ]
-  },
-  {
-   "true": "PS",
-   "called": "PP",
-   "records": 21,
+   "records": 50,
    "specimens": 1,
    "sources": [
-    "ps_lids"
+    "ftir_filter"
    ]
   },
   {
    "true": "PMMA",
    "called": "quartz",
-   "records": 19,
+   "records": 40,
    "specimens": 1,
    "sources": [
     "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "PA",
+   "records": 30,
+   "specimens": 2,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "EVA",
+   "records": 30,
+   "specimens": 2,
+   "sources": [
+    "os_davidson",
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "PA",
+   "records": 22,
+   "specimens": 2,
+   "sources": [
+    "ftir_filter",
+    "ps_lids"
    ]
   },
   {
@@ -1447,30 +1693,12 @@
    ]
   },
   {
-   "true": "PU",
-   "called": "quartz",
-   "records": 13,
+   "true": "PS",
+   "called": "ABS",
+   "records": 11,
    "specimens": 1,
    "sources": [
-    "ftir_filter"
-   ]
-  },
-  {
-   "true": "PMMA",
-   "called": "silicone",
-   "records": 12,
-   "specimens": 2,
-   "sources": [
-    "ftir_filter"
-   ]
-  },
-  {
-   "true": "ABS",
-   "called": "PS",
-   "records": 8,
-   "specimens": 8,
-   "sources": [
-    "os_davidson"
+    "ps_lids"
    ]
   },
   {
@@ -1486,16 +1714,52 @@
   },
   {
    "true": "PS",
-   "called": "ABS",
+   "called": "silicone",
+   "records": 6,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PET",
+   "called": "silicone",
    "records": 5,
    "specimens": 1,
    "sources": [
-    "ps_lids"
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "silicone",
+   "records": 5,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "POM",
+   "called": "PS",
+   "records": 5,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "silicone",
+   "records": 5,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
    ]
   },
   {
    "true": "PS",
-   "called": "PE",
+   "called": "PP",
    "records": 4,
    "specimens": 1,
    "sources": [
@@ -1512,18 +1776,8 @@
    ]
   },
   {
-   "true": "PS",
+   "true": "PE",
    "called": "silicone",
-   "records": 3,
-   "specimens": 2,
-   "sources": [
-    "ftir_filter",
-    "ps_lids"
-   ]
-  },
-  {
-   "true": "PVC",
-   "called": "quartz",
    "records": 3,
    "specimens": 1,
    "sources": [
@@ -1531,7 +1785,53 @@
    ]
   },
   {
-   "true": "PET",
+   "true": "PP",
+   "called": "calcite",
+   "records": 3,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PU",
+   "called": "PVC",
+   "records": 3,
+   "specimens": 1,
+   "sources": [
+    "pmc_13385818"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "silicone",
+   "records": 3,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "cellulose",
+   "records": 3,
+   "specimens": 3,
+   "sources": [
+    "mnhn",
+    "pmc_9329472"
+   ]
+  },
+  {
+   "true": "ABS",
+   "called": "PS",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "os_davidson"
+   ]
+  },
+  {
+   "true": "PC",
    "called": "silicone",
    "records": 2,
    "specimens": 1,
@@ -1540,8 +1840,18 @@
    ]
   },
   {
+   "true": "PE",
+   "called": "EVA",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "dsc_pepp_env",
+    "os_davidson"
+   ]
+  },
+  {
    "true": "PVC",
-   "called": "PE",
+   "called": "PET",
    "records": 2,
    "specimens": 2,
    "sources": [
@@ -1550,7 +1860,7 @@
   },
   {
    "true": "calcite",
-   "called": "PP",
+   "called": "PVC",
    "records": 2,
    "specimens": 2,
    "sources": [
@@ -1568,38 +1878,11 @@
   },
   {
    "true": "iron oxide",
-   "called": "silicone",
+   "called": "PVDF",
    "records": 2,
    "specimens": 2,
    "sources": [
     "mnhn"
-   ]
-  },
-  {
-   "true": "quartz",
-   "called": "PS",
-   "records": 2,
-   "specimens": 2,
-   "sources": [
-    "mnhn"
-   ]
-  },
-  {
-   "true": "ABS",
-   "called": "PP",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "os_davidson"
-   ]
-  },
-  {
-   "true": "ABS",
-   "called": "PVC",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "os_davidson"
    ]
   },
   {
@@ -1613,7 +1896,16 @@
   },
   {
    "true": "PLA",
-   "called": "PET",
+   "called": "ABS",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "pmc_8586446"
+   ]
+  },
+  {
+   "true": "PLA",
+   "called": "PBT",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1622,16 +1914,34 @@
   },
   {
    "true": "PLA",
-   "called": "PS",
+   "called": "silicone",
    "records": 1,
    "specimens": 1,
    "sources": [
-    "pmc_8586446"
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "ABS",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "PBAT",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
    ]
   },
   {
    "true": "POM",
-   "called": "PS",
+   "called": "silicone",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1640,7 +1950,7 @@
   },
   {
    "true": "PS",
-   "called": "PLA",
+   "called": "PE",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1658,15 +1968,6 @@
   },
   {
    "true": "PS",
-   "called": "PVC",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "os_davidson"
-   ]
-  },
-  {
-   "true": "PS",
    "called": "cellulose",
    "records": 1,
    "specimens": 1,
@@ -1675,21 +1976,21 @@
    ]
   },
   {
+   "true": "PS",
+   "called": "wool",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
    "true": "PU",
-   "called": "PMMA",
+   "called": "ABS",
    "records": 1,
    "specimens": 1,
    "sources": [
     "pmc_10881973"
-   ]
-  },
-  {
-   "true": "PVC",
-   "called": "PP",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "os_davidson"
    ]
   },
   {
@@ -1703,20 +2004,11 @@
   },
   {
    "true": "PVC",
-   "called": "silicone",
+   "called": "PVA",
    "records": 1,
    "specimens": 1,
    "sources": [
-    "ftir_filter"
-   ]
-  },
-  {
-   "true": "cellulose",
-   "called": "POM",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "pmc_6506600"
+    "os_davidson"
    ]
   },
   {
@@ -1730,7 +2022,7 @@
   },
   {
    "true": "epoxy",
-   "called": "quartz",
+   "called": "PS",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1757,7 +2049,7 @@
   },
   {
    "true": "iron oxide",
-   "called": "PP",
+   "called": "PET",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1774,26 +2066,8 @@
    ]
   },
   {
-   "true": "iron oxide",
-   "called": "PVC",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "pmc_9329472"
-   ]
-  },
-  {
-   "true": "iron oxide",
-   "called": "cellulose",
-   "records": 1,
-   "specimens": 1,
-   "sources": [
-    "mnhn"
-   ]
-  },
-  {
-   "true": "iron oxide",
-   "called": "talc",
+   "true": "quartz",
+   "called": "PS",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1802,7 +2076,16 @@
   },
   {
    "true": "quartz",
-   "called": "PP",
+   "called": "cellulose",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "quartz",
+   "called": "silicone",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -1812,21 +2095,21 @@
  ],
  "leaked": {
   "search": {
-   "accuracy": 0.98441,
+   "accuracy": 0.98279,
    "accuracy_ci": [
-    0.9789,
-    0.99002
+    0.97644,
+    0.98812
    ],
-   "class_recall": 0.95246,
+   "class_recall": 0.95446,
    "class_recall_ci": [
-    0.90827,
-    0.97568
+    0.91784,
+    0.98221
    ],
-   "source_mean": 0.87905,
-   "records": 2951,
-   "specimens": 1886,
-   "sources": 42,
-   "classes": 20,
+   "source_mean": 0.96611,
+   "records": 2848,
+   "specimens": 1798,
+   "sources": 47,
+   "classes": 21,
    "by_source": {
     "aged_env_ftir": [
      1.0,
@@ -1860,73 +2143,89 @@
      1.0,
      1
     ],
-    "ftir_biochar": [
+    "fdm_space": [
      1.0,
      1
     ],
     "ftir_filter": [
-     0.98413,
-     189
+     0.98936,
+     188
     ],
     "ftir_metalloid": [
-     1.0,
+     0.71429,
      7
     ],
     "ftir_plastics": [
-     0.99902,
-     1018
+     0.99889,
+     902
     ],
     "ftir_platereader": [
-     0.97624,
-     926
+     0.96608,
+     914
     ],
     "ftir_pllatap": [
      1.0,
      2
     ],
+    "hips_yogurt": [
+     1.0,
+     5
+    ],
     "microwpc_ftir": [
      1.0,
-     17
+     15
     ],
     "mnhn": [
-     0.5,
-     4
+     1.0,
+     1
+    ],
+    "nrel_ftir": [
+     1.0,
+     11
+    ],
+    "nylon6_yarn": [
+     1.0,
+     3
     ],
     "os_adamopoulou": [
-     0.99091,
-     110
+     0.98113,
+     106
     ],
     "os_davidson": [
-     0.98438,
-     64
+     0.95385,
+     65
     ],
     "os_flopp": [
-     0.92593,
-     54
+     0.96552,
+     58
     ],
     "os_kozloski": [
-     0.96,
-     75
+     0.98507,
+     67
     ],
     "os_moore": [
-     0.96053,
-     76
+     0.96386,
+     83
     ],
     "pasuruan": [
-     0.75,
-     4
-    ],
-    "pc_fibres": [
      1.0,
-     2
+     3
     ],
     "pe_rotomould": [
      1.0,
-     4
+     3
     ],
     "pet_interlab": [
      1.0,
      69
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     2
+    ],
+    "phbv_eva": [
+     1.0,
+     1
     ],
     "pmc_10480443": [
      1.0,
@@ -1936,45 +2235,41 @@
      1.0,
      1
     ],
-    "pmc_12594329": [
+    "pmc_12753306": [
+     1.0,
+     1
+    ],
+    "pmc_13324026": [
      1.0,
      2
-    ],
-    "pmc_13149638": [
-     0.0,
-     1
     ],
     "pmc_13488340": [
      1.0,
      1
     ],
-    "pmc_13601560": [
+    "pmc_7428285": [
      1.0,
-     1
-    ],
-    "pmc_7904774": [
-     1.0,
-     1
+     3
     ],
     "pmc_8292539": [
      1.0,
      1
     ],
-    "pmc_8480893": [
-     0.0,
+    "pmc_8586446": [
+     1.0,
      1
     ],
     "pmc_9329472": [
-     0.0,
+     1.0,
+     1
+    ],
+    "pmc_9334262": [
+     1.0,
      1
     ],
     "pmc_9468159": [
      1.0,
-     2
-    ],
-    "pmc_9499976": [
-     1.0,
-     1
+     4
     ],
     "pmc_9532405": [
      1.0,
@@ -1986,34 +2281,42 @@
     ],
     "pmc_9895034": [
      1.0,
-     1
+     4
+    ],
+    "pom_aged": [
+     1.0,
+     2
     ],
     "ps_lids": [
      1.0,
-     226
+     229
     ],
-    "tpu_lignin": [
+    "pvc_waste": [
+     1.0,
+     2
+    ],
+    "textile_ftir": [
      1.0,
      1
     ]
    }
   },
   "model": {
-   "accuracy": 0.94646,
+   "accuracy": 0.95014,
    "accuracy_ci": [
-    0.92998,
-    0.96072
+    0.93328,
+    0.96438
    ],
-   "class_recall": 0.90061,
+   "class_recall": 0.93269,
    "class_recall_ci": [
-    0.85741,
-    0.93817
+    0.89663,
+    0.96691
    ],
-   "source_mean": 0.87521,
-   "records": 2951,
-   "specimens": 1886,
-   "sources": 42,
-   "classes": 20,
+   "source_mean": 0.918,
+   "records": 2848,
+   "specimens": 1798,
+   "sources": 47,
+   "classes": 21,
    "by_source": {
     "aged_env_ftir": [
      1.0,
@@ -2047,73 +2350,89 @@
      1.0,
      1
     ],
-    "ftir_biochar": [
+    "fdm_space": [
      1.0,
      1
     ],
     "ftir_filter": [
-     0.78307,
-     189
+     0.77128,
+     188
     ],
     "ftir_metalloid": [
-     0.85714,
+     0.71429,
      7
     ],
     "ftir_plastics": [
-     0.98919,
-     1018
+     0.99113,
+     902
     ],
     "ftir_platereader": [
-     0.90713,
-     926
+     0.92123,
+     914
     ],
     "ftir_pllatap": [
      1.0,
      2
     ],
+    "hips_yogurt": [
+     1.0,
+     5
+    ],
     "microwpc_ftir": [
      1.0,
-     17
+     15
     ],
     "mnhn": [
-     0.5,
-     4
+     1.0,
+     1
+    ],
+    "nrel_ftir": [
+     1.0,
+     11
+    ],
+    "nylon6_yarn": [
+     1.0,
+     3
     ],
     "os_adamopoulou": [
-     1.0,
-     110
+     0.99057,
+     106
     ],
     "os_davidson": [
-     0.96875,
-     64
+     0.95385,
+     65
     ],
     "os_flopp": [
-     0.96296,
-     54
+     0.98276,
+     58
     ],
     "os_kozloski": [
-     0.97333,
-     75
+     1.0,
+     67
     ],
     "os_moore": [
-     0.94737,
-     76
+     0.96386,
+     83
     ],
     "pasuruan": [
      1.0,
-     4
-    ],
-    "pc_fibres": [
-     1.0,
-     2
+     3
     ],
     "pe_rotomould": [
      1.0,
-     4
+     3
     ],
     "pet_interlab": [
      0.98551,
      69
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     2
+    ],
+    "phbv_eva": [
+     1.0,
+     1
     ],
     "pmc_10480443": [
      0.0,
@@ -2123,31 +2442,27 @@
      1.0,
      1
     ],
-    "pmc_12594329": [
-     1.0,
-     2
-    ],
-    "pmc_13149638": [
+    "pmc_12753306": [
      1.0,
      1
+    ],
+    "pmc_13324026": [
+     1.0,
+     2
     ],
     "pmc_13488340": [
      1.0,
      1
     ],
-    "pmc_13601560": [
+    "pmc_7428285": [
      1.0,
-     1
-    ],
-    "pmc_7904774": [
-     0.0,
-     1
+     3
     ],
     "pmc_8292539": [
      1.0,
      1
     ],
-    "pmc_8480893": [
+    "pmc_8586446": [
      0.0,
      1
     ],
@@ -2155,13 +2470,13 @@
      1.0,
      1
     ],
-    "pmc_9468159": [
-     1.0,
-     2
-    ],
-    "pmc_9499976": [
+    "pmc_9334262": [
      1.0,
      1
+    ],
+    "pmc_9468159": [
+     1.0,
+     4
     ],
     "pmc_9532405": [
      1.0,
@@ -2173,18 +2488,26 @@
     ],
     "pmc_9895034": [
      1.0,
-     1
+     4
+    ],
+    "pom_aged": [
+     1.0,
+     2
     ],
     "ps_lids": [
-     0.99558,
-     226
+     0.98253,
+     229
     ],
-    "tpu_lignin": [
+    "pvc_waste": [
+     1.0,
+     2
+    ],
+    "textile_ftir": [
      1.0,
      1
     ]
    }
   }
  },
- "corpus": "29421 split records, 9c545164c330"
+ "corpus": "30136 split records, db5bcb42a9b2"
 }

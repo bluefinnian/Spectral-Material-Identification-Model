@@ -1,25 +1,89 @@
 # Identification card
 
-**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 72 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 95 % of the held-out cases. Corpus version 3 barely changed the accuracy, but it showed that the answering threshold was fragile, and that is fixed.**
+**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 75 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 91 % of the held-out cases, and in 95 % without EVA, a new plastic that Raman takes for PE. Corpus version 4 did not raise the overall accuracy. What it brought is a second step that tells HDPE from LDPE, PA6 from PA66 and PET from PBT by their melting point, a check for the nitrile line of ABS, and a cleaner training set.**
 
-Corpus: version 3 of 2026-12-25 (29421 split records, 9c545164c330). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster.
+Corpus: version 4 of 2026-12-25 (30136 split records, db5bcb42a9b2). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster and used version 3.
 
 ## Old corpus against new
 
-Version 3 added mostly other measurement types: diffraction, EDS, XRF and XPS. For the channels that are scored here it changed little. Same method and same held-out records, trained once on version 2's sources and once on all of version 3's:
+The identifier as delivered on version 3 against this one, on the same held-out records. An answer means that model and search agree.
 
-| Channel | Method | Held-out sources | Records / sources | Trained on version 2 | Trained on version 3 | Gain, points (95 % interval) |
-|---|---|---|---|---|---|---|
-| DSC | library search | in version 2 | 97 / 11 | 60 % | 60 % | +0.0 (+0.0 to +0.0) |
-| DSC | trained model | in version 2 | 97 / 11 | 76 % | 75 % | -1.0 (-3.3 to +0.0) |
-| Infrared | library search | in version 2 | 3,279 / 39 | 82 % | 82 % | +0.3 (+0.1 to +0.7) |
-| Infrared | trained model | in version 2 | 3,279 / 39 | 76 % | 76 % | -0.2 (-0.6 to +0.4) |
-| Infrared | library search | added in version 3 | 25 / 2 | 44 % | 40 % | -4.0 (-12.0 to +0.0) |
-| Infrared | trained model | added in version 3 | 25 / 2 | 32 % | 28 % | -4.0 (-12.0 to +0.0) |
+| Channel | What | Records / sources | Version 3 | Version 4 (95 % interval of the change) |
+|---|---|---|---|---|
+| Infrared | Library search, right if forced | 3,304 / 41 | 82 % | 82 % (+0.0 to +0.6 points) |
+| Infrared | Trained model, right if forced | 3,304 / 41 | 76 % | 76 % (-0.7 to +1.1 points) |
+| Infrared | Answers | 3,304 / 41 | 72 % | 75 % |
+| Infrared | Right when it answers | 3,304 / 41 | 99 % | 98 % |
+| Infrared | Wrong names | 3,304 / 41 | 28 | 37 |
+| Infrared | Materials it may not name: names one anyway | 927 / 37 | 20 % | 26 % |
+| Raman | Library search, right if forced | 462 / 7 | 68 % | 69 % (+0.0 to +2.0 points) |
+| Raman | Trained model, right if forced | 462 / 7 | 75 % | 75 % (-2.2 to +2.9 points) |
+| Raman | Answers | 462 / 7 | 48 % | 48 % |
+| Raman | Right when it answers | 462 / 7 | 99 % | 99 % |
+| Raman | Wrong names | 462 / 7 | 1 | 1 |
+| Raman | Materials it may not name: names one anyway | 1,168 / 8 | 8 % | 11 % |
+| Reflectance | Library search, right if forced | 41 / 3 | 78 % | 78 % (+0.0 to +0.0 points) |
+| Reflectance | Trained model, right if forced | 41 / 3 | 66 % | 71 % (+0.0 to +12.5 points) |
+| Reflectance | Answers | 41 / 3 | 29 % | 41 % |
+| Reflectance | Right when it answers | 41 / 3 | 100 % | 94 % |
+| Reflectance | Wrong names | 41 / 3 | 0 | 1 |
+| Reflectance | Materials it may not name: names one anyway | 1,357 / 2 | 0 % | 2 % |
+| DSC | Library search, right if forced | 98 / 12 | 60 % | 70 % (+4.9 to +16.5 points) |
+| DSC | Trained model, right if forced | 98 / 12 | 74 % | 78 % (-1.1 to +7.4 points) |
+| DSC | Answers | 98 / 12 | 0 % | 4 % |
+| DSC | Right when it answers | 98 / 12 | n/a | 100 % |
+| DSC | Wrong names | 98 / 12 | 0 | 0 |
+| DSC | Materials it may not name: names one anyway | 39 / 12 | 0 % | 0 % |
 
-Training records: DSC went from 557 to 629 records and from 35 to 36 sources, Infrared went from 13,328 to 13,410 records and from 60 to 63 sources. Raman and reflectance got no new record, so their scores can only change through the answering threshold.
+Read it as no change in accuracy. The held-out laboratories were never the ones with bad labels, and one of them, the filter source described below, sets most of the infrared figure.
 
-**What changed is how fragile the answering threshold was.** It was set so that 90 % of the material in unseen sources is covered, with every development source counting equally. There are only 9 such sources in infrared, so the threshold hung on the worst one. Adding one clean source of 60 records lowered it, and the model then answered 86 % of the held-out infrared records and was right on 86 % of those, against 68 % and 99 % before. The accuracy had not changed at all. The threshold must now hold with any one development source left out, which is the more cautious choice. The model then answers 76 % and is right on 93 % of those. Of its 168 wrong answers, 149 come from one source, described below, and without it the figure is 99 %. I made this change after seeing the held-out result, so the answer columns below are a second look. **Read "right when it answers" as a figure that one odd laboratory can move by ten points.**
+### Laboratories version 4 added, looked at once
+
+Before any training on them, the version 3 tool was given every new polymer source nobody had scored, with its own thresholds:
+
+| Measurement | New source | Spectra | Search, right one first | Model, right one first | In the first five | Named | Right when named |
+|---|---|---|---|---|---|---|---|
+| DSC | `fdm_space` | 1 | 0 % | 0 % | 100 % | 0 | 0 |
+| DSC | `pla_annealed` | 15 | 60 % | 53 % | 100 % | 0 | 0 |
+| DSC | `pla_dsc_rates` | 8 | 62 % | 62 % | 100 % | 0 | 0 |
+| DSC | `pla_peg_smp` | 1 | 100 % | 100 % | 100 % | 0 | 0 |
+| DSC | `pla_printed_waxs` | 12 | 0 % | 100 % | 100 % | 0 | 0 |
+| DSC | `pp_recycled_nzeh` | 21 | 29 % | 76 % | 100 % | 0 | 0 |
+| DSC | `sequential_poly` | 2 | 50 % | 50 % | 100 % | 0 | 0 |
+| DSC | `umn_hdpe_ipp` | 9 | 78 % | 89 % | 100 % | 0 | 0 |
+| DSC | `umn_hdpe_ipp2` | 7 | 86 % | 100 % | 100 % | 0 | 0 |
+| DSC | `umn_ipp_ps` | 2 | 100 % | 100 % | 100 % | 0 | 0 |
+| Infrared | `fdm_space` | 1 | 100 % | 100 % | 100 % | 1 | 1 |
+| Infrared | `hdpe_waste` | 1 | 100 % | 100 % | 100 % | 1 | 1 |
+| Infrared | `hips_yogurt` | 8 | 100 % | 100 % | 100 % | 8 | 8 |
+| Infrared | `nrel_ftir` | 42 | 90 % | 93 % | 98 % | 38 | 38 |
+| Infrared | `nylon6_yarn` | 21 | 100 % | 100 % | 100 % | 21 | 21 |
+| Infrared | `pom_aged` | 4 | 0 % | 0 % | 0 % | 0 | 0 |
+| Infrared | `pp_recycled_nzeh` | 6 | 100 % | 100 % | 100 % | 6 | 6 |
+| Infrared | `sequential_poly` | 1 | 100 % | 100 % | 100 % | 1 | 1 |
+| Infrared | `textile_ftir` | 6 | 100 % | 100 % | 100 % | 6 | 6 |
+| Infrared with DSC | `fdm_space` | 1 |  | 100 % | 100 % | 1 | 1 |
+| Infrared with DSC | `pp_recycled_nzeh` | 2 |  | 100 % | 100 % | 2 | 2 |
+| Infrared with DSC | `sequential_poly` | 1 |  | 100 % | 100 % | 1 | 1 |
+| TGA | `pp_recycled_nzeh` | 3 | 33 % | 33 % | 100 % | 0 | 0 |
+| TGA | `sequential_poly` | 1 | 100 % | 100 % | 100 % | 0 | 0 |
+
+- **Infrared named 82 of the 90 spectra of materials it knew, and all 82 were right.** They come from 9 laboratories. The search alone had the right one first in 91 %, the model in 92 %.
+- DSC never names a material by itself. The right one came first in 77 % of the ramps with the model and 47 % with the search, and always in the first five.
+- **It named 8 of 46 infrared spectra of materials it did not know**, most of them PBAT called PET. PBAT is a polyester made in part from the same acid.
+- POM copolymer failed: none of its four aged films had POM in the first five.
+
+These laboratories have since been used as the corpus split says, so most of them now train the tool.
+
+### What changed in the training
+
+- **606 training spectra were taken out because the spectrum contradicts its label.** 292 are labelled PS and lack the ring line of styrene at 698 cm-1; many are plain polypropylene. 317 are labelled PS or PVC and show the nitrile line of ABS or SAN. 513 come from `ftir_plastics` (339 of its 558 PS spectra and 174 of its 700 PVC spectra) and 89 from `ftir_platereader`. The rules are band assignments and not a model (`ident/label_check.py`), the list is in [label_doubts.csv](../data/label_doubts.csv), and only development sources were checked. Held-out labels stay as their sources gave them.
+- **More plastics by name.** EVA is a class of its own now. Ten more in infrared (EVOH, PAN, PBAT, PBT, PEI, PHB, PVA, PVDF, SAN, wool, and silk beside them), PEG in Raman and PCL in DSC are taught too, but each was recognised in at most a tenth of the spectra from a laboratory left out, or could be tested on one spectrum at most. The tool may put them on a shortlist and never names them. In the tables they count as materials it may not name.
+- EVA was taught in Raman as well, and there it was not recognised in any of 9 development spectra. Don't trust the tool on EVA by Raman.
+
+### How the answering threshold is set
+
+It is set so that 90 % of the material in unseen sources is covered, with every development source counting equally. There are only about ten such sources in infrared, so the threshold hangs on the worst one: on version 3, one added source of 60 clean records made the model answer 86 % of the held-out infrared records and be right on 86 % of those, against 68 % and 99 % before. Since then the threshold must also hold with any one development source left out. I made that change after seeing the held-out result, so the answer columns below are a second look. The model alone now answers 83 % and is right on 90 % of those. Of its 270 wrong answers, 225 come from one source, described below, and without it the figure is 98 %. **Read "right when it answers" as a figure that one odd laboratory can move by ten points.**
 
 ## The score table
 
@@ -31,42 +95,44 @@ Three ways of scoring the same identifier. Quote the bold column.
 
 | Channel | Method | Within source | Held-out sources (95 % interval) | Leaked random split | Held-out, mean over classes | Held-out records / specimens / sources |
 |---|---|---|---|---|---|---|
-| Infrared | library search | 94 % | **82 %** (65 to 92) | 98 % | 54 % | 3,304 / 1,147 / 41 |
-| Infrared | trained model | 95 % | **76 %** (57 to 88) | 95 % | 43 % | 3,304 / 1,147 / 41 |
-| Raman | library search | 91 % | **68 %** (62 to 74) | 93 % | 81 % | 462 / 317 / 7 |
-| Raman | trained model | 93 % | **75 %** (69 to 81) | 97 % | 84 % | 462 / 317 / 7 |
-| Reflectance | library search | 97 % | **78 %** (63 to 90) | 99 % | 81 % | 41 / 37 / 3 |
-| Reflectance | trained model | 97 % | **66 %** (50 to 80) | 99 % | 78 % | 41 / 37 / 3 |
-| DSC | library search | 88 % | **60 %** (50 to 70) | 86 % | 67 % | 98 / 73 / 12 |
-| DSC | trained model | 93 % | **74 %** (66 to 82) | 92 % | 60 % | 98 / 73 / 12 |
-| TGA | library search | not possible | **64 %** (51 to 79) | not possible | 59 % | 50 / 41 / 22 |
-| TGA | trained model | not possible | **56 %** (40 to 74) | not possible | 56 % | 50 / 41 / 22 |
+| Infrared | library search | 95 % | **82 %** (65 to 91) | 98 % | 58 % | 3,335 / 1,176 / 47 |
+| Infrared | trained model | 95 % | **76 %** (57 to 87) | 95 % | 49 % | 3,335 / 1,176 / 47 |
+| Raman | library search | 88 % | **69 %** (63 to 75) | 93 % | 78 % | 490 / 345 / 8 |
+| Raman | trained model | 95 % | **75 %** (70 to 80) | 97 % | 77 % | 490 / 345 / 8 |
+| Reflectance | library search | 97 % | **76 %** (62 to 89) | 98 % | 68 % | 42 / 38 / 3 |
+| Reflectance | trained model | 99 % | **69 %** (55 to 83) | 98 % | 68 % | 42 / 38 / 3 |
+| DSC | library search | 85 % | **62 %** (53 to 72) | 85 % | 60 % | 120 / 91 / 16 |
+| DSC | trained model | 90 % | **78 %** (70 to 85) | 89 % | 54 % | 120 / 91 / 16 |
+| TGA | library search | not possible | **59 %** (47 to 72) | not possible | 55 % | 54 / 45 / 25 |
+| TGA | trained model | not possible | **44 %** (32 to 58) | not possible | 44 % | 54 / 45 / 25 |
 
-Intervals are bootstrapped over specimens, because repeat scans of one piece are not independent. They do not cover the choice of laboratories, which is the larger unknown: 5 of the 7 Raman and 33 of the 41 infrared test sources hold fewer than 25 records, and reflectance has 3 sources in all. TGA has 50 pure curves in the scored set, so each source was left out in turn and neither of the other two scores exists.
+Intervals are bootstrapped over specimens, because repeat scans of one piece are not independent. They do not cover the choice of laboratories, which is the larger unknown: 6 of the 8 Raman and 39 of the 47 infrared test sources hold fewer than 25 records, and reflectance has 3 sources in all. TGA has 54 pure curves in the scored set, so each source was left out in turn and neither of the other two scores exists.
 
-**The infrared number is really two numbers.** One source, `ftir_filter`, makes up 900 of the 3,304 held-out records, on 13 materials, and it was recorded with a filter membrane in the beam. On it the search gets 43 % and the model 20 %. On the other 40 sources together the search gets 96 % and the model 96 %. The headline keeps the bad source in, because it was in the test from the start.
+**The infrared number is really two numbers.** One source, `ftir_filter`, makes up 900 of the 3,335 held-out records, on 13 materials, and it was recorded with a filter membrane in the beam. On it the search gets 43 % and the model 21 %. On the other 46 sources together the search gets 96 % and the model 96 %. The headline keeps the bad source in, because it was in the test from the start.
 
 Infrared, sources with 20 records or more:
 
 | Held-out source | Records | Search | Model |
 |---|---|---|---|
-| `ps_lids` | 1127 | 98 % | 97 % |
-| `ftir_filter` | 900 | 43 % | 20 % |
-| `os_adamopoulou` | 452 | 96 % | 99 % |
-| `os_davidson` | 298 | 97 % | 95 % |
+| `ps_lids` | 1127 | 98 % | 96 % |
+| `ftir_filter` | 900 | 43 % | 21 % |
+| `os_adamopoulou` | 452 | 98 % | 99 % |
+| `os_davidson` | 300 | 98 % | 97 % |
 | `dsc_biolldpe` | 192 | 100 % | 100 % |
 | `aged_env_ftir` | 102 | 98 % | 100 % |
-| `dsc_pepp_env` | 49 | 84 % | 100 % |
+| `dsc_pepp_env` | 49 | 86 % | 98 % |
 | `ftir_metalloid` | 48 | 88 % | 88 % |
 | `mnhn` | 24 | 38 % | 25 % |
 | `blop` | 22 | 86 % | 91 % |
+| `nylon6_yarn` | 21 | 100 % | 100 % |
 
-**So is the Raman number.** `raman_duv` was excited at 248.6 nm, and every other source used visible or near-infrared light where it is stated. On its 202 records the search gets 40 % and the model 50 %. On the other 6 sources they get 90 % and 93 %. **Don't use this tool on deep-ultraviolet Raman spectra.**
+**So is the Raman number.** `raman_duv` was excited at 248.6 nm, and every other source used visible or near-infrared light where it is stated. On its 202 records the search gets 41 % and the model 55 %. On the other 6 sources they get 89 % and 89 %. **Don't use this tool on deep-ultraviolet Raman spectra.**
 
 | Held-out source | Records | Search | Model |
 |---|---|---|---|
-| `raman_duv` | 202 | 40 % | 50 % |
-| `os_slopp` | 199 | 89 % | 94 % |
+| `os_slopp` | 204 | 88 % | 88 % |
+| `raman_duv` | 202 | 41 % | 55 % |
+| `ramses_vib` | 23 | 91 % | 91 % |
 | `pmc_12201965` | 22 | 86 % | 91 % |
 | `blop` | 21 | 86 % | 86 % |
 | `rod` | 16 | 100 % | 100 % |
@@ -79,90 +145,91 @@ The operating point is set on development sources only: a 90 % conformal set, an
 
 | Channel | Method | Accuracy if forced to answer | Right when it answers | Abstains on known materials | ECE | Abstains on materials it was never taught | Records |
 |---|---|---|---|---|---|---|---|
-| Infrared | library search | 82 % | 93 % (76 to 98) | 45 % | 0.28 | 64 % of 929 | 3,304 |
-| Infrared | trained model | 76 % | 93 % (83 to 98) | 24 % | 0.09 | 76 % of 929 | 3,304 |
-| Raman | library search | 68 % | 95 % (92 to 98) | 60 % | 0.13 | 75 % of 1,173 | 462 |
-| Raman | trained model | 75 % | 99 % (99 to 100) | 52 % | 0.04 | 88 % of 1,173 | 462 |
-| Reflectance | library search | 78 % | 100 % (100 to 100) | 68 % | 0.18 | 99 % of 1,358 | 41 |
-| Reflectance | trained model | 66 % | 100 % (100 to 100) | 71 % | 0.32 | 99 % of 1,358 | 41 |
-| DSC | library search | 60 % | n/a | 100 % | 0.34 | 100 % of 39 | 98 |
-| DSC | trained model | 74 % | n/a | 100 % | 0.36 | 100 % of 39 | 98 |
-| TGA | library search | 64 % | n/a | 100 % | 0.31 | none in the test | 50 |
-| TGA | trained model | 56 % | n/a | 100 % | 0.16 | none in the test | 50 |
+| Infrared | library search | 82 % | 95 % (86 to 98) | 28 % | 0.23 | 70 % of 932 | 3,335 |
+| Infrared | trained model | 76 % | 90 % (79 to 96) | 17 % | 0.06 | 67 % of 932 | 3,335 |
+| Raman | library search | 69 % | 94 % (90 to 98) | 78 % | 0.19 | 76 % of 1,168 | 490 |
+| Raman | trained model | 75 % | 98 % (96 to 100) | 49 % | 0.04 | 85 % of 1,168 | 490 |
+| Reflectance | library search | 76 % | 100 % (100 to 100) | 86 % | 0.34 | 95 % of 1,357 | 42 |
+| Reflectance | trained model | 69 % | 94 % (81 to 100) | 60 % | 0.47 | 98 % of 1,357 | 42 |
+| DSC | library search | 62 % | n/a | 100 % | 0.39 | 100 % of 57 | 120 |
+| DSC | trained model | 78 % | 100 % | 96 % | 0.21 | 100 % of 57 | 120 |
+| TGA | library search | 59 % | n/a | 100 % | 0.35 | none in the test | 54 |
+| TGA | trained model | 44 % | n/a | 100 % | 0.19 | none in the test | 54 |
 
 ![Reliability](figures/reliability.png)
 
 ![Trade-off](figures/abstain_tradeoff.png)
 
 - The model's probabilities are well calibrated for infrared and Raman (ECE below 0.1).
-- For reflectance, DSC and TGA the ECE rests on 41, 98 and 50 records. Read those reliability plots as sketches.
-- When the model does answer on a material it knows, it is right on 93 % of the infrared records and more than 99 % of the Raman ones. It answers on 76 % of the infrared records and 48 % of the Raman ones.
+- For reflectance, DSC and TGA the ECE rests on 42, 120 and 54 records. Read those reliability plots as sketches.
+- When the model does answer on a material it knows, it is right on 90 % of the infrared records and 98 % of the Raman ones. It answers on 83 % of the infrared records and 51 % of the Raman ones.
 
 **Unfamiliar materials are not reliably rejected.** This is the weakest part of the infrared and Raman identifiers. When a class is removed from training and then shown to them, the trained model often names a relative with confidence: polystyrene becomes ABS, for example.
 
 | Channel | Class removed from training | Records / specimens | Search abstains | Model abstains | Both-agree rule abstains |
 |---|---|---|---|---|---|
-| Infrared | ABS | 11 / 11 | 100 % | 18 % | 18 % |
-| Infrared | PA | 88 / 29 | 70 % | 99 % | 100 % |
-| Infrared | PC | 66 / 7 | 53 % | 100 % | 100 % |
-| Infrared | PE | 869 / 615 | 88 % | 68 % | 76 % |
-| Infrared | PET | 69 / 10 | 77 % | 90 % | 94 % |
-| Infrared | PLA | 128 / 69 | 81 % | 96 % | 100 % |
-| Infrared | PMMA | 120 / 2 | 87 % | 100 % | 100 % |
-| Infrared | POM | 60 / 1 | 100 % | 98 % | 98 % |
-| Infrared | PP | 228 / 169 | 99 % | 17 % | 40 % |
-| Infrared | PS | 1274 / 89 | 96 % | 18 % | 97 % |
+| Infrared | ABS | 11 / 11 | 100 % | 0 % | 91 % |
+| Infrared | PA | 110 / 51 | 88 % | 98 % | 99 % |
+| Infrared | PC | 66 / 7 | 56 % | 48 % | 98 % |
+| Infrared | PE | 870 / 616 | 29 % | 76 % | 82 % |
+| Infrared | PET | 69 / 10 | 84 % | 78 % | 97 % |
+| Infrared | PLA | 129 / 70 | 86 % | 92 % | 100 % |
+| Infrared | PMMA | 120 / 2 | 84 % | 93 % | 93 % |
+| Infrared | POM | 60 / 1 | 100 % | 100 % | 100 % |
+| Infrared | PP | 232 / 171 | 88 % | 24 % | 27 % |
+| Infrared | PS | 1274 / 89 | 76 % | 74 % | 92 % |
 | Infrared | PTFE | 60 / 1 | 100 % | 100 % | 100 % |
-| Infrared | PU | 72 / 8 | 89 % | 100 % | 100 % |
-| Infrared | PVC | 158 / 95 | 27 % | 97 % | 100 % |
-| Infrared | calcite | 6 / 6 | 33 % | 83 % | 83 % |
-| Infrared | cellulose | 71 / 11 | 75 % | 100 % | 100 % |
+| Infrared | PU | 72 / 8 | 99 % | 93 % | 99 % |
+| Infrared | PVC | 158 / 95 | 27 % | 62 % | 100 % |
+| Infrared | calcite | 6 / 6 | 33 % | 17 % | 50 % |
+| Infrared | cellulose | 71 / 11 | 79 % | 94 % | 97 % |
 | Infrared | iron oxide | 13 / 13 | 85 % | 85 % | 85 % |
-| Infrared | silicone | 5 / 5 | 80 % | 100 % | 100 % |
-| Raman | ABS | 10 / 10 | 100 % | 40 % | 40 % |
-| Raman | PA | 17 / 17 | 24 % | 59 % | 59 % |
-| Raman | PC | 9 / 9 | 89 % | 100 % | 100 % |
-| Raman | PE | 116 / 77 | 57 % | 90 % | 90 % |
-| Raman | PET | 69 / 29 | 75 % | 88 % | 88 % |
-| Raman | PLA | 19 / 19 | 79 % | 95 % | 95 % |
-| Raman | PMMA | 5 / 5 | 20 % | 40 % | 40 % |
-| Raman | PP | 125 / 59 | 92 % | 82 % | 91 % |
-| Raman | PS | 23 / 23 | 30 % | 4 % | 4 % |
-| Raman | PU | 12 / 12 | 58 % | 83 % | 83 % |
-| Raman | PVC | 14 / 14 | 64 % | 100 % | 100 % |
-| Raman | calcite | 17 / 17 | 71 % | 76 % | 82 % |
-| Raman | cellulose | 26 / 26 | 46 % | 62 % | 62 % |
+| Infrared | silicone | 5 / 5 | 100 % | 80 % | 100 % |
+| Raman | ABS | 13 / 13 | 92 % | 69 % | 69 % |
+| Raman | EVA | 5 / 5 | 80 % | 40 % | 40 % |
+| Raman | PA | 17 / 17 | 71 % | 82 % | 82 % |
+| Raman | PC | 11 / 11 | 36 % | 100 % | 100 % |
+| Raman | PE | 122 / 83 | 66 % | 79 % | 79 % |
+| Raman | PET | 71 / 31 | 75 % | 99 % | 99 % |
+| Raman | PLA | 19 / 19 | 84 % | 84 % | 84 % |
+| Raman | PMMA | 6 / 6 | 0 % | 17 % | 17 % |
+| Raman | PP | 128 / 62 | 98 % | 88 % | 93 % |
+| Raman | PS | 24 / 24 | 100 % | 8 % | 8 % |
+| Raman | PU | 12 / 12 | 67 % | 92 % | 92 % |
+| Raman | PVC | 17 / 17 | 76 % | 100 % | 100 % |
+| Raman | calcite | 17 / 17 | 100 % | 100 % | 100 % |
+| Raman | cellulose | 26 / 26 | 77 % | 73 % | 73 % |
 
 So the tool uses a second-opinion rule: it answers only when the model is sure *and* the library search names the same material. I added this rule after seeing the failure above, so its held-out numbers are a second look at those sources. The dev rows are the cleaner check.
 
 | Channel | Sources | Answers when | Answers known materials | Right when it answers | Abstains on unfamiliar materials |
 |---|---|---|---|---|---|
-| Infrared | dev, one left out in turn | search alone | 44 % | 91 % | 69 % of 2,352 |
-| Infrared | dev, one left out in turn | model alone | 81 % | 91 % | 81 % of 2,352 |
-| Infrared | dev, one left out in turn | **both agree** | 77 % | 94 % | 83 % of 2,352 |
-| Infrared | held out | search alone | 55 % | 93 % | 64 % of 929 |
-| Infrared | held out | model alone | 76 % | 93 % | 76 % of 929 |
-| Infrared | held out | **both agree** | 72 % | 99 % | 80 % of 929 |
-| Raman | dev, one left out in turn | search alone | 56 % | 94 % | 60 % of 166 |
-| Raman | dev, one left out in turn | model alone | 83 % | 91 % | 76 % of 166 |
-| Raman | dev, one left out in turn | **both agree** | 81 % | 92 % | 77 % of 166 |
-| Raman | held out | search alone | 40 % | 95 % | 75 % of 1,173 |
-| Raman | held out | model alone | 49 % | 99 % | 88 % of 1,173 |
-| Raman | held out | **both agree** | 48 % | 99 % | 91 % of 1,173 |
-| Reflectance | dev, one left out in turn | search alone | 92 % | 100 % | none there |
-| Reflectance | dev, one left out in turn | model alone | 91 % | 100 % | none there |
-| Reflectance | dev, one left out in turn | **both agree** | 91 % | 100 % | none there |
-| Reflectance | held out | search alone | 32 % | 100 % | 99 % of 1,358 |
-| Reflectance | held out | model alone | 24 % | 100 % | 100 % of 1,358 |
-| Reflectance | held out | **both agree** | 24 % | 100 % | 100 % of 1,358 |
+| Infrared | dev, one left out in turn | search alone | 68 % | 93 % | 71 % of 2,357 |
+| Infrared | dev, one left out in turn | model alone | 88 % | 93 % | 72 % of 2,357 |
+| Infrared | dev, one left out in turn | **both agree** | 83 % | 97 % | 81 % of 2,357 |
+| Infrared | held out | search alone | 72 % | 95 % | 70 % of 932 |
+| Infrared | held out | model alone | 83 % | 90 % | 67 % of 932 |
+| Infrared | held out | **both agree** | 75 % | 99 % | 74 % of 932 |
+| Raman | dev, one left out in turn | search alone | 34 % | 95 % | 73 % of 189 |
+| Raman | dev, one left out in turn | model alone | 81 % | 91 % | 75 % of 189 |
+| Raman | dev, one left out in turn | **both agree** | 79 % | 92 % | 75 % of 189 |
+| Raman | held out | search alone | 22 % | 94 % | 76 % of 1,168 |
+| Raman | held out | model alone | 51 % | 98 % | 85 % of 1,168 |
+| Raman | held out | **both agree** | 50 % | 98 % | 89 % of 1,168 |
+| Reflectance | dev, one left out in turn | search alone | 3 % | 0 % | none there |
+| Reflectance | dev, one left out in turn | model alone | 0 % | n/a | none there |
+| Reflectance | dev, one left out in turn | **both agree** | 0 % | n/a | none there |
+| Reflectance | held out | search alone | 14 % | 100 % | 95 % of 1,357 |
+| Reflectance | held out | model alone | 40 % | 94 % | 98 % of 1,357 |
+| Reflectance | held out | **both agree** | 40 % | 94 % | 98 % of 1,357 |
 
 (This was a separate training run, so the model rows differ from the operating-point table by a point or two.)
 
-It helps in both ways and cures neither. On held-out infrared the rule answers 72 % of the records and is right on 99 % of those, and it is the answer the tool prints. It still names ABS as something else when ABS was never taught, and often PP too. In Raman nothing here rejects polystyrene, ABS or PMMA well once they are missing from training.
+It helps in both ways and cures neither. On held-out infrared the rule answers 75 % of the records and is right on 99 % of those, and it is the answer the tool prints. It still names ABS as something else when ABS was never taught, and often PP too. In Raman nothing here rejects polystyrene, ABS or PMMA well once they are missing from training.
 
 ### Five random starts
 
-The same training repeated with five seeds on the held-out sources, lowest to highest. The library search has no random part.
+The same training repeated with five seeds on the held-out sources, lowest to highest. This was run on corpus version 3 and not repeated, so compare it with itself and not with the tables above. The library search has no random part.
 
 | Channel | Answer from | Right if forced | Answers | Right when it answers |
 |---|---|---|---|---|
@@ -193,51 +260,90 @@ The settings stay as they are. For infrared and Raman the setting in use is the 
 
 ### Infrared
 
-Classes (13,410 training records): ABS, PA, PC, PE, PET, PLA, PMMA, POM, PP, PS, PTFE, PU, PVC, calcite, cellulose, epoxy, iron oxide, quartz, silicone, talc.
+Classes (12,940 training records): ABS, EVA, EVOH, PA, PAN, PBAT, PBT, PC, PE, PEI, PET, PHB, PLA, PMMA, POM, PP, PS, PTFE, PU, PVA, PVC, PVDF, SAN, calcite, cellulose, epoxy, iron oxide, quartz, silicone, silk, talc, wool.
 
 Five most common confusions:
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
-| PE | PA | 119 | 2 | `ftir_filter` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
-| cellulose | PA | 61 | 2 | `ftir_filter`, `pmc_10480443` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
-| PC | PA | 60 | 1 | `ftir_filter` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
+| PE | PA | 116 | 2 | `ftir_filter` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
 | PTFE | PA | 60 | 1 | `ftir_filter` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
-| POM | PA | 59 | 1 | `ftir_filter` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
+| PU | quartz | 60 | 1 | `ftir_filter` | The same membrane bands |
+| cellulose | PA | 59 | 3 | `ftir_filter`, `pmc_10480443`, `pmc_6506600` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
+| PC | PA | 58 | 1 | `ftir_filter` | The 1646 cm-1 band of the cellulose nitrate membrane, read as amide I |
 
 Nearly all of these come from the one filter source. Those spectra are mostly the membrane under the particle: the bands at 1646, 1280 and 836 cm-1 are those of cellulose nitrate, and they are there whatever the particle is. The first of them sits on the amide I band (about 1640) that marks a polyamide. The corpus notes call the membrane "cellulose-type", and the nitrate is my reading of the bands. Subtracting a blank-filter spectrum, or lifting particles off the filter, would do more than any change to the model. Without that source, the most common confusions are these:
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
-| PS | PP | 21 | 1 | `ps_lids` | Too few specimens to say |
-| ABS | PS | 8 | 8 | `os_davidson` | ABS is about half styrene, so the ring lines are the same (Raman 1002, 1032, 1603; infrared 694, 1492, 1601 cm-1). The nitrile band at 2237 that separates them lies in the 1850 to 2700 gap that preprocessing cuts out |
+| PS | EVA | 30 | 2 | `os_davidson`, `ps_lids` | Too few specimens to say |
+| PS | ABS | 11 | 1 | `ps_lids` | Too few specimens to say |
 | PE | PP | 8 | 8 | `ftir_metalloid`, `os_adamopoulou`, `os_davidson` | Shared C-H bands near 2850 to 2920 and 1460 cm-1; a weak methyl band at 1377 decides |
-| PS | ABS | 5 | 1 | `ps_lids` | Too few specimens to say |
 | iron oxide | PE | 4 | 4 | `mnhn` | Too few specimens to say |
+| PS | PP | 4 | 1 | `ps_lids` | Too few specimens to say |
 
-HDPE and LDPE are one class here, and so are PA6 and PA66: their spectra differ by less than two instruments do. The band table has 38 bands with assignments and how often each is really seen: [bands_infrared.csv](bands_infrared.csv).
+HDPE and LDPE are one class here, and so are PA6 and PA66; the next section tells them apart. The band table has 38 bands with assignments and how often each is really seen: [bands_infrared.csv](bands_infrared.csv).
+
+#### The second step: which grade?
+
+Once a sample is named PE, nylon or PET, a second step looks for the grade. "Says" is how often it commits itself.
+
+| Read from | Question | Tested on | Records / laboratories | Right if forced | Says | Right when it says |
+|---|---|---|---|---|---|---|
+| DSC, heating | HDPE or LDPE/LLDPE | windows set beforehand | 77 / 6 | 100 % | 100 % | 100 % |
+| DSC, heating | PA6 or PA66 | windows set beforehand | 3 / 1 | 100 % | 100 % | 100 % |
+| DSC, heating | PET or PBT | windows set beforehand | 39 / 7 | 90 % | 92 % | 97 % |
+| Infrared | HDPE or LDPE/LLDPE | held out | 317 / 5 | 81 % | 74 % | 74 % |
+| Infrared | HDPE or LDPE/LLDPE | dev, one laboratory left out | 2,678 / 7 | 88 % | 58 % | 85 % |
+| Infrared | PA6 or PA66 | dev, one laboratory left out | 127 / 3 | 65 % | 26 % | 82 % |
+| Infrared | PA6 or PA66 | held out | 21 / 1 | 100 % | 100 % | 100 % |
+| Raman | HDPE or LDPE/LLDPE | dev, one laboratory left out | 615 / 3 | 67 % | 50 % | 75 % |
+| Raman | HDPE or LDPE/LLDPE | held out | 64 / 3 | 70 % | 70 % | 80 % |
+| Raman | PA6 or PA66 | dev, one laboratory left out | 13 / 3 | 69 % | 85 % | 82 % |
+
+- **The melting point is the way to do it.** All 77 heating ramps of polyethylene came out right, among them 7 of HDPE from a laboratory that was not looked at when the limits (126 and 129 degC) were set. The two nylons have 3 ramps from one laboratory. PET that has degraded badly melts as low as 223 degC and then reads as PBT, which happened once.
+- **Infrared only leans.** Between HDPE and LDPE it is right about 5 times in 6 in a laboratory left out, and it fails on the filter source, where it called all 60 LDPE spectra HDPE. The tool prints it as a lean. Without the filter source it made no mistake on the held-out records it spoke on, but these are nearly all one LDPE study.
+- **Raman does not separate HDPE from LDPE between laboratories,** and neither infrared nor Raman has enough laboratories for PA6 against PA66, so the tool says nothing there. The 21 PA6 spectra that came out right are one yarn study.
+- A density settles PE as well: from 0.941 g/cm3 it is HDPE, up to 0.925 LDPE or LLDPE. These are the usual classes for unfilled material, and this step was not tested.
+
+#### The nitrile line
+
+ABS and SAN hold acrylonitrile, polystyrene does not, and the rest of their spectra is nearly the same. The line near 2237 cm-1 sits in the region that preprocessing removes, so it is read separately, from the raw file, and only shifts the weight between PS, ABS and SAN.
+
+| Channel | Sources | Material | Records / sources | Model right, without the line | with it | Named right / wrong, without the line | with it |
+|---|---|---|---|---|---|---|---|
+| Raman | dev, one left out in turn | PS | 353 / 9 | 87 % | **91 %** | 253 / 0 | **269 / 0** |
+| Raman | dev, one left out in turn | ABS | 319 / 6 | 47 % | **62 %** | 91 / 15 | **169 / 29** |
+| Raman | held out | ABS | 13 / 2 | 85 % | **100 %** | 6 / 1 | **8 / 0** |
+| Raman | held out | PS | 24 / 4 | 96 % | **96 %** | 22 / 0 | **22 / 0** |
+| Infrared | dev, one left out in turn | PS | 808 / 8 | 88 % | **89 %** | 660 / 34 | **699 / 24** |
+| Infrared | dev, one left out in turn | ABS | 59 / 3 | 47 % | **49 %** | 17 / 8 | **19 / 8** |
+| Infrared | held out | PS | 1,274 / 5 | 94 % | **96 %** | 1165 / 11 | **1192 / 10** |
+| Infrared | held out | ABS | 11 / 1 | 82 % | **100 %** | 7 / 0 | **11 / 0** |
+
+"Search and model agree" is counted before and after. A clear line rules polystyrene out. Its absence means little in infrared, where about a quarter of the development spectra of ABS and SAN do not show it, and much in Raman, where 4 % do not. The limits were set on development sources. The line also appears in some PU and PVC infrared spectra, so it is not used outside these three. In Raman the check also has a cost: of the ABS spectra it now names more, but 29 of 198 wrongly instead of 15 of 106, nearly all from one laboratory whose nitrile line is weak or missing.
 
 ### Raman
 
-Classes (3,782 training records): ABS, PA, PC, PE, PET, PLA, PMMA, POM, PP, PS, PTFE, PU, PVC, calcite, cellulose, silicone.
+Classes (3,856 training records): ABS, EVA, PA, PC, PE, PEG, PET, PLA, PMMA, POM, PP, PS, PTFE, PU, PVC, calcite, cellulose, silicone.
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
-| PP | PE | 27 | 11 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
-| PET | PE | 14 | 7 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
-| PE | PP | 10 | 5 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
-| PP | silicone | 6 | 5 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
-| PET | PU | 5 | 5 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
+| PP | PE | 16 | 8 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
+| PET | PE | 13 | 8 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
+| PE | PP | 12 | 6 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
+| PP | PVC | 8 | 5 | `raman_duv` | Excited at 248.6 nm. No training spectrum was, and the band heights change with the laser wavelength |
+| EVA | PE | 5 | 5 | `os_slopp` | Too few specimens to say |
 
-All five come from the deep-ultraviolet source. That the laser wavelength is the cause is my reading and was not tested. I did test the usual suspect, fluorescence: background height hardly separates the misread spectra from the others (AUC 0.6, where 0.5 is chance; 12 misread of 199). So it is not the main cause in this set. Band table, 35 bands: [bands_raman.csv](bands_raman.csv). Without `raman_duv` the most common confusions are these:
+All but the EVA row come from the deep-ultraviolet source. EVA is mostly ethylene, and in Raman the tool has never told it from PE. That the laser wavelength is the cause is my reading and was not tested. I did test the usual suspect, fluorescence: background height hardly separates the misread spectra from the others (AUC 0.66, where 0.5 is chance; 24 misread of 204). So it is not the main cause in this set. Band table, 35 bands: [bands_raman.csv](bands_raman.csv). Without `raman_duv` the most common confusions are these:
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
+| EVA | PE | 5 | 5 | `os_slopp` | Too few specimens to say |
+| ABS | PS | 2 | 2 | `ramses_vib` | ABS is about half styrene, so the ring lines are the same (Raman 1002, 1032, 1603; infrared 694, 1492, 1601 cm-1). The nitrile line at 2237 that separates them is read on its own, after this step (see "The nitrile line") |
+| PA | PE | 2 | 2 | `os_slopp`, `pmc_12201965` | Too few specimens to say |
 | PLA | PET | 2 | 2 | `blop` | Too few specimens to say |
-| PA | PE | 1 | 1 | `pmc_12201965` | Too few specimens to say |
-| PMMA | PA | 1 | 1 | `pmc_12201965` | Too few specimens to say |
-| PP | PC | 1 | 1 | `os_slopp` | No shared line explains it. The search names PP for one of the two, so I suspect the model |
-| PP | PET | 1 | 1 | `os_slopp` | Too few specimens to say |
+| PU | PA | 2 | 2 | `os_slopp` | Too few specimens to say |
 
 **One more test, taken once.** [Miller 2022](https://osf.io/7cqv4) (CC BY 4.0) is a Raman library of microplastics that nothing here was trained or tuned on. The corpus notes had checked each spectrum's bands against its label before this test:
 
@@ -247,51 +353,52 @@ All five come from the deep-ultraviolet source. That the laser wavelength is the
 | Every label the tool knows, right or not | 38 / 37 | 14 | 63 % | 63 % | 27 | 22 |
 | Materials never taught | 17 / 16 |  |  |  | 6 | 0 |
 
-Where the spectrum shows the material it is labelled as, both methods named every one of the 24 spectra correctly. That is a small set of clear spectra (85 to 100 % at 95 % confidence for a set this size). Most of the other labels are not what the spectrum shows, so the lower score on them says as much about the labels as about the tool. The weak point is the last row: 6 of 17 spectra of materials the tool was never taught still got a name.
+Where the spectrum shows the material it is labelled as, both methods named every one of the 24 spectra correctly. That is a small set of clear spectra (85 to 100 % at 95 % confidence for a set this size). Most of the other labels are not what the spectrum shows, so the lower score on them says as much about the labels as about the tool. This was measured with version 3. Miller 2022 is part of the training set now, so the test cannot be repeated. The weak point is the last row: 6 of 17 spectra of materials the tool was never taught still got a name.
 
-### Reflectance (41 held-out records)
+### Reflectance (42 held-out records)
 
-Classes: PE, PET, PP, PS, PVC. All its training data comes from one source.
+Classes: ABS, PE, PET, PP, PS, PVC. All its training data comes from one source.
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
-| PE | PVC | 10 | 10 | `usgs_splib07` | Shared C-H overtones near 1200, 1400 and 1730 nm. PVC differs by small shifts, and thick or coloured pieces flatten the bands |
-| PET | PVC | 2 | 2 | `refl_soil_mp`, `usgs_splib07` | PET is marked by a narrow aromatic overtone near 1660 nm, which is lost first in dirty or thick pieces |
+| PE | PVC | 9 | 9 | `usgs_splib07` | Shared C-H overtones near 1200, 1400 and 1730 nm. PVC differs by small shifts, and thick or coloured pieces flatten the bands |
 | PVC | PE | 2 | 2 | `refl_soil_mp`, `usgs_splib07` | Shared C-H overtones near 1200, 1400 and 1730 nm |
+| ABS | PE | 1 | 1 | `usgs_splib07` | Too few specimens to say |
+| PET | PVC | 1 | 1 | `usgs_splib07` | PET is marked by a narrow aromatic overtone near 1660 nm, which is lost first in dirty or thick pieces |
 
-### DSC (98 held-out records)
+### DSC (120 held-out records)
 
-Classes: PA, PC, PE, PET, PLA, PMMA, PP, epoxy, silicone.
+Classes: PA, PC, PCL, PE, PET, PLA, PMMA, PP, PS, epoxy, silicone.
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
 | PE | PP | 12 | 12 | `dsc_microwpc`, `pmc_12658212` | Cooling ramps. PE crystallises at 117 degC here and PP between 108 and 126, so the peaks overlap. On heating they melt 40 degC apart |
-| PP | PE | 4 | 4 | `dsc_microwpc` | Cooling ramps. PE crystallises at 117 degC here and PP between 108 and 126, so the peaks overlap. On heating they melt 40 degC apart |
-| PP | PLA | 3 | 3 | `dsc_rpp` | Both melt between 160 and 180 degC |
-| PLA | PC | 2 | 2 | `dsc_pine` | Too few specimens to say |
-| PC | PLA | 1 | 1 | `dsc_petpc` | Too few specimens to say |
+| PLA | PP | 5 | 5 | `dsc_pine`, `pla_dsc_rates` | Both melt between 160 and 180 degC |
+| PP | PLA | 4 | 4 | `dsc_rpp`, `dsc_sodis_pp` | Both melt between 160 and 180 degC |
+| PP | PE | 2 | 2 | `dsc_microwpc` | Cooling ramps. PE crystallises at 117 degC here and PP between 108 and 126, so the peaks overlap. On heating they melt 40 degC apart |
+| PA | PET | 1 | 1 | `fdm_space` | Too few specimens to say |
 
-- **It narrows a family and does not name a grade.** Its 90 % set always held more than one material, so it abstained every time. Forced to guess, the model is right 74 % of the time and the curve search 60 %.
-- **Run heating ramps.** The forced guess is right on 32 of 39 heating ramps and 33 of 51 cooling ramps. The other 8, one PP study, do not state a direction, and all are right.
-- **Where it does reach a grade:** a melting point separates HDPE from LDPE (about 130 against 110 degC) and PA6 from PA66 (about 220 against 260 degC). The tool prints that as a hint and not as an identification, because the corpus has too few of each to score.
+- **It narrows a family and does not name a grade.** Its 90 % set nearly always held more than one material, so it abstained 96 % of the time. Forced to guess, the model is right 78 % of the time and the curve search 62 %.
+- **Run heating ramps.** Forced to guess, the model is right on 37 of 55 cooling ramps, 49 of 57 heating ramps, 7 of 8 ramps without a stated direction.
+- **Where it does reach a grade:** a melting point separates HDPE from LDPE (about 130 against 110 degC) and PA6 from PA66 (about 220 against 260 degC). The scores are in the section on grades above.
 - Tg is always read as the midpoint at half step height (ISO 11357-2), and Tm and Tc as peak temperatures (ISO 11357-3). The code refuses to subtract two values read by different conventions. How few published values that leaves is said below.
 - Per cent crystallinity uses literature melting enthalpies: [TA Instruments TN048](https://www.tainstruments.com/pdf/literature/TN048.pdf), and 93 J/g for PLA (Fischer 1973). The 5 % standard uncertainty on them is my allowance for the spread in the literature.
 
 **What this does that NETZSCH Identify does not, and what it does not.** The idea that Identify handles only single polymers is out of date, so please don't use it in the write-up. Its KIMW library covers [1,250 measurements on 174 polymer types](https://analyzing-testing.netzsch.com/en/products/software/identify) and [includes blends](https://analyzing-testing.netzsch.com/en/application-literature/polymer-identification-by-means-of-kimw-database-and-identify). NETZSCH has [quantified HDPE and PP in recyclate](https://analyzing-testing.netzsch.com/en/application-literature/netzsch-tools-to-identify-and-quantify-different-plastic-compositions-in-the-recycling-stream), and sells [Proteus Now Quantify](https://analyzing-testing.netzsch.com/en/application-literature/using-dsc-to-quantify-polymer-mixtures-possiblities-and-challenges) for mixtures, PA6 with PA66 included. Curve search is not new here either. What can be claimed: open data and code, spectra and thermal curves in one tool, accuracy on instruments never seen, published detection limits, and an answer that can be ABSTAIN or CONFLICT.
 
-### TGA (50 records)
+### TGA (54 records)
 
-Classes: PA, PE, PET, PLA, PMMA, PP, PU, PVC, cellulose, silicone.
+Classes: PA, PE, PET, PLA, PMMA, PP, PS, PU, PVC, cellulose, silicone.
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
-| PLA | PMMA | 5 | 5 | `dsc_cups`, `pla_ldh`, `tga_biochar`, `tga_pla_stearate` | Too few specimens to say |
-| PP | PA | 5 | 4 | `dsc_cups`, `dsc_pepp_env`, `dsc_ppcf` | Too few specimens to say |
-| PP | silicone | 4 | 1 | `dsc_pepp_env` | Too few specimens to say |
-| PLA | PVC | 2 | 2 | `tga_plapbsu` | Too few specimens to say |
-| PU | PMMA | 2 | 2 | `thermal_softrobotics` | Too few specimens to say |
+| PE | PP | 6 | 6 | `dsc_pepp_env`, `pe_rotomould`, `pmc_11004134`, `tga_ldpe_pvoh` | Too few specimens to say |
+| PP | PE | 5 | 4 | `dsc_pepp_env`, `pp_grid`, `pp_recycled_nzeh` | Too few specimens to say |
+| PLA | PMMA | 4 | 4 | `pla_ldh`, `tga_biochar`, `tga_pla_stearate` | Too few specimens to say |
+| PU | PMMA | 3 | 3 | `tga_pu_bio`, `thermal_softrobotics` | Too few specimens to say |
+| PP | PS | 3 | 2 | `dsc_pepp_env`, `dsc_ppcf` | Too few specimens to say |
 
-Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With 10 classes and 22 sources the task is harder and the score is 64 % for the search and 56 % for the model. Eleven of the records are one study of weathered PE and PP, where both methods are right on 4. It never answers now, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
+Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With 11 classes and 25 sources the task is harder and the score is 59 % for the search and 44 % for the model. Seven of the records are one study of weathered PE and PP, where both methods are right on 1. It never answers now, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
 
 ### Diffraction (520 measured patterns, not a trained channel)
 
@@ -326,12 +433,12 @@ This route uses no example spectra. It reads values off the curve and compares t
 
 | Channel | Materials in the table | Records / sources | Table lookup, forced | Table lookup answers | Right when it answers | Library search | Trained model |
 |---|---|---|---|---|---|---|---|
-| Infrared | 14 | 3,151 / 33 | 80 % | 74 % | 98 % | 85 % | 79 % |
-| Raman | 15 | 476 / 7 | 47 % | 37 % | 86 % | 66 % | 72 % |
+| Infrared | 15 | 3,182 / 39 | 80 % | 74 % | 98 % | 85 % | 79 % |
+| Raman | 16 | 499 / 8 | 49 % | 38 % | 87 % | 68 % | 74 % |
 
-It abstained on 76 % of 1,082 of the infrared records and 82 % of 1,159 of the Raman records of materials it does not list. The larger table names more materials than the short list did and is a little less often right, mostly because papers also list weak bands. The tool prints this as a third opinion beside the answer.
+It abstained on 76 % of 1,085 of the infrared records and 82 % of 1,159 of the Raman records of materials it does not list. The larger table names more materials than the short list did and is a little less often right, mostly because papers also list weak bands. The tool prints this as a third opinion beside the answer.
 
-**Tg and Tm: the table exists, but hardly any of it may be used.** Of 594 published melting points, 7 say how they were read (peak or onset). Of 464 glass transitions, 66 do. Values read in different ways are never compared here, so the rest are left out. What remains answers 2 of 83 held-out heating curves. That is too thin to use, and the tool does not show it.
+**Tg and Tm: the table exists, but hardly any of it may be used.** Of 594 published melting points, 7 say how they were read (peak or onset). Of 464 glass transitions, 66 do. Values read in different ways are never compared here, so the rest are left out. What remains answers 3 of 111 held-out heating curves. That is too thin to use, and the tool does not show it.
 
 ## Elements from EDS
 
@@ -409,38 +516,40 @@ The first laboratory's products are recognised well: benzene, toluene, naphthale
 
 ## One spectrum for a shortlist, two for a name
 
-The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and infrared with DSC gained little.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
+The idea to test: one spectrum narrows the sample to five or ten candidates and sometimes names it, and a second kind of spectrum settles it. **It mostly holds, best for infrared with Raman. A second spectrum always left some samples as a shortlist, and EVA stays a problem, because Raman takes it for PE.** It assumes the library contains the material and the two spectra are of different kinds. Every record below comes from a source, laboratory or paper that the identifier never saw.
 
 **Plastics.** Only cases with both measurements are counted, so the numbers differ from the fusion table further down. The two records are from different specimens of the same material, because very few samples were measured both ways. There are at most 20 materials to choose from, so a place in the first five is easier here than for molecules.
 
 | Pair | Used | Materials | Right one first (95 % interval) | In the first three | In the first five | Named | Right when named | Conflict |
 |---|---|---|---|---|---|---|---|---|
-| infrared + raman | infrared | 13 | **76 %** (70 to 84 %) | 86 % | 87 % | 53 % | 99 % | 0 % |
-|  | raman | 13 | **87 %** (82 to 93 %) | 92 % | 95 % | 84 % | 96 % | 0 % |
-|  | **both** | 13 | **95 %** (92 to 98 %) | 97 % | 98 % | 85 % | 99 % | 8 % |
-| infrared + reflectance | infrared | 5 | **96 %** (92 to 99 %) | 97 % | 98 % | 72 % | 99 % | 0 % |
-|  | reflectance | 5 | **77 %** (63 to 88 %) | 82 % | 82 % | 39 % | 100 % | 0 % |
-|  | **both** | 5 | **98 %** (97 to 100 %) | 98 % | 99 % | 95 % | 99 % | 0 % |
-| infrared + dsc | infrared | 6 | **83 %** (74 to 92 %) | 84 % | 84 % | 68 % | 100 % | 0 % |
-|  | dsc | 6 | **62 %** (54 to 67 %) | 98 % | 100 % | 28 % | 72 % | 0 % |
-|  | **both** | 6 | **85 %** (77 to 94 %) | 94 % | 99 % | 84 % | 97 % | 0 % |
-| raman + reflectance | raman | 5 | **83 %** (76 to 90 %) | 92 % | 98 % | 75 % | 98 % | 0 % |
-|  | reflectance | 5 | **78 %** (62 to 88 %) | 82 % | 82 % | 39 % | 100 % | 0 % |
-|  | **both** | 5 | **98 %** (94 to 100 %) | 98 % | 99 % | 76 % | 100 % | 0 % |
-| raman + dsc | raman | 6 | **88 %** (77 to 91 %) | 94 % | 95 % | 81 % | 97 % | 0 % |
-|  | dsc | 6 | **60 %** (53 to 68 %) | 99 % | 100 % | 26 % | 69 % | 0 % |
-|  | **both** | 6 | **93 %** (85 to 97 %) | 99 % | 100 % | 74 % | 99 % | 0 % |
-| reflectance + dsc | reflectance | 3 | **77 %** (65 to 89 %) | 83 % | 83 % | 33 % | 100 % | 0 % |
-|  | dsc | 3 | **78 %** (67 to 87 %) | 98 % | 100 % | 24 % | 92 % | 0 % |
-|  | **both** | 3 | **87 %** (81 to 93 %) | 98 % | 100 % | 33 % | 100 % | 0 % |
+| infrared + raman | infrared | 15 | **79 %** (72 to 84 %) | 82 % | 84 % | 76 % | 99 % | 0 % |
+|  | raman | 15 | **81 %** (74 to 85 %) | 89 % | 91 % | 83 % | 91 % | 0 % |
+|  | **both** | 15 | **91 %** (87 to 95 %) | 98 % | 98 % | 89 % | 96 % | 8 % |
+| infrared + reflectance | infrared | 6 | **92 %** (88 to 99 %) | 96 % | 97 % | 89 % | 99 % | 0 % |
+|  | reflectance | 6 | **65 %** (56 to 74 %) | 78 % | 83 % | 0 % | n/a | 0 % |
+|  | **both** | 6 | **95 %** (91 to 99 %) | 99 % | 99 % | 96 % | 97 % | 0 % |
+| infrared + dsc | infrared | 7 | **86 %** (77 to 96 %) | 87 % | 88 % | 86 % | 99 % | 0 % |
+|  | dsc | 7 | **55 %** (49 to 59 %) | 99 % | 100 % | 48 % | 74 % | 0 % |
+|  | **both** | 7 | **94 %** (90 to 99 %) | 99 % | 99 % | 89 % | 98 % | 1 % |
+| raman + reflectance | raman | 6 | **86 %** (80 to 95 %) | 95 % | 98 % | 79 % | 96 % | 0 % |
+|  | reflectance | 6 | **66 %** (54 to 74 %) | 79 % | 83 % | 0 % | n/a | 0 % |
+|  | **both** | 6 | **94 %** (89 to 99 %) | 99 % | 100 % | 77 % | 97 % | 0 % |
+| raman + dsc | raman | 7 | **86 %** (79 to 93 %) | 92 % | 95 % | 82 % | 97 % | 0 % |
+|  | dsc | 7 | **55 %** (50 to 59 %) | 99 % | 100 % | 46 % | 73 % | 0 % |
+|  | **both** | 7 | **94 %** (88 to 98 %) | 98 % | 100 % | 76 % | 99 % | 0 % |
+| reflectance + dsc | reflectance | 3 | **84 %** (71 to 92 %) | 90 % | 100 % | 0 % | n/a | 0 % |
+|  | dsc | 3 | **78 %** (67 to 91 %) | 100 % | 100 % | 70 % | 78 % | 0 % |
+|  | **both** | 3 | **92 %** (88 to 97 %) | 100 % | 100 % | 48 % | 99 % | 0 % |
+
+**EVA is why infrared with Raman looks worse than on version 3** (95 % first, 99 % right when named). Version 3 did not have it as a material, and it counts as one of 15 here, although its test rests on 3 infrared and 5 Raman spectra. Without it the pair puts the right one first in 95 % of the cases, names 93 % and is right on 97 % of those. So the pair names more often than before (85 %) and is slightly less often right.
 
 Infrared's first-five figure is low because of one source of particles on a filter, where the filter is what the spectrum shows. A shortlist cannot repair that. Without it and the deep-ultraviolet Raman source:
 
 | Pair | Used | Materials | Right one first (95 % interval) | In the first three | In the first five | Named | Right when named | Conflict |
 |---|---|---|---|---|---|---|---|---|
-| infrared + raman | infrared | 12 | **84 %** (79 to 89 %) | 94 % | 94 % | 57 % | 99 % | 0 % |
-|  | raman | 12 | **92 %** (89 to 95 %) | 96 % | 98 % | 94 % | 96 % | 0 % |
-|  | **both** | 12 | **97 %** (94 to 99 %) | 98 % | 99 % | 90 % | 98 % | 4 % |
+| infrared + raman | infrared | 13 | **90 %** (85 to 95 %) | 94 % | 95 % | 88 % | 98 % | 0 % |
+|  | raman | 13 | **81 %** (79 to 86 %) | 90 % | 91 % | 87 % | 90 % | 0 % |
+|  | **both** | 13 | **91 %** (87 to 95 %) | 98 % | 99 % | 91 % | 95 % | 7 % |
 
 **Molecules.** The library holds thousands of them. Carbon and proton NMR were taken from the same paper, so usually the same sample. The other pairs join spectra of different samples. Only pairs whose molecule is in both libraries count, except in the last column.
 
@@ -689,12 +798,12 @@ Without `--components`, the tool only says "mixture" when the second share is ab
 
 | Spectrum | Spectra | Tool says mixture | Tool names one material |
 |---|---|---|---|
-| pure, as recorded | 443 | 0 % | 88 % |
-| pure, through the SYNTHETIC distortions | 768 | 0 % | 80 % |
-| SYNTHETIC blend, 10 % minor | 768 | 0 % | 79 % |
-| SYNTHETIC blend, 20 % minor | 768 | 1 % | 72 % |
-| SYNTHETIC blend, 30 % minor | 768 | 1 % | 54 % |
-| SYNTHETIC blend, 50 % minor | 768 | 16 % | 29 % |
+| pure, as recorded | 445 | 0 % | 92 % |
+| pure, through the SYNTHETIC distortions | 768 | 0 % | 91 % |
+| SYNTHETIC blend, 10 % minor | 768 | 0 % | 91 % |
+| SYNTHETIC blend, 20 % minor | 768 | 0 % | 86 % |
+| SYNTHETIC blend, 30 % minor | 768 | 1 % | 74 % |
+| SYNTHETIC blend, 50 % minor | 768 | 10 % | 55 % |
 
 **So a single infrared spectrum usually misses a blend and names its main component.** If you suspect a blend, name the components, or run DSC on a heating ramp.
 
@@ -757,46 +866,46 @@ These cases are **assembled**: one record per channel, same material, different 
 
 | Channels | Cases | Accuracy if forced | Right when it answers | No answer | of which CONFLICT |
 |---|---|---|---|---|---|
-| infrared | 2600 | 77 % (68 to 84) | 99 % | 45 % | 0 % |
-| raman | 2600 | 87 % (82 to 92) | 96 % | 16 % | 0 % |
-| reflectance | 1000 | 76 % (60 to 87) | 100 % | 62 % | 0 % |
-| dsc | 1200 | 61 % (52 to 66) | 70 % | 72 % | 0 % |
-| infrared + raman | 2600 | 94 % (90 to 98) | 99 % | 14 % | 7 % |
-| infrared + reflectance | 2600 | 78 % (69 to 84) | 99 % | 36 % | 0 % |
-| infrared + dsc | 2600 | 78 % (69 to 85) | 97 % | 38 % | 0 % |
-| raman + reflectance | 2600 | 86 % (81 to 92) | 96 % | 17 % | 0 % |
-| raman + dsc | 2600 | 90 % (86 to 95) | 96 % | 18 % | 0 % |
-| reflectance + dsc | 1600 | 68 % (58 to 74) | 82 % | 67 % | 0 % |
-| infrared + raman + reflectance | 2600 | 94 % (90 to 98) | 99 % | 14 % | 7 % |
-| infrared + raman + dsc | 2600 | 94 % (90 to 98) | 99 % | 14 % | 7 % |
-| infrared + reflectance + dsc | 2600 | 79 % (70 to 85) | 98 % | 35 % | 0 % |
-| raman + reflectance + dsc | 2600 | 91 % (86 to 95) | 97 % | 18 % | 0 % |
-| infrared + raman + reflectance + dsc | 2600 | 95 % (90 to 98) | 99 % | 14 % | 7 % |
+| infrared | 3000 | 77 % (73 to 84) | 98 % | 25 % | 0 % |
+| raman | 3000 | 81 % (74 to 84) | 91 % | 17 % | 0 % |
+| reflectance | 1200 | 65 % (56 to 76) | n/a | 100 % | 0 % |
+| dsc | 1400 | 56 % (48 to 59) | 75 % | 53 % | 0 % |
+| infrared + raman | 3000 | 90 % (87 to 94) | 95 % | 11 % | 8 % |
+| infrared + reflectance | 3000 | 78 % (73 to 85) | 97 % | 22 % | 0 % |
+| infrared + dsc | 3000 | 82 % (77 to 87) | 98 % | 24 % | 0 % |
+| raman + reflectance | 3000 | 84 % (77 to 87) | 91 % | 17 % | 0 % |
+| raman + dsc | 3000 | 84 % (78 to 87) | 91 % | 19 % | 0 % |
+| reflectance + dsc | 2000 | 57 % (50 to 61) | 82 % | 72 % | 0 % |
+| infrared + raman + reflectance | 3000 | 90 % (87 to 94) | 95 % | 11 % | 8 % |
+| infrared + raman + dsc | 3000 | 90 % (87 to 94) | 95 % | 11 % | 8 % |
+| infrared + reflectance + dsc | 3000 | 82 % (78 to 87) | 97 % | 22 % | 0 % |
+| raman + reflectance + dsc | 3000 | 86 % (79 to 88) | 92 % | 18 % | 0 % |
+| infrared + raman + reflectance + dsc | 3000 | 90 % (87 to 94) | 95 % | 11 % | 8 % |
 
 What each channel adds to the other three:
 
 | Channel added last | Gain, points (95 % interval) | Cases that have it |
 |---|---|---|
-| Infrared | +3.3 (-1.7 to +7.4) | 2600 |
-| Raman | +16.0 (+10.5 to +24.0) | 2600 |
-| Reflectance | +0.5 (+0.0 to +1.6) | 1000 |
-| DSC | +0.5 (+0.0 to +2.4) | 1200 |
+| Infrared | +4.6 (+1.9 to +10.5) | 3000 |
+| Raman | +8.6 (+3.3 to +14.3) | 3000 |
+| Reflectance | +0.3 (+0.0 to +2.0) | 1200 |
+| DSC | +0.3 (+0.0 to +1.1) | 1400 |
 
-**Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
+**Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. The lower figures than on version 3 come mostly from EVA, as explained under "One spectrum for a shortlist". The nitrile check was not part of this table, and the ABS cases called PS are the ones it is meant for. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
 
 Samples that really were measured by two or more methods, each predicted without its own source:
 
 | Channels | Material | Samples | Fused best guess right | Each channel alone right | Answered | Answered and right | Conflict |
 |---|---|---|---|---|---|---|---|
-| dsc + tga | PE | 13 | 10 | dsc 9; tga 13 | 0 | 0 | 0 |
-| dsc + tga | PLA | 7 | 7 | dsc 6; tga 5 | 0 | 0 | 0 |
-| dsc + tga | PP | 4 | 2 | dsc 1; tga 2 | 0 | 0 | 0 |
+| dsc + tga | PE | 13 | 13 | dsc 12; tga 9 | 0 | 0 | 0 |
+| dsc + tga | PLA | 7 | 7 | dsc 7; tga 6 | 0 | 0 | 0 |
+| dsc + tga | PP | 4 | 3 | dsc 1; tga 2 | 0 | 0 | 0 |
 | infrared + dsc | PE | 66 | 66 | infrared 66; dsc 60 | 66 | 66 | 0 |
 | infrared + dsc + tga | PE | 1 | 1 | infrared 1; dsc 0; tga 1 | 1 | 1 | 0 |
 | infrared + dsc + tga | PP | 4 | 4 | infrared 4; dsc 0; tga 3 | 4 | 4 | 0 |
-| raman + dsc | PP | 9 | 9 | raman 9; dsc 6 | 9 | 9 | 0 |
+| raman + dsc | PP | 9 | 9 | raman 9; dsc 9 | 9 | 9 | 0 |
 
-This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum doesn't pay**: its best guess was right on 19 of 24, while TGA alone was right on 20. In version 1 the same pair answered all 24 and was wrong on 9. Until a larger test shows it is safe, the tool abstains on that pair and prints both opinions. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
+This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum is still not safe to answer from**: its best guess was right on 23 of 24, with DSC alone right on 20 and TGA alone on 17, but on version 3 the same samples gave 19. In version 1 the same pair answered all 24 and was wrong on 9. Until a larger test shows it is safe, the tool abstains on that pair and prints both opinions. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
 
 ## Using it
 
@@ -821,7 +930,8 @@ The shipped model is trained on every source, held-out ones included. The accura
 ## Limits of this card
 
 - The model in the tool is one random start (seed 0). "Five random starts" shows how far others differ.
-- Preprocessing cuts 1850 to 2700 cm-1 to remove CO2, and the nitrile band at 2237 goes with it. That band is what separates ABS from PS.
+- The mixture, diffraction, EDS, pyrolysis and molecule sections were scored on version 3 and not repeated: version 4 added no pure material to them that would change the result, apart from alloy patterns, which have their own section.
+- 80 held-out infrared records are labelled "PET or polyester" and count as an unfamiliar material. The tool calls most of them PET, so its rate of false names is overstated by about that much.
 - The corpus labels cellulose acetate as cellulose, and one PS and PVC blend as PS. Both show up as "errors" in Raman.
 - Search or model was chosen on dev sources, where the model looked slightly better. On the held-out sources the search leads in infrared, reflectance and TGA and the model in Raman and DSC. I have not switched, because choosing on the test set would spoil it.
 

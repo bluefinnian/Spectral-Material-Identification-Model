@@ -14,8 +14,8 @@ from pathlib import Path
 
 import numpy as np
 
-from . import bands, crystal, fusion, mix, phase, readout, thermal, xrd
-from .channels import softmax
+from . import bands, crystal, fusion, grades, mix, nitrile, phase, readout, thermal, xrd
+from .channels import softmax, thin
 from .preprocess import absorption_index, process
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,21 +60,23 @@ class Identifier:
         with open(path, "rb") as h:         # written by ident.build on this machine; do not load one from a stranger
             self.b = pickle.load(h)
 
-    def channel(self, name, X, M, Z=None):
-        """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN."""
+    def channel(self, name, X, M, Z=None, line=None):
+        """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN. line: strength of the nitrile line, see ident/nitrile.py."""
         c = self.b["channels"][name]
         f, cal = c["fitted"], c["cal"]
         r = f.raw(X[None], M[None], Z)
         m = fusion.METHOD[name]
-        P, best, ans, size, new = cal.decide(r, m)
-        S = cal.proba(r, "search")[0]
+        _, _, _, _, new = cal.decide(r, m)
+        P, S = nitrile.reweigh(cal.proba(r, m), f.classes, name, line), nitrile.reweigh(cal.proba(r, "search"), f.classes, name, line)[0]
+        best, size = P.argmax(1), (1 - P <= cal.q[m]).sum(1)
+        ans = (size == 1) & ~new & ~thin(f.classes, best)
         o = np.argsort(-P[0])
         ev = fusion.evidence(name, f.classes, P, new, c["conflict_q"], cal.q[m])[0]
-        second = str(f.classes[int(r["search"][0].argmax())])
+        second = str(f.classes[int(S.argmax())])
         differ = name in SECOND_OPINION and ans[0] and second != f.classes[best[0]]
         ans[0] &= not differ
         ev.alone = bool(ans[0])     # what this channel would have said by itself, second opinion included
-        why = "" if ans[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
+        why = "" if ans[0] else f"it looks most like {f.classes[best[0]]}, which the tool knows from too few laboratories to name" if thin(f.classes, best)[0] and size[0] == 1 and not new[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
         return dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(P[0][i]), 3)) for i in o[:5]],
                     library_search=[(str(f.classes[i]), round(float(r["search"][0][i]), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
                     nearest_correlation=round(float(r["top"][0]), 3)), ev
@@ -84,7 +86,12 @@ class Identifier:
             y = absorption_index(np.asarray(x, float), np.asarray(y, float) / (100 if np.percentile(y, 98) > 2 else 1))
         y, k = infrared_kind(y, kind)
         X, M = process(x, y, "infrared", k)
-        out, ev = self.channel("infrared", X, M)
+        z = nitrile.strength(x, y, k) if kind != "reflectance" else None
+        out, ev = self.channel("infrared", X, M, line=z)
+        self.styrene(out, "infrared", z)
+        if out["ranked"][0][0] == "PE" and "grade" in self.b:
+            p = float(self.b["grade"]["PE"].predict_proba(grades.features(X[None], M[None]))[0, 1])
+            out["grade_lean"] = grades.lean(p, "PE") or "undecided"
         out["read_as"] = k
         out["bands"] = bands.read(X, "infrared")[:8]
         out["table_lookup"] = self.table(X, M, "infrared")
@@ -117,9 +124,19 @@ class Identifier:
         a, best = readout.decide(readout.score_bands(X, M, name, t))
         return dict(answer=a, best=best, materials_in_table=sorted(t))
 
+    @staticmethod
+    def styrene(out, name, z):
+        """Say what the nitrile line showed, when that matters."""
+        if z is not None and nitrile.STYRENE & {c for c, p in out["ranked"][:2]}:
+            seen = z > nitrile.RATE[name][0]
+            out["nitrile_line"] = "seen near 2237 cm-1: ABS or SAN rather than PS" if seen else "not seen near 2237 cm-1: PS rather than ABS" + (", though about a quarter of ABS infrared spectra don't show it" if name == "infrared" else "")
+
     def spectrum(self, name, x, y):
         X, M = process(x, y, name)
-        out, ev = self.channel(name, X, M)
+        z = nitrile.strength(x, y) if name == "raman" else None
+        out, ev = self.channel(name, X, M, line=z)
+        if name == "raman":
+            self.styrene(out, name, z)
         if name in bands.TABLE:
             out["bands"] = bands.read(X, name)[:8]
             out["table_lookup"] = self.table(X, M, name)
@@ -135,7 +152,8 @@ class Identifier:
         out["read"] = [dict(name=t.name, value=round(t.value, 1), u=round(t.u, 1), unit=t.unit, convention=t.convention) for t in r["transitions"]]
         out["notes"] = r["notes"]
         best = out["ranked"][0][0]
-        g = thermal.grade(r["transitions"]).get(best)
+        out["grade_by_melting"] = thermal.grade(r["transitions"])
+        g = out["grade_by_melting"].get(best)
         if g:
             out["grade_hint"] = g
         h = next((t for t in r["transitions"] if t.name == "dHm"), None)
@@ -168,6 +186,17 @@ class Identifier:
         out["profile_fit"] = xrd.match(x, y)["candidates"][:3]
         return out
 
+    @staticmethod
+    def grade(name, res, density=None):
+        """The second step, for a sample already named PE, PA or PET: a melting point first, then a density, then the infrared lean."""
+        said = [("DSC melting point", res.get("dsc", {}).get("grade_by_melting", {}).get(name)), ("density", grades.by_density(density, name) if density else None),
+                ("infrared", res.get("infrared", {}).get("grade_lean") if name == "PE" else None)]
+        said = [(k, g) for k, g in said if g and "undecided" not in g]
+        if not said:
+            return None
+        k, g = said[0]
+        return dict(grade=g, read_from=k, others={a: b for a, b in said[1:]}, note="" if all(b == g for _, b in said[1:]) else "these do not agree; the first one counts most")
+
     def case(self, files, **o):
         """files: {channel: (axis, values)}. Returns the per-channel answers and the combined one."""
         res, ev = {}, []
@@ -197,6 +226,9 @@ class Identifier:
         else:
             out["status"] = out["answer"] = res["xrd"]["answer"] if "xrd" in res else "ABSTAIN"
             out["ranked"] = []
+        g = self.grade(out["answer"], res, o.get("density"))
+        if g:
+            out["grade"] = g
         if "xrd" in res and ev:
             out["diffraction"] = "Listed beside the answer, not combined with it: its references are simulated and it has no calibrated probability."
         m = res.get("infrared", {}).get("mixture")
@@ -376,6 +408,9 @@ def show_techniques(r):
 
 def show(r):
     L = [f"{r['answer']}" + (f"  ({r['ranked'][0][1]:.0%}{', weak: below even odds' if r['ranked'][0][1] < .5 else ''})" if r["status"] == "ANSWER" and r["ranked"] else "")]
+    if "grade" in r:
+        g = r["grade"]
+        L.append(f"  grade: {g['grade']}, from the {g['read_from']}" + ("" if g["read_from"] != "infrared" else " (a lean, right about 5 times in 6)") + (f"; {g['note']}: " + ", ".join(f"{k} says {v}" for k, v in g["others"].items()) if g["note"] else ""))
     if "reason" in r:
         L.append("  " + r["reason"])
     if "conflict" in r:
@@ -400,6 +435,10 @@ def show(r):
             c = a["crystallinity_percent"]; L.append(f"  crystallinity {c['value']} +/- {c['u']} % (standard uncertainty), if it is {c['assumes']}")
         if "grade_hint" in a:
             L.append(f"  melting point fits: {a['grade_hint']}")
+        if "grade_lean" in a:
+            L.append(f"  grade: {'undecided between HDPE and LDPE' if a['grade_lean'] == 'undecided' else 'leans to ' + a['grade_lean']} (right about 5 times in 6 when it leans; a DSC melting point or a density settles it)")
+        if "nitrile_line" in a:
+            L.append(f"  nitrile line {a['nitrile_line']}")
         if a.get("table_lookup", {}).get("best"):
             q = a["table_lookup"]
             L.append(f"  published bands: {q['answer']}" + (f" (closest: {q['best']})" if q["answer"] == "ABSTAIN" else ""))
@@ -460,7 +499,7 @@ def main(argv=None):
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
-                                 xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None))
+                                 xrd=dict(wavelength=a.wavelength, elements=a.elements.split(",") if a.elements else None), density=a.density)
     if met:
         r["metals"] = met
     if mol:

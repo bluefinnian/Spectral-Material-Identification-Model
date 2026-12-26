@@ -19,6 +19,8 @@ from scipy.signal import find_peaks, peak_widths
 from agents.harvest import OUT, ROOT
 from agents.splits import MERGE
 
+from .data import label
+
 T = np.arange(-60., 301.)
 AXIS = np.r_[T, T + 1000]  # second half: cooling. The offset only keeps the two apart.
 PEAK = "peak temperature (ISO 11357-3)"
@@ -200,7 +202,8 @@ def grade(tr):
         return {}
     pe = "LDPE or LLDPE" if tm < 126 else "HDPE" if tm > 129 else "undecided between LDPE/LLDPE and HDPE"
     pa = "PA6" if 212 <= tm <= 230 else "PA66" if 248 <= tm <= 270 else "undecided between PA6 and PA66"
-    return {"PE": pe, "PA": pa}
+    es = "PBT" if 218 <= tm <= 230 else "PET" if 238 <= tm <= 262 else "undecided between PET and PBT"      # badly degraded PET melts down to 223 and then reads as PBT
+    return {"PE": pe, "PA": pa, "PET": es}
 
 
 def blur(X, width=6.):
@@ -237,7 +240,7 @@ def table(include_mixtures=False):
     src = g.groupby("source_id").part.first()
     d["part"] = d.source_id.map(src).fillna("test")
     d["random_part"] = d.record_id.map(r)
-    d["y"], d["source"], d["specimen"], d["dev"] = d.material_label.replace(MERGE), d.source_id, d.sample_id, d.part != "test"
+    d["y"], d["source"], d["specimen"], d["dev"] = label("dsc", d.material_label, d.grade), d.source_id, d.sample_id, d.part != "test"
     S = pd.DataFrame([v["scalars"] for v in res])
     d.attrs["dropped"] = dropped
     return d, blur(np.stack([v["X"] for v in res])), np.stack([v["M"] for v in res]), S, res
@@ -304,5 +307,5 @@ def tga_table():
         except ValueError:
             pass
     d = d.iloc[keep].drop(columns=["axis", "values"]).reset_index(drop=True)
-    d["y"], d["source"], d["specimen"], d["dev"], d["part"] = d.material_label.replace(MERGE), d.source_id, d.sample_id, True, "train"
+    d["y"], d["source"], d["specimen"], d["dev"], d["part"] = label("tga", d.material_label, d.grade), d.source_id, d.sample_id, True, "train"
     return d, np.stack([v["X"] for v in res]), np.stack([v["M"] for v in res]), pd.DataFrame([v["scalars"] for v in res]), res
