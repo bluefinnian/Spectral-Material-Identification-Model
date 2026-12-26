@@ -1,0 +1,9 @@
+given,patterns,first,in_5,in_10,named,named_right
+visible,201,130,154,158,86,82
+elements,201,138,162,165,93,89
+elements + system,201,139,162,165,93,92
+elements + wrong system,201,138,161,164,2,1
+visible + system,201,131,154,158,86,85
+with errors,201,101,123,127,61,56
+with errors + system,201,102,123,127,56,56
+system alone,201,105,131,140,0,0
