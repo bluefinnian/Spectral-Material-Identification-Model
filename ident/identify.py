@@ -301,8 +301,8 @@ def read_composition(text):
     return {e: x for e, x in v.items() if x > 0}
 
 
-def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None):
-    """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey.
+def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None):
+    """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey, graphite shape of a cast iron from an image (ident/graphite.py).
     Takes the pattern out of `files` unless no simple metal structure explains it; then the search over fixed cells goes on with it."""
     out = {}; elements = elements or (sorted(composition) if composition else None)
     metal = metal or bool(elements) and is_metal(elements, composition)
@@ -321,6 +321,9 @@ def metals(files, elements=None, composition=None, metal=False, wavelength=None,
     if xps:
         from . import xps_elements
         out["xps"] = xps_elements.identify(*read_file(xps), xps_source) | dict(note="XPS sees the outer few nanometres and sometimes lists a small element that is not there. It supports the other measurements and never names a grade; its elements are not passed on to them.")
+    if graphite_image:
+        from . import graphite
+        out["graphite"] = graphite.identify(graphite_image, composition)
     return out
 
 
@@ -348,6 +351,9 @@ def show_metals(r):
         x = r["xps"]
         L.append("xps, surface: " + (", ".join(e for e, *_ in x["elements"]) or "no element found") + (f"; doubtful: {', '.join(x['doubtful'])}" if x["doubtful"] else ""))
         L.append("  " + x["note"])
+    if "graphite" in r:
+        from . import graphite
+        L.append(graphite.show(r["graphite"]))
     return "\n".join(L)
 
 
@@ -500,6 +506,7 @@ def main(argv=None):
     p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --powder")
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
+    p.add_argument("--graphite-image", metavar="IMAGE", help="cast iron only: optical micrograph, polished and not etched, without scale bar or labels; tells ductile iron from grey or compacted iron. Best with --composition, carbon included")
     a = p.parse_args(argv)
     if a.tube and not a.wavelength:
         from .alloy import TUBES
@@ -512,7 +519,7 @@ def main(argv=None):
         files["xrd"] = read_powder(a.xrd)
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
-    met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source))
+    met = metals(files, a.elements.split(",") if a.elements else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
     if (mol or more or met) and not files:
         print(json.dumps(dict(metals=met, molecules=mol, techniques=more), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_metals(met), show_techniques(more), show_molecules(mol)) if v))
         return 0
