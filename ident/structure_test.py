@@ -276,17 +276,97 @@ def _whole(job):
     return out
 
 
-def whole(part="test", n=700):
+def ask(todo):
+    """How often each verdict was given, by kind of structure proposed."""
     import multiprocessing as mp
-    todo = [c + (0,) for c in cases(part, n, seed=3)]
     with mp.get_context("spawn").Pool(4) as pool:
         t = pd.DataFrame([r for v in pool.imap_unordered(_whole, todo, chunksize=10) for r in v])
     out = {k: dict(n=len(g), **{v: float((g.verdict == v).mean()) for v in ("CONSISTENT", "CONSISTENT, NOT SETTLED", "CAN'T TELL", "ANOTHER FITS BETTER", "DOESN'T FIT")}, right_named_better=float(g.right_named_better.mean()),
                    right_listed=float(g.right_listed.mean())) for k, g in t.groupby("kind")}
-    if part == "test":
-        (ROOT / "results/structure_whole.json").write_text(json.dumps(out, indent=1))
     for k, v in out.items():
         print(k, {a: round(b, 3) for a, b in v.items()})
+    return out
+
+
+def whole(part="test", n=700):
+    out = ask([c + (0,) for c in cases(part, n, seed=3)])
+    if part == "test":
+        (ROOT / "results/structure_whole.json").write_text(json.dumps(out, indent=1))
+
+
+def isolated_cases(seed=0):
+    """Natural products with assigned shifts from NP-MRD (CC BY-NC 4.0, data/raw/npmrd, not in the repository), none of them in the training or validation data. The wrong structures include real natural products of the same formula.
+
+    Many of the tables are computed, though nothing in them says so: 131.13 ppm stands in the tables of 101 of 456 molecules, unrelated ones among them. A table is left out when more than one in ten of its carbon shifts recurs, to the second decimal, in ten or more molecules. The rule looks at the tables alone, not at what the tool makes of them."""
+    import csv
+    import gzip
+    import re
+    from collections import defaultdict
+    from rdkit import Chem, DataStructs, RDLogger
+    from rdkit.Chem import rdFingerprintGenerator
+    from rdkit.Chem.rdMolDescriptors import CalcMolFormula
+    from .shifts import MAX_ATOMS, flat
+    RDLogger.DisableLog("rdApp.*")
+    raw, rng = ROOT / "data/raw/npmrd", np.random.default_rng(seed)
+    smiles = {r["NP_MRD_ID"]: r["SMILES"] for f in sorted(raw.glob("smiles*.gz")) for r in csv.DictReader(gzip.open(f, "rt", errors="replace"))}
+    known = pd.read_parquet(ROOT / "cache/shifts.parquet", columns=["key", "part"])
+    known = set(known.key[known.part.isin(["train", "validation"])])
+    best, count = {}, defaultdict(set)
+    tables, seen = {}, defaultdict(set)
+    for f in sorted((raw / "x_assignment_tables").rglob("*.txt")):
+        rows = [r for r in csv.reader(open(f, errors="replace")) if len(r) >= 4]
+        tables[f] = {k: [(float(r[2]), r[3].strip()) for r in rows if r[0].strip() == k and re.fullmatch(r"\s*-?\d+(\.\d+)?\s*", r[2])] for k in "CH"}
+        for x, _ in tables[f]["C"]:
+            seen[round(x, 2)].add(re.search(r"NP\d{7}", f.name)[0])
+    for f, val in tables.items():
+        i = re.search(r"NP\d{7}", f.name)[0]
+        mol = Chem.MolFromSmiles(smiles.get(i, ""))
+        if not smiles.get(i) or mol is None or "." in smiles[i] or mol.GetNumAtoms() > MAX_ATOMS:
+            continue
+        count["with a structure"].add(i)
+        me = flat(mol)
+        if me in known:
+            count["in the training or validation data"].add(i)
+            continue
+        if np.mean([len(seen[round(x, 2)]) >= 10 for x, _ in val["C"]] or [0]) > .1 or not val["C"] and "user" not in f.name:       # computed, or no carbon shifts to tell by. The depositors' own entries ("user") show no such repeats
+            count["with a table left out as computed"].add(i)
+            continue
+        nc = sum(a.GetAtomicNum() == 6 for a in mol.GetAtoms())
+        nh = sum(a.GetTotalNumHs() for a in mol.GetAtoms())
+        ch = sum(a.GetTotalNumHs() for a in mol.GetAtoms() if a.GetAtomicNum() == 6)
+        b = best.setdefault(me, dict(id=i, mol=mol))
+        if len(val["C"]) == nc:         # complete lists only: every carbon, and at least nine in ten of the hydrogens on carbon
+            b.setdefault("13C", S.coded([(x, 0, "") for x in sorted({round(x, 2) for x, _ in val["C"]})]))
+        if .9 * ch <= len(val["H"]) <= nh:
+            g = defaultdict(list)
+            for x, m in val["H"]:
+                g[round(x, 3)].append(m)
+            b.setdefault("1H", S.coded([(x, len(m), m[0]) for x, m in sorted(g.items())]))
+    best = {k: b for k, b in best.items() if "13C" in b and "1H" in b}
+    want, pool = {CalcMolFormula(b["mol"]) for b in best.values()}, defaultdict(dict)
+    for s in set(smiles.values()):
+        m = Chem.MolFromSmiles(s)
+        if m is not None and "." not in s and CalcMolFormula(m) in want:
+            pool[CalcMolFormula(m)].setdefault(flat(m), s)
+    fp = rdFingerprintGenerator.GetMorganGenerator(2, fpSize=1024)
+    out = []
+    for n, (me, b) in enumerate(sorted(best.items())):
+        mol, wrong = b["mol"], []
+        same = [s for k, s in sorted(pool[CalcMolFormula(mol)].items()) if k != me]
+        if same:
+            sim = DataStructs.BulkTanimotoSimilarity(fp.GetFingerprint(mol), [fp.GetFingerprint(Chem.MolFromSmiles(s)) for s in same])
+            wrong.append((same[int(np.argmax(sim))], "most similar real isomer"))
+        wrong += [(s, w.split(" ", 1)[1] if w.split(" ")[0][0] == "C" or " moved" in w else w) for s, w in S.alternatives(mol).items()] + changed(mol, rng)
+        out.append((n, Chem.MolToSmiles(mol), 3, {k: b[k] for k in ("13C", "1H")}, wrong))
+    return out, {k: len(v) for k, v in count.items()} | dict(tested=len(out), median_heavy_atoms=float(np.median([b["mol"].GetNumHeavyAtoms() for b in best.values()])) if best else 0)
+
+
+def isolated():
+    """The finished tool on isolated natural products."""
+    todo, count = isolated_cases()
+    print(count)
+    out = dict(cases=count, verdicts=ask([c + (0,) for c in todo]))
+    (ROOT / "results/structure_natural.json").write_text(json.dumps(out, indent=1))
 
 
 def double():
@@ -354,6 +434,9 @@ def msms(n=1500, seed=0):
 def card():
     J = lambda n: json.loads((ROOT / f"results/{n}.json").read_text())
     r, shift, ms, ez, W = J("structure_test"), J("shifts"), J("structure_msms"), J("structure_double_bond"), J("structure_whole")
+    N1 = J("structure_natural")
+    nc, nv = N1["cases"], N1["verdicts"]
+    nr, ns = nv["right"], nv["most similar real isomer"]
     P = lambda v: f"{100 * v:.0f} %"
     N = {"13C": "13C", "1H": "1H", "13C+1H": "both"}
     names = ["random real isomer", "most similar real isomer", "ester turned round", "amide turned round", "moved to the next atom", "moved on the ring", "the other double-bond isomer", *OTHER]
@@ -400,6 +483,10 @@ Read the first row for false alarms and the others for misses. For the made isom
 
 "Looks like a natural product" is a likeness score above 1 (Ertl 2008), not a list of isolated compounds.
 
+**Isolated natural products.** {nc['tested']} compounds from the Natural Products Magnetic Resonance Database (NP-MRD), none of them taught, solvent not given to the tool. The right structure was CONSISTENT for {P(nr['CONSISTENT'])}, NOT SETTLED for {P(nr['CONSISTENT, NOT SETTLED'])}, CAN'T TELL for {P(nr["CAN'T TELL"])} and never turned down. With so few compounds, the true rate of wrong refusals could still be about 4 %. The most similar real natural product of the same formula was called CONSISTENT in {round(ns['CONSISTENT'] * ns['n'])} of {ns['n']} cases, more often than among made compounds. In three of the five a methyl group sits on another nitrogen (relatives of theophylline), in one a double bond sits elsewhere in a long fatty chain. The tool does not make such isomers itself, so give them with `--instead`.
+
+This is the second scoring of that set. In the first, on 171 compounds, 29 % of right structures were refused. The refused ones shared the same shifts across unrelated molecules: exactly 131.13 ppm stands in the tables of 101 of 456 compounds. We take those tables to be computed, though the download does not say so. Tables with many repeated values were then left out, by a rule that does not look at the tool's answers but was written after seeing them.
+
 About 1 in 50 structures in the source is wrong, by its authors' own check, so some of the right structures called wrong may deserve it. The published structure is the authors' claim, not a certainty.
 
 ## Predicted shifts
@@ -411,7 +498,7 @@ A network of 1.1 million weights reads the bond graph. It learned from {shift['t
 - **Mass.** An exact mass confirms the formula and nothing more: every isomer has the same one. A mass that is off overrules a good NMR fit.
 - **E or Z.** The shifts alone often can't settle it. An H-H coupling of 14 to 18 Hz says E: of {ee + ze:,} test spectra with it, {ee:,} belong to molecules drawn as E. A coupling near 10 Hz is mentioned and not used. The rule was fixed before this count, the choice to use only its E half after it.
 - **MS/MS** is a clue and does not change the answer. Pieces of the right structure explain more of the spectrum than pieces of the most similar isomer in {P(a['right_explains_more'])} of {a['n']} cases (equal in {P(a['equal'])}), and more than those of a random isomer in {P(b['right_explains_more'])}.
-- **Infrared** is a list of textbook ranges for 16 groups. **It has not been tested**, because no open set of infrared spectra of organic compounds could be opened yet. It does not change the answer.
+- **Infrared** is a list of textbook ranges for 16 groups. **It has not been tested**, because the open set found for it (Chemotion, CC BY-SA 4.0) has to be downloaded by a person. It does not change the answer.
 
 ## What it can't do
 
@@ -423,7 +510,7 @@ A network of 1.1 million weights reads the bond graph. It learned from {shift['t
 
 ## Data and licences
 
-NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
+NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. NP-MRD (np-mrd.org, CC BY-NC 4.0) was used only for the test of natural products; its data are not in the repository. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
 """
     (ROOT / "reports/structure_card.md").write_text(text)
 
@@ -432,4 +519,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "whole":
         whole(*sys.argv[2:3], *map(int, sys.argv[3:]))
     else:
-        dict(setup=setup, test=test, msms=msms, double=double, card=card)[sys.argv[1]](*map(int, sys.argv[2:]))
+        dict(setup=setup, test=test, msms=msms, double=double, isolated=isolated, card=card)[sys.argv[1]](*map(int, sys.argv[2:]))

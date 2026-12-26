@@ -60,6 +60,10 @@ Read the first row for false alarms and the others for misses. For the made isom
 
 "Looks like a natural product" is a likeness score above 1 (Ertl 2008), not a list of isolated compounds.
 
+**Isolated natural products.** 72 compounds from the Natural Products Magnetic Resonance Database (NP-MRD), none of them taught, solvent not given to the tool. The right structure was CONSISTENT for 36 %, NOT SETTLED for 47 %, CAN'T TELL for 17 % and never turned down. With so few compounds, the true rate of wrong refusals could still be about 4 %. The most similar real natural product of the same formula was called CONSISTENT in 5 of 52 cases, more often than among made compounds. In three of the five a methyl group sits on another nitrogen (relatives of theophylline), in one a double bond sits elsewhere in a long fatty chain. The tool does not make such isomers itself, so give them with `--instead`.
+
+This is the second scoring of that set. In the first, on 171 compounds, 29 % of right structures were refused. The refused ones shared the same shifts across unrelated molecules: exactly 131.13 ppm stands in the tables of 101 of 456 compounds. We take those tables to be computed, though the download does not say so. Tables with many repeated values were then left out, by a rule that does not look at the tool's answers but was written after seeing them.
+
 About 1 in 50 structures in the source is wrong, by its authors' own check, so some of the right structures called wrong may deserve it. The published structure is the authors' claim, not a certainty.
 
 ## Predicted shifts
@@ -71,7 +75,7 @@ A network of 1.1 million weights reads the bond graph. It learned from 707,555 s
 - **Mass.** An exact mass confirms the formula and nothing more: every isomer has the same one. A mass that is off overrules a good NMR fit.
 - **E or Z.** The shifts alone often can't settle it. An H-H coupling of 14 to 18 Hz says E: of 2,111 test spectra with it, 2,068 belong to molecules drawn as E. A coupling near 10 Hz is mentioned and not used. The rule was fixed before this count, the choice to use only its E half after it.
 - **MS/MS** is a clue and does not change the answer. Pieces of the right structure explain more of the spectrum than pieces of the most similar isomer in 59 % of 500 cases (equal in 20 %), and more than those of a random isomer in 72 %.
-- **Infrared** is a list of textbook ranges for 16 groups. **It has not been tested**, because no open set of infrared spectra of organic compounds could be opened yet. It does not change the answer.
+- **Infrared** is a list of textbook ranges for 16 groups. **It has not been tested**, because the open set found for it (Chemotion, CC BY-SA 4.0) has to be downloaded by a person. It does not change the answer.
 
 ## What it can't do
 
@@ -83,4 +87,4 @@ A network of 1.1 million weights reads the bond graph. It learned from 707,555 s
 
 ## Data and licences
 
-NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
+NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. NP-MRD (np-mrd.org, CC BY-NC 4.0) was used only for the test of natural products; its data are not in the repository. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
