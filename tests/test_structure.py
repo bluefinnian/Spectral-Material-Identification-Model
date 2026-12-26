@@ -66,9 +66,22 @@ def test_fragments_explain_a_benzoyl_ion():
     assert r["explained"] == pytest.approx(1.) and not r["left"]
 
 
-def test_infrared_rules():
-    r = S.infrared(Chem.MolFromSmiles("CCCCO"), [3330, 2960, 1720])
-    assert [g["ok"] for g in r["groups"]] == [True] and "C=O" in r["unexplained"][0]
+def test_infrared_rules(tmp_path):
+    r = S.infrared(Chem.MolFromSmiles("CCCCO"), S.read_ir("3330 (br), 2960 (w), 1720 (s)"))
+    assert [(g["group"], g["seen"]) for g in r["groups"]] == [("O-H or N-H", True)] and [g["group"] for g in r["not_in_structure"]] == ["C=O"]
+    coumarin = Chem.MolFromSmiles("O=c1ccc2ccccc2o1")          # a C=O inside an aromatic ring counts too
+    assert not S.infrared(coumarin, S.read_ir("1709 (s), 1604 (w)"))["not_in_structure"]
+    x = np.arange(4000, 399, -2.)
+    T = 100 * 10 ** -(sum(h * np.exp(-((x - c) / 8) ** 2) for c, h in ((1715, .5), (1200, .4), (750, .3))) + .02)
+    f = tmp_path / "a.txt"
+    f.write_text("\n".join(f"{a} {b:.4f}" for a, b in zip(x, T)))
+    j = tmp_path / "a.dx"
+    j.write_text("##TITLE=a\n##YUNITS=TRANSMITTANCE\n##FIRSTX=4000\n##LASTX=400\n##YFACTOR=0.0001\n##XYDATA=(X++(Y..Y))\n" + "\n".join(f"{x[i]:.0f}" + "".join(f"+{v * 100:.0f}" for v in T[i:i + 6]) for i in range(0, len(x), 6)) + "\n##END=\n")
+    for file in (f, j):
+        ir = S.read_ir(str(file))
+        assert all(g["seen"] for g in S.infrared(coumarin, ir)["groups"])
+        r = S.infrared(Chem.MolFromSmiles("N#Cc1ccccc1"), ir)
+        assert [g["seen"] for g in r["groups"]] == [False] and "C=O" in [g["group"] for g in r["not_in_structure"]]
 
 
 def test_right_and_wrong_structures(checker):

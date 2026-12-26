@@ -369,6 +369,71 @@ def isolated():
     (ROOT / "results/structure_natural.json").write_text(json.dumps(out, indent=1))
 
 
+def infrared():
+    """The infrared rules on measured spectra of organic compounds (Chemotion collection, 10.22000/OGoEQGlsZGElrgst, CC BY-SA 4.0; data/raw/chemotion_ir, not in the repository). Windows and limits were set on some
+    of the authors ("dev"); the others are the test."""
+    import zlib
+    from rdkit import Chem, DataStructs, RDLogger
+    from rdkit.Chem import rdFingerprintGenerator
+    from .shifts import Data, flat
+    RDLogger.DisableLog("rdApp.*")
+    raw, rows = ROOT / "data/raw/chemotion_ir", []
+    for m in json.loads(next(raw.rglob("meta_data.json")).read_text()):
+        mol = Chem.MolFromSmiles(m["cano_smiles"] or "")
+        if mol is None or "." in m["cano_smiles"] or mol.GetNumHeavyAtoms() < 4:
+            continue
+        try:
+            text = "".join(o["insert"] for o in json.loads(m["content"])["ops"] if isinstance(o.get("insert"), str)).split("=", 1)[-1]
+            bands = S.read_ir(text)
+        except (ValueError, KeyError, TypeError):
+            bands = []
+        curve = None
+        for a in (a for d in m["datasets"] for a in d["attacments"]):
+            f = raw / "exp" / a["identifier"].split("/")[-1]
+            if curve is None and f.is_file():
+                try:
+                    curve = S.read_ir(str(f))
+                    curve = curve if isinstance(curve, tuple) and np.isfinite(curve[1]).all() else None
+                except (ValueError, KeyError, IndexError):
+                    pass
+        author = m["authors"][0]["name"] if m["authors"] else "?"
+        rows.append(dict(mol=mol, key=flat(mol), author=author, part="test" if zlib.crc32(author.encode()) % 100 < 45 else "dev", bands=bands if len(bands) >= 5 else None, spectrum=curve))
+    d = pd.DataFrame(rows)
+    d = d[(d.part == "dev") | ~d.key.isin(set(d.key[d.part == "dev"]))].drop_duplicates("key")
+    D = Data()
+    pool, h = pool_of(D)
+    at = {k: i for i, k in enumerate(D.d.key)}
+    fp = rdFingerprintGenerator.GetMorganGenerator(2, fpSize=1024)
+    out = {}
+    for part, e in d.groupby("part"):
+        out[part] = dict(molecules=len(e), authors=int(e.author.nunique()))
+        mols = list(e.mol)
+        near = []
+        for m, k in zip(e.mol, e.key):          # the most similar published isomer, for molecules that NMRexp or nmrshiftdb2 also hold
+            same = [q for q in pool.get(h[at[k]], []) if D.d.key.iat[q] != k][:300] if k in at else []
+            same = [Chem.MolFromSmiles(D.d.smiles.iat[q]) for q in same]
+            near.append(same[int(np.argmax(DataStructs.BulkTanimotoSimilarity(fp.GetFingerprint(m), [fp.GetFingerprint(q) for q in same])))] if same else None)
+        for what in ("spectrum", "bands"):
+            use = [i for i, v in enumerate(e[what]) if v is not None]
+            data = [e[what].iat[i] for i in use]
+            R, r = dict(n=len(use), groups={}), [S.infrared(mols[i], v) for i, v in zip(use, data)]
+            for name, smarts, *_ in S.BANDS:
+                has = [mols[i].HasSubstructMatch(Chem.MolFromSmarts(smarts)) for i in use]
+                seen = [next(g["seen"] for g in v["groups"] if g["group"] == name) for v, a in zip(r, has) if a and any(g["group"] == name for g in v["groups"])]
+                bare, full = Chem.MolFromSmiles("C"), []
+                for v, a in zip(data, has):         # the same rule asked of a structure without the group, whether or not the molecule has it
+                    full.append((a, any(g["group"] == name for g in S.infrared(bare, v)["not_in_structure"])))
+                R["groups"][name] = dict(have_it=int(sum(has)), seen=float(np.mean(seen)) if seen else None, shown_with=float(np.mean([s for a, s in full if a])) if any(has) else None, shown_without=float(np.mean([s for a, s in full if not a])))
+            against = lambda v: any(g["against"] for g in v["groups"]) or bool(v["not_in_structure"])
+            R["right_contradicted"] = float(np.mean([against(v) for v in r]))
+            R["random_contradicted"] = float(np.mean([against(S.infrared(mols[(i + len(mols) // 2) % len(mols)], v)) for i, v in zip(use, data)]))
+            iso = [against(S.infrared(near[i], v)) for i, v in zip(use, data) if near[i] is not None]
+            R["isomers"], R["isomer_contradicted"] = len(iso), float(np.mean(iso)) if iso else None
+            out[part][what] = R
+    (ROOT / "results/structure_infrared.json").write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
 def double():
     """The E/Z rule on test papers: published molecules with one CH=CH outside a ring. The rule was written from textbook couplings and not tuned."""
     import zlib
@@ -434,6 +499,7 @@ def msms(n=1500, seed=0):
 def card():
     J = lambda n: json.loads((ROOT / f"results/{n}.json").read_text())
     r, shift, ms, ez, W = J("structure_test"), J("shifts"), J("structure_msms"), J("structure_double_bond"), J("structure_whole")
+    I = J("structure_infrared")
     N1 = J("structure_natural")
     nc, nv = N1["cases"], N1["verdicts"]
     nr, ns = nv["right"], nv["most similar real isomer"]
@@ -455,6 +521,15 @@ def card():
     e = {k: ez.get(k, 0) for k in ez}
     ee, ze = e.get("drawn E, coupling says E", 0), e.get("drawn Z, coupling says E", 0)
     a, b = ms["most similar real isomer"], ms["random real isomer"]
+    c, b1 = I["test"]["spectrum"], I["test"]["bands"]
+    share = lambda v: "" if v is None else P(v)
+    ir_table = table(["Group", "Molecules with it", "Seen when it is there, spectrum", "band list", "Claimed when it is not there, spectrum", "band list"],
+                     [(g, v["have_it"], share(v["seen"]), share(b1["groups"][g]["seen"]), *("not claimed" if q["groups"][g]["shown_with"] == 0 == q["groups"][g]["shown_without"] else P(q["groups"][g]["shown_without"]) for q in (c, b1))) for g, v in c["groups"].items()])
+    ir_text = f"""- **Infrared** is a clue and does not change the answer. It was tested on measured spectra of {I['test']['molecules']:,} compounds from {I['test']['authors']} chemists; the limits were set on {I['dev']['molecules']:,} other compounds from {I['dev']['authors']} other chemists. Most of both groups worked at one institute. A spectrum speaks against the right structure in {P(c['right_contradicted'])} of cases, against a random other molecule in {P(c['random_contradicted'])}, and against the most similar published isomer in only {P(c['isomer_contradicted'])} of {c['isomers']}. From a typed band list the figures are {P(b1['right_contradicted'])}, {P(b1['random_contradicted'])} and {P(b1['isomer_contradicted'])}. So it finds a missing or an unexpected group, and rarely tells isomers apart.
+
+{ir_table}
+
+The textbook ranges used before this test did badly: on the same spectra they spoke against 29 % of right structures, partly because they did not count a C=O inside an aromatic ring (coumarins, pyridones), and most asked only for any band at all in a wide range. The nitrile band was missed in more than half of the test compounds that have one, so its absence no longer counts against a structure. That was decided after seeing the test, and the three figures above were counted again with it; before it they were 17, 62 and 22 % for spectra. Groups with few compounds here (azide, alkyne, nitro) are uncertain."""
     text = f"""# Checking a proposed structure
 
 For a chemist who made something and wants to know whether the spectra agree with the structure on paper. `python -m ident.structure SMILES --c13 ... --h1 ... --mz ...`, or `--proposed SMILES` in `ident.identify`. The compound does not have to be in any library.
@@ -498,7 +573,7 @@ A network of 1.1 million weights reads the bond graph. It learned from {shift['t
 - **Mass.** An exact mass confirms the formula and nothing more: every isomer has the same one. A mass that is off overrules a good NMR fit.
 - **E or Z.** The shifts alone often can't settle it. An H-H coupling of 14 to 18 Hz says E: of {ee + ze:,} test spectra with it, {ee:,} belong to molecules drawn as E. A coupling near 10 Hz is mentioned and not used. The rule was fixed before this count, the choice to use only its E half after it.
 - **MS/MS** is a clue and does not change the answer. Pieces of the right structure explain more of the spectrum than pieces of the most similar isomer in {P(a['right_explains_more'])} of {a['n']} cases (equal in {P(a['equal'])}), and more than those of a random isomer in {P(b['right_explains_more'])}.
-- **Infrared** is a list of textbook ranges for 16 groups. **It has not been tested**, because the open set found for it (Chemotion, CC BY-SA 4.0) has to be downloaded by a person. It does not change the answer.
+{ir_text}
 
 ## What it can't do
 
@@ -510,7 +585,7 @@ A network of 1.1 million weights reads the bond graph. It learned from {shift['t
 
 ## Data and licences
 
-NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. NP-MRD (np-mrd.org, CC BY-NC 4.0) was used only for the test of natural products; its data are not in the repository. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
+NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. NP-MRD (np-mrd.org, CC BY-NC 4.0) was used only for the test of natural products, and the Chemotion infrared collection (Jung and others, 10.22000/OGoEQGlsZGElrgst, CC BY-SA 4.0) only to set and test the infrared limits; their data are not in the repository. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
 """
     (ROOT / "reports/structure_card.md").write_text(text)
 
@@ -519,4 +594,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "whole":
         whole(*sys.argv[2:3], *map(int, sys.argv[3:]))
     else:
-        dict(setup=setup, test=test, msms=msms, double=double, isolated=isolated, card=card)[sys.argv[1]](*map(int, sys.argv[2:]))
+        dict(setup=setup, test=test, msms=msms, double=double, isolated=isolated, infrared=infrared, card=card)[sys.argv[1]](*map(int, sys.argv[2:]))

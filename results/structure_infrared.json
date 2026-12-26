@@ -1,0 +1,214 @@
+{
+ "dev": {
+  "molecules": 1148,
+  "authors": 28,
+  "spectrum": {
+   "n": 1144,
+   "groups": {
+    "C=O": {
+     "have_it": 730,
+     "seen": 0.9698630136986301,
+     "shown_with": 0.736986301369863,
+     "shown_without": 0.024154589371980676
+    },
+    "C=O next to O (ester, acid, lactone, carbamate)": {
+     "have_it": 402,
+     "seen": 0.9676616915422885,
+     "shown_with": 0.4154228855721393,
+     "shown_without": 0.02021563342318059
+    },
+    "nitrile": {
+     "have_it": 49,
+     "seen": 0.9591836734693877,
+     "shown_with": 0.9387755102040817,
+     "shown_without": 0.02009132420091324
+    },
+    "azide": {
+     "have_it": 28,
+     "seen": 0.9642857142857143,
+     "shown_with": 0.9285714285714286,
+     "shown_without": 0.02060931899641577
+    },
+    "terminal alkyne C-H": {
+     "have_it": 23,
+     "seen": 0.9565217391304348,
+     "shown_with": 0.391304347826087,
+     "shown_without": 0.020517395182872437
+    },
+    "nitro": {
+     "have_it": 43,
+     "seen": 0.9534883720930233,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "O-H or N-H": {
+     "have_it": 513,
+     "seen": 0.9688109161793372,
+     "shown_with": 0.22612085769980506,
+     "shown_without": 0.020602218700475437
+    }
+   },
+   "right_contradicted": 0.12237762237762238,
+   "random_contradicted": 0.6652097902097902,
+   "isomers": 132,
+   "isomer_contradicted": 0.26515151515151514
+  },
+  "bands": {
+   "n": 1144,
+   "groups": {
+    "C=O": {
+     "have_it": 729,
+     "seen": 0.9835390946502057,
+     "shown_with": 0.11934156378600823,
+     "shown_without": 0.00963855421686747
+    },
+    "C=O next to O (ester, acid, lactone, carbamate)": {
+     "have_it": 400,
+     "seen": 0.9275,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "nitrile": {
+     "have_it": 49,
+     "seen": 0.9591836734693877,
+     "shown_with": 0.9591836734693877,
+     "shown_without": 0.05114155251141553
+    },
+    "azide": {
+     "have_it": 28,
+     "seen": 0.9642857142857143,
+     "shown_with": 0.9642857142857143,
+     "shown_without": 0.06093189964157706
+    },
+    "terminal alkyne C-H": {
+     "have_it": 23,
+     "seen": 0.8695652173913043,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "nitro": {
+     "have_it": 43,
+     "seen": 1.0,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "O-H or N-H": {
+     "have_it": 513,
+     "seen": 0.732943469785575,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    }
+   },
+   "right_contradicted": 0.12412587412587413,
+   "random_contradicted": 0.3715034965034965,
+   "isomers": 131,
+   "isomer_contradicted": 0.09923664122137404
+  }
+ },
+ "test": {
+  "molecules": 623,
+  "authors": 24,
+  "spectrum": {
+   "n": 585,
+   "groups": {
+    "C=O": {
+     "have_it": 209,
+     "seen": 0.9138755980861244,
+     "shown_with": 0.583732057416268,
+     "shown_without": 0.015957446808510637
+    },
+    "C=O next to O (ester, acid, lactone, carbamate)": {
+     "have_it": 72,
+     "seen": 0.9444444444444444,
+     "shown_with": 0.4722222222222222,
+     "shown_without": 0.021442495126705652
+    },
+    "nitrile": {
+     "have_it": 29,
+     "seen": 0.4482758620689655,
+     "shown_with": 0.3793103448275862,
+     "shown_without": 0.03237410071942446
+    },
+    "azide": {
+     "have_it": 7,
+     "seen": 0.8571428571428571,
+     "shown_with": 0.8571428571428571,
+     "shown_without": 0.01384083044982699
+    },
+    "terminal alkyne C-H": {
+     "have_it": 6,
+     "seen": 1.0,
+     "shown_with": 0.3333333333333333,
+     "shown_without": 0.015544041450777202
+    },
+    "nitro": {
+     "have_it": 16,
+     "seen": 1.0,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "O-H or N-H": {
+     "have_it": 193,
+     "seen": 0.9430051813471503,
+     "shown_with": 0.26424870466321243,
+     "shown_without": 0.015306122448979591
+    }
+   },
+   "right_contradicted": 0.14358974358974358,
+   "random_contradicted": 0.5931623931623932,
+   "isomers": 86,
+   "isomer_contradicted": 0.22093023255813954
+  },
+  "bands": {
+   "n": 619,
+   "groups": {
+    "C=O": {
+     "have_it": 213,
+     "seen": 0.9859154929577465,
+     "shown_with": 0.4788732394366197,
+     "shown_without": 0.027093596059113302
+    },
+    "C=O next to O (ester, acid, lactone, carbamate)": {
+     "have_it": 77,
+     "seen": 0.8701298701298701,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "nitrile": {
+     "have_it": 29,
+     "seen": 0.41379310344827586,
+     "shown_with": 0.41379310344827586,
+     "shown_without": 0.04915254237288136
+    },
+    "azide": {
+     "have_it": 7,
+     "seen": 0.8571428571428571,
+     "shown_with": 0.8571428571428571,
+     "shown_without": 0.029411764705882353
+    },
+    "terminal alkyne C-H": {
+     "have_it": 7,
+     "seen": 0.7142857142857143,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "nitro": {
+     "have_it": 23,
+     "seen": 0.9565217391304348,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    },
+    "O-H or N-H": {
+     "have_it": 203,
+     "seen": 0.8571428571428571,
+     "shown_with": 0.0,
+     "shown_without": 0.0
+    }
+   },
+   "right_contradicted": 0.10339256865912763,
+   "random_contradicted": 0.39418416801292405,
+   "isomers": 90,
+   "isomer_contradicted": 0.1111111111111111
+  }
+ }
+}

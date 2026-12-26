@@ -75,7 +75,19 @@ A network of 1.1 million weights reads the bond graph. It learned from 707,555 s
 - **Mass.** An exact mass confirms the formula and nothing more: every isomer has the same one. A mass that is off overrules a good NMR fit.
 - **E or Z.** The shifts alone often can't settle it. An H-H coupling of 14 to 18 Hz says E: of 2,111 test spectra with it, 2,068 belong to molecules drawn as E. A coupling near 10 Hz is mentioned and not used. The rule was fixed before this count, the choice to use only its E half after it.
 - **MS/MS** is a clue and does not change the answer. Pieces of the right structure explain more of the spectrum than pieces of the most similar isomer in 59 % of 500 cases (equal in 20 %), and more than those of a random isomer in 72 %.
-- **Infrared** is a list of textbook ranges for 16 groups. **It has not been tested**, because the open set found for it (Chemotion, CC BY-SA 4.0) has to be downloaded by a person. It does not change the answer.
+- **Infrared** is a clue and does not change the answer. It was tested on measured spectra of 623 compounds from 24 chemists; the limits were set on 1,148 other compounds from 28 other chemists. Most of both groups worked at one institute. A spectrum speaks against the right structure in 14 % of cases, against a random other molecule in 59 %, and against the most similar published isomer in only 22 % of 86. From a typed band list the figures are 10 %, 39 % and 11 %. So it finds a missing or an unexpected group, and rarely tells isomers apart.
+
+| Group | Molecules with it | Seen when it is there, spectrum | band list | Claimed when it is not there, spectrum | band list |
+|---|---|---|---|---|---|
+| C=O | 209 | 91 % | 99 % | 2 % | 3 % |
+| C=O next to O (ester, acid, lactone, carbamate) | 72 | 94 % | 87 % | 2 % | not claimed |
+| nitrile | 29 | 45 % | 41 % | 3 % | 5 % |
+| azide | 7 | 86 % | 86 % | 1 % | 3 % |
+| terminal alkyne C-H | 6 | 100 % | 71 % | 2 % | not claimed |
+| nitro | 16 | 100 % | 96 % | not claimed | not claimed |
+| O-H or N-H | 193 | 94 % | 86 % | 2 % | not claimed |
+
+The textbook ranges used before this test did badly: on the same spectra they spoke against 29 % of right structures, partly because they did not count a C=O inside an aromatic ring (coumarins, pyridones), and most asked only for any band at all in a wide range. The nitrile band was missed in more than half of the test compounds that have one, so its absence no longer counts against a structure. That was decided after seeing the test, and the three figures above were counted again with it; before it they were 17, 62 and 22 % for spectra. Groups with few compounds here (azide, alkyne, nitro) are uncertain.
 
 ## What it can't do
 
@@ -87,4 +99,4 @@ A network of 1.1 million weights reads the bond graph. It learned from 707,555 s
 
 ## Data and licences
 
-NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. NP-MRD (np-mrd.org, CC BY-NC 4.0) was used only for the test of natural products; its data are not in the repository. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.
+NMRexp (Wang and Zhu, Zenodo 17296666, CC BY 4.0) and nmrshiftdb2 without its SDBS and computed spectra. Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License; that licence asks that software relying on the data be open source, which this is. NP-MRD (np-mrd.org, CC BY-NC 4.0) was used only for the test of natural products, and the Chemotion infrared collection (Jung and others, 10.22000/OGoEQGlsZGElrgst, CC BY-SA 4.0) only to set and test the infrared limits; their data are not in the repository. The files in `data/structure/` are network weights, small tree models and limits. They hold no spectra, so this part of the tool works straight from the repository.

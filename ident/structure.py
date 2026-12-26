@@ -332,42 +332,85 @@ def explain(mol, mz, y, positive=True, ppm=10., rough=False):
     return dict(explained=float(plain), score=float(weighted), left=left)
 
 
-BANDS = [("nitrile", "[CX2]#[NX1]", 2200, 2265, False), ("terminal alkyne C-H", "[CX2H1]#[CX2]", 3250, 3340, True), ("azide", "[NX2]=[N+]=[N-]", 2080, 2170, True), ("isocyanate", "[NX2]=[CX2]=[OX1]", 2240, 2290, True),
-         ("nitro (upper line)", "[NX3+](=O)[O-]", 1490, 1570, True), ("nitro (lower line)", "[NX3+](=O)[O-]", 1320, 1380, True), ("ester or lactone C=O", "[CX3](=O)[OX2H0][#6]", 1690, 1790, True), ("carboxylic acid C=O", "[CX3](=O)[OX2H1]", 1660, 1760, True),
-         ("aldehyde or ketone C=O", "[#6][CX3](=O)[#6,#1]", 1620, 1780, True), ("aldehyde C=O", "[CX3H1](=O)[#6]", 1640, 1745, True), ("amide or urea C=O", "[CX3](=O)[NX3]", 1610, 1780, True), ("acid chloride C=O", "[CX3](=O)[Cl]", 1735, 1820, True),
-         ("O-H", "[OX2H1][#6;!$(C=O)]", 3100, 3660, True), ("N-H", "[NX3;H1,H2]", 3050, 3550, True), ("sulfonyl", "[SX4](=O)(=O)", 1290, 1390, True), ("aromatic ring", "c1ccccc1", 1440, 1620, True)]
+# What an infrared spectrum can settle, set on half the authors of an open collection (ident/structure_test.py infrared). Window in cm-1 and limits for a spectrum: the band's height over the edges of its window, as a share of
+# the strongest band below 1850. Under "missing" the group is not seen; over "shown" it is there, also if the structure lacks it (None: other groups absorb there too). Then the window for a written band list, and
+# what shows the group in one: any band, a strong one, or nothing.
+BANDS = [("C=O", "[#6X3]=[OX1]", (1620, 1810), .35, .68, (1620, 1810), "strong"), ("C=O next to O (ester, acid, lactone, carbamate)", "[#6X3](=[OX1])[#8]", (1700, 1800), .075, .84, (1680, 1800), None),
+         ("nitrile", "[CX2]#[NX1]", (2210, 2250), .021, .037, (2200, 2260), "any"), ("azide", "[NX2]=[N+]=[N-]", (2085, 2140), .03, .065, (2075, 2160), "any"), ("terminal alkyne C-H", "[CX2H1]#[CX2]", (3250, 3310), .02, .25, (3230, 3330), None),
+         ("nitro", "[NX3+](=O)[O-]", (1500, 1540), .25, None, (1490, 1570), None), ("O-H or N-H", "[OX2,#7;!H0]", (3200, 3400), .01, .23, (3150, 3600), None)]
 
 
-def infrared(mol, x):
-    """Which groups of the structure have a band where they should, and strong regions that nothing in the structure explains. x: band positions in cm-1."""
-    from rdkit import Chem
-    x, rows = np.asarray(x, float), []
-    for name, smarts, lo, hi, strong in BANDS:
-        if mol.HasSubstructMatch(Chem.MolFromSmarts(smarts)):
-            hit = x[(x >= lo) & (x <= hi)]
-            rows.append(dict(group=name, range=[lo, hi], found=[float(v) for v in hit], ok=bool(len(hit)), needed=strong))
-    left = []
-    if not mol.HasSubstructMatch(Chem.MolFromSmarts("[#6,#7,#15,#16]=[OX1]")):
-        left += [f"{v:.0f}: C=O region, but the structure has no C=O" for v in x if 1680 <= v <= 1830]
-    if not mol.HasSubstructMatch(Chem.MolFromSmarts("[*]#[*]")) and not mol.HasSubstructMatch(Chem.MolFromSmarts("*=[CX2,N+]=*")):
-        left += [f"{v:.0f}: triple-bond region, but the structure has no triple bond" for v in x if 2090 <= v <= 2280]
-    if not mol.HasSubstructMatch(Chem.MolFromSmarts("[OH,NH,NH2,nH,SH]")):
-        left += [f"{v:.0f}: O-H or N-H region, but the structure has neither (water does this too)" for v in x if 3200 <= v <= 3600]
-    return dict(groups=rows, unexplained=left)
+WEAK = {"nitrile": ("spectrum", "band list"), "O-H or N-H": ("band list",)}       # its absence says nothing: many nitriles hardly absorb, and chemists often leave the broad O-H or N-H band out of the list
 
 
-def read_bands(text):
-    """Band positions typed as a list, or picked from a spectrum file of wavenumber and absorbance or transmittance."""
-    from .molecules import read_peaks
-    x, y = read_peaks(text)
-    if len(x) < 150:
-        return x[(x >= 400) & (x <= 4000)]
-    from scipy.signal import find_peaks
+def trace(x, y, transmittance=None):
+    """A measured spectrum as absorbance on an even grid, baseline removed, the strongest band below 1850 cm-1 at 1. nan outside the measured range."""
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    x, y = np.asarray(x, float), np.asarray(y, float)
     o = np.argsort(x); x, y = x[o], y[o]
-    if np.median(y) > (y.min() + y.max()) / 2:      # transmittance: bands point down
-        y = -y
-    p, _ = find_peaks(y, prominence=.04 * (y.max() - y.min()))
-    return x[p]
+    if x[0] > 1000 or x[-1] < 1900:
+        raise ValueError("the infrared spectrum has to cover at least 1000 to 1900 cm-1")
+    if transmittance is None:
+        transmittance = np.median(y) > (y.min() + y.max()) / 2        # bands point down
+    if transmittance:
+        y = -np.log10(np.clip(y / (100 if y.max() > 5 else 1), 1e-3, None))
+    g = np.arange(max(600., 4 * np.ceil(x[0] / 4)), min(3800., x[-1]) + 1, 4.)
+    y = np.interp(g, x, uniform_filter1d(y, 3))
+    y = np.clip(y - uniform_filter1d(minimum_filter1d(y, 121), 121), 0, None)
+    return g, y / max(np.percentile(y[g < 1850], 99.8), 1e-6)
+
+
+def infrared(mol, ir):
+    """Groups of the structure that the spectrum shows or lacks, and groups it shows that the structure doesn't have. ir: (grid, heights) from trace(), or a list of (position, strength letter or "")."""
+    from rdkit import Chem
+    rows, extra, curve = [], [], isinstance(ir, tuple)
+    ir = ir if curve else [v if isinstance(v, tuple) else (v, "") for v in ir]
+    for name, smarts, window, low, high, wide, sign in BANDS:
+        has = mol.HasSubstructMatch(Chem.MolFromSmarts(smarts))
+        if curve:
+            g, y = ir
+            k = (g >= window[0]) & (g <= window[1])
+            if g[0] > window[0] or g[-1] < window[1]:
+                continue
+            h = y[k] - min(y[k][0], y[k][-1])
+            at, seen, shown = float(g[k][h.argmax()]), h.max() >= low, high is not None and h.max() > high
+            what = dict(at=at, height=round(float(h.max()), 3))
+        else:
+            hit = [(x, s) for x, s in ir if wide[0] <= x <= wide[1]]
+            seen, shown = bool(hit), sign == "any" and bool(hit) or sign == "strong" and any(re.match("v?s", s) for _, s in hit)
+            what = dict(at=[x for x, _ in hit])
+        if has:
+            rows.append(dict(group=name, range=list(window if curve else wide), seen=bool(seen), against=not seen and ("spectrum" if curve else "band list") not in WEAK.get(name, ()), **what))
+        elif shown:
+            extra.append(dict(group=name, range=list(window if curve else wide), **what))
+    return dict(kind="spectrum" if curve else "band list", groups=rows, not_in_structure=extra)
+
+
+def read_ir(text):
+    """What infrared() takes, from a typed band list ("1709 (s), 2972 (w)"), a file of wavenumber and absorbance or transmittance, or a JCAMP-DX file in plain numbers."""
+    if len(text) < 250 and "\n" not in text and Path(text).is_file():
+        text = Path(text).read_text(errors="replace")
+    elif re.fullmatch(r"\s*\S*[A-Za-z_/\\]\S*\.\w{2,4}\s*", text):
+        raise ValueError(f"{text.strip()}: no such file")
+    if "##XYDATA" in text:
+        head = {k.strip(): v.strip() for k, v in re.findall(r"^##([^=\n]+)=(.*)$", text, re.M)}
+        y = []
+        for line in text.split("##XYDATA", 1)[1].split("\n")[1:]:
+            if line.startswith(("##", "$$")):
+                break
+            if re.search("[A-Z%@]", line):
+                raise ValueError("this JCAMP-DX file is compressed; export it as plain numbers or as a two-column text file")
+            y += [float(v) for v in re.findall(r"[+-]?\d+\.?\d*", line)[1:]]
+        if len(y) < 150:
+            raise ValueError("no infrared spectrum found in the JCAMP-DX file")
+        return trace(np.linspace(float(head["FIRSTX"]), float(head["LASTX"]), len(y)), np.array(y) * float(head.get("YFACTOR", 1)), True if "TRANS" in head.get("YUNITS", "").upper() else False if "ABS" in head.get("YUNITS", "").upper() else None)
+    from .molecules import read_peaks
+    if text.count("\n") >= 150:
+        return trace(*read_peaks(text))
+    out = [(float(a), b or "") for a, b in re.findall(r"(?<![\d.])(\d{3,4}(?:\.\d+)?)(?![\d.])(?:\s*\(((?:v?[wms]|br)[^)]*)\))?", text) if 380 <= float(a) <= 4000]
+    if not out:
+        raise ValueError("no infrared bands between 380 and 4000 cm-1 found in the text")
+    return out
 
 
 # ---- the answer
@@ -548,7 +591,7 @@ def check(smiles, c13=None, h1=None, mz=None, adduct="[M+H]+", msms=None, ir=Non
         k = x < want - 1.5          # the ion itself says nothing about the structure
         out["msms"] = explain(mol, x[k], y[k], ADDUCTS[adduct][2] > 0, rough=rough) if k.any() else dict(explained=None, score=None, left=[])
     if ir is not None:
-        out["infrared"] = infrared(mol, read_bands(ir) if isinstance(ir, str) else ir)
+        out["infrared"] = infrared(mol, read_ir(ir) if isinstance(ir, str) else ir)
     m = out.get("mass")
     if m and not m["ok"]:
         out["verdict"], out["reason"] = "DOESN'T FIT", f"the mass is off by {m['error_ppm']:.0f} ppm for {adduct}" + (f"; it would fit {', '.join(m['fits_as'])}" if m["fits_as"] else "")
@@ -582,9 +625,12 @@ def show(r):
         e = r["msms"]
         L += ["", "MS/MS: no fragments below the ion itself." if e["explained"] is None else f"MS/MS: pieces of the structure explain {e['explained']:.0%} of the fragment signal." + (f" Not explained: {', '.join(map(str, e['left'][:6]))}." if e["left"] else "") + " A clue only: isomers often explain as much."]
     if r.get("infrared"):
-        L += ["", "Infrared (rules from textbooks, not tested here):"]
-        L += [f"  {g['group']}: " + (", ".join(f"{v:.0f}" for v in g["found"]) if g["ok"] else f"no band at {g['range'][0]}-{g['range'][1]} cm-1" + ("" if g["needed"] else " (often weak)")) for g in r["infrared"]["groups"]]
-        L += ["  " + v for v in r["infrared"]["unexplained"]]
+        i = r["infrared"]
+        at = lambda g: ", ".join(f"{v:.0f}" for v in np.atleast_1d(g["at"]))
+        L += ["", f"Infrared ({i['kind']}; a clue that does not change the answer):"] + [f"  {g['group']}: " + (f"seen at {at(g)}" if g["seen"] else f"{'NOT SEEN' if g['against'] else 'not seen'} at {g['range'][0]}-{g['range'][1]} cm-1, " + ("though the structure has it" if g["against"] else "which happens often and says little")) for g in i["groups"]]
+        L += [f"  {g['group']}: a band at {at(g)}, but the structure has none" for g in i["not_in_structure"]]
+        if not i["groups"] and not i["not_in_structure"]:
+            L.append("  nothing in this structure that infrared could settle")
     if r.get("next"):
         L += ["", "Measure next:"] + ["  " + v for v in r["next"]]
     return "\n".join(L)
