@@ -37,20 +37,21 @@ def by_number(likelihood, classes, answer):
     return ("contradicts" if L[classes.index(answer)] < UNLIKELY * np.nanmax(L) else "fits"), str(classes[int(np.nanargmax(L))])
 
 
-def by_elements(seen, answer):
-    """An element the material must hold and that was not seen. Extra elements say nothing: fillers, pigments and flame retardants bring them."""
-    miss = [e for e in NEEDS.get(answer, ()) if e not in seen]
-    return (f"contradicts: no {' or '.join(miss)} was seen", "") if miss else ("supports", answer) if answer in NEEDS else ("cannot tell", "")
+def by_elements(seen, answer, maybe=()):
+    """An element the material must hold and that was not seen. Extra elements say nothing: fillers, pigments and flame retardants bring them.
+    maybe: elements the measurement leaves open, such as fluorine in EDS; they neither back nor contradict."""
+    miss = [e for e in NEEDS.get(answer, ()) if e not in seen and e not in maybe]
+    return (f"contradicts: no {' or '.join(miss)} was seen", "") if miss else ("supports", answer) if answer in NEEDS and all(e in seen for e in NEEDS[answer]) else ("cannot tell", "")
 
 
-def agreement(answer, spectra, lists=None, numbers=None, seen=None):
+def agreement(answer, spectra, lists=None, numbers=None, seen=None, maybe=()):
     """[dict(measurement, stance, points_to)]. answer: the material named, or the most likely one. spectra: fusion.stance(). lists: {name: ranked names}.
-    numbers: {name: (likelihoods, classes)}. seen: elements found."""
+    numbers: {name: (likelihoods, classes)}. seen: elements found; maybe: those left open."""
     out = [dict(measurement=k, stance=v, points_to=t) for k, (v, t) in spectra.items()]
     out += [dict(zip(("measurement", "stance", "points_to"), (k, *by_list(v, answer)))) for k, v in (lists or {}).items() if v]
     out += [dict(zip(("measurement", "stance", "points_to"), (k, *by_number(*v, answer)))) for k, v in (numbers or {}).items()]
     if seen:
-        out.append(dict(zip(("measurement", "stance", "points_to"), ("elements", *by_elements(seen, answer)))))
+        out.append(dict(zip(("measurement", "stance", "points_to"), ("elements", *by_elements(seen, answer, maybe)))))
     return out
 
 
