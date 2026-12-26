@@ -33,7 +33,7 @@ Every score here is on measured data unless it says SIMULATED or nominal. The se
 
   - **The new numbers aren't a test.** The fix was chosen on these same patterns. No readable measured pattern of a similar alloy was found that the tool hadn't seen: the closest (Zenodo 20382640, Nb-Ti-Zr-Cr-Mo) comes only as an Origin file. The scores elsewhere in this card are from before the fix, each taken once on unseen data. `results/metals_xrd.csv` has the new ones.
   - The other two Cr-Nb-Ti-Zr patterns now get no answer. With the elements given, all 6 are bcc, as before.
-  - One new wrong answer appeared among the films and one in an Al-Mo-Nb-Ti-Zr alloy. Right family first, elements given: 200 of 219 answered, before 196 of 213.
+  - One new wrong answer appeared among the films and one in an Al-Mo-Nb-Ti-Zr alloy. Right family first, elements given: 200 of 218 answered, before 196 of 213.
 - **AlCoCrFeNi with 0 to 5 % molybdenum, 26 December** (Rzeszow University of Technology, 6 patterns, labels written first, then scored once; the score below is the strict one). **The tool did not name this alloy without its elements.**
   - 5 patterns are counted as bcc, as the paper says. It named 3 of them, all as fcc aluminium, and none is counted as right. It abstained on the other 2. With the elements given, the molybdenum-free alloy came out bcc and high-entropy, 2 abstained, and 2 were still called aluminium.
   - From 2 % molybdenum on, the strong lines at 38.4 and 78.2 degrees fit aluminium metal. The sample holder is our guess; the paper doesn't mention one. So the tool read a metal that seems to be in the beam, but not the alloy. **A holder that shows through can hide the sample.**
@@ -66,9 +66,11 @@ One laboratory each, every specimen predicted from the others, so this describes
 
 ## Grade
 
-A grade needs the composition; diffraction can't tell 304 from 316. The table has 209 grades: carbon, alloy, stainless and tool steels, aluminium, copper, nickel, cobalt, titanium, magnesium and zinc alloys, each with the sheet it comes from. Limits were read from those sheets through a page reader.
+A grade needs the composition; diffraction can't tell 304 from 316. The table has 218 grades with limits: carbon, alloy, stainless and tool steels, grey and ductile cast irons, aluminium, copper, nickel, cobalt, titanium, magnesium and zinc alloys, each with the sheet it comes from. Limits were read from those sheets through a page reader.
 
-**Second source**: 120 of the 209 grades, 618 limits, were compared with another published table (`python -m agents.alloys_check`, `data/alloys_check.csv`). 562 matched. Two were misreadings and are fixed: titanium in Inconel X-750 (2.75, not 3.75) and manganese in tool steel M2 (0.40, not 0.88). The other 54 are small differences between editions or makers, such as nickel in 304 up to 12 or 10.5, and one error in the second table (manganese of 1117). Duplex 2205 and magnesium AZ61A and AZ80A now have published limits instead of widened nominal figures. The other 89 grades have one source only; among them are the cobalt and titanium alloys, the cast bronzes and nickel silvers, and the die casting aluminium alloys.
+**Second source**: 120 of the 218 grades, 618 limits, were compared with another published table (`python -m agents.alloys_check`, `data/alloys_check.csv`). 562 matched. Two were misreadings and are fixed: titanium in Inconel X-750 (2.75, not 3.75) and manganese in tool steel M2 (0.40, not 0.88). The other 54 are small differences between editions or makers, such as nickel in 304 up to 12 or 10.5, and one error in the second table (manganese of 1117). Duplex 2205 and magnesium AZ61A and AZ80A now have published limits instead of widened nominal figures. The other 98 grades have one source only; among them are the cast irons, the cobalt and titanium alloys, the cast bronzes and nickel silvers, and the die casting aluminium alloys.
+
+**Cast irons**: 9 of the 218. Most cast iron standards set strength and leave the composition open, so only 60-40-18 ductile iron and eight nickel-rich ones have limits here. Dura-Bar G2 (grey) and GJV 400 and 450 (compacted) are in the file without limits and are never proposed. Composition can't tell grey, ductile and compacted iron apart, and the answer says so. The molybdenum of Ni-Resist D-2 and D-3 is read as optional, which is our reading. No measured cast iron was used to test this.
 
 The tool gives one of three answers:
 

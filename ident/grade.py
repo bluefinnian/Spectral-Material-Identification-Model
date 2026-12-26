@@ -15,13 +15,15 @@ MINOR = {"P", "S", "N", "C", "B", "O", "H"}      # rarely measured by X-ray meth
 
 
 # What an element the sheet doesn't mention may reach: steel standards leave these residuals open, scrap brings them in. Our allowance, not a published limit.
-RESIDUAL = {"steel": dict(Si=.6, Cu=.35, Ni=.25, Cr=.2, Mo=.06), "tool steel": dict(Cu=.35, Ni=.3, Mo=.1), "stainless": dict(Cu=.75, Mo=.75, Co=.5, Ni=.75, W=.2, V=.2)}
+RESIDUAL = {"steel": dict(Si=.6, Cu=.35, Ni=.25, Cr=.2, Mo=.06), "tool steel": dict(Cu=.35, Ni=.3, Mo=.1), "stainless": dict(Cu=.75, Mo=.75, Co=.5, Ni=.75, W=.2, V=.2),
+            "grey iron": dict(Cu=.8, Ni=.3, Cr=.3), "ductile iron": dict(Mn=.8, Cu=.8, Ni=.3)}
+IRON = "a cast iron: the composition can't tell grey, ductile and compacted iron apart, the shape of the graphite does; most of their grades have no published composition limits and can't be listed"
 
 
 @lru_cache(1)
 def table():
     d = pd.read_csv(ROOT / "data/alloys.csv"); out = {}
-    for g, q in d.groupby("grade", sort=False):
+    for g, q in d[d.basis != "no published limits"].groupby("grade", sort=False):          # those would fit anything
         out[g] = dict(family=q.family.iloc[0], limits={r.element: (r.min_wt_pct, r.max_wt_pct) for r in q.itertuples() if r.min_wt_pct == r.min_wt_pct}, balance=next((r.element for r in q.itertuples() if r.basis == "balance"), None))
     return out
 
@@ -49,9 +51,15 @@ def verdict(comp, **kw):
     r = grades(comp, top=None, **kw); fit = [q for q in r if q[1] <= 1]; note = ""
     if fit and comp.get("C") is None and any(table()[g]["family"].endswith("steel") for g, _ in fit):
         note = "carbon is missing, and steels that differ only in carbon can't be told apart"
+    iron = ""
+    if comp.get("Fe", 0) > 50 and (comp.get("C") or 0) > 2.5 and (comp.get("Cr") or 0) < 10 or any(table()[g]["family"].endswith(" iron") for g, _ in fit):
+        iron = IRON if comp.get("C") else "it may also be " + IRON
+    say = lambda *notes: "; ".join(filter(None, [*notes, iron]))
     if fit:
-        return dict(answer="fits", grades=fit, note=note)
-    return dict(answer="close to", grades=r[:1], note="outside the limits of every grade in the table; elements you didn't give count as zero") if r else dict(answer="none", grades=[], note=f"none of the {len(table())} grades in the table is near; elements you didn't give count as zero")
+        return dict(answer="fits", grades=fit, note=say(note))
+    if r:
+        return dict(answer="close to", grades=r[:1], note=say("outside the limits of every grade in the table; elements you didn't give count as zero"))
+    return dict(answer="none", grades=[], note=say(f"none of the {len(table())} grades in the table is near; elements you didn't give count as zero"))
 
 
 def spectrum(x, y, step=.1):

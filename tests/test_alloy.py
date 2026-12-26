@@ -50,6 +50,21 @@ def test_grade_verdict_fits_comes_close_or_declines():
     assert grade.verdict(dict(Ni=53, Cr=19, Fe=18, Nb=5, Mo=3, Ti=.9, Al=.5))["grades"][0][0] == "Inconel 718"
 
 
+def test_cast_irons():
+    """Ductile iron is found, grades without published limits are never proposed, and the note says that composition can't tell the kinds of cast iron apart."""
+    import pandas as pd
+    d = pd.read_csv(grade.ROOT / "data/alloys.csv"); iron = d[d.family.str.endswith(" iron")]
+    assert set(iron.family) == {"grey iron", "ductile iron", "compacted iron"}
+    open_ = set(iron[iron.basis == "no published limits"].grade)
+    assert open_ == {"Dura-Bar G2", "GJV 400", "GJV 450"} and not open_ & set(grade.table())
+    assert grade.table()["60-40-18"]["family"] == "ductile iron"
+    v = grade.verdict(dict(Fe=93.4, C=3.4, Si=2.5, Mn=.3, Mg=.04, P=.02)); assert v["grades"][0][0] == "60-40-18" and "graphite" in v["note"]
+    assert grade.verdict(dict(Fe=69.5, C=2.8, Si=2, Mn=1, Ni=20, Cr=2.2, Cu=.2))["grades"][0][0].startswith("Ni-Resist")
+    v = grade.verdict(dict(Fe=92, C=3.7, Si=2.3, Mn=.3, Cu=1.5, Sn=.3)); assert v["answer"] != "fits" and "graphite" in v["note"]
+    assert not any(grade.table()[g]["family"].endswith(" iron") for g, _ in grade.verdict(dict(Fe=98.5, C=.4, Mn=.75, Si=.25))["grades"])
+    assert "graphite" not in grade.verdict(dict(Fe=84.5, C=2.2, Cr=12, Si=.4, Mn=.4))["note"]          # tool steel D3
+
+
 def test_grades():
     assert grade.grades(dict(Fe=68, Cr=17, Ni=12, Mo=2.5, Mn=1.2, Si=.5))[0] == ("316", 0.)
     assert grade.grades(dict(Cu=70, Zn=30))[0][0] == "C26000" and grade.grades(dict(Au=100)) == []
