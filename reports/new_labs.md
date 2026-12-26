@@ -1,6 +1,6 @@
 # A one-time check on laboratories the tool has never seen
 
-**On 156 infrared and Raman spectra of plastics whose identity was known, the tool named a material for 87 % and was right on 133 of those 135. This is not the blind test, which has not been run.** The rules were [written first](new_labs_rules.md), the tool is the one built on corpus version 3, and each spectrum was given once. Four of the sets (Mendeley tnzb85wcdh, gx9mbxvnf2, kpygrf9fg6 and s4g2y7c7c7) joined the training data in corpus version 4, so they can never count as unseen again.
+**On 156 infrared and Raman spectra of plastics whose identity was known, the tool named a material for 87 % and was right on 133 of those 135. This is not the blind test, which has not been run.** The rules were [written first](new_labs_rules.md), the tool is the one built on corpus version 3, and each spectrum was given once. Five of the sets have joined the training data since (Mendeley tnzb85wcdh, gx9mbxvnf2, kpygrf9fg6 and s4g2y7c7c7 in corpus version 4, Zenodo 18306167 in version 5), so they can never count as unseen again.
 
 ## Known materials
 

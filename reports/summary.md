@@ -6,13 +6,13 @@
 
 | Measurement | Library search | Trained model | Held-out records / specimens / sources |
 |---|---|---|---|
-| Infrared | 82 % (65 to 91) | 76 % (57 to 87) | 3,335 / 1,176 / 47 |
-| Raman | 69 % (63 to 75) | 75 % (70 to 80) | 490 / 345 / 8 |
+| Infrared | 83 % (68 to 92) | 79 % (63 to 89) | 3,531 / 1,372 / 53 |
+| Raman | 87 % (84 to 89) | 84 % (82 to 87) | 1,533 / 1,388 / 12 |
 | Reflectance | 76 % (62 to 89) | 69 % (55 to 83) | 42 / 38 / 3 |
-| DSC | 62 % (53 to 72) | 78 % (70 to 85) | 120 / 91 / 16 |
-| TGA | 59 % (47 to 72) | 44 % (32 to 58) | 54 / 45 / 25 |
+| DSC | 64 % (55 to 72) | 80 % (73 to 87) | 126 / 95 / 19 |
+| TGA | 66 % (54 to 77) | 59 % (46 to 72) | 61 / 52 / 29 |
 
-Accuracy if forced to answer, on laboratories the tool never saw, with 95 % intervals. TGA had too few curves, so each source was left out in turn. The intervals of model and search overlap in every channel, so for spectra the tool answers only where both agree: it then answers 75 % of held-out infrared and 50 % of Raman cases, right on 99 % and 98 % of those. That rule was set after a first look at these laboratories, and one odd laboratory can move the figure by ten points. DSC and TGA never name a material without a spectrum. Materials it was never taught are its weak spot: it stays silent on 74 % of them in infrared and 89 % in Raman, and names the rest wrongly. **A one-time check of the version 3 identifier on 6 new published sets** gave 156 spectra of known plastics: it named 87 %, 133 of 135 right, but on shop products sold as bioplastics only 52 %, 13 of 15 right ([details](new_labs.md)). Most of these sets have since joined the training data. Corpus version 4 (2026-12-25, 30,136 split records, db5bcb42a9b2).
+Accuracy if forced to answer, on laboratories the tool never saw, with 95 % intervals. TGA had too few curves, so each source was left out in turn. The intervals of model and search overlap in every channel, so for spectra the tool answers only where both agree: it then answers 76 % of held-out infrared and 62 % of Raman cases, right on 99 % and 99 % of those. That rule was set after a first look at these laboratories, and one odd laboratory can move the figure by ten points. DSC and TGA never name a material without a spectrum. Materials it was never taught are its weak spot: it stays silent on 72 % of them in infrared and 92 % in Raman, and names the rest wrongly. **A one-time check of the version 3 identifier on 6 new published sets** gave 156 spectra of known plastics: it named 87 %, 133 of 135 right, but on shop products sold as bioplastics only 52 %, 13 of 15 right ([details](new_labs.md)). Most of these sets have since joined the training data. Corpus version 5 (2026-12-26, 32,017 split records, 06f0f0da2b42).
 
 ## Fracture mode
 

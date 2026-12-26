@@ -2,27 +2,27 @@
  "per_channel": {
   "infrared": {
    "answer": "ABSTAIN",
-   "reason": "the model says ABS and the library search says PU",
+   "reason": "the model says PMMA and the library search says PU",
    "ranked": [
     [
+     "PMMA",
+     0.348
+    ],
+    [
      "ABS",
-     0.468
+     0.123
+    ],
+    [
+     "PBAT",
+     0.114
+    ],
+    [
+     "PS",
+     0.099
     ],
     [
      "cellulose",
-     0.13
-    ],
-    [
-     "quartz",
-     0.054
-    ],
-    [
-     "PVA",
-     0.04
-    ],
-    [
-     "PVC",
-     0.037
+     0.068
     ]
    ],
    "library_search": [
@@ -150,22 +150,30 @@
     "components": [
      {
       "component": "quartz",
-      "signal_share": 0.3,
+      "signal_share": 0.29,
       "interval_90": [
        0.0,
-       0.94
+       0.93
       ]
      },
      {
       "component": "PA",
-      "signal_share": 0.12,
+      "signal_share": 0.13,
       "interval_90": [
        0.0,
-       0.81
+       0.82
       ]
      },
      {
       "component": "PMMA",
+      "signal_share": 0.11,
+      "interval_90": [
+       0.0,
+       0.8
+      ]
+     },
+     {
+      "component": "PU",
       "signal_share": 0.1,
       "interval_90": [
        0.0,
@@ -183,23 +191,23 @@
    "ranked": [
     [
      "PA",
-     0.371
+     0.398
     ],
     [
      "PP",
-     0.211
+     0.197
     ],
     [
      "PS",
-     0.113
+     0.112
     ],
     [
      "PU",
-     0.108
+     0.104
     ],
     [
      "PE",
-     0.075
+     0.072
     ]
    ],
    "library_search": [
@@ -251,30 +259,40 @@
    "notes": "Thin method: see the record count in the card."
   }
  },
- "corpus": "30600 split records, 532d30cc2a18",
+ "corpus": "32017 split records, 06f0f0da2b42",
  "status": "ABSTAIN",
  "answer": "ABSTAIN",
  "ranked": [
   [
-   "ABS",
-   0.268
+   "PS",
+   0.321
+  ],
+  [
+   "PMMA",
+   0.22
   ],
   [
    "cellulose",
-   0.179
+   0.092
   ],
   [
-   "PP",
-   0.118
+   "ABS",
+   0.063
   ],
   [
    "PU",
-   0.103
-  ],
-  [
-   "PS",
-   0.098
+   0.062
   ]
  ],
- "reason": "no single measurement names a material, so the combination does not either"
+ "reason": "no single measurement names a material, so the combination does not either",
+ "next": [
+  {
+   "measure": "Raman",
+   "why": "estimated chance that the right material then comes first: 77%"
+  },
+  {
+   "measure": "DSC, heating run",
+   "why": "estimated chance that the right material then comes first: 36%"
+  }
+ ]
 }

@@ -16,7 +16,7 @@ from . import rules
 from .fracture import CLASSES, NAMES, ROOT
 
 CHANNELS = dict(infrared=("Infrared spectrum", "wavenumber, cm-1"), raman=("Raman spectrum", "Raman shift, cm-1"), reflectance=("Reflectance spectrum", "wavelength, nm"),
-                dsc=("DSC curve", "temperature, degC"), tga=("TGA curve", "temperature, degC"), xrd=("Diffraction pattern", "2 theta, degrees"))
+                dsc=("DSC curve", "temperature, degC"), tga=("TGA curve", "temperature, degC"), xrd=("Powder diffraction pattern", "2 theta, degrees"))
 UNTOOLED = ("Elemental composition (EDS or XRF)", "Molecular weight", "Hardness or tensile test", "Stress on the part in service")
 PLASTIC = {"PE", "PP", "PS", "ABS", "PC", "PA", "PMMA", "POM", "PET", "PLA", "PVC", "PU", "PTFE", "epoxy", "silicone"}
 SAID = "stated by the submitter"
@@ -46,12 +46,12 @@ def identify(case, folder):
     m = case.get("measurements", {})
     if not m:
         return dict(status="NOT MEASURED", answer=None, ranked=[], per_channel={})
-    from ident.identify import Identifier, read_file
+    from ident.identify import Identifier, read_file, read_powder
     o = dict(dsc=m.get("dsc", {}).get("conditions", {}), xrd=m.get("xrd", {}).get("conditions", {}), ir_kind=m.get("infrared", {}).get("kind", "auto"))
     if case.get("components"):
         o["components"] = case["components"]
     model = ROOT / case.get("identifier", "models/identify.pkl")
-    return withhold(Identifier(model).case({k: read_file(folder / v["file"]) for k, v in m.items()}, **o))
+    return withhold(Identifier(model).case({k: (read_powder if k == "xrd" else read_file)(folder / v["file"]) for k, v in m.items()}, **o))
 
 
 def look(case, folder):

@@ -13,22 +13,22 @@
      0.0
     ],
     [
-     "silicone",
+     "silk",
+     0.0
+    ],
+    [
+     "ABS",
      0.0
     ],
     [
      "talc",
-     0.0
-    ],
-    [
-     "PLA",
      0.0
     ]
    ],
    "library_search": [
     [
      "PC",
-     0.977
+     0.983
     ],
     [
      "PET",
@@ -39,8 +39,8 @@
      0.405
     ]
    ],
-   "nearest_record": "nrel_ftir:e502ab3c029931fe1ab3",
-   "nearest_correlation": 0.977,
+   "nearest_record": "treat_polymers:d89674f258aa12cd1969",
+   "nearest_correlation": 0.983,
    "read_as": "absorbance",
    "bands": [
     {
@@ -150,19 +150,19 @@
     "components": [
      {
       "component": "PC",
-      "signal_share": 0.69,
+      "signal_share": 0.84,
       "interval_90": [
-       0.41,
-       0.97
+       0.55,
+       1.0
       ]
      }
     ],
-    "unexplained": 0.11,
+    "unexplained": 0.15,
     "note": "Shares of the signal, not weight per cent. The interval was set on SYNTHETIC mixtures. Mineral fillers have no reference here and show up only as unexplained signal."
    }
   }
  },
- "corpus": "30600 split records, 532d30cc2a18",
+ "corpus": "32017 split records, 06f0f0da2b42",
  "answer": "PC",
  "ranked": [
   [
@@ -174,17 +174,18 @@
    0.0
   ],
   [
-   "silicone",
+   "silk",
+   0.0
+  ],
+  [
+   "ABS",
    0.0
   ],
   [
    "talc",
    0.0
-  ],
-  [
-   "PLA",
-   0.0
   ]
  ],
- "status": "ANSWER"
+ "status": "ANSWER",
+ "next": []
 }
