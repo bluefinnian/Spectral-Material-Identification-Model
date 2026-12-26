@@ -160,3 +160,9 @@ def test_mass_curves_start_near_100(d):
     t = corpus(["measurement_type", "values", "source_id"])
     first = t[(t.measurement_type == "tga") & t.source_id.isin(["dsc_pepp_env", "dsc_cups"])]["values"].map(lambda v: v[0])
     assert first.between(95, 105).all()
+
+
+def test_every_diffraction_record_has_a_type():
+    d, t = corpus(), pd.read_csv(ROOT / "data/diffraction_type.csv")
+    assert set(t.record_id) == set(d.record_id[d.measurement_type == "xrd"]) and t.record_id.is_unique
+    assert set(t.method) <= {"powder", "single crystal", "not stated"}

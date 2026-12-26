@@ -118,6 +118,10 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 
 In two sources, `ftir_plastics` and `ftir_platereader`, some spectra show another plastic than their name says. `label_basis` is `relabelled` for the 498 where the lines, a search and a trained model all agreed on the other plastic, and `doubtful` for the 108 where they did not: those stay in the corpus but are not used for training or testing. `material_raw` keeps the source's own name, `conditions` gives the reason, and `data/label_proposals.csv` is the full list. The model that helped to choose was trained on this corpus, so scores on relabelled records are not evidence; none is in a held-out part.
 
+## Powder and single-crystal diffraction
+
+`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder diffraction, single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 3,006 measured patterns 2,466 are powder diffraction and 540 do not name the method. None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
+
 ## Mass spectra and NMR spectra
 
 These identify molecules, not solid plastics, so they have their own tables: `corpus/molecules/ms.parquet`, `nmr.parquet`, `molecules.parquet` (with PubChem numbers) and `links.parquet` (which class goes with which monomer, additive or breakdown product). Every spectrum keeps its source, authors, licence and link. [reports/molecule_census.md](reports/molecule_census.md) says what there is and what is missing, `data/molecules/SOURCES.md` lists the licences, and `splits/molecules_*.csv` hold the splits. The spectra are not in git. nmrshiftdb2's licence asks that software relying on its data be open source.
