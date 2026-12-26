@@ -1,0 +1,304 @@
+{
+ "data": {
+  "id": "10.5518/1751",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.5518/1751",
+   "prefix": "10.5518",
+   "suffix": "1751",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "King, James",
+     "nameType": "Personal",
+     "givenName": "James",
+     "familyName": "King",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0003-4424-9118",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Hine, Peter J.",
+     "nameType": "Personal",
+     "givenName": "Peter J.",
+     "familyName": "Hine",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Baker, Daniel",
+     "nameType": "Personal",
+     "givenName": "Daniel",
+     "familyName": "Baker",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-5145-3320",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Shi, Yu",
+     "nameType": "Personal",
+     "givenName": "Yu",
+     "familyName": "Shi",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0003-3891-7175",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Liu, xiaoling",
+     "nameType": "Personal",
+     "givenName": "xiaoling",
+     "familyName": "Liu",
+     "affiliation": [
+      "University of Nottingham Ningbo China"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-5347-255X",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Lu, jiawen",
+     "nameType": "Personal",
+     "givenName": "jiawen",
+     "familyName": "Lu",
+     "affiliation": [
+      "University of Nottingham Ningbo China"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0009-0002-4188-8854",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Li, Saihua",
+     "nameType": "Personal",
+     "givenName": "Saihua",
+     "familyName": "Li",
+     "affiliation": [
+      "University of Nottingham Ningbo China"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Cong, Xiaoye",
+     "nameType": "Personal",
+     "givenName": "Xiaoye",
+     "familyName": "Cong",
+     "affiliation": [
+      "University of Nottingham Ningbo China"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Ries, Michael",
+     "nameType": "Personal",
+     "givenName": "Michael",
+     "familyName": "Ries",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-8050-3200",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "lang": "en",
+     "title": "Data for Understanding Novel Biocomposites Comprising of Short Cellulose Fibres in a Hybrid Cellulose-Silk Fibroin Matrix",
+     "titleType": null
+    }
+   ],
+   "publisher": "University of Leeds",
+   "container": {},
+   "publicationYear": 2025,
+   "subjects": [
+    {
+     "subject": "Biopolymers",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst00832670"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2025",
+     "dateType": "Issued",
+     "dateInformation": null
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "data set",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://doi.org/10.1016/j.compositesa.2025.109459",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "DOI",
+     "relatedMetadataScheme": null
+    },
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://eprints.whiterose.ac.uk/id/eprint/235304/",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "URL",
+     "relatedMetadataScheme": null
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [
+    "1 MB"
+   ],
+   "formats": [
+    "text/plain",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   ],
+   "version": null,
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    }
+   ],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "Data from Biopolymer blends offer a promising route to tunable, high-performance biomaterials, yet their potential in reinforced composites remains underexplored. This study investigates biocomposites produced by reinforcing a hybrid biopolymer matrix (90:10 cellulose:silk fibroin) with randomly oriented short cotton fibres and varying the reinforcement weight percentage. A pure cellulose matrix was tested for comparison. The composites were characterised using X-ray diffraction (XRD), density analysis, tensile testing, optical microscopy, scanning electron microscopy (SEM), and acoustic insulation analysis. Optimal hybrid composites with 50 vol% reinforcement exhibited superior performance to pure cellulose, achieving a Young's modulus of 3.3 ± 0.3 GPa, strain at failure of 1.4 ± 0.2%, and maximum tensile strength of 42 + 6 MPa. These enhancements were attributed to the hybrid matrix's reduced viscosity and improved solvation capacity allowing higher fibre loading and stronger interfacial adhesion. In addition, the hybrid matrix's greater xtensibility enabled more efficient stress transfer to the fibres, maximising mechanical performance. Fibre content was identified as the primary driver of material modulus, underscoring the critical role of reinforcement. Flock content was then shown to correlate with improved acoustic insulation performance redto a maximum average acoustic transmission loss of 47 ± 7 dB in hybrid samples compared to 29 + 4 dB in cellulose samples. This work demonstrates the viability of hybrid biopolymer blends for creating low-density, high-performance materials from short-fibre textile waste with sustainable applications in insulative structural engineering.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [
+    {
+     "awardUri": null,
+     "awardTitle": null,
+     "funderName": "Engineering and Physical Sciences Research Council",
+     "awardNumber": "EP/S023631/1",
+     "funderIdentifier": "https://doi.org/10.13039/501100000266",
+     "funderIdentifierType": "Crossref Funder ID"
+    }
+   ],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTUxOC8xNzUxPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5LaW5nLCBKYW1lczwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SmFtZXM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+S2luZzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAzLTQ0MjQtOTExODwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+SGluZSwgUGV0ZXIgSi48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBldGVyIEouPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkhpbmU8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QmFrZXIsIERhbmllbDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RGFuaWVsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkJha2VyPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItNTE0NS0zMzIwPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIExlZWRzPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5TaGksIFl1PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5ZdTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TaGk8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMy0zODkxLTcxNzU8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDI0bXJ4ZDMzIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkxpdSwgeGlhb2xpbmc8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPnhpYW9saW5nPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkxpdTwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTUzNDctMjU1WDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wM3k0ZHQ0MjgiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBOb3R0aW5naGFtIE5pbmdibyBDaGluYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+THUsIGppYXdlbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+amlhd2VuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkx1PC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDA5LTAwMDItNDE4OC04ODU0PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAzeTRkdDQyOCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIE5vdHRpbmdoYW0gTmluZ2JvIENoaW5hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5MaSwgU2FpaHVhPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5TYWlodWE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TGk8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wM3k0ZHQ0MjgiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBOb3R0aW5naGFtIE5pbmdibyBDaGluYTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+Q29uZywgWGlhb3llPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5YaWFveWU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q29uZzwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAzeTRkdDQyOCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIE5vdHRpbmdoYW0gTmluZ2JvIENoaW5hPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5SaWVzLCBNaWNoYWVsPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NaWNoYWVsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJpZXM8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMi04MDUwLTMyMDA8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDI0bXJ4ZDMzIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZSB4bWw6bGFuZz0iZW4iPkRhdGEgZm9yIFVuZGVyc3RhbmRpbmcgTm92ZWwgQmlvY29tcG9zaXRlcyBDb21wcmlzaW5nIG9mIFNob3J0IENlbGx1bG9zZSBGaWJyZXMgaW4gYSBIeWJyaWQgQ2VsbHVsb3NlLVNpbGsgRmlicm9pbiBNYXRyaXg8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXIgcHVibGlzaGVySWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgcHVibGlzaGVySWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNTwvcHVibGljYXRpb25ZZWFyPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+ZGF0YSBzZXQ8L3Jlc291cmNlVHlwZT4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGYWNldGVkIEFwcGxpY2F0aW9uIG9mIFN1YmplY3QgVGVybWlub2xvZ3kgKEZBU1QpIiBzY2hlbWVVUkk9Imh0dHBzOi8vZmFzdC5vY2xjLm9yZy9zZWFyY2hmYXN0LyIgY2xhc3NpZmljYXRpb25Db2RlPSJmc3QwMDgzMjY3MCI+QmlvcG9seW1lcnM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDI1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuPC9sYW5ndWFnZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzUmVmZXJlbmNlZEJ5IiByZXNvdXJjZVR5cGVHZW5lcmFsPSJKb3VybmFsQXJ0aWNsZSI+aHR0cHM6Ly9kb2kub3JnLzEwLjEwMTYvai5jb21wb3NpdGVzYS4yMDI1LjEwOTQ1OTwvcmVsYXRlZElkZW50aWZpZXI+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJVUkwiIHJlbGF0aW9uVHlwZT0iSXNSZWZlcmVuY2VkQnkiIHJlc291cmNlVHlwZUdlbmVyYWw9IkpvdXJuYWxBcnRpY2xlIj5odHRwczovL2VwcmludHMud2hpdGVyb3NlLmFjLnVrL2lkL2VwcmludC8yMzUzMDQvPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8c2l6ZXM+CiAgICA8c2l6ZT4xIE1CPC9zaXplPgogIDwvc2l6ZXM+CiAgPGZvcm1hdHM+CiAgICA8Zm9ybWF0PnRleHQvcGxhaW48L2Zvcm1hdD4KICAgIDxmb3JtYXQ+YXBwbGljYXRpb24vdm5kLm9wZW54bWxmb3JtYXRzLW9mZmljZWRvY3VtZW50LnNwcmVhZHNoZWV0bWwuc2hlZXQ8L2Zvcm1hdD4KICA8L2Zvcm1hdHM+CiAgPHZlcnNpb24vPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvbGVnYWxjb2RlIj5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24geG1sOmxhbmc9ImVuIiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5EYXRhIGZyb20gQmlvcG9seW1lciBibGVuZHMgb2ZmZXIgYSBwcm9taXNpbmcgcm91dGUgdG8gdHVuYWJsZSwgaGlnaC1wZXJmb3JtYW5jZSBiaW9tYXRlcmlhbHMsIHlldCB0aGVpciBwb3RlbnRpYWwgaW4gcmVpbmZvcmNlZCBjb21wb3NpdGVzIHJlbWFpbnMgdW5kZXJleHBsb3JlZC4gVGhpcyBzdHVkeSBpbnZlc3RpZ2F0ZXMgYmlvY29tcG9zaXRlcyBwcm9kdWNlZCBieSByZWluZm9yY2luZyBhIGh5YnJpZCBiaW9wb2x5bWVyIG1hdHJpeCAoOTA6MTAgY2VsbHVsb3NlOnNpbGsgZmlicm9pbikgd2l0aCByYW5kb21seSBvcmllbnRlZCBzaG9ydCBjb3R0b24gZmlicmVzIGFuZCB2YXJ5aW5nIHRoZSByZWluZm9yY2VtZW50IHdlaWdodCBwZXJjZW50YWdlLiBBIHB1cmUgY2VsbHVsb3NlIG1hdHJpeCB3YXMgdGVzdGVkIGZvciBjb21wYXJpc29uLiBUaGUgY29tcG9zaXRlcyB3ZXJlIGNoYXJhY3RlcmlzZWQgdXNpbmcgWC1yYXkgZGlmZnJhY3Rpb24gKFhSRCksIGRlbnNpdHkgYW5hbHlzaXMsIHRlbnNpbGUgdGVzdGluZywgb3B0aWNhbCBtaWNyb3Njb3B5LCBzY2FubmluZyBlbGVjdHJvbiBtaWNyb3Njb3B5IChTRU0pLCBhbmQgYWNvdXN0aWMgaW5zdWxhdGlvbiBhbmFseXNpcy4gT3B0aW1hbCBoeWJyaWQgY29tcG9zaXRlcyB3aXRoIDUwIHZvbCUgcmVpbmZvcmNlbWVudCBleGhpYml0ZWQgc3VwZXJpb3IgcGVyZm9ybWFuY2UgdG8gcHVyZSBjZWxsdWxvc2UsIGFjaGlldmluZyBhIFlvdW5nJ3MgbW9kdWx1cyBvZiAzLjMgwrEgMC4zIEdQYSwgc3RyYWluIGF0IGZhaWx1cmUgb2YgMS40IMKxIDAuMiUsIGFuZCBtYXhpbXVtIHRlbnNpbGUgc3RyZW5ndGggb2YgNDIgKyA2IE1QYS4gVGhlc2UgZW5oYW5jZW1lbnRzIHdlcmUgYXR0cmlidXRlZCB0byB0aGUgaHlicmlkIG1hdHJpeCdzIHJlZHVjZWQgdmlzY29zaXR5IGFuZCBpbXByb3ZlZCBzb2x2YXRpb24gY2FwYWNpdHkgYWxsb3dpbmcgaGlnaGVyIGZpYnJlIGxvYWRpbmcgYW5kIHN0cm9uZ2VyIGludGVyZmFjaWFsIGFkaGVzaW9uLiBJbiBhZGRpdGlvbiwgdGhlIGh5YnJpZCBtYXRyaXgncyBncmVhdGVyIHh0ZW5zaWJpbGl0eSBlbmFibGVkIG1vcmUgZWZmaWNpZW50IHN0cmVzcyB0cmFuc2ZlciB0byB0aGUgZmlicmVzLCBtYXhpbWlzaW5nIG1lY2hhbmljYWwgcGVyZm9ybWFuY2UuIEZpYnJlIGNvbnRlbnQgd2FzIGlkZW50aWZpZWQgYXMgdGhlIHByaW1hcnkgZHJpdmVyIG9mIG1hdGVyaWFsIG1vZHVsdXMsIHVuZGVyc2NvcmluZyB0aGUgY3JpdGljYWwgcm9sZSBvZiByZWluZm9yY2VtZW50LiBGbG9jayBjb250ZW50IHdhcyB0aGVuIHNob3duIHRvIGNvcnJlbGF0ZSB3aXRoIGltcHJvdmVkIGFjb3VzdGljIGluc3VsYXRpb24gcGVyZm9ybWFuY2UgcmVkdG8gYSBtYXhpbXVtIGF2ZXJhZ2UgYWNvdXN0aWMgdHJhbnNtaXNzaW9uIGxvc3Mgb2YgNDcgwrEgNyBkQiBpbiBoeWJyaWQgc2FtcGxlcyBjb21wYXJlZCB0byAyOSArIDQgZEIgaW4gY2VsbHVsb3NlIHNhbXBsZXMuIFRoaXMgd29yayBkZW1vbnN0cmF0ZXMgdGhlIHZpYWJpbGl0eSBvZiBoeWJyaWQgYmlvcG9seW1lciBibGVuZHMgZm9yIGNyZWF0aW5nIGxvdy1kZW5zaXR5LCBoaWdoLXBlcmZvcm1hbmNlIG1hdGVyaWFscyBmcm9tIHNob3J0LWZpYnJlIHRleHRpbGUgd2FzdGUgd2l0aCBzdXN0YWluYWJsZSBhcHBsaWNhdGlvbnMgaW4gaW5zdWxhdGl2ZSBzdHJ1Y3R1cmFsIGVuZ2luZWVyaW5nLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkVuZ2luZWVyaW5nIGFuZCBQaHlzaWNhbCBTY2llbmNlcyBSZXNlYXJjaCBDb3VuY2lsPC9mdW5kZXJOYW1lPgogICAgICA8ZnVuZGVySWRlbnRpZmllciBmdW5kZXJJZGVudGlmaWVyVHlwZT0iQ3Jvc3NyZWYgRnVuZGVyIElEIj5odHRwczovL2RvaS5vcmcvMTAuMTMwMzkvNTAxMTAwMDAwMjY2PC9mdW5kZXJJZGVudGlmaWVyPgogICAgICA8YXdhcmROdW1iZXI+RVAvUzAyMzYzMS8xPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICA8L2Z1bmRpbmdSZWZlcmVuY2VzPgo8L3Jlc291cmNlPgo=",
+   "url": "https://archive.researchdata.leeds.ac.uk/1501/",
+   "contentUrl": null,
+   "metadataVersion": 1,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "fabricaForm",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 1,
+   "citationsOverTime": [
+    {
+     "year": "2025",
+     "total": 2
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2025-12-11T10:22:43.000Z",
+   "registered": "2025-12-11T10:22:43.000Z",
+   "published": "2025",
+   "updated": "2025-12-19T13:06:36.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "bl.leeds",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "lxkc",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.5518/1751",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": [
+     {
+      "id": "10.1016/j.compositesa.2025.109459",
+      "type": "dois"
+     }
+    ]
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "data": {
+  "id": "10.5518/1677",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.5518/1677",
+   "prefix": "10.5518",
+   "suffix": "1677",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "King, James",
+     "nameType": "Personal",
+     "givenName": "James",
+     "familyName": "King",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0003-4424-9118",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Hine, Peter J.",
+     "nameType": "Personal",
+     "givenName": "Peter J.",
+     "familyName": "Hine",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Baker, Daniel",
+     "nameType": "Personal",
+     "givenName": "Daniel",
+     "familyName": "Baker",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-5145-3320",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Creswick, Matthew Edward",
+     "nameType": "Personal",
+     "givenName": "Matthew Edward",
+     "familyName": "Creswick",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0009-0007-6421-0946",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Ries, Michael",
+     "nameType": "Personal",
+     "givenName": "Michael",
+     "familyName": "Ries",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-8050-3200",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "lang": "en",
+     "title": "Data for Hybrid Biocomposites: From Molecular Behaviour to Material Properties in Silk Fibroin/Cellulose Films",
+     "titleType": null
+    }
+   ],
+   "publisher": "University of Leeds",
+   "container": {},
+   "publicationYear": 2025,
+   "subjects": [
+    {
+     "subject": "FOS: Materials engineering",
+     "schemeUri": "https://web-archive.oecd.org/2012-06-15/138575-38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)",
+     "classificationCode": "2.5"
+    },
+    {
+     "subject": "FOS: Physical sciences",
+     "schemeUri": "https://web-archive.oecd.org/2012-06-15/138575-38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)",
+     "classificationCode": "1.3"
+    },
+    {
+     "subject": "Silk",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst01118724"
+    },
+    {
+     "subject": "Cellulose",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst00850336"
+    },
+    {
+     "subject": "Materials--Analysis",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst01011773"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2025",
+     "dateType": "Issued",
+     "dateInformation": null
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "data set",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://doi.org/10.1016/j.ijbiomac.2025.145931",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "DOI",
+     "relatedMetadataScheme": null
+    },
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://eprints.whiterose.ac.uk/id/eprint/235305/",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "URL",
+     "relatedMetadataScheme": null
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [
+    "6 MB"
+   ],
+   "formats": [
+    "text/plain",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   ],
+   "version": null,
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    }
+   ],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "Data Set for the associated article, \"Hybrid Biocomposites: From Molecular Behaviour to Material Properties in Silk Fibroin/Cellulose Films\". Hybrid biomaterials of silk fibroin and cellulose offer improvements over single-component alternatives in the pursuit of optimised and sustainable materials: showing superior strength, biocompatibility, and flexibility. We investigate the behaviours of fully dissolved and coagulated hybrid films at various compositions and characterise the system with X-ray diffraction, dynamic mechanical thermal, thermogravimetric, and mechanical analyses. We confirm a system optimum in modulus, maximum strength, and maximum strain at failure (2.2 GPa, 28 MPa, and 3.3 % respectively) at 85-95 % cellulose and 5-15 % silk fibroin hybrid composition. Thermogravimetric analysis indicates this is due to increasing interaction density in hybrid compositions correlated with the formation of a hybrid mixed phase up to 4 wt %. We recreate conflicting trends in literature showing sample flexibility improving and reducing with addition of silk fibroin and indicate this is due to variations in sample creep and strain rate. We report a slow stress relaxation and time-dependent viscoelasticity causing this, using comparative mechanical tests at different rates of deformation. We propose a slipping mechanism for stress relaxation similar to those seen in other biopolymer-based biological systems, for example actin filaments in cytoskeletons.\n\n",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [
+    {
+     "awardUri": null,
+     "awardTitle": null,
+     "funderName": "Engineering and Physical Sciences Research Council",
+     "awardNumber": "EP/S023631/1",
+     "funderIdentifier": "https://doi.org/10.13039/501100000266",
+     "funderIdentifierType": "Crossref Funder ID"
+    }
+   ],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTUxOC8xNjc3PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5LaW5nLCBKYW1lczwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SmFtZXM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+S2luZzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAzLTQ0MjQtOTExODwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+SGluZSwgUGV0ZXIgSi48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBldGVyIEouPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkhpbmU8L2ZhbWlseU5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QmFrZXIsIERhbmllbDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RGFuaWVsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkJha2VyPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDAwLTAwMDItNTE0NS0zMzIwPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIExlZWRzPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5DcmVzd2ljaywgTWF0dGhldyBFZHdhcmQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1hdHRoZXcgRWR3YXJkPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkNyZXN3aWNrPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDA5LTAwMDctNjQyMS0wOTQ2PC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIExlZWRzPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5SaWVzLCBNaWNoYWVsPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NaWNoYWVsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJpZXM8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMi04MDUwLTMyMDA8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDI0bXJ4ZDMzIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZSB4bWw6bGFuZz0iZW4iPkRhdGEgZm9yIEh5YnJpZCBCaW9jb21wb3NpdGVzOiBGcm9tIE1vbGVjdWxhciBCZWhhdmlvdXIgdG8gTWF0ZXJpYWwgUHJvcGVydGllcyBpbiBTaWxrIEZpYnJvaW4vQ2VsbHVsb3NlIEZpbG1zPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyIHB1Ymxpc2hlcklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIHB1Ymxpc2hlcklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjU8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPmRhdGEgc2V0PC9yZXNvdXJjZVR5cGU+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiIHNjaGVtZVVSST0iaHR0cHM6Ly93ZWItYXJjaGl2ZS5vZWNkLm9yZy8yMDEyLTA2LTE1LzEzODU3NS0zODIzNTE0Ny5wZGYiIGNsYXNzaWZpY2F0aW9uQ29kZT0iMi41Ij5GT1M6IE1hdGVyaWFscyBlbmdpbmVlcmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIiBzY2hlbWVVUkk9Imh0dHBzOi8vd2ViLWFyY2hpdmUub2VjZC5vcmcvMjAxMi0wNi0xNS8xMzg1NzUtMzgyMzUxNDcucGRmIiBjbGFzc2lmaWNhdGlvbkNvZGU9IjEuMyI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZhY2V0ZWQgQXBwbGljYXRpb24gb2YgU3ViamVjdCBUZXJtaW5vbG9neSAoRkFTVCkiIHNjaGVtZVVSST0iaHR0cHM6Ly9mYXN0Lm9jbGMub3JnL3NlYXJjaGZhc3QvIiBjbGFzc2lmaWNhdGlvbkNvZGU9ImZzdDAxMTE4NzI0Ij5TaWxrPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmFjZXRlZCBBcHBsaWNhdGlvbiBvZiBTdWJqZWN0IFRlcm1pbm9sb2d5IChGQVNUKSIgc2NoZW1lVVJJPSJodHRwczovL2Zhc3Qub2NsYy5vcmcvc2VhcmNoZmFzdC8iIGNsYXNzaWZpY2F0aW9uQ29kZT0iZnN0MDA4NTAzMzYiPkNlbGx1bG9zZTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZhY2V0ZWQgQXBwbGljYXRpb24gb2YgU3ViamVjdCBUZXJtaW5vbG9neSAoRkFTVCkiIHNjaGVtZVVSST0iaHR0cHM6Ly9mYXN0Lm9jbGMub3JnL3NlYXJjaGZhc3QvIiBjbGFzc2lmaWNhdGlvbkNvZGU9ImZzdDAxMDExNzczIj5NYXRlcmlhbHMtLUFuYWx5c2lzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNTwvZGF0ZT4KICA8L2RhdGVzPgogIDxsYW5ndWFnZT5lbjwvbGFuZ3VhZ2U+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1JlZmVyZW5jZWRCeSIgcmVzb3VyY2VUeXBlR2VuZXJhbD0iSm91cm5hbEFydGljbGUiPmh0dHBzOi8vZG9pLm9yZy8xMC4xMDE2L2ouaWpiaW9tYWMuMjAyNS4xNDU5MzE8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iVVJMIiByZWxhdGlvblR5cGU9IklzUmVmZXJlbmNlZEJ5IiByZXNvdXJjZVR5cGVHZW5lcmFsPSJKb3VybmFsQXJ0aWNsZSI+aHR0cHM6Ly9lcHJpbnRzLndoaXRlcm9zZS5hYy51ay9pZC9lcHJpbnQvMjM1MzA1LzwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHNpemVzPgogICAgPHNpemU+NiBNQjwvc2l6ZT4KICA8L3NpemVzPgogIDxmb3JtYXRzPgogICAgPGZvcm1hdD50ZXh0L3BsYWluPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC5zcHJlYWRzaGVldG1sLnNoZWV0PC9mb3JtYXQ+CiAgPC9mb3JtYXRzPgogIDx2ZXJzaW9uLz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wL2xlZ2FsY29kZSI+Q3JlYXRpdmUgQ29tbW9ucyBBdHRyaWJ1dGlvbiA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIHhtbDpsYW5nPSJlbiIgZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+RGF0YSBTZXQgZm9yIHRoZSBhc3NvY2lhdGVkIGFydGljbGUsICJIeWJyaWQgQmlvY29tcG9zaXRlczogRnJvbSBNb2xlY3VsYXIgQmVoYXZpb3VyIHRvIE1hdGVyaWFsIFByb3BlcnRpZXMgaW4gU2lsayBGaWJyb2luL0NlbGx1bG9zZSBGaWxtcyIuIEh5YnJpZCBiaW9tYXRlcmlhbHMgb2Ygc2lsayBmaWJyb2luIGFuZCBjZWxsdWxvc2Ugb2ZmZXIgaW1wcm92ZW1lbnRzIG92ZXIgc2luZ2xlLWNvbXBvbmVudCBhbHRlcm5hdGl2ZXMgaW4gdGhlIHB1cnN1aXQgb2Ygb3B0aW1pc2VkIGFuZCBzdXN0YWluYWJsZSBtYXRlcmlhbHM6IHNob3dpbmcgc3VwZXJpb3Igc3RyZW5ndGgsIGJpb2NvbXBhdGliaWxpdHksIGFuZCBmbGV4aWJpbGl0eS4gV2UgaW52ZXN0aWdhdGUgdGhlIGJlaGF2aW91cnMgb2YgZnVsbHkgZGlzc29sdmVkIGFuZCBjb2FndWxhdGVkIGh5YnJpZCBmaWxtcyBhdCB2YXJpb3VzIGNvbXBvc2l0aW9ucyBhbmQgY2hhcmFjdGVyaXNlIHRoZSBzeXN0ZW0gd2l0aCBYLXJheSBkaWZmcmFjdGlvbiwgZHluYW1pYyBtZWNoYW5pY2FsIHRoZXJtYWwsIHRoZXJtb2dyYXZpbWV0cmljLCBhbmQgbWVjaGFuaWNhbCBhbmFseXNlcy4gV2UgY29uZmlybSBhIHN5c3RlbSBvcHRpbXVtIGluIG1vZHVsdXMsIG1heGltdW0gc3RyZW5ndGgsIGFuZCBtYXhpbXVtIHN0cmFpbiBhdCBmYWlsdXJlICgyLjIgR1BhLCAyOCBNUGEsIGFuZCAzLjMgJSByZXNwZWN0aXZlbHkpIGF0IDg1LTk1ICUgY2VsbHVsb3NlIGFuZCA1LTE1ICUgc2lsayBmaWJyb2luIGh5YnJpZCBjb21wb3NpdGlvbi4gVGhlcm1vZ3JhdmltZXRyaWMgYW5hbHlzaXMgaW5kaWNhdGVzIHRoaXMgaXMgZHVlIHRvIGluY3JlYXNpbmcgaW50ZXJhY3Rpb24gZGVuc2l0eSBpbiBoeWJyaWQgY29tcG9zaXRpb25zIGNvcnJlbGF0ZWQgd2l0aCB0aGUgZm9ybWF0aW9uIG9mIGEgaHlicmlkIG1peGVkIHBoYXNlIHVwIHRvIDQgd3QgJS4gV2UgcmVjcmVhdGUgY29uZmxpY3RpbmcgdHJlbmRzIGluIGxpdGVyYXR1cmUgc2hvd2luZyBzYW1wbGUgZmxleGliaWxpdHkgaW1wcm92aW5nIGFuZCByZWR1Y2luZyB3aXRoIGFkZGl0aW9uIG9mIHNpbGsgZmlicm9pbiBhbmQgaW5kaWNhdGUgdGhpcyBpcyBkdWUgdG8gdmFyaWF0aW9ucyBpbiBzYW1wbGUgY3JlZXAgYW5kIHN0cmFpbiByYXRlLiBXZSByZXBvcnQgYSBzbG93IHN0cmVzcyByZWxheGF0aW9uIGFuZCB0aW1lLWRlcGVuZGVudCB2aXNjb2VsYXN0aWNpdHkgY2F1c2luZyB0aGlzLCB1c2luZyBjb21wYXJhdGl2ZSBtZWNoYW5pY2FsIHRlc3RzIGF0IGRpZmZlcmVudCByYXRlcyBvZiBkZWZvcm1hdGlvbi4gV2UgcHJvcG9zZSBhIHNsaXBwaW5nIG1lY2hhbmlzbSBmb3Igc3RyZXNzIHJlbGF4YXRpb24gc2ltaWxhciB0byB0aG9zZSBzZWVuIGluIG90aGVyIGJpb3BvbHltZXItYmFzZWQgYmlvbG9naWNhbCBzeXN0ZW1zLCBmb3IgZXhhbXBsZSBhY3RpbiBmaWxhbWVudHMgaW4gY3l0b3NrZWxldG9ucy4KCjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPkVuZ2luZWVyaW5nIGFuZCBQaHlzaWNhbCBTY2llbmNlcyBSZXNlYXJjaCBDb3VuY2lsPC9mdW5kZXJOYW1lPgogICAgICA8ZnVuZGVySWRlbnRpZmllciBmdW5kZXJJZGVudGlmaWVyVHlwZT0iQ3Jvc3NyZWYgRnVuZGVyIElEIj5odHRwczovL2RvaS5vcmcvMTAuMTMwMzkvNTAxMTAwMDAwMjY2PC9mdW5kZXJJZGVudGlmaWVyPgogICAgICA8YXdhcmROdW1iZXI+RVAvUzAyMzYzMS8xPC9hd2FyZE51bWJlcj4KICAgIDwvZnVuZGluZ1JlZmVyZW5jZT4KICA8L2Z1bmRpbmdSZWZlcmVuY2VzPgo8L3Jlc291cmNlPgo=",
+   "url": "https://archive.researchdata.leeds.ac.uk/1437/",
+   "contentUrl": null,
+   "metadataVersion": 3,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "fabricaForm",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 1,
+   "citationsOverTime": [
+    {
+     "year": "2026",
+     "total": 2
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2025-07-24T13:51:34.000Z",
+   "registered": "2025-07-24T13:51:34.000Z",
+   "published": "2025",
+   "updated": "2026-01-23T12:16:46.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "bl.leeds",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "lxkc",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.5518/1677",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": [
+     {
+      "id": "10.1016/j.ijbiomac.2025.145931",
+      "type": "dois"
+     }
+    ]
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

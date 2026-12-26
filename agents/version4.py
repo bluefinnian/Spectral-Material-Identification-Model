@@ -156,8 +156,8 @@ def ta(b):
     return "heat flow W/g" if mass else "heat flow mW", cond, a[:, 0], a[:, 1], a[:, 2] / (mass or 1)
 
 
-def opus(b):
-    """(wavenumber, absorbance) of a Bruker OPUS file."""
+def opus(b, quantity=4):
+    """(wavenumber, absorbance) of a Bruker OPUS file; quantity 6 reads Kubelka-Munk values instead."""
     n = int.from_bytes(b[20:24], "little")
     at = int.from_bytes(b[12:16], "little")
     blocks = {}
@@ -176,7 +176,7 @@ def opus(b):
             out[name] = int.from_bytes(raw[:4], "little") if typ == 0 else float(np.frombuffer(raw[:8], "<f8")[0]) if typ == 1 else raw.split(b"\0")[0].decode("latin1")
             p += 8 + 2 * words
         return out
-    data = [k for k in blocks if k & 0xFF == 0x0F and (k >> 10) & 0x3F == 4 or k & 0xFFFF == 4111]
+    data = [k for k in blocks if k & 0xFF == 0x0F and (k >> 10) & 0x3F == quantity or k & 0xFFFF == 4111]
     for k in data:
         info = par(blocks[k + 16]) if k + 16 in blocks else None
         if info and "NPT" in info:

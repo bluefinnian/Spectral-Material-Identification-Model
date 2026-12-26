@@ -1,0 +1,217 @@
+{
+ "data": {
+  "id": "10.34808/jwbd-w837",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.34808/jwbd-w837",
+   "prefix": "10.34808",
+   "suffix": "jwbd-w837",
+   "identifiers": [
+    {
+     "identifier": "0_309101119319274_ORD",
+     "identifierType": "MW"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "MW",
+     "alternateIdentifier": "0_309101119319274_ORD"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Karol Staszczyk",
+     "givenName": "Karol",
+     "familyName": "Staszczyk",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0009-0006-2886-8284",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Justyna Prajsnar",
+     "givenName": "Justyna",
+     "familyName": "Prajsnar",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-1931-008X",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "FTIR Spectroscopic Analysis of Collagen Isolated from Baltic Salmon and Commercial Fish Collagens and Gelatin"
+    }
+   ],
+   "publisher": "Gdańsk University of Technology",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "lang": "en",
+     "subject": "FTIR"
+    },
+    {
+     "lang": "en",
+     "subject": "collagen"
+    },
+    {
+     "lang": "en",
+     "subject": "fish"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Szymon Mania",
+     "givenName": "Szymon",
+     "familyName": "Mania",
+     "contributorType": "ProjectLeader",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-2748-0393",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Robert Tylingo",
+     "givenName": "Robert",
+     "familyName": "Tylingo",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0001-7643-8664",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Adrianna Banach-Kopeć",
+     "givenName": "Adrianna",
+     "familyName": "Banach-Kopeć",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-2992-7611",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Piotr Bruździak",
+     "givenName": "Piotr",
+     "familyName": "Bruździak",
+     "contributorType": "Researcher",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-6445-0743",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "dates": [],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "This dataset contains Fourier Transform Infrared (FTIR) spectra of collagen isolated from Baltic salmon using different extraction methods. The spectra are compared with commercial fish collagens and fish gelatin to evaluate differences in functional groups and characteristic amide bands (Amide I, II, and III), providing insight into structural features and the influence of extraction methods and collagen sources."
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzQ4MDgvSldCRC1XODM3PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+U3Rhc3pjenlrLCBLYXJvbDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+S2Fyb2w8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U3Rhc3pjenlrPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+MDAwOS0wMDA2LTI4ODYtODI4NDwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPlByYWpzbmFyLCBKdXN0eW5hPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5KdXN0eW5hPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlByYWpzbmFyPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+MDAwMC0wMDAyLTE5MzEtMDA4WDwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkZUSVIgU3BlY3Ryb3Njb3BpYyBBbmFseXNpcyBvZiBDb2xsYWdlbiBJc29sYXRlZCBmcm9tIEJhbHRpYyBTYWxtb24gYW5kIENvbW1lcmNpYWwgRmlzaCBDb2xsYWdlbnMgYW5kIEdlbGF0aW48L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+R2RhxYRzayBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3k8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiLz4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPkZUSVI8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPmNvbGxhZ2VuPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIj5maXNoPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RMZWFkZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPk1hbmlhLCBTenltb248L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Tenltb248L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWFuaWE8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDMtMjc0OC0wMzkzPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5UeWxpbmdvLCBSb2JlcnQ8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Sb2JlcnQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VHlsaW5nbzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMS03NjQzLTg2NjQ8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RNZW1iZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPkJhbmFjaC1Lb3BlxIcsIEFkcmlhbm5hPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QWRyaWFubmE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QmFuYWNoLUtvcGXEhzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMy0yOTkyLTc2MTE8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlJlc2VhcmNoZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPkJydcW6ZHppYWssIFBpb3RyPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+UGlvdHI8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QnJ1xbpkemlhazwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMi02NDQ1LTA3NDM8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8bGFuZ3VhZ2U+RW5nbGlzaDwvbGFuZ3VhZ2U+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9Ik1XIj4wXzMwOTEwMTExOTMxOTI3NF9PUkQ8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzLz4KICA8dmVyc2lvbi8+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiB4bWw6bGFuZz0iZW4iIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoaXMgZGF0YXNldCBjb250YWlucyBGb3VyaWVyIFRyYW5zZm9ybSBJbmZyYXJlZCAoRlRJUikgc3BlY3RyYSBvZiBjb2xsYWdlbiBpc29sYXRlZCBmcm9tIEJhbHRpYyBzYWxtb24gdXNpbmcgZGlmZmVyZW50IGV4dHJhY3Rpb24gbWV0aG9kcy4gVGhlIHNwZWN0cmEgYXJlIGNvbXBhcmVkIHdpdGggY29tbWVyY2lhbCBmaXNoIGNvbGxhZ2VucyBhbmQgZmlzaCBnZWxhdGluIHRvIGV2YWx1YXRlIGRpZmZlcmVuY2VzIGluIGZ1bmN0aW9uYWwgZ3JvdXBzIGFuZCBjaGFyYWN0ZXJpc3RpYyBhbWlkZSBiYW5kcyAoQW1pZGUgSSwgSUksIGFuZCBJSUkpLCBwcm92aWRpbmcgaW5zaWdodCBpbnRvIHN0cnVjdHVyYWwgZmVhdHVyZXMgYW5kIHRoZSBpbmZsdWVuY2Ugb2YgZXh0cmFjdGlvbiBtZXRob2RzIGFuZCBjb2xsYWdlbiBzb3VyY2VzLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+Cg==",
+   "url": "https://mostwiedzy.pl/en/open-research-data/ftir-spectroscopic-analysis-of-collagen-isolated-from-baltic-salmon-and-commercial-fish-collagens-and-gelatin,309101119319274-0",
+   "contentUrl": null,
+   "metadataVersion": 2,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-03-09T09:11:20.000Z",
+   "registered": "2026-03-09T10:51:53.000Z",
+   "published": "2026",
+   "updated": "2026-07-27T15:11:34.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "psnc.mw",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "ebny",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.34808/jwbd-w837",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ },
+ "page_quote": "\"license\": \"https://creativecommons.org/licenses/zero/1.0\""
+}

@@ -1,0 +1,211 @@
+{
+ "data": {
+  "id": "10.5518/1779",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.5518/1779",
+   "prefix": "10.5518",
+   "suffix": "1779",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "Alqarni, Samiah D.",
+     "nameType": "Personal",
+     "givenName": "Samiah D.",
+     "familyName": "Alqarni",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Hine, Peter J.",
+     "nameType": "Personal",
+     "givenName": "Peter J.",
+     "familyName": "Hine",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Ries, Michael",
+     "nameType": "Personal",
+     "givenName": "Michael",
+     "familyName": "Ries",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-8050-3200",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "lang": "en",
+     "title": "Data for 'An investigation into the dissolution of a hemp-wool hybrid yarn by the ionic liquid 1-ethyl-3-methylimidazolium acetate'",
+     "titleType": null
+    }
+   ],
+   "publisher": "University of Leeds",
+   "container": {},
+   "publicationYear": 2025,
+   "subjects": [],
+   "contributors": [],
+   "dates": [],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "data set",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://doi.org/10.1007/s10853-026-13261-2",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "DOI",
+     "relatedMetadataScheme": null,
+     "relationTypeInformation": null
+    },
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://eprints.whiterose.ac.uk/id/eprint/243914/",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "URL",
+     "relatedMetadataScheme": null,
+     "relationTypeInformation": null
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [
+    "2 MB"
+   ],
+   "formats": [
+    "text/plain",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   ],
+   "version": null,
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    }
+   ],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "Data for the study of the dissolution of hemp-wool blend yarns in the ionic liquid (IL) 1-ethyl-3-methyl-imidazolium acetate [Emim][OAc] The hybrid yarns were dissolved in excess IL at various temperatures and times, followed by coagulation in water. Optical microscopy (OM), gravimetric analysis and wide-angle X-ray diffraction (XRD) were used to monitor structural changes of the two components separately during the dissolution and subsequent coagulation. All results showed that the hemp cellulose fraction dissolved faster than the wool keratin part, this being due to the additional strong disulfide bonds in the keratin (wool) fibres and the complex hierarchical structure of keratin. The increase in the cellulose dissolved fraction, which remained after coagulation in water, was measured by XRD and was found to follow time-temperature superposition (TTS) with an Arrhenius behaviour, giving an activation energy for cellulose dissolution of Ea= 55 ± 5 kJ/mol. Analysis of the optical images and the gravimetric analysis showed that both the cross-sectional area (A) and the mass per unit length decreased with time and temperature. They both followed (TTS) and gave activation energies of Ea= 112 ± 11 kJ/mol and 109 ± 6 kJ/mol, respectively, leading to an average value of 111 ± 9 kJ/mol. We propose that this is the activation energy for the dissolution of the keratin fraction of the hybrid yarn in [Emim][OAc], as we attribute the mass loss (and decrease in the cross-sectional area) of the hybrid yarns to the loss of the keratin fraction, which is removed during the coagulation phase. To the best of our knowledge, this is the first study to apply TTS to a cellulose–keratin hybrid system and deconvolute the dissolution behaviour of each component through the characterisation and analysis, providing new insight into the dissolution dynamics of blended biopolymers in ionic liquids.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [
+    {
+     "awardUri": null,
+     "awardTitle": null,
+     "funderName": "Ministry of Education - Kingdom of Saudi Arabia",
+     "awardNumber": null,
+     "funderIdentifier": "https://doi.org/10.13039/501100011821",
+     "funderIdentifierType": "Crossref Funder ID"
+    },
+    {
+     "awardUri": null,
+     "awardTitle": null,
+     "funderName": "University of Bisha",
+     "awardNumber": null,
+     "funderIdentifier": "https://doi.org/10.13039/100020247",
+     "funderIdentifierType": "Crossref Funder ID"
+    }
+   ],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTUxOC8xNzc5PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5BbHFhcm5pLCBTYW1pYWggRC48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlNhbWlhaCBELjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5BbHFhcm5pPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDI0bXJ4ZDMzIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkhpbmUsIFBldGVyIEouPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5QZXRlciBKLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5IaW5lPC9mYW1pbHlOYW1lPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDI0bXJ4ZDMzIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlJpZXMsIE1pY2hhZWw8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1pY2hhZWw8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+UmllczwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+aHR0cHM6Ly9vcmNpZC5vcmcvMDAwMC0wMDAyLTgwNTAtMzIwMDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlIHhtbDpsYW5nPSJlbiI+RGF0YSBmb3IgJ0FuIGludmVzdGlnYXRpb24gaW50byB0aGUgZGlzc29sdXRpb24gb2YgYSBoZW1wLXdvb2wgaHlicmlkIHlhcm4gYnkgdGhlIGlvbmljIGxpcXVpZCAxLWV0aHlsLTMtbWV0aHlsaW1pZGF6b2xpdW0gYWNldGF0ZSc8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXIgcHVibGlzaGVySWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgcHVibGlzaGVySWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+VW5pdmVyc2l0eSBvZiBMZWVkczwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNTwvcHVibGljYXRpb25ZZWFyPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+ZGF0YSBzZXQ8L3Jlc291cmNlVHlwZT4KICA8bGFuZ3VhZ2U+ZW48L2xhbmd1YWdlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNSZWZlcmVuY2VkQnkiIHJlc291cmNlVHlwZUdlbmVyYWw9IkpvdXJuYWxBcnRpY2xlIj5odHRwczovL2RvaS5vcmcvMTAuMTAwNy9zMTA4NTMtMDI2LTEzMjYxLTI8L3JlbGF0ZWRJZGVudGlmaWVyPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iVVJMIiByZWxhdGlvblR5cGU9IklzUmVmZXJlbmNlZEJ5IiByZXNvdXJjZVR5cGVHZW5lcmFsPSJKb3VybmFsQXJ0aWNsZSI+aHR0cHM6Ly9lcHJpbnRzLndoaXRlcm9zZS5hYy51ay9pZC9lcHJpbnQvMjQzOTE0LzwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHNpemVzPgogICAgPHNpemU+MiBNQjwvc2l6ZT4KICA8L3NpemVzPgogIDxmb3JtYXRzPgogICAgPGZvcm1hdD50ZXh0L3BsYWluPC9mb3JtYXQ+CiAgICA8Zm9ybWF0PmFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC5zcHJlYWRzaGVldG1sLnNoZWV0PC9mb3JtYXQ+CiAgPC9mb3JtYXRzPgogIDx2ZXJzaW9uLz4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wL2xlZ2FsY29kZSI+Q3JlYXRpdmUgQ29tbW9ucyBBdHRyaWJ1dGlvbiA0LjAgSW50ZXJuYXRpb25hbDwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIHhtbDpsYW5nPSJlbiIgZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+RGF0YSBmb3IgdGhlIHN0dWR5IG9mIHRoZSBkaXNzb2x1dGlvbiBvZiBoZW1wLXdvb2wgYmxlbmQgeWFybnMgaW4gdGhlIGlvbmljIGxpcXVpZCAoSUwpIDEtZXRoeWwtMy1tZXRoeWwtaW1pZGF6b2xpdW0gYWNldGF0ZSBbRW1pbV1bT0FjXSBUaGUgaHlicmlkIHlhcm5zIHdlcmUgZGlzc29sdmVkIGluIGV4Y2VzcyBJTCBhdCB2YXJpb3VzIHRlbXBlcmF0dXJlcyBhbmQgdGltZXMsIGZvbGxvd2VkIGJ5IGNvYWd1bGF0aW9uIGluIHdhdGVyLiBPcHRpY2FsIG1pY3Jvc2NvcHkgKE9NKSwgZ3JhdmltZXRyaWMgYW5hbHlzaXMgYW5kIHdpZGUtYW5nbGUgWC1yYXkgZGlmZnJhY3Rpb24gKFhSRCkgd2VyZSB1c2VkIHRvIG1vbml0b3Igc3RydWN0dXJhbCBjaGFuZ2VzIG9mIHRoZSB0d28gY29tcG9uZW50cyBzZXBhcmF0ZWx5IGR1cmluZyB0aGUgZGlzc29sdXRpb24gYW5kIHN1YnNlcXVlbnQgY29hZ3VsYXRpb24uIEFsbCByZXN1bHRzIHNob3dlZCB0aGF0IHRoZSBoZW1wIGNlbGx1bG9zZSBmcmFjdGlvbiBkaXNzb2x2ZWQgZmFzdGVyIHRoYW4gdGhlIHdvb2wga2VyYXRpbiBwYXJ0LCB0aGlzIGJlaW5nIGR1ZSB0byB0aGUgYWRkaXRpb25hbCBzdHJvbmcgZGlzdWxmaWRlIGJvbmRzIGluIHRoZSBrZXJhdGluICh3b29sKSBmaWJyZXMgYW5kIHRoZSBjb21wbGV4IGhpZXJhcmNoaWNhbCBzdHJ1Y3R1cmUgb2Yga2VyYXRpbi4gVGhlIGluY3JlYXNlIGluIHRoZSBjZWxsdWxvc2UgZGlzc29sdmVkIGZyYWN0aW9uLCB3aGljaCByZW1haW5lZCBhZnRlciBjb2FndWxhdGlvbiBpbiB3YXRlciwgd2FzIG1lYXN1cmVkIGJ5IFhSRCBhbmQgd2FzIGZvdW5kIHRvIGZvbGxvdyB0aW1lLXRlbXBlcmF0dXJlIHN1cGVycG9zaXRpb24gKFRUUykgd2l0aCBhbiBBcnJoZW5pdXMgYmVoYXZpb3VyLCBnaXZpbmcgYW4gYWN0aXZhdGlvbiBlbmVyZ3kgZm9yIGNlbGx1bG9zZSBkaXNzb2x1dGlvbiBvZiBFYT0gNTUgwrEgNSBrSi9tb2wuIEFuYWx5c2lzIG9mIHRoZSBvcHRpY2FsIGltYWdlcyBhbmQgdGhlIGdyYXZpbWV0cmljIGFuYWx5c2lzIHNob3dlZCB0aGF0IGJvdGggdGhlIGNyb3NzLXNlY3Rpb25hbCBhcmVhIChBKSBhbmQgdGhlIG1hc3MgcGVyIHVuaXQgbGVuZ3RoIGRlY3JlYXNlZCB3aXRoIHRpbWUgYW5kIHRlbXBlcmF0dXJlLiBUaGV5IGJvdGggZm9sbG93ZWQgKFRUUykgYW5kIGdhdmUgYWN0aXZhdGlvbiBlbmVyZ2llcyBvZiBFYT0gMTEyIMKxIDExIGtKL21vbCBhbmQgMTA5IMKxIDYga0ovbW9sLCByZXNwZWN0aXZlbHksIGxlYWRpbmcgdG8gYW4gYXZlcmFnZSB2YWx1ZSBvZiAxMTEgwrEgOSBrSi9tb2wuIFdlIHByb3Bvc2UgdGhhdCB0aGlzIGlzIHRoZSBhY3RpdmF0aW9uIGVuZXJneSBmb3IgdGhlIGRpc3NvbHV0aW9uIG9mIHRoZSBrZXJhdGluIGZyYWN0aW9uIG9mIHRoZSBoeWJyaWQgeWFybiBpbiBbRW1pbV1bT0FjXSwgYXMgd2UgYXR0cmlidXRlIHRoZSBtYXNzIGxvc3MgKGFuZCBkZWNyZWFzZSBpbiB0aGUgY3Jvc3Mtc2VjdGlvbmFsIGFyZWEpIG9mIHRoZSBoeWJyaWQgeWFybnMgdG8gdGhlIGxvc3Mgb2YgdGhlIGtlcmF0aW4gZnJhY3Rpb24sIHdoaWNoIGlzIHJlbW92ZWQgZHVyaW5nIHRoZSBjb2FndWxhdGlvbiBwaGFzZS4gVG8gdGhlIGJlc3Qgb2Ygb3VyIGtub3dsZWRnZSwgdGhpcyBpcyB0aGUgZmlyc3Qgc3R1ZHkgdG8gYXBwbHkgVFRTIHRvIGEgY2VsbHVsb3Nl4oCTa2VyYXRpbiBoeWJyaWQgc3lzdGVtIGFuZCBkZWNvbnZvbHV0ZSB0aGUgZGlzc29sdXRpb24gYmVoYXZpb3VyIG9mIGVhY2ggY29tcG9uZW50IHRocm91Z2ggdGhlIGNoYXJhY3RlcmlzYXRpb24gYW5kIGFuYWx5c2lzLCBwcm92aWRpbmcgbmV3IGluc2lnaHQgaW50byB0aGUgZGlzc29sdXRpb24gZHluYW1pY3Mgb2YgYmxlbmRlZCBiaW9wb2x5bWVycyBpbiBpb25pYyBsaXF1aWRzLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPGZ1bmRpbmdSZWZlcmVuY2VzPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPk1pbmlzdHJ5IG9mIEVkdWNhdGlvbiAtIEtpbmdkb20gb2YgU2F1ZGkgQXJhYmlhPC9mdW5kZXJOYW1lPgogICAgICA8ZnVuZGVySWRlbnRpZmllciBmdW5kZXJJZGVudGlmaWVyVHlwZT0iQ3Jvc3NyZWYgRnVuZGVyIElEIj5odHRwczovL2RvaS5vcmcvMTAuMTMwMzkvNTAxMTAwMDExODIxPC9mdW5kZXJJZGVudGlmaWVyPgogICAgPC9mdW5kaW5nUmVmZXJlbmNlPgogICAgPGZ1bmRpbmdSZWZlcmVuY2U+CiAgICAgIDxmdW5kZXJOYW1lPlVuaXZlcnNpdHkgb2YgQmlzaGE8L2Z1bmRlck5hbWU+CiAgICAgIDxmdW5kZXJJZGVudGlmaWVyIGZ1bmRlcklkZW50aWZpZXJUeXBlPSJDcm9zc3JlZiBGdW5kZXIgSUQiPmh0dHBzOi8vZG9pLm9yZy8xMC4xMzAzOS8xMDAwMjAyNDc8L2Z1bmRlcklkZW50aWZpZXI+CiAgICA8L2Z1bmRpbmdSZWZlcmVuY2U+CiAgPC9mdW5kaW5nUmVmZXJlbmNlcz4KPC9yZXNvdXJjZT4K",
+   "url": "https://archive.researchdata.leeds.ac.uk/1570/",
+   "contentUrl": null,
+   "metadataVersion": 1,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "fabricaForm",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 1,
+   "citationsOverTime": [
+    {
+     "year": "2026",
+     "total": 2
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-07-02T10:31:21.000Z",
+   "registered": "2026-07-02T10:31:21.000Z",
+   "published": "2025",
+   "updated": "2026-08-24T10:58:32.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "bl.leeds",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "lxkc",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.5518/1779",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": [
+     {
+      "id": "10.1007/s10853-026-13261-2",
+      "type": "dois"
+     }
+    ]
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

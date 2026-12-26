@@ -1,0 +1,347 @@
+{
+ "data": {
+  "id": "10.57760/sciencedb.j00125.00036",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.57760/sciencedb.j00125.00036",
+   "prefix": "10.57760",
+   "suffix": "sciencedb.j00125.00036",
+   "identifiers": [
+    {
+     "identifier": "31253.11.sciencedb.j00125.00036",
+     "identifierType": "CSTR"
+    },
+    {
+     "identifier": "7920d0d15833450ab12b9ea3a709b33b",
+     "identifierType": "datasetId"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "CSTR",
+     "alternateIdentifier": "31253.11.sciencedb.j00125.00036"
+    },
+    {
+     "alternateIdentifierType": "datasetId",
+     "alternateIdentifier": "7920d0d15833450ab12b9ea3a709b33b"
+    }
+   ],
+   "creators": [
+    {
+     "name": "武荣鹏",
+     "affiliation": [
+      "Institute of Coal Chemistry",
+      "Institute of Coal Chemistry"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "张寿春",
+     "affiliation": [
+      "中国科学院山西煤炭化学研究所",
+      "Institute of Coal Chemistry"
+     ],
+     "nameIdentifiers": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "A dataset of Cardo poly (ether sulfone) toughened E51/DETDA epoxy resin and its carbon fiber composites"
+    },
+    {
+     "lang": "zh",
+     "title": "A dataset of Cardo poly (ether sulfone) toughened E51/DETDA epoxy resin and its carbon fiber composites"
+    }
+   ],
+   "publisher": "Science Data Bank",
+   "container": {},
+   "publicationYear": 2024,
+   "subjects": [
+    {
+     "subject": "Materials science",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "430"
+    },
+    {
+     "subject": "toughness"
+    },
+    {
+     "subject": "mechanical property"
+    },
+    {
+     "subject": "physical and chemical properties"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2024-07-25",
+     "dateType": "Issued"
+    },
+    {
+     "date": "2024-07-23",
+     "dateType": "Created"
+    },
+    {
+     "date": "2024-07-25",
+     "dateType": "Updated"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [
+    "50445270 bytes",
+    "1 files"
+   ],
+   "formats": [],
+   "version": "V1",
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-nc-nd-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    },
+    {
+     "rights": "open access",
+     "rightsUri": "https://vocabularies.coar-repositories.org/access_rights/c_abf2/"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "1.Date 1 is 1H NMR spectrum date of PES-C. This data was obtained from an NMR spectrometer(AV-III 400 MHz NMR spectrometer). The final curve plot was obtained by plotting in Origin using the NMR raw data.2.Date 2 is  FTIR spectrum date of  all samples. Raw documentation for all samples were obtained by infrared spectrometer(Bruker TENSOR 27 Instrumen). The final graph was plotted in Origin using the data from infrared spectrometer.3.Date 3 is  storage modulus date of  all samples. This data was obtained from the dynamic mechanical thermal analyzer( TA DMA850 instrument).The final curve plot was obtained by plotting in Origin using the DMA raw data.4.Date 4 is glass transition temperature  date of  all samples. The glass transition temperature  date was obtained from the  tan δ curves of each sample. The final graph was plotted by Origin.5.Date 5 is  thermogravimetric date of all samples. These date were obtained from a thermogravimetric analyzer(Netzsch TG 209 F3).  The final curve plot was obtained by plotting in Origin using the TG raw data.6.Date 6 are tensile strength and elongation date of all samples. These date were obtained from  universal testing machine. The final graph was plotted by Origin.7.Date 7 are flexural strength and flexural fracture strain date of all samples. The flexural strength date were obtained from  universal testing machine(Shimadzu AG-IS) and calculated by the formula δ=3PL/2bd^2. The flexural fracture strain date were obtained from  universal testing machine(Shimadzu AG-IS). The final curve plot was obtained by plotting in Origin.8.Date 8 is  fracture toughness date of all samples. The fracture toughness date were calculated by the formula f(x)=6*(x*0.5)*[1.99-x*(1-x)*(2.15-3.93x+2.7x^2)]/[(1+2x)(1-x)^1.5], Kic=[P/(B*W^2)]*f(x).The final curve plot was obtained by plotting in Origin.9.Date 9 is impact strength date of all samples. These date were obtained from pendulum impact tester(XJVY-5.5). The final graph was plotted by Origin.10.Date 10 is  load-displacement curve date for four samples. These data are selected from the data of the corresponding samples. The final graph was plotted by Origin.11.Date 11 is  mode-II interlaminar fracture toughness date of all samples. The mode-II interlaminar fracture toughness date were obtained from  universal testing machine(Shimadzu AG-IS) and calculated by the formula  GIIC=3*m*(P^2)*(a^2)/(2B). The final graph was plotted by Origin.12.Date 12 is 13C NMR spectrum date of PES-C. This data was obtained from an NMR spectrometer(AV-III 400 MHz NMR spectrometer). The final curve plot was obtained by plotting in Origin using the NMR raw data.13.Date 13 is flowchart of the experiment (tiff format), which was drawn via PPT.14.Date 14 is schematic illustrations of ENF test, which was drawn via PPT.15.Date 15-18 are the SEM images of all samples presented in TIFF format, which were obtained by scanning electron microscopy with an EDS spectrometer.16.Date 19 is schematic representation of toughening mechanisms of the PES-C/EP blends, which was drawn via PPT.17.Date 20 is path expansion diagram for ENF,  which were obtained by magnified optical microscope.",
+     "descriptionType": "Abstract"
+    },
+    {
+     "lang": "zh",
+     "description": "1.Date 1 is 1H NMR spectrum date of PES-C. This data was obtained from an NMR spectrometer(AV-III 400 MHz NMR spectrometer). The final curve plot was obtained by plotting in Origin using the NMR raw data.2.Date 2 is  FTIR spectrum date of  all samples. Raw documentation for all samples were obtained by infrared spectrometer(Bruker TENSOR 27 Instrumen). The final graph was plotted in Origin using the data from infrared spectrometer.3.Date 3 is  storage modulus date of  all samples. This data was obtained from the dynamic mechanical thermal analyzer( TA DMA850 instrument).The final curve plot was obtained by plotting in Origin using the DMA raw data.4.Date 4 is glass transition temperature  date of  all samples. The glass transition temperature  date was obtained from the  tan δ curves of each sample. The final graph was plotted by Origin.5.Date 5 is  thermogravimetric date of all samples. These date were obtained from a thermogravimetric analyzer(Netzsch TG 209 F3).  The final curve plot was obtained by plotting in Origin using the TG raw data.6.Date 6 are tensile strength and elongation date of all samples. These date were obtained from  universal testing machine. The final graph was plotted by Origin.7.Date 7 are flexural strength and flexural fracture strain date of all samples. The flexural strength date were obtained from  universal testing machine(Shimadzu AG-IS) and calculated by the formula δ=3PL/2bd^2. The flexural fracture strain date were obtained from  universal testing machine(Shimadzu AG-IS). The final curve plot was obtained by plotting in Origin.8.Date 8 is  fracture toughness date of all samples. The fracture toughness date were calculated by the formula f(x)=6*(x*0.5)*[1.99-x*(1-x)*(2.15-3.93x+2.7x^2)]/[(1+2x)(1-x)^1.5], Kic=[P/(B*W^2)]*f(x).The final curve plot was obtained by plotting in Origin.9.Date 9 is impact strength date of all samples. These date were obtained from pendulum impact tester(XJVY-5.5). The final graph was plotted by Origin.10.Date 10 is  load-displacement curve date for four samples. These data are selected from the data of the corresponding samples. The final graph was plotted by Origin.11.Date 11 is  mode-II interlaminar fracture toughness date of all samples. The mode-II interlaminar fracture toughness date were obtained from  universal testing machine(Shimadzu AG-IS) and calculated by the formula  GIIC=3*m*(P^2)*(a^2)/(2B). The final graph was plotted by Origin.12.Date 12 is 13C NMR spectrum date of PES-C. This data was obtained from an NMR spectrometer(AV-III 400 MHz NMR spectrometer). The final curve plot was obtained by plotting in Origin using the NMR raw data.13.Date 13 is flowchart of the experiment (tiff format), which was drawn via PPT.14.Date 14 is schematic illustrations of ENF test, which was drawn via PPT.15.Date 15-18 are the SEM images of all samples presented in TIFF format, which were obtained by scanning electron microscopy with an EDS spectrometer.16.Date 19 is schematic representation of toughening mechanisms of the PES-C/EP blends, which was drawn via PPT.17.Date 20 is path expansion diagram for ENF,  which were obtained by magnified optical microscope.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwczovL3NjaGVtYS5kYXRhY2l0ZS5vcmcvbWV0YS9rZXJuZWwtNC40L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTc3NjAvU0NJRU5DRURCLkowMDEyNS4wMDAzNjwvaWRlbnRpZmllcj4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iQ1NUUiI+MzEyNTMuMTEuc2NpZW5jZWRiLmowMDEyNS4wMDAzNjwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJkYXRhc2V0SWQiPjc5MjBkMGQxNTgzMzQ1MGFiMTJiOWVhM2E3MDliMzNiPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT7mrabojaPpuY88L2NyZWF0b3JOYW1lPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDVqNzNmZDYwIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPkluc3RpdHV0ZSBvZiBDb2FsIENoZW1pc3RyeTwvYWZmaWxpYXRpb24+CiAgICAgIDxhZmZpbGlhdGlvbj5JbnN0aXR1dGUgb2YgQ29hbCBDaGVtaXN0cnk8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT7lvKDlr7/mmKU8L2NyZWF0b3JOYW1lPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDVqNzNmZDYwIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPuS4reWbveenkeWtpumZouWxseilv+eFpOeCreWMluWtpueglOeptuaJgDwvYWZmaWxpYXRpb24+CiAgICAgIDxhZmZpbGlhdGlvbj5JbnN0aXR1dGUgb2YgQ29hbCBDaGVtaXN0cnk8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5BIGRhdGFzZXQgb2YgQ2FyZG8gcG9seSAoZXRoZXIgc3VsZm9uZSkgdG91Z2hlbmVkIEU1MS9ERVREQSBlcG94eSByZXNpbiBhbmQgaXRzIGNhcmJvbiBmaWJlciBjb21wb3NpdGVzPC90aXRsZT4KICAgIDx0aXRsZSB4bWw6bGFuZz0iemgiPkEgZGF0YXNldCBvZiBDYXJkbyBwb2x5IChldGhlciBzdWxmb25lKSB0b3VnaGVuZWQgRTUxL0RFVERBIGVwb3h5IHJlc2luIGFuZCBpdHMgY2FyYm9uIGZpYmVyIGNvbXBvc2l0ZXM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+U2NpZW5jZSBEYXRhIEJhbms8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjQ8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCBjbGFzc2lmaWNhdGlvbkNvZGU9IjQzMCIgc3ViamVjdFNjaGVtZT0iR0IvVCAxMzc0NS0yMDA5Ij5NYXRlcmlhbHMgc2NpZW5jZTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PnRvdWdobmVzczwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pm1lY2hhbmljYWwgcHJvcGVydHk8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5waHlzaWNhbCBhbmQgY2hlbWljYWwgcHJvcGVydGllczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJJc3N1ZWQiPjIwMjQtMDctMjU8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyNC0wNy0yMzwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI0LTA3LTI1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuPC9sYW5ndWFnZT4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8dmVyc2lvbj5WMTwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnktbmMtbmQvNC4wLyI+Q0MgQlktTkMtTkQgNC4wPC9yaWdodHM+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly92b2NhYnVsYXJpZXMuY29hci1yZXBvc2l0b3JpZXMub3JnL2FjY2Vzc19yaWdodHMvY19hYmYyLyI+b3BlbiBhY2Nlc3M8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij4xLkRhdGUgMSBpcyAxSCZhbXA7bmJzcDtOTVImYW1wO25ic3A7c3BlY3RydW0mYW1wO25ic3A7ZGF0ZSBvZiZhbXA7bmJzcDtQRVMtQy4gVGhpcyBkYXRhIHdhcyBvYnRhaW5lZCBmcm9tIGFuIE5NUiBzcGVjdHJvbWV0ZXIoQVYtSUlJJmFtcDtuYnNwOzQwMCZhbXA7bmJzcDtNSHomYW1wO25ic3A7Tk1SJmFtcDtuYnNwO3NwZWN0cm9tZXRlcikuIFRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4gdXNpbmcgdGhlIE5NUiByYXcgZGF0YS4yLkRhdGUgMiBpcyAmYW1wO25ic3A7RlRJUiZhbXA7bmJzcDtzcGVjdHJ1bSZhbXA7bmJzcDtkYXRlIG9mICZhbXA7bmJzcDthbGwgc2FtcGxlcy4gUmF3IGRvY3VtZW50YXRpb24gZm9yIGFsbCBzYW1wbGVzIHdlcmUgb2J0YWluZWQgIGJ5IGluZnJhcmVkIHNwZWN0cm9tZXRlcihCcnVrZXImYW1wO25ic3A7VEVOU09SJmFtcDtuYnNwOzI3JmFtcDtuYnNwO0luc3RydW1lbikuIFRoZSBmaW5hbCBncmFwaCB3YXMgcGxvdHRlZCBpbiBPcmlnaW4gdXNpbmcgdGhlIGRhdGEgZnJvbSBpbmZyYXJlZCBzcGVjdHJvbWV0ZXIuMy5EYXRlIDMgaXMgJmFtcDtuYnNwO3N0b3JhZ2UmYW1wO25ic3A7bW9kdWx1cyBkYXRlIG9mICZhbXA7bmJzcDthbGwgc2FtcGxlcy4gVGhpcyBkYXRhIHdhcyBvYnRhaW5lZCBmcm9tIHRoZSZhbXA7bmJzcDtkeW5hbWljJmFtcDtuYnNwO21lY2hhbmljYWwmYW1wO25ic3A7dGhlcm1hbCZhbXA7bmJzcDthbmFseXplcigmYW1wO25ic3A7VEEmYW1wO25ic3A7RE1BODUwJmFtcDtuYnNwO2luc3RydW1lbnQpLlRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4gdXNpbmcgdGhlIERNQSByYXcgZGF0YS40LkRhdGUgNCBpcyZhbXA7bmJzcDtnbGFzcyB0cmFuc2l0aW9uIHRlbXBlcmF0dXJlJmFtcDtuYnNwOyBkYXRlIG9mICZhbXA7bmJzcDthbGwgc2FtcGxlcy4gIFRoZSBnbGFzcyB0cmFuc2l0aW9uIHRlbXBlcmF0dXJlJmFtcDtuYnNwOyBkYXRlIHdhcyBvYnRhaW5lZCBmcm9tIHRoZSAmYW1wO25ic3A7dGFuJmFtcDtuYnNwOyZhbXA7ZGVsdGE7IGN1cnZlcyBvZiBlYWNoIHNhbXBsZS4gVGhlIGZpbmFsIGdyYXBoIHdhcyBwbG90dGVkIGJ5IE9yaWdpbi41LkRhdGUgNSBpcyAmYW1wO25ic3A7dGhlcm1vZ3JhdmltZXRyaWMgZGF0ZSBvZiBhbGwgc2FtcGxlcy4gVGhlc2UgZGF0ZSB3ZXJlIG9idGFpbmVkIGZyb20gYSZhbXA7bmJzcDt0aGVybW9ncmF2aW1ldHJpYyZhbXA7bmJzcDthbmFseXplcihOZXR6c2NoJmFtcDtuYnNwO1RHJmFtcDtuYnNwOzIwOSBGMykuJmFtcDtuYnNwOyBUaGUgZmluYWwgY3VydmUgcGxvdCB3YXMgb2J0YWluZWQgYnkgcGxvdHRpbmcgaW4gT3JpZ2luIHVzaW5nIHRoZSBURyByYXcgZGF0YS42LkRhdGUgNiBhcmUgdGVuc2lsZSBzdHJlbmd0aCBhbmQgZWxvbmdhdGlvbiBkYXRlIG9mIGFsbCBzYW1wbGVzLiBUaGVzZSBkYXRlIHdlcmUgb2J0YWluZWQgZnJvbSAmYW1wO25ic3A7dW5pdmVyc2FsJmFtcDtuYnNwO3Rlc3RpbmcmYW1wO25ic3A7bWFjaGluZS4gVGhlIGZpbmFsIGdyYXBoIHdhcyBwbG90dGVkIGJ5IE9yaWdpbi43LkRhdGUgNyBhcmUgZmxleHVyYWwgIHN0cmVuZ3RoIGFuZCAgZmxleHVyYWwgZnJhY3R1cmUgc3RyYWluIGRhdGUgb2YgYWxsIHNhbXBsZXMuIFRoZSBmbGV4dXJhbCAgc3RyZW5ndGggZGF0ZSB3ZXJlIG9idGFpbmVkIGZyb20gJmFtcDtuYnNwO3VuaXZlcnNhbCZhbXA7bmJzcDt0ZXN0aW5nJmFtcDtuYnNwO21hY2hpbmUoU2hpbWFkenUmYW1wO25ic3A7QUctSVMpIGFuZCZhbXA7bmJzcDtjYWxjdWxhdGVkIGJ5IHRoZSBmb3JtdWxhICZhbXA7ZGVsdGE7PTNQTC8yYmReMi4gVGhlIGZsZXh1cmFsIGZyYWN0dXJlIHN0cmFpbiBkYXRlIHdlcmUgb2J0YWluZWQgZnJvbSAmYW1wO25ic3A7dW5pdmVyc2FsJmFtcDtuYnNwO3Rlc3RpbmcmYW1wO25ic3A7bWFjaGluZShTaGltYWR6dSZhbXA7bmJzcDtBRy1JUykuIFRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4uOC5EYXRlIDggaXMgJmFtcDtuYnNwO2ZyYWN0dXJlJmFtcDtuYnNwO3RvdWdobmVzcyBkYXRlICBvZiBhbGwgc2FtcGxlcy4gVGhlIGZyYWN0dXJlJmFtcDtuYnNwO3RvdWdobmVzcyBkYXRlIHdlcmUgY2FsY3VsYXRlZCBieSB0aGUgZm9ybXVsYSBmKHgpPTYqKHgqMC41KSpbMS45OS14KigxLXgpKigyLjE1LTMuOTN4KzIuN3heMildL1soMSsyeCkoMS14KV4xLjVdLCBLaWM9W1AvKEIqV14yKV0qZih4KS5UaGUgZmluYWwgY3VydmUgcGxvdCB3YXMgb2J0YWluZWQgYnkgcGxvdHRpbmcgaW4gT3JpZ2luLjkuRGF0ZSA5IGlzIGltcGFjdCBzdHJlbmd0aCBkYXRlIG9mIGFsbCBzYW1wbGVzLiBUaGVzZSBkYXRlIHdlcmUgb2J0YWluZWQgZnJvbSBwZW5kdWx1bSBpbXBhY3QgdGVzdGVyKFhKVlktNS41KS4gIFRoZSBmaW5hbCBncmFwaCB3YXMgcGxvdHRlZCBieSBPcmlnaW4uMTAuRGF0ZSAxMCBpcyAmYW1wO25ic3A7bG9hZC1kaXNwbGFjZW1lbnQmYW1wO25ic3A7Y3VydmUgZGF0ZSBmb3IgZm91ciBzYW1wbGVzLiBUaGVzZSBkYXRhIGFyZSBzZWxlY3RlZCBmcm9tIHRoZSBkYXRhIG9mIHRoZSBjb3JyZXNwb25kaW5nIHNhbXBsZXMuIFRoZSBmaW5hbCBncmFwaCB3YXMgcGxvdHRlZCBieSBPcmlnaW4uMTEuRGF0ZSAxMSBpcyAmYW1wO25ic3A7bW9kZS1JSSZhbXA7bmJzcDtpbnRlcmxhbWluYXImYW1wO25ic3A7ZnJhY3R1cmUmYW1wO25ic3A7dG91Z2huZXNzIGRhdGUgb2YgYWxsIHNhbXBsZXMuIFRoZSBtb2RlLUlJJmFtcDtuYnNwO2ludGVybGFtaW5hciZhbXA7bmJzcDtmcmFjdHVyZSZhbXA7bmJzcDt0b3VnaG5lc3MgZGF0ZSB3ZXJlIG9idGFpbmVkIGZyb20gJmFtcDtuYnNwO3VuaXZlcnNhbCZhbXA7bmJzcDt0ZXN0aW5nJmFtcDtuYnNwO21hY2hpbmUoU2hpbWFkenUmYW1wO25ic3A7QUctSVMpIGFuZCZhbXA7bmJzcDtjYWxjdWxhdGVkIGJ5IHRoZSBmb3JtdWxhICZhbXA7bmJzcDtHSUlDPTMqbSooUF4yKSooYV4yKS8oMkIpLiZhbXA7bmJzcDtUaGUgZmluYWwgZ3JhcGggd2FzIHBsb3R0ZWQgYnkgT3JpZ2luLjEyLkRhdGUgMTIgaXMgMTNDJmFtcDtuYnNwO05NUiZhbXA7bmJzcDtzcGVjdHJ1bSZhbXA7bmJzcDtkYXRlIG9mJmFtcDtuYnNwO1BFUy1DLiAgVGhpcyBkYXRhIHdhcyBvYnRhaW5lZCBmcm9tIGFuIE5NUiBzcGVjdHJvbWV0ZXIoQVYtSUlJJmFtcDtuYnNwOzQwMCZhbXA7bmJzcDtNSHomYW1wO25ic3A7Tk1SJmFtcDtuYnNwO3NwZWN0cm9tZXRlcikuIFRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4gdXNpbmcgdGhlIE5NUiByYXcgZGF0YS4xMy5EYXRlIDEzIGlzIGZsb3djaGFydCBvZiB0aGUgZXhwZXJpbWVudCAodGlmZiBmb3JtYXQpLCB3aGljaCB3YXMgZHJhd24gdmlhIFBQVC4xNC5EYXRlIDE0IGlzIHNjaGVtYXRpYyZhbXA7bmJzcDtpbGx1c3RyYXRpb25zJmFtcDtuYnNwO29mJmFtcDtuYnNwO0VORiZhbXA7bmJzcDt0ZXN0LCB3aGljaCB3YXMgZHJhd24gdmlhIFBQVC4xNS5EYXRlIDE1LTE4IGFyZSB0aGUgU0VNIGltYWdlcyBvZiBhbGwgc2FtcGxlcyBwcmVzZW50ZWQgaW4gVElGRiBmb3JtYXQsJmFtcDtuYnNwO3doaWNoIHdlcmUgb2J0YWluZWQgYnkgc2Nhbm5pbmcgZWxlY3Ryb24gbWljcm9zY29weSZhbXA7bmJzcDt3aXRoIGFuIEVEUyBzcGVjdHJvbWV0ZXIuMTYuRGF0ZSAxOSBpcyZhbXA7bmJzcDtzY2hlbWF0aWMmYW1wO25ic3A7cmVwcmVzZW50YXRpb24mYW1wO25ic3A7b2YmYW1wO25ic3A7dG91Z2hlbmluZyZhbXA7bmJzcDttZWNoYW5pc21zIG9mJmFtcDtuYnNwO3RoZSZhbXA7bmJzcDtQRVMtQy9FUCZhbXA7bmJzcDtibGVuZHMsIHdoaWNoIHdhcyBkcmF3biB2aWEgUFBULjE3LkRhdGUgMjAgaXMgcGF0aCBleHBhbnNpb24gZGlhZ3JhbSBmb3IgRU5GLCAmYW1wO25ic3A7d2hpY2ggd2VyZSBvYnRhaW5lZCBieSBtYWduaWZpZWQgb3B0aWNhbCBtaWNyb3Njb3BlLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCIgeG1sOmxhbmc9InpoIj4xLkRhdGUgMSBpcyAxSCZhbXA7bmJzcDtOTVImYW1wO25ic3A7c3BlY3RydW0mYW1wO25ic3A7ZGF0ZSBvZiZhbXA7bmJzcDtQRVMtQy4gVGhpcyBkYXRhIHdhcyBvYnRhaW5lZCBmcm9tIGFuIE5NUiBzcGVjdHJvbWV0ZXIoQVYtSUlJJmFtcDtuYnNwOzQwMCZhbXA7bmJzcDtNSHomYW1wO25ic3A7Tk1SJmFtcDtuYnNwO3NwZWN0cm9tZXRlcikuIFRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4gdXNpbmcgdGhlIE5NUiByYXcgZGF0YS4yLkRhdGUgMiBpcyAmYW1wO25ic3A7RlRJUiZhbXA7bmJzcDtzcGVjdHJ1bSZhbXA7bmJzcDtkYXRlIG9mICZhbXA7bmJzcDthbGwgc2FtcGxlcy4gUmF3IGRvY3VtZW50YXRpb24gZm9yIGFsbCBzYW1wbGVzIHdlcmUgb2J0YWluZWQgIGJ5IGluZnJhcmVkIHNwZWN0cm9tZXRlcihCcnVrZXImYW1wO25ic3A7VEVOU09SJmFtcDtuYnNwOzI3JmFtcDtuYnNwO0luc3RydW1lbikuIFRoZSBmaW5hbCBncmFwaCB3YXMgcGxvdHRlZCBpbiBPcmlnaW4gdXNpbmcgdGhlIGRhdGEgZnJvbSBpbmZyYXJlZCBzcGVjdHJvbWV0ZXIuMy5EYXRlIDMgaXMgJmFtcDtuYnNwO3N0b3JhZ2UmYW1wO25ic3A7bW9kdWx1cyBkYXRlIG9mICZhbXA7bmJzcDthbGwgc2FtcGxlcy4gVGhpcyBkYXRhIHdhcyBvYnRhaW5lZCBmcm9tIHRoZSZhbXA7bmJzcDtkeW5hbWljJmFtcDtuYnNwO21lY2hhbmljYWwmYW1wO25ic3A7dGhlcm1hbCZhbXA7bmJzcDthbmFseXplcigmYW1wO25ic3A7VEEmYW1wO25ic3A7RE1BODUwJmFtcDtuYnNwO2luc3RydW1lbnQpLlRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4gdXNpbmcgdGhlIERNQSByYXcgZGF0YS40LkRhdGUgNCBpcyZhbXA7bmJzcDtnbGFzcyB0cmFuc2l0aW9uIHRlbXBlcmF0dXJlJmFtcDtuYnNwOyBkYXRlIG9mICZhbXA7bmJzcDthbGwgc2FtcGxlcy4gIFRoZSBnbGFzcyB0cmFuc2l0aW9uIHRlbXBlcmF0dXJlJmFtcDtuYnNwOyBkYXRlIHdhcyBvYnRhaW5lZCBmcm9tIHRoZSAmYW1wO25ic3A7dGFuJmFtcDtuYnNwOyZhbXA7ZGVsdGE7IGN1cnZlcyBvZiBlYWNoIHNhbXBsZS4gVGhlIGZpbmFsIGdyYXBoIHdhcyBwbG90dGVkIGJ5IE9yaWdpbi41LkRhdGUgNSBpcyAmYW1wO25ic3A7dGhlcm1vZ3JhdmltZXRyaWMgZGF0ZSBvZiBhbGwgc2FtcGxlcy4gVGhlc2UgZGF0ZSB3ZXJlIG9idGFpbmVkIGZyb20gYSZhbXA7bmJzcDt0aGVybW9ncmF2aW1ldHJpYyZhbXA7bmJzcDthbmFseXplcihOZXR6c2NoJmFtcDtuYnNwO1RHJmFtcDtuYnNwOzIwOSBGMykuJmFtcDtuYnNwOyBUaGUgZmluYWwgY3VydmUgcGxvdCB3YXMgb2J0YWluZWQgYnkgcGxvdHRpbmcgaW4gT3JpZ2luIHVzaW5nIHRoZSBURyByYXcgZGF0YS42LkRhdGUgNiBhcmUgdGVuc2lsZSBzdHJlbmd0aCBhbmQgZWxvbmdhdGlvbiBkYXRlIG9mIGFsbCBzYW1wbGVzLiBUaGVzZSBkYXRlIHdlcmUgb2J0YWluZWQgZnJvbSAmYW1wO25ic3A7dW5pdmVyc2FsJmFtcDtuYnNwO3Rlc3RpbmcmYW1wO25ic3A7bWFjaGluZS4gVGhlIGZpbmFsIGdyYXBoIHdhcyBwbG90dGVkIGJ5IE9yaWdpbi43LkRhdGUgNyBhcmUgZmxleHVyYWwgIHN0cmVuZ3RoIGFuZCAgZmxleHVyYWwgZnJhY3R1cmUgc3RyYWluIGRhdGUgb2YgYWxsIHNhbXBsZXMuIFRoZSBmbGV4dXJhbCAgc3RyZW5ndGggZGF0ZSB3ZXJlIG9idGFpbmVkIGZyb20gJmFtcDtuYnNwO3VuaXZlcnNhbCZhbXA7bmJzcDt0ZXN0aW5nJmFtcDtuYnNwO21hY2hpbmUoU2hpbWFkenUmYW1wO25ic3A7QUctSVMpIGFuZCZhbXA7bmJzcDtjYWxjdWxhdGVkIGJ5IHRoZSBmb3JtdWxhICZhbXA7ZGVsdGE7PTNQTC8yYmReMi4gVGhlIGZsZXh1cmFsIGZyYWN0dXJlIHN0cmFpbiBkYXRlIHdlcmUgb2J0YWluZWQgZnJvbSAmYW1wO25ic3A7dW5pdmVyc2FsJmFtcDtuYnNwO3Rlc3RpbmcmYW1wO25ic3A7bWFjaGluZShTaGltYWR6dSZhbXA7bmJzcDtBRy1JUykuIFRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4uOC5EYXRlIDggaXMgJmFtcDtuYnNwO2ZyYWN0dXJlJmFtcDtuYnNwO3RvdWdobmVzcyBkYXRlICBvZiBhbGwgc2FtcGxlcy4gVGhlIGZyYWN0dXJlJmFtcDtuYnNwO3RvdWdobmVzcyBkYXRlIHdlcmUgY2FsY3VsYXRlZCBieSB0aGUgZm9ybXVsYSBmKHgpPTYqKHgqMC41KSpbMS45OS14KigxLXgpKigyLjE1LTMuOTN4KzIuN3heMildL1soMSsyeCkoMS14KV4xLjVdLCBLaWM9W1AvKEIqV14yKV0qZih4KS5UaGUgZmluYWwgY3VydmUgcGxvdCB3YXMgb2J0YWluZWQgYnkgcGxvdHRpbmcgaW4gT3JpZ2luLjkuRGF0ZSA5IGlzIGltcGFjdCBzdHJlbmd0aCBkYXRlIG9mIGFsbCBzYW1wbGVzLiBUaGVzZSBkYXRlIHdlcmUgb2J0YWluZWQgZnJvbSBwZW5kdWx1bSBpbXBhY3QgdGVzdGVyKFhKVlktNS41KS4gIFRoZSBmaW5hbCBncmFwaCB3YXMgcGxvdHRlZCBieSBPcmlnaW4uMTAuRGF0ZSAxMCBpcyAmYW1wO25ic3A7bG9hZC1kaXNwbGFjZW1lbnQmYW1wO25ic3A7Y3VydmUgZGF0ZSBmb3IgZm91ciBzYW1wbGVzLiBUaGVzZSBkYXRhIGFyZSBzZWxlY3RlZCBmcm9tIHRoZSBkYXRhIG9mIHRoZSBjb3JyZXNwb25kaW5nIHNhbXBsZXMuIFRoZSBmaW5hbCBncmFwaCB3YXMgcGxvdHRlZCBieSBPcmlnaW4uMTEuRGF0ZSAxMSBpcyAmYW1wO25ic3A7bW9kZS1JSSZhbXA7bmJzcDtpbnRlcmxhbWluYXImYW1wO25ic3A7ZnJhY3R1cmUmYW1wO25ic3A7dG91Z2huZXNzIGRhdGUgb2YgYWxsIHNhbXBsZXMuIFRoZSBtb2RlLUlJJmFtcDtuYnNwO2ludGVybGFtaW5hciZhbXA7bmJzcDtmcmFjdHVyZSZhbXA7bmJzcDt0b3VnaG5lc3MgZGF0ZSB3ZXJlIG9idGFpbmVkIGZyb20gJmFtcDtuYnNwO3VuaXZlcnNhbCZhbXA7bmJzcDt0ZXN0aW5nJmFtcDtuYnNwO21hY2hpbmUoU2hpbWFkenUmYW1wO25ic3A7QUctSVMpIGFuZCZhbXA7bmJzcDtjYWxjdWxhdGVkIGJ5IHRoZSBmb3JtdWxhICZhbXA7bmJzcDtHSUlDPTMqbSooUF4yKSooYV4yKS8oMkIpLiZhbXA7bmJzcDtUaGUgZmluYWwgZ3JhcGggd2FzIHBsb3R0ZWQgYnkgT3JpZ2luLjEyLkRhdGUgMTIgaXMgMTNDJmFtcDtuYnNwO05NUiZhbXA7bmJzcDtzcGVjdHJ1bSZhbXA7bmJzcDtkYXRlIG9mJmFtcDtuYnNwO1BFUy1DLiAgVGhpcyBkYXRhIHdhcyBvYnRhaW5lZCBmcm9tIGFuIE5NUiBzcGVjdHJvbWV0ZXIoQVYtSUlJJmFtcDtuYnNwOzQwMCZhbXA7bmJzcDtNSHomYW1wO25ic3A7Tk1SJmFtcDtuYnNwO3NwZWN0cm9tZXRlcikuIFRoZSBmaW5hbCBjdXJ2ZSBwbG90IHdhcyBvYnRhaW5lZCBieSBwbG90dGluZyBpbiBPcmlnaW4gdXNpbmcgdGhlIE5NUiByYXcgZGF0YS4xMy5EYXRlIDEzIGlzIGZsb3djaGFydCBvZiB0aGUgZXhwZXJpbWVudCAodGlmZiBmb3JtYXQpLCB3aGljaCB3YXMgZHJhd24gdmlhIFBQVC4xNC5EYXRlIDE0IGlzIHNjaGVtYXRpYyZhbXA7bmJzcDtpbGx1c3RyYXRpb25zJmFtcDtuYnNwO29mJmFtcDtuYnNwO0VORiZhbXA7bmJzcDt0ZXN0LCB3aGljaCB3YXMgZHJhd24gdmlhIFBQVC4xNS5EYXRlIDE1LTE4IGFyZSB0aGUgU0VNIGltYWdlcyBvZiBhbGwgc2FtcGxlcyBwcmVzZW50ZWQgaW4gVElGRiBmb3JtYXQsJmFtcDtuYnNwO3doaWNoIHdlcmUgb2J0YWluZWQgYnkgc2Nhbm5pbmcgZWxlY3Ryb24gbWljcm9zY29weSZhbXA7bmJzcDt3aXRoIGFuIEVEUyBzcGVjdHJvbWV0ZXIuMTYuRGF0ZSAxOSBpcyZhbXA7bmJzcDtzY2hlbWF0aWMmYW1wO25ic3A7cmVwcmVzZW50YXRpb24mYW1wO25ic3A7b2YmYW1wO25ic3A7dG91Z2hlbmluZyZhbXA7bmJzcDttZWNoYW5pc21zIG9mJmFtcDtuYnNwO3RoZSZhbXA7bmJzcDtQRVMtQy9FUCZhbXA7bmJzcDtibGVuZHMsIHdoaWNoIHdhcyBkcmF3biB2aWEgUFBULjE3LkRhdGUgMjAgaXMgcGF0aCBleHBhbnNpb24gZGlhZ3JhbSBmb3IgRU5GLCAmYW1wO25ic3A7d2hpY2ggd2VyZSBvYnRhaW5lZCBieSBtYWduaWZpZWQgb3B0aWNhbCBtaWNyb3Njb3BlLjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CiAgPHNpemVzPgogICAgPHNpemU+NTA0NDUyNzAgYnl0ZXM8L3NpemU+CiAgICA8c2l6ZT4xIGZpbGVzPC9zaXplPgogIDwvc2l6ZXM+CjwvcmVzb3VyY2U+",
+   "url": "https://www.scidb.cn/detail?dataSetId=7920d0d15833450ab12b9ea3a709b33b",
+   "contentUrl": null,
+   "metadataVersion": 2,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 4846,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2024-07",
+     "total": 6
+    },
+    {
+     "yearMonth": "2024-08",
+     "total": 5
+    },
+    {
+     "yearMonth": "2024-09",
+     "total": 9
+    },
+    {
+     "yearMonth": "2024-10",
+     "total": 7
+    },
+    {
+     "yearMonth": "2024-11",
+     "total": 7
+    },
+    {
+     "yearMonth": "2024-12",
+     "total": 13
+    },
+    {
+     "yearMonth": "2025-01",
+     "total": 7
+    },
+    {
+     "yearMonth": "2025-02",
+     "total": 8
+    },
+    {
+     "yearMonth": "2025-03",
+     "total": 36
+    },
+    {
+     "yearMonth": "2025-04",
+     "total": 28
+    },
+    {
+     "yearMonth": "2025-05",
+     "total": 8
+    },
+    {
+     "yearMonth": "2025-06",
+     "total": 189
+    },
+    {
+     "yearMonth": "2025-07",
+     "total": 29
+    },
+    {
+     "yearMonth": "2025-08",
+     "total": 18
+    },
+    {
+     "yearMonth": "2025-09",
+     "total": 271
+    },
+    {
+     "yearMonth": "2025-10",
+     "total": 28
+    },
+    {
+     "yearMonth": "2025-11",
+     "total": 43
+    },
+    {
+     "yearMonth": "2025-12",
+     "total": 129
+    },
+    {
+     "yearMonth": "2026-01",
+     "total": 2953
+    },
+    {
+     "yearMonth": "2026-02",
+     "total": 57
+    },
+    {
+     "yearMonth": "2026-03",
+     "total": 185
+    },
+    {
+     "yearMonth": "2026-04",
+     "total": 78
+    },
+    {
+     "yearMonth": "2026-05",
+     "total": 166
+    },
+    {
+     "yearMonth": "2026-06",
+     "total": 77
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 89
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 91
+    },
+    {
+     "yearMonth": "2026-09",
+     "total": 132
+    },
+    {
+     "yearMonth": "2026-10",
+     "total": 97
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 80
+    }
+   ],
+   "downloadCount": 14,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2024-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2024-09",
+     "total": 1
+    },
+    {
+     "yearMonth": "2024-11",
+     "total": 1
+    },
+    {
+     "yearMonth": "2024-12",
+     "total": 3
+    },
+    {
+     "yearMonth": "2025-01",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-10",
+     "total": 3
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 3
+    }
+   ],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2024-07-25T02:03:40.000Z",
+   "registered": "2024-07-25T02:03:40.000Z",
+   "published": "2024",
+   "updated": "2026-12-24T08:19:06.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "cnic.sciencedb",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "cnic",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.57760/sciencedb.j00125.00036",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

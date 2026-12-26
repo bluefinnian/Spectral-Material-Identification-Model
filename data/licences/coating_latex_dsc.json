@@ -1,0 +1,175 @@
+{
+ "files": [
+  {
+   "id": null,
+   "uuid": "5067ffb6-c5b7-4fac-a63e-1409d554c8aa",
+   "name": "Rheology Published data.zip",
+   "size": 76415,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/622a18aa-6712-459e-b4e5-0c66bc98cfdd/5067ffb6-c5b7-4fac-a63e-1409d554c8aa",
+   "supplied_md5": null,
+   "computed_md5": "c302d178d065da10b9e5b9e0a51dbdf2"
+  },
+  {
+   "id": null,
+   "uuid": "dc1c6b53-e79f-490c-abfe-2da0411bfd46",
+   "name": "DSC published data.zip",
+   "size": 17071323,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/622a18aa-6712-459e-b4e5-0c66bc98cfdd/dc1c6b53-e79f-490c-abfe-2da0411bfd46",
+   "supplied_md5": null,
+   "computed_md5": "ebc3c5ae4abf4a58fa2ae14cf59dd5e6"
+  },
+  {
+   "id": null,
+   "uuid": "db3e56bc-930f-4ece-9b72-426ada664d1b",
+   "name": "README.md",
+   "size": 820,
+   "is_link_only": false,
+   "is_incomplete": false,
+   "download_url": "https://data.4tu.nl/file/622a18aa-6712-459e-b4e5-0c66bc98cfdd/db3e56bc-930f-4ece-9b72-426ada664d1b",
+   "supplied_md5": null,
+   "computed_md5": "545de0ee4fb4124b397486bc291fdc83"
+  }
+ ],
+ "custom_fields": [
+  {
+   "name": "Publisher",
+   "value": "4TU.ResearchData"
+  },
+  {
+   "name": "Organizations",
+   "value": "TU Delft, Faculty of Aerospace Engineering, Department of Aerospace Structures and Materials"
+  },
+  {
+   "name": "Language",
+   "value": "en"
+  },
+  {
+   "name": "Format",
+   "value": "Files are .tts (plain text, representing master curve) and .ttsf (plain text, representing shift factors)   For DSC data, .txt files."
+  }
+ ],
+ "authors": [
+  {
+   "id": null,
+   "uuid": "aa2d4584-f8a7-400a-9f43-19fab00d4f22",
+   "full_name": "Riccardo Biella",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": "0009-0007-6575-1285"
+  },
+  {
+   "id": null,
+   "uuid": "13d05486-6d49-4edc-8972-23d3f7df7e1f",
+   "full_name": "Santiago J. Garcia",
+   "is_active": false,
+   "url_name": null,
+   "orcid_id": "0000-0002-2211-9972"
+  }
+ ],
+ "figshare_url": null,
+ "description": "<p>Rheological and Calorimetric measurements of a latex waterborne coating.</p><p>Files are .tts (plain text, representing master curve) and .ttsf (plain text, representing shift factors) </p><p>For DSC data, .txt files.</p><p>More details on the experimental procedure can be found in the paper. </p>",
+ "funding": null,
+ "funding_list": [],
+ "version": 1,
+ "status": null,
+ "size": null,
+ "created_date": "2026-07-03T14:16:38",
+ "modified_date": "2026-11-12T14:18:55",
+ "is_public": true,
+ "is_confidential": false,
+ "is_metadata_record": false,
+ "confidential_reason": "",
+ "metadata_reason": "",
+ "license": {
+  "value": 1,
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "tags": [
+  "DSC",
+  "Waterborne polymer",
+  "rheology",
+  "polymer"
+ ],
+ "categories": [
+  {
+   "id": 13597,
+   "uuid": "1ceb250b-e3c5-4d65-9f04-c0d85bcb508b",
+   "title": "Macromolecular and Materials Chemistry",
+   "parent_id": 13594,
+   "parent_uuid": "f257102c-f3f9-4c4c-9f67-6e977c683ae1",
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13642,
+   "uuid": "848980cc-d960-4cd0-8bf8-387d731b21d5",
+   "title": "Materials Engineering",
+   "parent_id": 13630,
+   "parent_uuid": "0b4f83fd-752d-4437-b29d-43075e4ed4cc",
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13630,
+   "uuid": "0b4f83fd-752d-4437-b29d-43075e4ed4cc",
+   "title": "Engineering",
+   "parent_id": null,
+   "parent_uuid": null,
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  },
+  {
+   "id": 13594,
+   "uuid": "f257102c-f3f9-4c4c-9f67-6e977c683ae1",
+   "title": "Chemical Sciences",
+   "parent_id": null,
+   "parent_uuid": null,
+   "path": "",
+   "source_id": null,
+   "taxonomy_id": null
+  }
+ ],
+ "references": [],
+ "has_linked_file": false,
+ "citation": null,
+ "is_embargoed": false,
+ "embargo_date": null,
+ "embargo_type": null,
+ "embargo_title": "",
+ "embargo_reason": "",
+ "embargo_options": [],
+ "id": null,
+ "uuid": "622a18aa-6712-459e-b4e5-0c66bc98cfdd",
+ "title": "Rheological and Calorimetric measurements of a latex waterborne coating",
+ "doi": "10.4121/622a18aa-6712-459e-b4e5-0c66bc98cfdd.v1",
+ "handle": "",
+ "url": "https://data.4tu.nl/v2/articles/622a18aa-6712-459e-b4e5-0c66bc98cfdd",
+ "published_date": "2026-11-12T14:18:56",
+ "thumb": "",
+ "defined_type": 3,
+ "defined_type_name": "dataset",
+ "group_id": 28586,
+ "url_private_api": "https://data.4tu.nl/v2/account/articles/622a18aa-6712-459e-b4e5-0c66bc98cfdd",
+ "url_public_api": "https://data.4tu.nl/v2/articles/622a18aa-6712-459e-b4e5-0c66bc98cfdd",
+ "url_private_html": "https://data.4tu.nl/my/datasets/622a18aa-6712-459e-b4e5-0c66bc98cfdd/edit",
+ "url_public_html": "https://data.4tu.nl/datasets/622a18aa-6712-459e-b4e5-0c66bc98cfdd/1",
+ "timeline": {
+  "posted": "2026-11-12T14:18:56",
+  "revision": null,
+  "submission": null,
+  "firstOnline": "2026-11-12T14:18:55",
+  "publisherPublication": null
+ },
+ "resource_title": "Relation between acrylic-styrene colloid architecture and polymer film structure revealed by dry film rheology and calorimetry",
+ "resource_doi": "10.1016/j.porgcoat.2026.110636",
+ "agreed_to_deposit_agreement": true,
+ "agreed_to_publish": true
+}
