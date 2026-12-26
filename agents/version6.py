@@ -18,6 +18,7 @@ SOURCES.update({
                       quote="no licence in the files; the project owner read the page: CC BY 4.0"),
     "pbat_lignin": dict(kind="table", licence_id="CC-BY-4.0", url="https://doi.org/10.18150/SE1VBI", status="cleared", quote=OWNER),
     "pla_biopa": dict(kind="table", licence_id="CC-BY-4.0", url="https://doi.org/10.18150/UGIU0J", status="cleared", paper="10.3390/polym16172413", quote=OWNER),
+    "recycled_blends": dict(kind="table", licence_id="CC-BY-4.0", url="https://doi.org/10.18150/KFCEFQ", status="cleared", paper="10.1021/acssuschemeng.4c04557", quote=OWNER),
     "sponge_silica": dict(kind="table", licence_id="CC-BY-4.0", url="https://doi.org/10.18150/OHXJXK", status="cleared", quote=OWNER),
     "ldpe_modifiers": dict(kind="table", licence_id="CC0-1.0", url="https://doi.org/10.18150/JDUM3G", status="cleared", paper="10.3390/molecules29204950", quote="Licenses/restrictions placed on the data: CC0 - Creative Commons Zero 1.0"),
 })
@@ -131,6 +132,26 @@ def _(s):
         T, y = table1(b)
         s.dsc("PLA, plain or with 5 % bio-polyamide (0 to 4 % Joncryl)", T, y, label="PLA", instrument="TA Instruments DSC Q20 (PLA/bio-polyamide study)", sample=n[:-5], raw_file=f"{f.name}::{n}",
               cond=dict(segment="heating", heating_rate_K_min=10.0, exotherm_direction="up", note="curves are moved apart vertically"), prep="melt blended, compression moulded or drawn; file is numbered, sample not named")
+
+
+# The files are only numbered. Each pair was matched to figures 2a and 3 of the paper by its temperature range, peaks and vertical position:
+# (after high-pressure torsion, before). DSC_11, which should be PP/PS after torsion, holds a chromatogram.
+HPT_PAIRS = {("ABS", "PET"): (1, 2), ("HDPE", "PS"): (3, 4), ("PET", "PBT"): (5, 6), ("PLA", "PBT"): (7, 10), ("PLA", "PET"): (9, 8), ("PP", "PS"): (None, 12), ("rHDPE", "rPS"): (13, 14), ("rPP", "rPS"): (15, 16)}
+
+
+@adapter("recycled_blends")
+def _(s):
+    f = files(s.sid, r"zip$")[0]
+    data = {int(re.search(r"\d+", n)[0]): (n, b) for n, b in members(f, r"^DSC_\d+\.xlsx$")}
+    for (a, b), pair in HPT_PAIRS.items():
+        for i, how in zip(pair, ("mixed as a solid by high-pressure torsion", "3D-printed layers, not mixed further")):
+            if not i:
+                continue
+            n, raw = data[i]
+            old = a.startswith("r")
+            note = "the paper uses a PET and a glycol-modified PET and calls both PET" if "PET" in (a, b) else None
+            s.dsc(f"{a}/{b} 50/50", *table1(raw), comp={a.removeprefix("r"): 50.0, b.removeprefix("r"): 50.0}, mix="polymer_blend", instrument="TA Instruments DSC Q20 (solid phase mixing study)", sample=f"{a}/{b} {'after' if i == pair[0] else 'before'} torsion",
+                  raw_file=f"{f.name}::{n}", prep=("each plastic recycled 5 times; " if old else "") + how, cond=dict(segment="heating", read_from_heat=2, heating_rate_K_min=10.0, atmosphere="nitrogen", exotherm_direction="up", note=note))
 
 
 LDPE_ADD = {"tetra": "tetracosane", "pwax": "paraffin wax", "poil": "paraffin oil"}
