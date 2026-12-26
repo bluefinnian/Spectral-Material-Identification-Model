@@ -1,221 +1,232 @@
 channel,second,plastic,laboratory,sample,mixed,spectra,alone_first,both_first,alone_three,both_three
-infrared,density,PE,Density gradient column study,ULDPE,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,LDPE1,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,LDPE2,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,LLDPE1,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,LLDPE2,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,MDPE,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,HDPE1,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Density gradient column study,HDPE2,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PP,Density gradient column study,PP,False,168,1.0,1.0,1.0,1.0
-infrared,density,PET,Density gradient column study,PET,False,9,1.0,1.0,1.0,1.0
-infrared,density,ABS,Density gradient column study,ABS,False,11,0.0909,0.1818,1.0,1.0
-infrared,density,PS,Density gradient column study,PS,False,1214,0.9695,0.9934,0.9901,0.9992
-infrared,density,PA,Density gradient column study,PA6,False,28,1.0,1.0,1.0,1.0
-infrared,density,PA,Density gradient column study,PA66,False,28,1.0,1.0,1.0,1.0
-infrared,density,PVC,Density gradient column study,PVC,False,98,0.9592,0.949,0.9694,0.9796
-infrared,density,PVC,Density gradient column study,PVC with plasticiser,True,98,0.9592,0.8776,0.9694,0.9592
-infrared,density,PA,Radwag,Ravamid B GF 15 BK 45,True,28,1.0,1.0,1.0,1.0
-infrared,density,PA,Radwag,Slovamid 66/6 FRC 3 TS 315/9M,True,28,1.0,1.0,1.0,1.0
-infrared,density,ABS,Radwag,Polylac PA 717C,False,11,0.0909,0.1818,1.0,1.0
-infrared,density,PP,Radwag,"Borealis, homopolymer",False,168,1.0,1.0,1.0,1.0
-infrared,density,PE,Radwag,FT 3200,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Radwag,MPE 1327 MD,True,749,0.988,0.9893,0.996,1.0
-infrared,density,PE,Radwag,HYA 600,False,749,0.988,0.9893,0.996,1.0
-infrared,density,PC,Radwag,PULSE GX70 NATUR,True,6,1.0,1.0,1.0,1.0
-infrared,density,PA,Radwag,SLOVAMID 6 OB 229 RED,False,28,1.0,1.0,1.0,1.0
-infrared,density,PVC,handbooks (Shahrousvand),table row 75,False,98,0.9592,0.898,0.9694,0.9796
-infrared,density,PS,handbooks (Shahrousvand),table row 122,False,1214,0.9695,0.9876,0.9901,0.9992
-infrared,density,PC,handbooks (Shahrousvand),table row 188,False,6,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,King Faisal University,PP,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PS,King Faisal University,PS,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PE,King Faisal University,HDPE,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,King Faisal University,LDPE,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PP,Isothermal pyrolysis study (PMC11859507),PP,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PS,Isothermal pyrolysis study (PMC11859507),PS,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PE,Waste plastics study (preprint),"P1, LDPE and HDPE",False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,Waste plastics study (preprint),P2,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PP,Waste plastics study (preprint),P3,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,Waste plastics study (preprint),P4,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PE,Waste plastics study (preprint),P5,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,Waste plastics study (preprint),"P7, LDPE and HDPE",False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,Waste plastics study (preprint),P8,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,University of Illinois,landfill liner,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-1,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-2,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-3,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-4,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-5,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-6,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-7,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-8,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-9,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-10,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PE,NREL,PE-11,False,749,0.988,0.9893,0.996,1.0
-infrared,CHNS,PET,NREL,PET-1,False,9,1.0,1.0,1.0,1.0
-infrared,CHNS,PET,NREL,PET-2,False,9,1.0,1.0,1.0,1.0
-infrared,CHNS,PET,NREL,PET-3,False,9,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-1,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-2,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-3,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-4,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-5,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-6,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PP,NREL,PP-7,False,168,1.0,1.0,1.0,1.0
-infrared,CHNS,PVC,NREL,PVC-1,False,98,0.9592,0.9898,0.9694,1.0
-infrared,CHNS,PVC,NREL,PVC-2,False,98,0.9592,0.9898,0.9694,1.0
-infrared,CHNS,PS,NREL,PS-1,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PS,NREL,PS-2,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PS,NREL,PS-3,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PS,NREL,PS-4,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PS,NREL,PS-5,False,1214,0.9695,0.9992,0.9901,1.0
-infrared,CHNS,PU,NREL,PU-1,False,12,0.9167,0.9167,0.9167,0.9167
-infrared,CHNS,ABS,NREL,ABS-1,False,11,0.0909,0.2727,1.0,1.0
-infrared,CHNS,ABS,NREL,ABS-2,False,11,0.0909,0.6364,1.0,1.0
-infrared,CHNS,ABS,NREL,ABS-3,False,11,0.0909,0.5455,1.0,1.0
-infrared,CHNS,PA,NREL,Nylon-6,False,28,1.0,1.0,1.0,1.0
-infrared,CHNS,PA,NREL,Nylon-66,False,28,1.0,1.0,1.0,1.0
-infrared,CHNS,PC,NREL,PC-1,False,6,1.0,1.0,1.0,1.0
-infrared,CHNS,PLA,NREL,PLA-1,False,68,0.9706,0.9853,0.9853,0.9853
-infrared,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B4",False,749,0.988,0.988,0.996,0.9947
-infrared,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B5",False,749,0.988,0.988,0.996,0.9987
-infrared,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B6",False,749,0.988,0.0053,0.996,0.964
-infrared,CHNS,PS,Stony Brook (Medina Faull),B1,False,1214,0.9695,0.9992,0.9901,1.0
-raman,density,PE,Density gradient column study,ULDPE,False,116,0.8793,0.9138,0.9655,1.0
-raman,density,PE,Density gradient column study,LDPE1,False,116,0.8793,0.9224,0.9655,1.0
-raman,density,PE,Density gradient column study,LDPE2,False,116,0.8793,0.9138,0.9655,1.0
-raman,density,PE,Density gradient column study,LLDPE1,False,116,0.8793,0.9052,0.9655,1.0
-raman,density,PE,Density gradient column study,LLDPE2,False,116,0.8793,0.9138,0.9655,1.0
-raman,density,PE,Density gradient column study,MDPE,False,116,0.8793,0.9224,0.9655,1.0
-raman,density,PE,Density gradient column study,HDPE1,False,116,0.8793,0.9224,0.9655,1.0
-raman,density,PE,Density gradient column study,HDPE2,False,116,0.8793,0.9224,0.9655,1.0
-raman,density,PP,Density gradient column study,PP,False,125,0.576,0.784,0.816,0.992
-raman,density,PET,Density gradient column study,PET,False,69,0.4928,0.7826,0.6232,0.9855
-raman,density,ABS,Density gradient column study,ABS,False,10,1.0,1.0,1.0,1.0
-raman,density,PS,Density gradient column study,PS,False,23,0.9565,1.0,1.0,1.0
+infrared,density,PE,Density gradient column study,ULDPE,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PE,Density gradient column study,LDPE1,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PE,Density gradient column study,LDPE2,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PE,Density gradient column study,LLDPE1,False,787,0.986,0.9873,0.9987,1.0
+infrared,density,PE,Density gradient column study,LLDPE2,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PE,Density gradient column study,MDPE,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PE,Density gradient column study,HDPE1,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PE,Density gradient column study,HDPE2,False,787,0.986,0.9898,0.9987,1.0
+infrared,density,PP,Density gradient column study,PP,False,185,1.0,1.0,1.0,1.0
+infrared,density,PET,Density gradient column study,PET,False,24,1.0,1.0,1.0,1.0
+infrared,density,ABS,Density gradient column study,ABS,False,24,0.7083,0.7083,1.0,1.0
+infrared,density,PS,Density gradient column study,PS,False,1227,0.9633,0.9788,0.9886,0.9984
+infrared,density,PA,Density gradient column study,PA6,False,89,1.0,1.0,1.0,1.0
+infrared,density,PA,Density gradient column study,PA66,False,89,1.0,1.0,1.0,1.0
+infrared,density,PVC,Density gradient column study,PVC,False,111,0.9099,0.9279,0.964,0.955
+infrared,density,PVC,Density gradient column study,PVC with plasticiser,True,111,0.9099,0.9009,0.964,0.9369
+infrared,density,PA,Radwag,Ravamid B GF 15 BK 45,True,89,1.0,1.0,1.0,1.0
+infrared,density,PA,Radwag,Slovamid 66/6 FRC 3 TS 315/9M,True,89,1.0,1.0,1.0,1.0
+infrared,density,ABS,Radwag,Polylac PA 717C,False,24,0.7083,0.7083,1.0,1.0
+infrared,density,PP,Radwag,"Borealis, homopolymer",False,185,1.0,1.0,1.0,1.0
+infrared,density,PE,Radwag,FT 3200,False,787,0.986,0.9886,0.9987,1.0
+infrared,density,PE,Radwag,MPE 1327 MD,True,787,0.986,0.9886,0.9987,1.0
+infrared,density,PE,Radwag,HYA 600,False,787,0.986,0.9886,0.9987,1.0
+infrared,density,PC,Radwag,PULSE GX70 NATUR,True,16,1.0,1.0,1.0,1.0
+infrared,density,PA,Radwag,SLOVAMID 6 OB 229 RED,False,89,1.0,1.0,1.0,1.0
+infrared,density,PVC,handbooks (Shahrousvand),table row 75,False,111,0.9099,0.9009,0.964,0.964
+infrared,density,PS,handbooks (Shahrousvand),table row 122,False,1227,0.9633,0.9747,0.9886,0.9992
+infrared,density,PC,handbooks (Shahrousvand),table row 188,False,16,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,King Faisal University,PP,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PS,King Faisal University,PS,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PE,King Faisal University,HDPE,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,King Faisal University,LDPE,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PP,Isothermal pyrolysis study (PMC11859507),PP,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PS,Isothermal pyrolysis study (PMC11859507),PS,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PE,Waste plastics study (preprint),"P1, LDPE and HDPE",False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,Waste plastics study (preprint),P2,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PP,Waste plastics study (preprint),P3,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,Waste plastics study (preprint),P4,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PE,Waste plastics study (preprint),P5,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,Waste plastics study (preprint),"P7, LDPE and HDPE",False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,Waste plastics study (preprint),P8,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,University of Illinois,landfill liner,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-1,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-2,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-3,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-4,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-5,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-6,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-7,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-8,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-9,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-10,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PE,NREL,PE-11,False,787,0.986,0.9873,0.9987,1.0
+infrared,CHNS,PET,NREL,PET-1,False,24,1.0,1.0,1.0,1.0
+infrared,CHNS,PET,NREL,PET-2,False,24,1.0,1.0,1.0,1.0
+infrared,CHNS,PET,NREL,PET-3,False,24,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-1,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-2,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-3,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-4,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-5,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-6,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PP,NREL,PP-7,False,185,1.0,1.0,1.0,1.0
+infrared,CHNS,PVC,NREL,PVC-1,False,111,0.9099,0.9369,0.964,1.0
+infrared,CHNS,PVC,NREL,PVC-2,False,111,0.9099,0.9369,0.964,1.0
+infrared,CHNS,PS,NREL,PS-1,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PS,NREL,PS-2,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PS,NREL,PS-3,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PS,NREL,PS-4,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PS,NREL,PS-5,False,1227,0.9633,0.9878,0.9886,0.9992
+infrared,CHNS,PU,NREL,PU-1,False,25,0.8,0.8,0.96,0.96
+infrared,CHNS,ABS,NREL,ABS-1,False,24,0.7083,0.6667,1.0,1.0
+infrared,CHNS,ABS,NREL,ABS-2,False,24,0.7083,0.6667,1.0,1.0
+infrared,CHNS,ABS,NREL,ABS-3,False,24,0.7083,0.6667,1.0,1.0
+infrared,CHNS,PA,NREL,Nylon-6,False,89,1.0,1.0,1.0,1.0
+infrared,CHNS,PA,NREL,Nylon-66,False,89,1.0,1.0,1.0,1.0
+infrared,CHNS,PMMA,NREL,PMMA-1,False,13,1.0,1.0,1.0,1.0
+infrared,CHNS,PMMA,NREL,PMMA-2,False,13,1.0,1.0,1.0,1.0
+infrared,CHNS,PMMA,NREL,PMMA-3,False,13,1.0,1.0,1.0,1.0
+infrared,CHNS,PMMA,NREL,PMMA-4,False,13,1.0,1.0,1.0,1.0
+infrared,CHNS,PMMA,NREL,PMMA-5,False,13,1.0,1.0,1.0,1.0
+infrared,CHNS,PMMA,NREL,PMMA-6,False,13,1.0,1.0,1.0,1.0
+infrared,CHNS,PC,NREL,PC-1,False,16,1.0,1.0,1.0,1.0
+infrared,CHNS,EVA,NREL,EVA-1,False,16,1.0,1.0,1.0,1.0
+infrared,CHNS,EVA,NREL,EVA-2,False,16,1.0,1.0,1.0,1.0
+infrared,CHNS,EVA,NREL,EVA-3,False,16,1.0,1.0,1.0,1.0
+infrared,CHNS,PLA,NREL,PLA-1,False,71,0.9718,0.9859,0.9718,1.0
+infrared,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B4",False,787,0.986,0.986,0.9987,1.0
+infrared,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B5",False,787,0.986,0.986,0.9987,1.0
+infrared,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B6",False,787,0.986,0.7421,0.9987,0.9733
+infrared,CHNS,PS,Stony Brook (Medina Faull),B1,False,1227,0.9633,0.987,0.9886,0.9992
+raman,density,PE,Density gradient column study,ULDPE,False,325,0.8154,0.8738,0.9108,0.9969
+raman,density,PE,Density gradient column study,LDPE1,False,325,0.8154,0.8892,0.9108,1.0
+raman,density,PE,Density gradient column study,LDPE2,False,325,0.8154,0.8708,0.9108,0.9969
+raman,density,PE,Density gradient column study,LLDPE1,False,325,0.8154,0.8615,0.9108,0.9969
+raman,density,PE,Density gradient column study,LLDPE2,False,325,0.8154,0.8708,0.9108,0.9969
+raman,density,PE,Density gradient column study,MDPE,False,325,0.8154,0.9015,0.9108,0.9969
+raman,density,PE,Density gradient column study,HDPE1,False,325,0.8154,0.8985,0.9108,1.0
+raman,density,PE,Density gradient column study,HDPE2,False,325,0.8154,0.8954,0.9108,1.0
+raman,density,PP,Density gradient column study,PP,False,135,0.6148,0.8148,0.8815,1.0
+raman,density,PET,Density gradient column study,PET,False,91,0.6264,0.8462,0.8022,1.0
+raman,density,ABS,Density gradient column study,ABS,False,13,0.8462,0.9231,1.0,1.0
+raman,density,PS,Density gradient column study,PS,False,233,0.9485,0.97,1.0,1.0
 raman,density,PA,Density gradient column study,PA6,False,17,0.9412,1.0,1.0,1.0
 raman,density,PA,Density gradient column study,PA66,False,17,0.9412,1.0,1.0,1.0
-raman,density,PVC,Density gradient column study,PVC,False,14,0.8571,0.7143,0.9286,1.0
-raman,density,PVC,Density gradient column study,PVC with plasticiser,True,14,0.8571,0.6429,0.9286,0.8571
+raman,density,PVC,Density gradient column study,PVC,False,221,0.9593,0.9502,0.9864,0.991
+raman,density,PVC,Density gradient column study,PVC with plasticiser,True,221,0.9593,0.8733,0.9864,0.9412
 raman,density,PA,Radwag,Ravamid B GF 15 BK 45,True,17,0.9412,1.0,1.0,1.0
 raman,density,PA,Radwag,Slovamid 66/6 FRC 3 TS 315/9M,True,17,0.9412,1.0,1.0,1.0
-raman,density,ABS,Radwag,Polylac PA 717C,False,10,1.0,1.0,1.0,1.0
-raman,density,PP,Radwag,"Borealis, homopolymer",False,125,0.576,0.664,0.816,0.992
-raman,density,PE,Radwag,FT 3200,False,116,0.8793,0.9052,0.9655,1.0
-raman,density,PE,Radwag,MPE 1327 MD,True,116,0.8793,0.9052,0.9655,1.0
-raman,density,PE,Radwag,HYA 600,False,116,0.8793,0.9052,0.9655,1.0
-raman,density,PC,Radwag,PULSE GX70 NATUR,True,9,1.0,1.0,1.0,1.0
+raman,density,ABS,Radwag,Polylac PA 717C,False,13,0.8462,0.9231,1.0,1.0
+raman,density,PP,Radwag,"Borealis, homopolymer",False,135,0.6148,0.7481,0.8815,1.0
+raman,density,PE,Radwag,FT 3200,False,325,0.8154,0.8677,0.9108,0.9938
+raman,density,PE,Radwag,MPE 1327 MD,True,325,0.8154,0.8677,0.9108,0.9938
+raman,density,PE,Radwag,HYA 600,False,325,0.8154,0.8677,0.9108,0.9938
+raman,density,PC,Radwag,PULSE GX70 NATUR,True,11,1.0,1.0,1.0,1.0
 raman,density,PA,Radwag,SLOVAMID 6 OB 229 RED,False,17,0.9412,1.0,1.0,1.0
-raman,density,PVC,handbooks (Shahrousvand),table row 75,False,14,0.8571,0.7143,0.9286,0.9286
-raman,density,PS,handbooks (Shahrousvand),table row 122,False,23,0.9565,1.0,1.0,1.0
-raman,density,PC,handbooks (Shahrousvand),table row 188,False,9,1.0,1.0,1.0,1.0
-raman,CHNS,PP,King Faisal University,PP,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PS,King Faisal University,PS,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PE,King Faisal University,HDPE,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,King Faisal University,LDPE,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PP,Isothermal pyrolysis study (PMC11859507),PP,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PS,Isothermal pyrolysis study (PMC11859507),PS,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PE,Waste plastics study (preprint),"P1, LDPE and HDPE",False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,Waste plastics study (preprint),P2,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PP,Waste plastics study (preprint),P3,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PP,Waste plastics study (preprint),P4,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PE,Waste plastics study (preprint),P5,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,Waste plastics study (preprint),"P7, LDPE and HDPE",False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,Waste plastics study (preprint),P8,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,University of Illinois,landfill liner,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-1,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-2,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-3,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-4,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-5,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-6,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-7,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-8,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-9,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-10,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PE,NREL,PE-11,False,116,0.8793,0.9052,0.9655,1.0
-raman,CHNS,PET,NREL,PET-1,False,69,0.4928,0.9855,0.6232,1.0
-raman,CHNS,PET,NREL,PET-2,False,69,0.4928,0.9855,0.6232,1.0
-raman,CHNS,PET,NREL,PET-3,False,69,0.4928,0.9855,0.6232,1.0
-raman,CHNS,PP,NREL,PP-1,False,125,0.576,0.64,0.816,1.0
-raman,CHNS,PP,NREL,PP-2,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PP,NREL,PP-3,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PP,NREL,PP-4,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PP,NREL,PP-5,False,125,0.576,0.656,0.816,1.0
-raman,CHNS,PP,NREL,PP-6,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PP,NREL,PP-7,False,125,0.576,0.664,0.816,1.0
-raman,CHNS,PVC,NREL,PVC-1,False,14,0.8571,1.0,0.9286,1.0
-raman,CHNS,PVC,NREL,PVC-2,False,14,0.8571,1.0,0.9286,1.0
-raman,CHNS,PS,NREL,PS-1,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PS,NREL,PS-2,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PS,NREL,PS-3,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PS,NREL,PS-4,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PS,NREL,PS-5,False,23,0.9565,1.0,1.0,1.0
-raman,CHNS,PU,NREL,PU-1,False,12,0.5833,0.6667,0.8333,0.9167
-raman,CHNS,ABS,NREL,ABS-1,False,10,1.0,1.0,1.0,1.0
-raman,CHNS,ABS,NREL,ABS-2,False,10,1.0,1.0,1.0,1.0
-raman,CHNS,ABS,NREL,ABS-3,False,10,1.0,1.0,1.0,1.0
+raman,density,PVC,handbooks (Shahrousvand),table row 75,False,221,0.9593,0.914,0.9864,0.9955
+raman,density,PS,handbooks (Shahrousvand),table row 122,False,233,0.9485,0.9614,1.0,1.0
+raman,density,PC,handbooks (Shahrousvand),table row 188,False,11,1.0,1.0,1.0,1.0
+raman,CHNS,PP,King Faisal University,PP,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PS,King Faisal University,PS,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PE,King Faisal University,HDPE,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,King Faisal University,LDPE,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PP,Isothermal pyrolysis study (PMC11859507),PP,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PS,Isothermal pyrolysis study (PMC11859507),PS,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PE,Waste plastics study (preprint),"P1, LDPE and HDPE",False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,Waste plastics study (preprint),P2,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PP,Waste plastics study (preprint),P3,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,Waste plastics study (preprint),P4,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PE,Waste plastics study (preprint),P5,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,Waste plastics study (preprint),"P7, LDPE and HDPE",False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,Waste plastics study (preprint),P8,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,University of Illinois,landfill liner,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-1,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-2,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-3,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-4,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-5,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-6,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-7,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-8,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-9,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-10,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PE,NREL,PE-11,False,325,0.8154,0.8523,0.9108,1.0
+raman,CHNS,PET,NREL,PET-1,False,91,0.6264,1.0,0.8022,1.0
+raman,CHNS,PET,NREL,PET-2,False,91,0.6264,1.0,0.8022,1.0
+raman,CHNS,PET,NREL,PET-3,False,91,0.6264,1.0,0.8022,1.0
+raman,CHNS,PP,NREL,PP-1,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,NREL,PP-2,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,NREL,PP-3,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,NREL,PP-4,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,NREL,PP-5,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,NREL,PP-6,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PP,NREL,PP-7,False,135,0.6148,0.6815,0.8815,0.9926
+raman,CHNS,PVC,NREL,PVC-1,False,221,0.9593,1.0,0.9864,1.0
+raman,CHNS,PVC,NREL,PVC-2,False,221,0.9593,1.0,0.9864,1.0
+raman,CHNS,PS,NREL,PS-1,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PS,NREL,PS-2,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PS,NREL,PS-3,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PS,NREL,PS-4,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PS,NREL,PS-5,False,233,0.9485,0.97,1.0,1.0
+raman,CHNS,PU,NREL,PU-1,False,12,0.8333,0.5,1.0,1.0
+raman,CHNS,ABS,NREL,ABS-1,False,13,0.8462,0.6923,1.0,1.0
+raman,CHNS,ABS,NREL,ABS-2,False,13,0.8462,0.6923,1.0,1.0
+raman,CHNS,ABS,NREL,ABS-3,False,13,0.8462,0.6923,1.0,1.0
 raman,CHNS,PA,NREL,Nylon-6,False,17,0.9412,1.0,1.0,1.0
 raman,CHNS,PA,NREL,Nylon-66,False,17,0.9412,1.0,1.0,1.0
-raman,CHNS,PMMA,NREL,PMMA-1,False,5,0.8,0.8,0.8,1.0
-raman,CHNS,PMMA,NREL,PMMA-2,False,5,0.8,0.8,0.8,1.0
-raman,CHNS,PMMA,NREL,PMMA-3,False,5,0.8,0.8,0.8,1.0
-raman,CHNS,PMMA,NREL,PMMA-4,False,5,0.8,0.8,0.8,1.0
-raman,CHNS,PMMA,NREL,PMMA-5,False,5,0.8,0.8,0.8,1.0
-raman,CHNS,PMMA,NREL,PMMA-6,False,5,0.8,0.8,0.8,1.0
-raman,CHNS,PC,NREL,PC-1,False,9,1.0,1.0,1.0,1.0
+raman,CHNS,PMMA,NREL,PMMA-1,False,206,0.9612,0.9951,0.9951,1.0
+raman,CHNS,PMMA,NREL,PMMA-2,False,206,0.9612,0.9951,0.9951,1.0
+raman,CHNS,PMMA,NREL,PMMA-3,False,206,0.9612,0.9951,0.9951,1.0
+raman,CHNS,PMMA,NREL,PMMA-4,False,206,0.9612,0.9951,0.9951,1.0
+raman,CHNS,PMMA,NREL,PMMA-5,False,206,0.9612,0.9951,0.9951,1.0
+raman,CHNS,PMMA,NREL,PMMA-6,False,206,0.9612,0.9951,0.9951,1.0
+raman,CHNS,PC,NREL,PC-1,False,11,1.0,1.0,1.0,1.0
 raman,CHNS,PLA,NREL,PLA-1,False,19,0.8947,0.9474,0.9474,1.0
-raman,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B4",False,116,0.8793,0.8879,0.9655,0.9741
-raman,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B5",False,116,0.8793,0.8879,0.9655,0.9828
-raman,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B6",False,116,0.8793,0.1638,0.9655,0.6207
-raman,CHNS,PS,Stony Brook (Medina Faull),B1,False,23,0.9565,1.0,1.0,1.0
-reflectance,density,PE,Density gradient column study,ULDPE,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,LDPE1,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,LDPE2,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,LLDPE1,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,LLDPE2,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,MDPE,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,HDPE1,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Density gradient column study,HDPE2,False,22,0.5455,0.6364,0.7727,0.7727
+raman,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B4",False,325,0.8154,0.8492,0.9108,0.9877
+raman,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B5",False,325,0.8154,0.8492,0.9108,0.9938
+raman,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B6",False,325,0.8154,0.0123,0.9108,0.4092
+raman,CHNS,PS,Stony Brook (Medina Faull),B1,False,233,0.9485,0.97,1.0,1.0
+reflectance,density,PE,Density gradient column study,ULDPE,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,LDPE1,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,LDPE2,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,LLDPE1,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,LLDPE2,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,MDPE,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,HDPE1,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Density gradient column study,HDPE2,False,22,0.5909,1.0,0.7273,1.0
 reflectance,density,PP,Density gradient column study,PP,False,4,1.0,1.0,1.0,1.0
-reflectance,density,PET,Density gradient column study,PET,False,9,0.7778,0.7778,1.0,1.0
+reflectance,density,PET,Density gradient column study,PET,False,9,0.8889,0.7778,1.0,1.0
+reflectance,density,ABS,Density gradient column study,ABS,False,1,0.0,0.0,0.0,1.0
 reflectance,density,PS,Density gradient column study,PS,False,1,1.0,1.0,1.0,1.0
-reflectance,density,PVC,Density gradient column study,PVC,False,5,0.6,0.6,0.8,0.8
-reflectance,density,PVC,Density gradient column study,PVC with plasticiser,True,5,0.6,0.6,0.8,0.8
+reflectance,density,PVC,Density gradient column study,PVC,False,5,0.6,0.0,1.0,1.0
+reflectance,density,PVC,Density gradient column study,PVC with plasticiser,True,5,0.6,0.4,1.0,1.0
+reflectance,density,ABS,Radwag,Polylac PA 717C,False,1,0.0,0.0,0.0,1.0
 reflectance,density,PP,Radwag,"Borealis, homopolymer",False,4,1.0,1.0,1.0,1.0
-reflectance,density,PE,Radwag,FT 3200,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Radwag,MPE 1327 MD,True,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PE,Radwag,HYA 600,False,22,0.5455,0.6364,0.7727,0.7727
-reflectance,density,PVC,handbooks (Shahrousvand),table row 75,False,5,0.6,0.6,0.8,0.8
+reflectance,density,PE,Radwag,FT 3200,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Radwag,MPE 1327 MD,True,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PE,Radwag,HYA 600,False,22,0.5909,1.0,0.7273,1.0
+reflectance,density,PVC,handbooks (Shahrousvand),table row 75,False,5,0.6,0.0,1.0,1.0
 reflectance,density,PS,handbooks (Shahrousvand),table row 122,False,1,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,King Faisal University,PP,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PS,King Faisal University,PS,False,1,1.0,1.0,1.0,1.0
-reflectance,CHNS,PE,King Faisal University,HDPE,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,King Faisal University,LDPE,False,22,0.5455,0.7727,0.7727,0.7727
+reflectance,CHNS,PE,King Faisal University,HDPE,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,King Faisal University,LDPE,False,22,0.5909,0.6818,0.7273,1.0
 reflectance,CHNS,PP,Isothermal pyrolysis study (PMC11859507),PP,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PS,Isothermal pyrolysis study (PMC11859507),PS,False,1,1.0,1.0,1.0,1.0
-reflectance,CHNS,PE,Waste plastics study (preprint),"P1, LDPE and HDPE",False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,Waste plastics study (preprint),P2,False,22,0.5455,0.7727,0.7727,0.7727
+reflectance,CHNS,PE,Waste plastics study (preprint),"P1, LDPE and HDPE",False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,Waste plastics study (preprint),P2,False,22,0.5909,0.6818,0.7273,1.0
 reflectance,CHNS,PP,Waste plastics study (preprint),P3,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,Waste plastics study (preprint),P4,False,4,1.0,1.0,1.0,1.0
-reflectance,CHNS,PE,Waste plastics study (preprint),P5,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,Waste plastics study (preprint),"P7, LDPE and HDPE",False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,Waste plastics study (preprint),P8,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,University of Illinois,landfill liner,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-1,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-2,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-3,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-4,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-5,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-6,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-7,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-8,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-9,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-10,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PE,NREL,PE-11,False,22,0.5455,0.7727,0.7727,0.7727
-reflectance,CHNS,PET,NREL,PET-1,False,9,0.7778,0.8889,1.0,1.0
-reflectance,CHNS,PET,NREL,PET-2,False,9,0.7778,0.8889,1.0,1.0
-reflectance,CHNS,PET,NREL,PET-3,False,9,0.7778,0.8889,1.0,1.0
+reflectance,CHNS,PE,Waste plastics study (preprint),P5,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,Waste plastics study (preprint),"P7, LDPE and HDPE",False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,Waste plastics study (preprint),P8,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,University of Illinois,landfill liner,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-1,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-2,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-3,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-4,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-5,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-6,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-7,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-8,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-9,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-10,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,NREL,PE-11,False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PET,NREL,PET-1,False,9,0.8889,1.0,1.0,1.0
+reflectance,CHNS,PET,NREL,PET-2,False,9,0.8889,1.0,1.0,1.0
+reflectance,CHNS,PET,NREL,PET-3,False,9,0.8889,1.0,1.0,1.0
 reflectance,CHNS,PP,NREL,PP-1,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,NREL,PP-2,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,NREL,PP-3,False,4,1.0,1.0,1.0,1.0
@@ -223,14 +234,17 @@ reflectance,CHNS,PP,NREL,PP-4,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,NREL,PP-5,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,NREL,PP-6,False,4,1.0,1.0,1.0,1.0
 reflectance,CHNS,PP,NREL,PP-7,False,4,1.0,1.0,1.0,1.0
-reflectance,CHNS,PVC,NREL,PVC-1,False,5,0.6,0.8,0.8,0.8
-reflectance,CHNS,PVC,NREL,PVC-2,False,5,0.6,0.8,0.8,0.8
+reflectance,CHNS,PVC,NREL,PVC-1,False,5,0.6,1.0,1.0,1.0
+reflectance,CHNS,PVC,NREL,PVC-2,False,5,0.6,1.0,1.0,1.0
 reflectance,CHNS,PS,NREL,PS-1,False,1,1.0,1.0,1.0,1.0
 reflectance,CHNS,PS,NREL,PS-2,False,1,1.0,1.0,1.0,1.0
 reflectance,CHNS,PS,NREL,PS-3,False,1,1.0,1.0,1.0,1.0
 reflectance,CHNS,PS,NREL,PS-4,False,1,1.0,1.0,1.0,1.0
 reflectance,CHNS,PS,NREL,PS-5,False,1,1.0,1.0,1.0,1.0
-reflectance,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B4",False,22,0.5455,0.6818,0.7727,0.7727
-reflectance,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B5",False,22,0.5455,0.6818,0.7727,0.7727
-reflectance,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B6",False,22,0.5455,0.6364,0.7727,0.7727
+reflectance,CHNS,ABS,NREL,ABS-1,False,1,0.0,0.0,0.0,1.0
+reflectance,CHNS,ABS,NREL,ABS-2,False,1,0.0,0.0,0.0,1.0
+reflectance,CHNS,ABS,NREL,ABS-3,False,1,0.0,0.0,0.0,1.0
+reflectance,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B4",False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B5",False,22,0.5909,0.6818,0.7273,1.0
+reflectance,CHNS,PE,Stony Brook (Medina Faull),"Pure plastic, B6",False,22,0.5909,0.0,0.7273,0.6818
 reflectance,CHNS,PS,Stony Brook (Medina Faull),B1,False,1,1.0,1.0,1.0,1.0

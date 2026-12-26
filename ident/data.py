@@ -15,7 +15,8 @@ UNSEEN = {"other polymer", "other crystalline", "pigment or paint"}
 
 # Plastics the corpus files under "other polymer" with their own name in the `grade` column. A channel teaches one as a class when its development part has at least 5 records of
 # it from at least 2 laboratories; the held-out part was not looked at for this. `python -m ident.data` lists the counts.
-NAMED = {"infrared": ("EVA", "EVOH", "PAN", "PBAT", "PBT", "PEI", "PHB", "PVA", "PVDF", "SAN", "wool"), "raman": ("EVA", "PBT", "PEG"), "dsc": ("PCL",)}
+# EVA is not taught in Raman: on the development sources the trained model knew 6 of 15 EVA spectra and called 8 of polyethylene EVA. ident/names.py keeps its spectra for the search.
+NAMED = {"infrared": ("EVA", "EVOH", "PAN", "PBAT", "PBT", "PEI", "PHB", "PVA", "PVDF", "SAN", "wool"), "raman": ("PBT", "PEG"), "dsc": ("PCL",)}
 # Of these, only EVA was recognised in laboratories the training had not seen (development sources, each left out in turn; the others 0 to 10 % of the time or one spectrum).
 # The rest are taught so that they show up in a shortlist and are not mistaken for a relative (PBAT was named PET before). They are never named, and set no limit.
 THIN = {c for v in NAMED.values() for c in v} - {"EVA"} | {"silk"}

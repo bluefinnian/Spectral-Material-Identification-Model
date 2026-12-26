@@ -102,3 +102,9 @@ def test_command_line(tmp_path, capsys):
     assert r["microscope"]["eds"]["sure"] == ["Ti"] and r["microscope"]["ebsd"]["phases"][0]["system"] == "tetragonal" and not r["metals"]
     assert identify.main(["--eds", f, "--elements", "Fe,O"]) == 0
     assert "you typed" in capsys.readouterr().out
+
+
+def test_elements_eds_leaves_open_neither_back_nor_contradict():
+    from ident.together import by_elements
+    assert by_elements(["Ti"], "PTFE", ("F",))[0] == "cannot tell" and by_elements(["Ti"], "PVC", ("F",))[0].startswith("contradicts")
+    assert by_elements(["Cl"], "PVC", ("F",))[0] == "supports" and by_elements(["Ti"], "PVC", ("Cl",))[0] == "cannot tell"
