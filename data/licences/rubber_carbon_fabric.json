@@ -1,0 +1,248 @@
+{
+ "data": {
+  "id": "10.57760/sciencedb.j00125.0009n",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.57760/sciencedb.j00125.0009n",
+   "prefix": "10.57760",
+   "suffix": "sciencedb.j00125.0009n",
+   "identifiers": [
+    {
+     "identifier": "31253.11.sciencedb.j00125.0009n",
+     "identifierType": "CSTR"
+    },
+    {
+     "identifier": "2d1f11a160c2466aa3305dbae2ff6bb9",
+     "identifierType": "datasetId"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "CSTR",
+     "alternateIdentifier": "31253.11.sciencedb.j00125.0009n"
+    },
+    {
+     "alternateIdentifierType": "datasetId",
+     "alternateIdentifier": "2d1f11a160c2466aa3305dbae2ff6bb9"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Raji S",
+     "affiliation": [
+      "Indian Institute of Space Science and Technology"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "/0000-0002-0342-4453"
+      }
+     ]
+    },
+    {
+     "name": "Mohammed Rahees",
+     "affiliation": [
+      "Indian Institute of Space Science and Technology"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "/0009-0004-6835-9260"
+      }
+     ]
+    },
+    {
+     "name": "Prabhakaran Kuttan",
+     "affiliation": [
+      "Indian Institute of Space Science and Technology"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "/0000-0002-7539-3561"
+      }
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "title": "Highly Flexible, Low-Cost Carbon Fabric-Rubber Composite Sheets from Discarded Jute Bags and Natural Rubber Latex for Efficient EMI Shielding"
+    },
+    {
+     "lang": "zh",
+     "title": "Highly Flexible, Low-Cost Carbon Fabric-Rubber Composite Sheets from Discarded Jute Bags and Natural Rubber Latex for Efficient EMI Shielding"
+    }
+   ],
+   "publisher": "Science Data Bank",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "subject": "Materials science",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "430"
+    },
+    {
+     "subject": "Electromagnetic interference shielding"
+    },
+    {
+     "subject": "Jute Fabric"
+    },
+    {
+     "subject": "Bio-waste"
+    },
+    {
+     "subject": "Carbon textile"
+    },
+    {
+     "subject": "Flexible porous composites"
+    },
+    {
+     "subject": "Natural rubber"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2026-09-28",
+     "dateType": "Issued"
+    },
+    {
+     "date": "2026-09-16",
+     "dateType": "Created"
+    },
+    {
+     "date": "2026-09-28",
+     "dateType": "Updated"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [
+    "6858136 bytes",
+    "1 files"
+   ],
+   "formats": [],
+   "version": "V1",
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    },
+    {
+     "rights": "open access",
+     "rightsUri": "https://vocabularies.coar-repositories.org/access_rights/c_abf2/"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "This dataset describes the electromagnetic interference (EMI) shielding properties of carbon textile prepared from discarded jute bags through carbonisation and carbon textile-natural rubber composites. The dataset includes EMI shielding parameters, Electrical conductivity, dielectric property, XRD data, Raman spectra, XPS data, TGA data, BET surface area data, SEM images, and mechanical properties of the carbon textile and its composites.",
+     "descriptionType": "Abstract"
+    },
+    {
+     "lang": "zh",
+     "description": "This dataset describes the electromagnetic interference (EMI) shielding properties of carbon textile prepared from discarded jute bags through carbonisation and carbon textile-natural rubber composites. The dataset includes EMI shielding parameters, Electrical conductivity, dielectric property, XRD data, Raman spectra, XPS data, TGA data, BET surface area data, SEM images, and mechanical properties of the carbon textile and its composites.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwczovL3NjaGVtYS5kYXRhY2l0ZS5vcmcvbWV0YS9rZXJuZWwtNC40L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTc3NjAvU0NJRU5DRURCLkowMDEyNS4wMDA5TjwvaWRlbnRpZmllcj4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iQ1NUUiI+MzEyNTMuMTEuc2NpZW5jZWRiLmowMDEyNS4wMDA5bjwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJkYXRhc2V0SWQiPjJkMWYxMWExNjBjMjQ2NmFhMzMwNWRiYWUyZmY2YmI5PC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZT5SYWppIFM8L2NyZWF0b3JOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZyI+LzAwMDAtMDAwMi0wMzQyLTQ0NTM8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDVrMzdodDE0IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPkluZGlhbiBJbnN0aXR1dGUgb2YgU3BhY2UgU2NpZW5jZSBhbmQgVGVjaG5vbG9neTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPk1vaGFtbWVkIFJhaGVlczwvY3JlYXRvck5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj4vMDAwOS0wMDA0LTY4MzUtOTI2MDwvbmFtZUlkZW50aWZpZXI+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wNWszN2h0MTQiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+SW5kaWFuIEluc3RpdHV0ZSBvZiBTcGFjZSBTY2llbmNlIGFuZCBUZWNobm9sb2d5PC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+UHJhYmhha2FyYW4gS3V0dGFuPC9jcmVhdG9yTmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPi8wMDAwLTAwMDItNzUzOS0zNTYxPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzA1azM3aHQxNCIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5JbmRpYW4gSW5zdGl0dXRlIG9mIFNwYWNlIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3k8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5IaWdobHkgRmxleGlibGUsIExvdy1Db3N0IENhcmJvbiBGYWJyaWMtUnViYmVyIENvbXBvc2l0ZSBTaGVldHMgZnJvbSBEaXNjYXJkZWQgSnV0ZSBCYWdzIGFuZCBOYXR1cmFsIFJ1YmJlciBMYXRleCBmb3IgRWZmaWNpZW50IEVNSSBTaGllbGRpbmc8L3RpdGxlPgogICAgPHRpdGxlIHhtbDpsYW5nPSJ6aCI+SGlnaGx5IEZsZXhpYmxlLCBMb3ctQ29zdCBDYXJib24gRmFicmljLVJ1YmJlciBDb21wb3NpdGUgU2hlZXRzIGZyb20gRGlzY2FyZGVkIEp1dGUgQmFncyBhbmQgTmF0dXJhbCBSdWJiZXIgTGF0ZXggZm9yIEVmZmljaWVudCBFTUkgU2hpZWxkaW5nPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPlNjaWVuY2UgRGF0YSBCYW5rPC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI2PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgY2xhc3NpZmljYXRpb25Db2RlPSI0MzAiIHN1YmplY3RTY2hlbWU9IkdCL1QgMTM3NDUtMjAwOSI+TWF0ZXJpYWxzIHNjaWVuY2U8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5FbGVjdHJvbWFnbmV0aWMgaW50ZXJmZXJlbmNlIHNoaWVsZGluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pkp1dGUgRmFicmljPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+QmlvLXdhc3RlPC9zdWJqZWN0PgogICAgPHN1YmplY3Q+Q2FyYm9uIHRleHRpbGU8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5GbGV4aWJsZSBwb3JvdXMgY29tcG9zaXRlczwvc3ViamVjdD4KICAgIDxzdWJqZWN0Pk5hdHVyYWwgcnViYmVyPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9Iklzc3VlZCI+MjAyNi0wOS0yODwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJDcmVhdGVkIj4yMDI2LTA5LTE2PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiPjIwMjYtMDktMjg8L2RhdGU+CiAgPC9kYXRlcz4KICA8bGFuZ3VhZ2U+ZW48L2xhbmd1YWdlPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCI+RGF0YXNldDwvcmVzb3VyY2VUeXBlPgogIDx2ZXJzaW9uPlYxPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vY3JlYXRpdmVjb21tb25zLm9yZy9saWNlbnNlcy9ieS80LjAvIj5DQyBCWSA0LjA8L3JpZ2h0cz4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL3ZvY2FidWxhcmllcy5jb2FyLXJlcG9zaXRvcmllcy5vcmcvYWNjZXNzX3JpZ2h0cy9jX2FiZjIvIj5vcGVuIGFjY2VzczwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoaXMgZGF0YXNldCBkZXNjcmliZXMgdGhlIGVsZWN0cm9tYWduZXRpYyBpbnRlcmZlcmVuY2UgKEVNSSkgc2hpZWxkaW5nIHByb3BlcnRpZXMgb2YgY2FyYm9uIHRleHRpbGUgcHJlcGFyZWQgZnJvbSBkaXNjYXJkZWQganV0ZSBiYWdzIHRocm91Z2ggY2FyYm9uaXNhdGlvbiBhbmQgY2FyYm9uIHRleHRpbGUtbmF0dXJhbCBydWJiZXIgY29tcG9zaXRlcy4gVGhlIGRhdGFzZXQgaW5jbHVkZXMgRU1JIHNoaWVsZGluZyBwYXJhbWV0ZXJzLCBFbGVjdHJpY2FsIGNvbmR1Y3Rpdml0eSwgZGllbGVjdHJpYyBwcm9wZXJ0eSwgWFJEIGRhdGEsIFJhbWFuIHNwZWN0cmEsIFhQUyBkYXRhLCBUR0EgZGF0YSwgQkVUIHN1cmZhY2UgYXJlYSBkYXRhLCBTRU0gaW1hZ2VzLCBhbmQgbWVjaGFuaWNhbCBwcm9wZXJ0aWVzIG9mIHRoZSBjYXJib24gdGV4dGlsZSBhbmQgaXRzIGNvbXBvc2l0ZXMuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0IiB4bWw6bGFuZz0iemgiPlRoaXMgZGF0YXNldCBkZXNjcmliZXMgdGhlIGVsZWN0cm9tYWduZXRpYyBpbnRlcmZlcmVuY2UgKEVNSSkgc2hpZWxkaW5nIHByb3BlcnRpZXMgb2YgY2FyYm9uIHRleHRpbGUgcHJlcGFyZWQgZnJvbSBkaXNjYXJkZWQganV0ZSBiYWdzIHRocm91Z2ggY2FyYm9uaXNhdGlvbiBhbmQgY2FyYm9uIHRleHRpbGUtbmF0dXJhbCBydWJiZXIgY29tcG9zaXRlcy4gVGhlIGRhdGFzZXQgaW5jbHVkZXMgRU1JIHNoaWVsZGluZyBwYXJhbWV0ZXJzLCBFbGVjdHJpY2FsIGNvbmR1Y3Rpdml0eSwgZGllbGVjdHJpYyBwcm9wZXJ0eSwgWFJEIGRhdGEsIFJhbWFuIHNwZWN0cmEsIFhQUyBkYXRhLCBUR0EgZGF0YSwgQkVUIHN1cmZhY2UgYXJlYSBkYXRhLCBTRU0gaW1hZ2VzLCBhbmQgbWVjaGFuaWNhbCBwcm9wZXJ0aWVzIG9mIHRoZSBjYXJib24gdGV4dGlsZSBhbmQgaXRzIGNvbXBvc2l0ZXMuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8c2l6ZXM+CiAgICA8c2l6ZT42ODU4MTM2IGJ5dGVzPC9zaXplPgogICAgPHNpemU+MSBmaWxlczwvc2l6ZT4KICA8L3NpemVzPgo8L3Jlc291cmNlPg==",
+   "url": "https://www.scidb.cn/detail?dataSetId=2d1f11a160c2466aa3305dbae2ff6bb9",
+   "contentUrl": null,
+   "metadataVersion": 1,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 81,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2026-10",
+     "total": 48
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 33
+    }
+   ],
+   "downloadCount": 4,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2026-09",
+     "total": 2
+    },
+    {
+     "yearMonth": "2026-10",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 1
+    }
+   ],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-09-28T02:25:33.000Z",
+   "registered": "2026-09-28T02:25:33.000Z",
+   "published": "2026",
+   "updated": "2026-12-24T16:53:11.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "cnic.sciencedb",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "cnic",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.57760/sciencedb.j00125.0009n",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

@@ -25,9 +25,20 @@ LAB = {
     "wood_pulp_tga": "University of Pretoria", "wood_myrtle": "University of Tasmania", "wood_amazon_nir": "Universidade Federal de Lavras and partners", "wood_historical": "Hui Zhang, historical wood study (?)",
     "wood_coir_silk": "Muroran Institute of Technology", "collagen_carp": "Yilmaz, carp scale study (?)", "keratin_feathers": "Annamalai University", "textile_fibres_kcl": "King's College London, forensic science",
     "hemp_thailand": "Rajamangala University of Technology Lanna", "coffee_husk_lignin": "Ho Chi Minh City University of Technology",
+    "blade_gfrp_tga": "National Technical University of Athens, R-NanoLab (?)", "pla_jute": "Shaoxing University", "wood_acetylated": "Natural Resources Institute Finland", "wood_rot_nir1": "Natural Resources Institute Finland",
+    "wood_rot_nir2": "Natural Resources Institute Finland", "wood_fire": "University of Ljubljana", "wood_glulam_nir": "InnoRenew CoE", "wood_waste_nir": "University of Copenhagen", "wood_pine_raman": "Aalto University",
+    "wood_minicor": "Lund University", "wood_medieval": "Swedish National Heritage Board", "wood_mycelium": "Czech University of Life Sciences Prague", "bamboo_naoh": "Zhejiang Academy of Forestry", "bamboo_zno": "Zhejiang Academy of Forestry",
+    "lignin_organosolv": "Aristotle University of Thessaloniki", "lignin_kraft_fractions": "TU Bergakademie Freiberg", "lignin_carbon_precursor": "University of Limerick", "lignin_poznan": "Poznan University of Technology", "pulp_kraft": "Abo Akademi University",
+    "leather_vasa2": "Swedish National Heritage Board", "textiles_workwear_nir": "Sormunen and Mahlamaki, OpenTextile-NIR (?)", "silk_weighted": "University of Ljubljana", "hemp_nanocellulose": "Politecnico di Torino",
+    "hemp_antibacterial": "Chinese Academy of Agricultural Sciences", "jute_geotextile": "Jawaharlal Nehru Government Engineering College", "textiles_archaeological": "CNRS IPANEMA",
+    "hair_yarn_leeds": "University of Leeds", "hemp_wool_leeds": "University of Leeds", "silk_cellulose_leeds1": "University of Leeds", "silk_cellulose_leeds2": "University of Leeds",
+    "collagen_bovine_ftir": "Gdansk University of Technology", "collagen_fish_ftir": "Gdansk University of Technology", "collagen_bovine_thermal": "Gdansk University of Technology", "collagen_fish_thermal": "Gdansk University of Technology",
+    "keratin_gdansk": "Gdansk University of Technology", "plastics_tga_gdansk": "Gdansk University of Technology", "rubber_carbon_fabric": "Raji S and others, jute carbon fabric study (?)", "wood_nir_ningbo": "Ningbo University", "hide_tanning_scidb": "Qiqihar University", "epoxy_pes_scidb": "Wu and Zhang, toughened epoxy study (?)",
 }
 # Keep each group on one side of a split.
-SAME_LAB = [("paint_acrylic_bilbao1", "paint_acrylic_bilbao2"), ("adh_prisma", "lacquer_nitrocellulose"), ("adh_ep5089_dsc", "adh_ep5089_dma"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma")]
+SAME_LAB = [("paint_acrylic_bilbao1", "paint_acrylic_bilbao2"), ("adh_prisma", "lacquer_nitrocellulose", "wood_medieval", "leather_vasa2"), ("adh_ep5089_dsc", "adh_ep5089_dma"), ("adh_cyanoacrylate", "coating_radical_scavenger", "wood_nonwood_plasma", "wood_fire", "silk_weighted"),
+            ("wood_acetylated", "wood_rot_nir1", "wood_rot_nir2", "wood_pine_raman"), ("wood_beech_oak", "wood_glulam_nir"), ("bamboo_naoh", "bamboo_zno"), ("hair_yarn_leeds", "hemp_wool_leeds", "silk_cellulose_leeds1", "silk_cellulose_leeds2"),
+            ("collagen_bovine_ftir", "collagen_fish_ftir", "collagen_bovine_thermal", "collagen_fish_thermal", "keratin_gdansk", "plastics_tga_gdansk")]
 
 
 def deposit(sid):
@@ -36,7 +47,7 @@ def deposit(sid):
     if s["kind"] == "zenodo":
         d = json.load(open(folder / f"zenodo_{s['rec']}.json"))
         m = d["metadata"]
-        return m["title"], [c["name"] for c in m["creators"]], f"https://doi.org/{d['doi']}", 'Zenodo record: "license": ' + json.dumps(m["license"])
+        return m["title"], [c["name"] for c in m["creators"]], f"https://doi.org/{d['doi']}", 'Zenodo record: "license": ' + (json.dumps(m["license"]) if "license" in m else "none; the record states no licence")
     if s["kind"] == "figshare":
         d = json.load(open(folder / f"figshare_{s['rec']}.json"))
         lic = d["license"]
@@ -46,6 +57,11 @@ def deposit(sid):
             quote = f'figshare\'s own interface gives no licence; the DOI record it registered at DataCite says "{r["rights"]}" ({r["rightsUri"]})'
         return d["title"], [a["full_name"] for a in d["authors"]], f"https://doi.org/{d['doi']}", quote
     d = json.load(open(folder / f"{sid}.json"))
+    if s["kind"] == "doi":
+        a = d["data"]["attributes"]
+        x = (a["rightsList"] or [{}])[0]
+        quote = f'the deposit\'s page: {d["page_quote"]}' if "page_quote" in d else f'DataCite record of the DOI: "{x["rights"]}" ({x["rightsUri"]})'
+        return a["titles"][0]["title"], [c["name"] for c in a["creators"]], s["url"], quote
     if s["kind"] == "mendeley":
         lic, doi = d["data_licence"], d["doi"]
         return d["name"], [f"{c.get('first_name', '')} {c.get('last_name', '')}".strip() for c in d["contributors"]], f"https://doi.org/{doi['id'] if isinstance(doi, dict) else doi}", f'Mendeley Data: "{lic["full_name"]}": "{lic["description"]}" ({lic["url"]})'

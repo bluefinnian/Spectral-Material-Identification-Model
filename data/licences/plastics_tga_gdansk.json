@@ -1,0 +1,190 @@
+{
+ "data": {
+  "id": "10.34808/hp69-zd20",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.34808/hp69-zd20",
+   "prefix": "10.34808",
+   "suffix": "hp69-zd20",
+   "identifiers": [
+    {
+     "identifier": "0_116035552152747_ORD",
+     "identifierType": "MW"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "MW",
+     "alternateIdentifier": "0_116035552152747_ORD"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Izabela Wysocka",
+     "givenName": "Izabela",
+     "familyName": "Frąckiewicz",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-9528-7715",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "TG and DTG profiles for plastics: LDPE, HDPE, PP, PD and PET"
+    }
+   ],
+   "publisher": "Gdańsk University of Technology",
+   "container": {},
+   "publicationYear": 2023,
+   "subjects": [
+    {
+     "lang": "en",
+     "subject": "polymers"
+    },
+    {
+     "lang": "en",
+     "subject": "plastics"
+    },
+    {
+     "lang": "en",
+     "subject": "thermal stability"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Barbara Kościelska",
+     "givenName": "Barbara",
+     "familyName": "Kościelska",
+     "contributorType": "Researcher",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-9352-9581",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Michał Edmund Maciejewski",
+     "givenName": "Michał",
+     "familyName": "Maciejewski",
+     "contributorType": "Researcher",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0001-7087-8677",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Ewelina Pawelczyk",
+     "givenName": "Ewelina",
+     "familyName": "Pawelczyk",
+     "contributorType": "Researcher",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-6204-5912",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "dates": [],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "The dataset includes:\n- raw data for TG and DTG curves preparation,\n- graphs representing TG and DTG profiles,\nfor polymers: high-density polyethylene (HDPE), low-density polyethylene (LDPE), polypropylene (PP), polystyrene( PS) and polyethene terephthalate (PET).  \nAnalysis conditions:\n- NETZSCH TG 209F3 thermogravimetric analyzer,\n- carrier gas: argon, flow rate: 40 ml/min\n- the temperature range 30-600 deg. C, \n- heating rate: 10 K per minute"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzQ4MDgvSFA2OS1aRDIwPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+RnLEhWNraWV3aWN6LCBJemFiZWxhPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5JemFiZWxhPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkZyxIVja2lld2ljejwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMi05NTI4LTc3MTU8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5URyBhbmQgRFRHIHByb2ZpbGVzIGZvciBwbGFzdGljczogTERQRSwgSERQRSwgUFAsIFBEIGFuZCBQRVQ8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+R2RhxYRzayBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3k8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjM8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiLz4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPnBvbHltZXJzPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIj5wbGFzdGljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiI+dGhlcm1hbCBzdGFiaWxpdHk8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8Y29udHJpYnV0b3JzPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUmVzZWFyY2hlciI+CiAgICAgIDxjb250cmlidXRvck5hbWU+S2/Fm2NpZWxza2EsIEJhcmJhcmE8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5CYXJiYXJhPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPktvxZtjaWVsc2thPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+MDAwMC0wMDAyLTkzNTItOTU4MTwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUmVzZWFyY2hlciI+CiAgICAgIDxjb250cmlidXRvck5hbWU+TWFjaWVqZXdza2ksIE1pY2hhxYI8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NaWNoYcWCPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hY2llamV3c2tpPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+MDAwMC0wMDAxLTcwODctODY3NzwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NvbnRyaWJ1dG9yPgogICAgPGNvbnRyaWJ1dG9yIGNvbnRyaWJ1dG9yVHlwZT0iUmVzZWFyY2hlciI+CiAgICAgIDxjb250cmlidXRvck5hbWU+UGF3ZWxjenlrLCBFd2VsaW5hPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RXdlbGluYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5QYXdlbGN6eWs8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDItNjIwNC01OTEyPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGxhbmd1YWdlPmVuPC9sYW5ndWFnZT4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iTVciPjBfMTE2MDM1NTUyMTUyNzQ3X09SRDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxzaXplcy8+CiAgPGZvcm1hdHMvPgogIDx2ZXJzaW9uLz4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIHhtbDpsYW5nPSJlbiIgZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhlIGRhdGFzZXQgaW5jbHVkZXM6Ci0gcmF3IGRhdGEgZm9yIFRHIGFuZCBEVEcgY3VydmVzIHByZXBhcmF0aW9uLAotIGdyYXBocyByZXByZXNlbnRpbmcgVEcgYW5kIERURyBwcm9maWxlcywKZm9yIHBvbHltZXJzOiBoaWdoLWRlbnNpdHkgcG9seWV0aHlsZW5lIChIRFBFKSwgbG93LWRlbnNpdHkgcG9seWV0aHlsZW5lIChMRFBFKSwgcG9seXByb3B5bGVuZSAoUFApLCBwb2x5c3R5cmVuZSggUFMpIGFuZCBwb2x5ZXRoZW5lIHRlcmVwaHRoYWxhdGUgKFBFVCkuwqDCoApBbmFseXNpcyBjb25kaXRpb25zOgotIE5FVFpTQ0ggVEcgMjA5RjMgdGhlcm1vZ3JhdmltZXRyaWMgYW5hbHl6ZXIsCi0gY2FycmllciBnYXM6IGFyZ29uLCBmbG93IHJhdGU6IDQwIG1sL21pbgotIHRoZSB0ZW1wZXJhdHVyZSByYW5nZSAzMC02MDAgZGVnLiBDLMKgCi0gaGVhdGluZyByYXRlOiAxMCBLIHBlciBtaW51dGU8L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPgo=",
+   "url": "https://mostwiedzy.pl/en/open-research-data/tg-and-dtg-profiles-for-plastics-ldpe-hdpe-pp-pd-and-pet,116035552152747-0",
+   "contentUrl": null,
+   "metadataVersion": 38,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2023-01-16T14:55:53.000Z",
+   "registered": "2023-01-17T09:15:40.000Z",
+   "published": "2023",
+   "updated": "2026-12-26T16:09:34.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "psnc.mw",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "ebny",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.34808/hp69-zd20",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ },
+ "page_quote": "\"license\": \"https://creativecommons.org/licenses/by/4.0\""
+}

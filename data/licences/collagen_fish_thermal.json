@@ -1,0 +1,218 @@
+{
+ "data": {
+  "id": "10.34808/66bx-zk67",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.34808/66bx-zk67",
+   "prefix": "10.34808",
+   "suffix": "66bx-zk67",
+   "identifiers": [
+    {
+     "identifier": "0_306123353353739_ORD",
+     "identifierType": "MW"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "MW",
+     "alternateIdentifier": "0_306123353353739_ORD"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Paulina Parcheta-Szwindowska",
+     "givenName": "Paulina",
+     "familyName": "Parcheta-Szwindowska",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-3337-6023",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Thermal Analysis (TGA and DSC) of Collagen Isolated from Baltic Salmon and Commercial Fish Collagens and Gelatin"
+    }
+   ],
+   "publisher": "Gdańsk University of Technology",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "lang": "en",
+     "subject": "tga"
+    },
+    {
+     "lang": "en",
+     "subject": "dsc"
+    },
+    {
+     "lang": "en",
+     "subject": "collagen"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Szymon Mania",
+     "givenName": "Szymon",
+     "familyName": "Mania",
+     "contributorType": "ProjectLeader",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-2748-0393",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Justyna Prajsnar",
+     "givenName": "Justyna",
+     "familyName": "Prajsnar",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-1931-008X",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Robert Tylingo",
+     "givenName": "Robert",
+     "familyName": "Tylingo",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0001-7643-8664",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Adrianna Banach-Kopeć",
+     "givenName": "Adrianna",
+     "familyName": "Banach-Kopeć",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-2992-7611",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Karol Staszczyk",
+     "givenName": "Karol",
+     "familyName": "Staszczyk",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0009-0006-2886-8284",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "dates": [],
+   "language": "pl",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "This dataset contains thermogravimetric (TGA) and differential scanning calorimetry (DSC) data for collagen isolated from Baltic salmon using different extraction methods. The results are compared with commercial fish collagens and gelatin to evaluate thermal stability, degradation behavior, and structural differences between collagen sources and isolation procedures."
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzQ4MDgvNjZCWC1aSzY3PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+UGFyY2hldGEtU3p3aW5kb3dza2EsIFBhdWxpbmE8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBhdWxpbmE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+UGFyY2hldGEtU3p3aW5kb3dza2E8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDMtMzMzNy02MDIzPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+VGhlcm1hbCBBbmFseXNpcyAoVEdBIGFuZCBEU0MpIG9mIENvbGxhZ2VuIElzb2xhdGVkIGZyb20gQmFsdGljIFNhbG1vbiBhbmQgQ29tbWVyY2lhbCBGaXNoIENvbGxhZ2VucyBhbmQgR2VsYXRpbjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5HZGHFhHNrIFVuaXZlcnNpdHkgb2YgVGVjaG5vbG9neTwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNjwvcHVibGljYXRpb25ZZWFyPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iRGF0YXNldCIvPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiI+dGdhPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIj5kc2M8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPmNvbGxhZ2VuPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGNvbnRyaWJ1dG9ycz4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RMZWFkZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPk1hbmlhLCBTenltb248L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Tenltb248L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWFuaWE8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDMtMjc0OC0wMzkzPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5QcmFqc25hciwgSnVzdHluYTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkp1c3R5bmE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+UHJhanNuYXI8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDItMTkzMS0wMDhYPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5UeWxpbmdvLCBSb2JlcnQ8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Sb2JlcnQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VHlsaW5nbzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMS03NjQzLTg2NjQ8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RNZW1iZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPkJhbmFjaC1Lb3BlxIcsIEFkcmlhbm5hPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QWRyaWFubmE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QmFuYWNoLUtvcGXEhzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMy0yOTkyLTc2MTE8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RNZW1iZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPlN0YXN6Y3p5aywgS2Fyb2w8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5LYXJvbDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TdGFzemN6eWs8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDA5LTAwMDYtMjg4Ni04Mjg0PC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgPC9jb250cmlidXRvcnM+CiAgPGxhbmd1YWdlPlBvbGlzaDwvbGFuZ3VhZ2U+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9Ik1XIj4wXzMwNjEyMzM1MzM1MzczOV9PUkQ8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8c2l6ZXMvPgogIDxmb3JtYXRzLz4KICA8dmVyc2lvbi8+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiB4bWw6bGFuZz0iZW4iIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoaXMgZGF0YXNldCBjb250YWlucyB0aGVybW9ncmF2aW1ldHJpYyAoVEdBKSBhbmQgZGlmZmVyZW50aWFsIHNjYW5uaW5nIGNhbG9yaW1ldHJ5IChEU0MpIGRhdGEgZm9yIGNvbGxhZ2VuIGlzb2xhdGVkIGZyb20gQmFsdGljIHNhbG1vbiB1c2luZyBkaWZmZXJlbnQgZXh0cmFjdGlvbiBtZXRob2RzLiBUaGUgcmVzdWx0cyBhcmUgY29tcGFyZWQgd2l0aCBjb21tZXJjaWFsIGZpc2ggY29sbGFnZW5zIGFuZCBnZWxhdGluIHRvIGV2YWx1YXRlIHRoZXJtYWwgc3RhYmlsaXR5LCBkZWdyYWRhdGlvbiBiZWhhdmlvciwgYW5kIHN0cnVjdHVyYWwgZGlmZmVyZW5jZXMgYmV0d2VlbiBjb2xsYWdlbiBzb3VyY2VzIGFuZCBpc29sYXRpb24gcHJvY2VkdXJlcy48L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPgo=",
+   "url": "https://mostwiedzy.pl/en/open-research-data/thermal-analysis-tga-and-dsc-of-collagen-isolated-from-baltic-salmon-and-commercial-fish-collagens-and-gelatin,306123353353739-0",
+   "contentUrl": null,
+   "metadataVersion": 2,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-03-06T11:33:54.000Z",
+   "registered": "2026-03-06T14:25:31.000Z",
+   "published": "2026",
+   "updated": "2026-07-27T15:11:35.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "psnc.mw",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "ebny",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.34808/66bx-zk67",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ },
+ "page_quote": "\"license\": \"https://creativecommons.org/licenses/zero/1.0\""
+}

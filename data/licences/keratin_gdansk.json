@@ -1,0 +1,198 @@
+{
+ "data": {
+  "id": "10.34808/rjz9-te21",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.34808/rjz9-te21",
+   "prefix": "10.34808",
+   "suffix": "rjz9-te21",
+   "identifiers": [
+    {
+     "identifier": "0_51907225355332_ORD",
+     "identifierType": "MW"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "MW",
+     "alternateIdentifier": "0_51907225355332_ORD"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Antoni Taraszkiewicz",
+     "givenName": "Antoni",
+     "familyName": "Taraszkiewicz",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-8962-7939",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Data used for article \"Changes in the structure and thermal properties of feather keratin induced by L-Cys extraction followed by enzymatic hydrolysis\""
+    }
+   ],
+   "publisher": "Gdańsk University of Technology",
+   "container": {},
+   "publicationYear": 2025,
+   "subjects": [
+    {
+     "lang": "en",
+     "subject": "Keratin isolate"
+    },
+    {
+     "lang": "en",
+     "subject": "Keratin enzymatic hydrolysate"
+    },
+    {
+     "lang": "en",
+     "subject": "Protein secondary structure"
+    },
+    {
+     "lang": "en",
+     "subject": "Crystallinity"
+    },
+    {
+     "lang": "en",
+     "subject": "Thermal properties"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Hanna Staroszczyk",
+     "givenName": "Hanna",
+     "familyName": "Staroszczyk",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-2404-4708",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Agata Sommer",
+     "givenName": "Agata",
+     "familyName": "Sommer",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0001-5329-4370",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Marek Michalec",
+     "givenName": "Marek",
+     "familyName": "Michalec",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-4633-8333",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "dates": [],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "The dataset contains data regarding pretreated chicken feathers, chicken feather keratin isolate (KI) obtained by reductive extraction with L-cysteine, and its enzymatic hydrolysates produced by trypsin (KI-T), chymotrypsin (KI-C), pepsin (KI-P) and subtilisin (KI-S). The dataset includes data from: attenuated total reflectance Fourier transform infrared (ATR FT-IR) spectroscopy, data from X-ray diffractometry (XRD), data from thermogravimetric analysis (TGA) and differential scanning calorimetry (DSC). All measurements were performed on freeze-dried powders conditioned over phosphorus(V) oxide for 7 days prior to testing.\nThis work was supported by the Polish national research budget, under the National Science Centre grant number DEC-2021/41/N/NZ9/04466."
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzQ4MDgvUkpaOS1URTIxPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+VGFyYXN6a2lld2ljeiwgQW50b25pPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5BbnRvbmk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VGFyYXN6a2lld2ljejwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMi04OTYyLTc5Mzk8L25hbWVJZGVudGlmaWVyPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5EYXRhIHVzZWQgZm9yIGFydGljbGUgIkNoYW5nZXMgaW4gdGhlIHN0cnVjdHVyZSBhbmQgdGhlcm1hbCBwcm9wZXJ0aWVzIG9mIGZlYXRoZXIga2VyYXRpbiBpbmR1Y2VkIGJ5IEwtQ3lzIGV4dHJhY3Rpb24gZm9sbG93ZWQgYnkgZW56eW1hdGljIGh5ZHJvbHlzaXMiPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPkdkYcWEc2sgVW5pdmVyc2l0eSBvZiBUZWNobm9sb2d5PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDI1PC9wdWJsaWNhdGlvblllYXI+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ii8+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIj5LZXJhdGluIGlzb2xhdGU8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPktlcmF0aW4gZW56eW1hdGljIGh5ZHJvbHlzYXRlPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIj5Qcm90ZWluIHNlY29uZGFyeSBzdHJ1Y3R1cmU8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPkNyeXN0YWxsaW5pdHk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPlRoZXJtYWwgcHJvcGVydGllczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxjb250cmlidXRvcnM+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5TdGFyb3N6Y3p5aywgSGFubmE8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5IYW5uYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5TdGFyb3N6Y3p5azwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMi0yNDA0LTQ3MDg8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RNZW1iZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPlNvbW1lciwgQWdhdGE8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5BZ2F0YTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Tb21tZXI8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDEtNTMyOS00MzcwPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5NaWNoYWxlYywgTWFyZWs8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NYXJlazwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5NaWNoYWxlYzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMy00NjMzLTgzMzM8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICA8L2NvbnRyaWJ1dG9ycz4KICA8bGFuZ3VhZ2U+RW5nbGlzaDwvbGFuZ3VhZ2U+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9Ik1XIj4wXzUxOTA3MjI1MzU1MzMyX09SRDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxzaXplcy8+CiAgPGZvcm1hdHMvPgogIDx2ZXJzaW9uLz4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIHhtbDpsYW5nPSJlbiIgZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhlIGRhdGFzZXQgY29udGFpbnMgZGF0YSByZWdhcmRpbmcgcHJldHJlYXRlZCBjaGlja2VuIGZlYXRoZXJzLCBjaGlja2VuIGZlYXRoZXIga2VyYXRpbiBpc29sYXRlIChLSSkgb2J0YWluZWQgYnkgcmVkdWN0aXZlIGV4dHJhY3Rpb24gd2l0aCBMLWN5c3RlaW5lLCBhbmQgaXRzIGVuenltYXRpYyBoeWRyb2x5c2F0ZXMgcHJvZHVjZWQgYnkgdHJ5cHNpbiAoS0ktVCksIGNoeW1vdHJ5cHNpbiAoS0ktQyksIHBlcHNpbiAoS0ktUCkgYW5kIHN1YnRpbGlzaW4gKEtJLVMpLiBUaGUgZGF0YXNldCBpbmNsdWRlcyBkYXRhIGZyb206IGF0dGVudWF0ZWQgdG90YWwgcmVmbGVjdGFuY2UgRm91cmllciB0cmFuc2Zvcm0gaW5mcmFyZWQgKEFUUiBGVC1JUikgc3BlY3Ryb3Njb3B5LCBkYXRhIGZyb20gWC1yYXkgZGlmZnJhY3RvbWV0cnkgKFhSRCksIGRhdGEgZnJvbSB0aGVybW9ncmF2aW1ldHJpYyBhbmFseXNpcyAoVEdBKSBhbmQgZGlmZmVyZW50aWFsIHNjYW5uaW5nIGNhbG9yaW1ldHJ5IChEU0MpLiBBbGwgbWVhc3VyZW1lbnRzIHdlcmUgcGVyZm9ybWVkIG9uIGZyZWV6ZS1kcmllZCBwb3dkZXJzIGNvbmRpdGlvbmVkIG92ZXIgcGhvc3Bob3J1cyhWKSBveGlkZSBmb3IgNyBkYXlzIHByaW9yIHRvIHRlc3RpbmcuClRoaXMgd29yayB3YXMgc3VwcG9ydGVkIGJ5IHRoZSBQb2xpc2ggbmF0aW9uYWwgcmVzZWFyY2ggYnVkZ2V0LCB1bmRlciB0aGUgTmF0aW9uYWwgU2NpZW5jZSBDZW50cmUgZ3JhbnQgbnVtYmVyIERFQy0yMDIxLzQxL04vTlo5LzA0NDY2LjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+Cg==",
+   "url": "https://mostwiedzy.pl/en/open-research-data/data-used-for-article-changes-in-the-structure-and-thermal-properties-of-feather-keratin-induced-by-l-cys-extraction-followed-by-enzymatic-hydrolysis,51907225355332-0",
+   "contentUrl": null,
+   "metadataVersion": 9,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2025-05-19T17:22:54.000Z",
+   "registered": "2025-12-22T06:40:50.000Z",
+   "published": "2025",
+   "updated": "2025-12-22T06:40:50.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "psnc.mw",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "ebny",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.34808/rjz9-te21",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ },
+ "page_quote": "\"license\": \"https://creativecommons.org/licenses/by/4.0\""
+}

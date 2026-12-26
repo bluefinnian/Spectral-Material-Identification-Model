@@ -10,7 +10,14 @@ import pandas as pd
 from .harvest import OUT, adapter, dec, files, members, num, xy
 from .literature import sheets
 from .registry import SOURCES, dv, fig, zen
-from .version4 import NOT_STATED, books, exo, men, opus, pairs, segments, ta
+from .version4 import NOT_STATED, books, exo, men, opus, pairs, ramps, segments, ta
+
+
+
+def doi(name, lic="CC-BY-4.0", **kw):
+    """A deposit known by its DOI alone; the harvester has no fetcher for these archives."""
+    return dict(kind="doi", rec=name, patterns=[], licence_id=lic, url=f"https://doi.org/{name}", status="cleared", **kw)
+
 
 NC3 = dict(lic="CC-BY-NC-3.0")
 SOFT = {
@@ -52,7 +59,7 @@ SOFT = {
     # wood, bamboo and lignin
     "wood_acetylated": zen(12570844, r"Unproc", r"Mass"),
     "wood_rot_nir1": zen(7980675, r"csv$"), "wood_rot_nir2": zen(15828807, r"csv$"),
-    "wood_fire": zen(21368109), "wood_glulam_nir": zen(4736103), "wood_waste_nir": zen(4896522),
+    "wood_fire": zen(21368109), "wood_glulam_nir": zen(4736103), "wood_waste_nir": zen(4896523),
     "wood_pine_raman": zen(4094665, r"Native", r"wavenumbers"),
     "wood_beech_oak": fig(12024840),  # figshare gives no licence; the DOI record at DataCite says CC BY 4.0
     "wood_pulp_tga": fig(31268203, r"ASC$", r"Raw_TGA", r"FTIR\.csv$"),
@@ -79,6 +86,12 @@ SOFT = {
     "hemp_thailand": men("bhctw4ddkc", 1), "jute_geotextile": zen(25003288),
     "textiles_archaeological": zen(3712368, r"FTIR"),
     "coffee_husk_lignin": men("hvr3k6kwf2", 2, r"FTIR"),
+    # university archives and Science Data Bank: fetched file by file, the licence is in each DOI record or on the deposit's page
+    "hair_yarn_leeds": doi("10.5518/1620"), "hemp_wool_leeds": doi("10.5518/1779"), "silk_cellulose_leeds1": doi("10.5518/1677"), "silk_cellulose_leeds2": doi("10.5518/1751"),
+    "collagen_bovine_ftir": doi("10.34808/ckd4-3p13", "CC0-1.0"), "collagen_fish_ftir": doi("10.34808/jwbd-w837", "CC0-1.0"), "collagen_bovine_thermal": doi("10.34808/8kvz-f135", "CC0-1.0"),
+    "collagen_fish_thermal": doi("10.34808/66bx-zk67", "CC0-1.0"), "keratin_gdansk": doi("10.34808/rjz9-te21"), "plastics_tga_gdansk": doi("10.34808/hp69-zd20"), "rubber_carbon_fabric": doi("10.57760/sciencedb.j00125.0009n"),
+    "wood_nir_ningbo": doi("10.57760/sciencedb.38207", "CC-BY-NC-ND-4.0", public_ok=False), "hide_tanning_scidb": doi("10.57760/sciencedb.37259", "CC-BY-NC-ND-4.0", public_ok=False),
+    "epoxy_pes_scidb": doi("10.57760/sciencedb.j00125.00036", "CC-BY-NC-ND-4.0", public_ok=False),
 }
 SOURCES.update(SOFT)
 
@@ -720,6 +733,550 @@ def _(s):
             put(s, "cellulose", stage[str(k)[-1]], "xrd", x, y, instrument="Rigaku", sample=f"XRD {k}", raw_file=f"{f.name}::{n}#{k}", form="fibre", cond=dict(diffraction_type="powder", radiation="Cu"))
 
 
+# ================================================================ second round: composites, wood, bamboo and lignin
+def netzsch(b):
+    """(header, column names, numbers) of a NETZSCH Proteus text export, whatever its separator."""
+    t = next(x for x in (_try(b, c) for c in ("utf-8-sig", "latin1")) if x)
+    head, names, rows = {}, [], []
+    sep = ";" if "\n##" in t and ";" in t.split("\n##")[1].splitlines()[0] else "\t" if "\t" in t.split("\n##")[1].splitlines()[0] else ","
+    for ln in t.splitlines():
+        if ln.startswith("##"):
+            names = [v.strip() for v in ln[2:].split(sep)]
+        elif ln.startswith("#") and ":" in ln:
+            k, v = ln[1:].split(":", 1)
+            head[k.strip()] = v.strip(" ,;\t")
+        elif names and ln.strip():
+            rows.append([num(v) for v in ln.split(sep)][:len(names)] + [np.nan] * max(0, len(names) - len(ln.split(sep))))
+    return head, names, np.array(rows, float)
+
+
+def _try(b, enc):
+    try:
+        return b.decode(enc)
+    except UnicodeDecodeError:
+        return None
+
+
+def proteus(s, cls, raw, b, *, sample, raw_file, cond=None, **k):
+    """Store the weight curve and the heat-flow curve of one NETZSCH export."""
+    h, names, a = netzsch(b)
+    rate = re.search(r"/([\d.]+)\(K/min\)/", h.get("RANGE", ""))
+    seg = re.search(r"(-?[\d.]+)\D+/.*/(-?[\d.]+)", h.get("RANGE", ""))
+    c = dict(sample_mass_mg=num(h.get("SAMPLE MASS /mg", "")), segment="cooling" if seg and num(seg[1]) > num(seg[2]) else "heating", **(cond or {}))
+    if rate:
+        c[f"{c['segment']}_rate_K_min"] = float(rate[1])
+    T = a[:, 0]
+    held = np.flatnonzero(T >= np.nanmax(T) - 1) if c["segment"] == "heating" else []
+    if len(held) and held[0] > 20:  # the end of the run, where the furnace only holds its temperature
+        a, T = a[:held[0] + 1], T[:held[0] + 1]
+    for j, name in enumerate(names):
+        if name == "Mass loss/mg":
+            a[:, j], name = 100 * (1 + a[:, j] / c["sample_mass_mg"]), "Mass/%"
+        if name.startswith("Mass/%"):
+            put(s, cls, raw, "tga", T, a[:, j], instrument=h.get("INSTRUMENT", "NETZSCH"), sample=sample, raw_file=raw_file, cond={x: v for x, v in c.items() if x != "segment"}, **k)
+        elif name.startswith("DSC/(mW/mg)"):
+            way = "down" if h.get("EXO") == "-1" else "up" if h.get("EXO") == "1" else exo(T, a[:, j], c["segment"])
+            put(s, cls, raw, "dsc", T, a[:, j], instrument=h.get("INSTRUMENT", "NETZSCH"), sample=sample, raw_file=raw_file, cond={**c, "exotherm_direction": way}, **k)
+
+
+GFRP = {"GFRPs_waste": "wind turbine blade waste, glass fibre composite", "GFRP": "wind turbine blade, glass fibre composite", "GFs_Cocoon": "glass fibres with organic matter (GFs Cocoon)",
+        "GFs_General": "glass fibres with organic matter (GFs General)"}
+
+
+@adapter("blade_gfrp_tga")
+def _(s):
+    for f, n, b in books(s.sid, r"ExpDat.*csv$"):
+        code = n.removeprefix("ExpDat_").removesuffix(".csv")
+        kind = next(v for k, v in GFRP.items() if code.startswith(k))
+        gas = "air" if "air" in code else "nitrogen, then oxygen" if "N2O2" in code else "nitrogen" if "N2" in code else "not stated in the file name"
+        loose = "composite" not in kind  # these fibres lose about a quarter of their mass, so they are not bare glass
+        proteus(s, "glass fibre composite", kind, b, sample=code, raw_file=f"{f}::{n}", cond=dict(atmosphere=gas), **(dict(mix="filled_polymer", comp={"glass fibre": None, "organic matter": None}) if loose else {}))
+
+
+@adapter("pla_jute")
+def _(s):
+    d = next(iter(sheets(files(s.sid)[0]).values()))
+    for j, raw in ((1, "jute fibre grafted with octadecylamine"), (2, "jute fibre")):  # the third curve is the reagent
+        a = d.iloc[4:, [0, j]].map(num).dropna().to_numpy(float)
+        put(s, "cellulose", raw, "infrared", a[:, 0], percent(a[:, 1]), instrument="not stated", sample=str(d.iloc[3, j]), raw_file=files(s.sid)[0].name, form="fibre", cond=dict(converted_from="percent transmittance"))
+
+
+FUNGUS = {"Cp": "Coniophora puteana", "Rp": "Rhodonia placenta"}
+
+
+@adapter("wood_acetylated")
+def _(s):
+    for f in files(s.sid, "spectra"):
+        d = pd.read_csv(f, sep=";", encoding="utf-8-sig", header=None)
+        x, state = d.iloc[1:, 0].map(num).to_numpy(float), re.search(r"_(.+)\.csv", f.name)[1]
+        for j in range(1, d.shape[1]):
+            code = str(d.iloc[0, j])
+            put(s, "wood", "Scots pine wood" + ("" if state == "reference" else f", acetylated to {state} weight gain") + ", decayed by brown rot", "infrared", x, d.iloc[1:, j].map(num), instrument="not stated",
+                sample=code, raw_file=f"{f.name}#{j}", cond=dict(fungus=FUNGUS.get(code.split("-")[1], ""), position_in_stack=code.split("-")[-1], note="position 1 decays most; the mass data are in the deposit"))
+
+
+@adapter("wood_rot_nir1", "wood_rot_nir2")
+def _(s):
+    f = files(s.sid, r"NIR spectra\.csv|unprocessed")[0]
+    d = pd.read_csv(f, sep=";", encoding="utf-8-sig")
+    kinds = {}
+    if s.sid.endswith("2"):
+        ids = pd.read_csv(files(s.sid, "Identifiers")[0], sep=";", encoding="utf-8-sig")
+        kinds = dict(zip(ids["Image ID"], ids["Sample type"]))
+    nm = d.iloc[:, 0].map(num).to_numpy(float)
+    for c in d.columns[1:]:
+        kind = kinds.get(c, c.split("-")[0])
+        put(s, "wood", "Scots pine wood" + ("" if kind == "Ref" else f", heat treated at {kind.rstrip('C')} C") + ", brown rot test", "infrared_near", 1e7 / nm, d[c].map(num), instrument="near-infrared imaging", sample=c, raw_file=f.name,
+            cond=dict(converted_from="wavelength in nm", mean_of="the pixels of one image"))
+
+
+@adapter("wood_fire")
+def _(s):
+    for f, n, b in books(s.sid, r"Excell/.*csv$"):
+        code = n.split("/")[-1][:-4]
+        t = dec(b).splitlines()
+        a = np.array([[num(v.replace(",", ".")) for v in ln.split(";")] for ln in t[2:] if ";" in ln], float)
+        put(s, "wood", f"{'pine' if code[0] == 'P' else 'spruce'} wood" + (", burnt in a forest fire" if code[1] == "B" else ""), "infrared", a[:, 0], a[:, 1], instrument="PerkinElmer, diffuse reflectance", sample=code, raw_file=f"{f}::{n}",
+            cond=dict(mode="diffuse reflectance", converted_from="reflectance, by the authors' software", part="heartwood" if re.search(r"\dH", code) else "sapwood" if re.search(r"\dS ", code) else "not separated"))
+
+
+def averaged(s, cls, d, key, names, cols, x, mtype="infrared_near", conv=lambda y: y, **k):
+    """One mean spectrum for each specimen, because repeat readings of one piece are not new samples."""
+    for code, g in d.groupby(key, sort=False):
+        y = conv(g[cols].map(num).to_numpy(float).mean(0))
+        put(s, cls, names(g), mtype, x, y, sample=str(code if not isinstance(code, tuple) else "-".join(map(str, code))), **{**k, "cond": {**k.get("cond", {}), "mean_of_readings": len(g)}})
+
+
+@adapter("wood_glulam_nir")
+def _(s):
+    f = files(s.sid, "raw")[0]
+    d = pd.read_csv(f, sep="\t", encoding="latin1")
+    cols = list(d.columns[7:])
+    d["tree"] = d.iloc[:, 0].str.split().str[0].str.lower()
+    averaged(s, "wood", d, ["code", "board", "surface"], lambda g: f"{g.tree.iloc[0]} wood, board for glued laminated timber", cols, 1e7 / np.array([num(c) for c in cols]), instrument="Viavi MicroNIR", raw_file=f.name, cond=dict(converted_from="wavelength in nm"))
+
+
+@adapter("wood_waste_nir")
+def _(s):
+    for f in files(s.sid, r"Lab|Tot"):  # the third file repeats part of the second
+        d = pd.read_csv(f, sep=";", encoding="utf-8-sig")
+        cols = [c for c in d.columns if re.fullmatch(r"[\d.]+", c) and d[c].notna().any()]
+        d["piece"] = d["Sample code"].astype(str).str.replace(r"-\d+\.sam$", "", regex=True)
+        averaged(s, "wood", d[d[cols].notna().all(axis=1)], "piece", lambda g: "waste wood for particle board", cols, 1e7 / np.array([num(c) for c in cols]), instrument="Viavi MicroNIR OnSite",
+                 raw_file=f.name, cond=dict(converted_from="wavelength in nm", measured="laboratory" if "Lab" in f.name else "on site"))
+
+
+@adapter("wood_minicor")
+def _(s):
+    names = {"Beech": "beech wood", "Pine": "pine wood", "Poplar": "poplar wood", "Softwood": "softwood mix, wood"}
+    for f, n, b in books(s.sid, r"TGA\.txt$"):
+        k = n.split("-")[0]
+        proteus(s, "wood" if k in names else "straw", names.get(k, "wheat straw, " + k.replace("WheatStraw", "")), b, sample=k, raw_file=f"{f}::{n}", cond=dict(heating_rate_K_min=10.0))
+
+
+@adapter("wood_medieval")
+def _(s):
+    for f, n, b in books(s.sid, r"csv$"):
+        code = n[:-4]
+        if code.startswith("Acetone"):
+            continue  # the solvent's own residue
+        cls, raw = ("wax or natural resin", "wood tar, reference") if code.startswith("Tar") else ("wood", "medieval door, wood side") if code.endswith("wood") else (None, "medieval door, black painted side" if code.endswith("paint") else "medieval door, acetone extract")
+        put(s, cls or "wood", raw, "infrared", *xy(dec(b)), instrument="PerkinElmer Spectrum One, Golden Gate diamond ATR", sample=code, raw_file=f"{f}::{n}", cond=dict(mode="ATR"),
+            **(dict(mix="layered", comp={"wood": None, "coating, taken for tar": None}) if cls is None else {}))
+
+
+MYCELIUM = {str(i): (("Ganoderma lingzhi", "Ganoderma sessile")[i > 4], (i - 1) % 4 > 1, i % 2 == 0) for i in range(1, 9)}
+
+
+@adapter("wood_mycelium")
+def _(s):
+    def name(k):
+        fungus, lignin, glycerol = MYCELIUM[k]
+        return f"wood and {fungus} mycelium composite" + (" with 0.5 % lignin" if lignin else "") + (", glycerol treated" if glycerol else "")
+    mix = dict(mix="filled_polymer", comp={"fungal mycelium": None, "wood": None}, family="wood and bark")
+    for f, n, b in books(s.sid, r"FTIR/.*csv$|DSC_export|/TG\.xlsx$"):
+        if n.endswith("csv"):
+            t = dec(b).splitlines()
+            a = np.array([[num(v.replace(",", ".")) for v in ln.split(";")] for ln in t[2:] if ";" in ln], float)
+            put(s, "wood", name(n.split("/")[-1][0]), "infrared", a[:, 0], percent(a[:, 1]), instrument="PerkinElmer", sample=n.split("/")[-1][:-4], raw_file=f"{f}::{n}", cond=dict(converted_from="percent transmittance"), **mix)
+            continue
+        d = next(iter(sheets(io.BytesIO(b)).values()))
+        head = {str(r[0]): r for r in d.iloc[:45].values}
+        first = next(i for i in range(60) if num(d.iloc[i, 0]) == num(d.iloc[i, 0]))
+        T = d.iloc[first:, 0].map(num).to_numpy(float)
+        for j in range(1, d.shape[1]):
+            code = str(head["#IDENTITY:"][j])
+            if code[0] not in MYCELIUM:
+                continue
+            y = d.iloc[first:, j].map(num).to_numpy(float)
+            tg = "/TG" in n
+            ok = np.isfinite(y) & np.isfinite(T)
+            put(s, "wood", name(code[0]), "tga" if tg else "dsc", T[ok], y[ok], instrument=str(head["#INSTRUMENT:"][j]), sample=code, raw_file=f"{f}::{n}#{j}",
+                cond=dict(sample_mass_mg=num(head["#SAMPLE MASS /mg:"][j])) | ({} if tg else dict(segment="heating", exotherm_direction=exo(T[ok], y[ok]))), **mix)
+
+
+def origin(b):
+    """Data columns of an Origin project whose text header says CPYA: blocks of size, newline, bytes, newline."""
+    i, out = b.index(b"\n") + 1, []
+
+    def block():
+        nonlocal i
+        n = int.from_bytes(b[i:i + 4], "little")
+        d = b[i + 5:i + 5 + n]
+        i += 5 + n + (1 if n else 0)
+        return d
+    block(), block()
+    while h := block():
+        d, name = block(), re.search(rb"[\x20-\x7e]{3,}", h[0x58:])
+        block()
+        if h[0x3D] == 10:  # two bytes of type, then the number
+            v = np.frombuffer(d[:len(d) // 10 * 10], np.dtype([("t", "<i2"), ("v", "<f8")]))["v"]
+            out.append((name[0].decode() if name else "", np.where(v == v[-1], np.nan, v) if len(v) and abs(v[-1]) < 1e-299 else v))
+    return out
+
+
+@adapter("bamboo_naoh")
+def _(s):
+    for f in files(s.sid, "(FTIR|XRD)_analysis"):
+        (_, x), *rest = [c for c in origin(f.read_bytes()) if c[0].startswith("Book1_")]
+        for name, y in rest:
+            n, kind = min(len(x), len(y)), "infrared" if "FTIR" in f.name else "xrd"
+            put(s, "bamboo", "Moso bamboo, sodium hydroxide series", kind, x[:n], y[:n], instrument="not stated", sample=name, raw_file=f"{f.name}#{name}",
+                cond=dict(note="0 to 20 % sodium hydroxide; the file does not say which curve is which") | (dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka") if kind == "xrd" else dict(baseline="offset as in the file")))
+
+
+@adapter("bamboo_zno")
+def _(s):
+    for f in files(s.sid, "zip$"):
+        for n, b in members(f, r"\.(csv|txt|xls)$"):
+            coated = "RGO" in n
+            raw, k = "bamboo" + (" coated with zinc oxide and reduced graphene oxide" if coated else ""), dict(sample=n.split("/")[-1].split(".")[0], raw_file=f"{f.name}::{n}")
+            if coated:
+                k |= dict(mix="layered", comp={"bamboo": None, "ZnO": None, "reduced graphene oxide": None})
+            if "FTIR" in n:
+                x, y = xy(dec(b))
+                put(s, "bamboo", raw, "infrared", x, percent(y), instrument="not stated", cond=dict(converted_from="percent transmittance"), **k)
+            elif "XRD" in n:
+                a = np.array([v[:2] for v in ([num(q) for q in ln.split(",")] for ln in dec(b).splitlines()) if len(v) > 1 and v[0] == v[0] and v[1] == v[1]])
+                put(s, "bamboo", raw, "xrd", a[:, 0], a[:, 1], instrument="not stated", cond=dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka"), **k)
+            else:
+                d = sheets(io.BytesIO(b))["Survey"].map(num)
+                a = d.iloc[:, :3].dropna(axis=1, how="all").dropna().to_numpy(float)
+                put(s, "bamboo", raw, "xps", a[:, 0], a[:, 1], instrument="not stated", cond=dict(scan="survey"), **k)
+
+
+@adapter("lignin_organosolv")
+def _(s):
+    f = files(s.sid)[0]
+    for k, d in sheets(f).items():
+        put(s, "lignin", "organosolv lignin" + (", ball milled" if "BM" in k else ""), "infrared", *pairs(d, 3), instrument="not stated", sample=k, raw_file=f"{f.name}#{k}", form="powder")
+
+
+@adapter("lignin_kraft_fractions")
+def _(s):
+    for f, n, b in books(s.sid, r"FTIR\.dpt$"):
+        m = re.search(r"WA(\d\d)(\d\d)(I+)|WA(1000)(I)", n)
+        put(s, "lignin", "spruce kraft lignin (Indulin AT), water and acetone fraction", "infrared", *xy(dec(b)), instrument="Bruker FTIR", sample=n.split("/")[-1].split("_")[0], raw_file=f"{f}::{n}", form="powder", cond=dict(fraction=m[0] if m else "unfractionated or not stated"))
+
+
+@adapter("lignin_carbon_precursor")
+def _(s):
+    f = files(s.sid)[0]
+    d = sheets(f)
+    for j, raw in ((1, "organosolv lignin, hardwood"), (2, "modified kraft lignin, hardwood")):
+        a = d["Sheet1"].iloc[2:, [0, j]].map(num).dropna().to_numpy(float)
+        put(s, "lignin", raw, "dsc", a[:, 0], a[:, 1], unit="degC", kind="heat flow, unit as in file", instrument="not stated", sample=raw[:10], raw_file=f"{f.name}#DSC#{j}", cond=dict(segment="heating", exotherm_direction="not stated"))
+
+
+@adapter("lignin_poznan")
+def _(s):
+    for f, n, b in books(s.sid, r"dpt$"):
+        T = re.search(r"(\d+) st C", n)
+        x, y = xy(dec(b))
+        put(s, "lignin", "lignin" + (f" recovered from urea and lactic acid at {T[1]} C" if T else ", as bought"), "infrared", x, percent(100 * y), instrument="Bruker ATR", sample=n.split("/")[-1][:-6], raw_file=f"{f}::{n}", form="powder", cond=dict(mode="ATR", converted_from="transmittance"))
+
+
+@adapter("pulp_kraft")
+def _(s):
+    f = files(s.sid)[0]
+    d = sheets(f)["raw"]
+    x = 1e7 / d.iloc[1, 1:].map(num).to_numpy(float)
+    d = d.iloc[2:].copy()
+    d["pulp"] = d.iloc[:, 0].astype(str).str.replace(r"\.\d+$", "", regex=True)
+    averaged(s, "cellulose", d, "pulp", lambda g: ("birch" if re.match(r"\d+B|B", g.pulp.iloc[0]) else "conifer") + " pulp, bleached kraft", list(d.columns[1:-1]), x, instrument="not stated", raw_file=f.name, conv=percent,
+             cond=dict(converted_from="percent reflectance, wavelength in nm"))
+
+
+# ================================================================ second round: rubber, collagen, keratin, silk and wool from university archives
+@adapter("rubber_carbon_fabric")
+def _(s):
+    for f, n, b in books(s.sid, r"TGA/Jute in"):
+        a = next(iter(sheets(io.BytesIO(b)).values())).map(num).to_numpy(float)
+        put(s, "cellulose", "jute fabric", "tga", a[:, 1], a[:, 3], instrument="not stated", sample=n.split("/")[-1][:-5], raw_file=f"{f}::{n}", form="fabric", cond=dict(atmosphere="air" if "Air" in n else "nitrogen", start_mass_mg=float(a[0, 2])))
+
+
+@adapter("wood_nir_ningbo")
+def _(s):
+    f = files(s.sid)[0]
+    d = next(iter(sheets(f).values()))
+    x = d.iloc[0, 1:].map(num).to_numpy(float)
+    for i in range(1, len(d)):
+        put(s, "wood", "wood powder, species not named in the file", "infrared_near", x, d.iloc[i, 1:].map(num), instrument="Thermo Nicolet Nexus 670", sample=str(d.iloc[i, 0]), raw_file=f.name, form="powder",
+            cond=dict(mode="diffuse reflectance", mean_of_readings=5, note="bark, heartwood and sapwood; the file gives codes only"))
+
+
+HIDE = {"Pickled collagen": ("leather", "hide collagen, pickled, before tanning"), "HAc-ZA-TL": ("leather", "leather tanned with zeolite"), "CSHAc-ZA-TL": ("leather", "leather tanned with zeolite and chitosan")}
+
+
+@adapter("hide_tanning_scidb")
+def _(s):
+    for f, kind in ((files(s.sid, "ftir")[0], "infrared"), (files(s.sid, "XRD")[0], "xrd")):
+        order = ["ZA", "HAc-ZA", "CS", "CSHAc-ZA", "Pickled collagen", "HAc-ZA-TL", "CSHAc-ZA-TL"] if kind == "infrared" else ["Pickled collagen", "HAc-ZA-TL", "CSHAc-ZA-TL", "ZA", "HAc-ZA", "CS", "CSHAc-ZA"]
+        a = np.array([v[:8] for v in ([num(q) for q in ln.split("\t")] for ln in f.read_text("utf-8").splitlines()) if len(v) >= 8 and all(q == q for q in v[:8])])
+        for j, code in enumerate(order, 1):
+            if code not in HIDE:
+                continue  # zeolite, chitosan and their mixtures belong elsewhere
+            cls, raw = HIDE[code]
+            put(s, cls, raw, kind, a[:, 0], percent(a[:, j]) if kind == "infrared" else a[:, j], instrument="PerkinElmer Spectrum 100" if kind == "infrared" else "Bruker D8", sample=code, raw_file=f"{f.name}#{j}",
+                cond=dict(converted_from="percent transmittance") if kind == "infrared" else dict(diffraction_type="powder", radiation="Cu Ka", wavelength_A=1.5406))
+
+
+@adapter("collagen_bovine_ftir", "collagen_fish_ftir")
+def _(s):
+    fish = "fish" in s.sid
+    for f, n, b in books(s.sid, r"dpt$"):
+        code = n.split("/")[-1].removesuffix(".dpt")
+        if code.startswith("uniepalniacz"):
+            continue  # "flame retardant": not one of the study's samples
+        put(s, "collagen or gelatin", "collagen or gelatin, " + ("fish" if fish else "bovine or porcine"), "infrared", *xy(dec(b)), instrument="Bruker FTIR", sample=code, raw_file=f"{f}::{n}",
+            cond=dict(note="Z: isolated in the study, K: bought collagen or gelatin, as far as the names tell; the deposit has no key"))
+
+
+@adapter("collagen_bovine_thermal", "collagen_fish_thermal")
+def _(s):
+    raw = "collagen or gelatin, " + ("fish" if "fish" in s.sid else "bovine or porcine")
+    inner = [(f, n, b) for f, n, b in books(s.sid, r"zip$|_TG\.txt$|DSC_.*ExpDat.*txt$")]
+    for f, n, b in inner:
+        for m, c in ([(n, b)] if n.endswith("txt") else members(io.BytesIO(b), r"_TG\.txt$|DSC_.*ExpDat.*txt$")):
+            proteus(s, "collagen or gelatin", raw, c, sample=re.search(r"S[zZ]?M_(.+?)(-\d)?(_TG)?\.txt", m)[1], raw_file=f"{f}::{m}")
+
+
+KI = {"P": "pepsin", "S": "subtilisin", "C": "chymotrypsin", "T": "trypsin"}
+
+
+@adapter("keratin_gdansk")
+def _(s):
+    def name(c):
+        return "chicken feather, cleaned" if "feather" in c.lower() else "keratin from chicken feather" + (f", cut with {KI[c[-1]]}" if "-" in c else "")
+    for f, n, b in books(s.sid, r"(DSC|TGA)/.*txt$|xlsx$"):
+        code = n.split("/")[-1].split(".")[0]
+        if n.endswith("txt"):
+            a = np.array([v for v in ([num(q.replace(",", ".")) for q in ln.split()] for ln in dec(b).splitlines()) if len(v) in (4, 5) and all(q == q for q in v)])
+            if "TGA" in n:
+                a = a[a[:, 3] < 895]  # the weight drops in one step at 900 C, where the gas seems to change
+                put(s, "keratin (wool, hair, feather)", name(code), "tga", a[:, 3], 100 * a[:, 2] / a[0, 2], instrument="Mettler Toledo (format)", sample=code, raw_file=f"{f}::{n}", form="powder", cond=dict(start_mass_mg=float(a[0, 2]), heating_rate_K_min=10.0))
+            else:
+                for seg, i, rate in ramps(a[:, 3], a[:, 2], a[:, 1] / 60):
+                    put(s, "keratin (wool, hair, feather)", name(code), "dsc", a[i, 3], a[i, 2], kind="heat flow mW", instrument="Mettler Toledo (format)", sample=code, raw_file=f"{f}::{n}", form="powder",
+                        cond={"segment": seg, "exotherm_direction": "up", f"{seg}_rate_K_min": round(rate, 1), "note": "sample mass not in the file"})
+            continue
+        for k, d in sheets(io.BytesIO(b)).items():
+            if "FT-IR" in n:
+                for j in range(0, d.shape[1], 2):
+                    c = str(d.iloc[0, j]).strip()
+                    put(s, "keratin (wool, hair, feather)", name(c), "infrared", *pairs(d, 2, j), instrument="Bruker ATR", sample=c, raw_file=f"{f}::{n}#{j}", form="powder", cond=dict(mode="ATR"))
+            else:
+                t = [str(v).split(",") for v in d.iloc[:, 0]]
+                a = np.array([[num(v[0]), num(v[1])] for v in t if len(v) >= 2 and num(v[0]) == num(v[0]) and num(v[1]) == num(v[1])]) if any(len(v) >= 2 and num(v[0]) == num(v[0]) for v in t) else d.iloc[:, :2].map(num).dropna().to_numpy(float)
+                c = k.replace("XRD ", "").replace("feathers", "feather")
+                put(s, "keratin (wool, hair, feather)", name(c), "xrd", a[:, 0], a[:, 1], instrument="PANalytical X'Pert Pro", sample=c, raw_file=f"{f}::{n}#{k}", form="powder", cond=dict(diffraction_type="powder", radiation="Cu Ka", wavelength_A=1.5406))
+
+
+@adapter("hair_yarn_leeds")
+def _(s):
+    f = files(s.sid, "xlsx")[0]
+    d = sheets(f)["Figure 8"]
+    for j, raw in enumerate(("merino wool yarn", "merino wool yarn, treated with sodium bisulfite", "cashmere yarn", "cashmere yarn, treated with sodium bisulfite"), 1):
+        a = d.iloc[1:, [0, j]].map(num).dropna().to_numpy(float)
+        put(s, "keratin (wool, hair, feather)", raw, "infrared", a[:, 0], percent(a[:, 1]), instrument="not stated", sample=str(d.iloc[0, j]).strip(), raw_file=f"{f.name}#Figure 8#{j}", form="yarn", cond=dict(converted_from="percent transmittance"))
+
+
+@adapter("hemp_wool_leeds")
+def _(s):
+    f = files(s.sid, "xlsx")[0]
+    d = sheets(f)["Fig. 4"]
+    for j in range(2, 9):
+        a = d.iloc[4:, [1, j]].map(num).dropna().to_numpy(float)
+        t = str(d.iloc[2, j]).strip()
+        put(s, "cellulose", "hemp and wool blended yarn" + ("" if "Raw" in t else f", partly dissolved in an ionic liquid at {t}"), "xrd", a[:, 0], a[:, 1], instrument="not stated", sample=t, raw_file=f"{f.name}#Fig. 4#{j}", form="yarn", mix="textile_blend",
+            comp={"hemp": None, "wool": None}, cond=dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka"))
+
+
+@adapter("silk_cellulose_leeds1", "silk_cellulose_leeds2")
+def _(s):
+    f = files(s.sid, "xlsx")[0]
+    d = sheets(f)
+
+    def add(silk, kind, x, y, where, cotton=None, **k):
+        raw = "cotton fibre" if silk is None else "cellulose film" if silk == 0 else "silk fibroin film" if silk == 100 else f"silk fibroin and cellulose film, {silk:.3g} % silk"
+        mixed = silk not in (None, 0, 100) or cotton
+        put(s, "silk" if silk == 100 else "cellulose", raw + (f", with {cotton:.3g} % cotton fibre" if cotton else ""), kind, x, y, instrument="not stated", sample=where, raw_file=f"{f.name}#{where}", form="fibre" if silk is None else "film",
+            **(dict(mix="polymer_blend", comp={"silk": round(silk, 2), "cellulose": round(100 - silk, 2)}) if mixed else {}), **k)
+    rad = dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka")
+    if s.sid.endswith("1"):
+        t, r = d["Figure 5a"], d["Figure S5a"]
+        for j in range(1, 14, 2):
+            a = t.iloc[4:, [j, j + 1]].map(num).dropna().to_numpy(float)
+            add(num(t.iloc[0, j]), "tga", a[:, 0], a[:, 1] * (100 if a[:, 1].max() < 2 else 1), f"Figure 5a, {j}")
+        for j in range(1, 11):
+            a = r.iloc[4:, [0, j]].map(num).dropna().to_numpy(float)
+            w = num(r.iloc[0, j])
+            add(w if w == w else None, "xrd", a[:, 0], a[:, 1], f"Figure S5a, {j}", cond=rad)
+    else:
+        for k, silk in (("Figure 3a", None), ("Figure S5", None)):
+            r = d[k]
+            for j in range(1, r.shape[1]):
+                w = re.match(r"\s*(\d+) wt", str(r.iloc[2 if k == "Figure 3a" else 2, j]))
+                a = r.iloc[4:, [0, j]].map(num).dropna().to_numpy(float)
+                if w and len(a) > 20:
+                    add(10 if k == "Figure 3a" else 0, "xrd", a[:, 0], a[:, 1], f"{k}, {j}", cotton=num(w[1]) or None, cond=rad)
+
+
+HEMP = {"raw": "hemp fibre", "raw hemp": "hemp fibre", "chopped": "hemp fibre, chopped", "raw (rinsed)": "hemp fibre, rinsed", "nanocellulose": "nanocellulose from hemp"}
+
+
+@adapter("hemp_nanocellulose")
+def _(s):
+    def name(c):
+        c = c.strip().lower()
+        return HEMP.get(c, f"hemp fibre, {c.removesuffix(' (1)').removesuffix(' (2)')} treated")
+    k = dict(instrument="not stated")
+    f = files(s.sid, "TGA")[0]
+    d = next(iter(sheets(f).values()))
+    for j in range(1, d.shape[1], 4):
+        put(s, "cellulose", name(str(d.iloc[0, j])), "tga", *pairs(d, 3, j - 1), sample=str(d.iloc[0, j]).strip(), raw_file=f"{f.name}#{j}", **k)
+    f = files(s.sid, "FTIR")[0]
+    d = pd.read_csv(f, header=None, low_memory=False)
+    for j in range(2, 18, 3):
+        put(s, "cellulose", name(str(d.iloc[2, j])), "infrared", *pairs(d, 3, j - 2), sample=str(d.iloc[2, j]).strip(), raw_file=f"{f.name}#{j}", **k)
+    f = files(s.sid, "XRD")[0]
+    d = next(iter(sheets(f).values()))
+    for j in range(2, d.shape[1], 3):
+        put(s, "cellulose", name(str(d.iloc[2, j])), "xrd", *pairs(d, 3, j - 2), sample=str(d.iloc[2, j]).strip(), raw_file=f"{f.name}#{j}", cond=dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka", background="subtracted") | (dict(note="a strong line near 26 degrees, absent from every other hemp pattern, is not cellulose") if j == 2 else {}), **k)
+
+
+@adapter("silk_weighted")
+def _(s):
+    for f, kind in ((files(s.sid, "FTIR")[0], "infrared"), (files(s.sid, "XRD")[0], "xrd")):
+        d = pd.read_csv(f, encoding="latin1").map(num)
+        for c in d.columns[1:]:
+            passes = "" if c == "NW" else f", weighted with tin in {c[0]} passes"
+            put(s, "silk", "silk fabric" + passes, kind, d.iloc[:, 0], d[c], instrument="not stated", sample=c, raw_file=f.name, form="fabric", cond=dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka") if kind == "xrd" else {},
+                **(dict(mix="filled_polymer", comp={"silk": None, "tin compounds": None}) if passes else {}))
+
+
+@adapter("leather_vasa2")
+def _(s):
+    # the other spectra are of salts taken off the leather; the report lists these two as leather without salt
+    for f, n, b in ((f.name, n, b) for f in files(s.sid, "FTIR") for n, b in members(f, r"/(66103|66104|66102_repeat leather01)\.sp$")):
+        x, y, unit = sp(b)
+        put(s, "leather", "leather from the ship Vasa, before 1628", "infrared", x, percent(y) if np.nanmax(y) > 5 else y, instrument="PerkinElmer Spotlight 200, diamond cell", sample=n.split("/")[-1][:-3], raw_file=f"{f}::{n}", form="fragment",
+            basis="expert_assignment", cond=dict(mode="transmission", unit_in_file=unit))
+
+
+FIBRE = {"Cotton": "cotton", "Polyester": "polyester", "Viscose": "viscose", "Lyocell": "lyocell", "Modacrylic": "modacrylic", "Polyacrylic": "polyacrylonitrile", "Polyamide": "polyamide", "Wool": "wool", "Carbon fibre": "carbon fibre", "Polyurethane": "polyurethane", "Elastane": "elastane"}
+
+
+@adapter("textiles_workwear_nir")
+def _(s):
+    truth = pd.read_csv(files(s.sid, "ground")[0], sep=";").set_index("Label")
+    f = files(s.sid, "swir_mean_spectra\\.csv")[0]
+    d = pd.read_csv(f, sep=";").set_index("Label")
+    x = 1e7 / np.array([num(c) for c in d.columns])
+    for c, y in d.iterrows():
+        t = truth.loc[c]
+        if str(t.iloc[0]).startswith("unknown"):
+            continue
+        comp = {FIBRE[k.removesuffix(" [%]")]: float(v) for k, v in t.items() if k.endswith("[%]") and v == v}
+        k = dict(mix="textile_blend", comp=comp) if len(comp) > 1 else {}
+        main = max(comp, key=comp.get)
+        put(s, {"cotton": "cellulose", "polyester": "PET"}.get(main, "other polymer"), "workwear textile, " + " / ".join(f"{v:g} % {n}" for n, v in comp.items()), "infrared_near", x, percent(100 * y.to_numpy(float)), instrument="SWIR hyperspectral camera",
+            sample=c, raw_file=f.name, form="textile", family="polymer", cond=dict(converted_from="reflectance, wavelength in nm", mean_of="the pixels of one region", colour=str(t["Color"]), outlier_in_the_authors_own_test=str(t.iloc[0]) == "outlier"), **k)
+
+
+@adapter("epoxy_pes_scidb")
+def _(s):
+    for f in files(s.sid, "zip$"):
+        for n, b in members(f, r"Date[25]\.xlsx$"):
+            d = next(iter(sheets(io.BytesIO(b)).values()))
+            tg = n.endswith("5.xlsx")
+            for j in range(0, d.shape[1], 3 if tg else 2):
+                c = str(d.iloc[0, j])
+                part = num(c.removesuffix("phr")) if c.endswith("phr") else None
+                a = d.iloc[2 if tg else 1:, [j, j + (2 if tg else 1)]].map(num).dropna().to_numpy(float)
+                if part is None and c != "PES-C" and c != "E51":
+                    continue  # DETDA is the hardener, a small molecule
+                raw = "polyethersulfone with cardo groups [PES-C]" if c == "PES-C" else "E51 epoxy resin, not cured" if c == "E51" else "epoxy E51 cured with DETDA" + (f", with {part:g} parts PES-C per 100 of resin" if part else "")
+                k = dict(mix="polymer_blend", comp={"epoxy": None, "polyethersulfone": None}) if part else {}
+                put(s, "other polymer" if c == "PES-C" else "epoxy", raw, "tga" if tg else "infrared", a[:, 0], a[:, 1] if tg else percent(100 * a[:, 1]), family="polymer", instrument="NETZSCH" if tg else "not stated", sample=c, raw_file=f"{f.name}::{n.split('/')[-1]}#{j}",
+                    cond={} if tg else dict(converted_from="transmittance"), **k)
+
+
+@adapter("wood_pine_raman")
+def _(s):
+    f = files(s.sid, "Native")[0]
+    x = np.array([num(v) for v in files(s.sid, "wavenumbers")[0].read_text().splitlines() if v.strip() and v[0] != "#"])
+    side, blocks = 175, f.read_text().split("# wavenumber")[1:]  # one picture of 175 x 175 counts for every wavenumber
+    if len(blocks) != len(x):
+        raise ValueError("pictures and wavenumbers do not match")
+    cube = np.stack([np.fromstring(b.split("\n", 1)[1].replace("\n", ","), sep=",", dtype="f4")[:side * side].reshape(side, side) for b in blocks], axis=-1)
+    for i in range(5):
+        for j in range(5):
+            put(s, "wood", "Scots pine wood, microtome section", "raman", x, cube[i * side // 5:(i + 1) * side // 5, j * side // 5:(j + 1) * side // 5].reshape(-1, len(x)).mean(0), instrument="Raman microscope (map)", sample=f"field {i}{j}", raw_file=f.name,
+                cond=dict(mean_of=f"one 25th of a map of {side} x {side} points: cell wall and empty lumen together", note="all 25 come from one section"))
+
+
+HF = {"HF": "hemp fibre", "HF-OH": "hemp fibre, alkali treated", "HF-CHO": "hemp fibre, oxidised with periodate", "HF-NH2": "hemp fibre, aminated", "HF-GTA": "hemp fibre, grafted with quaternary ammonium"}
+
+
+@adapter("hemp_antibacterial")
+def _(s):
+    f = files(s.sid)[0]
+    d = sheets(f)
+    for k, kind, step, first in (("Fig.6", "infrared", 2, 3), ("Fig. 8", "xps", 2, 3), ("Fig. 9", "xrd", 2, 3), ("Fig.10", "tga", 4, 2)):
+        t = d[k]
+        for j in range(1, t.shape[1], step):
+            c = str(t.iloc[0 if kind in ("xps", "tga") else 1, j])
+            x, y = pairs(t, first, j)
+            put(s, "cellulose", HF[c], kind, x, percent(y) if kind == "infrared" else y, instrument="not stated", sample=c, raw_file=f"{f.name[:40]}#{k}#{j}", form="fibre",
+                cond=dict(infrared=dict(converted_from="percent transmittance"), xps=dict(scan="survey"), tga={}, xrd=dict(diffraction_type="powder", radiation="not stated, assumed Cu Ka"))[kind])
+
+
+@adapter("jute_geotextile")
+def _(s):
+    for f in files(s.sid, "csv$"):
+        x, y = xy(dec(f.read_bytes()))
+        treated = "UN" not in f.name
+        put(s, "natural fibre composite" if treated else "cellulose", "jute" + (" fabric composite, treated with unsaturated polyester resin" if treated else " geotextile fabric"), "infrared", x, percent(y), instrument="not stated", sample=f.stem, raw_file=f.name, form="fabric",
+            cond=dict(converted_from="percent transmittance"))
+
+
+@adapter("textiles_archaeological")
+def _(s):
+    for f, n, b in books(s.sid, r"Raw Spectra/.*txt$"):  # the corrected spectra are the same measurements
+        c = n.split("/")[-1][:2]
+        put(s, "cellulose", "archaeological textile, cellulose fibre, about 5,000 years old", "infrared", *xy(dec(b)), instrument="not stated", sample=c, raw_file=f"{f}::{n}", form="textile", basis="expert_assignment")
+
+
+@adapter("plastics_tga_gdansk")
+def _(s):
+    # not a soft material: five common plastics, asked for by the plastics search and readable with the same Origin reader
+    f = files(s.sid)[0]
+    c = dict(origin(f.read_bytes()))
+    for p in ("HDPE", "LDPE", "PET", "PP", "PS"):
+        put(s, p, p, "tga", c[p + "_A"], c[p + "_C"], family="polymer", instrument="NETZSCH TG 209F3", sample=p, raw_file=f"{f.name}#{p}", cond=dict(atmosphere="argon", heating_rate_K_min=10.0))
+
+
 # ================================================================ dynamic mechanical analysis: outside the corpus, in the format of techniques/dma.parquet
 def dma():
     out = []
@@ -773,6 +1330,13 @@ def dma():
         a = np.array(a)
         blk = "PS-b" in f.name
         one("myrcene_vitrimer", f.stem, a[:, 0], a[:, 1], a[:, 2], ("styrene block " if blk else "styrene statistical ") + "copolymer with myrcene and acrylic acid, crosslinked", "other polymer", "polymer", "McGill (Maric)", "1 Hz" + (", recycled four times" if "ecycled" in f.name else ""))
+    for z in files("epoxy_pes_scidb", "zip$"):
+        for n, b in members(z, r"Date3\.xlsx$"):
+            d = next(iter(sheets(io.BytesIO(b)).values()))
+            for j in range(0, d.shape[1] - 6, 8):
+                a = d.iloc[3:, [j + 2, j + 6, j + 5]].map(num).to_numpy(float)
+                part = num(str(d.iloc[0, j]).removesuffix("phr"))
+                one("epoxy_pes_scidb", str(d.iloc[0, j]), *a.T, "epoxy E51 cured with DETDA" + (f", with {part:g} parts polyethersulfone per 100 of resin" if part else ""), "mixture" if part else "epoxy", "polymer", "epoxy toughening study, China", "12.57 rad/s (2 Hz)")
     return pd.DataFrame(out)
 
 

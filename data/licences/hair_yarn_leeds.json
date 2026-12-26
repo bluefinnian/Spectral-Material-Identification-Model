@@ -1,0 +1,229 @@
+{
+ "data": {
+  "id": "10.5518/1620",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.5518/1620",
+   "prefix": "10.5518",
+   "suffix": "1620",
+   "identifiers": [],
+   "alternateIdentifiers": [],
+   "creators": [
+    {
+     "name": "Alghamdi, Amjad",
+     "nameType": "Personal",
+     "givenName": "Amjad",
+     "familyName": "Alghamdi",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0009-0006-2826-5002",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    },
+    {
+     "name": "Hine, Peter J.",
+     "nameType": "Personal",
+     "givenName": "Peter J.",
+     "familyName": "Hine",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Ries, Michael",
+     "nameType": "Personal",
+     "givenName": "Michael",
+     "familyName": "Ries",
+     "affiliation": [
+      "University of Leeds"
+     ],
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org",
+       "nameIdentifier": "https://orcid.org/0000-0002-8050-3200",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ]
+    }
+   ],
+   "titles": [
+    {
+     "lang": "en",
+     "title": "Data for Dissolution of Different Animal Hair Yarn in 1-Ethyl-3-methylimidazolium Acetate",
+     "titleType": null
+    }
+   ],
+   "publisher": "University of Leeds",
+   "container": {},
+   "publicationYear": 2025,
+   "subjects": [
+    {
+     "subject": "FOS: Materials engineering",
+     "schemeUri": "https://web-archive.oecd.org/2012-06-15/138575-38235147.pdf",
+     "subjectScheme": "Fields of Science and Technology (FOS)",
+     "classificationCode": "2.5"
+    },
+    {
+     "subject": "Yarn--Testing",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst01182525"
+    },
+    {
+     "subject": "Ionic solutions",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst00978618"
+    },
+    {
+     "subject": "Dissolution (Chemistry)",
+     "schemeUri": "https://fast.oclc.org/searchfast/",
+     "subjectScheme": "Faceted Application of Subject Terminology (FAST)",
+     "classificationCode": "fst01893515"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2025",
+     "dateType": "Issued",
+     "dateInformation": null
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "data set",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://doi.org/10.1021/acsomega.5c03000",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "DOI",
+     "relatedMetadataScheme": null
+    },
+    {
+     "schemeUri": null,
+     "schemeType": null,
+     "relationType": "IsReferencedBy",
+     "relatedIdentifier": "https://eprints.whiterose.ac.uk/id/eprint/227201/",
+     "resourceTypeGeneral": "JournalArticle",
+     "relatedIdentifierType": "URL",
+     "relatedMetadataScheme": null
+    }
+   ],
+   "relatedItems": [],
+   "sizes": [
+    "2 MB"
+   ],
+   "formats": [
+    "text/plain",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+   ],
+   "version": null,
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    }
+   ],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "The partial dissolution of cashmere and merino wool yarns in the ionic liquid 1-ethyl-3-methylimidazolium acetate was studied, both with and without pretreatment of the yarns using sodium bisulfite. The cross-sections of both yarn fibers were analyzed using optical microscopy for different dissolution times and temperatures. It was found that the dissolution of cashmere yarn (CY) and merino wool yarn (WY) has two competing processes, one rate limited by disulfide bonds and the other rate limited by hydrogen bonds. The yarn dissolution obeyed time-temperature superposition. From this, two activation energies for each yarn were obtained, one with respect to low temperature (LT) and one for high temperature (HT), ECY LT = 110 ± 12 kJ/mol, ECY HT = 61 ± 6 kJ/mol, EWY LT = 124 ± 14 kJ/mol and EWY HT = 35 ± 1 kJ/mol. The crossover temperature between the low and high temperature regimes was found to be 70°C. The reducing agent (sodium bisulfite) was used to cleave the disulfide bonds in CY and WY. FTIR spectroscopy provided evidence that the disulfide bonds were in fact cleaved during this pretreatment. A single linear regime (instead of two) was found on the Arrhenius graphs of the pretreated cashmere (PCY) and the pretreated merino wool yarn (PWY), strongly confirming our hypothesis that at low temperatures the disulfide bonds determined the rate of dissolution. The subsequent dissolution activation energies were found to be reduced from the low temperature activation energies for the CY and WY, with their values being EPCY = 62 ± 4 kJ/mol and EPWY = 66 ± 3 kJ/mol respectively. With further analysis, the self-diffusion coefficient of [C2mim][OAc] for the CY, PWY and PCY dissolution systems were quantified, and compared to the self-diffusion coefficient of pure [C2mim][OAc] measured using NMR.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTUxOC8xNjIwPC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5BbGdoYW1kaSwgQW1qYWQ8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFtamFkPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFsZ2hhbWRpPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnIj5odHRwczovL29yY2lkLm9yZy8wMDA5LTAwMDYtMjgyNi01MDAyPC9uYW1lSWRlbnRpZmllcj4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIExlZWRzPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5IaW5lLCBQZXRlciBKLjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+UGV0ZXIgSi48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+SGluZTwvZmFtaWx5TmFtZT4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAyNG1yeGQzMyIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5Vbml2ZXJzaXR5IG9mIExlZWRzPC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5SaWVzLCBNaWNoYWVsPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NaWNoYWVsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJpZXM8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmciPmh0dHBzOi8vb3JjaWQub3JnLzAwMDAtMDAwMi04MDUwLTMyMDA8L25hbWVJZGVudGlmaWVyPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDI0bXJ4ZDMzIiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZSB4bWw6bGFuZz0iZW4iPkRhdGEgZm9yIERpc3NvbHV0aW9uIG9mIERpZmZlcmVudCBBbmltYWwgSGFpciBZYXJuIGluIDEtRXRoeWwtMy1tZXRoeWxpbWlkYXpvbGl1bSBBY2V0YXRlPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyIHB1Ymxpc2hlcklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wMjRtcnhkMzMiIHB1Ymxpc2hlcklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPlVuaXZlcnNpdHkgb2YgTGVlZHM8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjU8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPmRhdGEgc2V0PC9yZXNvdXJjZVR5cGU+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiIHNjaGVtZVVSST0iaHR0cHM6Ly93ZWItYXJjaGl2ZS5vZWNkLm9yZy8yMDEyLTA2LTE1LzEzODU3NS0zODIzNTE0Ny5wZGYiIGNsYXNzaWZpY2F0aW9uQ29kZT0iMi41Ij5GT1M6IE1hdGVyaWFscyBlbmdpbmVlcmluZzwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZhY2V0ZWQgQXBwbGljYXRpb24gb2YgU3ViamVjdCBUZXJtaW5vbG9neSAoRkFTVCkiIHNjaGVtZVVSST0iaHR0cHM6Ly9mYXN0Lm9jbGMub3JnL3NlYXJjaGZhc3QvIiBjbGFzc2lmaWNhdGlvbkNvZGU9ImZzdDAxMTgyNTI1Ij5ZYXJuLS1UZXN0aW5nPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmFjZXRlZCBBcHBsaWNhdGlvbiBvZiBTdWJqZWN0IFRlcm1pbm9sb2d5IChGQVNUKSIgc2NoZW1lVVJJPSJodHRwczovL2Zhc3Qub2NsYy5vcmcvc2VhcmNoZmFzdC8iIGNsYXNzaWZpY2F0aW9uQ29kZT0iZnN0MDA5Nzg2MTgiPklvbmljIHNvbHV0aW9uczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZhY2V0ZWQgQXBwbGljYXRpb24gb2YgU3ViamVjdCBUZXJtaW5vbG9neSAoRkFTVCkiIHNjaGVtZVVSST0iaHR0cHM6Ly9mYXN0Lm9jbGMub3JnL3NlYXJjaGZhc3QvIiBjbGFzc2lmaWNhdGlvbkNvZGU9ImZzdDAxODkzNTE1Ij5EaXNzb2x1dGlvbiAoQ2hlbWlzdHJ5KTwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJJc3N1ZWQiPjIwMjU8L2RhdGU+CiAgPC9kYXRlcz4KICA8bGFuZ3VhZ2U+ZW48L2xhbmd1YWdlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNSZWZlcmVuY2VkQnkiIHJlc291cmNlVHlwZUdlbmVyYWw9IkpvdXJuYWxBcnRpY2xlIj5odHRwczovL2RvaS5vcmcvMTAuMTAyMS9hY3NvbWVnYS41YzAzMDAwPC9yZWxhdGVkSWRlbnRpZmllcj4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IlVSTCIgcmVsYXRpb25UeXBlPSJJc1JlZmVyZW5jZWRCeSIgcmVzb3VyY2VUeXBlR2VuZXJhbD0iSm91cm5hbEFydGljbGUiPmh0dHBzOi8vZXByaW50cy53aGl0ZXJvc2UuYWMudWsvaWQvZXByaW50LzIyNzIwMS88L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDxzaXplcz4KICAgIDxzaXplPjIgTUI8L3NpemU+CiAgPC9zaXplcz4KICA8Zm9ybWF0cz4KICAgIDxmb3JtYXQ+dGV4dC9wbGFpbjwvZm9ybWF0PgogICAgPGZvcm1hdD5hcHBsaWNhdGlvbi92bmQub3BlbnhtbGZvcm1hdHMtb2ZmaWNlZG9jdW1lbnQuc3ByZWFkc2hlZXRtbC5zaGVldDwvZm9ybWF0PgogIDwvZm9ybWF0cz4KICA8dmVyc2lvbi8+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LzQuMC9sZWdhbGNvZGUiPkNyZWF0aXZlIENvbW1vbnMgQXR0cmlidXRpb24gNC4wIEludGVybmF0aW9uYWw8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiB4bWw6bGFuZz0iZW4iIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPlRoZSBwYXJ0aWFsIGRpc3NvbHV0aW9uIG9mIGNhc2htZXJlIGFuZCBtZXJpbm8gd29vbCB5YXJucyBpbiB0aGUgaW9uaWMgbGlxdWlkIDEtZXRoeWwtMy1tZXRoeWxpbWlkYXpvbGl1bSBhY2V0YXRlIHdhcyBzdHVkaWVkLCBib3RoIHdpdGggYW5kIHdpdGhvdXQgcHJldHJlYXRtZW50IG9mIHRoZSB5YXJucyB1c2luZyBzb2RpdW0gYmlzdWxmaXRlLiBUaGUgY3Jvc3Mtc2VjdGlvbnMgb2YgYm90aCB5YXJuIGZpYmVycyB3ZXJlIGFuYWx5emVkIHVzaW5nIG9wdGljYWwgbWljcm9zY29weSBmb3IgZGlmZmVyZW50IGRpc3NvbHV0aW9uIHRpbWVzIGFuZCB0ZW1wZXJhdHVyZXMuIEl0IHdhcyBmb3VuZCB0aGF0IHRoZSBkaXNzb2x1dGlvbiBvZiBjYXNobWVyZSB5YXJuIChDWSkgYW5kIG1lcmlubyB3b29sIHlhcm4gKFdZKSBoYXMgdHdvIGNvbXBldGluZyBwcm9jZXNzZXMsIG9uZSByYXRlIGxpbWl0ZWQgYnkgZGlzdWxmaWRlIGJvbmRzIGFuZCB0aGUgb3RoZXIgcmF0ZSBsaW1pdGVkIGJ5IGh5ZHJvZ2VuIGJvbmRzLiBUaGUgeWFybiBkaXNzb2x1dGlvbiBvYmV5ZWQgdGltZS10ZW1wZXJhdHVyZSBzdXBlcnBvc2l0aW9uLiBGcm9tIHRoaXMsIHR3byBhY3RpdmF0aW9uIGVuZXJnaWVzIGZvciBlYWNoIHlhcm4gd2VyZSBvYnRhaW5lZCwgb25lIHdpdGggcmVzcGVjdCB0byBsb3cgdGVtcGVyYXR1cmUgKExUKSBhbmQgb25lIGZvciBoaWdoIHRlbXBlcmF0dXJlIChIVCksIEVDWSBMVCA9IDExMCDCsSAxMiBrSi9tb2wsIEVDWSBIVCA9IDYxIMKxIDYga0ovbW9sLCBFV1kgTFQgPSAxMjQgwrEgMTQga0ovbW9sIGFuZCBFV1kgSFQgPSAzNSDCsSAxIGtKL21vbC4gVGhlIGNyb3Nzb3ZlciB0ZW1wZXJhdHVyZSBiZXR3ZWVuIHRoZSBsb3cgYW5kIGhpZ2ggdGVtcGVyYXR1cmUgcmVnaW1lcyB3YXMgZm91bmQgdG8gYmUgNzDCsEMuIFRoZSByZWR1Y2luZyBhZ2VudCAoc29kaXVtIGJpc3VsZml0ZSkgd2FzIHVzZWQgdG8gY2xlYXZlIHRoZSBkaXN1bGZpZGUgYm9uZHMgaW4gQ1kgYW5kIFdZLiBGVElSIHNwZWN0cm9zY29weSBwcm92aWRlZCBldmlkZW5jZSB0aGF0IHRoZSBkaXN1bGZpZGUgYm9uZHMgd2VyZSBpbiBmYWN0IGNsZWF2ZWQgZHVyaW5nIHRoaXMgcHJldHJlYXRtZW50LiBBIHNpbmdsZSBsaW5lYXIgcmVnaW1lIChpbnN0ZWFkIG9mIHR3bykgd2FzIGZvdW5kIG9uIHRoZSBBcnJoZW5pdXMgZ3JhcGhzIG9mIHRoZSBwcmV0cmVhdGVkIGNhc2htZXJlIChQQ1kpIGFuZCB0aGUgcHJldHJlYXRlZCBtZXJpbm8gd29vbCB5YXJuIChQV1kpLCBzdHJvbmdseSBjb25maXJtaW5nIG91ciBoeXBvdGhlc2lzIHRoYXQgYXQgbG93IHRlbXBlcmF0dXJlcyB0aGUgZGlzdWxmaWRlIGJvbmRzIGRldGVybWluZWQgdGhlIHJhdGUgb2YgZGlzc29sdXRpb24uIFRoZSBzdWJzZXF1ZW50IGRpc3NvbHV0aW9uIGFjdGl2YXRpb24gZW5lcmdpZXMgd2VyZSBmb3VuZCB0byBiZSByZWR1Y2VkIGZyb20gdGhlIGxvdyB0ZW1wZXJhdHVyZSBhY3RpdmF0aW9uIGVuZXJnaWVzIGZvciB0aGUgQ1kgYW5kIFdZLCB3aXRoIHRoZWlyIHZhbHVlcyBiZWluZyBFUENZID0gNjIgwrEgNCBrSi9tb2wgYW5kIEVQV1kgPSA2NiDCsSAzIGtKL21vbCByZXNwZWN0aXZlbHkuIFdpdGggZnVydGhlciBhbmFseXNpcywgdGhlIHNlbGYtZGlmZnVzaW9uIGNvZWZmaWNpZW50IG9mIFtDMm1pbV1bT0FjXSBmb3IgdGhlIENZLCBQV1kgYW5kIFBDWSBkaXNzb2x1dGlvbiBzeXN0ZW1zIHdlcmUgcXVhbnRpZmllZCwgYW5kIGNvbXBhcmVkIHRvIHRoZSBzZWxmLWRpZmZ1c2lvbiBjb2VmZmljaWVudCBvZiBwdXJlIFtDMm1pbV1bT0FjXSBtZWFzdXJlZCB1c2luZyBOTVIuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4K",
+   "url": "https://archive.researchdata.leeds.ac.uk/1406/",
+   "contentUrl": null,
+   "metadataVersion": 2,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "fabricaForm",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 1,
+   "citationsOverTime": [
+    {
+     "year": "2026",
+     "total": 2
+    }
+   ],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2025-05-06T08:48:52.000Z",
+   "registered": "2025-05-06T08:48:52.000Z",
+   "published": "2025",
+   "updated": "2026-01-19T15:23:53.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "bl.leeds",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "lxkc",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.5518/1620",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": [
+     {
+      "id": "10.1021/acsomega.5c03000",
+      "type": "dois"
+     }
+    ]
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

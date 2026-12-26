@@ -1,0 +1,218 @@
+{
+ "data": {
+  "id": "10.34808/8kvz-f135",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.34808/8kvz-f135",
+   "prefix": "10.34808",
+   "suffix": "8kvz-f135",
+   "identifiers": [
+    {
+     "identifier": "0_306124357357581_ORD",
+     "identifierType": "MW"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "MW",
+     "alternateIdentifier": "0_306124357357581_ORD"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Paulina Parcheta-Szwindowska",
+     "givenName": "Paulina",
+     "familyName": "Parcheta-Szwindowska",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-3337-6023",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Thermal Analysis (TGA and DSC) of Collagen Isolated from Bovine Tendons and Commercial Bovine and Porcine Collagens and Gelatins"
+    }
+   ],
+   "publisher": "Gdańsk University of Technology",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "lang": "en",
+     "subject": "tga"
+    },
+    {
+     "lang": "en",
+     "subject": "dsc"
+    },
+    {
+     "lang": "en",
+     "subject": "collagen"
+    }
+   ],
+   "contributors": [
+    {
+     "name": "Robert Tylingo",
+     "givenName": "Robert",
+     "familyName": "Tylingo",
+     "contributorType": "ProjectLeader",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0001-7643-8664",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Justyna Prajsnar",
+     "givenName": "Justyna",
+     "familyName": "Prajsnar",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0002-1931-008X",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Szymon Mania",
+     "givenName": "Szymon",
+     "familyName": "Mania",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-2748-0393",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Adrianna Banach-Kopeć",
+     "givenName": "Adrianna",
+     "familyName": "Banach-Kopeć",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0000-0003-2992-7611",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    },
+    {
+     "name": "Karol Staszczyk",
+     "givenName": "Karol",
+     "familyName": "Staszczyk",
+     "contributorType": "ProjectMember",
+     "nameIdentifiers": [
+      {
+       "schemeUri": "https://orcid.org/",
+       "nameIdentifier": "0009-0006-2886-8284",
+       "nameIdentifierScheme": "ORCID"
+      }
+     ],
+     "affiliation": []
+    }
+   ],
+   "dates": [],
+   "language": "pl",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [],
+   "formats": [],
+   "version": null,
+   "rightsList": [],
+   "descriptions": [
+    {
+     "lang": "en",
+     "description": "This dataset contains thermogravimetric (TGA) and differential scanning calorimetry (DSC) data for collagen isolated from bovine tendons using different extraction methods. The results are compared with commercial bovine and porcine collagens and their gelatins to assess thermal stability, denaturation behavior, and differences related to collagen source and extraction method."
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuMzQ4MDgvOEtWWi1GMTM1PC9pZGVudGlmaWVyPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+UGFyY2hldGEtU3p3aW5kb3dza2EsIFBhdWxpbmE8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlBhdWxpbmE8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+UGFyY2hldGEtU3p3aW5kb3dza2E8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDMtMzMzNy02MDIzPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+VGhlcm1hbCBBbmFseXNpcyAoVEdBIGFuZCBEU0MpIG9mIENvbGxhZ2VuIElzb2xhdGVkIGZyb20gQm92aW5lIFRlbmRvbnMgYW5kIENvbW1lcmNpYWwgQm92aW5lIGFuZCBQb3JjaW5lIENvbGxhZ2VucyBhbmQgR2VsYXRpbnM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+R2RhxYRzayBVbml2ZXJzaXR5IG9mIFRlY2hub2xvZ3k8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjY8L3B1YmxpY2F0aW9uWWVhcj4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiLz4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iPnRnYTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiI+ZHNjPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIj5jb2xsYWdlbjwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxjb250cmlidXRvcnM+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TGVhZGVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5UeWxpbmdvLCBSb2JlcnQ8L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Sb2JlcnQ8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VHlsaW5nbzwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMS03NjQzLTg2NjQ8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RNZW1iZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPlByYWpzbmFyLCBKdXN0eW5hPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+SnVzdHluYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5QcmFqc25hcjwvZmFtaWx5TmFtZT4KICAgICAgPG5hbWVJZGVudGlmaWVyIG5hbWVJZGVudGlmaWVyU2NoZW1lPSJPUkNJRCIgc2NoZW1lVVJJPSJodHRwczovL29yY2lkLm9yZy8iPjAwMDAtMDAwMi0xOTMxLTAwOFg8L25hbWVJZGVudGlmaWVyPgogICAgPC9jb250cmlidXRvcj4KICAgIDxjb250cmlidXRvciBjb250cmlidXRvclR5cGU9IlByb2plY3RNZW1iZXIiPgogICAgICA8Y29udHJpYnV0b3JOYW1lPk1hbmlhLCBTenltb248L2NvbnRyaWJ1dG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Tenltb248L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWFuaWE8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDMtMjc0OC0wMzkzPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5CYW5hY2gtS29wZcSHLCBBZHJpYW5uYTwvY29udHJpYnV0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFkcmlhbm5hPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkJhbmFjaC1Lb3BlxIc8L2ZhbWlseU5hbWU+CiAgICAgIDxuYW1lSWRlbnRpZmllciBuYW1lSWRlbnRpZmllclNjaGVtZT0iT1JDSUQiIHNjaGVtZVVSST0iaHR0cHM6Ly9vcmNpZC5vcmcvIj4wMDAwLTAwMDMtMjk5Mi03NjExPC9uYW1lSWRlbnRpZmllcj4KICAgIDwvY29udHJpYnV0b3I+CiAgICA8Y29udHJpYnV0b3IgY29udHJpYnV0b3JUeXBlPSJQcm9qZWN0TWVtYmVyIj4KICAgICAgPGNvbnRyaWJ1dG9yTmFtZT5TdGFzemN6eWssIEthcm9sPC9jb250cmlidXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+S2Fyb2w8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U3Rhc3pjenlrPC9mYW1pbHlOYW1lPgogICAgICA8bmFtZUlkZW50aWZpZXIgbmFtZUlkZW50aWZpZXJTY2hlbWU9Ik9SQ0lEIiBzY2hlbWVVUkk9Imh0dHBzOi8vb3JjaWQub3JnLyI+MDAwOS0wMDA2LTI4ODYtODI4NDwvbmFtZUlkZW50aWZpZXI+CiAgICA8L2NvbnRyaWJ1dG9yPgogIDwvY29udHJpYnV0b3JzPgogIDxsYW5ndWFnZT5Qb2xpc2g8L2xhbmd1YWdlPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJNVyI+MF8zMDYxMjQzNTczNTc1ODFfT1JEPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPHNpemVzLz4KICA8Zm9ybWF0cy8+CiAgPHZlcnNpb24vPgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24geG1sOmxhbmc9ImVuIiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGlzIGRhdGFzZXQgY29udGFpbnMgdGhlcm1vZ3JhdmltZXRyaWMgKFRHQSkgYW5kIGRpZmZlcmVudGlhbCBzY2FubmluZyBjYWxvcmltZXRyeSAoRFNDKSBkYXRhIGZvciBjb2xsYWdlbiBpc29sYXRlZCBmcm9tIGJvdmluZSB0ZW5kb25zIHVzaW5nIGRpZmZlcmVudCBleHRyYWN0aW9uIG1ldGhvZHMuIFRoZSByZXN1bHRzIGFyZSBjb21wYXJlZCB3aXRoIGNvbW1lcmNpYWwgYm92aW5lIGFuZCBwb3JjaW5lIGNvbGxhZ2VucyBhbmQgdGhlaXIgZ2VsYXRpbnMgdG8gYXNzZXNzIHRoZXJtYWwgc3RhYmlsaXR5LCBkZW5hdHVyYXRpb24gYmVoYXZpb3IsIGFuZCBkaWZmZXJlbmNlcyByZWxhdGVkIHRvIGNvbGxhZ2VuIHNvdXJjZSBhbmQgZXh0cmFjdGlvbiBtZXRob2QuPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4K",
+   "url": "https://mostwiedzy.pl/en/open-research-data/thermal-analysis-tga-and-dsc-of-collagen-isolated-from-bovine-tendons-and-commercial-bovine-and-porcine-collagens-and-gelatins,306124357357581-0",
+   "contentUrl": null,
+   "metadataVersion": 2,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 0,
+   "viewsOverTime": [],
+   "downloadCount": 0,
+   "downloadsOverTime": [],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-03-06T11:43:57.000Z",
+   "registered": "2026-03-06T14:25:52.000Z",
+   "published": "2026",
+   "updated": "2026-07-27T15:11:38.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "psnc.mw",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "ebny",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.34808/8kvz-f135",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ },
+ "page_quote": "\"license\": \"https://creativecommons.org/licenses/zero/1.0\""
+}

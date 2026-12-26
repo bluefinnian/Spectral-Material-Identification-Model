@@ -1,0 +1,250 @@
+{
+ "data": {
+  "id": "10.57760/sciencedb.38207",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.57760/sciencedb.38207",
+   "prefix": "10.57760",
+   "suffix": "sciencedb.38207",
+   "identifiers": [
+    {
+     "identifier": "31253.11.sciencedb.38207",
+     "identifierType": "CSTR"
+    },
+    {
+     "identifier": "53507a9e876b4b61ad014c822bdde97d",
+     "identifierType": "datasetId"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "CSTR",
+     "alternateIdentifier": "31253.11.sciencedb.38207"
+    },
+    {
+     "alternateIdentifierType": "datasetId",
+     "alternateIdentifier": "53507a9e876b4b61ad014c822bdde97d"
+    }
+   ],
+   "creators": [
+    {
+     "name": "Yingying Zhu",
+     "affiliation": [
+      "Ningbo University"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Yifan Zhao",
+     "affiliation": [
+      "Ningbo University"
+     ],
+     "nameIdentifiers": []
+    },
+    {
+     "name": "Yulin Zhao",
+     "affiliation": [
+      "Ningbo University"
+     ],
+     "nameIdentifiers": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "Near‑Infrared Diffuse Reflectance Spectra of 200 Powdered Wood Samples – Bark, Heartwood and Sapwood from Multiple Tree Species"
+    },
+    {
+     "lang": "zh",
+     "title": "Near‑Infrared Diffuse Reflectance Spectra of 200 Powdered Wood Samples – Bark, Heartwood and Sapwood from Multiple Tree Species"
+    }
+   ],
+   "publisher": "Science Data Bank",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "subject": "Biology",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "180"
+    },
+    {
+     "subject": "Forestry",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "220"
+    },
+    {
+     "subject": "Environmental science and resources science and technology",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "610"
+    },
+    {
+     "subject": "Near-infrared spectroscopy"
+    },
+    {
+     "subject": "Heterogeneous woody biomass"
+    },
+    {
+     "subject": "Spectral data"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2026-06-01",
+     "dateType": "Issued"
+    },
+    {
+     "date": "2026-05-27",
+     "dateType": "Created"
+    },
+    {
+     "date": "2026-06-01",
+     "dateType": "Updated"
+    }
+   ],
+   "language": "en",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [
+    "3377233 bytes",
+    "1 files"
+   ],
+   "formats": [],
+   "version": "V1",
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-nc-nd-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    },
+    {
+     "rights": "open access",
+     "rightsUri": "https://vocabularies.coar-repositories.org/access_rights/c_abf2/"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "This dataset contains raw near‑infrared (NIR) diffuse reflectance spectra of 200 powdered woody biomass samples representing different tree species, including bark, heartwood and sapwood. Spectra were acquired using a Thermo Fisher Scientific NEXUS 670 FT‑NIR spectrometer over the wavenumber range 12400–4000 cm⁻¹ (1000–2500 nm) at a resolution of 8 cm⁻¹, with 32 co‑added scans per measurement to record an average spectrum. Each powder sample was loaded loosely into the sample cup and measured five times, and the final data for each sample is the average of these five replicate measurements. Before measurement, the spectrometer was warmed up for 30 minutes, and a polytetrafluoroethylene (PTFE) standard was used for background spectrum collection. The dataset is provided as a CSV file where each row corresponds to one sample (including sample ID, species, wood part, and absorbance values at each wavenumber), suitable for chemometric modeling such as species identification, wood property prediction, and multivariate calibration.",
+     "descriptionType": "Abstract"
+    },
+    {
+     "lang": "zh",
+     "description": "This dataset contains raw near‑infrared (NIR) diffuse reflectance spectra of 200 powdered woody biomass samples representing different tree species, including bark, heartwood and sapwood. Spectra were acquired using a Thermo Fisher Scientific NEXUS 670 FT‑NIR spectrometer over the wavenumber range 12400–4000 cm⁻¹ (1000–2500 nm) at a resolution of 8 cm⁻¹, with 32 co‑added scans per measurement to record an average spectrum. Each powder sample was loaded loosely into the sample cup and measured five times, and the final data for each sample is the average of these five replicate measurements. Before measurement, the spectrometer was warmed up for 30 minutes, and a polytetrafluoroethylene (PTFE) standard was used for background spectrum collection. The dataset is provided as a CSV file where each row corresponds to one sample (including sample ID, species, wood part, and absorbance values at each wavenumber), suitable for chemometric modeling such as species identification, wood property prediction, and multivariate calibration.",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwczovL3NjaGVtYS5kYXRhY2l0ZS5vcmcvbWV0YS9rZXJuZWwtNC40L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTc3NjAvU0NJRU5DRURCLjM4MjA3PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJDU1RSIj4zMTI1My4xMS5zY2llbmNlZGIuMzgyMDc8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iZGF0YXNldElkIj41MzUwN2E5ZTg3NmI0YjYxYWQwMTRjODIyYmRkZTk3ZDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+WWluZ3lpbmcgWmh1PC9jcmVhdG9yTmFtZT4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAzZXQ4NWQzNSIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5OaW5nYm8gVW5pdmVyc2l0eTwvYWZmaWxpYXRpb24+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lPllpZmFuIFpoYW88L2NyZWF0b3JOYW1lPgogICAgICA8YWZmaWxpYXRpb24gYWZmaWxpYXRpb25JZGVudGlmaWVyPSJodHRwczovL3Jvci5vcmcvMDNldDg1ZDM1IiBhZmZpbGlhdGlvbklkZW50aWZpZXJTY2hlbWU9IlJPUiIgc2NoZW1lVVJJPSJodHRwczovL3Jvci5vcmciPk5pbmdibyBVbml2ZXJzaXR5PC9hZmZpbGlhdGlvbj4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+WXVsaW4gWmhhbzwvY3JlYXRvck5hbWU+CiAgICAgIDxhZmZpbGlhdGlvbiBhZmZpbGlhdGlvbklkZW50aWZpZXI9Imh0dHBzOi8vcm9yLm9yZy8wM2V0ODVkMzUiIGFmZmlsaWF0aW9uSWRlbnRpZmllclNjaGVtZT0iUk9SIiBzY2hlbWVVUkk9Imh0dHBzOi8vcm9yLm9yZyI+TmluZ2JvIFVuaXZlcnNpdHk8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5OZWFy4oCRSW5mcmFyZWQgRGlmZnVzZSBSZWZsZWN0YW5jZSBTcGVjdHJhIG9mIDIwMCBQb3dkZXJlZCBXb29kIFNhbXBsZXMg4oCTIEJhcmssIEhlYXJ0d29vZCBhbmQgU2Fwd29vZCBmcm9tIE11bHRpcGxlIFRyZWUgU3BlY2llczwvdGl0bGU+CiAgICA8dGl0bGUgeG1sOmxhbmc9InpoIj5OZWFy4oCRSW5mcmFyZWQgRGlmZnVzZSBSZWZsZWN0YW5jZSBTcGVjdHJhIG9mIDIwMCBQb3dkZXJlZCBXb29kIFNhbXBsZXMg4oCTIEJhcmssIEhlYXJ0d29vZCBhbmQgU2Fwd29vZCBmcm9tIE11bHRpcGxlIFRyZWUgU3BlY2llczwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5TY2llbmNlIERhdGEgQmFuazwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNjwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IGNsYXNzaWZpY2F0aW9uQ29kZT0iMTgwIiBzdWJqZWN0U2NoZW1lPSJHQi9UIDEzNzQ1LTIwMDkiPkJpb2xvZ3k8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBjbGFzc2lmaWNhdGlvbkNvZGU9IjIyMCIgc3ViamVjdFNjaGVtZT0iR0IvVCAxMzc0NS0yMDA5Ij5Gb3Jlc3RyeTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IGNsYXNzaWZpY2F0aW9uQ29kZT0iNjEwIiBzdWJqZWN0U2NoZW1lPSJHQi9UIDEzNzQ1LTIwMDkiPkVudmlyb25tZW50YWwgc2NpZW5jZSBhbmQgcmVzb3VyY2VzIHNjaWVuY2UgYW5kIHRlY2hub2xvZ3k8L3N1YmplY3Q+CiAgICA8c3ViamVjdD5OZWFyLWluZnJhcmVkIHNwZWN0cm9zY29weTwvc3ViamVjdD4KICAgIDxzdWJqZWN0PkhldGVyb2dlbmVvdXMgd29vZHkgYmlvbWFzczwvc3ViamVjdD4KICAgIDxzdWJqZWN0PiBTcGVjdHJhbCBkYXRhIDwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJJc3N1ZWQiPjIwMjYtMDYtMDE8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQ3JlYXRlZCI+MjAyNi0wNS0yNzwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIj4yMDI2LTA2LTAxPC9kYXRlPgogIDwvZGF0ZXM+CiAgPGxhbmd1YWdlPmVuPC9sYW5ndWFnZT4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IkRhdGFzZXQiPkRhdGFzZXQ8L3Jlc291cmNlVHlwZT4KICA8dmVyc2lvbj5WMTwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwczovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnktbmMtbmQvNC4wLyI+Q0MgQlktTkMtTkQgNC4wPC9yaWdodHM+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly92b2NhYnVsYXJpZXMuY29hci1yZXBvc2l0b3JpZXMub3JnL2FjY2Vzc19yaWdodHMvY19hYmYyLyI+b3BlbiBhY2Nlc3M8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGlzIGRhdGFzZXQgY29udGFpbnMgcmF3IG5lYXLigJFpbmZyYXJlZCAoTklSKSBkaWZmdXNlIHJlZmxlY3RhbmNlIHNwZWN0cmEgb2YgMjAwIHBvd2RlcmVkIHdvb2R5IGJpb21hc3Mgc2FtcGxlcyByZXByZXNlbnRpbmcgZGlmZmVyZW50IHRyZWUgc3BlY2llcywgaW5jbHVkaW5nIGJhcmssIGhlYXJ0d29vZCBhbmQgc2Fwd29vZC4gU3BlY3RyYSB3ZXJlIGFjcXVpcmVkIHVzaW5nIGEgVGhlcm1vIEZpc2hlciBTY2llbnRpZmljIE5FWFVTIDY3MCBGVOKAkU5JUiBzcGVjdHJvbWV0ZXIgb3ZlciB0aGUgd2F2ZW51bWJlciByYW5nZSAxMjQwMCZhbXA7bmRhc2g7NDAwMCBjbeKBuyZhbXA7c3VwMTsgKDEwMDAmYW1wO25kYXNoOzI1MDAgbm0pIGF0IGEgcmVzb2x1dGlvbiBvZiA4IGNt4oG7JmFtcDtzdXAxOywgd2l0aCAzMiBjb+KAkWFkZGVkIHNjYW5zIHBlciBtZWFzdXJlbWVudCB0byByZWNvcmQgYW4gYXZlcmFnZSBzcGVjdHJ1bS4gRWFjaCBwb3dkZXIgc2FtcGxlIHdhcyBsb2FkZWQgbG9vc2VseSBpbnRvIHRoZSBzYW1wbGUgY3VwIGFuZCBtZWFzdXJlZCBmaXZlIHRpbWVzLCBhbmQgdGhlIGZpbmFsIGRhdGEgZm9yIGVhY2ggc2FtcGxlIGlzIHRoZSBhdmVyYWdlIG9mIHRoZXNlIGZpdmUgcmVwbGljYXRlIG1lYXN1cmVtZW50cy4gQmVmb3JlIG1lYXN1cmVtZW50LCB0aGUgc3BlY3Ryb21ldGVyIHdhcyB3YXJtZWQgdXAgZm9yIDMwIG1pbnV0ZXMsIGFuZCBhIHBvbHl0ZXRyYWZsdW9yb2V0aHlsZW5lIChQVEZFKSBzdGFuZGFyZCB3YXMgdXNlZCBmb3IgYmFja2dyb3VuZCBzcGVjdHJ1bSBjb2xsZWN0aW9uLiBUaGUgZGF0YXNldCBpcyBwcm92aWRlZCBhcyBhIENTViBmaWxlIHdoZXJlIGVhY2ggcm93IGNvcnJlc3BvbmRzIHRvIG9uZSBzYW1wbGUgKGluY2x1ZGluZyBzYW1wbGUgSUQsIHNwZWNpZXMsIHdvb2QgcGFydCwgYW5kIGFic29yYmFuY2UgdmFsdWVzIGF0IGVhY2ggd2F2ZW51bWJlciksIHN1aXRhYmxlIGZvciBjaGVtb21ldHJpYyBtb2RlbGluZyBzdWNoIGFzIHNwZWNpZXMgaWRlbnRpZmljYXRpb24sIHdvb2QgcHJvcGVydHkgcHJlZGljdGlvbiwgYW5kIG11bHRpdmFyaWF0ZSBjYWxpYnJhdGlvbi48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiIHhtbDpsYW5nPSJ6aCI+VGhpcyBkYXRhc2V0IGNvbnRhaW5zIHJhdyBuZWFy4oCRaW5mcmFyZWQgKE5JUikgZGlmZnVzZSByZWZsZWN0YW5jZSBzcGVjdHJhIG9mIDIwMCBwb3dkZXJlZCB3b29keSBiaW9tYXNzIHNhbXBsZXMgcmVwcmVzZW50aW5nIGRpZmZlcmVudCB0cmVlIHNwZWNpZXMsIGluY2x1ZGluZyBiYXJrLCBoZWFydHdvb2QgYW5kIHNhcHdvb2QuIFNwZWN0cmEgd2VyZSBhY3F1aXJlZCB1c2luZyBhIFRoZXJtbyBGaXNoZXIgU2NpZW50aWZpYyBORVhVUyA2NzAgRlTigJFOSVIgc3BlY3Ryb21ldGVyIG92ZXIgdGhlIHdhdmVudW1iZXIgcmFuZ2UgMTI0MDAmYW1wO25kYXNoOzQwMDAgY23igbsmYW1wO3N1cDE7ICgxMDAwJmFtcDtuZGFzaDsyNTAwIG5tKSBhdCBhIHJlc29sdXRpb24gb2YgOCBjbeKBuyZhbXA7c3VwMTssIHdpdGggMzIgY2/igJFhZGRlZCBzY2FucyBwZXIgbWVhc3VyZW1lbnQgdG8gcmVjb3JkIGFuIGF2ZXJhZ2Ugc3BlY3RydW0uIEVhY2ggcG93ZGVyIHNhbXBsZSB3YXMgbG9hZGVkIGxvb3NlbHkgaW50byB0aGUgc2FtcGxlIGN1cCBhbmQgbWVhc3VyZWQgZml2ZSB0aW1lcywgYW5kIHRoZSBmaW5hbCBkYXRhIGZvciBlYWNoIHNhbXBsZSBpcyB0aGUgYXZlcmFnZSBvZiB0aGVzZSBmaXZlIHJlcGxpY2F0ZSBtZWFzdXJlbWVudHMuIEJlZm9yZSBtZWFzdXJlbWVudCwgdGhlIHNwZWN0cm9tZXRlciB3YXMgd2FybWVkIHVwIGZvciAzMCBtaW51dGVzLCBhbmQgYSBwb2x5dGV0cmFmbHVvcm9ldGh5bGVuZSAoUFRGRSkgc3RhbmRhcmQgd2FzIHVzZWQgZm9yIGJhY2tncm91bmQgc3BlY3RydW0gY29sbGVjdGlvbi4gVGhlIGRhdGFzZXQgaXMgcHJvdmlkZWQgYXMgYSBDU1YgZmlsZSB3aGVyZSBlYWNoIHJvdyBjb3JyZXNwb25kcyB0byBvbmUgc2FtcGxlIChpbmNsdWRpbmcgc2FtcGxlIElELCBzcGVjaWVzLCB3b29kIHBhcnQsIGFuZCBhYnNvcmJhbmNlIHZhbHVlcyBhdCBlYWNoIHdhdmVudW1iZXIpLCBzdWl0YWJsZSBmb3IgY2hlbW9tZXRyaWMgbW9kZWxpbmcgc3VjaCBhcyBzcGVjaWVzIGlkZW50aWZpY2F0aW9uLCB3b29kIHByb3BlcnR5IHByZWRpY3Rpb24sIGFuZCBtdWx0aXZhcmlhdGUgY2FsaWJyYXRpb24uPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KICA8c2l6ZXM+CiAgICA8c2l6ZT4zMzc3MjMzIGJ5dGVzPC9zaXplPgogICAgPHNpemU+MSBmaWxlczwvc2l6ZT4KICA8L3NpemVzPgo8L3Jlc291cmNlPg==",
+   "url": "https://www.scidb.cn/detail?dataSetId=53507a9e876b4b61ad014c822bdde97d",
+   "contentUrl": null,
+   "metadataVersion": 1,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 174,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2026-06",
+     "total": 19
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 18
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 32
+    },
+    {
+     "yearMonth": "2026-09",
+     "total": 31
+    },
+    {
+     "yearMonth": "2026-10",
+     "total": 31
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 43
+    }
+   ],
+   "downloadCount": 8,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2026-07",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-10",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 6
+    }
+   ],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-06-01T08:17:40.000Z",
+   "registered": "2026-06-01T08:17:41.000Z",
+   "published": "2026",
+   "updated": "2026-12-24T09:40:59.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "cnic.sciencedb",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "cnic",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.57760/sciencedb.38207",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}

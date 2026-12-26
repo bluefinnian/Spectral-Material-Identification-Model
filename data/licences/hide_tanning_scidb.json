@@ -1,0 +1,248 @@
+{
+ "data": {
+  "id": "10.57760/sciencedb.37259",
+  "type": "dois",
+  "attributes": {
+   "doi": "10.57760/sciencedb.37259",
+   "prefix": "10.57760",
+   "suffix": "sciencedb.37259",
+   "identifiers": [
+    {
+     "identifier": "31253.11.sciencedb.37259",
+     "identifierType": "CSTR"
+    },
+    {
+     "identifier": "7f5cc2433c584901988a94a146ba3d94",
+     "identifierType": "datasetId"
+    }
+   ],
+   "alternateIdentifiers": [
+    {
+     "alternateIdentifierType": "CSTR",
+     "alternateIdentifier": "31253.11.sciencedb.37259"
+    },
+    {
+     "alternateIdentifierType": "datasetId",
+     "alternateIdentifier": "7f5cc2433c584901988a94a146ba3d94"
+    }
+   ],
+   "creators": [
+    {
+     "name": "张隆新",
+     "affiliation": [
+      "Qiqihar University"
+     ],
+     "nameIdentifiers": []
+    }
+   ],
+   "titles": [
+    {
+     "title": "XRD and FTIR data of zeolite, modified zeolite, chitosan, pickled hides, and pickled hides after tanning."
+    },
+    {
+     "lang": "zh",
+     "title": "沸石、改性沸石、壳聚糖、酸皮以及鞣制后酸皮的XRD数据和FTIR数据。"
+    }
+   ],
+   "publisher": "Science Data Bank",
+   "container": {},
+   "publicationYear": 2026,
+   "subjects": [
+    {
+     "subject": "Mechanics",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "130"
+    },
+    {
+     "subject": "Materials science",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "430"
+    },
+    {
+     "subject": "Textile science and technology",
+     "subjectScheme": "GB/T 13745-2009",
+     "classificationCode": "540"
+    },
+    {
+     "subject": "FTIR"
+    },
+    {
+     "subject": "XRD"
+    },
+    {
+     "subject": "date"
+    }
+   ],
+   "contributors": [],
+   "dates": [
+    {
+     "date": "2026-02-24",
+     "dateType": "Issued"
+    },
+    {
+     "date": "2026-02-08",
+     "dateType": "Created"
+    },
+    {
+     "date": "2026-02-24",
+     "dateType": "Updated"
+    }
+   ],
+   "language": "zh",
+   "types": {
+    "ris": "DATA",
+    "bibtex": "misc",
+    "citeproc": "dataset",
+    "schemaOrg": "Dataset",
+    "resourceType": "Dataset",
+    "resourceTypeGeneral": "Dataset"
+   },
+   "relatedIdentifiers": [],
+   "relatedItems": [],
+   "sizes": [
+    "355910 bytes",
+    "2 files"
+   ],
+   "formats": [],
+   "version": "V1",
+   "rightsList": [
+    {
+     "rights": "Creative Commons Attribution Non Commercial No Derivatives 4.0 International",
+     "rightsUri": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
+     "schemeUri": "https://spdx.org/licenses/",
+     "rightsIdentifier": "cc-by-nc-nd-4.0",
+     "rightsIdentifierScheme": "SPDX"
+    },
+    {
+     "rights": "open access",
+     "rightsUri": "https://vocabularies.coar-repositories.org/access_rights/c_abf2/"
+    }
+   ],
+   "descriptions": [
+    {
+     "description": "XRD and FTIR data of zeolite, modified zeolite, chitosan, acid skin, and tanned acid skin.  Dried collagen samples from pickled collagen, HAc-ZA-TL, and CSHAc-ZA-TL were subjected to crystallinity testing using a D8 diffractometer (BRUKERAXS, Germany). The test conditions were as follows: Cu Kα radiation, tube voltage 40 kV, tube current 40mA, graphite monochromator, scan speed 4°/min, and scan angle 5° – 90°. Dried collagen samples were obtained from pickled collagen, HAc-ZA-TL, and CSHAc-ZA-TL were obtained. Cross-sections of the leather samples were cut using a scalpel and analyzed using a Spectrum100 Fourier Transform Infrared Spectrometer. Spectra were acquired in the 500 – 4000 cm⁻¹wavelength range with 32 scans per sample at a scan frequency of 4 cm⁻¹.",
+     "descriptionType": "Abstract"
+    },
+    {
+     "lang": "zh",
+     "description": "沸石、改性沸石、壳聚糖、酸皮以及鞣制后酸皮的XRD数据和FTIR数据。 取干燥后的Pickled collagen、乙酸改性沸石鞣革（HAc-ZA-TL）及壳聚糖改性沸石鞣剂鞣革（CSHAc-ZA-TL）皮胶原纤维样品，采用 D8 衍射仪（BRUKERAXS，德国）分别对其进行结晶度测试。测试条件：CuKα辐射，管电压40kV，管电流40mA，石墨单色皿，扫描速度4°/min，扫描角度5°~90°。 取干燥后的Pickled collagen、乙酸改性沸石鞣革（HAc-ZA-TL）及壳聚糖改性沸石鞣剂鞣革（CSHAc-ZA-TL）皮胶原纤维样品，用手术刀切取得到坯革样品横截面，采用 Spectrum100 傅里叶变换红外光谱仪对样品进行测试。样品光谱在 500 cm-1~4000 cm-1 波长的吸收模式下获得，每个样品扫描 32 次，扫描频率为 4 cm-1。",
+     "descriptionType": "Abstract"
+    }
+   ],
+   "geoLocations": [],
+   "fundingReferences": [],
+   "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwczovL3NjaGVtYS5kYXRhY2l0ZS5vcmcvbWV0YS9rZXJuZWwtNC40L21ldGFkYXRhLnhzZCI+CiAgPGlkZW50aWZpZXIgaWRlbnRpZmllclR5cGU9IkRPSSI+MTAuNTc3NjAvU0NJRU5DRURCLjM3MjU5PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJDU1RSIj4zMTI1My4xMS5zY2llbmNlZGIuMzcyNTk8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iZGF0YXNldElkIj43ZjVjYzI0MzNjNTg0OTAxOTg4YTk0YTE0NmJhM2Q5NDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWU+5byg6ZqG5pawPC9jcmVhdG9yTmFtZT4KICAgICAgPGFmZmlsaWF0aW9uIGFmZmlsaWF0aW9uSWRlbnRpZmllcj0iaHR0cHM6Ly9yb3Iub3JnLzAxa2hmNWQ1OSIgYWZmaWxpYXRpb25JZGVudGlmaWVyU2NoZW1lPSJST1IiIHNjaGVtZVVSST0iaHR0cHM6Ly9yb3Iub3JnIj5RaXFpaGFyIFVuaXZlcnNpdHk8L2FmZmlsaWF0aW9uPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5YUkQgYW5kIEZUSVIgZGF0YSBvZiB6ZW9saXRlLCBtb2RpZmllZCB6ZW9saXRlLCBjaGl0b3NhbiwgcGlja2xlZCBoaWRlcywgYW5kIHBpY2tsZWQgaGlkZXMgYWZ0ZXIgdGFubmluZy48L3RpdGxlPgogICAgPHRpdGxlIHhtbDpsYW5nPSJ6aCI+5rK455+z44CB5pS55oCn5rK455+z44CB5aOz6IGa57OW44CB6YW455qu5Lul5Y+K6Z6j5Yi25ZCO6YW455qu55qEWFJE5pWw5o2u5ZKMRlRJUuaVsOaNruOAgjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5TY2llbmNlIERhdGEgQmFuazwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyNjwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IGNsYXNzaWZpY2F0aW9uQ29kZT0iMTMwIiBzdWJqZWN0U2NoZW1lPSJHQi9UIDEzNzQ1LTIwMDkiPk1lY2hhbmljczwvc3ViamVjdD4KICAgIDxzdWJqZWN0IGNsYXNzaWZpY2F0aW9uQ29kZT0iNDMwIiBzdWJqZWN0U2NoZW1lPSJHQi9UIDEzNzQ1LTIwMDkiPk1hdGVyaWFscyBzY2llbmNlPC9zdWJqZWN0PgogICAgPHN1YmplY3QgY2xhc3NpZmljYXRpb25Db2RlPSI1NDAiIHN1YmplY3RTY2hlbWU9IkdCL1QgMTM3NDUtMjAwOSI+VGV4dGlsZSBzY2llbmNlIGFuZCB0ZWNobm9sb2d5PC9zdWJqZWN0PgogICAgPHN1YmplY3Q+RlRJUjwvc3ViamVjdD4KICAgIDxzdWJqZWN0PlhSRDwvc3ViamVjdD4KICAgIDxzdWJqZWN0PmRhdGU8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iSXNzdWVkIj4yMDI2LTAyLTI0PC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkNyZWF0ZWQiPjIwMjYtMDItMDg8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCI+MjAyNi0wMi0yNDwvZGF0ZT4KICA8L2RhdGVzPgogIDxsYW5ndWFnZT56aDwvbGFuZ3VhZ2U+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJEYXRhc2V0Ij5EYXRhc2V0PC9yZXNvdXJjZVR5cGU+CiAgPHZlcnNpb24+VjE8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cHM6Ly9jcmVhdGl2ZWNvbW1vbnMub3JnL2xpY2Vuc2VzL2J5LW5jLW5kLzQuMC8iPkNDIEJZLU5DLU5EIDQuMDwvcmlnaHRzPgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHBzOi8vdm9jYWJ1bGFyaWVzLmNvYXItcmVwb3NpdG9yaWVzLm9yZy9hY2Nlc3NfcmlnaHRzL2NfYWJmMi8iPm9wZW4gYWNjZXNzPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+ICAgIFhSRCBhbmQgRlRJUiBkYXRhIG9mIHplb2xpdGUsIG1vZGlmaWVkIHplb2xpdGUsIGNoaXRvc2FuLCBhY2lkIHNraW4sIGFuZCB0YW5uZWQgYWNpZCBza2luLiZhbXA7bmJzcDsJICBEcmllZCBjb2xsYWdlbiBzYW1wbGVzIGZyb20gcGlja2xlZCBjb2xsYWdlbiwgSEFjLVpBLVRMLCBhbmQgQ1NIQWMtWkEtVEwgd2VyZSBzdWJqZWN0ZWQgdG8gY3J5c3RhbGxpbml0eSB0ZXN0aW5nIHVzaW5nIGEgRDggZGlmZnJhY3RvbWV0ZXIgKEJSVUtFUkFYUywgR2VybWFueSkuIFRoZSB0ZXN0IGNvbmRpdGlvbnMgd2VyZSBhcyBmb2xsb3dzOiBDdSBLJmFtcDthbHBoYTsgcmFkaWF0aW9uLCB0dWJlIHZvbHRhZ2UgNDAga1YsIHR1YmUgY3VycmVudCA0MG1BLCBncmFwaGl0ZSBtb25vY2hyb21hdG9yLCBzY2FuIHNwZWVkIDQmYW1wO2RlZzsvbWluLCBhbmQgc2NhbiBhbmdsZSA1JmFtcDtkZWc7JmFtcDtuYnNwOyZhbXA7bmRhc2g7JmFtcDtuYnNwOzkwJmFtcDtkZWc7LglEcmllZCBjb2xsYWdlbiBzYW1wbGVzIHdlcmUgb2J0YWluZWQgZnJvbSBwaWNrbGVkIGNvbGxhZ2VuLCBIQWMtWkEtVEwsIGFuZCBDU0hBYy1aQS1UTCB3ZXJlIG9idGFpbmVkLiBDcm9zcy1zZWN0aW9ucyBvZiB0aGUgbGVhdGhlciBzYW1wbGVzIHdlcmUgY3V0IHVzaW5nIGEgc2NhbHBlbCBhbmQgYW5hbHl6ZWQgdXNpbmcgYSBTcGVjdHJ1bTEwMCBGb3VyaWVyIFRyYW5zZm9ybSBJbmZyYXJlZCBTcGVjdHJvbWV0ZXIuIFNwZWN0cmEgd2VyZSBhY3F1aXJlZCBpbiB0aGUgNTAwJmFtcDtuYnNwOyZhbXA7bmRhc2g7JmFtcDtuYnNwOzQwMDAgY23igbsmYW1wO3N1cDE7d2F2ZWxlbmd0aCByYW5nZSB3aXRoIDMyIHNjYW5zIHBlciBzYW1wbGUgYXQgYSBzY2FuIGZyZXF1ZW5jeSBvZiA0IGNt4oG7JmFtcDtzdXAxOy48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiIHhtbDpsYW5nPSJ6aCI+ICAgIOayuOefs+OAgeaUueaAp+ayuOefs+OAgeWjs+iBmuezluOAgemFuOearuS7peWPiumeo+WItuWQjumFuOearueahFhSROaVsOaNruWSjEZUSVLmlbDmja7jgIIgICAg5Y+W5bmy54el5ZCO55qEUGlja2xlZCBjb2xsYWdlbuOAgeS5memFuOaUueaAp+ayuOefs+meo+mdqe+8iEhBYy1aQS1UTO+8ieWPiuWjs+iBmuezluaUueaAp+ayuOefs+meo+WJgumeo+mdqe+8iENTSEFjLVpBLVRM77yJ55qu6IO25Y6f57qk57u05qC35ZOB77yM6YeH55SoIEQ4IOihjeWwhOS7qu+8iEJSVUtFUkFYU++8jOW+t+Wbve+8ieWIhuWIq+WvueWFtui/m+ihjOe7k+aZtuW6pua1i+ivleOAgua1i+ivleadoeS7tu+8mkN1SyZhbXA7YWxwaGE76L6Q5bCE77yM566h55S15Y6LNDBrVu+8jOeuoeeUtea1gTQwbUHvvIznn7PloqjljZXoibLnmr/vvIzmiavmj4/pgJ/luqY0JmFtcDtkZWc7L21pbu+8jOaJq+aPj+inkuW6pjUmYW1wO2RlZzt+OTAmYW1wO2RlZzvjgIIJ5Y+W5bmy54el5ZCO55qEUGlja2xlZCBjb2xsYWdlbuOAgeS5memFuOaUueaAp+ayuOefs+meo+mdqe+8iEhBYy1aQS1UTO+8ieWPiuWjs+iBmuezluaUueaAp+ayuOefs+meo+WJgumeo+mdqe+8iENTSEFjLVpBLVRM77yJ55qu6IO25Y6f57qk57u05qC35ZOB77yM55So5omL5pyv5YiA5YiH5Y+W5b6X5Yiw5Z2v6Z2p5qC35ZOB5qiq5oiq6Z2i77yM6YeH55SoIFNwZWN0cnVtMTAwIOWChemHjOWPtuWPmOaNoue6ouWkluWFieiwseS7quWvueagt+WTgei/m+ihjOa1i+ivleOAguagt+WTgeWFieiwseWcqCA1MDAgY20tMX40MDAwIGNtLTEmYW1wO25ic3A75rOi6ZW/55qE5ZC45pS25qih5byP5LiL6I635b6X77yM5q+P5Liq5qC35ZOB5omr5o+PIDMyIOasoe+8jOaJq+aPj+mikeeOh+S4uiA0IGNtLTHjgII8L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgogIDxzaXplcz4KICAgIDxzaXplPjM1NTkxMCBieXRlczwvc2l6ZT4KICAgIDxzaXplPjIgZmlsZXM8L3NpemU+CiAgPC9zaXplcz4KPC9yZXNvdXJjZT4=",
+   "url": "https://www.scidb.cn/detail?dataSetId=7f5cc2433c584901988a94a146ba3d94",
+   "contentUrl": null,
+   "metadataVersion": 1,
+   "schemaVersion": "http://datacite.org/schema/kernel-4",
+   "source": "api",
+   "isActive": true,
+   "state": "findable",
+   "reason": null,
+   "viewCount": 692,
+   "viewsOverTime": [
+    {
+     "yearMonth": "2026-03",
+     "total": 255
+    },
+    {
+     "yearMonth": "2026-04",
+     "total": 69
+    },
+    {
+     "yearMonth": "2026-05",
+     "total": 148
+    },
+    {
+     "yearMonth": "2026-06",
+     "total": 43
+    },
+    {
+     "yearMonth": "2026-07",
+     "total": 54
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 39
+    },
+    {
+     "yearMonth": "2026-09",
+     "total": 14
+    },
+    {
+     "yearMonth": "2026-10",
+     "total": 24
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 46
+    }
+   ],
+   "downloadCount": 7,
+   "downloadsOverTime": [
+    {
+     "yearMonth": "2026-05",
+     "total": 1
+    },
+    {
+     "yearMonth": "2026-08",
+     "total": 2
+    },
+    {
+     "yearMonth": "2026-11",
+     "total": 4
+    }
+   ],
+   "referenceCount": 0,
+   "citationCount": 0,
+   "citationsOverTime": [],
+   "partCount": 0,
+   "partOfCount": 0,
+   "versionCount": 0,
+   "versionOfCount": 0,
+   "created": "2026-02-24T09:37:13.000Z",
+   "registered": "2026-02-24T09:37:13.000Z",
+   "published": "2026",
+   "updated": "2026-12-24T14:43:40.000Z"
+  },
+  "relationships": {
+   "client": {
+    "data": {
+     "id": "cnic.sciencedb",
+     "type": "clients"
+    }
+   },
+   "provider": {
+    "data": {
+     "id": "cnic",
+     "type": "providers"
+    }
+   },
+   "media": {
+    "data": {
+     "id": "10.57760/sciencedb.37259",
+     "type": "media"
+    }
+   },
+   "references": {
+    "data": []
+   },
+   "citations": {
+    "data": []
+   },
+   "parts": {
+    "data": []
+   },
+   "partOf": {
+    "data": []
+   },
+   "versions": {
+    "data": []
+   },
+   "versionOf": {
+    "data": []
+   }
+  }
+ }
+}
