@@ -12,16 +12,17 @@ reports/technique_census.md, data/techniques/SOURCES.md
 import numpy as np, pandas as pd
 
 from .harvest import ROOT
-from . import six_techniques as six, techniques, tables6
+from . import six_techniques as six, techniques, tables6, tables7
 from .techniques import DEST
 
-FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) | getattr(tables6, k, {}) for k in ("FILES", "SOURCES", "NOT_USED"))
+FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) | getattr(tables6, k, {}) | getattr(tables7, k, {}) for k in ("FILES", "SOURCES", "NOT_USED"))
 
 ROLE = {  # technique: (role, why)
     "Py-GC-MS": ("names a plastic", "Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons."),
     "Pyrolysis-DART MS": ("names a plastic", "Same idea without the chromatograph. One laboratory so far, so it can't be tested yet."),
     "MALDI-TOF MS": ("supports", "Repeat-unit mass of polyesters and polyurethanes that dissolve. Two materials here."),
     "NMR of a plastic, 13C": ("names a plastic", "Carbon shifts give the repeat unit directly. Only ABS, PP and one polyurethane here."),
+    "NMR of a plastic, 1H": ("supports", "Needs a dissolved sample; four curves from one laboratory, all of nitrile rubber."),
     "WAXS": ("names a crystalline material", "The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump."),
     "SAXS": ("describes the sample", "Spacing of the crystal layers in a plastic. Tells how it was cooled or filled, not what it is."),
     "XPS": ("gives elements", "Elements and their bonding in the outermost few nanometres."),

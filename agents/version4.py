@@ -102,7 +102,7 @@ SOURCES.update({
     "raman_weathered_mp": men("kpygrf9fg6", 2, r"txt$", r"content\.xlsx$", state=dict(form="particle")),
     "pvc_flooring": men("s4g2y7c7c7", 2, r"ATR-FTIR\.zip$", state=dict(form="floor covering")),
     "sequential_poly": zen(17583703, r"^(DSC|TGA|IR)\.zip$"),
-    "nrel_ftir": dict(kind="figshare", rec="24593022", patterns=[r"csv$"], licence_id=NOT_STATED, public_ok=False, url="https://figshare.com/articles/dataset/_/24593022", status="cleared"),
+    "nrel_ftir": dict(kind="figshare", rec="24593022", patterns=[r"csv$"], licence_id="CC-BY-4.0", quote="DataCite record of the deposit: Creative Commons Attribution 4.0 International", url="https://figshare.com/articles/dataset/_/24593022", status="cleared"),
     "ramses_vib": dict(kind="table", licence_id="CC-BY-4.0", url="https://rodare.hzdr.de/record/2448", status="cleared"),
 })
 

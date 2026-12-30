@@ -75,6 +75,7 @@ _P = [  # order matters: first match wins
      r"pbtpc|cr|ci|up|phb|phbv|pha|pcl|pan|pi|ca|spa|sodium polyacrylate|pef|pbf|p3ht|peo|asa|pps|ppe|ppo|elastane|elasthane|pf|vitrimer)\b", "other polymer"),
     (r"vinyl ?acetate|polycaprolacton|polyvinyl ?alcohol|polyisopren|polychloropren|polyacryl|polysulf|polyimid|polyether|natural ?rubber|neoprene|"
      r"polybut|ethylene.?acryl|cellulose acetate|styrene.?acrylonitrile|styrene.?buta|polyvinyl|polyphenyl|pbat|poly\(ethylene ?oxide|vinyl.?aceta?t|vin?yl.?actetate|vinyl.?alcohol|acryl.?nitril|^acrylic|butadien|isopren|isobutylen|kautschuk|rubber|tire\b|aramid|alkyd|phenoxy|polyhydroxy|epichlor|vinylidene|sulphone|\bstyrene?.?(allyl|isopren)|poly ?\(?.?(4|1) |poly ?\((2|butadiene|methacryl)|poly\(1|poly\(4|poly\(2|ethylen.?acrylat|methacrylic acid|peva|^sb[sc]\b|^seb|thermoplastic elastom|^acetate$|cigarette filter|^r \d+\. |^eaa|polyester|kunstharz|polyester", "other polymer"),
+    (r"^(paek|pvac|cpvc|polyketone)\b", "other polymer"),
 ]
 _C = [
     (r"^calcite|^chalk|^carbonate$|caco3|^calcium carbonate|^kreide", "calcite"), (r"^talc|^talkum", "talc"), (r"^rutile", "TiO2 rutile"), (r"^anatase", "TiO2 anatase"),
@@ -99,11 +100,12 @@ _MINERAL = [(re.compile(rf"(?:{names})(?: \[.*| powder| film|, .*| membrane.*|_[
     ("TiO2", "TiO2 (phase not stated)"), ("Al2O3|Corundum|corundum", "alumina"), ("BaTiO3|Barium titanate", "barium titanate family"), ("SrTiO3|Tausonite", "strontium titanate"),
     ("LiPF6", "battery salt"), ("BiVO4", "bismuth vanadate"), ("BN|[Bb]oron nitride", "boron nitride"), ("CdO", "cadmium oxide"), ("CdS", "cadmium sulfide"), ("CeO2|Ceria|Cerianite", "ceria"),
     ("[Bb]entonite|Kaolinite|Montmorillonite", "clay mineral / raw clay"), ("CuO|Cu2O|Tenorite|Cuprite", "copper oxide"), ("Cordierite", "cordierite"), ("GaAs", "gallium arsenide"), ("[Gg]raphene oxide", "graphene oxide"),
-    ("[Gg]raphite(?: Powder.*|\.dat)?", "graphite"), ("[Dd]iamond", "diamond"), ("[Aa]patite|Hydroxylapatite|Hydroxyl-Apatite|Fluorapatite|Chlorapatite", "hydroxyapatite / calcium phosphate"),
+    ("[Gg]raphite(?: Powder.*|[.]dat)?", "graphite"), ("[Dd]iamond", "diamond"), ("[Aa]patite|Hydroxylapatite|Hydroxyl-Apatite|Fluorapatite|Chlorapatite", "hydroxyapatite / calcium phosphate"),
     ("LiCoO2", "layered lithium oxide (LiCoO2, NMC, NCA)"), ("LiMn2O4", "Li-Mn spinel LiMn2O4"), ("MnO2|Pyrolusite", "manganese dioxide"), ("NiO|Bunsenite", "nickel oxide"),
     ("Si|[Ss]ilicon", "silicon"), ("Ge", "germanium"), ("SiC|Moissanite.*", "silicon carbide"), ("Si3N4", "silicon nitride"), ("SnSe|SnS", "tin sulfide / selenide"), ("SnO2|Cassiterite", "tin dioxide"),
     ("In2O3", "indium oxide"), ("WO3", "tungsten trioxide"), ("MoO3|Molybdite", "molybdenum trioxide"), ("V2O5", "vanadium pentoxide"), ("TiC", "titanium carbide"), ("TiB2|ZrB2|HfB2", "ultra-high-temperature boride ceramic"),
-    ("ZnO|Zincite|Zinc_oxide", "zinc oxide"), ("ZnS|Sphalerite|Wurtzite", "zinc sulfide"), ("ZnFe2O4|ZnAl2O4|Franklinite|Gahnite", "spinel ZnFe2O4-ZnAl2O4"), ("ZrO2|Zirconia|Baddeleyite", "zirconia"), ("LiNbO3", "lithium niobate"), ("Mullite", "mullite")]]
+    ("ZnO|Zincite|Zinc_oxide", "zinc oxide"), ("ZnS|Sphalerite|Wurtzite", "zinc sulfide"), ("ZnFe2O4|ZnAl2O4|Franklinite|Gahnite", "spinel ZnFe2O4-ZnAl2O4"), ("ZrO2|Zirconia|Baddeleyite", "zirconia"), ("LiNbO3", "lithium niobate"), ("Mullite", "mullite"),
+    ("Coesite", "coesite"), ("GaN", "gallium nitride"), ("MgO|Periclase", "magnesium oxide"), ("CaO|Lime", "calcium oxide"), ("Nb2O5", "niobium pentoxide")]]
 
 
 def refine(raw, label):

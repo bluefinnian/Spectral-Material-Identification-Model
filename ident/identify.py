@@ -611,7 +611,7 @@ def main(argv=None):
     met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
     main = met.get("xrd", {}).get("phases") if met.get("xrd", {}).get("answer") != "ABSTAIN" else None
     if main and ebsd_systems(scope):
-        s = "hexagonal" if main[0]["structure"] == "hcp" else "cubic"
+        s = dict(hcp="hexagonal", bct="tetragonal").get(main[0]["structure"], "cubic")
         met["xrd"]["ebsd"] = f"agrees: {s}" if s in ebsd_systems(scope) else f"disagrees: the pattern's main structure is {s}, the map says {' and '.join(sorted(ebsd_systems(scope)))}. Repeat one of them"
     known = dict(raman=files.get("raman"), natural=a.natural_fibre, elements=need); weights = composition or scope.get("eds", {}).get("weight_percent")
     if (mol or more or met or a.sem or scope) and not files:

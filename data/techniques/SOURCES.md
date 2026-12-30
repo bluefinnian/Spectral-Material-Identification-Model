@@ -5,7 +5,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | source | what | by | licence | shared publicly allowed |
 |---|---|---|---|---|
 | [pe_soil_pygcms](https://zenodo.org/records/12697969) | Pyrolysis GC-MS of eight plastics, for microplastics in soil. The record states no licence. For training here only (Finn, 25 December 2026), never shared. The detector was overloaded in about a quarter of the scans; single products are read on the clean flank of their peak. | Bartnick, Rodionov, Oster, Löder, Lehndorff | none stated | no |
-| [nrel_pygcms](https://figshare.com/articles/dataset/24463669) | Pyrolysis GC-MS of 58 research plastics. The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067. | National Renewable Energy Laboratory (deposit author: Material Characterization) | none stated | no |
+| [nrel_pygcms](https://figshare.com/articles/dataset/24463669) | Pyrolysis GC-MS of 58 research plastics. Licence read from the DataCite record of the deposit. Paper: Green Chem. 2024, 26, 7067. | National Renewable Energy Laboratory (deposit author: Material Characterization) | CC-BY-4.0 | yes |
 | [agri_plastics](https://zenodo.org/records/13980629) | Plastic films and nets used in farming: pyrolysis GC-MS, MALDI-TOF, GPC. Total ion curves only: the deposit leaves out the masses. | Institute of Polymers, Composites and Biomaterials | CC-BY-4.0 | yes |
 | [pu_foam](https://zenodo.org/records/23689334) | Aliphatic polyurethane foam aged 0 to 8 years: pyrolysis GC-MS, MALDI-TOF, solid-state NMR, WAXS.  | Sklenickova, Abbrent, Kockova, Mahun, Kobera, Pokorný, Hodan, Medeiros, Bala, Oga, Kubatova, Beneš | CC-BY-4.0 | yes |
 | [purdue_dart](https://purr.purdue.edu/publications/3127) | Pyrolysis-DART mass spectra of PE, PP, PS, PVC and three waste plastics (10.4231/h8nn-ca98).  | Halpern, Laskin | CC0-1.0 | yes |
@@ -38,7 +38,7 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [dma_pla_fbg](https://zenodo.org/records/17475652) | DMA of printed PLA.  | Mieloszyk | CC-BY-4.0 | yes |
 | [dma_ep5089](https://data.mendeley.com/datasets/k6pggf8zxw/1) | DMA of the epoxy adhesive Teroson EP 5089.  | Agha | CC-BY-4.0 | yes |
 | [dma_pc_pcabs](https://data.mendeley.com/datasets/k2m7mjb8mc/1) | DMA of PC and PC/ABS.  | Mu | CC-BY-4.0 | yes |
-| [nrel_ega](https://figshare.com/articles/dataset/24595695) | Infrared spectra of the gas given off by 28 heated plastics, with weight curves. The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067. | National Renewable Energy Laboratory (deposit author: Material Characterization) | none stated | no |
+| [nrel_ega](https://figshare.com/articles/dataset/24595695) | Infrared spectra of the gas given off by 28 heated plastics, with weight curves. Licence read from the DataCite record of the deposit. Paper: Green Chem. 2024, 26, 7067. | National Renewable Energy Laboratory (deposit author: Material Characterization) | CC-BY-4.0 | yes |
 | [polymer_density](https://data.mendeley.com/datasets/mpx684tzm6/1) | Measured densities of 305 polymers by chemical formula, collected from handbooks. The structures are pictures, so a polymer is named only where its formula belongs to one common plastic. | Shahrousvand, Keshavarz | CC-BY-4.0 | yes |
 | [glass_density](https://zenodo.org/records/17387446) | Composition and density of silicate glasses. Values from molecular dynamics are marked as calculated. | Gong, Olivetti | CC-BY-4.0 | yes |
 | [ea_ps_pe](https://zenodo.org/records/14860269) | Carbon content of PS and PE microplastics.  | Medina Faull, Taylor, Beaupré | CC-BY-4.0 | yes |
@@ -85,6 +85,30 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [semi_sns_snse](https://doi.org/10.5281/zenodo.12921997) | XPS added in version 6.  | Tołłoczko, Agata K. | CC-BY-4.0 | yes |
 | [semi_zno_pt](https://doi.org/10.5281/zenodo.22209357) | XPS added in version 6.  | Hruska, Martin; Vorochta, Michael | CC-BY-4.0 | yes |
 | [semi_zno_shilajit](https://doi.org/10.5281/zenodo.8329357) | UV-Vis added in version 6.  | Parthasarathi Perumal; Nazeer Ahamed Sathakkathulla; Kalaivani Kumaran; Ramaladevi Ravikumar; Justin Jayaraj Selvaraj; Vijayakumar Nagendran; Mariappan Gurusamy; Naazneen Shaik; Senthilkumar Gnanavadivel Prabhakaran; Vinothkumar Suruli Palanichamy; Vellaichamy Ganesan; Purushoth Prabhu Thiraviam; Seshan Gunalan; Suresh Rathinasamy | CC-BY-4.0 | yes |
+| [batt_biochar_tobacco](https://doi.org/10.5281/zenodo.25058013) | XPS added in version 7.  | he, shuyang | CC-BY-4.0 | yes |
+| [cem_aab_oxyanion](https://doi.org/10.58032/agh/a0oors) | XPS added in version 7.  | Król, Magdalena | CC-BY-4.0 | yes |
+| [cer_al2o3_film_chem](https://doi.org/10.34808/27wb-hr47) | XPS added in version 7.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
+| [cer_al2o3_film_xps](https://doi.org/10.34808/92k2-wd31) | XPS added in version 7.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
+| [cer_glassceramic_waste](https://doi.org/10.34808/x2xf-pg25) | XPS added in version 7.  | Natalia Anna Wójcik; Zuzanna Krupa; Maria Gazda; Sharafat Ali; Jacek Ryl; Stefania Wolff | CC-BY-4.0 | yes |
+| [cer_mxene_acetic](https://doi.org/10.14278/rodare.4578) | XPS added in version 7.  | Gurzeda, Bartosz Piotr; Boulanger, Nicolas; Li, Gui; Jørgensen, Mads Ry Vogel; Kantor, Innokenty; Baburin, Igor; Petre, Marta; Enachescu, Marius; Talyzin, Alexandr V. | CC-BY-4.0 | yes |
+| [cer_sic_nanowire](https://doi.org/10.17632/d6jv47y4gw.1) | EDS and XPS added in version 7.  | you, aichun; Xiao, Yupeng; Fu, Xianliang; Shen, Jinni; Xu, Man | CC-BY-4.0 | yes |
+| [coating_latex_dsc](https://doi.org/10.4121/622a18aa-6712-459e-b4e5-0c66bc98cfdd) | DMA added in version 7.  | Riccardo Biella; Santiago J. Garcia | CC-BY-4.0 | yes |
+| [collagen_des](https://doi.org/10.24339/4620715c-398f-4454-b6d2-f9da10afa12a) | DMA added in version 7.  | Davis, Stefan; Wise, Will; Abbott, Andrew; Bevan, Francesca; Paul, Gordon; Prasad, Kamalesh | CC-BY-4.0 | yes |
+| [leather_zeolite](https://doi.org/10.24339/3ffe0d06-04ba-415d-82c7-27b15f93c3eb) | 27Al solid-state NMR and SAXS added in version 7.  | Davis, Stefan; Wise, Will; Hendriksen, Wouter; Von Behr, Dirick; Zhang , Ethan ; Prabakar, Sujay | CC-BY-4.0 | yes |
+| [metal_cocrfemnni_coating](https://doi.org/10.17632/rbmxf6dg2w.1) | XRF added in version 7.  | Jarząbek; Włoczewski | CC-BY-4.0 | yes |
+| [nbr_standrews](https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1) | CHNS analysis and NMR of a plastic, 13C and NMR of a plastic, 1H added in version 7.  | nan | CC-BY-4.0 | yes |
+| [rubber_ssbr_ldh](https://doi.org/10.25403/UPresearchdata.28430240) | DMA added in version 7.  | Louise Jones | CC-BY-4.0 | yes |
+| [semi_bgcn](https://doi.org/10.58032/agh/8xjfiv) | NMR of a solid, 11B and NMR of a solid, 13C and UV-Vis added in version 7.  | Mech, Krzysztof; Sławek, Andrzej; Podborska, Agnieszka; Abdi, Gisya; Muzaffar, Sidra; Jarczewski, Sebastian; Sokołowski, Krystian; Musielak, Bogdan; Cechosz, Ewelina; Janioł, Marta; Szaciłowski, Konrad; Ponce de Leon, Carlos | CC-BY-4.0 | yes |
+| [semi_gan_as](https://doi.org/10.18150/prpti8) | XPS and single-crystal XRD, high-resolution 2theta/omega scan added in version 7.  | Olszewski, Wojciech | CC-BY-4.0 | yes |
+| [semi_gan_nw_tio2](https://doi.org/10.5281/zenodo.21293362) | UV-Vis added in version 7.  | Szewczyk, Jakub; Szymon, Radoslaw | CC-BY-4.0 | yes |
+| [semi_gcn_coo](https://doi.org/10.5061/dryad.cs0sj00) | UV-Vis and XPS added in version 7.  | Liu, Xuecheng; Zhang, Qian; Liang, Liwei; Chen, Lintao; Wang, Yuyou; Wen, Li; Tan, Xiaoqing; Huang, Hongyu | CC0-1.0 | yes |
+| [semi_gcn_exfol](https://doi.org/10.5281/zenodo.17699898) | UV-Vis added in version 7.  | Plaza Morales, Jorge; Arencibia, Amaya; López-Muñoz, María-José | CC-BY-4.0 | yes |
+| [semi_ltio2_gcn](https://doi.org/10.5281/zenodo.15267936) | UV-Vis added in version 7.  | Belko, Nikita | CC-BY-4.0 | yes |
+| [semi_tio2_facet_gd](https://doi.org/10.34808/1dq9-6p79) | UV-Vis added in version 7.  | Szymon Dudziak | CC-BY-4.0 | yes |
+| [tinbtasn](https://zenodo.org/records/14983825) | XPS added in version 7.  | Fojt, Jaroslav; Hybášek, Vojtěch; Jírů, Jitřenka; Voňavková, Ilona; Blahout, Tomáš; Vojtěch, Dalibor; Stoulil, Jan | cc-by-4.0 | yes |
+| [xps_316l](https://zenodo.org/records/20493900) | XPS added in version 7.  | Hočevar, Matej; Šetina Batič, Barbara; Drobne, Damjana; Kononenko, Veno; Gregorčič, Peter | cc-by-4.0 | yes |
+| [xps_in718](https://zenodo.org/records/24399683) | XPS added in version 7.  | S, SURYA PRAKASH; Swaminathan, Vasanth | cc-by-4.0 | yes |
+| [xps_ti](https://zenodo.org/records/18278016) | XPS added in version 7.  | Pura, Jarosław | cc-by-4.0 | yes |
 
 The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copied from the mass spectrum table; see data/molecules/SOURCES.md.
 
@@ -107,5 +131,4 @@ The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copie
 - **Zenodo 18864159**: Elemental analysis of sulfonated plastics, which are no longer the plastic itself.
 - **Zenodo 13377060**: River plastics whose number codes couldn't be matched to a material.
 - **Zenodo 23040141**: DMA of an epoxy resin; access to the files is restricted. One curve was read off the figure of its paper instead (epoxy_fatigue).
-- **NREL thermal analysis (figshare 24462004, 24593118, 24595626)**: Files of the instrument maker's own format (.tri).
 - **MDPI Polymers 18, 2628**: Its table gives PVC 68.5 % carbon and PP 73.7 %, which doesn't fit the formulas (38.4 and 85.6 %).

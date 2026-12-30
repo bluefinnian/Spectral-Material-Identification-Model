@@ -30,7 +30,7 @@ def add(path, new):
     for c in ("x", "y", "y2", "mz", "intensity"):
         if c in new:
             new[c] = [None if v is None or isinstance(v, float) else v for v in new[c]]
-    text = [c for c in new if c not in ("x", "y", "y2", "mz", "intensity", "density", "low", "high", "sd", "pubchem_cid", "precursor_mz", "retention_index", "measured", "public_ok", "derivative")]
+    text = [c for c in new if c not in ("x", "y", "y2", "mz", "intensity", "density", "low", "high", "sd", "pubchem_cid", "precursor_mz", "retention_index", "measured", "public_ok", "derivative") and not pd.api.types.is_float_dtype(old[c])]
     new[text] = new[text].astype(object).where(new[text].notna(), "")
     assert new.record_id.is_unique
     out = pd.concat([old[~old.record_id.isin(new.record_id)], new], ignore_index=True)

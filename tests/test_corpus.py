@@ -4,7 +4,7 @@ import numpy as np, pandas as pd, pytest
 
 from agents.common import corpus, with_channels
 from agents.harvest import OUT, ROOT, SCHEMA, Sink, xy
-from agents import gaps6, version6  # noqa: F401
+from agents import gaps6, version6, version7  # noqa: F401
 from agents.handover import SOURCES  # the registry with every source
 from agents.vocab import MORE, PHASES, POLYMERS, classify, refine
 
@@ -88,7 +88,7 @@ def test_state_columns(d):
 
 
 def test_earlier_sources_keep_their_part():
-    v1 = pd.read_csv(ROOT / "data/version5_parts.csv")
+    v1 = pd.read_csv(ROOT / "data/version6_parts.csv")
     for ch, q in v1.groupby("channel"):
         s = pd.read_csv(ROOT / f"splits/grouped_{ch}.csv").drop_duplicates("source_id").merge(q, on="source_id")
         assert len(s) and (s.part_x == s.part_y).all()

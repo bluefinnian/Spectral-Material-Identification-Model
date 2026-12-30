@@ -605,3 +605,253 @@ os_flopp:0ff08e1736d8859468ea,os_flopp,os_flopp/column 33326,PS,shows a nitrile 
 os_flopp:a4e8b0044ac8757c14ea,os_flopp,os_flopp/column 33335,PVC,shows a nitrile line near 2237 cm-1,PVC,0.995,PVC,True,False,,leave out
 os_flopp:c0d4c3ccfe266efb6da6,os_flopp,os_flopp/column 33337,PVC,shows a nitrile line near 2237 cm-1,PVC,0.997,PVC,True,False,,leave out
 os_kozloski:0f54ec49b0509106ca0d,os_kozloski,os_kozloski/column 39632,PVC,shows a nitrile line near 2237 cm-1,PVC,0.997,PVC,True,False,,leave out
+raman_agh:7b1a6c51082f06ff0513,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:59fbf7630f7c8fa0185c,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:3d61449354a430674f64,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:ca8e21776e205d2d58a8,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:208143db269a7a56a3e1,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:8f431b5d02c7ebebc783,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:5495293b52abd63e5857,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:641b490edbb584126f9e,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:222ab38ac29a6c906ea5,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:33e2a6256a198ad05768,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:e4dc6e38a03949bcda19,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:be2261d38dfa3b9daebb,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:632cad919e4ed7586062,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:daa47ce768ed9bbf65b5,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:b2dd3ad488637b278334,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f91c415eaac6ee1cc00c,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:6ca70610895f6b2ecf99,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:eaf802ac8f72e47334b2,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:fbdeeea3c90ff66172d2,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:3732700137bed59cae8d,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:e271735c8b4a2620d935,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:173b7c7b05f8ac5d6541,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:b2298b9651792989d064,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:69efddbb6dff4686bcc2,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:265cb0e0fd0b5960351b,raman_agh,raman_agh/pvc07,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:e0c70054280ed96f02f2,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:9cad09d2ce4e51ddfc0c,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:675e1418e52c5b7f49f5,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:84ee232cf1a68af88477,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:ba23a61656dfcde638b3,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:866c6febda930ee0eb7d,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:67b391323ab4bb3e8bfd,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:4052a81ca4285a37e380,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:f6d745e2dc27e90becb7,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:8d718921bf5701e9136f,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:8524c8ccfa2f96a53bf1,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:ce753d2e3b1592b1d494,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:af8e9431bd2d46971cbd,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:c91b1f65b2a603e2c306,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:fa75ed9c8ce21449d4e0,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:618d01c72a71d189f423,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:b8255420dfddbd84e751,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:b83938f5537a499a77aa,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:27429da7eea6eeb3392d,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:a91856cc453f6559a4e3,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:8d414bd4ca90556b8177,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:08bf52b610b91b058db0,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:37d2bd5b54d1abcc664d,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:1026dd85fd69e751275d,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:3d5a0efc6321d3efc1d9,raman_agh,raman_agh/pvc08,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:221208e2d3bee199e05d,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:fc64ca2c4fb43d056720,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:d08ae19b0955747259d5,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:b12469306679fc920ba2,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:b8fed1e5c9436a17d513,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:0be16a379b926debde3d,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:01b5f1353090f7cc9423,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:dae0fd79ead677400f0a,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:e7c6e30ffa9c748cf106,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:cb1dfa33de03a1900d4d,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:fbdb9a49002c98d76deb,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:6251979835e0cca8fe7c,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:073ebcfd7f7dc2d5a6ea,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:c48892cd69ed5f3ffd25,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:e9a755e14edc4f370978,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:56c89325dec1f69ae4a6,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:e595950c82bee275e4ca,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:e425c099e0e8d80823a9,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:0c4c3d1a36c0f395d525,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:e9d9e03b100832d3b2b9,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:3f67c56077edce569ed8,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:eea6d2559370ff7dc4c1,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:72b247de0af94cc8d019,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:5235f2b2249fa071ec19,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:dddd6a5876c05f86d532,raman_agh,raman_agh/pvc01,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:27744c3f37423890a217,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:c0dfffccf06866841006,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:de00f18cb194ed4a4e9f,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:4f77978b6bde2c205a9b,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:73497cfd2f470bf9c3bf,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:4d5593fa48620f54c1d2,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:e921164b6ab9c911a2be,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:84fb7cb9e4e31363a3b7,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:ceda1be9e9073345582b,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:6b09769b71b8a225b5d7,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:5cef697513deb03270c8,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f5df2cbf3e2621cba053,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f38a37d8c81f2070c784,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:8b136ae7c38ad8f680bb,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f8c3a8f7ee0f01055ddf,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:3983527b1d1af4a0f9c9,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:cda81f8ac41680e8c59a,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:509dd53b0d291cae77d8,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:debd71db29a1dbf614b3,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:66e1ea7ac7dc9a1adb62,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:5a5b9bb90765ae6b23dc,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:9321da13fad3ded79bae,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:ef78cb90f766b10bb055,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:82ed28644a44c3239a83,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:a77eab8e15f323526fba,raman_agh,raman_agh/pvc02,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:cde4086f3ce5226df1a8,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:9ab0be13c4eda424d905,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:501c5cff156f93520f12,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:e83150576d6b23d53f38,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:2c610b73ecfe76f25155,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:ab94b37a3ed037022bf4,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:269c1efbe64ccd56ed38,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:5861a1cde7dd8a11ac68,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:d004657554efe66d7e46,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:27430544f0dabd67e432,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:dec061b7b7cc325aeae0,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:bf79d4937bd85ce7a45f,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:166e83dec601cfc4b2f5,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:3de7a3b9dda7582258e6,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:160684cdb6369488932a,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:7bcc634833d3ace78a6d,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:406deb33ec68633aae2e,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:2bc43acfc99ad66d782a,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:b0d488d770500a1eb4b6,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:bab5f9cee5b47b443159,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:a6109fcaa90e4e0f9182,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:927b3bb57473d6a72b53,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:0465899066dc9a43525d,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:5617b72f0ef382c5916c,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:171e57565e8cd5da9175,raman_agh,raman_agh/pvc11,PVC,shows styrene lines at 1001 and 1602 cm-1 and a nitrile line at 2237 cm-1,,,,,True,ABS,relabel
+raman_agh:b80cb346c021d1f841f4,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:49afb82655430ca63e21,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:93a15fade111205b9876,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:d474f7a338e88eaf4fba,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:7428968c7e00dd640a04,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f1862da25786d7881914,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:1a594697989de2db6a72,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:b87bda0e18d7e16eb67d,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:79573908bae5a0890003,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:88cb6ad0197deb897c2b,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:ce2e2d0bd437202bc440,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:3f114fd987d2587d0d11,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:cc789874cafdb61cc8e5,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f54c298ce5d9c03a97bf,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:4e1cd93563d63f1ec7ae,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:49f8f7ade8f3bd9eae84,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:78a724e5f0a3cb948157,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:89f3a21745d54267caab,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:7861adbe3f4433fbd5fe,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:f0fdf735162ad02a57a0,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:91a1dc65f5a8e129477c,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:e1341479ccac46dd1377,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:d7689d3e8b9065345671,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:4193ed3f8ed28408d6ae,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:6306b80ef8c58a4d7a76,raman_agh,raman_agh/pvc12,PVC,"shows amide and CH2 lines, probably nylon, none of PVC",,,,,True,,withdraw
+raman_agh:316a332419a97d0a588b,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:e61daaa3d6c9ea398e92,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:8f8e7e436f9a68c7a690,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:2684523adae8c4e0560b,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:6a1acdb10540239e5df2,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:00693224729b2be6c2c6,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:06185ae51303bb3fadb0,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:8984b283241d13a7483d,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:d6112bd3e1410d4d47a0,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:01c14b3007ed47b4a4b8,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:bbe472cb0d4505fa80cc,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:c0d417b09ac58619b8f4,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:36401b02851087e4ad6f,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:f2f411592921cc4d7a8a,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:7d54ade890e63ac6f56d,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:1b8081b91fdcd517eedd,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:f6bcc790dca28af64218,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:22faa8710ea6d367e07d,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:f93d5ad24e78ee0ddd27,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:e24fc6c0a4e30a404c78,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:814c79708ed4315ccb7b,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:89ab8a9664c26513a8eb,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:773d04fdda7de462ff16,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:e9cccff21f92ca2caeaf,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:697ba86a142f7f5463ab,raman_agh,raman_agh/pc06,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:2fbb7e1d379e5dc86fc9,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:2ec36e17397604794f22,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:fafe8c1409de00844ae9,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:33cf4536224f3636d559,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:02d56b47411b33145dcb,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:810964df83016ff08ee5,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:775da99a8209bab88ebb,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:7ba6595992695228582f,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:4beba0c227355627278e,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:6ab11c1f6a0a100465c5,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:2beaca3d4d16c7a024ca,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:41f8d309db4f8656197a,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:422917c37408ca892596,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:600330e182fe519348a7,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:c3802fb23b0870120c15,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:ebc570d3ae5eb5f28f48,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:a843b4728fbb752c7690,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:e23852da47fa5a9412ae,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:f6ec0abc3d5f2d7f1ab7,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:dc192576966e8dc4ac89,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:7a7fc9f440999e439bc5,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:319f009cfd6e2ab65d01,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:bef1755add31c4cb597b,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:e0eb4c1b6fe912b28e5a,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:4345a32e73d53aed8ccb,raman_agh,raman_agh/pc08,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:94cb2687cbb9bda2c80a,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:c40c03e007fcde9cf6b1,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:709e2966fd64a1a93a79,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:0cc6defcf72db1304b48,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:158bc49b93843b58bc5f,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:34bff6dc158f40d0025f,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:5ecf5fa02c2a661b10ee,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:60d95451ba659a132f27,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:b45eb303cd75708d0859,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:d4d42695ac9ef4314665,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:2e18c435260b2f0406d0,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:9691f09faecaf81ea3a0,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:3a72b2a8fed80a0f1d0f,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:96ef3b9b0b09bb83b1ea,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:df8f992181388d6c0c87,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:ce35a9c7dfe706a68dec,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:710dac8da3780b9563d4,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:3f317a6b1b710e0d69b8,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:92a42f0c8c97672ec133,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:9e5a30a0d8c4bd1266b7,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:4c16c0efac554e6783a0,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:d46e0040080602d45f15,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:49fb169d9dcd1c969fc8,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:0c220cf3cd01b2884400,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:f05d4c95fba89e3529be,raman_agh,raman_agh/pc01,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:37ba814a1957ba944c01,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:4fb5c94cd46854cf68ea,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:19b110ed671b46834bbe,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:ad45f0b1f60c5f05db67,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:c687d0fddfc984744ad7,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:ef75f5408cc94b2436f7,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:c6bf9942b38fc7cda137,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:6f3cb7e20592b7731f3e,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:f921ff3cd94f8a8ff082,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:9649a769d5a638473ba3,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:1ac8f6caa4b0e575be03,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:6d00047e8e4cd39254f1,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:71b184e3b7e9232588ac,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:77b6038ee22d264eb083,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:0387866b2ae88233452c,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:cc52c20913aaf73d2f23,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:1637e9db515b7a76de96,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:acfed919630ba0898168,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:a53f45a1decf75f79328,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:d9a20223759b8deecdb2,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:b6bf259f8caade91942d,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:e57eb91bf69556d9a652,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:974cbcb39d6faf2a7f93,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:2fd0f4b63d042f480dfa,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
+raman_agh:abfcef3d1ef9a15ea666,raman_agh,raman_agh/pc02,PC,"shows the polypropylene lines at 808 and 841 cm-1, none of polycarbonate",,,,,True,PP,relabel
