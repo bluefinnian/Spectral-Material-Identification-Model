@@ -256,8 +256,9 @@ Alloy 738 LC: Cr15.7-16.3 Co8-9 Al3.2-3.7 Ti3.2-3.7 W2.4-2.8 Mo1.5-2 Ta1.5-2 Nb.
 Alloy 247 LC: W9.3-9.7 Co9-9.5 Cr8-8.5 Al5.3-5.8 Ta3-3.4 Hf1.2-1.6 Ti.6-.9 Mo.4-.6 C.05-.1"""),
     ("nickel", "Ni", HAYNES, "~", """
 Alloy C-22: Cr22 Mo13 W3 Fe3 Co<2.5 Mn<.5 Si<.08 V<.35 Cu<.5 C<.01
-Haynes 282: Cr20 Co10 Mo8.5 Ti2.1 Al1.5 Fe<1.5 Mn<.3 Si<.15 C.06
-Waspaloy: Cr19 Co13.5 Mo4.3 Ti3 Al1.5 Fe<2 Mn<.1 Si<.15 Cu<.1 Zr.05 C.08"""),
+Haynes 282: Cr20 Co10 Mo8.5 Ti2.1 Al1.5 Fe<1.5 Mn<.3 Si<.15 C.06"""),
+    ("nickel", "Ni", TMS + "superalloystable_wroughtcomp.pdf", "", """
+Waspaloy: Cr18-21 Co12-15 Mo3.5-5 Ti2.75-3.25 Al1.2-1.6 Fe<2 Mn<1 Si<.75 Cu<.5 Zr.02-.12 C.02-.1"""),
     ("cobalt", "Co", HAYNES, "~", """
 Haynes 25: Cr20 W15 Ni10 Fe3 Mn1.5 Mo<1 Si<.4 C.1
 Haynes 188: Ni22 Cr22 W14 Fe<3 Mn<1.25 Si.35 C.1"""),

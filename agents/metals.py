@@ -1,6 +1,6 @@
 """Measured diffraction patterns of metals and alloys, from open deposits on Zenodo, Figshare and Mendeley Data and from the corpus.
 
-usage: python -m agents.metals [fetch|build]      (no argument = both)
+usage: python -m agents.metals [fetch|build|add]      (no argument = fetch and build)
 
 corpus/metals/xrd.parquet    one row per pattern: x is 2theta in degrees, y the intensity, wavelength_A the wavelength
     alloy, base              what the deposit says the sample is, and its main element
@@ -13,10 +13,11 @@ corpus/metals/xps.parquet    XPS spectra of alloys: x is the binding energy in e
 corpus/metals/census.csv
 Everything here is measured. Nothing in corpus/ goes in the public repository.
 """
-import csv, io, json, re, struct, sys, urllib.request, zipfile
+import csv, io, json, re, struct, sys, time, urllib.request, zipfile
 from xml.etree import ElementTree
 import numpy as np, pandas as pd
 
+from . import metals_third as third
 from .harvest import RAW, ROOT
 
 DEST = ROOT / "corpus/metals"
@@ -110,10 +111,17 @@ class Remote(io.RawIOBase):
         k = min(len(b), self.size - self.at)
         if k <= 0:
             return 0
-        q = urllib.request.urlopen(urllib.request.Request(self.url, headers={"Range": f"bytes={self.at}-{self.at + k - 1}"}), timeout=60)
+        for wait in (2, 6, 15, None):
+            try:
+                q = urllib.request.urlopen(urllib.request.Request(self.url, headers={"User-Agent": "python", "Range": f"bytes={self.at}-{self.at + k - 1}"}), timeout=60)
+                d = q.read(); break
+            except OSError:
+                if wait is None:
+                    raise
+                time.sleep(wait)
         if q.status != 206:
             raise OSError("the server doesn't send parts of a file")
-        d = q.read(); b[:len(d)] = d; self.at += len(d); return len(d)
+        b[:len(d)] = d; self.at += len(d); return len(d)
 
 
 def fetch_more():
@@ -251,7 +259,9 @@ def rows(name):
     d = RAW / f"metals_{name}"
     F = lambda rx: sorted(p for p in d.rglob("*") if p.is_file() and re.search(rx, str(p.relative_to(d))))
     r = lambda x, y, lam, sample, alloy, comp, matrix="", basis="alloy", **k: dict(x=x, y=y, wavelength_A=lam, sample=sample, alloy=alloy, composition=comp, matrix=matrix, matrix_basis=basis if matrix else "", **k)
-    if name == "in718_powder":
+    if name in third.THIRD:
+        yield from third.rows(name, d, F, r, sys.modules[__name__])
+    elif name == "in718_powder":
         lat = {q["scan"].replace(" ", "_"): float(q["lattice_parameter_A"]) for q in csv.DictReader(open(F(r"xrd_displacement_fit\.csv$")[0])) if float(q["rms_residual_deg"]) < .02}
         for p in F(r"05_xrd/raw/.*job_\d+\.csv$"):
             yield r(*two(p), CU, p.stem, "Inconel 718", IN718, "fcc", "source", lattice_A=lat.get(p.stem), state="powder")
@@ -498,6 +508,7 @@ def xps_rows():
         for j in range(0, 20, 2):
             q = a[[j, j + 1]].dropna().to_numpy()
             yield "xps_in718", "Inconel 718", p.stem[4:6], "Survey" if j == 0 else f"{q[:, 0].min():.0f}-{q[:, 0].max():.0f} eV", *q.T, "powder, fresh" if "S0" in p.stem else "powder, used seven times"
+    yield from third.xps(RAW)
     for s, x in pd.read_excel(next((RAW / "metals_xps_ti").rglob("Ti_TNTZ.xlsx")), sheet_name=None, header=None).items():
         n = x.apply(pd.to_numeric, errors="coerce"); seen = set()
         for j in range(x.shape[1] - 1):               # an axis column goes down in even steps of 0.1 eV; the counts are the next full column
@@ -514,7 +525,7 @@ def build_xps():
     for s, alloy, sample, region, x, y, state in xps_rows():
         j = json.loads((RAW / f"metals_{s}/_record.json").read_text())["metadata"]
         out.append(dict(record_id=f"metals-{s}-{sample}-{region}", source_id=s, technique="XPS", alloy=alloy, sample=sample, region=region, state=state, x_unit="binding energy, eV", x=np.asarray(x, float), y=np.asarray(y, float), measured=True,
-                        licence_id=j["license"]["id"], url=f"https://zenodo.org/records/{XPS[s][0]}", authors="; ".join(dict.fromkeys(c["name"] for c in j["creators"]))))
+                        licence_id=j["license"]["id"], url=third.url(s) if s in third.THIRD else f"https://zenodo.org/records/{XPS[s][0]}", authors="; ".join(dict.fromkeys(c["name"].strip() for c in j["creators"] if c["name"].strip()))))
     d = pd.DataFrame(out); assert d.record_id.is_unique, d.record_id[d.record_id.duplicated()].tolist()[:4]
     d.to_parquet(DEST / "xps.parquet", index=False); print("xps", d.groupby(["source_id", "alloy"]).size().to_dict())
 
@@ -538,16 +549,20 @@ def libs_coupons():
     d.to_parquet(DEST / "libs.parquet", index=False); print("libs", d.groupby("material").size().to_dict())
 
 
-def build():
+def build(add=False):
+    """add=True keeps the rows already in xrd.parquet and reads in only the sources of agents/metals_third.py: enough where the other raw files and the corpus aren't at hand."""
     out = []
-    for name, url in [(k, f"https://zenodo.org/records/{v[0]}") for k, v in (SOURCES | MORE).items()] + [(k, f"https://doi.org/10.6084/m9.figshare.{v[0]}") for k, v in FIGSHARE.items()] + [(k, v[0]) for k, v in HAND.items()]:
+    for name, url in [(k, f"https://zenodo.org/records/{v[0]}") for k, v in (SOURCES | MORE).items()] + [(k, f"https://doi.org/10.6084/m9.figshare.{v[0]}") for k, v in FIGSHARE.items()] + [(k, v[0]) for k, v in HAND.items()] + [(k, third.url(k)) for k in third.THIRD]:
+        if add and name not in third.THIRD:
+            continue
         j = json.loads((RAW / f"metals_{name}/_record.json").read_text())["metadata"]
         got = list(rows(name))
         for q in got:
-            out.append(dict(source_id=name, licence_id=j["license"]["id"], url=url, authors="; ".join(dict.fromkeys(c["name"] for c in j["creators"])),
+            out.append(dict(source_id=name, licence_id=j["license"]["id"], url=url, authors="; ".join(dict.fromkeys(c["name"].strip() for c in j["creators"] if c["name"].strip())),
                             laboratory=next((c["affiliation"] for c in j["creators"] if c.get("affiliation")), "")) | q)
         print(f"{name:18s} {len(got):5d}", flush=True)
-    c = list(corpus_rows()); print("corpus", len(c)); out += c
+    if not add:
+        c = list(corpus_rows()); print("corpus", len(c)); out += c
     for n, q in enumerate(out):
         x, y = np.asarray(q["x"], float), np.asarray(q["y"], float); o = np.argsort(x, kind="stable"); x, y = x[o], y[o]
         x, i = np.unique(x, return_index=True); q["x"], q["y"] = x, y[i]
@@ -555,6 +570,8 @@ def build():
         q.update(record_id=f"metals-{q['source_id']}-{q['sample']}", composition=json.dumps(comp), base=max(comp, key=comp.get) if comp else "", comp_unit=q.get("comp_unit") or ("wt %" if comp else ""),
                  composition_basis=q.get("composition_basis") or ("nominal" if comp else ""), probe=q.get("probe") or "X-ray", surface=bool(q.get("surface")), measured=True, technique="Diffraction")
     d = pd.DataFrame(out)
+    if add:
+        old = pd.read_parquet(DEST / "xrd.parquet"); d = pd.concat([old[~old.source_id.isin(third.THIRD)], d], ignore_index=True)
     for c in ("matrix", "matrix_basis", "other_phases", "state", "laboratory", "authors"):
         d[c] = d[c].fillna("")
     assert d.record_id.is_unique, d.record_id[d.record_id.duplicated()].tolist()[:5]
@@ -567,6 +584,8 @@ def build():
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else "both"
     if a in ("both", "fetch"):
-        fetch(); fetch_more()
+        fetch(); fetch_more(); third.fetch(RAW)
+    if a == "add":
+        build(add=True)
     if a in ("both", "build"):
         build(); build_xps(); libs_coupons()

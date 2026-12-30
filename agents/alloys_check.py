@@ -134,6 +134,55 @@ Inconel X-750: Cr14-17 Fe5-9 Ti2.25-2.75 Nb.7-1.2 Al.4-1
 Alloy C-276: Cr14.5-16.5 Mo15-17 Fe4-7 W3-4.5 Co<2.5
 Hastelloy X: Cr20.5-23 Fe17-20 Mo8-10 Co.5-2.5 W.2-1
 Incoloy 825: Cr19.5-23.5 Ni38-46 Mo2.5-3.5 Cu1.5-3 Ti.6-1.2"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6280", """
+C27000: Cu63-68.5 Pb<.09 Fe<.07
+C27200: Cu62-65 Pb<.07 Fe<.07
+C28000: Cu59-63 Pb<.09 Fe<.07"""),
+    ("https://www.concast.com/files/wrought_chem_comp.pdf", """
+C24000: Cu78.5-81.5 Pb<.05 Fe<.05"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6287", """
+C33000: Cu65-68 Pb.25-.7 Fe<.07
+C35300: Cu60-63 Pb1.5-2.5 Fe<.15
+C37700: Cu58-61 Pb1.5-2.5 Fe<.3
+C38000: Cu55-60 Pb1.5-2.5 Fe<.35 Al<.5 Sn<.3
+C38500: Cu55-59 Pb2.5-3.5 Fe<.35"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6274", """
+C93200: Cu81-85 Sn6.3-7.5 Pb6-8 Zn1-4 Fe<.2 Ni<1
+C93700: Cu78-82 Sn9-11 Pb8-11 Zn<.8 Ni<.5"""),
+    ("https://www.concast.com/files/C90300.pdf", """
+C90300: Cu86-89 Pb<.3 Sn7.5-9 Zn3-5 Fe<.2 Ni<1"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6419", """
+C52400: Sn9-11 P.03-.35 Zn<.2 Fe<.1 Pb<.05"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6743", """
+5160: C.56-.64 Mn.75-1 Si.15-.3 Cr.7-.9"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6704", """
+52100: C.98-1.1 Mn.25-.45 Si.15-.3 Cr1.3-1.6"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6768", """
+4118: C.18-.23 Mn.7-.9 Si.15-.35 Cr.4-.6 Mo.08-.15"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6748", """
+1340: C.38-.43 Mn1.6-1.9 Si.15-.35"""),
+    ("https://doi.org/10.5281/zenodo.17704410", """
+309S: C<.08 Mn<2 Si<.75 Cr22-24 Ni12-15
+310S: C<.08 Mn<2 Si<1.5 Cr24-26 Ni19-22
+317L: C<.03 Mn<2 Si<.75 Cr18-20 Ni11-15 Mo3-4 N<.1"""),
+    ("https://www.azom.com/article.aspx?ArticleID=6617", """
+2618: Cu1.9-2.7 Si<.25 Fe.9-1.3 Mg1.3-1.8 Ti.04-.1 Ni.9-1.2"""),
+    ("https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf", """
+Ti grade 1: C<.08 O<.18 N<.03 Fe<.2
+Ti grade 2: C<.08 O<.25 N<.03 Fe<.3
+Ti grade 4: C<.08 O<.4 N<.05 Fe<.5
+Ti-6Al-4V: Al5.5-6.75 V3.5-4.5 Fe<.4 O<.2 N<.05 C<.08
+Ti-3Al-2.5V: Al2.5-3.5 V2-3 Fe<.25 O<.15 N<.03 C<.08"""),
+    # an older handbook of the same maker: catches a misreading, but isn't an independent source
+    ("https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf", """
+Nickel 200: Cu<.25 Fe<.4 Mn<.35 Si<.35
+Monel 400: Cu28-34 Fe<2.5 Mn<2 C<.3 Si<.5
+Monel K-500: Cu27-33 Al2.3-3.15 Ti.35-.85 Fe<2 C<.25 Mn<1.5 Si<.5
+Inconel 690: Cr27-31 Fe7-11 C<.05 Mn<.5 Si<.5 Cu<.5
+Incoloy 800: Ni30-35 Cr19-23 C<.1 Mn<1.5 Si<1 Cu<.75 Al.15-.6 Ti.15-.6
+Incoloy 903: Ni36-40 Co13-17 Al.3-1.15 Ti1.2-1.85 Nb2.4-3.5"""),
+    ("https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf", """
+Waspaloy: Fe<2 Cr18-21 Ti2.75-3.25 Co12-15 Mo3.5-5 C.02-.1 Mn<1 Si<.75 Al1.2-1.6 Cu<.5"""),
     (WIKI + "Zamak", """
 Zamak 2: Al3.5-4.3 Cu2.6-2.9 Mg.025-.05 Fe<.1
 Zamak 3: Al3.5-4.3 Cu<.25 Mg.025-.05 Fe<.1
