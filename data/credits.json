@@ -2727,6 +2727,20 @@
 "doi": "10.5281/zenodo.11548743",
 "title": "Dataset for Effects of sacrificial coating material in laser shock peening of L-PBF printed AlSi10Mg"
 },
+"metal_alsi10mg_ecap": {
+"authors": [
+"Snopiński, Przemysław"
+],
+"doi": "10.5281/zenodo.10802223",
+"title": "Dataset for the article entitled: \"Revealing the strengthening contribution of stacking faults, dislocations and grain boundaries in severely deformed LPBF AlSi10Mg alloy\""
+},
+"metal_altinb_rcca": {
+"authors": [
+"Kozlík, Jiří"
+],
+"doi": "10.5281/zenodo.13834660",
+"title": "Experimental data related to the publication: \"Phase Composition of AlTiNbMoV, AlTiNbTaZr and AlTiNbMoCr Refractory Complex Concentrated Alloys: A Correlation of Predictions and Experiment"
+},
 "metal_b319_ce": {
 "authors": [
 "Stroh, Joshua"
@@ -2774,6 +2788,25 @@
 "doi": "10.18150/SIOWH6",
 "title": "Electrodeposited CoFeNi MEA coating on a Cu substrate from chlorides solution with enhanced corrosion resistance"
 },
+"metal_cr_mo_si": {
+"authors": [
+"Ramdoss, Sri",
+"Larrieu, Julie",
+"Dortmund, Mareike",
+"Schliephake, Daniel",
+"Falcão, Gabriely",
+"Radi, Amin",
+"Tucker, Victoria",
+"Gludovatz, Bernd",
+"Eggeler, Yolita M.",
+"Albe, Karsten",
+"Schwaiger, Ruth",
+"Heilmaier, Martin",
+"Kauffmann, Alexander"
+],
+"doi": "10.5281/zenodo.22180067",
+"title": "Data from \"Critical Stresses Governing Slip and Deformation Twinning in Cr-Mo-Si Alloys\""
+},
 "metal_cr_nb_ti_zr": {
 "authors": [
 "Knapek, Michal"
@@ -2787,6 +2820,13 @@
 ],
 "doi": "10.5281/zenodo.15424511",
 "title": "Experimental data related to the publication: \"Microstructure and high temperature mechanical properties of refractory Cr-Nb-Ti-Zr alloy prepared by laser directed energy deposition\""
+},
+"metal_cr_nb_ti_zr_grad": {
+"authors": [
+"Knapek, Michal"
+],
+"doi": "10.5281/zenodo.17303597",
+"title": "Experimental data related to the publication: \"High-throughput microstructure characterization of compositionally graded Cr-Nb-Ti-Zr complex concentrated alloys (CCA) prepared by laser directed energy deposition\""
 },
 "metal_cu_al_ni": {
 "authors": [
@@ -2804,6 +2844,18 @@
 ],
 "doi": "10.18150/NRVM7R",
 "title": "Calorimetric data of the copper-magnesium system"
+},
+"metal_cu_ni_al": {
+"authors": [
+"Christofidou, Katerina",
+"Ferguson, Calum G.",
+"Hildyard, Emma",
+"Wilson, Alison",
+"Jones, Nick",
+"Stone, Howard"
+],
+"doi": "10.15131/shef.data.12752705",
+"title": "Data in support of \"On the continuous and discontinuous precipitation of the L12 phase in Cu-Ni-Al alloys\""
 },
 "metal_cu_porous": {
 "authors": [
@@ -2829,6 +2881,13 @@
 ],
 "doi": "10.5281/zenodo.24750547",
 "title": "Neutron diffraction and texture dataset for \"Surface-to-bulk phase partitioning in PBF-LB/M super duplex stainless steel for biomedical applications: an integrated XRD and neutron study\""
+},
+"metal_fe_la_b": {
+"authors": [
+"Raorane, Chaitany Jayprakash"
+],
+"doi": "10.5281/zenodo.22119793",
+"title": "Composition-dependent structural, magnetic, and magnetocaloric properties of Fe₇₀₋ₓLaₓB₁₅Si₅Nb₁₀ amorphous alloys"
 },
 "metal_feconi_bsibe": {
 "authors": [
@@ -2865,6 +2924,13 @@
 ],
 "doi": "10.5281/zenodo.14672893",
 "title": "Characterization of FeMnSiCu biodegradable alloy: microstructure, mechanical, corrosion and in vitro biological response"
+},
+"metal_film304": {
+"authors": [
+"Pechoušek, Jiří"
+],
+"doi": "10.5281/zenodo.17577839",
+"title": "Preparation and physico-chemical characterization of AISI 304 stainless steel film deposited by DC magnetron sputtering-Data"
 },
 "metal_h13_printed": {
 "authors": [
@@ -2985,6 +3051,30 @@
 "doi": "10.5281/zenodo.5070929",
 "title": "Flow behaviour of magnetic steel powder"
 },
+"metal_mg_pd_pt": {
+"authors": [
+"Pęska, Magda",
+"Dębski, Adam",
+"Terlicka, Sylwia",
+"Gierlotka, Wojciech",
+"Sypien, Anna",
+"Gasior, Wladyslaw",
+"Černý, Radovan",
+"Polanski, Marek"
+],
+"doi": "10.5281/zenodo.21702907",
+"title": "Phase constitution and hydrogen sorption properties of mechanically synthesized Mg-rich Mg-Pd–Pt alloys with nominal Mg₆Pd₁₋ₓPtₓ compositions"
+},
+"metal_mg_y_zr": {
+"authors": [
+"Jibin K George",
+"Michael Johanes",
+"Jagadeesha Thimmaiah",
+"manoj gupta"
+],
+"doi": "10.6084/m9.figshare.33439234",
+"title": "Dataset for: Comparative Effects of Shallow and Deep Cryogenic Treatments on the Microstructural, Thermal, Mechanical and Corrosion Response of Mg-1.8Y-0.3Zr Alloy"
+},
 "metal_ni_foam": {
 "authors": [
 "Minja, Antony Charles",
@@ -2998,6 +3088,15 @@
 ],
 "doi": "10.5281/zenodo.13884418",
 "title": "Energy recovery by an unbiased gas phase photofuel cell with a nickel foam supported WO3 photoanode decorated with plasmonic gold clusters"
+},
+"metal_niti_annealed": {
+"authors": [
+"Yuejie Hu",
+"Chuanjie Wang",
+"Haiyang Wang"
+],
+"doi": "10.6084/m9.figshare.32684646",
+"title": "An interpretable learning framework for exploring superelastic degradation of NiTi shape memory alloys using multimodal data"
 },
 "metal_niti_etched": {
 "authors": [
@@ -3168,6 +3267,19 @@
 "doi": "10.5281/zenodo.21993514",
 "title": "Experimental data related to the publication: \"Designing Homogeneous Ti-Nb-Fe-Sn β Titanium Alloys by PBF-LB: A Pre-Alloyed Powder Blend Strategy\""
 },
+"metal_ti_near_alpha": {
+"authors": [
+"Kuczyńska-Zemła, Donata",
+"Marco de Lucas, Maria del Carmen",
+"Lavisse, Luc",
+"Zemła, Marcin Roland",
+"Herbst, Frederic",
+"Pacorel, Victor",
+"Kwaśniak, Piotr"
+],
+"doi": "10.5281/zenodo.15295442",
+"title": "Dataset: Microstructural Influence on High-Temperature Oxidation of Near-α Titanium Alloys: Timetal 834 and 6242S."
+},
 "metal_ti_nitride": {
 "authors": [
 "Antolak-Dudka, Anna",
@@ -3179,6 +3291,19 @@
 ],
 "doi": "10.5281/zenodo.18504063",
 "title": "Dataset for research paper entitled \"Mechanical nitriding of titanium and its alloys as a feedstock for the additive manufacturing of functionally graded materials\""
+},
+"metal_tinbtasn": {
+"authors": [
+"Fojt, Jaroslav",
+"Hybášek, Vojtěch",
+"Jírů, Jitřenka",
+"Voňavková, Ilona",
+"Blahout, Tomáš",
+"Vojtěch, Dalibor",
+"Stoulil, Jan"
+],
+"doi": "10.5281/zenodo.14983825",
+"title": "Data for a publication \"Evaluation of corrosion behaviour in advanced beta-titanium alloy: A comparison between 3D printing and conventional manufacturing methods\""
 },
 "metal_w_hea": {
 "authors": [

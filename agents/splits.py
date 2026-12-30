@@ -4,8 +4,8 @@ usage: python -m agents.splits
 
 grouped_<channel>.csv  the split to report. Whole groups move together. A group is every record connected through a shared source, a shared instrument
                        name, a shared paper or a shared specimen, so nothing measured on one instrument, and no source, is on both sides.
-                       A source that an earlier version of the corpus already had keeps the part it had there (data/version5_parts.csv), so scores can be compared.
-                       new_source marks the ones version 6 added.
+                       A source that an earlier version of the corpus already had keeps the part it had there (data/version6_parts.csv), so scores can be compared.
+                       new_source marks the ones version 7 added.
 random_<channel>.csv   records shuffled one by one. Leaks on purpose. Its score is kept as the "leaked baseline", never as a result.
 balance.csv            records per class and part.
 baseline_by_source.csv the grouped score, source by source.
@@ -30,6 +30,8 @@ DRAWS = 20000
 # Sources that say only "PE" or "nylon" cannot be marked wrong for a call of LDPE or PA6, and spectra do not separate the grades anyway.
 MERGE = {"HDPE": "PE", "LDPE": "PE", "PE (grade not stated)": "PE", "PA6": "PA", "PA66": "PA", "PA (type not stated)": "PA"}
 
+# University of Cambridge, and one Sheffield deposit by the same people. ta_ti_v_w was training data already, so all of them are.
+CAMBRIDGE = ("ta_ti_v_w", "cmsx4_couple", "co_carbide", "co_csi", "co_ta", "hea_alcu", "hea_alcu_aged", "in718_repair", "ni_alnb", "ni_tcp", "niti_nb", "ti2448", "ti_co_beta", "ti_nb_au", "ti_nb_sn", "tifemoal", "tinbzr_omega", "toughmet3", "cu_ni_al")
 # Deposits of one laboratory whose instrument names differ or are not given.
 SAME_LAB = [("umn_hdpe_ipp", "umn_hdpe_ipp2", "umn_ipp_ps"), ("p3hb_fibres", "pcl_polymer", "pet_pa6_fil"), ("phbv_eva", "phbv_eva_xrd"), ("ramses_vib", "nir_hsi_types"),
             ("metal_m300_aged", "metal_ti_hydrogen", "metal_ti_nitride"), ("metal_feconi_bsibe", "metal_hea_be"),
@@ -41,9 +43,22 @@ SAME_LAB = [("umn_hdpe_ipp", "umn_hdpe_ipp2", "umn_ipp_ps"), ("p3hb_fibres", "pc
             ("cem_lc3_co2_csic", "cem_isotopic_csic", "cem_amines_csic", "cem_white_csic"),
             # version 7
             ("nrel_ftir", "nrel_dsc", "nrel_tga", "nrel_tga_air"), ("exeter_paek", "exeter_filaments"), ("pp_flax_basalt", "pp_basalt_silica"), ("pmma_ldpe_dsc", "polyolefin_bitumen_dsc"),
-            ("mars_salts", "raman_minerals_mix")]
-# The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory, high_mn_steel shares ti64_cu's.
-METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride", "high_mn_steel")}
+            ("mars_salts", "raman_minerals_mix"), ("adh_morin_cave", "adh_paleo_tga"),
+            ("paint_boglosa", "paint_kiruna", "adh_prisma", "lacquer_nitrocellulose", "wood_medieval", "leather_vasa2"), ("rubber_ssbr_ldh", "wood_pulp_tga"),
+            ("batt_v2o5_gd_ir", "batt_v2o5_gd_xrd", "batt_v2o5_gd_dsc_in", "batt_v2o5_gd_dsc_ox", "batt_v2o5_gd_tg_in"),
+            ("batt_biochar_pap_ftir", "batt_biochar_pap_ftir3", "batt_biochar_pap_tga2", "batt_biochar_pap_xrd2", "ftir_biochar", "tga_biochar"), ("cem_afm_aft", "cem_byf_clinker", "cem_c3s_c3a"),
+            ("semi_gcn_anneal", "semi_ltio2_gcn", "semi_tio2_gcn"), ("cer_corundum_quartz", "cer_quartz_cold"), ("cer_glassceramic_waste", "cer_bioglass_gd2"), ("batt_nbmow", "batt_naion_96"),
+            ("semi_gan_nw_schottky", "semi_gan_nw_tio2"), ("metal_kit_noble", "metal_kit_mo_cr", "metal_cr_mo_si"), ("metal_cr_nb_ti_zr_grad", "metal_cr_nb_ti_zr", "metal_cr_nb_ti_zr_2"),
+            tuple("metal_" + k for k in CAMBRIDGE)]
+# The alloy route (ident/alloy.py) was tuned on the first six, so they are training data here too; ti_hydrogen and ti_nitride share m300_aged's laboratory, high_mn_steel shares ti64_cu's, film304 ss316l_oxid's.
+# mg_pd_pt is from the laboratory of m300_aged.
+METAL_TRAIN = {"metal_" + k for k in ("in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged", "ti_hydrogen", "ti_nitride", "high_mn_steel", "film304", "mg_pd_pt", *CAMBRIDGE)}
+
+
+# uftir_tamu is the only infrared source of several plastics (PPS, SAN, ASA, nylon 11, 12, 612) and would be a third of the validation part; mg_salts_ucsc is 83 spectra of two samples;
+# collagen_des has few, uneven points that look read off a printed figure; nbr_standrews is the only nitrile rubber; bed_minerals is emission, unlike all other infrared;
+# tartu_atr is traced from pictures and holds one spectrum each of many materials.
+NOT_A_TEST = ("uftir_tamu", "mg_salts_ucsc", "collagen_des", "nbr_standrews", "bed_minerals", "tartu_atr")
 
 
 def groups(d):
@@ -80,10 +95,10 @@ def file_name(ch):
 
 def grouped_split(d, rng, kept):
     """Pick the groups for test (then validation) that let the most classes be tested on an unseen group while still having training data.
-    kept: {source: part} from version 5, and the metals. A group that holds one of those sources takes its part and is not drawn."""
+    kept: {source: part} from version 6, and the metals. A group that holds one of those sources takes its part and is not drawn."""
     old = d.assign(p=d.source_id.map(kept)).dropna(subset="p").groupby("group").p.unique()
     clash = old[old.map(len) > 1]
-    assert clash.empty, f"sources of version 5 on different sides are now connected: {clash}"
+    assert clash.empty, f"sources of version 6 on different sides are now connected: {clash}"
     part = d.group.map({g: p[0] for g, p in old.items()}).fillna("train")
     free = ~d.group.isin(old.index)
     for name, lo, hi in (("test", .10, .35), ("validation", .05, .25)):
@@ -166,7 +181,7 @@ def main():
     DIR.mkdir(exist_ok=True)
     full = with_channels(corpus())
     bal, base, src = [], [], []
-    before = pd.read_csv(ROOT / "data/version5_parts.csv")
+    before = pd.read_csv(ROOT / "data/version6_parts.csv")  # one correction to it: ftir_biochar and tga_biochar are in training, because they come from the laboratory of lignin_organosolv
     for ch in GRID:
         d = full[(full.channel == ch) & full.usable].reset_index(drop=True)
         if ch.startswith("DSC"):  # isothermal and oxidation runs have time as their axis
@@ -177,6 +192,7 @@ def main():
         kept = before[before.channel == file_name(ch)].set_index("source_id").part.to_dict()
         d["new_source"] = ~d.source_id.isin(kept)
         parts_fixed = kept | {s: "train" if s in METAL_TRAIN else "test" for s in d.source_id.unique() if s.startswith("metal_")}
+        parts_fixed |= {s: "train" for s in NOT_A_TEST if s in set(d.source_id)}
         rng, shuffle = (np.random.default_rng([zlib.crc32(ch.encode()), k]) for k in (0, 1))
         parts = {"grouped": grouped_split(d, rng, parts_fixed), "random": pd.Series(shuffle.choice(["train", "validation", "test"], len(d), p=[.7, .1, .2]), index=d.index)}
         X = matrix(ch, d)

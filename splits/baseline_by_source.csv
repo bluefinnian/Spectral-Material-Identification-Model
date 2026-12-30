@@ -1,15 +1,18 @@
 channel,source_id,accuracy,test_records,new_source
 infrared,aged_env_ftir,0.961,102,False
+infrared,alginate_pva,1.0,3,True
 infrared,blop,0.815,27,False
 infrared,cellulose_ma,0.5,2,False
-infrared,cem_gypsum_tailings,0.25,8,True
-infrared,cem_pdms_ecc,0.0,1,True
-infrared,cer_ha_selenium,1.0,2,True
-infrared,cer_ha_ti_composite,1.0,1,True
-infrared,cer_ha_zn_si,1.0,4,True
-infrared,coffee_husk_lignin,0.0,2,True
-infrared,collagen_carp,0.0,1,True
-infrared,dsc_biolldpe,0.125,192,False
+infrared,cem_aab_oxyanion,0.875,16,True
+infrared,cem_gypsum_tailings,0.25,8,False
+infrared,cem_pdms_ecc,0.0,1,False
+infrared,cer_ha_selenium,1.0,2,False
+infrared,cer_ha_ti_composite,1.0,1,False
+infrared,cer_ha_zn_si,1.0,4,False
+infrared,cer_shamlu_ftir,0.0,11,True
+infrared,coffee_husk_lignin,0.0,2,False
+infrared,collagen_carp,1.0,1,False
+infrared,dsc_biolldpe,0.927,192,False
 infrared,dsc_blacktea,0.0,1,False
 infrared,dsc_cups,1.0,6,False
 infrared,dsc_ldpefill,1.0,3,False
@@ -18,42 +21,46 @@ infrared,dsc_pepp_env,0.98,49,False
 infrared,dsc_plamwcnt,1.0,2,False
 infrared,dsc_ppcf,1.0,4,False
 infrared,fdm_space,1.0,1,False
-infrared,ftir_biochar,1.0,1,False
 infrared,ftir_filter,0.092,1260,False
 infrared,ftir_metalloid,0.667,63,False
 infrared,ftir_plalignin,1.0,1,False
 infrared,ftir_plapbsu,0.077,13,False
 infrared,ftir_prezero,0.0,1,False
 infrared,hdpe_waste,1.0,1,False
-infrared,hemp_antibacterial,1.0,5,True
-infrared,hide_tanning_scidb,0.333,3,True
-infrared,keratin_feathers,0.667,3,True
-infrared,ldpe_modifiers,1.0,1,True
-infrared,mnhn,0.421,38,False
-infrared,myrcene_vitrimer,0.0,4,True
-infrared,nanocellulose,0.2,5,False
+infrared,hemp_antibacterial,1.0,5,False
+infrared,hide_tanning_scidb,0.5,2,False
+infrared,keratin_feathers,0.667,3,False
+infrared,ldpe_modifiers,1.0,1,False
+infrared,lignin_birch,1.0,1,True
+infrared,mars_salts,0.0,3,True
+infrared,mask_fabrics,1.0,6,True
+infrared,mnhn,0.422,64,False
+infrared,myrcene_vitrimer,0.0,4,False
+infrared,nanocellulose,0.4,5,False
 infrared,nylon6_yarn,1.0,21,False
-infrared,os_adamopoulou,0.905,452,False
+infrared,os_adamopoulou,0.925,452,False
 infrared,os_davidson,0.725,389,False
-infrared,paint_oil_oslo,0.444,18,True
+infrared,paint_oil_oslo,0.5,18,False
 infrared,pc_fibres,1.0,6,False
 infrared,pcl_peo_peg,0.0,2,False
 infrared,pe_tire,0.5,4,False
 infrared,pe_weathered_film,1.0,9,False
 infrared,pet_mp_aged,1.0,2,False
 infrared,phbv_eva,0.5,2,False
-infrared,pla_jute,0.5,2,True
-infrared,pla_pbs_nfc,0.75,4,False
+infrared,pla_drawn,0.0,7,True
+infrared,pla_jute,0.5,2,False
+infrared,pla_pbs_nfc,1.0,4,False
 infrared,pla_peaz,0.167,6,False
-infrared,pmc_10063643,0.0,1,False
-infrared,pmc_10126126,0.6,10,False
+infrared,pmc_10063643,1.0,1,False
+infrared,pmc_10126126,0.2,10,False
 infrared,pmc_10192345,1.0,1,False
 infrared,pmc_10192346,0.0,1,False
 infrared,pmc_10247702,0.5,2,False
 infrared,pmc_10338494,1.0,3,False
-infrared,pmc_10480443,0.5,2,False
+infrared,pmc_10480443,0.0,2,False
 infrared,pmc_10725485,0.0,4,False
 infrared,pmc_10730912,0.25,4,False
+infrared,pmc_10761815,1.0,2,True
 infrared,pmc_10803323,0.0,1,False
 infrared,pmc_10873403,0.0,1,False
 infrared,pmc_10881973,0.333,3,False
@@ -61,24 +68,31 @@ infrared,pmc_11004134,1.0,1,False
 infrared,pmc_11061138,1.0,5,False
 infrared,pmc_11161517,0.333,39,False
 infrared,pmc_11455960,1.0,2,False
+infrared,pmc_11624205,1.0,1,True
 infrared,pmc_12279941,0.0,2,False
+infrared,pmc_12396728,0.0,1,True
+infrared,pmc_12526432,0.0,2,True
 infrared,pmc_12913984,1.0,2,False
 infrared,pmc_13031842,0.5,2,False
-infrared,pmc_13280842,0.75,4,False
-infrared,pmc_13324026,0.75,4,False
+infrared,pmc_13280842,0.5,4,False
+infrared,pmc_13324026,1.0,4,False
 infrared,pmc_13338230,0.0,2,False
+infrared,pmc_13372181,0.5,6,True
 infrared,pmc_13385818,0.0,4,False
 infrared,pmc_13402737,0.0,1,False
 infrared,pmc_13462358,1.0,1,False
 infrared,pmc_13488340,0.0,9,False
-infrared,pmc_13507357,0.5,2,False
+infrared,pmc_13507357,1.0,2,False
 infrared,pmc_13712623,1.0,1,False
 infrared,pmc_13739920,1.0,1,False
 infrared,pmc_13873915,0.5,2,False
 infrared,pmc_6506600,0.0,1,False
-infrared,pmc_6525864,0.0,7,False
+infrared,pmc_6525864,1.0,7,False
 infrared,pmc_6744495,1.0,1,False
+infrared,pmc_7959347,1.0,2,True
+infrared,pmc_8376042,0.0,3,True
 infrared,pmc_8586446,1.0,1,False
+infrared,pmc_9329472,0.0,2,False
 infrared,pmc_9334262,1.0,3,False
 infrared,pmc_9468150,1.0,1,False
 infrared,pmc_9468159,0.818,11,False
@@ -91,62 +105,87 @@ infrared,pmc_9895034,0.833,12,False
 infrared,pp_grid,0.75,4,False
 infrared,ps_lids,0.832,1127,False
 infrared,seidb,0.0,1,False
+infrared,semi_gcn_exfol,0.0,6,True
+infrared,semi_gcn_ps_tio2,1.0,2,True
 infrared,sequential_poly,0.333,3,False
-infrared,textile_fibres_kcl,0.719,160,True
-infrared,treat_polymers,0.844,179,False
-infrared,wood_beech_oak,0.0,320,True
-infrared,wood_historical,0.5,2,True
-infrared,wood_pulp_tga,0.857,7,True
+infrared,tapes_electrical,0.82,50,True
+infrared,textile_fibres_kcl,0.725,160,False
+infrared,tpu_cnf,0.0,1,True
+infrared,treat_polymers,0.916,179,False
+infrared,wood_beech_oak,0.0,320,False
+infrared,wood_historical,0.5,2,False
+infrared,wood_pulp_tga,0.857,7,False
 raman,baby_bottles,0.5,4,False
+raman,batt_biochar_arundo,0.0,2,True
+raman,batt_porous_carbon,0.0,3,True
 raman,blop,0.8,25,False
+raman,cer_mxene_raman_gd,0.0,8,True
+raman,cer_sic_neutron,1.0,16,True
 raman,nanoplastics_raman,0.922,997,False
-raman,os_slopp,0.709,254,False
+raman,os_slopp,0.718,255,False
 raman,plastictrace_inrim,0.875,40,False
 raman,pmc_11006838,0.0,1,False
+raman,pmc_11189494,0.0,1,False
 raman,pmc_11541988,0.0,1,False
 raman,pmc_12201965,0.826,23,False
 raman,pmc_13376774,1.0,2,False
+raman,pmc_13469936,1.0,1,True
 raman,pmc_13534651,0.0,1,False
 raman,pmc_13896300,1.0,1,False
 raman,pmc_6789142,1.0,1,False
-raman,pmc_7184740,1.0,1,False
+raman,pmc_7184740,0.0,1,False
+raman,pmc_9329472,0.0,1,False
 raman,pmc_9338253,0.0,1,False
 raman,pmc_9842651,1.0,1,False
 raman,ps_electro,1.0,4,False
-raman,raman_duv,0.188,202,False
+raman,raman_duv,0.173,202,False
 raman,ramses_vib,0.913,23,False
-raman,rod,0.364,33,False
+raman,rod,0.38,71,False
+raman,semi_bdd_raman,0.154,13,True
+raman,semi_gan_graphene,0.0,5,True
+raman,semi_gcn_ps_tio2,1.0,1,True
+raman,semi_ws2_thermo,0.0,7,True
+raman,semi_wse2_strain,0.0,14,True
 reflectance,refl_mixtures,0.75,4,False
 reflectance,refl_soil_mp,0.833,12,False
 reflectance,usgs_splib07,0.654,26,False
-"DSC/TGA, polymer",adh_ep5089_dsc,0.375,8,True
-"DSC/TGA, polymer",batt_peo_nafsi,0.0,4,True
+"DSC/TGA, polymer",adh_ep5089_dsc,0.375,8,False
+"DSC/TGA, polymer",batt_peo_nafsi,0.0,4,False
 "DSC/TGA, polymer",cellulose_ma,0.333,3,False
 "DSC/TGA, polymer",dsc_agriplast,0.667,3,False
 "DSC/TGA, polymer",dsc_microwpc,0.35,40,False
 "DSC/TGA, polymer",dsc_papado3,0.5,4,False
-"DSC/TGA, polymer",dsc_pet_enz,0.25,4,False
+"DSC/TGA, polymer",dsc_pet_enz,0.0,4,False
 "DSC/TGA, polymer",dsc_petpc,0.667,6,False
 "DSC/TGA, polymer",dsc_pine,0.0,6,False
 "DSC/TGA, polymer",dsc_plaphsq,0.0,4,False
 "DSC/TGA, polymer",dsc_rpp,0.762,21,False
 "DSC/TGA, polymer",dsc_sodis_pp,0.25,8,False
-"DSC/TGA, polymer",epoxy_pes_scidb,0.0,1,True
+"DSC/TGA, polymer",epoxy_pes_scidb,0.0,1,False
+"DSC/TGA, polymer",eva_can,0.8,20,True
+"DSC/TGA, polymer",exeter_filaments,0.333,3,True
+"DSC/TGA, polymer",exeter_paek,0.5,4,True
 "DSC/TGA, polymer",fdm_space,0.0,1,False
-"DSC/TGA, polymer",ldpe_modifiers,0.833,6,True
-"DSC/TGA, polymer",lignin_carbon_precursor,0.0,2,True
+"DSC/TGA, polymer",ldpe_modifiers,0.833,6,False
+"DSC/TGA, polymer",lignin_birch,1.0,1,True
+"DSC/TGA, polymer",lignin_carbon_precursor,0.0,2,False
 "DSC/TGA, polymer",nanocellulose,0.2,5,False
-"DSC/TGA, polymer",pa6_tio2,0.0,1,False
-"DSC/TGA, polymer",pbat_lignin,0.0,1,True
-"DSC/TGA, polymer",pcl_peo_peg,0.5,8,False
+"DSC/TGA, polymer",pa6_pet_edmond,0.086,58,True
+"DSC/TGA, polymer",pa6_tio2,1.0,1,False
+"DSC/TGA, polymer",pbat_lignin,0.0,1,False
+"DSC/TGA, polymer",pbt_annealed,0.5,4,True
+"DSC/TGA, polymer",pcl_clay,0.833,6,True
+"DSC/TGA, polymer",pcl_peo_peg,0.625,8,False
+"DSC/TGA, polymer",pcl_taurine,0.0,2,True
 "DSC/TGA, polymer",peo_pvdfhfp,1.0,1,False
-"DSC/TGA, polymer",pet_textile_dsc,1.0,1,False
-"DSC/TGA, polymer",phbv_eva,0.3,10,False
-"DSC/TGA, polymer",pla_biopa,0.0,5,True
+"DSC/TGA, polymer",pet_textile_dsc,0.0,1,False
+"DSC/TGA, polymer",phbv_eva,0.6,10,False
+"DSC/TGA, polymer",pla_biopa,0.0,5,False
 "DSC/TGA, polymer",pla_cu,1.0,1,False
+"DSC/TGA, polymer",pla_drawn,0.286,7,True
 "DSC/TGA, polymer",pla_dsc_rates,0.25,8,False
 "DSC/TGA, polymer",pla_peg_smp,0.0,1,False
-"DSC/TGA, polymer",pla_printed_waxs,0.167,12,False
+"DSC/TGA, polymer",pla_printed_waxs,0.083,12,False
 "DSC/TGA, polymer",pmc_10881973,0.0,6,False
 "DSC/TGA, polymer",pmc_11004134,1.0,2,False
 "DSC/TGA, polymer",pmc_11045766,0.0,1,False
@@ -158,75 +197,88 @@ reflectance,usgs_splib07,0.654,26,False
 "DSC/TGA, polymer",pmc_13280842,0.0,1,False
 "DSC/TGA, polymer",pmc_13338230,0.0,1,False
 "DSC/TGA, polymer",pmc_13345236,0.0,3,False
-"DSC/TGA, polymer",pmc_13740254,0.3,10,False
-"DSC/TGA, polymer",pmc_5367279,0.5,2,False
+"DSC/TGA, polymer",pmc_13740254,0.5,10,False
+"DSC/TGA, polymer",pmc_5367279,1.0,2,False
 "DSC/TGA, polymer",pmc_6689608,0.0,1,False
+"DSC/TGA, polymer",pmma_ldpe_dsc,1.0,2,True
+"DSC/TGA, polymer",polyolefin_bitumen_dsc,0.667,6,True
 "DSC/TGA, polymer",pp_grid,0.25,4,False
 "DSC/TGA, polymer",pp_labware,0.75,4,False
-"DSC/TGA, polymer",silk_cellulose_leeds1,0.5,2,True
+"DSC/TGA, polymer",pva_gly_tga,0.4,5,True
+"DSC/TGA, polymer",pvc_waste,0.6,25,False
+"DSC/TGA, polymer",rubber_nr_cellulose,1.0,2,True
+"DSC/TGA, polymer",silk_cellulose_leeds1,0.5,2,False
 "DSC/TGA, polymer",tga_ldpe_pvoh,0.5,2,False
 "DSC/TGA, polymer",tga_pla_stearate,1.0,1,False
 "DSC/TGA, polymer",tga_pu_bio,0.0,4,False
 "DSC/TGA, polymer",tga_pu_lignin,0.0,1,False
 "DSC/TGA, polymer",thermal_plastarch,0.2,5,False
-"DSC/TGA, inorganic",batt_namnhcf,0.0,1,True
-"DSC/TGA, inorganic",cem_bi2o3,0.0,2,True
-"DSC/TGA, inorganic",cem_circular_tud,0.833,6,True
-"DSC/TGA, inorganic",cem_gypsum_tailings,0.5,6,True
-"DSC/TGA, inorganic",cem_mineral_water,1.0,10,True
-"DSC/TGA, inorganic",cem_printed_flyash,0.625,8,True
-"DSC/TGA, inorganic",cem_ternary_tga,1.0,8,True
-xrd,batt_latp_film,0.0,2,True
-xrd,batt_lco_heat,0.0,5,True
-xrd,batt_llzo_al,0.714,7,True
-xrd,batt_lto_film,0.0,1,True
-xrd,batt_nasicon,0.222,18,True
-xrd,batt_peo_nafsi,0.0,5,True
-xrd,cem_biocement_brick,0.0,2,True
-xrd,cem_calcined_clay_well,0.0,1,True
-xrd,cem_circular_tud,0.286,7,True
-xrd,cem_foundry_sand,0.0,1,True
-xrd,cem_geopolymer_hydroash,0.0,4,True
-xrd,cem_glass_microsphere,0.667,6,True
-xrd,cem_nano_metakaolin,0.0,1,True
-xrd,cem_pdms_ecc,0.0,1,True
-xrd,cem_soil_rock,0.0,2,True
-xrd,cem_waste_fines_fungi,0.0,10,True
-xrd,cer_aregua_clay,0.0,36,True
-xrd,cer_bczt,0.125,8,True
-xrd,cer_bczt_glass,1.0,4,True
-xrd,cer_ceria_gdpr,0.0,2,True
-xrd,cer_coated_ceramic,0.211,19,True
-xrd,cer_creamware,0.679,28,True
-xrd,cer_ertebolle,0.037,27,True
-xrd,cer_ha_metronidazole,1.0,1,True
-xrd,cer_ha_mxene,0.333,3,True
-xrd,cer_kaolin_mullite,0.071,28,True
-xrd,cer_malta_pottery,0.0,32,True
-xrd,cer_srtio3_la,0.0,4,True
+"DSC/TGA, inorganic",batt_namnhcf,0.0,1,False
+"DSC/TGA, inorganic",cem_bi2o3,0.0,2,False
+"DSC/TGA, inorganic",cem_circular_tud,0.667,6,False
+"DSC/TGA, inorganic",cem_gypsum_tailings,0.333,6,False
+"DSC/TGA, inorganic",cem_mineral_water,1.0,10,False
+"DSC/TGA, inorganic",cem_printed_flyash,0.625,8,False
+"DSC/TGA, inorganic",cem_ternary_tga,1.0,8,False
+xrd,batt_biochar_pap_xrd2,0.0,2,True
+xrd,batt_latp_film,0.0,2,False
+xrd,batt_lco_heat,0.0,5,False
+xrd,batt_llzo_al,0.714,7,False
+xrd,batt_lto_film,0.0,1,False
+xrd,batt_nasicon,0.222,18,False
+xrd,batt_peo_nafsi,0.0,5,False
+xrd,cem_biocement_brick,0.0,2,False
+xrd,cem_calcined_clay_well,0.0,1,False
+xrd,cem_circular_tud,0.286,7,False
+xrd,cem_foundry_sand,0.0,1,False
+xrd,cem_geopolymer_hydroash,0.0,4,False
+xrd,cem_glass_microsphere,1.0,6,False
+xrd,cem_nano_metakaolin,0.0,1,False
+xrd,cem_pdms_ecc,0.0,1,False
+xrd,cem_soil_rock,0.0,2,False
+xrd,cem_waste_fines_fungi,0.0,10,False
+xrd,cer_aregua_clay,0.0,36,False
+xrd,cer_bczt,0.125,8,False
+xrd,cer_bczt_glass,1.0,4,False
+xrd,cer_ceria_gdpr,0.0,2,False
+xrd,cer_coated_ceramic,0.211,19,False
+xrd,cer_corundum_quartz,0.438,16,True
+xrd,cer_creamware,0.679,28,False
+xrd,cer_ertebolle,0.037,27,False
+xrd,cer_ha_metronidazole,1.0,1,False
+xrd,cer_ha_mxene,0.333,3,False
+xrd,cer_kaolin_mullite,0.071,28,False
+xrd,cer_malta_pottery,0.0,32,False
+xrd,cer_quartz_cold,0.5,2,True
+xrd,cer_sic_nanowire,0.0,4,True
+xrd,cer_srtio3_la,0.0,4,False
+xrd,cer_yagce,1.0,3,True
 xrd,feldspar_vtir,0.0,1,False
-xrd,hemp_antibacterial,0.4,5,True
-xrd,hemp_nanocellulose,0.857,7,True
-xrd,ldpe_modifiers,0.0,1,True
-xrd,metal_aa2024_chips,0.6,5,False
+xrd,hemp_antibacterial,0.4,5,False
+xrd,hemp_nanocellulose,0.857,7,False
+xrd,ldpe_modifiers,0.0,1,False
+xrd,metal_aa2024_chips,0.2,5,False
 xrd,metal_al_cu_li,0.5,6,False
 xrd,metal_al_ti_weld,0.333,3,False
 xrd,metal_alsi10mg,0.0,4,False
-xrd,metal_b319_ce,0.5,4,False
-xrd,metal_bainitic_steel,0.0,4,True
-xrd,metal_cocrfemnni_coating,0.0,2,True
+xrd,metal_alsi10mg_ecap,0.0,2,True
+xrd,metal_b319_ce,0.0,4,False
+xrd,metal_bainitic_steel,0.0,4,False
+xrd,metal_cocrfemnni_coating,0.5,2,False
 xrd,metal_hea_co_free,0.0,2,False
+xrd,metal_kit_noble,0.0,1,True
 xrd,metal_maraging_powder,1.0,7,False
 xrd,metal_ni_foam,0.0,1,False
 xrd,metal_ss304l_h2,0.0,3,False
-xrd,metal_tc6_polished,1.0,5,False
+xrd,metal_tc6_polished,0.0,5,False
 xrd,metal_ti15mo,0.0,1,False
 xrd,metal_ti5553_mo,0.0,3,False
 xrd,metal_ti834_laser,0.2,5,False
-xrd,metal_ti_nb_fe_sn,0.0,4,False
-xrd,mnhn,0.4,25,False
-xrd,nb_minerals,0.6,5,False
-xrd,pbat_lignin,0.0,3,True
+xrd,metal_ti_nb_fe_sn,1.0,4,False
+xrd,metal_ti_near_alpha,0.0,2,True
+xrd,mnhn,0.379,29,False
+xrd,nb_minerals,0.571,7,False
+xrd,pbat_lignin,0.0,3,False
 xrd,phbv_eva_xrd,0.25,4,False
 xrd,pla_ldh,0.667,3,False
 xrd,pmc_10275897,0.0,1,False
@@ -234,17 +286,24 @@ xrd,pmc_10333320,0.0,1,False
 xrd,pmc_10344865,0.0,1,False
 xrd,pmc_10354103,0.0,1,False
 xrd,pmc_10444825,1.0,1,False
-xrd,pmc_10556094,0.0,1,False
+xrd,pmc_10556094,1.0,1,False
 xrd,pmc_10560245,0.0,1,False
 xrd,pmc_10725485,0.0,1,False
 xrd,pmc_10861514,0.0,1,False
 xrd,pmc_10979025,0.0,1,False
 xrd,pmc_11076626,0.0,2,False
 xrd,pmc_11144262,0.5,2,False
+xrd,pmc_11222431,0.0,1,False
 xrd,pmc_12343928,0.0,1,False
+xrd,pmc_12396728,0.0,2,True
+xrd,pmc_12526432,0.0,1,True
+xrd,pmc_12541047,0.25,4,True
+xrd,pmc_13186944,0.75,4,True
 xrd,pmc_13324026,1.0,1,False
 xrd,pmc_13334034,0.0,1,False
 xrd,pmc_13503716,0.0,1,False
+xrd,pmc_13534651,0.0,1,False
+xrd,pmc_13728177,0.0,4,True
 xrd,pmc_6488602,1.0,1,False
 xrd,pmc_8280122,0.0,1,False
 xrd,pmc_9135718,0.5,2,False
@@ -254,17 +313,22 @@ xrd,pmc_9633801,0.0,1,False
 xrd,pmc_9755215,0.0,1,False
 xrd,pmc_9755285,0.0,1,False
 xrd,pp_grid,0.0,2,False
-xrd,semi_gnp_bam,0.5,4,True
-xrd,semi_go_laser,0.2,5,True
-xrd,semi_graphene_charcoal,0.0,3,True
-xrd,semi_in2o3_tio2,0.5,8,True
-xrd,semi_tio2_wo3,0.0,1,True
-xrd,semi_wo3_crystal,0.0,1,True
-xrd,semi_wo3_spray,0.0,5,True
-xrd,semi_zno_cuo,1.0,2,True
-xrd,semi_zno_paderborn,0.0,2,True
-xrd,silk_cellulose_leeds1,0.667,3,True
-xrd,silk_cellulose_leeds2,0.0,1,True
-xrd,xrd_minerals3,1.0,1,False
+xrd,semi_gcn_anneal,0.667,3,True
+xrd,semi_gcn_ps_tio2,0.333,3,True
+xrd,semi_gnp_bam,0.5,4,False
+xrd,semi_go_laser,0.2,5,False
+xrd,semi_graphene_charcoal,0.0,3,False
+xrd,semi_in2o3_tio2,0.375,8,False
+xrd,semi_tio2_ecoli,1.0,1,True
+xrd,semi_tio2_gcn,0.667,3,True
+xrd,semi_tio2_wo3,0.0,1,False
+xrd,semi_wo3_crystal,1.0,1,False
+xrd,semi_wo3_spray,0.2,5,False
+xrd,semi_zno_cuo,1.0,2,False
+xrd,semi_zno_paderborn,0.0,2,False
+xrd,semi_zno_se,0.5,2,True
+xrd,silk_cellulose_leeds1,0.667,3,False
+xrd,silk_cellulose_leeds2,0.0,1,False
+xrd,xrd_minerals3,1.0,2,False
 xrd,xrd_plalignin,1.0,2,False
 xrd,xrd_pvdf_nax,0.5,2,False

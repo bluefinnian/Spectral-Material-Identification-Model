@@ -1,0 +1,146 @@
+{
+ "lotus": {
+  "kind": "zenodo",
+  "rec": "7534071",
+  "patterns": [
+   "230106_frozen\\.csv\\.gz$"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/7534071",
+  "title": "LOTUS, natural products and the organisms they were found in",
+  "by": "Rutz, Bisson, Allard and the LOTUS initiative",
+  "quote": null,
+  "role": "index"
+ },
+ "coconut": {
+  "kind": "zenodo",
+  "rec": "18292369",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/18292369",
+  "title": "COCONUT, release of December 2025, with size-normalised spacial scores",
+  "by": "Magalang, Greiner; COCONUT by Sorokina, Steinbeck and others",
+  "quote": null,
+  "role": "index",
+  "note": "A collection of 60 lists. Some of its molecules are synthetic, so the column in_lotus, which names an organism and a paper, is the stricter sign."
+ },
+ "msnlib": {
+  "kind": "zenodo",
+  "rec": "23494858",
+  "patterns": [
+   "msnlib_ms2\\.parquet$"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/23494858",
+  "title": "MSnLib, second-stage spectra (version 8, as one table)",
+  "by": "Brungs, Schmid, Pluskal and others; table by Visani",
+  "quote": null,
+  "note": "Commercial and public compound collections measured on one Orbitrap ID-X. Left out: the drug and bioactive collections (drugs are paused), merged and pseudo spectra, chimeric spectra, and wells that match more than one compound."
+ },
+ "gnps": {
+  "kind": "zenodo",
+  "rec": "19217442",
+  "patterns": [],
+  "licence_id": "per record",
+  "url": "https://zenodo.org/records/19217442",
+  "title": "GNPS and MoNA spectra, cleaned with matchms",
+  "by": "GNPS and MoNA contributors, named on every spectrum; cleaned by Visani",
+  "quote": null,
+  "note": "Only the parts that no other source here holds: the reference libraries of GNPS (CC0) and the experimental spectra of MoNA (CC BY 4.0 unless the record says otherwise). Left out: MassBank and MSnLib copies, spectra named by similarity and not with a standard, computed spectra, and drug collections."
+ },
+ "flavonoids_ms": {
+  "kind": "zenodo",
+  "rec": "16762591",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/16762591",
+  "title": "In-house MS/MS library of flavonoids and prenylated flavonoids",
+  "by": "Rypar, Molčanová, Valkova, Hromadkova and others",
+  "quote": null
+ },
+ "recetox_esi": {
+  "kind": "zenodo",
+  "rec": "6325572",
+  "patterns": [
+   "pesticides.*\\.msp$"
+  ],
+  "licence_id": "CC-BY-NC-4.0",
+  "url": "https://zenodo.org/records/6325572",
+  "title": "RECETOX Exposome HR-[ESI]-MS library, pesticides",
+  "by": "Biomarker Analytical Laboratories, RECETOX, Masaryk University",
+  "quote": null,
+  "note": "Zenodo's licence field says CC BY 4.0, the description and every record say CC BY-NC. The stricter one is applied. The part on pharmaceuticals was not taken."
+ },
+ "etplib_np": {
+  "kind": "zenodo",
+  "rec": "22960106",
+  "patterns": [
+   "NP_pos.*\\.mgf$"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/22960106",
+  "title": "ETPlib, natural products before oxidation",
+  "by": "Göldner, Niehaves, Groß, Vitale and others",
+  "quote": null,
+  "note": "Only the starting compounds, which have a known structure. The oxidation products have only a formula."
+ },
+ "npmrd": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-NC-4.0",
+  "url": "https://np-mrd.org/downloads",
+  "title": "NP-MRD, assignment tables of natural products",
+  "by": "NP-MRD depositors and curators",
+  "quote": "\"This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\"",
+  "note": "Only the tables sent in by users. Many of the others repeat shifts across unrelated molecules or give all carbons one shift, and look computed (see ident/structure_test.py)."
+ },
+ "chemotion_ir": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-SA-4.0",
+  "url": "https://doi.org/10.22000/OGoEQGlsZGElrgst",
+  "title": "Chemotion Repository, collection of FT-IR spectra",
+  "by": "Jung, Tremouilhac, Punjabi and others; the chemist is named on every spectrum",
+  "quote": "\"CC BY-SA 4.0 Attribution-ShareAlike\"",
+  "note": "Downloaded by a person, because the site bars automated downloads."
+ },
+ "liquid_ir": {
+  "kind": "zenodo",
+  "rec": "25138987",
+  "patterns": [
+   "experimental-ir\\.zip$"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/25138987",
+  "title": "Liquid-phase infrared spectra for the identification of compounds in mixtures, measured part",
+  "by": "Melle, Nguyen, Lopez, Schwalbe-Koda",
+  "quote": null,
+  "note": "Only the pure liquids. The ten mixtures and the files EMS, TTE, TFA and EDA, whose short names are not explained in the deposit, are left out. The rest of the deposit is computed and was not taken."
+ },
+ "alberts_ir": {
+  "kind": "zenodo",
+  "rec": "15496312",
+  "patterns": [
+   "Experimental Data\\.zip$"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://zenodo.org/records/15496312",
+  "title": "Measured spectra of 16 molecules, data for a paper on automated structure elucidation",
+  "by": "Alberts, Hartrampf, Laino",
+  "quote": null,
+  "note": "Infrared only. The 1H and 13C spectra are raw instrument files without peak lists."
+ },
+ "chemotion_ms": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-NC-SA-4.0",
+  "url": "https://doi.org/10.35097/1663",
+  "title": "Chemotion Repository, mass spectrometry data",
+  "by": "Bräse, Jung, Huang, Lin; the chemist is named on every spectrum",
+  "quote": "\"CC BY-NC-SA 4.0 Attribution-NonCommercial-ShareAlike\"",
+  "note": "Downloaded by a person. The archive's own description and its DOI record name the same licence. The compounds were put on a heated probe as made, so residues and calibration ions can show. The m/z of these scans read about 0.04 % too high (0.1 at m/z 300): compare them at unit mass."
+ }
+}

@@ -37,6 +37,12 @@ adh_dicy_epoxy,tga,epoxy (Epikote 828) with dicyandiamide and additive A1,epoxy,
 adh_dicy_epoxy,tga,epoxy (Epikote 828) with dicyandiamide and additive A2,epoxy,polymer,1
 adh_dicy_epoxy,tga,epoxy (Epikote 828) with dicyandiamide and additive A3,epoxy,polymer,1
 adh_ep5089_dsc,dsc,"Henkel Teroson EP 5089, uncured",epoxy,polymer,8
+adh_morin_cave,raman,beeswax,wax or natural resin,adhesive or coating,5
+adh_morin_cave,raman,birch tar,wax or natural resin,adhesive or coating,4
+adh_morin_cave,raman,pine resin,wax or natural resin,adhesive or coating,5
+adh_morin_cave,raman,pine resin with beeswax,mixture,adhesive or coating,2
+adh_morin_cave,raman,pine resin with beeswax and hematite,mixture,adhesive or coating,5
+adh_morin_cave,raman,pine tar,wax or natural resin,adhesive or coating,7
 adh_paleo_tga,tga,beeswax,wax or natural resin,adhesive or coating,1
 adh_paleo_tga,tga,birch tar,wax or natural resin,adhesive or coating,1
 adh_paleo_tga,tga,resin (natural) with beeswax,mixture,adhesive or coating,1
@@ -108,6 +114,9 @@ bamboo_zno,xps,bamboo,bamboo,wood and bark,1
 bamboo_zno,xps,bamboo coated with zinc oxide and reduced graphene oxide,mixture,wood and bark,1
 bamboo_zno,xrd,bamboo,bamboo,wood and bark,1
 bamboo_zno,xrd,bamboo coated with zinc oxide and reduced graphene oxide,mixture,wood and bark,1
+batt_agh_cell,infrared,alluaudite sodium iron sulfate Na2.5Fe1.75(SO4)3,alluaudite sodium iron sulfate,crystalline,1
+batt_agh_cell,raman,alluaudite sodium iron sulfate Na2.5Fe1.75(SO4)3,alluaudite sodium iron sulfate,crystalline,1
+batt_agh_cell,xrd,alluaudite sodium iron sulfate Na2.5Fe1.75(SO4)3,alluaudite sodium iron sulfate,crystalline,1
 batt_alkaline_spent,xrd,"spent alkaline battery mass, MnO2 and ZnO",unmapped,unmapped,1
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, BrN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, CLN_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
@@ -127,6 +136,53 @@ batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLN_(X =
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLN_(X = 0.45)(0.75S)(0.25Cl)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SCLN_(X = 0.45)(1.0Cl)_1301syn",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
 batt_antifluorite,xrd,"antifluorite electrolyte Li-N with S, Cl or Br, SN005_DR_(X = 0.45)",antifluorite nitride electrolyte (Li-N-S-Cl-Br),crystalline,1
+batt_biochar16_tga,tga,"biochar, sample 1",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 10",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 11",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 12",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 13",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 14",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 15",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 16",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 2",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 3",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 4",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 5",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 6",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 7",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 8",biochar,carbon,1
+batt_biochar16_tga,tga,"biochar, sample 9",biochar,carbon,1
+batt_biochar_arundo,raman,"biochar from giant reed, 550 C",biochar,carbon,2
+batt_biochar_gd,tga,"biochar, in AIR",biochar,carbon,1
+batt_biochar_gd,tga,"biochar, in NITROGEN",biochar,carbon,1
+batt_biochar_gd,tga,"recycled concrete fines, in AIR","hydrated cement paste, mortar or concrete",inorganic,1
+batt_biochar_gd,tga,"recycled concrete fines, in NITROGEN","hydrated cement paste, mortar or concrete",inorganic,1
+batt_biochar_pap_ftir,infrared,"biochar from softwood pellets, SWP550",biochar,carbon,1
+batt_biochar_pap_ftir,infrared,"biochar from softwood pellets, SWP700",biochar,carbon,1
+batt_biochar_pap_ftir3,infrared,PBS,other polymer,polymer,1
+batt_biochar_pap_ftir3,infrared,composite of PBS with biochar,unmapped,unmapped,1
+batt_biochar_pap_tga2,tga,PBS,other polymer,polymer,1
+batt_biochar_pap_tga2,tga,"composite of PBS with biochar, PBSu/1% biochar",unmapped,unmapped,1
+batt_biochar_pap_tga2,tga,"composite of PBS with biochar, PBSu/2.5% biochar",unmapped,unmapped,1
+batt_biochar_pap_tga2,tga,"composite of PBS with biochar, PBSu/5% biochar",unmapped,unmapped,1
+batt_biochar_pap_xrd2,xrd,PBS,other polymer,polymer,1
+batt_biochar_pap_xrd2,xrd,biochar,biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 1",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 10",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 11",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 12",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 13",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 2",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 3",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 4",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 5",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 6",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 7",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 8",biochar,carbon,1
+batt_biochar_tobacco,infrared,"biochar from tobacco stems, sample 9",biochar,carbon,1
+batt_blackmass_gd,xrd,"battery mass from spent cells, lithium cobalt oxide with graphite",unmapped,unmapped,2
+batt_blackmass_gd,xrd,"battery mass from spent cells, lithium cobalt oxide with graphite, heated",unmapped,unmapped,2
+batt_blackmass_gd,xrd,"battery mass from spent cells, lithium manganese oxide with graphite",unmapped,unmapped,1
 batt_disordered_rocksalt,xrd,Li-excess disordered rocksalt oxide LM-AlGaNbTa-O,Li-excess disordered rocksalt oxide,crystalline,1
 batt_disordered_rocksalt,xrd,Li-excess disordered rocksalt oxide LM-AlNb-O,Li-excess disordered rocksalt oxide,crystalline,1
 batt_disordered_rocksalt,xrd,Li-excess disordered rocksalt oxide LM-AlSb-O,Li-excess disordered rocksalt oxide,crystalline,1
@@ -214,6 +270,9 @@ batt_graphite_mill,xrd,"graphite, ball-milled 16 h",graphite,carbon,1
 batt_graphite_mill,xrd,"graphite, ball-milled 32 h",graphite,carbon,1
 batt_graphite_mill,xrd,"graphite, ball-milled 64 h",graphite,carbon,1
 batt_graphite_mill,xrd,"graphite, ball-milled 8 h",graphite,carbon,1
+batt_graphite_stage,raman,graphite,graphite,carbon,1
+batt_graphite_stage,raman,"lithiated graphite, dilute stage (blue)",lithiated graphite,carbon,5
+batt_graphite_stage,raman,"lithiated graphite, stage 2 LiC12 (red)",lithiated graphite,carbon,5
 batt_hard_carbon_micro,raman,"hard carbon BW, 458 nm laser",hard carbon,carbon,1
 batt_hard_carbon_micro,raman,"hard carbon BW, 532 nm laser",hard carbon,carbon,1
 batt_hard_carbon_micro,raman,"hard carbon BW, 633 nm laser",hard carbon,carbon,1
@@ -302,6 +361,7 @@ batt_lignin_carbon,raman,hard carbon from lignin BMLHC,hard carbon,carbon,1
 batt_lignin_carbon,raman,hard carbon from lignin COMHC,hard carbon,carbon,1
 batt_lignin_carbon,raman,hard carbon from lignin LHC,hard carbon,carbon,1
 batt_lignin_carbon,raman,hard carbon from lignin LPHC,hard carbon,carbon,1
+batt_lirich_src,raman,"composite of Li6PS5Cl, lithium-rich layered oxide and carbon",unmapped,unmapped,4
 batt_llzo_al,xrd,"Li7La3Zr2O12 with Al, Li2CO3-LALZO 900 C",lithium garnet LLZO,crystalline,1
 batt_llzo_al,xrd,"Li7La3Zr2O12 with Al, LiOH-LALZO 850 C",lithium garnet LLZO,crystalline,1
 batt_llzo_al,xrd,"Li7La3Zr2O12 with Al, SLM-LALZO 400 C",lithium garnet LLZO,crystalline,1
@@ -403,6 +463,96 @@ batt_na_mcf,xrd,O3-NaMnFeO2 type sodium layered oxide MnFe,layered sodium oxide,
 batt_na_mcf,xrd,P2-NaMnFeO2 type sodium layered oxide MCF621,layered sodium oxide,crystalline,1
 batt_na_mcf,xrd,P2-NaMnFeO2 type sodium layered oxide MnCu,layered sodium oxide,crystalline,1
 batt_na_mcf,xrd,P2-NaMnFeO2 type sodium layered oxide MnFe,layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Co0.1Mn0.9O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Co0.1Mn0.9O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Co0.3Mn0.7O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Co0.3Mn0.7O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Cu0.1Mn0.9O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Cu0.1Mn0.9O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Cu0.3Mn0.7O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Cu0.3Mn0.7O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.1Mn0.9O2, aged in humid air",unmapped,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.1Mn0.9O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.1Ni0.4Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.1Ni0.4Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.3Mn0.7O2, aged in humid air",unmapped,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.3Mn0.7O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.4Mn0.5Ti0.1O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.4Mn0.5Ti0.1O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.4Ni0.1Mn0.5O2, aged in humid air",unmapped,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.4Ni0.1Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.5Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Fe0.5Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Co0.1Mn0.8O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Co0.1Mn0.8O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Co0.3Mn0.6O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Co0.3Mn0.6O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Cu0.1Mn0.8O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Cu0.1Mn0.8O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Cu0.2Mn0.7O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Cu0.2Mn0.7O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.1Mn0.8O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.1Mn0.8O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.1Ni0.3Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.1Ni0.3Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.2Mn0.7O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.2Mn0.7O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.3Mn0.5Ti0.1O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.3Mn0.5Ti0.1O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.3Ni0.1Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.3Ni0.1Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.4Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Fe0.4Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Mn0.9O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Mn0.9O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.1Cu0.1Fe0.1Co0.1Ti0.2Mn0.3O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.1Cu0.1Fe0.1Co0.1Ti0.2Mn0.3O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.1Mn0.8O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.1Mn0.8O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.23Mn0.66O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.23Mn0.66O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.25Ti0.65O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.25Ti0.65O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.2Mn0.6Ti0.1O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.2Mn0.6Ti0.1O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.33Mn0.56O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.33Mn0.56O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.3Mn0.6O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Li0.1Ni0.3Mn0.6O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66MnO2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66MnO2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.1Cu0.1Fe0.1Co0.2Ti0.2Mn0.3O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.1Cu0.1Fe0.1Co0.2Ti0.2Mn0.3O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.1Mn0.9O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.1Mn0.9O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.33Mn0.66O2, aged in humid air",layered sodium oxide,crystalline,3
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.33Mn0.66O2, fresh",layered sodium oxide,crystalline,3
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.35Ti0.65O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.35Ti0.65O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.3Mn0.6Ti0.1O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.66Ni0.3Mn0.6Ti0.1O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Fe0.5Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Fe0.5Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Fe0.6Mn0.4O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Fe0.6Mn0.4O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Li0.1Fe0.4Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Li0.1Fe0.4Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Li0.1Fe0.5Mn0.4O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide Na0.9Li0.1Fe0.5Mn0.4O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaFe0.7Mn0.3O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaFe0.7Mn0.3O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaFe0.8Mn0.2O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaFe0.8Mn0.2O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Fe0.6Mn0.3O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Fe0.6Mn0.3O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Fe0.7Mn0.2O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Fe0.7Mn0.2O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Ni0.45Mn0.45O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Ni0.45Mn0.45O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Ni0.4Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaLi0.1Ni0.4Mn0.5O2, fresh",layered sodium oxide,crystalline,1
+batt_naion_96,xrd,"layered sodium oxide NaNi0.5Mn0.5O2, aged in humid air",layered sodium oxide,crystalline,2
+batt_naion_96,xrd,"layered sodium oxide NaNi0.5Mn0.5O2, fresh",layered sodium oxide,crystalline,2
 batt_namnhcf,tga,sodium manganese hexacyanoferrate,Prussian blue analogue,crystalline,1
 batt_namnhcf,xrd,sodium manganese hexacyanoferrate,unmapped,crystalline,1
 batt_namnhcf,xrd,"sodium manganese hexacyanoferrate, dried 15h at 120C",Prussian blue analogue,crystalline,1
@@ -418,6 +568,72 @@ batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-1100",NASICON-type solid electrol
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-1200",NASICON-type solid electrolyte,crystalline,3
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-900",NASICON-type solid electrolyte,crystalline,1
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-900",unmapped,crystalline,2
+batt_nbmow,xrd,MoO3,molybdenum trioxide,crystalline,1
+batt_nbmow,xrd,WO3,tungsten trioxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.10, W 0.90",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.20, W 0.80",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.30, W 0.70",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.40, W 0.60",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.50, W 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.60, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.70, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.80, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Mo 0.90, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.10, W 0.80",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.20, W 0.70",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.30, W 0.60",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.40, W 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.50, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.60, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.70, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.80, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, Mo 0.90",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.10, W 0.90",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.10, W 0.70",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.20, W 0.60",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.30, W 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.40, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.50, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.60, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.70, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, Mo 0.80",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.20, W 0.80",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.10, W 0.60",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.20, W 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.30, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.40, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.50, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.60, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, Mo 0.70",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.30, W 0.70",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, Mo 0.10, W 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, Mo 0.20, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, Mo 0.30, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, Mo 0.40, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, Mo 0.50, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, Mo 0.60",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.40, W 0.60",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.50, Mo 0.10, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.50, Mo 0.20, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.50, Mo 0.30, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.50, Mo 0.40, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.50, Mo 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.50, W 0.50",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.60, Mo 0.10, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.60, Mo 0.20, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.60, Mo 0.30, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.60, Mo 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.60, W 0.40",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.70, Mo 0.10, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.70, Mo 0.20, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.70, Mo 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.70, W 0.30",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.80, Mo 0.10, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.80, Mo 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.80, W 0.20",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.90, Mo 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,"niobium molybdenum tungsten oxide, Nb 0.90, W 0.10",niobium molybdenum tungsten oxide,crystalline,1
+batt_nbmow,xrd,niobium oxide Nb2O5,niobium pentoxide,crystalline,1
 batt_nmc811,xrd,NMC811 cathode powder,"layered lithium oxide (LiCoO2, NMC, NCA)",crystalline,1
 batt_p2_nanimn,neutron,P2-Na06Mn34Ni14O2 sodium layered oxide,layered sodium oxide,crystalline,2
 batt_p2_nanimn,neutron,P2-Na23Mn34Ni14O2 sodium layered oxide,layered sodium oxide,crystalline,2
@@ -448,6 +664,7 @@ batt_peo_nafsi,xrd,polymer electrolyte PEO with FSI_FSI salts,polymer electrolyt
 batt_peo_nafsi,xrd,polymer electrolyte PEO with FSI_TFSI salts,polymer electrolyte (PEO with salt),polymer,1
 batt_peo_nafsi,xrd,polymer electrolyte PEO with TFSI_FSI salts,polymer electrolyte (PEO with salt),polymer,1
 batt_peo_nafsi,xrd,polymer electrolyte PEO with TFSI_TFSI salts,polymer electrolyte (PEO with salt),polymer,1
+batt_porous_carbon,raman,porous carbon from potassium citrate,activated / porous carbon,carbon,3
 batt_recycling_tud,xrd,LiFePO4 cathode material,lithium iron phosphate LiFePO4,crystalline,1
 batt_recycling_tud,xrd,"battery mass, black mass from spent LiFePO4 cells",unmapped,unmapped,1
 batt_recycling_tud,xrd,"iron phosphate precipitate, amorphous",iron phosphate FePO4,crystalline,1
@@ -472,11 +689,53 @@ batt_sioc,xrd,"SiOC, milled (HEM)",SiOC,inorganic,2
 batt_sioc,xrd,"SiOC, milled (LEM)",SiOC,inorganic,2
 batt_sioc,xrd,"SiOC, pyrolysed",SiOC,inorganic,1
 batt_sioc,xrd,carbon black C65,carbon black,carbon,1
+batt_teacarbon,raman,"activated carbon from biomass, TS-AC",activated / porous carbon,carbon,1
+batt_teacarbon,raman,"activated carbon from biomass, WS-AC",activated / porous carbon,carbon,2
+batt_teacarbon,xrd,"activated carbon from biomass, MS-AC",activated / porous carbon,carbon,1
+batt_teacarbon,xrd,"activated carbon from biomass, TS-AC",activated / porous carbon,carbon,1
+batt_teacarbon,xrd,"activated carbon from biomass, WS-AC",activated / porous carbon,carbon,1
+batt_textile_carbon,infrared,PET fabric (polyester),PET,polymer,1
+batt_textile_carbon,infrared,"biochar from cotton fabric, 500 C",biochar,carbon,1
+batt_textile_carbon,infrared,"biochar from polyester fabric, 600 C",biochar,carbon,1
+batt_textile_carbon,infrared,"biochar from viscose fabric, 500 C",biochar,carbon,1
+batt_textile_carbon,infrared,cotton fabric,cellulose,polymer,1
+batt_textile_carbon,infrared,viscose fabric,cellulose,polymer,1
+batt_textile_carbon,infrared,wool fabric,"keratin (wool, hair, feather)",animal fibre and hide,1
 batt_tio2_hf,tga,"TiO2 on carbon fibre, with Hf #b3",TiO2 (phase not stated),crystalline,1
 batt_tio2_hf,xrd,"TiO2 anatase, Ti0.95Hf0.05O2",TiO2 anatase,crystalline,1
 batt_tio2_hf,xrd,"TiO2 anatase, Ti0.97Hf0.03O2",TiO2 anatase,crystalline,1
 batt_tio2_hf,xrd,"TiO2 anatase, Ti0.99Hf0.01O2",TiO2 anatase,crystalline,1
 batt_tio2_hf,xrd,"TiO2 anatase, TiO2",TiO2 anatase,crystalline,1
+batt_v2o5_gd_dsc_in,dsc,"V2O5 nanorods, cooling, inert gas",vanadium pentoxide,crystalline,4
+batt_v2o5_gd_dsc_in,dsc,"V2O5 nanorods, heating, inert gas",vanadium pentoxide,crystalline,4
+batt_v2o5_gd_dsc_ox,dsc,"V2O5 nanorods, heating in nitrogen and oxygen",vanadium pentoxide,crystalline,2
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 300 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 350 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 400 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 450 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 500 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 550 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 600 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"V2O5, annealed at 650 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_ir,infrared,"vanadium oxide xerogel V2O5, amorphous, 100 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_ir,infrared,"vanadium oxide xerogel V2O5, amorphous, 150 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_ir,infrared,"vanadium oxide xerogel V2O5, amorphous, 200 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_ir,infrared,"vanadium oxide xerogel V2O5, amorphous, 250 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_ir,infrared,"vanadium oxide xerogel V2O5, amorphous, 50 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_tg_in,tga,"V2O5 nanorods, inert gas",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 300 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 350 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 400 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 450 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 500 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 550 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 600 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"V2O5, annealed at 650 C",vanadium pentoxide,crystalline,1
+batt_v2o5_gd_xrd,xrd,"vanadium oxide xerogel V2O5, amorphous, 100 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_xrd,xrd,"vanadium oxide xerogel V2O5, amorphous, 150 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_xrd,xrd,"vanadium oxide xerogel V2O5, amorphous, 200 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_xrd,xrd,"vanadium oxide xerogel V2O5, amorphous, 250 C",vanadium oxide xerogel,inorganic,1
+batt_v2o5_gd_xrd,xrd,"vanadium oxide xerogel V2O5, amorphous, 50 C",vanadium oxide xerogel,inorganic,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, Lithiated-V1p2Mo0p8O5",vanadium pentoxide,crystalline,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, Lithiated-V1p95Mo0p05O5",vanadium pentoxide,crystalline,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p2Mo0p8O5",vanadium pentoxide,crystalline,1
@@ -536,6 +795,48 @@ bed_minerals,infrared,siderite,other crystalline,crystalline,4
 bed_minerals,infrared,sodalite,other crystalline,crystalline,4
 bed_minerals,infrared,talc,talc,crystalline,4
 bed_minerals,infrared,tektite,unmapped,soil or rock mixture,4
+bitumen_vienna,infrared,"bitumen A modified with SBS, ageing not stated",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen A modified with SBS, unaged",mixture,polymer,3
+bitumen_vienna,infrared,"bitumen A with 100 % mineral filler, unaged",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen A with 20 % mineral filler, unaged",mixture,polymer,2
+bitumen_vienna,infrared,"bitumen A, aged in the Vienna binder ageing device",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen A, aged in the road",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen A, ageing not stated",bitumen,bituminous,14
+bitumen_vienna,infrared,"bitumen A, long-term aged (1 pressure-vessel cycles)",bitumen,bituminous,5
+bitumen_vienna,infrared,"bitumen A, long-term aged (2 pressure-vessel cycles)",bitumen,bituminous,3
+bitumen_vienna,infrared,"bitumen A, long-term aged (3 pressure-vessel cycles)",bitumen,bituminous,4
+bitumen_vienna,infrared,"bitumen A, long-term aged (4 pressure-vessel cycles)",bitumen,bituminous,3
+bitumen_vienna,infrared,"bitumen A, long-term aged (5 pressure-vessel cycles)",bitumen,bituminous,5
+bitumen_vienna,infrared,"bitumen A, short-term aged",bitumen,bituminous,3
+bitumen_vienna,infrared,"bitumen A, unaged",bitumen,bituminous,7
+bitumen_vienna,infrared,"bitumen B, ageing not stated",bitumen,bituminous,3
+bitumen_vienna,infrared,"bitumen B, long-term aged (1 pressure-vessel cycles)",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen B, long-term aged (3 pressure-vessel cycles)",bitumen,bituminous,2
+bitumen_vienna,infrared,"bitumen B, short-term aged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen B, unaged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen C, long-term aged (1 pressure-vessel cycles)",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen C, long-term aged (3 pressure-vessel cycles)",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen C, short-term aged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen C, unaged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen D modified with SBS, unaged",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen D, ageing not stated",bitumen,bituminous,4
+bitumen_vienna,infrared,"bitumen E modified with SBS, unaged",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen E, ageing not stated",bitumen,bituminous,4
+bitumen_vienna,infrared,"bitumen F modified with SBS, aged in the road",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen F modified with SBS, ageing not stated",mixture,polymer,6
+bitumen_vienna,infrared,"bitumen F modified with SBS, long-term aged (1 pressure-vessel cycles)",mixture,polymer,2
+bitumen_vienna,infrared,"bitumen F modified with SBS, long-term aged (3 pressure-vessel cycles)",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen F modified with SBS, long-term aged (5 pressure-vessel cycles)",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen F modified with SBS, unaged",mixture,polymer,1
+bitumen_vienna,infrared,"bitumen F, aged in the road",bitumen,bituminous,5
+bitumen_vienna,infrared,"bitumen F, ageing not stated",bitumen,bituminous,7
+bitumen_vienna,infrared,"bitumen F, long-term aged (1 pressure-vessel cycles)",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen F, long-term aged (3 pressure-vessel cycles)",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen F, long-term aged (5 pressure-vessel cycles)",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen F, unaged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen G, unaged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen H, unaged",bitumen,bituminous,1
+bitumen_vienna,infrared,"bitumen I, unaged",bitumen,bituminous,1
 blade_gfrp_tga,dsc,glass fibres with organic matter (GFs Cocoon),mixture,fibre composite,2
 blade_gfrp_tga,dsc,glass fibres with organic matter (GFs General),mixture,fibre composite,2
 blade_gfrp_tga,dsc,"wind turbine blade waste, glass fibre composite",glass fibre composite,fibre composite,2
@@ -582,6 +883,20 @@ cem_aa_recycled,infrared,"alkali-activated recycled concrete, sample 4",alkali-a
 cem_aa_recycled,infrared,"alkali-activated recycled concrete, sample 7",alkali-activated binder / geopolymer,inorganic,1
 cem_aa_recycled,infrared,"alkali-activated recycled concrete, sample 8",alkali-activated binder / geopolymer,inorganic,1
 cem_aa_recycled,infrared,"alkali-activated recycled concrete, sample 9",alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,infrared,alkali-activated slag binder,alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,infrared,alkali-activated slag binder with nitrate,alkali-activated binder / geopolymer,inorganic,5
+cem_aab_oxyanion,infrared,alkali-activated slag binder with phosphate,alkali-activated binder / geopolymer,inorganic,5
+cem_aab_oxyanion,infrared,alkali-activated slag binder with sulfate,alkali-activated binder / geopolymer,inorganic,5
+cem_aab_oxyanion,infrared,"blast furnace slag, ground",blast furnace or steel slag,inorganic,1
+cem_aab_oxyanion,raman,alkali-activated slag binder,alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,raman,alkali-activated slag binder with nitrate,alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,raman,alkali-activated slag binder with phosphate,alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,raman,alkali-activated slag binder with sulfate,alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,xrd,alkali-activated slag binder,alkali-activated binder / geopolymer,inorganic,1
+cem_aab_oxyanion,xrd,alkali-activated slag binder with nitrate,alkali-activated binder / geopolymer,inorganic,5
+cem_aab_oxyanion,xrd,alkali-activated slag binder with phosphate,alkali-activated binder / geopolymer,inorganic,5
+cem_aab_oxyanion,xrd,alkali-activated slag binder with sulfate,alkali-activated binder / geopolymer,inorganic,5
+cem_aab_oxyanion,xrd,"blast furnace slag, ground",blast furnace or steel slag,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-1_140C_Porenbeton_Mesecke_2024_01_SW_01,autoclaved aerated concrete,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-1_PB BAC 2024-01 40,autoclaved aerated concrete,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-2_140C_Porenbeton_Mesecke_2024_02_SW_01,autoclaved aerated concrete,inorganic,1
@@ -604,6 +919,15 @@ cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_1 1,autoclaved aer
 cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_1 2,autoclaved aerated concrete,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_2 1,autoclaved aerated concrete,inorganic,1
 cem_aac,xrd,autoclaved aerated concrete batch-6_PB_BM_10-30mm_2 2,autoclaved aerated concrete,inorganic,1
+cem_afm_aft,infrared,"ettringite and monosulfate, hydrated calcium sulfoaluminate",ettringite / monosulfate,crystalline,3
+cem_afm_aft,tga,"ettringite with monosulfate, hydrated C3A and calcium sulfate",ettringite / monosulfate,crystalline,1
+cem_afm_aft,tga,"ettringite, hydrated C3A and calcium sulfate",ettringite / monosulfate,crystalline,1
+cem_afm_aft,tga,"monosulfate (AFm), hydrated C3A and calcium sulfate",ettringite / monosulfate,crystalline,1
+cem_afm_aft,xrd,"ettringite with monosulfate, hydrated C3A and calcium sulfate 2:1",ettringite / monosulfate,crystalline,1
+cem_afm_aft,xrd,"ettringite, hydrated C3A and calcium sulfate 3:1",ettringite / monosulfate,crystalline,1
+cem_afm_aft,xrd,gypsum,other crystalline,crystalline,1
+cem_afm_aft,xrd,"monosulfate (AFm) with ettringite, hydrated C3A and calcium sulfate 1:1",ettringite / monosulfate,crystalline,1
+cem_afm_aft,xrd,tricalcium aluminate C3A,tricalcium aluminate,crystalline,1
 cem_amines_csic,tga,"hydrated cement paste, C3S, 1D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
 cem_amines_csic,tga,"hydrated cement paste, C3S, 2D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
 cem_amines_csic,tga,"hydrated cement paste, C3S, 7D_H2O","hydrated cement paste, mortar or concrete",inorganic,1
@@ -723,6 +1047,39 @@ cem_bioconcrete,tga,"concrete fines, bacterial Ster-C-SC","hydrated cement paste
 cem_bioconcrete,tga,"concrete fines, bacterial Ster-C-SP","hydrated cement paste, mortar or concrete",inorganic,1
 cem_bioconcrete,tga,"concrete fines, bacterial Ster-H-SC","hydrated cement paste, mortar or concrete",inorganic,1
 cem_bioconcrete,tga,"concrete fines, bacterial Ster-H-SP","hydrated cement paste, mortar or concrete",inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % anhydrite, 1 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % anhydrite, 2 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % anhydrite, 28 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % anhydrite, 7 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % gypsum, 1 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % gypsum, 2 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % gypsum, 28 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 40/40/20 with 15 % gypsum, 7 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % anhydrite, 1 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % anhydrite, 2 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % anhydrite, 28 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % anhydrite, 7 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % gypsum, 1 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % gypsum, 2 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % gypsum, 28 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 50/30/20 with 15 % gypsum, 7 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % anhydrite, 1 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % anhydrite, 2 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % anhydrite, 28 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % anhydrite, 7 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % gypsum, 1 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % gypsum, 2 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % gypsum, 28 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,tga,"hydrated belite-ye'elimite-ferrite cement 60/20/20 with 15 % gypsum, 7 days",hydrated calcium sulfoaluminate / belite cement,inorganic,1
+cem_byf_clinker,xrd,"belite-ye'elimite-ferrite clinker, nominal 40/40/20",calcium sulfoaluminate / belite cement (unhydrated),inorganic,1
+cem_byf_clinker,xrd,"belite-ye'elimite-ferrite clinker, nominal 50/30/20",calcium sulfoaluminate / belite cement (unhydrated),inorganic,1
+cem_byf_clinker,xrd,"belite-ye'elimite-ferrite clinker, nominal 60/20/20",calcium sulfoaluminate / belite cement (unhydrated),inorganic,1
+cem_c3s_c3a,xrd,"hydrated alite with expanded perlite, 12 hours","hydrated cement paste, mortar or concrete",inorganic,1
+cem_c3s_c3a,xrd,"hydrated alite with expanded perlite, 24 hours","hydrated cement paste, mortar or concrete",inorganic,1
+cem_c3s_c3a,xrd,"hydrated alite with expanded perlite, 48 hours","hydrated cement paste, mortar or concrete",inorganic,1
+cem_c3s_c3a,xrd,"hydrated alite, 12 hours","hydrated cement paste, mortar or concrete",inorganic,1
+cem_c3s_c3a,xrd,"hydrated alite, 24 hours","hydrated cement paste, mortar or concrete",inorganic,1
+cem_c3s_c3a,xrd,"hydrated alite, 48 hours","hydrated cement paste, mortar or concrete",inorganic,1
 cem_c3s_milled,raman,"tricalcium silicate, Raman figure 4a Centre",tricalcium silicate (alite),crystalline,1
 cem_c3s_milled,raman,"tricalcium silicate, Raman figure 4a Edge",tricalcium silicate (alite),crystalline,1
 cem_c3s_milled,raman,"tricalcium silicate, Raman figure 4b Centre",tricalcium silicate (alite),crystalline,1
@@ -754,6 +1111,19 @@ cem_c3s_zno,xrd,tricalcium silicate C3S_Ref_final_1600_10_21102016,tricalcium si
 cem_c3s_zno,xrd,tricalcium silicate C3S_Z1_final_1600_10_21102016,tricalcium silicate (alite),crystalline,1
 cem_c3s_zno,xrd,tricalcium silicate C3S_Z3_final_1600_10h_21102016,tricalcium silicate (alite),crystalline,1
 cem_calcined_clay_well,xrd,"oil-well cement, class G",Portland cement or clinker (unhydrated),inorganic,1
+cem_cash_corundum,xrd,calcium silicate hydrate (C-A-S-H) rich sample,calcium silicate hydrate (C-S-H),inorganic,2
+cem_cash_corundum,xrd,mixture of alumina (corundum) 10 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 15 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 20 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 25 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 30.0 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 4.76 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 40.1 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 50 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 60.2 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 70.3 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 80.2 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
+cem_cash_corundum,xrd,mixture of alumina (corundum) 90.0 % with a calcium silicate hydrate rich sample,unmapped,unmapped,1
 cem_circular_tud,infrared,"Portland cement, CEM I",Portland cement or clinker (unhydrated),inorganic,1
 cem_circular_tud,infrared,"concrete fines, recycled, sample 1","hydrated cement paste, mortar or concrete",inorganic,1
 cem_circular_tud,infrared,"concrete fines, recycled, sample 2","hydrated cement paste, mortar or concrete",inorganic,1
@@ -907,6 +1277,13 @@ cem_glass_microsphere,xrd,"hydrated cement paste with glass microspheres CS27, 2
 cem_glass_microsphere,xrd,"hydrated cement paste with glass microspheres CS27, 7 days","hydrated cement paste, mortar or concrete",inorganic,1
 cem_glass_microsphere,xrd,"hydrated cement paste with glass microspheres CS41, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
 cem_glass_microsphere,xrd,"hydrated cement paste with glass microspheres CS41, 7 days","hydrated cement paste, mortar or concrete",inorganic,1
+cem_glass_mortar,tga,hydrated cement mortar with 0 % glass powder and 0 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,1
+cem_glass_mortar,tga,hydrated cement mortar with 10 % glass powder and 0 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,3
+cem_glass_mortar,tga,hydrated cement mortar with 10 % glass powder and 2 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,1
+cem_glass_mortar,tga,hydrated cement mortar with 10 % glass powder and 4 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,1
+cem_glass_mortar,tga,hydrated cement mortar with 10 % glass powder and 6 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,3
+cem_glass_mortar,tga,hydrated cement mortar with 25 % glass powder and 0 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,1
+cem_glass_mortar,tga,hydrated cement mortar with 40 % glass powder and 0 % sodium sulfate,"hydrated cement paste, mortar or concrete",inorganic,1
 cem_glass_wool,tga,alkali-activated glass wool 100-100 1000W 7d,glass fibre,inorganic,1
 cem_glass_wool,tga,alkali-activated glass wool 100-100 100W 7d,glass fibre,inorganic,1
 cem_glass_wool,tga,alkali-activated glass wool 100-100 T0 7d,glass fibre,inorganic,1
@@ -1256,6 +1633,26 @@ cem_mineral_water,tga,"cement paste, group 8, 28day","hydrated cement paste, mor
 cem_mineral_water,tga,"cement paste, group 8, 90day","hydrated cement paste, mortar or concrete",inorganic,1
 cem_mineral_water,tga,"cement paste, group 9, 28day","hydrated cement paste, mortar or concrete",inorganic,1
 cem_mineral_water,tga,"cement paste, group 9, 90day","hydrated cement paste, mortar or concrete",inorganic,1
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-CC1, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-CC1, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-CC2, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-CC2, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-CC3, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-CC3, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-Qz, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,tga,"limestone calcined clay cement paste LC3-Qz, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC1, 1 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC1, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC1, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC2, 1 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC2, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC2, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC3, 1 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC3, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-CC3, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-Qz, 1 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-Qz, 28 days","hydrated cement paste, mortar or concrete",inorganic,2
+cem_mixmeasure3,xrd,"limestone calcined clay cement paste LC3-Qz, 7 days","hydrated cement paste, mortar or concrete",inorganic,2
 cem_nano_metakaolin,xrd,nano metakaolin,calcined clay / metakaolin,inorganic,1
 cem_paste_tga,tga,"hydrated cement paste PP-H, 14 days","hydrated cement paste, mortar or concrete",inorganic,1
 cem_paste_tga,tga,"hydrated cement paste PP-H, 180 days","hydrated cement paste, mortar or concrete",inorganic,1
@@ -1541,10 +1938,31 @@ cer_bioglass_cu_sr,xrd,bioactive glass cusr2-7days,bioactive glass,inorganic,1
 cer_bioglass_cu_sr,xrd,bioactive glass sr2-0 days,bioactive glass,inorganic,1
 cer_bioglass_cu_sr,xrd,bioactive glass sr2-14 days final,bioactive glass,inorganic,1
 cer_bioglass_cu_sr,xrd,bioactive glass sr2-7 days final,bioactive glass,inorganic,1
+cer_bioglass_gd2,dsc,"bioactive glass Na2O-CaO-SiO2-P2O5, sample 0Si",bioactive glass,inorganic,1
+cer_bioglass_gd2,dsc,"bioactive glass Na2O-CaO-SiO2-P2O5, sample 0Si_2",bioactive glass,inorganic,1
+cer_bioglass_gd2,dsc,"bioactive glass Na2O-CaO-SiO2-P2O5, sample 3C",bioactive glass,inorganic,1
+cer_bioglass_gd2,dsc,"bioactive glass Na2O-CaO-SiO2-P2O5, sample 4a",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 0Si",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3a",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3b",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3c",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3d",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3e",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3f",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3g",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-21.5CaO-46SiO2-4.5P2O5 with Mg and Si3N4, sample 3h",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-3.5K2O-18CaO-46SiO2-4.5P2O5 with Mg and Mg3N2, sample 0Si_2",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-3.5K2O-18CaO-46SiO2-4.5P2O5 with Mg and Mg3N2, sample 4a",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-3.5K2O-18CaO-46SiO2-4.5P2O5 with Mg and Mg3N2, sample 4b",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-3.5K2O-18CaO-46SiO2-4.5P2O5 with Mg and Mg3N2, sample 4c",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-3.5K2O-18CaO-46SiO2-4.5P2O5 with Mg and Mg3N2, sample 4d",bioactive glass,inorganic,1
+cer_bioglass_gd2,infrared,"bioactive glass 28Na2O-3.5K2O-18CaO-46SiO2-4.5P2O5 with Mg and Mg3N2, sample 4e",bioactive glass,inorganic,1
 cer_blf_electrode,xrd,barium lanthanum ferrite BLFC,barium ferrite perovskite,crystalline,2
 cer_blf_electrode,xrd,barium lanthanum ferrite BLFCZ,barium ferrite perovskite,crystalline,2
 cer_blf_electrode,xrd,barium lanthanum ferrite BLFN,barium ferrite perovskite,crystalline,2
 cer_blf_electrode,xrd,barium lanthanum ferrite BLFNZ,barium ferrite perovskite,crystalline,2
+cer_ceo2_gd,xrd,ceria CeO2 powder,ceria,crystalline,1
+cer_ceo2_gd,xrd,ceria CeO2 with 20 % lanthanum,ceria,crystalline,1
 cer_ceria_fe,xrd,CeO2 ceria,ceria,crystalline,1
 cer_ceria_fe,xrd,ceria doped with iron FDC1p5,ceria,crystalline,1
 cer_ceria_fe,xrd,ceria doped with iron FDC4p5,ceria,crystalline,1
@@ -1583,10 +2001,37 @@ cer_coated_ceramic,xrd,"zirconia 3Y-TZP, surface treated with Zn, 1000 C",zircon
 cer_coated_ceramic,xrd,"zirconia 3Y-TZP, surface treated with Zn, 1300 C",zirconia,crystalline,1
 cer_coated_ceramic,xrd,"zirconia 3Y-TZP, surface treated with Zn, 1450 C",zirconia,crystalline,1
 cer_coated_ceramic,xrd,"zirconia 3Y-TZP, surface treated with Zn, 1600 C",zirconia,crystalline,1
+cer_coesite,raman,coesite inclusion in garnet,coesite,crystalline,4
+cer_coesite,raman,quartz inclusion in garnet,quartz,crystalline,3
 cer_cordierite,xrd,cordierite from metakaolin and vermiculite route,cordierite,crystalline,1
 cer_cordierite,xrd,"cordierite, dry-pressed and fired",cordierite,crystalline,1
 cer_cordierite_castable,tga,cordierite castable KOR_CAC,cordierite,crystalline,1
 cer_cordierite_castable,tga,cordierite castable KOR_sol,cordierite,crystalline,1
+cer_corundum_heo,xrd,corundum-structure mixed oxide (Al-Cr-Fe-Ga)2O3,other crystalline,crystalline,2
+cer_corundum_heo,xrd,corundum-structure mixed oxide (Al-Cr-Fe-Rh-Sc)2O3,other crystalline,crystalline,1
+cer_corundum_heo,xrd,corundum-structure mixed oxide (Cr-Fe-Ga-Rh)2O3,other crystalline,crystalline,1
+cer_corundum_heo,xrd,corundum-structure mixed oxide (Cr-Fe-Ga-Rh-Sc)2O3,other crystalline,crystalline,1
+cer_corundum_heo,xrd,corundum-structure mixed oxide (Cr-Fe-Rh-Sc)2O3,other crystalline,crystalline,1
+cer_corundum_quartz,xrd,"ZnO powder, reference",zinc oxide,crystalline,4
+cer_corundum_quartz,xrd,"alumina, corundum powder",alumina,crystalline,4
+cer_corundum_quartz,xrd,"amorphous silica, spherical powder",amorphous silica,inorganic,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight",unmapped,unmapped,28
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight plus 10 % alumina",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight plus 10 % zinc oxide",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight plus 20 % alumina",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight plus 20 % zinc oxide",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight plus 30 % alumina",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight plus 30 % zinc oxide",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:20:60 by weight",unmapped,unmapped,12
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:20:60 by weight plus 20 % alumina",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:20:60 by weight plus 20 % zinc oxide",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:60:20 by weight",unmapped,unmapped,12
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:60:20 by weight plus 20 % alumina",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:60:20 by weight plus 20 % zinc oxide",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 60:20:20 by weight",unmapped,unmapped,12
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 60:20:20 by weight plus 20 % alumina",unmapped,unmapped,4
+cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 60:20:20 by weight plus 20 % zinc oxide",unmapped,unmapped,4
+cer_corundum_quartz,xrd,quartz powder,quartz,crystalline,4
 cer_creamware,xrd,cream ware pottery MK 1A,fired clay ceramic (pottery),inorganic,1
 cer_creamware,xrd,cream ware pottery MK 1B,fired clay ceramic (pottery),inorganic,1
 cer_creamware,xrd,cream ware pottery MK 1C,fired clay ceramic (pottery),inorganic,1
@@ -1859,6 +2304,20 @@ cer_glass_hydrous,raman,"silicate glass, hydrous, composition aoq, 1.11 wt% wate
 cer_glass_hydrous,raman,"silicate glass, hydrous, composition aoq, 4.49 wt% water",silicate glass,crystalline,6
 cer_glass_hydrous,raman,"silicate glass, hydrous, composition aoq, 6.33 wt% water",silicate glass,crystalline,1
 cer_glass_hydrous,raman,"silicate glass, hydrous, composition aoq, 7.27 wt% water",silicate glass,crystalline,1
+cer_glassceramic_waste,infrared,"amorphous silica, rice husk ash",amorphous silica,inorganic,1
+cer_glassceramic_waste,infrared,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, egg shell series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,infrared,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, metal series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,infrared,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, rice husk series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,infrared,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, sea shell series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,infrared,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, water series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,xrd,"amorphous silica, rice husk ash",amorphous silica,inorganic,1
+cer_glassceramic_waste,xrd,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, egg shell series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,xrd,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, metal series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,xrd,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, rice husk series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,xrd,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, sea shell series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,xrd,"bioactive glass ceramic Na2O-CaO-SiO2-P2O5, water series",bioactive glass ceramic,inorganic,1
+cer_glassceramic_waste,xrd,"calcite, sea shell heated at 800 C",calcite,crystalline,1
+cer_glassceramic_waste,xrd,"calcium oxide CaO, calcined shell",calcium oxide,crystalline,3
 cer_ha_carbonated,infrared,"hydroxyapatite, carbonated, sample a",hydroxyapatite / calcium phosphate,crystalline,1
 cer_ha_carbonated,infrared,"hydroxyapatite, carbonated, sample b",hydroxyapatite / calcium phosphate,crystalline,1
 cer_ha_carbonated,infrared,"hydroxyapatite, carbonated, sample c",hydroxyapatite / calcium phosphate,crystalline,1
@@ -1940,6 +2399,29 @@ cer_kaolinite_milled2,xrd,kaolinite DM10,clay mineral / raw clay,crystalline,1
 cer_kaolinite_milled2,xrd,kaolinite DM30,clay mineral / raw clay,crystalline,1
 cer_kaolinite_milled2,xrd,kaolinite DM45,clay mineral / raw clay,crystalline,1
 cer_kaolinite_milled2,xrd,kaolinite RAW,clay mineral / raw clay,crystalline,1
+cer_knn_ferrite,infrared,composite of potassium sodium niobate and nickel zinc ferrite 80KNN-20NZF,unmapped,unmapped,1
+cer_knn_ferrite,infrared,composite of potassium sodium niobate and nickel zinc ferrite 90KNN-10NZF,unmapped,unmapped,1
+cer_knn_ferrite,infrared,nickel zinc ferrite Ni0.4Zn0.6Fe2O4,nickel zinc ferrite,crystalline,1
+cer_knn_ferrite,infrared,potassium sodium niobate K0.5Na0.5NbO3,potassium sodium niobate,crystalline,1
+cer_knn_ferrite,xrd,composite of potassium sodium niobate and nickel zinc ferrite 80KNN-20NZF,unmapped,unmapped,1
+cer_knn_ferrite,xrd,composite of potassium sodium niobate and nickel zinc ferrite 90KNN-10NZF,unmapped,unmapped,1
+cer_knn_ferrite,xrd,nickel zinc ferrite Ni0.4Zn0.6Fe2O4,nickel zinc ferrite,crystalline,2
+cer_knn_ferrite,xrd,potassium sodium niobate K0.5Na0.5NbO3,potassium sodium niobate,crystalline,2
+cer_knn_ybnd,infrared,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb15Nd1",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,infrared,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb15Nd2",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,infrared,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd1",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,infrared,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd15",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,infrared,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd2",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,raman,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb15Nd1",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,raman,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb15Nd2",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,raman,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd1",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,raman,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd15",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,raman,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd2",potassium sodium niobate,crystalline,1
+cer_knn_ybnd,xrd,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb15Nd1",potassium sodium niobate,crystalline,2
+cer_knn_ybnd,xrd,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb15Nd2",potassium sodium niobate,crystalline,2
+cer_knn_ybnd,xrd,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd1",potassium sodium niobate,crystalline,2
+cer_knn_ybnd,xrd,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd15",potassium sodium niobate,crystalline,2
+cer_knn_ybnd,xrd,"potassium sodium niobate K0.5Na0.5NbO3 with Yb and Nd, Yb1Nd2",potassium sodium niobate,crystalline,2
 cer_linbo3,xrd,LiNbO3 2N_Pellet,lithium niobate,crystalline,1
 cer_linbo3,xrd,LiNbO3 2N_Powder,lithium niobate,crystalline,1
 cer_linbo3,xrd,LiNbO3 4N_Pellet,lithium niobate,crystalline,1
@@ -2059,8 +2541,23 @@ cer_medieval_sherds,xrd,medieval pottery sherd BDX24905,fired clay ceramic (pott
 cer_medieval_sherds,xrd,medieval pottery sherd BDX24906,fired clay ceramic (pottery),inorganic,1
 cer_medieval_sherds,xrd,medieval pottery sherd BDX24907,fired clay ceramic (pottery),inorganic,1
 cer_medieval_sherds,xrd,medieval pottery sherd BDX24908,fired clay ceramic (pottery),inorganic,1
+cer_mgkp_cement,xrd,magnesium oxide MgO powder,magnesium oxide,crystalline,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-II_MgP_3_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-II_MgP_4_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-II_MgP_5_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-II_PL_2.5_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-II_PL_2_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-II_PL_3_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-I_MgP_3_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-I_MgP_4_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-I_MgP_5_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-I_PL_2.5_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-I_PL_2_1",magnesium potassium phosphate cement,inorganic,1
+cer_mgkp_cement,xrd,"magnesium potassium phosphate cement, MPC_MgO-I_PL_3_1",magnesium potassium phosphate cement,inorganic,1
 cer_mosi2,tga,MoSi2 ceramic with C and N,molybdenum disilicide,crystalline,1
 cer_mullite_fibre,xrd,mullite fibre from halloysite,mullite,crystalline,3
+cer_mxene_acetic,xrd,MAX phase Ti3AlC2,MAX phase carbide,crystalline,1
+cer_mxene_acetic,xrd,"MXene Ti3C2Tx, etched in acetic acid mixture",MXene,crystalline,8
 cer_mxene_mo,xrd,MXene Mo4/3CTx,MXene,crystalline,1
 cer_mxene_mo,xrd,MXene m-Mo2CTx-Cl,MXene,crystalline,1
 cer_mxene_mo,xrd,MXene m-Mo2CTx-F,MXene,crystalline,1
@@ -2069,6 +2566,14 @@ cer_mxene_pda,raman,MXene Nb2C,MXene,crystalline,1
 cer_mxene_pda,raman,MXene Nb2C_2,MXene,crystalline,1
 cer_mxene_pda,raman,MXene Ti3(CN)2,MXene,crystalline,1
 cer_mxene_pda,raman,MXene V2C,MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 0",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 180",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 180_01M",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 180_03M",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 180_05M",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 30",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 60",MXene,crystalline,1
+cer_mxene_raman_gd,raman,"MXene Ti3C2Tx, sample 90",MXene,crystalline,1
 cer_mxene_ti3c2,raman,"MXene Ti3C2Tx, spot Y1",MXene,crystalline,1
 cer_mxene_ti3c2,raman,"MXene Ti3C2Tx, spot Y2",MXene,crystalline,1
 cer_mxene_ti3c2,raman,"MXene Ti3C2Tx, spot Y3",MXene,crystalline,1
@@ -2087,6 +2592,20 @@ cer_nzp_thermal,xrd,NZP MgZr4(PO4)6,NASICON-type solid electrolyte,crystalline,1
 cer_nzp_thermal,xrd,NZP SrZr4(PO4)6,NASICON-type solid electrolyte,crystalline,2
 cer_porous_clay,xrd,"fired clay, recycled ceramic waste",fired clay ceramic (pottery),inorganic,1
 cer_porous_clay,xrd,raw clay,clay mineral / raw clay,crystalline,1
+cer_quartz_cold,xrd,"quartz ceramic, cold sintered",quartz,crystalline,1
+cer_quartz_cold,xrd,quartz powder,quartz,crystalline,1
+cer_quartz_garnet,raman,quartz,quartz,crystalline,15
+cer_shamlu_ftir,infrared,"fired clay, Gurga Chiya, 400 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Gurga Chiya, 500 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Gurga Chiya, 600 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Gurga Chiya, 700 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Gurga Chiya, 800 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Gurga Chiya, 900 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Kani Shaie, 400 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Kani Shaie, 500 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Kani Shaie, 600 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Kani Shaie, 700 C",fired clay ceramic (pottery),inorganic,1
+cer_shamlu_ftir,infrared,"fired clay, Kani Shaie, 900 C",fired clay ceramic (pottery),inorganic,1
 cer_si3n4_raman,raman,silicon nitride Si3N4 alpha (Crys),silicon nitride,crystalline,2
 cer_si3n4_raman,raman,silicon nitride Si3N4 alpha (Poly),silicon nitride,crystalline,1
 cer_si3n4_raman,raman,silicon nitride Si3N4 beta (Crys_016),silicon nitride,crystalline,2
@@ -2110,6 +2629,19 @@ cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_3_Raman_Map1 spot 0
 cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_3_Raman_Map1 spot 02",unmapped,crystalline,1
 cer_sic_6h_body,raman,"silicon carbide 6H-SiC body, Specimen_3_Raman_Map1 spot 03",silicon carbide,crystalline,1
 cer_sic_6h_body,xrd,"silicon carbide 6H-SiC, polycrystalline body",silicon carbide,crystalline,1
+cer_sic_nanowire,infrared,"silicon carbide 3C nanowires, crude, with silica and carbon",silicon carbide,crystalline,1
+cer_sic_nanowire,infrared,"silicon carbide 3C nanowires, heated in air to remove carbon, oxidised surface",silicon carbide,crystalline,1
+cer_sic_nanowire,infrared,"silicon carbide 3C nanowires, oxide removed",silicon carbide,crystalline,1
+cer_sic_nanowire,infrared,"silicon carbide 3C nanowires, silicon removed",silicon carbide,crystalline,1
+cer_sic_nanowire,xrd,"silicon carbide 3C nanowires, crude, with silica and carbon, with under 1 % palladium",silicon carbide,crystalline,1
+cer_sic_nanowire,xrd,"silicon carbide 3C nanowires, heated in air to remove carbon, oxidised surface, with under 1 % palladium",silicon carbide,crystalline,1
+cer_sic_nanowire,xrd,"silicon carbide 3C nanowires, oxide removed, with under 1 % palladium",silicon carbide,crystalline,1
+cer_sic_nanowire,xrd,"silicon carbide 3C nanowires, silicon removed, with under 1 % palladium",silicon carbide,crystalline,1
+cer_sic_neutron,raman,"silicon carbide 6H wafer, alumina coated, before irradiation",silicon carbide,crystalline,2
+cer_sic_neutron,raman,"silicon carbide 6H wafer, alumina coated, neutron irradiated, 1.9E17 per cm2",silicon carbide,crystalline,2
+cer_sic_neutron,raman,"silicon carbide 6H wafer, alumina coated, neutron irradiated, 2.1E18 per cm2",silicon carbide,crystalline,4
+cer_sic_neutron,raman,"silicon carbide 6H wafer, alumina coated, neutron irradiated, 4.1E18 per cm2",silicon carbide,crystalline,4
+cer_sic_neutron,raman,"silicon carbide 6H wafer, alumina coated, neutron irradiated, 6.5E18 per cm2",silicon carbide,crystalline,4
 cer_sic_pressure,raman,"silicon carbide 3C-SiC under pressure, 300 K, step 0",silicon carbide,crystalline,1
 cer_sic_pressure,raman,"silicon carbide 3C-SiC under pressure, 300 K, step 13",silicon carbide,crystalline,1
 cer_sic_pressure,raman,"silicon carbide 3C-SiC under pressure, 300 K, step 19",silicon carbide,crystalline,1
@@ -2142,6 +2674,13 @@ cer_sic_pressure,raman,"silicon carbide 6H-SiC, 0 GPa, file SiC_600",silicon car
 cer_sic_pressure,raman,"silicon carbide 6H-SiC, 0 GPa, file SiC_700",silicon carbide,crystalline,1
 cer_sic_pressure,raman,"silicon carbide 6H-SiC, 0 GPa, file SiC_800",silicon carbide,crystalline,1
 cer_sic_pressure,raman,"silicon carbide 6H-SiC, 0 GPa, file SiC_900",silicon carbide,crystalline,1
+cer_spinel_ga,xrd,high-entropy spinel oxide with 0 % gallium,high-entropy spinel oxide,crystalline,1
+cer_spinel_ga,xrd,high-entropy spinel oxide with 20 % gallium,high-entropy spinel oxide,crystalline,1
+cer_spinel_qandilite,neutron,"spinel MgAl2O4, at 280 K",spinel MgAl2O4-Mg2TiO4,crystalline,1
+cer_spinel_qandilite,neutron,"spinel MgAl2O4-Mg2TiO4, 0.2 titanium per formula, at 270 K",spinel MgAl2O4-Mg2TiO4,crystalline,1
+cer_spinel_qandilite,neutron,"spinel MgAl2O4-Mg2TiO4, 0.4 titanium per formula, at 270 K",spinel MgAl2O4-Mg2TiO4,crystalline,1
+cer_spinel_qandilite,neutron,"spinel MgAl2O4-Mg2TiO4, 0.6 titanium per formula, at 270 K",spinel MgAl2O4-Mg2TiO4,crystalline,1
+cer_spinel_qandilite,neutron,"spinel MgAl2O4-Mg2TiO4, 0.8 titanium per formula, at 270 K",spinel MgAl2O4-Mg2TiO4,crystalline,1
 cer_spinel_znfeal,xrd,ZnAl2O4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
 cer_spinel_znfeal,xrd,ZnFe02Al18O4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
 cer_spinel_znfeal,xrd,ZnFe04Al16O4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
@@ -2155,6 +2694,21 @@ cer_spinel_znfeal,xrd,ZnFe18Al02O4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
 cer_spinel_znfeal,xrd,ZnFe19Al01O4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
 cer_spinel_znfeal,xrd,ZnFe2O4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
 cer_spinel_znfeal,xrd,ZnFeAlO4 spinel,spinel ZnFe2O4-ZnAl2O4,crystalline,1
+cer_sr2laruteo6,infrared,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.00",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,infrared,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.05",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,infrared,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.10",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,infrared,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.15",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,infrared,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.20",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,raman,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.00",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,raman,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.05",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,raman,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.10",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,raman,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.15",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,raman,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.20",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,xrd,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.00",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,xrd,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.05",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,xrd,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.10",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,xrd,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.15",double perovskite tellurate,crystalline,1
+cer_sr2laruteo6,xrd,"double perovskite tellurate Sr2La1-xRuxTeO6, x = 0.20",double perovskite tellurate,crystalline,1
 cer_srtio3_ga,xrd,"SrTiO3 doped, SrTi(0.93)Ga(0.07)O(3-d)",strontium titanate,crystalline,1
 cer_srtio3_ga,xrd,"SrTiO3 doped, SrTi(0.97)Ga(0.03)O(3-d)",strontium titanate,crystalline,1
 cer_srtio3_ga,xrd,"SrTiO3 doped, SrTi(0.99)Ga(0.01)O(3-d)",strontium titanate,crystalline,1
@@ -2182,6 +2736,7 @@ cer_yag_er_yb,xrd,"YAG transparent ceramic with Er and Yb, sample a",garnet YAG,
 cer_yag_er_yb,xrd,"YAG transparent ceramic with Er and Yb, sample b",garnet YAG,crystalline,1
 cer_yag_er_yb,xrd,"YAG transparent ceramic with Er and Yb, sample c",garnet YAG,crystalline,1
 cer_yag_er_yb,xrd,"YAG transparent ceramic with Er and Yb, sample d",garnet YAG,crystalline,1
+cer_yagce,xrd,garnet Y3Al5O12:Ce film,garnet YAG,crystalline,3
 cer_zirconate_he,xrd,rare-earth zirconate RE2Zr2O7 Control-DF,rare-earth zirconate,crystalline,1
 cer_zirconate_he,xrd,rare-earth zirconate RE2Zr2O7 HEC-DF,rare-earth zirconate,crystalline,1
 cer_zirconate_he,xrd,rare-earth zirconate RE2Zr2O7 HEC-P,rare-earth zirconate,crystalline,1
@@ -2220,7 +2775,18 @@ cer_zrc_tud,xrd,"zirconium carbide, oxidised 600C_10800s",zirconium carbide,crys
 cer_zrc_tud,xrd,"zirconium carbide, oxidised 600C_1500s",zirconium carbide,crystalline,1
 cer_zrc_tud,xrd,"zirconium carbide, oxidised 700C_1500s",zirconium carbide,crystalline,1
 cer_zrc_tud,xrd,"zirconium carbide, spark plasma sintered",zirconium carbide,crystalline,1
+cer_zro2_defect,infrared,"zirconia ZrO2, tetragonal nanoparticles, Ficus route",zirconia,crystalline,1
+cer_zro2_defect,infrared,"zirconia ZrO2, tetragonal nanoparticles, bay leaf route",zirconia,crystalline,1
+cer_zro2_defect,infrared,"zirconia ZrO2, tetragonal nanoparticles, chemical route",zirconia,crystalline,1
+cer_zro2_defect,infrared,"zirconia ZrO2, tetragonal nanoparticles, rosemary route",zirconia,crystalline,1
+cer_zro2_defect,raman,"zirconia ZrO2, tetragonal nanoparticles, bay leaf route",zirconia,crystalline,1
+cer_zro2_defect,raman,"zirconia ZrO2, tetragonal nanoparticles, chemical route",zirconia,crystalline,1
+cer_zro2_defect,raman,"zirconia ZrO2, tetragonal nanoparticles, rosemary route",zirconia,crystalline,1
+cer_zro2_defect,xrd,"zirconia ZrO2, tetragonal nanoparticles",zirconia,crystalline,4
+cer_zro2_defect,xrd,"zirconia ZrO2, tetragonal nanoparticles, not calcined",zirconia,crystalline,1
 cf_lmpaek,dsc,carbon fibre reinforced LM-PAEK tape (Toray TC1225),carbon fibre composite,fibre composite,54
+coating_latex_dsc,dsc,"acrylic-styrene coating, SB series",acrylic coating,adhesive or coating,9
+coating_latex_dsc,dsc,"acrylic-styrene latex coating, waterborne",acrylic coating,adhesive or coating,108
 coating_radical_scavenger,infrared,Beltop solvent-based wood coating on beech wood,mixture,adhesive or coating,16
 coating_radical_scavenger,infrared,Beltop solvent-based wood coating on spruce wood,mixture,adhesive or coating,10
 coating_radical_scavenger,infrared,PS,PS,polymer,1
@@ -2274,9 +2840,120 @@ collagen_bovine_ftir,infrared,"collagen or gelatin, bovine or porcine",collagen 
 collagen_bovine_thermal,dsc,"collagen or gelatin, bovine or porcine",collagen or gelatin,animal fibre and hide,36
 collagen_bovine_thermal,tga,"collagen or gelatin, bovine or porcine",collagen or gelatin,animal fibre and hide,12
 collagen_carp,infrared,collagen from carp fish scale,collagen or gelatin,animal fibre and hide,1
+collagen_des,dsc,"DEVRO collagen gel, dissolved in hydrochloric acid, precipitated with choline chloride and ethylene glycol (1:2) and chestnut tannin, extruded",mixture,animal fibre and hide,1
+collagen_des,dsc,"hide powder, dissolved in hydrochloric acid, precipitated with choline chloride and ethylene glycol (1:2) and chestnut tannin, extruded",mixture,animal fibre and hide,1
+collagen_des,xrd,"collagen gel from bovine hide, dissolved in hydrochloric acid, precipitated with choline chloride and ethylene glycol (1:2) and chestnut tannin, extruded",mixture,animal fibre and hide,1
+collagen_des,xrd,"leather, commercial, tanning agent not stated",leather,animal fibre and hide,1
 collagen_fish_ftir,infrared,"collagen or gelatin, fish",collagen or gelatin,animal fibre and hide,4
 collagen_fish_thermal,dsc,"collagen or gelatin, fish",collagen or gelatin,animal fibre and hide,12
 collagen_fish_thermal,tga,"collagen or gelatin, fish",collagen or gelatin,animal fibre and hide,4
+curtin_filaments,infrared,"ABS filament, Aquamarine, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Black, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Black, Tiertime",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Brown, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Dark-Blue, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Green, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Grey, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Light-Blue, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Orange, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Purple, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Red, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Steel-Blue, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, White, Bambu-Lab",ABS,polymer,2
+curtin_filaments,infrared,"ABS filament, White, Tecor",ABS,polymer,1
+curtin_filaments,infrared,"ABS filament, Yellow, Bambu-Lab",ABS,polymer,1
+curtin_filaments,infrared,"ABS+ filament, Black, eSUN",ABS,polymer,1
+curtin_filaments,infrared,"PETG filament, Black, eSUN",other polymer,polymer,1
+curtin_filaments,infrared,"PETG filament, Lime-Green, Bambu-Lab",other polymer,polymer,1
+curtin_filaments,infrared,"PETG filament, Silver, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PETG filament, Transparent, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PETG filament, White, 3D-Fillies",other polymer,polymer,1
+curtin_filaments,infrared,"PETG filament, White, Tecor",other polymer,polymer,1
+curtin_filaments,infrared,"PETG filament, Yellow, Bambu-Lab",other polymer,polymer,1
+curtin_filaments,infrared,"PETG-CF filament, Black, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PETG-CF filament, Blue, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PLA filament, Beige, Bambu-Lab",PLA,polymer,4
+curtin_filaments,infrared,"PLA filament, Black, Bambu-Lab",PLA,polymer,2
+curtin_filaments,infrared,"PLA filament, Black, Snapmaker",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Black, Tiertime",PLA,polymer,2
+curtin_filaments,infrared,"PLA filament, Blue, Kingroon",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Gold, Bambu-Lab",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Grey, Creality",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Luminous-Green, eSUN",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Orange, X3D",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Silver, Bambu-Lab",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Silver, Kingroon",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, Tri-Colour, Protech",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, White, Bambu-Lab",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, White, Creality",PLA,polymer,1
+curtin_filaments,infrared,"PLA filament, White, Flashforge",PLA,polymer,4
+curtin_filaments,infrared,"PLA filament, Yellow, Bambu-Lab",PLA,polymer,1
+curtin_filaments,infrared,"PLA+ filament, Black, eSUN",PLA,polymer,1
+curtin_filaments,infrared,"PLA+ filament, Blue, 3D-Fillies",PLA,polymer,4
+curtin_filaments,infrared,"PLA+ filament, Silver, Tecor",PLA,polymer,5
+curtin_filaments,infrared,"PLA+ filament, White, Tecor",PLA,polymer,4
+curtin_filaments,infrared,"PLA+ filament, White, eSUN",PLA,polymer,4
+curtin_filaments,infrared,"PLA-Bicolour filament, Black&White, Tecor",PLA,polymer,3
+curtin_filaments,infrared,"PLA-Bicolour filament, Black, Tecor",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Bicolour filament, White, Tecor",PLA,polymer,1
+curtin_filaments,infrared,"PLA-CF filament, Black, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-CF filament, Blue, Bambu-Lab",unmapped,polymer,4
+curtin_filaments,infrared,"PLA-CF filament, Red, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-Copper filament, Bronze, X3D",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-Flex filament, Black, 3D-Fillies",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-Marble filament, White, X3D",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-Rainbow filament, Multicolour, eSilk",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Rainbow filament, Orange, 3D-Fillies",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Rainbow filament, Purple, 3D-Fillies",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Rainbow filament, Salmon-Pink, 3D-Fillies",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Rainbow filament, Turquoise, 3D-Fillies",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Tough filament, Silver, Bambu-Lab",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-Twinkling filament, Blue, X3D",PLA,polymer,1
+curtin_filaments,infrared,"PLA-Wood filament, Brown, X3D",unmapped,polymer,1
+curtin_filaments,infrared,"PLA-Wood filament, Brown, eSUN",unmapped,polymer,1
+curtin_filaments,infrared,"polymer filament, one roll, type not stated",unmapped,polymer,20
+drying_oils_uva,infrared,"linseed oil, after 1.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"linseed oil, after 16.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"linseed oil, after 2.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"linseed oil, after 22.8 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"linseed oil, after 4.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"linseed oil, after 8.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"linseed oil, liquid",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 1.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 16.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 2.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 24.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 4.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 48.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 66.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, after 8.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"poppyseed oil, liquid",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 1.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 16.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 2.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 24.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 4.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 48.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 63.5 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, after 8.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"safflower oil, liquid",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 1.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 16.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 2.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 24.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 4.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 48.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 70.1 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, after 8.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"stand oil, liquid",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 1.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 16.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 2.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 24.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 25.7 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 4.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, after 8.0 h at 70 C",unmapped,adhesive or coating,1
+drying_oils_uva,infrared,"walnut oil, liquid",unmapped,adhesive or coating,1
 dsc_agriplast,infrared,PE,PE (grade not stated),polymer,3
 dsc_agriplast,infrared,"biodegradable mulch film, composition not stated",unmapped,unmapped,5
 dsc_agriplast,tga,PE,PE (grade not stated),polymer,3
@@ -2672,6 +3349,11 @@ dsc_trex,infrared,PA6,PA6,polymer,1
 dsc_trex,infrared,PET,PET,polymer,1
 dsc_trex,infrared,rPET,PET,polymer,1
 dsc_vitrimer,dsc,polyethylene-like vitrimer,other polymer,polymer,12
+duv_perchlorate_jpl,raman,calcium perchlorate,other crystalline,crystalline,2
+duv_perchlorate_jpl,raman,ferrous iron perchlorate,other crystalline,crystalline,2
+duv_perchlorate_jpl,raman,magnesium perchlorate,other crystalline,crystalline,4
+duv_perchlorate_jpl,raman,potassium perchlorate,other crystalline,crystalline,1
+duv_perchlorate_jpl,raman,sodium perchlorate hydrate,other crystalline,crystalline,2
 eds_bam_tio2,eds,Al-coated TiO2 nanoparticles JRCNM62001,TiO2 rutile,crystalline,1
 eds_bam_tio2,eds,Al-coated TiO2 nanoparticles JRCNM62002,TiO2 rutile,crystalline,1
 eds_jewel,eds,early medieval jewellery alloy,other crystalline,crystalline,22
@@ -2765,7 +3447,7 @@ eds_nist,eds,FeS2,other crystalline,crystalline,9
 eds_nist,eds,FeSi2,other crystalline,crystalline,2
 eds_nist,eds,Fluorapatite,hydroxyapatite / calcium phosphate,crystalline,2
 eds_nist,eds,GaAs,gallium arsenide,crystalline,10
-eds_nist,eds,GaN,other crystalline,crystalline,2
+eds_nist,eds,GaN,gallium nitride,crystalline,2
 eds_nist,eds,GaP,other crystalline,crystalline,12
 eds_nist,eds,GaSb,other crystalline,crystalline,9
 eds_nist,eds,Galena,other crystalline,crystalline,1
@@ -2789,7 +3471,7 @@ eds_nist,eds,K496,silicate glass,crystalline,10
 eds_nist,eds,Kyanite,other crystalline,crystalline,1
 eds_nist,eds,MgAl2O4,other crystalline,crystalline,7
 eds_nist,eds,MgCaSi2O6,other crystalline,crystalline,1
-eds_nist,eds,MgO,other crystalline,crystalline,18
+eds_nist,eds,MgO,magnesium oxide,crystalline,18
 eds_nist,eds,Mn,other crystalline,crystalline,1
 eds_nist,eds,MnSiO3,other crystalline,crystalline,1
 eds_nist,eds,Mo,other crystalline,crystalline,2
@@ -2863,10 +3545,10 @@ eva_can,dsc,"EVA with 28 % vinyl acetate, crosslinked (dynamic network)",other p
 eva_can,dsc,EVA with 9 % vinyl acetate,other polymer,polymer,2
 eva_can,dsc,"EVA with 9 % vinyl acetate, crosslinked (dynamic network)",other polymer,polymer,2
 exeter_filaments,dsc,ABS filament,ABS,polymer,1
-exeter_filaments,dsc,PAEK (Victrex AM 200),unmapped,polymer,1
+exeter_filaments,dsc,PAEK (Victrex AM 200),other polymer,polymer,1
 exeter_filaments,dsc,PAEK with 10 % carbon fibre,mixture,polymer,1
 exeter_filaments,dsc,nylon filament (type not stated),PA (type not stated),polymer,1
-exeter_paek,dsc,PAEK (Victrex AM 200),unmapped,polymer,2
+exeter_paek,dsc,PAEK (Victrex AM 200),other polymer,polymer,2
 exeter_paek,dsc,PEEK (Victrex 450G),other polymer,polymer,2
 fdm_aged,infrared,"ABS, black",ABS,polymer,3
 fdm_aged,infrared,"ABS, white",ABS,polymer,3
@@ -2891,6 +3573,15 @@ fdm_space,infrared,PC/PBT blend,mixture,polymer,1
 fdm_space,infrared,PETG with carbon fibre,mixture,polymer,1
 fdm_space,infrared,"polyamide filament sold as PA6, melts at 241 C",PA (type not stated),polymer,1
 fdm_space,tga,PETG with carbon fibre,mixture,polymer,1
+fe_sulfates_sdu,infrared,melanterite,other crystalline,crystalline,1
+fe_sulfates_sdu,infrared,rozenite,other crystalline,crystalline,1
+fe_sulfates_sdu,infrared,szomolnokite,other crystalline,crystalline,1
+fe_sulfates_sdu,raman,melanterite,other crystalline,crystalline,1
+fe_sulfates_sdu,raman,rozenite,other crystalline,crystalline,1
+fe_sulfates_sdu,raman,szomolnokite,other crystalline,crystalline,1
+fe_sulfates_sdu,reflectance,melanterite,other crystalline,crystalline,1
+fe_sulfates_sdu,reflectance,rozenite,other crystalline,crystalline,1
+fe_sulfates_sdu,reflectance,szomolnokite,other crystalline,crystalline,1
 feldspar_vtir,infrared,albite,other crystalline,crystalline,6
 feldspar_vtir,infrared,amazonite,other crystalline,crystalline,3
 feldspar_vtir,infrared,bytownite,other crystalline,crystalline,3
@@ -3336,10 +4027,10 @@ hemp_thailand,xrd,hemp fibre before spinning,cellulose,polymer,1
 hemp_thailand,xrd,hemp stalk,cellulose,polymer,1
 hemp_thailand,xrd,"hemp yarn, initially spun",cellulose,polymer,1
 hemp_wool_leeds,xrd,hemp and wool blended yarn,mixture,polymer,1
-hide_tanning_scidb,infrared,"hide collagen, pickled, before tanning",leather,animal fibre and hide,1
+hide_tanning_scidb,infrared,"hide collagen, pickled, before tanning",unmapped,animal fibre and hide,1
 hide_tanning_scidb,infrared,leather tanned with zeolite,leather,animal fibre and hide,1
 hide_tanning_scidb,infrared,leather tanned with zeolite and chitosan,leather,animal fibre and hide,1
-hide_tanning_scidb,xrd,"hide collagen, pickled, before tanning",leather,animal fibre and hide,1
+hide_tanning_scidb,xrd,"hide collagen, pickled, before tanning",unmapped,animal fibre and hide,1
 hide_tanning_scidb,xrd,leather tanned with zeolite,leather,animal fibre and hide,1
 hide_tanning_scidb,xrd,leather tanned with zeolite and chitosan,leather,animal fibre and hide,1
 hips_yogurt,dsc,"HIPS, recycled yogurt cups",PS,polymer,3
@@ -3452,6 +4143,11 @@ ldpe_modifiers,xrd,LDPE with 8.3 % paraffin oil,mixture,polymer,1
 ldpe_modifiers,xrd,LDPE with 9.1 % paraffin wax,mixture,polymer,1
 ldpe_modifiers,xrd,LDPE with 9.5 % tetracosane,mixture,polymer,1
 leather_vasa2,infrared,"leather from the ship Vasa, before 1628",leather,animal fibre and hide,3
+leather_zeolite,infrared,"tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132), as ZL-A, then brought to pH 5.5 with sodium hydroxide and dried at 120 C",unmapped,inorganic,1
+leather_zeolite,infrared,"tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132), as supplied",unmapped,inorganic,1
+leather_zeolite,infrared,"tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132), stirred in formic acid, sulfuric acid and salt, filtrate dried 48 h at 105 C",unmapped,inorganic,1
+lignin_birch,infrared,Klason lignin from birch bark,lignin,polymer,1
+lignin_birch,tga,Klason lignin from birch bark,lignin,polymer,1
 lignin_carbon_precursor,dsc,"modified kraft lignin, hardwood",lignin,polymer,1
 lignin_carbon_precursor,dsc,"organosolv lignin, hardwood",lignin,polymer,1
 lignin_kraft_fractions,infrared,"spruce kraft lignin (Indulin AT), water and acetone fraction",lignin,polymer,13
@@ -3461,6 +4157,10 @@ lignin_poznan,infrared,lignin recovered from urea and lactic acid at 100 C,ligni
 lignin_poznan,infrared,lignin recovered from urea and lactic acid at 25 C,lignin,polymer,1
 lignin_poznan,infrared,lignin recovered from urea and lactic acid at 50 C,lignin,polymer,1
 lignin_poznan,infrared,"lignin, as bought",lignin,polymer,1
+lunar_minerals_must,raman,ilmenite,other crystalline,crystalline,1
+lunar_minerals_must,raman,magnetite,iron oxide,crystalline,1
+lunar_minerals_must,raman,olivine,other crystalline,crystalline,1
+lunar_minerals_must,raman,pyroxene,other crystalline,crystalline,1
 macfp_pmma,dsc,PMMA,PMMA,polymer,72
 macfp_pmma,tga,PMMA,PMMA,polymer,77
 mars_salts,infrared,basalt (rock),other crystalline,crystalline,3
@@ -3541,27 +4241,48 @@ metal_alcocrfeni_mo,xrd,AlCoCrFeNi + 3 % Mo,other crystalline,crystalline,1
 metal_alcocrfeni_mo,xrd,AlCoCrFeNi + 4 % Mo,other crystalline,crystalline,1
 metal_alcocrfeni_mo,xrd,AlCoCrFeNi + 5 % Mo,other crystalline,crystalline,1
 metal_alsi10mg,xrd,AlSi10Mg,Al (fcc),crystalline,4
+metal_alsi10mg_ecap,xrd,AlSi10Mg,Al (fcc),crystalline,2
+metal_altinb_rcca,xrd,AlTiNbMoCr,other crystalline,crystalline,1
+metal_altinb_rcca,xrd,AlTiNbMoV,other crystalline,crystalline,1
+metal_altinb_rcca,xrd,AlTiNbTaZr,other crystalline,crystalline,1
 metal_b319_ce,xrd,B319,Al (fcc),crystalline,4
 metal_bainitic_steel,xrd,low-carbon bainitic steel,martensite/bainite,crystalline,4
 metal_ca60_nitrided,xrd,CA-60 steel,ferrite,crystalline,1
 metal_ca60_nitrided,xrd,CA-60 steel,other crystalline,crystalline,8
+metal_cmsx4_couple,xrd,CMSX-4 joined to a Ni-Ta-Al compound,other crystalline,crystalline,2
+metal_co_carbide,xrd,"cobalt superalloy, high carbon",other crystalline,crystalline,4
+metal_co_csi,xrd,cobalt superalloy Co-101,other crystalline,crystalline,16
+metal_co_ept,xrd,cobalt alloy ISO 5832-7,other crystalline,crystalline,2
+metal_co_ta,xrd,cobalt superalloy Co-101a,other crystalline,crystalline,20
 metal_cocrfemnni_coating,xrd,CoCrFeMnNi coating on copper,other crystalline,crystalline,4
 metal_cocrfemnni_coating,xrd,CoCrFeMnNi coating on steel,other crystalline,crystalline,2
 metal_cocrfemnni_coating,xrd,copper sheet,Cu,crystalline,1
 metal_cocrfemnni_coating,xrd,nickel plating,Ni superalloy,crystalline,1
 metal_cocrfemnni_coating,xrd,"steel, grade not given",other crystalline,crystalline,1
 metal_cofeni_coating,xrd,CoFeNi,other crystalline,crystalline,1
+metal_cr_mo_si,xrd,Cr-3Si,other crystalline,crystalline,1
+metal_cr_mo_si,xrd,Cr-Mo-Si,other crystalline,crystalline,6
 metal_cr_nb_ti_zr,xrd,Cr-Nb-Ti-Zr,other crystalline,crystalline,3
 metal_cr_nb_ti_zr_2,xrd,Cr-Nb-Ti-Zr,other crystalline,crystalline,3
+metal_cr_nb_ti_zr_grad,xrd,Cr-Nb-Ti-Zr,other crystalline,crystalline,8
+metal_cu_al_be_gd,xrd,Cu-Al-Be,other crystalline,crystalline,1
+metal_cu_al_be_gd,xrd,Cu-Al-Be-Gd,other crystalline,crystalline,3
 metal_cu_al_ni,xrd,Cu81.6Al14.4Ni4,other crystalline,crystalline,8
 metal_cu_mg,xrd,Cu2Mg,other crystalline,crystalline,1
 metal_cu_mg,xrd,CuMg2,other crystalline,crystalline,2
+metal_cu_ni_al,xrd,Cu-Ni-Al,Cu,crystalline,8
 metal_cu_porous,xrd,porous copper film,other crystalline,crystalline,25
 metal_duplex_neutron,xrd,super duplex stainless steel,ferrite,crystalline,6
+metal_fe_3si,xrd,Fe-3Si,ferrite,crystalline,1
+metal_fe_la_b,xrd,Fe-La-B-Si-Nb metallic glass,other crystalline,crystalline,3
 metal_feconi_bsibe,xrd,FeCoNiB0.7Si0.3Be,other crystalline,crystalline,2
 metal_fecral_ods,xrd,FeCrAl with yttria,ferrite,crystalline,4
 metal_femnsicu,xrd,FeMnSiCu,other crystalline,crystalline,6
+metal_film304,xrd,304,austenite,crystalline,2
+metal_film304,xrd,304,other crystalline,crystalline,2
 metal_h13_printed,xrd,H13 tool steel,ferrite,crystalline,3
+metal_hea_alcu,xrd,Al0.5CoCrCuFeNi,other crystalline,crystalline,19
+metal_hea_alcu_aged,xrd,Al0.5CoCrCuFeNi,other crystalline,crystalline,1
 metal_hea_be,xrd,CoCrFeNiMnBe,other crystalline,crystalline,2
 metal_hea_co_free,xrd,Co20Cr20Fe20Mn20Ni20,other crystalline,crystalline,1
 metal_hea_co_free,xrd,Co25Cr25Fe25Ni25,other crystalline,crystalline,1
@@ -3575,16 +4296,34 @@ metal_heaf_b2,xrd,AlCoCrFeNi,other crystalline,crystalline,6
 metal_high_mn_steel,xrd,21Mn-1.5Si-4Al-Nb-Ti,austenite,crystalline,1
 metal_high_mn_steel,xrd,23Mn-1.5Si-1Al-Nb-Ti,austenite,crystalline,1
 metal_in718_powder,xrd,Inconel 718,Ni superalloy,crystalline,9
+metal_in718_repair,xrd,Inconel 718,Ni superalloy,crystalline,1
+metal_in718_repair,xrd,nickel superalloy for repair,other crystalline,crystalline,1
+metal_kit_mo_cr,xrd,Cr-Mo,other crystalline,crystalline,2
+metal_kit_mo_cr,xrd,Cr-Mo-Si,other crystalline,crystalline,6
+metal_kit_noble,xrd,Au-Cu-Ni-Pd-Pt,Ni superalloy,crystalline,1
+metal_kit_noble,xrd,Au-Cu-Ni-Pd-Pt,other crystalline,crystalline,13
 metal_m300_aged,xrd,18Ni-300 maraging steel,martensite/bainite,crystalline,52
 metal_maraging_powder,xrd,maraging steel,martensite/bainite,crystalline,7
 metal_martensitic_powder,xrd,martensitic stainless steel,other crystalline,crystalline,15
+metal_mg_1ca,xrd,Mg-1Ca,other crystalline,crystalline,3
+metal_mg_pd_pt,xrd,Mg,other crystalline,crystalline,1
+metal_mg_pd_pt,xrd,Mg6Pd type compound,other crystalline,crystalline,3
+metal_mg_y_zr,xrd,Mg-1.8Y-0.3Zr,other crystalline,crystalline,3
+metal_nab_coating,xrd,nickel-aluminium bronze,other crystalline,crystalline,1
+metal_ni_alnb,xrd,"nickel superalloy, Al to Nb series",other crystalline,crystalline,4
 metal_ni_foam,xrd,Ni,Ni superalloy,crystalline,1
+metal_ni_tcp,xrd,phases extracted from a nickel superalloy,other crystalline,crystalline,3
+metal_niti_annealed,xrd,NiTi,other crystalline,crystalline,6
 metal_niti_etched,xrd,NiTi,other crystalline,crystalline,13
 metal_niti_hvaf,xrd,NiTi,other crystalline,crystalline,4
+metal_niti_nb,xrd,NiTi,other crystalline,crystalline,3
+metal_niti_nb,xrd,NiTi-Nb,other crystalline,crystalline,15
 metal_pd_os,xrd,Pd-Os,other crystalline,crystalline,6
+metal_sn_ag_ht,xrd,Sn-Ag solder,other crystalline,crystalline,11
 metal_ss304l_h2,xrd,304L,austenite,crystalline,3
 metal_ss316l_oxid,xrd,316L,austenite,crystalline,3
 metal_ss316l_oxid,xrd,316L,other crystalline,crystalline,6
+metal_ss316l_worked,xrd,316L,other crystalline,crystalline,5
 metal_steel_40kh,xrd,5140,ferrite,crystalline,4
 metal_ta_ti_v_w,xrd,Ta25V25Ti20W30,other crystalline,crystalline,3
 metal_ta_ti_v_w,xrd,Ta25V25Ti25W25,other crystalline,crystalline,2
@@ -3593,12 +4332,14 @@ metal_ta_ti_v_w,xrd,Ta25V25Ti35W15,beta-Ti,crystalline,2
 metal_tc6_polished,xrd,TC6,alpha-Ti,crystalline,5
 metal_ti15mo,xrd,Ti-15Mo,beta-Ti,crystalline,1
 metal_ti15mo,xrd,Ti-15Mo,other crystalline,crystalline,3
+metal_ti2448,xrd,Ti-24Nb-4Zr-8Sn,beta-Ti,crystalline,2
 metal_ti5553_mo,xrd,Ti-5553,beta-Ti,crystalline,3
 metal_ti64_anodised,xrd,Ti-6Al-4V,other crystalline,crystalline,2
 metal_ti64_cu,xrd,Ti-6Al-4V,alpha-Ti,crystalline,1
 metal_ti64_cu,xrd,Ti-6Al-4V + Cu,other crystalline,crystalline,1
 metal_ti64_cu,xrd,copper powder,Cu,crystalline,1
 metal_ti834_laser,xrd,Timetal 834,alpha-Ti,crystalline,5
+metal_ti_co_beta,xrd,alpha-beta titanium alloy with cobalt,other crystalline,crystalline,6
 metal_ti_hydrogen,xrd,Ti grade 1,alpha-Ti,crystalline,1
 metal_ti_hydrogen,xrd,Ti grade 1,other crystalline,crystalline,4
 metal_ti_hydrogen,xrd,Ti grade 2,alpha-Ti,crystalline,1
@@ -3607,16 +4348,30 @@ metal_ti_hydrogen,xrd,Ti-5553,beta-Ti,crystalline,1
 metal_ti_hydrogen,xrd,Ti-5553,other crystalline,crystalline,1
 metal_ti_hydrogen,xrd,Ti-6Al-4V,alpha-Ti,crystalline,1
 metal_ti_hydrogen,xrd,Ti-6Al-4V,other crystalline,crystalline,1
+metal_ti_nb_au,xrd,Ti-18Nb,other crystalline,crystalline,1
+metal_ti_nb_au,xrd,Ti-Nb-Au,beta-Ti,crystalline,2
+metal_ti_nb_au,xrd,Ti-Nb-Au,other crystalline,crystalline,2
 metal_ti_nb_fe_sn,xrd,Ti23Nb3Fe4Sn,beta-Ti,crystalline,1
 metal_ti_nb_fe_sn,xrd,Ti26Nb2Fe4Sn,beta-Ti,crystalline,1
 metal_ti_nb_fe_sn,xrd,Ti29Nb1Fe4Sn,beta-Ti,crystalline,1
 metal_ti_nb_fe_sn,xrd,Ti32Nb4Sn,beta-Ti,crystalline,1
+metal_ti_nb_sn,xrd,Ti-24Nb,beta-Ti,crystalline,1
+metal_ti_nb_sn,xrd,Ti-24Nb-4Sn,beta-Ti,crystalline,1
+metal_ti_nb_sn,xrd,Ti-24Nb-8Sn,beta-Ti,crystalline,2
+metal_ti_near_alpha,xrd,Ti-6Al-2Sn-4Zr-2Mo,alpha-Ti,crystalline,1
+metal_ti_near_alpha,xrd,Timetal 834,alpha-Ti,crystalline,1
 metal_ti_nitride,xrd,Ti grade 1,alpha-Ti,crystalline,1
 metal_ti_nitride,xrd,Ti grade 1,other crystalline,crystalline,5
 metal_ti_nitride,xrd,Ti-5553,beta-Ti,crystalline,1
 metal_ti_nitride,xrd,Ti-5553,other crystalline,crystalline,5
 metal_ti_nitride,xrd,Ti-6Al-4V,alpha-Ti,crystalline,1
 metal_ti_nitride,xrd,Ti-6Al-4V,other crystalline,crystalline,5
+metal_tifemoal,xrd,Ti-Fe-Mo-Al,beta-Ti,crystalline,6
+metal_tifemoal,xrd,Ti-Fe-Mo-Al,other crystalline,crystalline,12
+metal_tinbtasn,xrd,Ti-Nb-Ta-Sn,other crystalline,crystalline,3
+metal_tinbzr_omega,xrd,Ti-24Nb,beta-Ti,crystalline,4
+metal_tinbzr_omega,xrd,Ti-24Nb-Zr,beta-Ti,crystalline,16
+metal_toughmet3,xrd,Cu-15Ni-8Sn,Cu,crystalline,20
 metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W0.25),other crystalline,crystalline,1
 metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W0.50),other crystalline,crystalline,1
 metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W0.75),other crystalline,crystalline,1
@@ -3625,6 +4380,8 @@ metal_w_hea,xrd,AlFeCoCrNi2.1 + tungsten (W1.25),other crystalline,crystalline,1
 metal_zn_mg,xrd,Zn-1Mg,other crystalline,crystalline,1
 metal_zn_mg,xrd,Zn-1Mg-1Si,other crystalline,crystalline,7
 metal_zn_mg,xrd,zinc,other crystalline,crystalline,1
+mg_salts_ucsc,raman,"magnesium perchlorate, hydration changes with temperature",other crystalline,crystalline,40
+mg_salts_ucsc,raman,"magnesium sulfate, hydration changes with temperature",other crystalline,crystalline,43
 microwpc_ftir,infrared,HDPE,HDPE,polymer,12
 microwpc_ftir,infrared,LDPE,LDPE,polymer,12
 microwpc_ftir,infrared,LLDPE,LDPE,polymer,12
@@ -3751,7 +4508,7 @@ mnhn,infrared,Biogenic Silica (Sponge) - 2,other crystalline,crystalline,1
 mnhn,infrared,Biogenic Silica (Sponge) - 3,other crystalline,crystalline,1
 mnhn,infrared,Biotite,other crystalline,crystalline,2
 mnhn,infrared,Birch bark tar,wax or natural resin,adhesive or coating,1
-mnhn,infrared,Bitumen,unmapped,unmapped,2
+mnhn,infrared,Bitumen,bitumen,bituminous,2
 mnhn,infrared,Bone Collagen,collagen or gelatin,animal fibre and hide,1
 mnhn,infrared,"Bone Mineral - Calcite 0,5",unmapped,unmapped,1
 mnhn,infrared,Bone Mineral - Calcite 1,unmapped,unmapped,1
@@ -4324,12 +5081,41 @@ nb_minerals,xas,pyrochlore,other crystalline,crystalline,2
 nb_minerals,xas,"rutile, Nb-bearing",TiO2 rutile,crystalline,1
 nb_minerals,xas,wohlerite,other crystalline,crystalline,1
 nb_minerals,xrd,NaNbO3,other crystalline,crystalline,1
-nb_minerals,xrd,Nb2O5,other crystalline,crystalline,1
+nb_minerals,xrd,Nb2O5,niobium pentoxide,crystalline,1
 nb_minerals,xrd,"anatase, Nb-doped",TiO2 anatase,crystalline,3
 nb_minerals,xrd,"cerianite, Nb-doped",other crystalline,crystalline,1
 nb_minerals,xrd,"goethite, Nb-doped",iron oxide,crystalline,1
 nb_minerals,xrd,"hematite, Nb-doped",iron oxide,crystalline,1
 nb_minerals,xrd,"rutile, Nb-doped",TiO2 rutile,crystalline,1
+nbr_standrews,dsc,"nitrile rubber (NBR), commercial technical grade",NBR,polymer,2
+nbr_standrews,infrared,"butadiene polyamine, made by hydrogenating nitrile groups",other polymer,polymer,5
+nbr_standrews,infrared,"butadiene polyamine, made by hydrogenating nitrile groups, from a used O-ring",mixture,polymer,1
+nbr_standrews,infrared,"butadiene polyamine, made by hydrogenating nitrile groups, from a used blue glove",other polymer,polymer,1
+nbr_standrews,infrared,"butadiene polyamine, made by hydrogenating nitrile groups, from a used gray glove",other polymer,polymer,1
+nbr_standrews,infrared,"butadiene polyamine, made by hydrogenating nitrile groups, partly converted",other polymer,polymer,2
+nbr_standrews,infrared,"butadiene polyol, made by hydrogenating nitrile groups",other polymer,polymer,3
+nbr_standrews,infrared,"butadiene polyol, made by hydrogenating nitrile groups, from a used O-ring",mixture,polymer,1
+nbr_standrews,infrared,"butadiene polyol, made by hydrogenating nitrile groups, from a used blue glove",other polymer,polymer,1
+nbr_standrews,infrared,"butadiene polyol, made by hydrogenating nitrile groups, from a used gray glove",other polymer,polymer,1
+nbr_standrews,infrared,"butadiene polyol, made by hydrogenating nitrile groups, partly converted",other polymer,polymer,2
+nbr_standrews,infrared,"butadiene polyol, made by hydrogenating nitrile groups, partly converted, from a used gray glove",other polymer,polymer,1
+nbr_standrews,infrared,"nitrile rubber (NBR), commercial technical grade",NBR,polymer,1
+nbr_standrews,infrared,"nitrile rubber blue glove, devulcanized in nitrobenzene",NBR,polymer,1
+nbr_standrews,infrared,"nitrile rubber gray glove, devulcanized in nitrobenzene",NBR,polymer,1
+nbr_standrews,tga,"O-ring, called nitrile rubber by the deposit but its NMR and weight loss look like a fluorinated rubber",mixture,polymer,1
+nbr_standrews,tga,"butadiene polyamine, made by hydrogenating nitrile groups, from a used O-ring",mixture,polymer,1
+nbr_standrews,tga,"butadiene polyamine, made by hydrogenating nitrile groups, from a used blue glove",other polymer,polymer,1
+nbr_standrews,tga,"butadiene polyamine, made by hydrogenating nitrile groups, from a used gray glove",other polymer,polymer,1
+nbr_standrews,tga,"butadiene polyol, made by hydrogenating nitrile groups",other polymer,polymer,1
+nbr_standrews,tga,"butadiene polyol, made by hydrogenating nitrile groups, from a used O-ring",mixture,polymer,1
+nbr_standrews,tga,"butadiene polyol, made by hydrogenating nitrile groups, from a used blue glove",other polymer,polymer,1
+nbr_standrews,tga,"butadiene polyol, made by hydrogenating nitrile groups, from a used gray glove",other polymer,polymer,1
+nbr_standrews,tga,"nitrile rubber (NBR), commercial technical grade",NBR,polymer,1
+nbr_standrews,tga,"nitrile rubber O-ring, devulcanized in nitrobenzene",mixture,polymer,1
+nbr_standrews,tga,nitrile rubber blue glove,NBR,polymer,1
+nbr_standrews,tga,"nitrile rubber blue glove, devulcanized in nitrobenzene",NBR,polymer,1
+nbr_standrews,tga,nitrile rubber gray glove,NBR,polymer,1
+nbr_standrews,tga,"nitrile rubber gray glove, devulcanized in nitrobenzene",NBR,polymer,1
 nrel_dsc,dsc,ABS (ABS-Black Tube),ABS,polymer,18
 nrel_dsc,dsc,ABS (ABS-Black-Aug2021),ABS,polymer,18
 nrel_dsc,dsc,ABS (ABS-Yellow-Feb2021),ABS,polymer,18
@@ -4383,14 +5169,14 @@ nrel_dsc,dsc,PS (PS-Granule-Goodfellow-May2021),PS,polymer,18
 nrel_dsc,dsc,PS (PS-Pellet-280kDa),PS,polymer,18
 nrel_dsc,dsc,PS (PS-Pellet-35kDa),PS,polymer,18
 nrel_dsc,dsc,PU (PU-Goodfellow-Feb2021),PU,polymer,18
-nrel_dsc,dsc,PVAc (PVA-Mw-100k-Sigma),unmapped,polymer,18
+nrel_dsc,dsc,PVAc (PVA-Mw-100k-Sigma),other polymer,polymer,18
 nrel_dsc,dsc,PVC (PVC-Goodfellow-Feb2021),PVC,polymer,18
 nrel_dsc,dsc,PVC (PVC-Powder-Goodfellow-2020),PVC,polymer,9
 nrel_dsc,dsc,PVOH (PVOH-Mw-130k-Sigma),other polymer,polymer,18
 nrel_dsc,dsc,PVOH (PVOH-Mw-205k-Sigma),other polymer,polymer,18
 nrel_dsc,dsc,PVOH (PVOH-Mw-31k-Sigma),other polymer,polymer,18
 nrel_dsc,dsc,SAN (SAN-30%-Acrylonitrile),other polymer,polymer,18
-nrel_dsc,dsc,polyketone (Polyketone-Goodfellow-Feb2021),unmapped,polymer,9
+nrel_dsc,dsc,polyketone (Polyketone-Goodfellow-Feb2021),other polymer,polymer,9
 nrel_ftir,infrared,ABS,ABS,polymer,3
 nrel_ftir,infrared,EVA,other polymer,polymer,3
 nrel_ftir,infrared,EVOH,other polymer,polymer,5
@@ -4409,11 +5195,11 @@ nrel_ftir,infrared,PMMA,PMMA,polymer,6
 nrel_ftir,infrared,PP,PP,polymer,7
 nrel_ftir,infrared,PS,PS,polymer,5
 nrel_ftir,infrared,PU,PU,polymer,1
-nrel_ftir,infrared,PVAc,unmapped,unmapped,1
+nrel_ftir,infrared,PVAc,other polymer,polymer,1
 nrel_ftir,infrared,PVC,PVC,polymer,2
 nrel_ftir,infrared,PVOH,other polymer,polymer,3
 nrel_ftir,infrared,SAN,other polymer,polymer,1
-nrel_ftir,infrared,polyketone,unmapped,unmapped,1
+nrel_ftir,infrared,polyketone,other polymer,polymer,1
 nrel_tga,tga,ABS (ABS-Black Tube),ABS,polymer,2
 nrel_tga,tga,ABS (ABS-Black-Aug2021),ABS,polymer,2
 nrel_tga,tga,ABS (ABS-Yellow-Feb2021),ABS,polymer,2
@@ -4466,14 +5252,14 @@ nrel_tga,tga,PS (PS-Pellet-280kDa-Sigma),PS,polymer,2
 nrel_tga,tga,PS (PS-Pellet-35kDa),PS,polymer,2
 nrel_tga,tga,PS (PS-amorphous granule-Goodfellow-Feb2021),PS,polymer,1
 nrel_tga,tga,PU (PU-Goodfellow-Feb2021),PU,polymer,1
-nrel_tga,tga,PVAc (PVA-Mw-100k-Sigma),unmapped,polymer,2
+nrel_tga,tga,PVAc (PVA-Mw-100k-Sigma),other polymer,polymer,2
 nrel_tga,tga,PVC (PVC-Goodfellow-Feb2021),PVC,polymer,2
 nrel_tga,tga,PVC (PVC-Powder-Goodfellow-2020),PVC,polymer,1
 nrel_tga,tga,PVOH (PVOH-Mw-130k-Sigma),other polymer,polymer,2
 nrel_tga,tga,PVOH (PVOH-Mw-205k-Sigma),other polymer,polymer,2
 nrel_tga,tga,PVOH (PVOH-Mw-31k-Sigma),other polymer,polymer,2
 nrel_tga,tga,SAN (SAN-30%-Acrylonitirle),other polymer,polymer,2
-nrel_tga,tga,polyketone (Polyketone-Goodfellow-Feb2021),unmapped,polymer,1
+nrel_tga,tga,polyketone (Polyketone-Goodfellow-Feb2021),other polymer,polymer,1
 nrel_tga_air,tga,ABS (ABS-Black-Aug20210NC-Char),ABS,polymer,1
 nrel_tga_air,tga,EVA (Poly(EVA)-Goodfellow-Feb2021-C-Char),other polymer,polymer,1
 nrel_tga_air,tga,PAN (PAN-230kDa-Goodfellow-Feb2021-C-Char),other polymer,polymer,1
@@ -4484,13 +5270,13 @@ nrel_tga_air,tga,PET (PET-BiaxialFilm-Feb2021-C-R-Char),PET,polymer,1
 nrel_tga_air,tga,PET (PET-Powder-Goodfellow-Jan2021-NC-R-Char),PET,polymer,1
 nrel_tga_air,tga,PP (PP-Goodfellow-Feb2021-C-Char),PP,polymer,1
 nrel_tga_air,tga,PS (PS-AmorphousGranule-Goodfellow-Feb2021-NC-Char),PS,polymer,1
-nrel_tga_air,tga,PVAc (PVA-Mw-100k-Sigma-C-Char),unmapped,polymer,1
+nrel_tga_air,tga,PVAc (PVA-Mw-100k-Sigma-C-Char),other polymer,polymer,1
 nrel_tga_air,tga,PVC (PVC-Goodfellow-Feb2021-C-Char),PVC,polymer,1
 nrel_tga_air,tga,PVC (PVC-Powder-Goodfellow-2020-NC-Char),PVC,polymer,1
 nrel_tga_air,tga,PVOH (PVOH-Mw-130k-Sigma-C-Char),other polymer,polymer,1
 nrel_tga_air,tga,PVOH (PVOH-Mw-205k-Sigma-C-Char),other polymer,polymer,1
 nrel_tga_air,tga,PVOH (PVOH-Mw-31k-Sigma-C-Char),other polymer,polymer,1
-nrel_tga_air,tga,polyketone (Polyketone-Goodfellow-Feb2021-NC-Char),unmapped,polymer,1
+nrel_tga_air,tga,polyketone (Polyketone-Goodfellow-Feb2021-NC-Char),other polymer,polymer,1
 nylon6_yarn,infrared,PA6 dyed yarn,PA6,polymer,12
 nylon6_yarn,infrared,"PA6 dyed yarn, hydrophobic coating",PA6,polymer,9
 olivine_pressure,raman,fayalite,other crystalline,crystalline,3
@@ -5521,7 +6307,7 @@ os_chsos,raman,Acrylic resin 785,other polymer,polymer,1
 os_chsos,raman,Alizarin 23600 532,unmapped,unmapped,1
 os_chsos,raman,Alizarin 23600 785,unmapped,unmapped,1
 os_chsos,raman,Azurite10200 532,unmapped,unmapped,1
-os_chsos,raman,Bitumen z0098 532,unmapped,unmapped,1
+os_chsos,raman,Bitumen z0098 532,bitumen,bituminous,1
 os_chsos,raman,Blue bice10184 532,unmapped,unmapped,1
 os_chsos,raman,Bone black 47100 532,unmapped,unmapped,1
 os_chsos,raman,Bone black 47100 638,unmapped,unmapped,1
@@ -6196,6 +6982,8 @@ paint_acrylic_bilbao2,infrared,"Liquitex acrylic paint, blue",acrylic coating,ad
 paint_acrylic_bilbao2,infrared,"Liquitex acrylic paint, green",acrylic coating,adhesive or coating,61
 paint_acrylic_bilbao2,infrared,"Liquitex acrylic paint, yellow",acrylic coating,adhesive or coating,60
 paint_acrylic_bilbao2,infrared,"Vallejo acrylic paint, green",acrylic coating,adhesive or coating,60
+paint_boglosa,infrared,"oil paint with iron oxide, chalk or red lead, from a church door",oil paint,adhesive or coating,26
+paint_boglosa,infrared,red lead pigment,unmapped,unmapped,1
 paint_fusion,eds,"automotive basecoat paint, 10 % blue and 90 % green",pigment or paint,pigment or paint,1
 paint_fusion,eds,"automotive basecoat paint, 10 % blue and 90 % silver",pigment or paint,pigment or paint,1
 paint_fusion,eds,"automotive basecoat paint, 10 % blue and 90 % yellow",pigment or paint,pigment or paint,1
@@ -6669,6 +7457,8 @@ paint_fusion,raman,"spray paint, Rust-Oleum blue",pigment or paint,pigment or pa
 paint_fusion,raman,"spray paint, Rust-Oleum red",pigment or paint,pigment or paint,2
 paint_fusion,raman,"spray paint, Rust-Oleum silver",pigment or paint,pigment or paint,2
 paint_fusion,raman,"spray paint, Rust-Oleum white",pigment or paint,pigment or paint,2
+paint_kiruna,infrared,lead white pigment,unmapped,unmapped,1
+paint_kiruna,infrared,"oil paint, lead white in a drying oil, used as glue behind a painting",oil paint,adhesive or coating,3
 paint_oil_cadmium,infrared,cadmium yellow (CdS) oil paint,oil paint,adhesive or coating,14
 paint_oil_oslo,infrared,"Old Holland oil paint, cadmium red",oil paint,adhesive or coating,1
 paint_oil_oslo,infrared,"Old Holland oil paint, cadmium yellow",oil paint,adhesive or coating,1
@@ -7909,6 +8699,10 @@ plla_peo,dsc,"PLLA/PEO 90/10, PEO washed out",mixture,polymer,3
 pmc_10023783,infrared,PVC (plasticised gel) [PVCg],PVC,polymer,1
 pmc_10023783,xrd,PVC (plasticised gel) [PVCg],PVC,polymer,1
 pmc_10063643,infrared,PAA (polyacrylic acid),other polymer,polymer,1
+pmc_10104313,infrared,"bitumen (asphalt binder VG 30) with 16 % EPDM rubber and 6 % plastic pyrolysis oil, hot-stored, bottom of tube",mixture,polymer,1
+pmc_10104313,infrared,"bitumen (asphalt binder VG 30) with 16 % EPDM rubber and 6 % plastic pyrolysis oil, hot-stored, top of tube",mixture,polymer,1
+pmc_10104313,infrared,"bitumen (asphalt binder VG 30) with 16 % EPDM rubber, hot-stored, bottom of tube",mixture,polymer,1
+pmc_10104313,infrared,"bitumen (asphalt binder VG 30) with 16 % EPDM rubber, hot-stored, top of tube",mixture,polymer,1
 pmc_10104804,xrd,Cu [Cu MPs],Cu,crystalline,1
 pmc_10104804,xrd,Cu [Cu NDs],Cu,crystalline,2
 pmc_10113222,xrd,CsPbI3,other crystalline,crystalline,9
@@ -7986,6 +8780,8 @@ pmc_10730912,infrared,PVA with aramid nanofibres [AP hydrogel],mixture,polymer,1
 pmc_10730912,infrared,PVA with aramid nanofibres [AP organogel],mixture,polymer,1
 pmc_10730912,infrared,aramid fibre [Aramid fibers],other polymer,polymer,1
 pmc_10730912,infrared,aramid nanofibres [ANF],other polymer,polymer,1
+pmc_10761815,infrared,"PDMS, non-porous",silicone,polymer,1
+pmc_10761815,infrared,"PDMS, porous",silicone,polymer,1
 pmc_10803323,infrared,PVA,other polymer,polymer,1
 pmc_10821930,infrared,ZIF-8,other crystalline,crystalline,1
 pmc_10821930,xrd,ZIF-8,other crystalline,crystalline,1
@@ -8014,6 +8810,8 @@ pmc_10904808,infrared,PS spheres in polyethylenimine [PEI60k-PS40],mixture,polym
 pmc_10904808,infrared,PS spheres in polyethylenimine [PEI60k-PS50],mixture,polymer,1
 pmc_10904808,infrared,PS spheres in polyethylenimine [PEI60k-PS60],mixture,polymer,2
 pmc_10904808,infrared,PS spheres in polyethylenimine [PEI60k-PS70],mixture,polymer,1
+pmc_10904857,tga,butyl rubber (IIR),butyl rubber,polymer,1
+pmc_10904857,tga,"butyl rubber modified with dibenzyl acetone, filled with mica and 10 phr lignin-based phenolic resin (IIR-H8DBA/M/LPF-10)",mixture,polymer,1
 pmc_10954637,infrared,PVDF-HFP [PVFH],other polymer,polymer,1
 pmc_10954637,infrared,PVDF-HFP with vinylene carbonate copolymer [PVFH-PVCA without LE],mixture,polymer,1
 pmc_10954637,infrared,PVDF-HFP with vinylene carbonate copolymer [PVFH-PVCA],mixture,polymer,1
@@ -8084,7 +8882,7 @@ pmc_11164678,xrd,zeolite ZSM-5 [HZSM-5],other crystalline,crystalline,1
 pmc_11189494,infrared,Cu2O,copper oxide,crystalline,1
 pmc_11189494,raman,Cu2O,copper oxide,crystalline,1
 pmc_11189494,xrd,Cu2O,copper oxide,crystalline,1
-pmc_11222431,xrd,MgO,other crystalline,crystalline,1
+pmc_11222431,xrd,MgO,magnesium oxide,crystalline,1
 pmc_11269573,dsc,PET,PET,polymer,1
 pmc_11271590,xrd,Ag [Ag powder],other crystalline,crystalline,2
 pmc_11282276,xrd,magnetite (Fe3O4),iron oxide,crystalline,1
@@ -8095,6 +8893,7 @@ pmc_11541988,raman,graphene oxide [GO],graphene oxide,carbon,1
 pmc_11541988,xrd,graphene oxide [GO],graphene oxide,carbon,2
 pmc_11589784,xrd,Ti3AlC2,other crystalline,crystalline,1
 pmc_11607447,xrd,ZIF-8,other crystalline,crystalline,1
+pmc_11624205,infrared,PDMS,silicone,polymer,1
 pmc_11717194,infrared,PMMA/Ti-O-Si hybrid coating [M1 CV],mixture,polymer,1
 pmc_11717194,infrared,PMMA/Ti-O-Si hybrid coating [M1],mixture,polymer,2
 pmc_11717194,infrared,PMMA/Ti-O-Si hybrid coating [M2 CV],mixture,polymer,1
@@ -8139,6 +8938,9 @@ pmc_12279941,infrared,PNIPAM (polyacrylamide type),other polymer,polymer,2
 pmc_12279941,raman,PNIPAM (polyacrylamide type),other polymer,polymer,2
 pmc_12343928,infrared,gelatin,collagen or gelatin,animal fibre and hide,1
 pmc_12343928,xrd,magnetite (Fe3O4),iron oxide,crystalline,1
+pmc_12396728,infrared,biochar from corncob,biochar,carbon,1
+pmc_12396728,xrd,biochar from corncob,biochar,carbon,1
+pmc_12396728,xrd,"biochar from corncob, magnesium-modified",biochar,carbon,1
 pmc_12402471,raman,Anatase TiO2,TiO2 anatase,crystalline,1
 pmc_12402471,raman,Rutile TiO2,TiO2 rutile,crystalline,1
 pmc_12402471,raman,Ti2O3,other crystalline,crystalline,1
@@ -8147,6 +8949,20 @@ pmc_12402471,raman,Ti4O7,other crystalline,crystalline,1
 pmc_12402471,raman,TiO,other crystalline,crystalline,1
 pmc_12462450,infrared,ZIF-8,other crystalline,crystalline,1
 pmc_12462450,xrd,ZIF-8,other crystalline,crystalline,1
+pmc_12526432,infrared,biochar from brewery sludge,biochar,carbon,1
+pmc_12526432,infrared,"biochar from brewery sludge, iron-doped",biochar,carbon,1
+pmc_12526432,raman,biochar from brewery sludge,biochar,carbon,1
+pmc_12526432,raman,"biochar from brewery sludge, iron-doped",biochar,carbon,1
+pmc_12526432,xrd,biochar from brewery sludge,biochar,carbon,1
+pmc_12541047,infrared,calcium hydroxide recovered by electrolysis from Portland cement (St. Marys),other crystalline,crystalline,1
+pmc_12541047,infrared,calcium hydroxide recovered by electrolysis from aged waste cement,other crystalline,crystalline,1
+pmc_12541047,infrared,calcium hydroxide recovered by electrolysis from natural limestone,other crystalline,crystalline,1
+pmc_12541047,infrared,calcium hydroxide recovered by electrolysis from rapid-setting cement (CementAll),other crystalline,crystalline,1
+pmc_12541047,infrared,calcium hydroxide recovered by electrolysis from white Portland cement,other crystalline,crystalline,1
+pmc_12541047,xrd,aged waste cement from demolished concrete,"hydrated cement paste, mortar or concrete",inorganic,1
+pmc_12541047,xrd,"hydrated Portland cement (St. Marys), 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+pmc_12541047,xrd,"hydrated rapid-setting cement (CementAll), 28 days","hydrated cement paste, mortar or concrete",inorganic,1
+pmc_12541047,xrd,"hydrated white Portland cement, 28 days","hydrated cement paste, mortar or concrete",inorganic,1
 pmc_12594329,infrared,silicone oil [10d],silicone,polymer,1
 pmc_12594329,infrared,silicone oil [1d],silicone,polymer,1
 pmc_12594329,infrared,silicone oil [20d],silicone,polymer,1
@@ -8164,6 +8980,11 @@ pmc_12658212,dsc,PP with multiblock compatibiliser [Cooling],mixture,polymer,1
 pmc_12700423,infrared,PS,PS,polymer,1
 pmc_12700423,xrd,PS,PS,polymer,1
 pmc_12753306,infrared,"PE (low molar mass, oxidised) LMWPE",PE (grade not stated),polymer,1
+pmc_12820368,infrared,"polyurethane casting elastomer (polybutylene adipate, TDI, MOCA), 0 % propylene carbonate",PU,polymer,1
+pmc_12820368,infrared,"polyurethane casting elastomer (polybutylene adipate, TDI, MOCA), 1 % propylene carbonate",PU,polymer,1
+pmc_12820368,infrared,"polyurethane casting elastomer (polybutylene adipate, TDI, MOCA), 10 % propylene carbonate",PU,polymer,1
+pmc_12820368,infrared,"polyurethane casting elastomer (polybutylene adipate, TDI, MOCA), 20 % propylene carbonate",PU,polymer,1
+pmc_12820368,infrared,"polyurethane casting elastomer (polybutylene adipate, TDI, MOCA), 5 % propylene carbonate",PU,polymer,1
 pmc_12913984,infrared,CMC,other polymer,polymer,2
 pmc_12913984,infrared,SBR,SBR,polymer,2
 pmc_13031842,infrared,PI (Matrimid polyimide) [Pure Matrimid],other polymer,polymer,2
@@ -8172,6 +8993,14 @@ pmc_13031842,xrd,PI (Matrimid polyimide) [Pure Matrimid],other polymer,polymer,1
 pmc_13149638,infrared,PTFE,PTFE,polymer,1
 pmc_13176337,xrd,Au with nickel (nickel lines are the strongest in the pattern),mixture,crystalline,1
 pmc_13176337,xrd,Cu with nickel (nickel lines are the strongest in the pattern),mixture,crystalline,1
+pmc_13186944,infrared,"polyurethane elastomer from polytetramethylene ether glycol, 2.90 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,infrared,"polyurethane elastomer from polytetramethylene ether glycol, 3.41 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,infrared,"polyurethane elastomer from polytetramethylene ether glycol, 3.74 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,infrared,"polyurethane elastomer from polytetramethylene ether glycol, 5.00 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,xrd,"polyurethane elastomer from polytetramethylene ether glycol, 2.90 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,xrd,"polyurethane elastomer from polytetramethylene ether glycol, 3.41 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,xrd,"polyurethane elastomer from polytetramethylene ether glycol, 3.74 mmol/cm3 hydrogen bonds",PU,polymer,1
+pmc_13186944,xrd,"polyurethane elastomer from polytetramethylene ether glycol, 5.00 mmol/cm3 hydrogen bonds",PU,polymer,1
 pmc_13194742,infrared,PEDOT:PSS (polythiophene with polystyrene sulfonate),other polymer,polymer,1
 pmc_13194742,raman,PEDOT:PSS (polythiophene with polystyrene sulfonate),other polymer,polymer,1
 pmc_13280842,infrared,Lignin,lignin,polymer,1
@@ -8186,6 +9015,8 @@ pmc_13280842,tga,PET fabric with lignin coating [L0],mixture,polymer,1
 pmc_13280842,tga,PET fabric with lignin coating [L1],mixture,polymer,1
 pmc_13280842,tga,PET fabric with lignin coating [L3],mixture,polymer,1
 pmc_13280842,tga,rPET,PET,polymer,1
+pmc_13323342,infrared,"polyurethane elastomer, covalently crosslinked (PU-C)",PU,polymer,1
+pmc_13323342,infrared,"polyurethane elastomer, crosslinked with rotaxane (PU-R)",PU,polymer,1
 pmc_13324026,infrared,PET,PET,polymer,1
 pmc_13324026,infrared,PET with phosphotungstic acid [PW12-PET-1 after],mixture,polymer,1
 pmc_13324026,infrared,PET with phosphotungstic acid [PW12-PET-1 before],mixture,polymer,1
@@ -8205,12 +9036,20 @@ pmc_13338230,infrared,PEEK [PEEK 6-heat after heat in DMI],other polymer,polymer
 pmc_13338230,infrared,PEEK [PEEK 6],other polymer,polymer,1
 pmc_13338230,tga,PEEK [TGA (wt.%)],other polymer,polymer,1
 pmc_13345236,tga,lignin,lignin,polymer,3
+pmc_13372181,infrared,bitumen (90# base asphalt binder),bitumen,bituminous,1
+pmc_13372181,infrared,bitumen extracted from reclaimed road surface,bitumen,bituminous,1
+pmc_13372181,infrared,"bitumen, reclaimed with aromatic oil rejuvenator",bitumen,bituminous,1
+pmc_13372181,infrared,"bitumen, reclaimed with aromatic oil rejuvenator, aged 20 h at 163 C",bitumen,bituminous,1
+pmc_13372181,infrared,"bitumen, reclaimed with aromatic oil rejuvenator, aged 30 h at 163 C",bitumen,bituminous,1
+pmc_13372181,infrared,"bitumen, reclaimed with aromatic oil rejuvenator, aged 40 h at 163 C",bitumen,bituminous,1
 pmc_13376774,raman,MoS2,MoS2,crystalline,1
 pmc_13376774,raman,MoSe2,MoSe2,crystalline,1
 pmc_13376774,xrd,MoS2,MoS2,crystalline,1
 pmc_13376774,xrd,MoSe2,MoSe2,crystalline,1
 pmc_13385818,infrared,PU adhesive,PU,polymer,4
 pmc_13385889,raman,MoS2 [Bulk MoS2],MoS2,crystalline,1
+pmc_13396522,infrared,"biochar, pristine",biochar,carbon,1
+pmc_13396522,xrd,"biochar, pristine",biochar,carbon,1
 pmc_13402737,infrared,poly(vinylene carbonate) [PVC],other polymer,polymer,1
 pmc_13402737,infrared,poly(vinylene carbonate) with LiTFSI salt [PVC+LiTFSI],mixture,polymer,1
 pmc_13443542,xrd,PA56,other polymer,polymer,1
@@ -8221,6 +9060,8 @@ pmc_13443542,xrd,PLA,PLA,polymer,1
 pmc_13443542,xrd,PLA with quaternised chitosan [PLA-HACC],mixture,polymer,1
 pmc_13462358,infrared,chitosan [CS],other polymer,polymer,1
 pmc_13462358,raman,chitosan [CS],other polymer,polymer,1
+pmc_13469936,raman,hard carbon,hard carbon,carbon,1
+pmc_13469936,xrd,hard carbon,hard carbon,carbon,1
 pmc_13470477,infrared,PLA,PLA,polymer,1
 pmc_13470477,infrared,PLA with fillers [PLA@AgNWs-PH=10],mixture,polymer,1
 pmc_13470477,infrared,PLA with fillers [PLA@AgNWs],mixture,polymer,1
@@ -8248,6 +9089,10 @@ pmc_13534651,xrd,calcite [Pure Calcite],calcite,crystalline,1
 pmc_13601560,infrared,cellulose (bacterial) [BC],cellulose,polymer,1
 pmc_13677726,infrared,apatite (hydroxyapatite) [Bare HAP],hydroxyapatite / calcium phosphate,crystalline,1
 pmc_13712623,infrared,chitosan [CS],other polymer,polymer,1
+pmc_13728177,xrd,"biochar from corn straw, CBC-I",biochar,carbon,1
+pmc_13728177,xrd,"biochar from corn straw, CBC-II",biochar,carbon,1
+pmc_13728177,xrd,"biochar from corn straw, CBC-III",biochar,carbon,1
+pmc_13728177,xrd,"biochar from corn straw, CBC-IV",biochar,carbon,1
 pmc_13739920,infrared,chitosan (carboxymethyl) [CMCS],other polymer,polymer,1
 pmc_13740254,dsc,CMC,other polymer,polymer,2
 pmc_13740254,dsc,PAA,other polymer,polymer,2
@@ -8256,12 +9101,19 @@ pmc_13740254,infrared,PAA,other polymer,polymer,1
 pmc_13740254,tga,CMC,other polymer,polymer,2
 pmc_13740254,tga,PAA,other polymer,polymer,2
 pmc_13740254,tga,PVDF,other polymer,polymer,1
+pmc_13765172,infrared,"biochar from municipal organic waste, 575 C",biochar,carbon,1
+pmc_13765172,infrared,"biochar from municipal organic waste, activated with CO2 at 820 C",biochar,carbon,1
 pmc_13796888,xrd,MoS2,MoS2,crystalline,1
+pmc_13838207,infrared,bitumen (asphalt binder) with 16 % enzymatic hydrolysis lignin,mixture,polymer,1
+pmc_13838207,infrared,bitumen (asphalt binder) with 16 % enzymatic hydrolysis lignin and polymeric MDI,mixture,polymer,1
+pmc_13838207,infrared,"bitumen (asphalt binder), neat",bitumen,bituminous,1
+pmc_13838207,infrared,"lignin, enzymatic hydrolysis",lignin,polymer,1
 pmc_13873915,infrared,CNF,cellulose,polymer,1
 pmc_13873915,infrared,PVA,other polymer,polymer,1
 pmc_13873915,tga,PVA,other polymer,polymer,1
 pmc_13896228,infrared,vermiculite [Pristine VM],other crystalline,crystalline,1
 pmc_13896300,raman,silicon (Si) [Pure Si],silicon,crystalline,1
+pmc_13899472,xrd,"biochar from chestnut shell, 800 C",biochar,carbon,1
 pmc_5367279,dsc,PCL [Neat PCL],other polymer,polymer,2
 pmc_5367279,dsc,PCL with silver nanoparticles [10 % Ag],mixture,polymer,1
 pmc_5367279,dsc,PCL with silver nanoparticles [5 % Ag],mixture,polymer,1
@@ -8328,6 +9180,11 @@ pmc_7904774,infrared,SBS with cellulose nanocrystals [SBS/CNCs 5% - BS (FM35)],m
 pmc_7904774,infrared,SBS with cellulose nanocrystals [SBS/CNCs 5% - US (FM35)],mixture,polymer,1
 pmc_7904774,infrared,cellulose nanocrystals [CNCs],cellulose,polymer,1
 pmc_7904774,infrared,cellulose nanocrystals [sCNCs],cellulose,polymer,1
+pmc_7959347,infrared,bitumen (asphalt binder) with 20 % waste plastic pyrolytic char and 0.15 % sulfur,mixture,polymer,2
+pmc_7959347,infrared,bitumen (asphalt binder) with 20 % waste plastic pyrolytic char and 0.30 % sulfur,mixture,polymer,2
+pmc_7959347,infrared,bitumen (asphalt binder) with 20 % waste plastic pyrolytic char and 0.45 % sulfur,mixture,polymer,2
+pmc_7959347,infrared,"bitumen (asphalt binder), unmodified, hot-stored, bottom of tube",bitumen,bituminous,1
+pmc_7959347,infrared,"bitumen (asphalt binder), unmodified, hot-stored, top of tube",bitumen,bituminous,1
 pmc_7966365,infrared,PVA,other polymer,polymer,2
 pmc_8280122,xrd,hematite (Fe2O3),iron oxide,crystalline,1
 pmc_8292539,infrared,"PU, self-healing [y1]",PU,polymer,1
@@ -8335,12 +9192,25 @@ pmc_8292539,infrared,"PU, self-healing [y2]",PU,polymer,1
 pmc_8292539,infrared,"PU, self-healing [y3]",PU,polymer,1
 pmc_8292539,infrared,"PU, self-healing [y4]",PU,polymer,1
 pmc_8292539,infrared,"PU, self-healing [y5]",PU,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder) with waste plastic pyrolytic char, long-term aged",mixture,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder) with waste plastic pyrolytic char, short-term aged",mixture,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder) with waste plastic pyrolytic char, unaged",mixture,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder) with waste tyre pyrolytic char, long-term aged",mixture,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder) with waste tyre pyrolytic char, short-term aged",mixture,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder) with waste tyre pyrolytic char, unaged",mixture,polymer,1
+pmc_8376042,infrared,"bitumen (asphalt binder), long-term aged (pressure vessel)",bitumen,bituminous,1
+pmc_8376042,infrared,"bitumen (asphalt binder), short-term aged (rolling thin film oven)",bitumen,bituminous,1
+pmc_8376042,infrared,"bitumen (asphalt binder), unaged",bitumen,bituminous,1
 pmc_8480893,infrared,PMMA bone cement [pure],PMMA,polymer,1
 pmc_8480893,infrared,PMMA bone cement with silica nanocarriers [QL10],mixture,polymer,1
 pmc_8480893,infrared,PMMA bone cement with silica nanocarriers [QL1],mixture,polymer,1
 pmc_8480893,infrared,PMMA bone cement with silica nanocarriers [QL3],mixture,polymer,1
 pmc_8480893,infrared,PMMA bone cement with silica nanocarriers [QL5],mixture,polymer,1
 pmc_8480893,infrared,PMMA bone cement with silica nanocarriers [QL7],mixture,polymer,1
+pmc_8539077,infrared,"polyurethane catheter, Blue FlexTip",PU,polymer,1
+pmc_8539077,infrared,"polyurethane catheter, PowerPicc",PU,polymer,1
+pmc_8539077,infrared,"polyurethane catheter, Turbo-Flo",PU,polymer,1
+pmc_8539077,infrared,"silicone catheter, Lifecath",silicone,polymer,1
 pmc_8586446,infrared,PLLA,PLA,polymer,1
 pmc_8586446,infrared,PLLA with albumin [PLLA/BSA/Hap],mixture,polymer,1
 pmc_8586446,infrared,PLLA with albumin [PLLA/BSA],mixture,polymer,1
@@ -8400,6 +9270,18 @@ pmc_9755285,infrared,PVP [FTIR-PVP],other polymer,polymer,1
 pmc_9755285,xrd,PVP,other polymer,polymer,1
 pmc_9814760,xrd,boron nitride (hexagonal) [BN],boron nitride,crystalline,1
 pmc_9814760,xrd,boron nitride (hexagonal) [fresh BN],boron nitride,crystalline,1
+pmc_9824361,infrared,"ABS, museum object, HS72",ABS,polymer,1
+pmc_9824361,infrared,"PE, museum object, HS15, doll",PE (grade not stated),polymer,1
+pmc_9824361,infrared,"PE, museum object, HS80",PE (grade not stated),polymer,1
+pmc_9824361,infrared,"PP, museum object, HS18",PP,polymer,1
+pmc_9824361,infrared,"PP, museum object, HS305",PP,polymer,1
+pmc_9824361,infrared,"PS, museum object, HS300",PS,polymer,1
+pmc_9824361,infrared,"PVC, museum object, HS114, doll",PVC,polymer,1
+pmc_9824361,infrared,"PVC, museum object, HS114, doll, second spot",PVC,polymer,1
+pmc_9824361,infrared,"PVC, museum object, HS5, doll",PVC,polymer,1
+pmc_9824361,infrared,"PVC, museum object, HS5, doll, second spot",PVC,polymer,1
+pmc_9824361,infrared,"cellulose acetate, museum object, historic",other polymer,polymer,1
+pmc_9824361,infrared,"cellulose nitrate, museum object, HS3, box",nitrocellulose,adhesive or coating,1
 pmc_9831301,infrared,phenol-formaldehyde resin [PF1],other polymer,polymer,1
 pmc_9831301,infrared,phenol-formaldehyde resin [PF2],other polymer,polymer,2
 pmc_9831301,infrared,phenol-formaldehyde resin [PF3],other polymer,polymer,2
@@ -9861,6 +10743,59 @@ rpp_compatibilised,infrared,"PP/HDPE 55/45, commercial recyclate, with compatibi
 rpp_compatibilised,infrared,"PP/HDPE 55/45, commercial recyclate, with compatibilisers, recipe for yield stress",mixture,polymer,2
 rpp_compatibilised,infrared,ethylene-propylene copolymer,other polymer,polymer,2
 rubber_carbon_fabric,tga,jute fabric,cellulose,polymer,2
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, after repeated stretching",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged",mixture,polymer,1
+rubber_mullins,dsc,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, after repeated stretching",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged, after repeated stretching",mixture,polymer,2
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,infrared,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, after repeated stretching",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged",mixture,polymer,1
+rubber_mullins,tga,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, after repeated stretching",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 1 % montmorillonite clay, aged, after repeated stretching",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, after repeated stretching",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged",mixture,polymer,1
+rubber_mullins,xrd,"nitrile rubber (KER N-29) and natural rubber (SVR 3L) blend, vulcanised, with 2 % organically modified clay, aged, after repeated stretching",mixture,polymer,1
+rubber_nr_cellulose,tga,cellulose,cellulose,polymer,1
+rubber_nr_cellulose,tga,"cellulose, silanised",cellulose,polymer,1
+rubber_nr_cellulose,tga,natural rubber filled with 30 phr silanised cellulose,mixture,polymer,6
+rubber_nr_cellulose,tga,natural rubber filled with 45 phr silanised cellulose,mixture,polymer,6
+rubber_nr_cellulose,tga,natural rubber filled with 55 phr silanised cellulose,mixture,polymer,6
+sb2se3_liverpool,raman,antimony selenide (Sb2Se3),antimony selenide,crystalline,3
 seidb,infrared,6LiF (lithium fluoride),other crystalline,crystalline,1
 seidb,infrared,7LiF (lithium fluoride),other crystalline,crystalline,1
 seidb,infrared,CH3COOLi (lithium acetate),other crystalline,crystalline,1
@@ -9904,7 +10839,39 @@ semi_agins2_zns,xrd,"AgInS2-ZnS nanocrystals, USL17-36b",silver indium sulfide,c
 semi_agins2_zns,xrd,"AgInS2-ZnS nanocrystals, USL17-36c",silver indium sulfide,crystalline,1
 semi_agins2_zns,xrd,"AgInS2-ZnS nanocrystals, USL17-36d",silver indium sulfide,crystalline,1
 semi_bdd,raman,"diamond film, boron-doped, microcrystalline",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, grown with deuterium",diamond,crystalline,3
+semi_bdd_raman,raman,"diamond film, boron-doped, grown with hydrogen",diamond,crystalline,3
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2151, laser 325nm",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2151, laser 488",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2151, laser 514",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2151, laser 785",unmapped,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2152, laser 325nm",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2152, laser 488",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2152, laser 514",diamond,crystalline,1
+semi_bdd_raman,raman,"diamond film, boron-doped, sample 2152, laser 785",diamond,crystalline,1
+semi_bgcn,infrared,carbon nitride g-C3N4,carbon nitride,crystalline,1
+semi_bgcn,infrared,"carbon nitride g-C3N4 with boron, B0.25-CN",carbon nitride,crystalline,1
+semi_bgcn,infrared,"carbon nitride g-C3N4 with boron, B0.5-CN",carbon nitride,crystalline,1
+semi_bgcn,infrared,"carbon nitride g-C3N4 with boron, B1-CN",carbon nitride,crystalline,1
+semi_bgcn,infrared,"carbon nitride g-C3N4 with boron, B2-CN",carbon nitride,crystalline,1
+semi_bgcn,xrd,carbon nitride g-C3N4,carbon nitride,crystalline,1
+semi_bgcn,xrd,"carbon nitride g-C3N4 with boron, B0.25-CN",carbon nitride,crystalline,1
+semi_bgcn,xrd,"carbon nitride g-C3N4 with boron, B0.5-CN",carbon nitride,crystalline,1
+semi_bgcn,xrd,"carbon nitride g-C3N4 with boron, B1-CN",carbon nitride,crystalline,1
+semi_bgcn,xrd,"carbon nitride g-C3N4 with boron, B2-CN",carbon nitride,crystalline,1
 semi_bivo4,xrd,BiVO4 powder with 0 to some % Cu,bismuth vanadate,crystalline,4
+semi_bivo4_facet,xrd,"BiVO4 bismuth vanadate, sample BVO-D",bismuth vanadate,crystalline,1
+semi_bivo4_facet,xrd,"BiVO4 bismuth vanadate, sample BVO-D after process",bismuth vanadate,crystalline,1
+semi_bivo4_facet,xrd,"BiVO4 bismuth vanadate, sample BVO-M",bismuth vanadate,crystalline,1
+semi_bivo4_facet,xrd,"BiVO4 bismuth vanadate, sample BVO-O",bismuth vanadate,crystalline,1
+semi_bivo4_facet,xrd,"BiVO4 bismuth vanadate, sample BVO-O after process",bismuth vanadate,crystalline,1
+semi_bivo4_facet,xrd,"BiVO4 bismuth vanadate, sample BVO-solid state",bismuth vanadate,crystalline,1
+semi_bivo4_gd,infrared,ammonium metavanadate NH4VO3,ammonium metavanadate,crystalline,2
+semi_bivo4_gd,xrd,"BiVO4 bismuth vanadate, octahedra",bismuth vanadate,crystalline,2
+semi_bivo4_gd,xrd,ammonium metavanadate NH4VO3,ammonium metavanadate,crystalline,2
+semi_bivo4_gd,xrd,composite of Cu2O with BiVO4,unmapped,unmapped,1
+semi_bivo4_wrap,xrd,"BiVO4 bismuth vanadate from a polyoxovanadate, at 500 C",bismuth vanadate,crystalline,1
+semi_bivo4_wrap,xrd,"BiVO4 bismuth vanadate from a polyoxovanadate, at 600 C",bismuth vanadate,crystalline,1
 semi_cdo_in2o3,xrd,CdO,cadmium oxide,crystalline,1
 semi_cdo_in2o3,xrd,In2O3,indium oxide,crystalline,1
 semi_cdo_in2o3,xrd,"carbon nitride, graphitic",carbon nitride,crystalline,1
@@ -9945,6 +10912,17 @@ semi_chalcohalide,xrd,"tin chalcohalide Sn2SbSe2Cl3 film s26 on fto, 200C",tin-b
 semi_chalcohalide,xrd,"tin chalcohalide Sn2SbSe2Cl3 film s27 on fto, 250C",tin-based chalcohalide,crystalline,1
 semi_chalcohalide,xrd,"tin chalcohalide Sn2SbSe2Cl3 film s28 on fto, 300C",tin-based chalcohalide,crystalline,1
 semi_chalcohalide,xrd,"tin chalcohalide Sn2SbSe2Cl3 film s29 on fto-tio2-mptio2, 300C",tin-based chalcohalide,crystalline,1
+semi_cspbbr3_yb,xrd,caesium lead bromide CsPbBr3 with ytterbium,caesium lead bromide,crystalline,1
+semi_cu2o_silar,raman,"Cu2O film, S0",copper oxide,crystalline,1
+semi_cu2o_silar,raman,"Cu2O film, S2",copper oxide,crystalline,1
+semi_cu2o_silar,raman,"Cu2O film, S4",copper oxide,crystalline,1
+semi_cu2o_silar,raman,"Cu2O film, S6",copper oxide,crystalline,1
+semi_cu2o_silar,raman,"Cu2O film, S8",copper oxide,crystalline,1
+semi_cu2o_silar,xrd,"Cu2O film, S0",copper oxide,crystalline,1
+semi_cu2o_silar,xrd,"Cu2O film, S2",copper oxide,crystalline,1
+semi_cu2o_silar,xrd,"Cu2O film, S4",copper oxide,crystalline,1
+semi_cu2o_silar,xrd,"Cu2O film, S6",copper oxide,crystalline,1
+semi_cu2o_silar,xrd,"Cu2O film, S8",copper oxide,crystalline,1
 semi_cugase2,raman,CuGaSe2 absorber film CuPRO Front,kesterite / chalcopyrite absorber,crystalline,1
 semi_cugase2,raman,CuGaSe2 absorber film CuPRO Rear,kesterite / chalcopyrite absorber,crystalline,1
 semi_cugase2,raman,CuGaSe2 absorber film CuPROM Front,kesterite / chalcopyrite absorber,crystalline,1
@@ -10001,6 +10979,67 @@ semi_diamond_sn,raman,"diamond, CVD microdiamond with tin, SnO2 251022 (68-42)_m
 semi_diamond_sn,raman,"diamond, CVD microdiamond with tin, SnO2 251022 (68-42)_microdiamond_8",diamond,crystalline,1
 semi_diamond_sn,raman,"diamond, CVD microdiamond with tin, SnO2 251022 (68-42)_microdiamond_9",diamond,crystalline,1
 semi_gaas,xrd,GaAs,gallium arsenide,crystalline,1
+semi_gan_graphene,raman,gallium nitride nanocrystals on graphene,gallium nitride,crystalline,1
+semi_gan_graphene,raman,gallium nitride nanocrystals on sio2,gallium nitride,crystalline,1
+semi_gan_graphene,raman,"gallium nitride nanocrystals, 325 nm laser",gallium nitride,crystalline,1
+semi_gan_graphene,raman,"gallium nitride nanocrystals, 355 nm laser",gallium nitride,crystalline,1
+semi_gan_graphene,raman,"gallium nitride nanocrystals, 442 nm laser",gallium nitride,crystalline,1
+semi_gan_nw_schottky,raman,gallium nitride dense nanowires,gallium nitride,crystalline,1
+semi_gan_nw_schottky,raman,"gallium nitride dense nanowires, upper range",gallium nitride,crystalline,1
+semi_gan_nw_schottky,raman,gallium nitride sparse nanowires,gallium nitride,crystalline,1
+semi_gan_nw_schottky,raman,"gallium nitride sparse nanowires, upper range",gallium nitride,crystalline,1
+semi_gan_nw_tio2,infrared,gallium nitride nanowires,gallium nitride,crystalline,1
+semi_gan_nw_tio2,raman,gallium nitride nanowires,gallium nitride,crystalline,1
+semi_gan_nw_tio2,raman,"gallium nitride nanowires, before test",gallium nitride,crystalline,1
+semi_gan_nw_tio2,raman,"gallium nitride nanowires, upper range",gallium nitride,crystalline,1
+semi_gcn_anneal,xrd,carbon nitride g-C3N4,carbon nitride,crystalline,1
+semi_gcn_anneal,xrd,carbon nitride g-C3N4-A,carbon nitride,crystalline,1
+semi_gcn_anneal,xrd,carbon nitride g-C3N4-H,carbon nitride,crystalline,1
+semi_gcn_exfol,infrared,"carbon nitride g-C3N4 from thermal exfoliation, 400 ºC",carbon nitride,crystalline,1
+semi_gcn_exfol,infrared,"carbon nitride g-C3N4 from thermal exfoliation, 425",carbon nitride,crystalline,1
+semi_gcn_exfol,infrared,"carbon nitride g-C3N4 from thermal exfoliation, 450",carbon nitride,crystalline,1
+semi_gcn_exfol,infrared,"carbon nitride g-C3N4 from thermal exfoliation, 450/4",carbon nitride,crystalline,1
+semi_gcn_exfol,infrared,"carbon nitride g-C3N4 from thermal exfoliation, 450/6",carbon nitride,crystalline,1
+semi_gcn_exfol,infrared,"carbon nitride g-C3N4 from thermal exfoliation, Bulk-U",carbon nitride,crystalline,1
+semi_gcn_exfol,xrd,"carbon nitride g-C3N4 from thermal exfoliation, 400",carbon nitride,crystalline,1
+semi_gcn_exfol,xrd,"carbon nitride g-C3N4 from thermal exfoliation, 425",carbon nitride,crystalline,1
+semi_gcn_exfol,xrd,"carbon nitride g-C3N4 from thermal exfoliation, 450",carbon nitride,crystalline,1
+semi_gcn_exfol,xrd,"carbon nitride g-C3N4 from thermal exfoliation, 450/4",carbon nitride,crystalline,1
+semi_gcn_exfol,xrd,"carbon nitride g-C3N4 from thermal exfoliation, 450/6",carbon nitride,crystalline,1
+semi_gcn_exfol,xrd,"carbon nitride g-C3N4 from thermal exfoliation, Bulk-U",carbon nitride,crystalline,1
+semi_gcn_oxides,tga,carbon nitride g-C3N4,carbon nitride,crystalline,1
+semi_gcn_oxides,tga,composite of g-C3N4 with Al2O3,unmapped,unmapped,1
+semi_gcn_oxides,tga,composite of g-C3N4 with Fe2O3,unmapped,unmapped,1
+semi_gcn_oxides,tga,composite of g-C3N4 with SiO2,unmapped,unmapped,1
+semi_gcn_oxides,tga,composite of g-C3N4 with TiO2,unmapped,unmapped,1
+semi_gcn_oxides,tga,composite of g-C3N4 with ZnO,unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Al2O3, 400 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Al2O3, 450 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Al2O3, 500 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Al2O3, not calcined",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Fe2O3, 400 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Fe2O3, 450 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Fe2O3, 500 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with Fe2O3, not calcined",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with SiO2, 400 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with SiO2, 450 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with SiO2, 500 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with SiO2, not calcined",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with TiO2, 400 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with TiO2, 450 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with TiO2, 500 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with TiO2, not calcined",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with ZnO, 400 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with ZnO, 450 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with ZnO, 500 C",unmapped,unmapped,1
+semi_gcn_oxides,xrd,"composite of g-C3N4 with ZnO, not calcined",unmapped,unmapped,1
+semi_gcn_ps_tio2,infrared,anatase TiO2 nanosheets,TiO2 anatase,crystalline,1
+semi_gcn_ps_tio2,infrared,carbon nitride g-C3N4,carbon nitride,crystalline,1
+semi_gcn_ps_tio2,infrared,carbon nitride g-C3N4 with phosphorus and sulfur,carbon nitride,crystalline,1
+semi_gcn_ps_tio2,raman,anatase TiO2 nanosheets,TiO2 anatase,crystalline,1
+semi_gcn_ps_tio2,xrd,anatase TiO2 nanosheets,TiO2 anatase,crystalline,1
+semi_gcn_ps_tio2,xrd,carbon nitride g-C3N4,carbon nitride,crystalline,1
+semi_gcn_ps_tio2,xrd,carbon nitride g-C3N4 with phosphorus and sulfur,carbon nitride,crystalline,1
 semi_ge_laser,raman,"germanium, laser processed, 400 °C",germanium,crystalline,1
 semi_ge_laser,raman,"germanium, laser processed, 500 °C",germanium,crystalline,1
 semi_ge_laser,raman,"germanium, laser processed, 600 °C",germanium,crystalline,1
@@ -10071,10 +11110,23 @@ semi_in2o3_tio2,xrd,"TiO2, 600 oC",TiO2 (phase not stated),crystalline,1
 semi_in2o3_tio2,xrd,"TiO2, 70 oC",TiO2 (phase not stated),crystalline,1
 semi_kesterite,xrd,kesterite Cu2ZnSnSe4 absorber Ge25,kesterite / chalcopyrite absorber,crystalline,1
 semi_kesterite,xrd,kesterite Cu2ZnSnSe4 absorber Ref,kesterite / chalcopyrite absorber,crystalline,1
+semi_kesterite_mn,raman,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.2Mn0.8","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,raman,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.4.Mn0.6","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,raman,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.6Mn0.4","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,raman,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.8Mn0.2","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,raman,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0Mn1","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,raman,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe1Mn0","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,xrd,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.2Mn0.8","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,xrd,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.4Mn0.6","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,xrd,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.6Mn0.4","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,xrd,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0.8Mn0.2","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,xrd,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe0Mn1","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
+semi_kesterite_mn,xrd,"stannite-type sulfide Cu2(Fe,Mn)SnS4, Fe1Mn0","stannite-type sulfide Cu2(Fe,Mn)SnS4",crystalline,1
 semi_moo3_film,raman,"MoO3 pseudo-layer, PLAL#5-PONT3-SP5_Before_Annealing",molybdenum trioxide,crystalline,1
 semi_moo3_film,raman,"MoO3 pseudo-layer, PLAL#5-PONT6-SP11_After_Air_Annealing@300C@30min",molybdenum trioxide,crystalline,1
 semi_moo3_film,xrd,"MoO3 pseudo-layer, 2thetaOmega_Air Annealing@300C@30min",molybdenum trioxide,crystalline,1
 semi_moo3_film,xrd,"MoO3 pseudo-layer, 2thetaOmega_Before Annealing",molybdenum trioxide,crystalline,1
+semi_moo3_gd_xrd,xrd,MoO3 film,molybdenum trioxide,crystalline,2
 semi_mos2_flakes,raman,MoS2 ML,MoS2,crystalline,1
 semi_mos2_flakes,raman,MoS2 pyramid,MoS2,crystalline,1
 semi_mos2_isotope,raman,MoS2(32S) layer,MoS2,crystalline,1
@@ -10138,10 +11190,48 @@ semi_sno2_cr,xrd,"SnO2 with Cr, 7.5 %",tin dioxide,crystalline,1
 semi_sno2_doped,xrd,"SnO2 with Co, COKO-2-5",tin dioxide,crystalline,1
 semi_sno2_doped,xrd,"SnO2 with Co, COKO-5",tin dioxide,crystalline,1
 semi_sno2_doped,xrd,"SnO2 with Co, COKO-7-5",tin dioxide,crystalline,1
+semi_sno2_np,raman,"SnO2 nanoparticles, kiwifruit, 500 C",tin dioxide,crystalline,1
+semi_sno2_np,raman,"SnO2 nanoparticles, pomegranate, 600 C",tin dioxide,crystalline,1
+semi_sno2_np,raman,"SnO2 nanoparticles, wet chemistry, 600 C",tin dioxide,crystalline,1
+semi_sno2_np,xrd,"SnO2 nanoparticles, kiwifruit, 500 C",tin dioxide,crystalline,1
+semi_sno2_np,xrd,"SnO2 nanoparticles, pomegranate, 600 C",tin dioxide,crystalline,1
+semi_sno2_np,xrd,"SnO2 nanoparticles, rooibos, 700 C",tin dioxide,crystalline,1
+semi_sno2_np,xrd,"SnO2 nanoparticles, wet chemistry, 400 C",tin dioxide,crystalline,1
+semi_sno2_np,xrd,"SnO2 nanoparticles, wet chemistry, 600 C",tin dioxide,crystalline,1
+semi_sns_c,raman,"porous carbon holding tin sulfide, SnS1000_514_10proc",unmapped,unmapped,1
+semi_sns_c,raman,"porous carbon holding tin sulfide, SnS1000_785_1proc",unmapped,unmapped,1
+semi_sns_c,raman,"porous carbon holding tin sulfide, SnS600_5proc",unmapped,unmapped,1
+semi_sns_c,raman,"porous carbon holding tin sulfide, SnS600_laser514_5proc",unmapped,unmapped,1
+semi_sns_c,raman,"porous carbon holding tin sulfide, SnS800_785_10s_10aku_0_1proc",unmapped,unmapped,1
 semi_sns_snse,xrd,SnS crystal,tin sulfide / selenide,crystalline,1
 semi_sns_snse,xrd,SnSe crystal,tin sulfide / selenide,crystalline,1
 semi_snse_nbse2,xrd,(SnSe)1.16(NbSe2) misfit crystal,niobium diselenide family,crystalline,1
 semi_snse_nbse2,xrd,NbSe2 crystal,niobium diselenide family,crystalline,1
+semi_tio2_berard,xrd,"anatase TiO2 nanocrystals, Bipy",TiO2 anatase,crystalline,1
+semi_tio2_berard,xrd,"anatase TiO2 nanocrystals, Cube",TiO2 anatase,crystalline,1
+semi_tio2_berard,xrd,"anatase TiO2 nanocrystals, Rod",TiO2 anatase,crystalline,1
+semi_tio2_berard,xrd,"rutile TiO2 nanorods, Long",TiO2 rutile,crystalline,1
+semi_tio2_berard,xrd,"rutile TiO2 nanorods, Mid",TiO2 rutile,crystalline,1
+semi_tio2_berard,xrd,"rutile TiO2 nanorods, Small",TiO2 rutile,crystalline,1
+semi_tio2_ecoli,xrd,anatase TiO2,TiO2 anatase,crystalline,1
+semi_tio2_facet_gd,infrared,"anatase TiO2, {0 0 1} facets",TiO2 anatase,crystalline,1
+semi_tio2_facet_gd,infrared,"anatase TiO2, {1 0 0} facets",TiO2 anatase,crystalline,1
+semi_tio2_facet_gd,infrared,"anatase TiO2, {1 0 1} facets",TiO2 anatase,crystalline,1
+semi_tio2_facet_gd,xrd,"anatase TiO2, {0 0 1} facets",TiO2 anatase,crystalline,1
+semi_tio2_facet_gd,xrd,"anatase TiO2, {1 0 0} facets",TiO2 anatase,crystalline,1
+semi_tio2_facet_gd,xrd,"anatase TiO2, {1 0 1} facets",TiO2 anatase,crystalline,1
+semi_tio2_gcn,xrd,anatase TiO2,TiO2 anatase,crystalline,2
+semi_tio2_gcn,xrd,"carbon nitride g-C3N4, from urea",carbon nitride,crystalline,1
+semi_tio2_gcn,xrd,composite of g-C3N4 with TiO2,unmapped,unmapped,2
+semi_tio2_pod,xrd,anatase TiO2 tubes with silver,TiO2 anatase,crystalline,2
+semi_tio2_pod,xrd,"anatase TiO2 tubes with some rutile, 0 % oxalic acid",TiO2 anatase,crystalline,1
+semi_tio2_pod,xrd,"anatase TiO2 tubes with some rutile, 0.1 % oxalic acid",TiO2 anatase,crystalline,1
+semi_tio2_pod,xrd,"anatase TiO2 tubes with some rutile, 0.3 % oxalic acid",TiO2 anatase,crystalline,1
+semi_tio2_pod,xrd,"anatase TiO2 tubes with some rutile, 0.5 % oxalic acid",TiO2 anatase,crystalline,1
+semi_tio2_pod,xrd,"anatase TiO2 tubes with some rutile, 1.0 % oxalic acid",TiO2 anatase,crystalline,1
+semi_tio2_spray,raman,"anatase TiO2 film, 250 C",TiO2 anatase,crystalline,1
+semi_tio2_spray,raman,"anatase TiO2 film, 350 C",TiO2 anatase,crystalline,1
+semi_tio2_spray,raman,"anatase TiO2 film, 450 C",TiO2 anatase,crystalline,1
 semi_tio2_wo3,raman,TiO2 nanotube layer,TiO2 (phase not stated),crystalline,1
 semi_tio2_wo3,xrd,TiO2 nanotube layer on titanium,TiO2 (phase not stated),crystalline,1
 semi_wo3_crystal,raman,WO3 single crystal,tungsten trioxide,crystalline,1
@@ -10163,6 +11253,30 @@ semi_wo3_spray,xrd,WO3 film e,tungsten trioxide,crystalline,1
 semi_ws2_epoxy,raman,WS2 powder,WS2,crystalline,1
 semi_ws2_rh,raman,"WS2, WS2 pure",WS2,crystalline,1
 semi_ws2_rh,raman,"WS2, pre-calc WS2",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer between boron nitride, at 150.00 K",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer between boron nitride, at 250.00 K",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer between boron nitride, at 5.15 K",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer between boron nitride, at 60.00 K",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer, at 298.15 K",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer, at 423.15 K",WS2,crystalline,1
+semi_ws2_thermo,raman,"WS2, single layer, at 573.15 K",WS2,crystalline,1
+semi_wse2_layers,raman,"WSe2 bulk, 488 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2 bulk, 532 nm laser",WSe2,crystalline,2
+semi_wse2_layers,raman,"WSe2 bulk, 785 nm laser",WSe2,crystalline,2
+semi_wse2_layers,raman,"WSe2, 1 layer, 488 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 1 layer, 532 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 2 layers, 488 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 2 layers, 532 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 2 layers, 785 nm laser",WSe2,crystalline,2
+semi_wse2_layers,raman,"WSe2, 3 layers, 488 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 3 layers, 532 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 3 layers, 785 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 4 layers, 488 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 4 layers, 532 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 5 layers, 488 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 5 layers, 532 nm laser",WSe2,crystalline,1
+semi_wse2_layers,raman,"WSe2, 5 layers, 785 nm laser",WSe2,crystalline,2
+semi_wse2_strain,raman,"WSe2, thin flake under strain",WSe2,crystalline,14
 semi_zno_coconut,xrd,"ZnO nanoparticles, plant extract",zinc oxide,crystalline,1
 semi_zno_cuo,xrd,CuO,copper oxide,crystalline,1
 semi_zno_cuo,xrd,ZnO,zinc oxide,crystalline,1
@@ -10170,6 +11284,9 @@ semi_zno_nanodiamond,infrared,ZnO,zinc oxide,crystalline,1
 semi_zno_nanodiamond,infrared,"diamond, nanodiamond",diamond,crystalline,1
 semi_zno_paderborn,xrd,ZnO film 20 nm,zinc oxide,crystalline,1
 semi_zno_paderborn,xrd,ZnO film 40 nm,zinc oxide,crystalline,1
+semi_zno_se,xrd,ZnO nanocrystals with selenium,zinc oxide,crystalline,1
+semi_zno_se,xrd,ZnO nanoparticles,zinc oxide,crystalline,1
+semi_zno_se,xrd,selenium dioxide SeO2,selenium dioxide,crystalline,1
 semi_zno_shilajit,infrared,"ZnO nanoparticles, plant extract",zinc oxide,crystalline,1
 semi_zno_shilajit,xrd,"ZnO nanoparticles, plant extract",zinc oxide,crystalline,1
 semi_zns_anodic,xrd,ZnS ZnS-100V,zinc sulfide,crystalline,1
@@ -10421,6 +11538,13 @@ tapes_dubai,infrared,WHITE TAPE 10YD (adhesive layer),pressure-sensitive adhesiv
 tapes_dubai,infrared,"WHITE TAPE 10YD (backing, outer side)",tape,adhesive or coating,1
 tapes_dubai,infrared,"adhesive tape, product not stated (adhesive layer)",pressure-sensitive adhesive,adhesive or coating,23
 tapes_dubai,infrared,"adhesive tape, product not stated (backing, outer side)",tape,adhesive or coating,22
+tapes_electrical,infrared,"electrical tape backing, group A of the study (substance not stated)",tape,adhesive or coating,12
+tapes_electrical,infrared,"electrical tape backing, group B of the study (substance not stated)",tape,adhesive or coating,4
+tapes_electrical,infrared,"electrical tape backing, group C of the study (substance not stated)",tape,adhesive or coating,3
+tapes_electrical,infrared,"electrical tape backing, group D of the study (substance not stated)",tape,adhesive or coating,6
+tapes_electrical,infrared,"pressure-sensitive adhesive of an electrical tape, acrylic-based",pressure-sensitive adhesive,adhesive or coating,5
+tapes_electrical,infrared,"pressure-sensitive adhesive of an electrical tape, outlier in pca",pressure-sensitive adhesive,adhesive or coating,1
+tapes_electrical,infrared,"pressure-sensitive adhesive of an electrical tape, rubber-based",pressure-sensitive adhesive,adhesive or coating,19
 tapes_xrd,xrd,"Scotch 550 Transparent Tape (backing PP, adhesive synthetic acrylic)",tape,adhesive or coating,1
 tapes_xrd,xrd,"Scotch BoxLock Packing Tape (backing PP, adhesive synthetic rubber)",tape,adhesive or coating,1
 tapes_xrd,xrd,"Scotch Crystal Clear Tape 600 (backing PP, adhesive synthetic acrylic)",tape,adhesive or coating,1
@@ -10434,6 +11558,254 @@ tapes_xrd,xrd,"tesa tesafilm crystal clear (backing BO PP, adhesive water-based 
 tapes_xrd,xrd,"tesa tesafilm invisible (backing BO PP, adhesive water-based acrylic)",tape,adhesive or coating,1
 tapes_xrd,xrd,"tesa tesafilm standard (backing BO PP, adhesive water-based acrylic)",tape,adhesive or coating,1
 tapes_xrd,xrd,"tesa tesapack ultra strong transparent (backing PVC (unplasticized), adhesive natural rubber)",tape,adhesive or coating,1
+tartu_atr,infrared,Cotton-Polyamide 70/30,mixture,polymer,1
+tartu_atr,infrared,Cotton-Polyester 60/40,mixture,polymer,1
+tartu_atr,infrared,Cotton-Silk 40/60,mixture,polymer,1
+tartu_atr,infrared,Cotton-Viscose 65/35,mixture,polymer,1
+tartu_atr,infrared,Polyester-Polyamide 70/30,mixture,polymer,1
+tartu_atr,infrared,Polyester-Viscose 50/50,mixture,polymer,1
+tartu_atr,infrared,Wool-Polyacrylic 30/70,mixture,polymer,1
+tartu_atr,infrared,Wool-Polyamide 75/25,mixture,polymer,1
+tartu_atr,infrared,Wool-Polyester 70/30,mixture,polymer,1
+tartu_atr,infrared,acetone,unmapped,unmapped,1
+tartu_atr,infrared,alizarine,pigment or paint,crystalline,1
+tartu_atr,infrared,alizarine crimson dark,pigment or paint,crystalline,1
+tartu_atr,infrared,aluminium oxide,alumina,crystalline,1
+tartu_atr,infrared,amberg yellow,pigment or paint,crystalline,1
+tartu_atr,infrared,amberg yellow in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,anthraquinone blue pb 60,pigment or paint,crystalline,1
+tartu_atr,infrared,aragonite,other crystalline,crystalline,1
+tartu_atr,infrared,artists gloss varnish,unmapped,adhesive or coating,2
+tartu_atr,infrared,artists matt varnish,unmapped,adhesive or coating,2
+tartu_atr,infrared,atacamite standard,other crystalline,crystalline,1
+tartu_atr,infrared,azurite,pigment or paint,crystalline,1
+tartu_atr,infrared,azurite in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,barium carbonate,other crystalline,crystalline,1
+tartu_atr,infrared,barium sulphate,other crystalline,crystalline,1
+tartu_atr,infrared,barium yellow,pigment or paint,crystalline,1
+tartu_atr,infrared,barium yellow in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,beeswax,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,birch bark tar,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,blue bice,pigment or paint,crystalline,1
+tartu_atr,infrared,bohemian green earth,pigment or paint,crystalline,1
+tartu_atr,infrared,bohemian green earth in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,bone black,pigment or paint,crystalline,1
+tartu_atr,infrared,bone black in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,bone glue,collagen or gelatin,animal fibre and hide,1
+tartu_atr,infrared,brown ochre,pigment or paint,crystalline,1
+tartu_atr,infrared,brown ochre in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,burnt umber sennelier,pigment or paint,crystalline,2
+tartu_atr,infrared,burnt umber sennelier in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,burnt umber winsornewton in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cadmium green light,pigment or paint,crystalline,1
+tartu_atr,infrared,cadmium red light,pigment or paint,crystalline,1
+tartu_atr,infrared,cadmium red light in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cadmium yellow,pigment or paint,crystalline,2
+tartu_atr,infrared,cadmium yellow in linseed oil,mixture,pigment or paint,2
+tartu_atr,infrared,cadmium yellow lemon,pigment or paint,crystalline,1
+tartu_atr,infrared,calcite,calcite,crystalline,1
+tartu_atr,infrared,candelilla wax,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,caput mortuum reddish,pigment or paint,crystalline,1
+tartu_atr,infrared,caput mortuum reddish in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,caput mortuum violet,pigment or paint,crystalline,1
+tartu_atr,infrared,carbopol ez 2,other polymer,polymer,1
+tartu_atr,infrared,carmine red,pigment or paint,crystalline,1
+tartu_atr,infrared,carnauba wax bleached,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,casein,unmapped,unmapped,1
+tartu_atr,infrared,castor oil,unmapped,unmapped,1
+tartu_atr,infrared,cellulose acetate,other polymer,polymer,1
+tartu_atr,infrared,chalk,calcite,crystalline,1
+tartu_atr,infrared,charcoal in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cherry tree resin,unmapped,unmapped,1
+tartu_atr,infrared,chlorite,other crystalline,crystalline,1
+tartu_atr,infrared,chrome yellow,pigment or paint,crystalline,1
+tartu_atr,infrared,chrome yellow in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,chromium oxide,pigment or paint,crystalline,1
+tartu_atr,infrared,chromium oxide in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,chrysocolla,pigment or paint,crystalline,1
+tartu_atr,infrared,cinnabar,pigment or paint,crystalline,1
+tartu_atr,infrared,cinnabar in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cobalt blue,pigment or paint,crystalline,1
+tartu_atr,infrared,cobalt blue dark,pigment or paint,crystalline,1
+tartu_atr,infrared,cobalt blue dark in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cobalt blue in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cobalt blue turquoise light,pigment or paint,crystalline,1
+tartu_atr,infrared,cobalt cerulean blue,pigment or paint,crystalline,1
+tartu_atr,infrared,cobalt green,pigment or paint,crystalline,1
+tartu_atr,infrared,cobalt green bluish a,pigment or paint,crystalline,1
+tartu_atr,infrared,cobalt green in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,cobalt violet dark,pigment or paint,crystalline,1
+tartu_atr,infrared,colophony,wax or natural resin,adhesive or coating,2
+tartu_atr,infrared,cotton,cellulose,polymer,1
+tartu_atr,infrared,d glucose,unmapped,unmapped,1
+tartu_atr,infrared,dammar picture varnish old holland,wax or natural resin,adhesive or coating,2
+tartu_atr,infrared,dammar resin,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,dammar varnish,wax or natural resin,adhesive or coating,2
+tartu_atr,infrared,"dammar varnish, Winsor & Newton",wax or natural resin,adhesive or coating,2
+tartu_atr,infrared,dolomite,other crystalline,crystalline,1
+tartu_atr,infrared,egg white,unmapped,unmapped,1
+tartu_atr,infrared,egg yolk,unmapped,unmapped,1
+tartu_atr,infrared,egyptian blue,pigment or paint,crystalline,1
+tartu_atr,infrared,egyptian blue in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,elastane,other polymer,polymer,1
+tartu_atr,infrared,emerald green light,pigment or paint,crystalline,1
+tartu_atr,infrared,english red,pigment or paint,crystalline,1
+tartu_atr,infrared,english red light,pigment or paint,crystalline,1
+tartu_atr,infrared,ethanol,unmapped,unmapped,1
+tartu_atr,infrared,ethyl acetate,unmapped,unmapped,1
+tartu_atr,infrared,fawn ochre,pigment or paint,crystalline,1
+tartu_atr,infrared,fawn ochre in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,ferrous ferric oxide,iron oxide,crystalline,1
+tartu_atr,infrared,fir resin,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,fish glue,collagen or gelatin,animal fibre and hide,1
+tartu_atr,infrared,galactose,unmapped,unmapped,1
+tartu_atr,infrared,gelatin,collagen or gelatin,animal fibre and hide,1
+tartu_atr,infrared,glauconite,other crystalline,crystalline,1
+tartu_atr,infrared,glycerine,unmapped,unmapped,1
+tartu_atr,infrared,gum arabicum,unmapped,unmapped,2
+tartu_atr,infrared,gypsum,other crystalline,crystalline,1
+tartu_atr,infrared,hide glue,collagen or gelatin,animal fibre and hide,1
+tartu_atr,infrared,hydromagnesite,other crystalline,crystalline,1
+tartu_atr,infrared,indian red,pigment or paint,crystalline,1
+tartu_atr,infrared,indian yellow imitation,pigment or paint,crystalline,1
+tartu_atr,infrared,indigo green,pigment or paint,crystalline,1
+tartu_atr,infrared,indigo synthetic,pigment or paint,crystalline,1
+tartu_atr,infrared,"indigo, natural",pigment or paint,crystalline,2
+tartu_atr,infrared,indigotine blue,pigment or paint,crystalline,1
+tartu_atr,infrared,iron oxide orange,pigment or paint,crystalline,1
+tartu_atr,infrared,iron(III) oxide (hematite),iron oxide,crystalline,1
+tartu_atr,infrared,isopropyl alcohol,unmapped,unmapped,1
+tartu_atr,infrared,italian gold ochre light,pigment or paint,crystalline,1
+tartu_atr,infrared,italian gold ochre light in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,ivory black,pigment or paint,crystalline,1
+tartu_atr,infrared,ivory black in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,kaolinite,clay mineral / raw clay,crystalline,1
+tartu_atr,infrared,klucel g,other polymer,polymer,1
+tartu_atr,infrared,lactose,unmapped,unmapped,1
+tartu_atr,infrared,lake red,pigment or paint,crystalline,1
+tartu_atr,infrared,lapis lazuli,pigment or paint,crystalline,1
+tartu_atr,infrared,lapis lazuli in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,lead sulphate,other crystalline,crystalline,1
+tartu_atr,infrared,lead white,pigment or paint,crystalline,1
+tartu_atr,infrared,lead white in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,linen,cellulose,polymer,1
+tartu_atr,infrared,linseed oil,unmapped,unmapped,1
+tartu_atr,infrared,lithopone,pigment or paint,crystalline,1
+tartu_atr,infrared,lithopone in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,lukascryl firnish matt varnish,acrylic coating,adhesive or coating,2
+tartu_atr,infrared,lyocell,cellulose,polymer,1
+tartu_atr,infrared,malachite,pigment or paint,crystalline,1
+tartu_atr,infrared,malachite in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,malachite synthetic,pigment or paint,crystalline,1
+tartu_atr,infrared,maltose,unmapped,unmapped,1
+tartu_atr,infrared,manganese violet,pigment or paint,crystalline,1
+tartu_atr,infrared,manila copal,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,mars black,pigment or paint,crystalline,1
+tartu_atr,infrared,mars black in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,massicot,pigment or paint,crystalline,1
+tartu_atr,infrared,massicot in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,mastic,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,microcline,other crystalline,crystalline,1
+tartu_atr,infrared,milli q water,unmapped,unmapped,1
+tartu_atr,infrared,naples yellow,pigment or paint,crystalline,1
+tartu_atr,infrared,naples yellow in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,natural red earth,pigment or paint,crystalline,1
+tartu_atr,infrared,natural red earth in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,nylon,PA (type not stated),polymer,1
+tartu_atr,infrared,orange dpp ra po 73,pigment or paint,crystalline,1
+tartu_atr,infrared,orpiment,pigment or paint,crystalline,1
+tartu_atr,infrared,orpiment in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,paraloid b 44,other polymer,polymer,1
+tartu_atr,infrared,paraloid b 72,other polymer,polymer,1
+tartu_atr,infrared,permanent yellow light,pigment or paint,crystalline,1
+tartu_atr,infrared,phthalo green deep,pigment or paint,crystalline,1
+tartu_atr,infrared,pine tar,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,pine tree resin,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,plagioclase,other crystalline,crystalline,1
+tartu_atr,infrared,plum tree resin,unmapped,unmapped,1
+tartu_atr,infrared,polyacrylic fiber,other polymer,polymer,1
+tartu_atr,infrared,polyamide,PA6,polymer,1
+tartu_atr,infrared,polyester,PET,polymer,1
+tartu_atr,infrared,polyethylene wax,PE (grade not stated),polymer,1
+tartu_atr,infrared,polyvinyl acetate pva,other polymer,polymer,1
+tartu_atr,infrared,polyvinyl alcohol pva,other polymer,polymer,1
+tartu_atr,infrared,polyvinyl butyral,other polymer,polymer,1
+tartu_atr,infrared,pompei red,pigment or paint,crystalline,1
+tartu_atr,infrared,pompei red in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,poppy oil,unmapped,unmapped,1
+tartu_atr,infrared,potassium carbonate,other crystalline,crystalline,1
+tartu_atr,infrared,potassium sulphate,other crystalline,crystalline,1
+tartu_atr,infrared,propolis,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,prussian blue,pigment or paint,crystalline,1
+tartu_atr,infrared,prussian blue in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,purpurin,pigment or paint,crystalline,1
+tartu_atr,infrared,quartz,quartz,crystalline,1
+tartu_atr,infrared,quinacridone red magenta pv 19,pigment or paint,crystalline,1
+tartu_atr,infrared,rabbitskin glue,collagen or gelatin,animal fibre and hide,1
+tartu_atr,infrared,raw umber greenish dark,pigment or paint,crystalline,1
+tartu_atr,infrared,raw umber greenish dark in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,red dpp bo pr 254,pigment or paint,crystalline,1
+tartu_atr,infrared,red lead,pigment or paint,crystalline,1
+tartu_atr,infrared,red lead in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,red ochre from south estonia,pigment or paint,crystalline,1
+tartu_atr,infrared,ruby dpp tr pr 264,pigment or paint,crystalline,1
+tartu_atr,infrared,sand,unmapped,crystalline,1
+tartu_atr,infrared,sandarac,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,satin ochre,pigment or paint,crystalline,1
+tartu_atr,infrared,satin ochre in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,shellac resin,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,shellac varnish,wax or natural resin,adhesive or coating,2
+tartu_atr,infrared,shellac wax,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,sienna red,pigment or paint,crystalline,1
+tartu_atr,infrared,silk,silk,polymer,1
+tartu_atr,infrared,silver fir resin,wax or natural resin,adhesive or coating,1
+tartu_atr,infrared,smalt,pigment or paint,crystalline,1
+tartu_atr,infrared,smalt in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,sodium carbonate,other crystalline,crystalline,1
+tartu_atr,infrared,sodium sulphate,other crystalline,crystalline,1
+tartu_atr,infrared,soybean oil,unmapped,unmapped,1
+tartu_atr,infrared,spinel blue,pigment or paint,crystalline,1
+tartu_atr,infrared,spinel green,pigment or paint,crystalline,1
+tartu_atr,infrared,spinel orange,pigment or paint,crystalline,1
+tartu_atr,infrared,spinel turquoise,pigment or paint,crystalline,1
+tartu_atr,infrared,spinel yellow,pigment or paint,crystalline,1
+tartu_atr,infrared,stand oil safflower,unmapped,unmapped,1
+tartu_atr,infrared,starch,other polymer,polymer,1
+tartu_atr,infrared,strontium yellow,pigment or paint,crystalline,1
+tartu_atr,infrared,strontium yellow in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,sucrose,unmapped,unmapped,1
+tartu_atr,infrared,sun yellow spinel,pigment or paint,crystalline,1
+tartu_atr,infrared,sunflower fatty acid,unmapped,unmapped,1
+tartu_atr,infrared,sunflower oil,unmapped,unmapped,1
+tartu_atr,infrared,talc,talc,crystalline,1
+tartu_atr,infrared,terra di sienna raw,pigment or paint,crystalline,1
+tartu_atr,infrared,titanium white,pigment or paint,crystalline,1
+tartu_atr,infrared,titanium white in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,toluene,unmapped,unmapped,1
+tartu_atr,infrared,triammonium citrate,unmapped,unmapped,1
+tartu_atr,infrared,tung oil,unmapped,unmapped,1
+tartu_atr,infrared,turpentine,unmapped,unmapped,1
+tartu_atr,infrared,ultramarine blue,pigment or paint,crystalline,1
+tartu_atr,infrared,ultramarine blue in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,ultramarine violet,pigment or paint,crystalline,1
+tartu_atr,infrared,vagone green earth,pigment or paint,crystalline,1
+tartu_atr,infrared,vagone green earth in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,venetian red,pigment or paint,crystalline,1
+tartu_atr,infrared,venetian red in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,verdigris,pigment or paint,crystalline,1
+tartu_atr,infrared,verdigris in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,vine black in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,viridian green,pigment or paint,crystalline,1
+tartu_atr,infrared,viridian green in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,viscose,cellulose,polymer,1
+tartu_atr,infrared,vivianite,pigment or paint,crystalline,1
+tartu_atr,infrared,walnut oil,unmapped,unmapped,1
+tartu_atr,infrared,white spirit,unmapped,unmapped,1
+tartu_atr,infrared,wool,"keratin (wool, hair, feather)",animal fibre and hide,1
+tartu_atr,infrared,yellow ochre,pigment or paint,crystalline,1
+tartu_atr,infrared,yellow ochre in linseed oil,mixture,pigment or paint,1
+tartu_atr,infrared,zinc white,pigment or paint,crystalline,1
+tartu_atr,infrared,zinc white in linseed oil,mixture,pigment or paint,1
 textile_fibres_kcl,infrared,"Acrylic fibre, PAN/AA/MA",other polymer,polymer,2
 textile_fibres_kcl,infrared,"Acrylic fibre, PAN/MA",other polymer,polymer,7
 textile_fibres_kcl,infrared,"Acrylic fibre, PAN/MMA/MA",other polymer,polymer,3
@@ -10717,7 +12089,7 @@ treat_polymers,raman,TPU,PU,polymer,7
 tyre_pyrolysis,tga,waste tyre rubber,tyre rubber,polymer,1
 uftir_tamu,infrared,ABS (ABS),ABS,polymer,24
 uftir_tamu,infrared,ASA (ASA),other polymer,polymer,12
-uftir_tamu,infrared,CPVC (CPVC),unmapped,polymer,24
+uftir_tamu,infrared,CPVC (CPVC),other polymer,polymer,24
 uftir_tamu,infrared,EVA (EVA 33%),other polymer,polymer,24
 uftir_tamu,infrared,EVA (EVA 40%),other polymer,polymer,12
 uftir_tamu,infrared,"EVA (EVA, 14% run1)",other polymer,polymer,12

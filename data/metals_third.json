@@ -1,0 +1,344 @@
+{
+ "tifemoal": {
+  "url": "https://www.repository.cam.ac.uk/items/9e6444b7-75db-4f9f-819f-ded31c76b9c1",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Andersson, Annie; Mellor, Rosie; Hogg, James; Cole, Hannah; Lampronti, Giulio; Church, Nicole; Houghton, Owain; Jones, Nick; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": "Research Data Supporting “Superlattice phase precipitation in Ti-Fe-Mo-Al alloys”"
+ },
+ "tinbzr_omega": {
+  "url": "https://www.repository.cam.ac.uk/items/c079d3cf-d571-41e8-a453-7684433283e8",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Pang, Edward; Pickering, Ed; Baik, Sung-Il; Seidman, David; Jones, NG",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting: \"The Effect of Zirconium on the Omega Phase in Ti 24Nb-[0-8]Zr (at.%) Alloys\""
+ },
+ "co_ta": {
+  "url": "https://www.repository.cam.ac.uk/items/c5509eb5-7fd4-4651-837e-b56fefd39d52",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Pek, Ming En; Hogg, James; Jones, Nicholas; Jackson, Paul; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": null
+ },
+ "co_csi": {
+  "url": "https://www.repository.cam.ac.uk/items/56e3b49e-0f9d-41bb-858b-78f7d5de0dbf",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Pek, Ming En; Hogg, James; Jan, Primož; Wise, George; Church, Nicole; Collins, David; Jackson, Paul; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting “The Effect of Carbon and Silicon Variation on the Microstructure and Mechanical Properties of a Cobalt-Based Superalloy”"
+ },
+ "co_carbide": {
+  "url": "https://www.repository.cam.ac.uk/items/66d6f8da-8c9a-410a-a5ce-2723a07f4cf2",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Moffat, James; Jones, Nick; Jackson, Paul; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": null
+ },
+ "toughmet3": {
+  "url": "https://www.repository.cam.ac.uk/items/2b52617b-bb16-443a-b8bd-0f93ddb7a39c",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Hogg, James; Miller, James; Pek, Ming En; Carpenter, Michael; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": null
+ },
+ "hea_alcu": {
+  "url": "https://www.repository.cam.ac.uk/items/eff03f74-a927-421f-aabc-66cc157c823e",
+  "licence_id": "CC-BY-2.0-UK",
+  "public_ok": true,
+  "quote": "Attribution 2.0 UK: England & Wales",
+  "authors": "Jones, N. G.; Izzo, R.; Mignanelli, P. M.; Christofidou, K. A.; Stone, H. J.",
+  "laboratory": "University of Cambridge",
+  "title": null
+ },
+ "hea_alcu_aged": {
+  "url": "https://www.repository.cam.ac.uk/items/a5235532-066a-4da5-b382-828fefc639c7",
+  "licence_id": "CC-BY-2.0-UK",
+  "public_ok": true,
+  "quote": "Attribution 2.0 UK: England & Wales",
+  "authors": "Pickering, E. J.; Stone, H. J.; Jones, N. G.",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting \"Fine-scale precipitation in the high-entropy alloy Al0.5CrFeCoNiCu\""
+ },
+ "ni_tcp": {
+  "url": "https://www.repository.cam.ac.uk/items/28b5f41e-689a-44e0-ba4a-65ef47431322",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+  "authors": "Wilson, Alison; Christofidou, KA; Evans, A; Hardy, MC; Stone, HJ",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting Comparison of Methods for Quantification of Topologically Close-Packed Phases in Ni-Based Superalloys"
+ },
+ "ni_alnb": {
+  "url": "https://www.repository.cam.ac.uk/items/a7081daa-6169-4c44-ab89-be3686943b6c",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Wise, George; Miller, James; Church, Nicole; Mignanelli, Paul; Hardy, Mark; Jones, Nicholas; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": "Research Data Supporting \"Microstructural Stability and Properties of New Nickel-Base Superalloys with Varying Aluminium : Niobium Ratio\""
+ },
+ "cmsx4_couple": {
+  "url": "https://www.repository.cam.ac.uk/items/628745b9-30b4-4c49-8dd3-9ea97fbb0506",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "McGregor, Megan; Clegg, William; Hancock, Matthew; Pallett, Lloyd",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting \"Examination of Ni-based superalloy/intermetallic diffusion couples containing multiphase regions\""
+ },
+ "in718_repair": {
+  "url": "https://www.repository.cam.ac.uk/items/0ef1e717-60b1-42a8-b711-7ddbe6c08835",
+  "licence_id": "CC-BY-ND-4.0",
+  "public_ok": false,
+  "quote": "Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)",
+  "authors": "Markanday, Jonathon; Conduit, Gareth; Conduit, Bryce; Pürstl, Julia; Christofidou, Katerina; Chechik, Lova; Baxter, Gavin; Heason, Christopher; Stone, Howard",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting \"Design of a Ni-based Superalloy for Laser Repair Applications using Probabilistic Neural Network Identification\""
+ },
+ "ti_co_beta": {
+  "url": "https://www.repository.cam.ac.uk/items/c4dd3e17-e713-4a07-8f95-29c8babfa10b",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Church, Nicole; Curtis, E; Wise, GJ; Jones, NG",
+  "laboratory": "University of Cambridge",
+  "title": "Research Data Supporting \"The effect of Co additions on the microstructure and mechanical properties of solute lean ⍺ + β Ti alloys\""
+ },
+ "ti_nb_au": {
+  "url": "https://www.repository.cam.ac.uk/items/cbdddfb4-5e1e-4c21-bdc0-bdeebc7dac2b",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Church, Nicole; Prasad, A; Jones, Nick",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting \"On the Design of Low Modulus Ti-Nb-Au Alloys for Biomedical Applications\""
+ },
+ "ti_nb_sn": {
+  "url": "https://www.repository.cam.ac.uk/items/97539883-20cc-4e4c-91ff-7a055fcbc536",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Church, Nicole; Talbot, Christian; Wise, George; Shah, Omar; Jones, Nick",
+  "laboratory": "University of Cambridge",
+  "title": "Research Data Supporting \"Development of Ultra-High Strength Ti-Nb-Sn Alloys Through Grain-Refinement by in situ Zener Pinning\""
+ },
+ "ti2448": {
+  "url": "https://www.repository.cam.ac.uk/items/6b10cf32-2616-4e65-aba3-a1750c20c020",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Attribution 4.0 International (CC BY 4.0)",
+  "authors": "Church, Nicole; Connor, Leigh; Jones, Nick",
+  "laboratory": "University of Cambridge",
+  "title": null
+ },
+ "niti_nb": {
+  "url": "https://www.repository.cam.ac.uk/items/09ad3a81-6ca3-4b74-8e25-1e1769dfa87b",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Reed, Oliver; Church, Nicole; Wise, George; Jones, Nick",
+  "laboratory": "University of Cambridge",
+  "title": "Research data supporting 'The Effect of Niobium on Wide-Hysteresis NiTi Shape Memory Alloys'"
+ },
+ "cu_ni_al": {
+  "url": "https://doi.org/10.15131/shef.data.12752705",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Katerina Christofidou; Calum G. Ferguson; Emma Hildyard; Alison Wilson; Nick Jones; Howard Stone",
+  "laboratory": "",
+  "title": null
+ },
+ "niti_annealed": {
+  "url": "https://doi.org/10.6084/m9.figshare.32684646",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Yuejie Hu; Chuanjie Wang; Haiyang Wang",
+  "laboratory": "",
+  "title": null
+ },
+ "mg_y_zr": {
+  "url": "https://doi.org/10.6084/m9.figshare.33439234",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Jibin K George; Michael Johanes; Jagadeesha Thimmaiah; manoj gupta",
+  "laboratory": "",
+  "title": null
+ },
+ "tinbtasn": {
+  "url": "https://zenodo.org/records/14983825",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Fojt, Jaroslav; Hybášek, Vojtěch; Jírů, Jitřenka; Voňavková, Ilona; Blahout, Tomáš; Vojtěch, Dalibor; Stoulil, Jan",
+  "laboratory": "Department of Metals and Corrosion Engineering, Faculty of Chemical Technology, University of Chemistry and Technology in Prague, Technicka 5, 166 28 Prague, Czech Republic",
+  "title": null
+ },
+ "mg_pd_pt": {
+  "url": "https://zenodo.org/records/21702907",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "cc-zero",
+  "authors": "Pęska, Magda; Dębski, Adam; Terlicka, Sylwia; Gierlotka, Wojciech; Sypien, Anna; Gasior, Wladyslaw; Černý, Radovan; Polanski, Marek",
+  "laboratory": "Military University of Technology in Warsaw",
+  "title": null
+ },
+ "alsi10mg_ecap": {
+  "url": "https://zenodo.org/records/10802223",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Snopiński, Przemysław",
+  "laboratory": "",
+  "title": null
+ },
+ "film304": {
+  "url": "https://zenodo.org/records/17577839",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Pechoušek, Jiří",
+  "laboratory": "Palacký University Olomouc",
+  "title": null
+ },
+ "cr_mo_si": {
+  "url": "https://zenodo.org/records/22180067",
+  "licence_id": "CC-BY-SA-4.0",
+  "public_ok": true,
+  "quote": "cc-by-sa-4.0",
+  "authors": "Ramdoss, Sri; Larrieu, Julie; Dortmund, Mareike; Schliephake, Daniel; Falcão, Gabriely; Radi, Amin; Tucker, Victoria; Gludovatz, Bernd; Eggeler, Yolita M.; Albe, Karsten; Schwaiger, Ruth; Heilmaier, Martin; Kauffmann, Alexander",
+  "laboratory": "Karlsruhe Institute of Technology",
+  "title": null
+ },
+ "altinb_rcca": {
+  "url": "https://zenodo.org/records/13834660",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Kozlík, Jiří",
+  "laboratory": "Charles University",
+  "title": null
+ },
+ "cr_nb_ti_zr_grad": {
+  "url": "https://zenodo.org/records/17303597",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Knapek, Michal",
+  "laboratory": "Charles University",
+  "title": null
+ },
+ "ti_near_alpha": {
+  "url": "https://zenodo.org/records/15295442",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "cc-zero",
+  "authors": "Kuczyńska-Zemła, Donata; Marco de Lucas, Maria del Carmen; Lavisse, Luc; Zemła, Marcin Roland; Herbst, Frederic; Pacorel, Victor; Kwaśniak, Piotr",
+  "laboratory": "Cardinal Stefan Wyszynski University in Warsaw",
+  "title": null
+ },
+ "fe_la_b": {
+  "url": "https://zenodo.org/records/22119793",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "cc-by-4.0",
+  "authors": "Raorane, Chaitany Jayprakash",
+  "laboratory": "",
+  "title": null
+ },
+ "kit_noble": {
+  "url": "https://radar.kit.edu/radar/en/dataset/FUDQNqUMDFCwcEYC",
+  "licence_id": "CC-BY-SA-4.0",
+  "public_ok": true,
+  "quote": "cc-by-sa-4.0",
+  "authors": "Drescher, S.; Seils, S.; Boll, T.; Kauffmann, A.; Heilmaier, M.; Freudenberger, J.",
+  "laboratory": "Karlsruhe Institute of Technology",
+  "title": "Research data from \"Solid solution strengthening in single-phase Au-Cu-Ni-Pd-Pt-based high-entropy alloys\""
+ },
+ "kit_mo_cr": {
+  "url": "https://radar.kit.edu/radar/en/dataset/chztmmk3ahbjr669",
+  "licence_id": "CC-BY-SA-4.0",
+  "public_ok": true,
+  "quote": "cc-by-sa-4.0",
+  "authors": "Hinrichs, Frauke; Winkens, Georg; Kramer, Lena Katharina; Falcão, Gabriely; Hahn, Ewa M.; Schliephake, Daniel; Eusterholz, Michael Konrad; Sen, Sandipan; Galetz, Mathias Christian; Inui, Haruyuki; Kauffmann, Alexander; Heilmaier, Martin",
+  "laboratory": "Karlsruhe Institute of Technology",
+  "title": "Data from \"Overcoming barriers for high temperature alloys: oxidation and ductility\" revised"
+ },
+ "sn_ag_ht": {
+  "url": "https://doi.org/10.17632/c9p5wttk22.1",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: CC BY 4.0.",
+  "authors": "Shanthi Bhavan, Jayesh",
+  "laboratory": "",
+  "title": "High Temperature XRD results for Sn-Ag solder alloy"
+ },
+ "co_ept": {
+  "url": "https://doi.org/10.17632/9ydzkrht8v.1",
+  "licence_id": "CC-BY-NC-3.0",
+  "public_ok": false,
+  "quote": "DataCite record of the DOI: CC BY-NC 3.0",
+  "authors": "Pan, Long",
+  "laboratory": "",
+  "title": "Data for: Effects of electropulsing treatment on residual stresses of high elastic cobalt-base alloy ISO 5832-7"
+ },
+ "mg_1ca": {
+  "url": "https://doi.org/10.17632/ccrp8sc3sj.1",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: CC BY 4.0.",
+  "authors": "Parfenov, Evgeny",
+  "laboratory": "",
+  "title": "Microstructure effects on corrosion behaviour of Mg-1Ca alloy in Ringer's solution"
+ },
+ "nab_coating": {
+  "url": "https://doi.org/10.17632/k3kxy2sh3y.2",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: CC BY 4.0.",
+  "authors": "Guo, Chun; Lin, Qingcheng; Hu, Ruizhang; Huang, Guangcan; Ying, Meng; Zhang, Xinyu; Ding, Fengjuan",
+  "laboratory": "",
+  "title": "Microstructures and Properties of Nickel-Aluminum-Bronze Coating by Laser Wire Additive Manufacturing"
+ },
+ "cu_al_be_gd": {
+  "url": "https://doi.org/10.17632/nn57h27km4.1",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: CC BY 4.0.",
+  "authors": "SM, Murigendrappa",
+  "laboratory": "",
+  "title": "Data for: Influence of Gd on the Microstructure, Mechanical and Shape Memory properties of Cu-Al-Be Polycrystalline shape memory alloy"
+ },
+ "fe_3si": {
+  "url": "https://doi.org/10.17632/d24fmr56db.1",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: CC BY 4.0.",
+  "authors": "Moura, Caio; Galvis, Andres; Sollero, Paulo",
+  "laboratory": "",
+  "title": "Fe-3%Si cold-rolled silicon steel data: EBSD, tensile test, and X-ray diffraction."
+ },
+ "ss316l_worked": {
+  "url": "https://doi.org/10.17632/trn635ktjv.2",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: CC BY 4.0.",
+  "authors": "Siqueira, Guilherme; Renzetti, Reny; Teixeira, Ricardo; Henriques, Andréia",
+  "laboratory": "",
+  "title": "Detailed Structural and Microstructural Characterization by X-ray Powder Diffraction of AISI 316L Austenitic Stainless Steel under Different Cold-Working Conditions"
+ }
+}

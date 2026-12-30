@@ -48,6 +48,8 @@ def table():
     d = d.set_index("record_id")
     d.update(metals[["method", "specimen", "basis"]])
     for k in SETS:
+        if not (RAW / "handover" / k / "diffraction_type.csv").exists():  # nothing said beyond the record itself
+            continue
         h = pd.read_csv(RAW / "handover" / k / "diffraction_type.csv").set_index("record_id")
         if "method" not in h:
             h = h.assign(method=h.diffraction_type, specimen="not stated", basis="read from the deposit by the inorganics scripts")

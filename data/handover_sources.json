@@ -5625,5 +5625,1618 @@
   "source_id": "batt_antifluorite",
   "title": "Data underlying the publication: Compositional flexibility in irreducible antifluorite electrolytes for next generation battery anodes",
   "url": "https://doi.org/10.4121/fcb46e92-06cd-4241-a97b-3390d6dc1f70.v1"
+ },
+ "adh_morin_cave": {
+  "authors": [
+   "Alessandro Aleo",
+   "Marcel Bradtmöller",
+   "Rivka Chasan",
+   "Myrto  Despotopoulou",
+   "Jesus Antonio Gonzalez Gomez",
+   "Paul Kozowyk",
+   "Luis Gómez Fernández",
+   "Fernando Rodríguez",
+   "G.H.J. (Geeske) Langejans"
+  ],
+  "laboratory": "TU Delft and University of Cantabria",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "4TU.ResearchData record: \"CC BY 4.0\" (https://creativecommons.org/licenses/by/4.0/)",
+  "same_laboratory": [
+   "adh_paleo_tga"
+  ],
+  "set": "soft_materials_7",
+  "title": "Raw data of molecular analyses (SEM-EDX, ATR-FTIR, Raman, and GC-MS) of adhesive residues from Morín Cave (Spain)",
+  "url": "https://doi.org/10.4121/fc28fa90-cba2-485a-9221-033be73a0e04"
+ },
+ "coating_latex_dsc": {
+  "authors": [
+   "Riccardo Biella",
+   "Santiago J. Garcia"
+  ],
+  "laboratory": "TU Delft",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "4TU.ResearchData record: \"CC BY 4.0\" (https://creativecommons.org/licenses/by/4.0/)",
+  "same_laboratory": [],
+  "set": "soft_materials_7",
+  "title": "Rheological and Calorimetric measurements of a latex waterborne coating",
+  "url": "https://doi.org/10.4121/622a18aa-6712-459e-b4e5-0c66bc98cfdd"
+ },
+ "bitumen_vienna": {
+  "authors": [
+   "Mortier, Lucas",
+   "Werkovits, Stefan",
+   "Hingerl, Kurt",
+   "Dabrowska, Alicja",
+   "Stüwe, Sophie",
+   "Mirwald, Johannes",
+   "Lendl, Bernhard",
+   "Hofko, Bernhard",
+   "Grothe, Hinrich"
+  ],
+  "laboratory": "TU Wien",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Bitumen Refractive Index and ATR-FTIR baseline correction (dataset)",
+  "url": "https://doi.org/10.48436/8fga8-q5257"
+ },
+ "collagen_des": {
+  "authors": [
+   "Davis, Stefan",
+   "Wise, Will",
+   "Abbott, Andrew",
+   "Bevan, Francesca",
+   "Paul, Gordon",
+   "Prasad, Kamalesh"
+  ],
+  "laboratory": "University of Northampton and University of Leicester",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "same_laboratory": [
+   "leather_zeolite"
+  ],
+  "set": "soft_materials_next",
+  "title": "Formation of a modified collagenic biomaterial using deep eutectic solvents",
+  "url": "https://doi.org/10.24339/4620715c-398f-4454-b6d2-f9da10afa12a"
+ },
+ "leather_zeolite": {
+  "authors": [
+   "Davis, Stefan",
+   "Wise, Will",
+   "Hendriksen, Wouter",
+   "Von Behr, Dirick",
+   "Zhang , Ethan ",
+   "Prabakar, Sujay"
+  ],
+  "laboratory": "University of Northampton and New Zealand partners",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "same_laboratory": [
+   "collagen_des"
+  ],
+  "set": "soft_materials_next",
+  "title": "Zeolites as Sustainable Alternatives to Traditional Tanning Chemistries",
+  "url": "https://doi.org/10.24339/3ffe0d06-04ba-415d-82c7-27b15f93c3eb"
+ },
+ "lignin_birch": {
+  "authors": [
+   "Gosecki, Mateusz",
+   "Bojda, Joanna",
+   "Urbaniak, Malgorzata",
+   "Goseckaa, Monika",
+   "Marzec, Anna",
+   "Bąk-Sypień, Irena"
+  ],
+  "laboratory": "Polish Academy of Sciences, Lodz",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "All Birch Bark Recyclable Composite Rubber",
+  "url": "https://doi.org/10.5281/zenodo.15189191"
+ },
+ "nbr_standrews": {
+  "authors": [
+   "Lozano Perez, Alejandra Sophia",
+   "Marcial Hernandez, Raymundo",
+   "Sampathkumar, Harini ",
+   "Emenike, Oluchi ",
+   "Pancholi, Ketan ",
+   "Dawson, Daniel",
+   "Brodie, Claire N. ",
+   "Kumar, Amit"
+  ],
+  "laboratory": "University of St Andrews",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Chemical Upcycling of Nitrile Butadiene Rubbers to Polyamines and Polyols by Chemoselective Catalytic Hydrogenation (dataset)",
+  "url": "https://doi.org/10.17630/1055803e-69dd-42f1-a3e0-d0fdd75983a1"
+ },
+ "paint_boglosa": {
+  "authors": [
+   "Canosa, Elyse",
+   "Berg, Helena",
+   "Jagare, Kajsa",
+   "Hansson, Ann-Sofie"
+  ],
+  "laboratory": "Swedish National Heritage Board",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [
+   "paint_kiruna",
+   "adh_prisma",
+   "lacquer_nitrocellulose",
+   "wood_medieval",
+   "leather_vasa2"
+  ],
+  "set": "soft_materials_next",
+  "title": "XRF, FTIR, SEM-EDS and microscopy data from the project 'Boglösa church door', RAÄ-2025-0134",
+  "url": "https://doi.org/10.5281/zenodo.18350876"
+ },
+ "paint_kiruna": {
+  "authors": [
+   "Canosa, Elyse",
+   "Hinrichs Degerblad, Kathrin"
+  ],
+  "laboratory": "Swedish National Heritage Board",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [
+   "paint_boglosa",
+   "adh_prisma",
+   "lacquer_nitrocellulose",
+   "wood_medieval",
+   "leather_vasa2"
+  ],
+  "set": "soft_materials_next",
+  "title": "FORS, FTIR, SEM-EDS and microscopy data from the project \"Moving of the alter painting in Kiruna church\", project identifier RAÄ-2023-2199",
+  "url": "https://doi.org/10.5281/zenodo.18432054"
+ },
+ "pmc_10104313": {
+  "authors": [
+   "Kumar A",
+   "Choudhary R",
+   "Kumar A"
+  ],
+  "laboratory": "Indian Institute of Technology Guwahati",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC10104313: \"license_code\": \"CC BY\"",
+  "same_laboratory": [
+   "pmc_7959347",
+   "pmc_8376042"
+  ],
+  "set": "soft_materials_next",
+  "title": "Storage stability performance of composite modified asphalt with scrap non-tire automotive rubber, waste plastic pyrolytic oil and sulfur (PLoS One. 2023 Apr 14;18(4):e0284473.)",
+  "url": "https://doi.org/10.1371/journal.pone.0284473"
+ },
+ "pmc_10761815": {
+  "authors": [
+   "Eluu SC",
+   "Obayemi JD",
+   "Salifu AA",
+   "Yiporo D",
+   "Oko AO",
+   "Aina T",
+   "Oparah JC",
+   "Ezeala CC",
+   "Etinosa PO",
+   "Ugwu CM",
+   "Esimone CO",
+   "Soboyejo WO"
+  ],
+  "laboratory": "Nnamdi Azikiwe University and Worcester Polytechnic Institute",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC10761815: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "In-vivo studies of targeted and localized cancer drug release from microporous poly-di-methyl-siloxane (PDMS) devices for the treatment of triple negative breast cancer (Sci Rep. 2024 Jan 2;14:31.)",
+  "url": "https://doi.org/10.1038/s41598-023-50656-6"
+ },
+ "pmc_10904857": {
+  "authors": [
+   "Hu Z",
+   "Chen Z",
+   "Meng F",
+   "Zhang Y",
+   "Jia Y",
+   "Fei H",
+   "Li S",
+   "Yuan X"
+  ],
+  "laboratory": "Jiangsu University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC10904857: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Novel hydrophobic butyl rubber damping composites modified with bio-based PF/DBA via the construction of a three-dimensional network (Sci Rep. 2024 Feb 29;14:5007.)",
+  "url": "https://doi.org/10.1038/s41598-024-55823-x"
+ },
+ "pmc_11624205": {
+  "authors": [
+   "Qin S",
+   "Yang P",
+   "Liu Z",
+   "Hu J",
+   "Li N",
+   "Ding L",
+   "Chen X"
+  ],
+  "laboratory": "Beijing Institute of Nanoenergy and Nanosystems",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC11624205: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Triboelectric sensor with ultra-wide linear range based on water-containing elastomer and ion-rich interface (Nat Commun. 2024 Dec 6;15:10640.)",
+  "url": "https://doi.org/10.1038/s41467-024-54980-x"
+ },
+ "pmc_12396728": {
+  "authors": [
+   "Jin Y",
+   "Wu H",
+   "Huo S",
+   "Chen S",
+   "Shen L",
+   "Di H",
+   "Du L",
+   "Li P"
+  ],
+  "laboratory": "Shanxi Agricultural University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC12396728: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Mg²⁺-modified corncob biochar and natural zeolite significantly enhanced simultaneous N and P recovery from livestock wastewater (PLoS One. 2025 Aug 29;20(8):e0331575.)",
+  "url": "https://doi.org/10.1371/journal.pone.0331575"
+ },
+ "pmc_12526432": {
+  "authors": [
+   "Guo J",
+   "Liu W",
+   "Shi T",
+   "Shi W",
+   "Wu F",
+   "Xie Y"
+  ],
+  "laboratory": "Moutai Institute",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC12526432: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Iron -Doped Mesoporous Nano-Sludge Biochar via Ball Milling for 3D Electro-Fenton Degradation of Brewery Wastewater (Nanomaterials (Basel). 2025 Oct 7;15(19):1530.)",
+  "url": "https://doi.org/10.3390/nano15191530"
+ },
+ "pmc_12541047": {
+  "authors": [
+   "Ji T",
+   "Ren S",
+   "Yang Y",
+   "Jiang G",
+   "Crescenzo GV",
+   "Scott SS",
+   "Kim Y",
+   "Williams ASR",
+   "Rumscheidt J",
+   "Stolar M",
+   "Berlinguette CP"
+  ],
+  "laboratory": "The University of British Columbia",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC12541047: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Low-emission cement clinker precursor production, enabled by electrolytic extraction of calcium from waste cement (Nat Commun. 2025 Oct 21;16:9302.)",
+  "url": "https://doi.org/10.1038/s41467-025-64339-5"
+ },
+ "pmc_12820368": {
+  "authors": [
+   "Mirhosseini MM",
+   "Khordad R"
+  ],
+  "laboratory": "Yasouj University",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC12820368: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "How the reactive additives influence the physico-chemical properties of casting polyurethane elastomers (Sci Rep. 2025 Dec 17;16:2482.)",
+  "url": "https://doi.org/10.1038/s41598-025-32349-4"
+ },
+ "pmc_13186944": {
+  "authors": [
+   "Liu X",
+   "Wen J",
+   "Xu R",
+   "Huang M",
+   "Huang J",
+   "Lin W",
+   "Luo M",
+   "Bohm S",
+   "Snyder GJ",
+   "Lin Y"
+  ],
+  "laboratory": "Fujian Institute of Research on the Structure of Matter",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC13186944: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Flexible rubber with metal-like thermal conductivity achieved via hydrogen bonding engineering (Nat Commun. 2026 Mar 24;17:4480.)",
+  "url": "https://doi.org/10.1038/s41467-026-71056-0"
+ },
+ "pmc_13323342": {
+  "authors": [
+   "Li X",
+   "Xiao C",
+   "Izutsu H",
+   "Urakawa O",
+   "Inoue T",
+   "Kobayashi Y",
+   "Yamaguchi H"
+  ],
+  "laboratory": "The University of Osaka",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC13323342: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Toughening elastomer via sequentially activated multi-pathway energy dissipation (Nat Commun. 2026 Jul 1;17:5452.)",
+  "url": "https://doi.org/10.1038/s41467-026-74148-z"
+ },
+ "pmc_13372181": {
+  "authors": [
+   "Zhang Y",
+   "Cui Y",
+   "Guo S",
+   "Li Z"
+  ],
+  "laboratory": "Inner Mongolia University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC13372181: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Aging-induced multi-scale study on the interfacial adhesion mechanism of steel slag and RAP recycled asphalt mixtures (PLoS One. 2026 Jul 15;21(7):e0350936.)",
+  "url": "https://doi.org/10.1371/journal.pone.0350936"
+ },
+ "pmc_13396522": {
+  "authors": [
+   "Zhou H",
+   "Xu H",
+   "Zhao L",
+   "Wu Y",
+   "Ren M",
+   "Wang C",
+   "Wang L",
+   "Shen G",
+   "Bian H",
+   "Xia L",
+   "Chen Q"
+  ],
+  "laboratory": "Shanghai Jiao Tong University",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC13396522: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Mineralization-based biochar unlocks sustainable restoration of soda saline-alkaline farmlands (Nat Commun. 2026 Apr 22;17:7125.)",
+  "url": "https://doi.org/10.1038/s41467-026-72051-1"
+ },
+ "pmc_13469936": {
+  "authors": [
+   "Zhao J",
+   "Yang W",
+   "Fan Y",
+   "Chang Z",
+   "Zhou H"
+  ],
+  "laboratory": "Nanjing University",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC13469936: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Metal–organic framework glass enables durable sodium-ion storage for hard carbon negative electrodes (Nat Commun. 2026 Jul 3;17:8287.)",
+  "url": "https://doi.org/10.1038/s41467-026-75060-2"
+ },
+ "pmc_13728177": {
+  "authors": [
+   "Hu Y",
+   "Ren W",
+   "Wang M",
+   "Xu Z",
+   "Zhu Y"
+  ],
+  "laboratory": "Northeastern University, Shenyang",
+  "licence_id": "CC-BY-NC-ND-4.0",
+  "public_ok": false,
+  "quote": "PubMed Central open-access record PMC13728177: \"license_code\": \"CC BY-NC-ND\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Selective radical pathways on defect-engineered electrophilic biochar for sustainable water purification (Nat Commun. 2026 Oct 5;17:11354.)",
+  "url": "https://doi.org/10.1038/s41467-026-78421-z"
+ },
+ "pmc_13765172": {
+  "authors": [
+   "Rivadeneira DA",
+   "Robles Carrillo NM",
+   "Rivilla Cueva B",
+   "Velalcázar-Rhea C",
+   "Romero M"
+  ],
+  "laboratory": "Instituto de Investigacion Geologico y Energetico, Quito",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC13765172: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Valorization of the Organic Fraction of Municipal Solid Waste (OFMSW): Biochar Production, Activation, and Characterization for Hexavalent Chromium Adsorption (Molecules. 2026 Oct 29;31(21):3912.)",
+  "url": "https://doi.org/10.3390/molecules31213912"
+ },
+ "pmc_13838207": {
+  "authors": [
+   "Feng P",
+   "Liang C",
+   "Li H",
+   "Wang Z",
+   "Wang C",
+   "Mu W",
+   "Su Y"
+  ],
+  "laboratory": "Henan Agricultural University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC13838207: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Interfacial thermodynamics, AFM pull-off response, and high-temperature rheology of enzymatic hydrolysis lignin–MDI-modified asphalt binders (PLoS One. 2026 Dec 4;21(12):e0363534.)",
+  "url": "https://doi.org/10.1371/journal.pone.0363534"
+ },
+ "pmc_13899472": {
+  "authors": [
+   "Zheng L",
+   "Wang H",
+   "Ai Y",
+   "Zhou Y",
+   "Li F"
+  ],
+  "laboratory": "North China University of Science and Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC13899472: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Degradation of butyl xanthate via peroxydisulfate activation using a magnetic CoFe2O4/chestnut shell biochar composite catalyst (Commun Chem. 2026 Sep 19;9:424.)",
+  "url": "https://doi.org/10.1038/s42004-026-02208-y"
+ },
+ "pmc_7959347": {
+  "authors": [
+   "Kumar A",
+   "Choudhary R",
+   "Kumar A"
+  ],
+  "laboratory": "Indian Institute of Technology Guwahati",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC7959347: \"license_code\": \"CC BY\"",
+  "same_laboratory": [
+   "pmc_8376042",
+   "pmc_10104313"
+  ],
+  "set": "soft_materials_next",
+  "title": "Characterization of thermal storage stability of waste plastic pyrolytic char modified asphalt binders with sulfur (PLoS One. 2021 Mar 15;16(3):e0248465.)",
+  "url": "https://doi.org/10.1371/journal.pone.0248465"
+ },
+ "pmc_8376042": {
+  "authors": [
+   "Kumar A",
+   "Choudhary R",
+   "Kumar A"
+  ],
+  "laboratory": "Indian Institute of Technology Guwahati",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC8376042: \"license_code\": \"CC BY\"",
+  "same_laboratory": [
+   "pmc_7959347",
+   "pmc_10104313"
+  ],
+  "set": "soft_materials_next",
+  "title": "Aging characteristics of asphalt binders modified with waste tire and plastic pyrolytic chars (PLoS One. 2021 Aug 19;16(8):e0256030.)",
+  "url": "https://doi.org/10.1371/journal.pone.0256030"
+ },
+ "pmc_8539077": {
+  "authors": [
+   "Tokhadzé N",
+   "Chennell P",
+   "Pereira B",
+   "Mailhot-Jensen B",
+   "Sautou V"
+  ],
+  "laboratory": "Universite Clermont Auvergne",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC8539077: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Critical Drug Loss Induced by Silicone and Polyurethane Implantable Catheters in a Simulated Infusion Setup with Three Model Drugs (Pharmaceutics. 2021 Oct 16;13(10):1709.)",
+  "url": "https://doi.org/10.3390/pharmaceutics13101709"
+ },
+ "pmc_9824361": {
+  "authors": [
+   "Lee J",
+   "Ireland L",
+   "Townsend JH",
+   "Ormsby B",
+   "Bartoletti A",
+   "Cane D",
+   "Da Ros S",
+   "King R",
+   "Del Gaudio I",
+   "Curran K"
+  ],
+  "laboratory": "University College London and Tate",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "PubMed Central open-access record PMC9824361: \"license_code\": \"CC BY\"",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Exploring the Materials and Condition of 20th-Century Dolls in Zoe Leonard’s Mouth Open, Teeth Showing 2000 (Polymers (Basel). 2022 Dec 22;15(1):34.)",
+  "url": "https://doi.org/10.3390/polym15010034"
+ },
+ "rubber_mullins": {
+  "authors": [
+   "Bakar, Mohamed",
+   "Sola-Wdowska, Marta",
+   "Przybyłek, Małgorzata",
+   "Białkowska, Anita",
+   "Zarzyka, Iwona",
+   "Hanulikova, Barbora",
+   "Masar, Milan"
+  ],
+  "laboratory": "Polish group with Tomas Bata University in Zlin",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Raw data for Investigation of Combined Aging and Mullins Stress Softening of Rubber Nanocomposites",
+  "url": "https://doi.org/10.5281/zenodo.13912495"
+ },
+ "rubber_nr_cellulose": {
+  "authors": [
+   "Dobrovská, Jana",
+   "Skalková, Petra",
+   "Iudina, Elizaveta",
+   "Holešová, Sylva",
+   "Kawuloková, Monika",
+   "Janík, Róbert"
+  ],
+  "laboratory": "VSB - Technical University of Ostrava",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "Thermodynamic and multi-step kinetic analysis of slow pyrolysis of natural rubber–silanized cellulose composites with 30–50 phr filler content",
+  "url": "https://doi.org/10.5281/zenodo.16939440"
+ },
+ "tapes_electrical": {
+  "authors": [
+   "Shekhar, Shashi",
+   "Ahirwar, Neha",
+   "Singla, Anu"
+  ],
+  "laboratory": "Bundelkhand University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "soft_materials_next",
+  "title": "IR Spectra of Adhesives and Backings of Electrical Tapes",
+  "url": "https://doi.org/10.5281/zenodo.17495977"
+ },
+ "semi_gan_graphene": {
+  "authors": "Kostka, Marek; Mach, Jindrich; Bartošík, Miroslav; Nezval, David; Konečný, Martin; Mikerásek, Vojtěch; Supalová, Linda; Piastek, Jakub; Šikola, Tomáš",
+  "laboratory": "Brno University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_3",
+  "title": "Supported data for manuscript \"Graphene Enhanced Resonant Raman Spectroscopy of Gallium Nitride Nanocrystals\"",
+  "url": "https://doi.org/10.5281/zenodo.15343763"
+ },
+ "semi_gan_nw_schottky": {
+  "authors": "Szymon, Radoslaw; Wyskiel, Michal; Sobanska, Marta; Zak, Andrzej; Zytkiewicz, Zbigniew; Zielony, Eunika",
+  "laboratory": "Wroclaw",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [
+   "semi_gan_nw_tio2"
+  ],
+  "set": "inorganics_3",
+  "title": "RAW DATA - Nanowire GaN Schottky Junction for Electrical Defect Spectroscopy",
+  "url": "https://doi.org/10.5281/zenodo.25328591"
+ },
+ "semi_gan_nw_tio2": {
+  "authors": "Szewczyk, Jakub; Szymon, Radoslaw",
+  "laboratory": "Wroclaw",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [
+   "semi_gan_nw_schottky"
+  ],
+  "set": "inorganics_3",
+  "title": "RAW DATA - GaN nanowires with TiO2 shell and polydopamine coating as durable photoanodes for photocatalytic oxidation",
+  "url": "https://doi.org/10.5281/zenodo.21293362"
+ },
+ "tartu_atr": {
+  "authors": [
+   "University of Tartu, Institute of Chemistry"
+  ],
+  "laboratory": "University of Tartu",
+  "licence_id": "not stated",
+  "public_ok": false,
+  "quote": "none stated; the site asks users to cite Analytical and Bioanalytical Chemistry 2016, 408, 3373-3379",
+  "same_laboratory": [],
+  "set": "tartu_atr",
+  "title": "ATR-FT-IR spectral collection of conservation materials in the extended region of 4000-80 cm-1 (traced from the plots on the site)",
+  "url": "https://spectra.chem.ut.ee/"
+ },
+ "batt_agh_cell": {
+  "authors": "Milewska, Anna; Wolczko, Marta",
+  "laboratory": "AGH University of Krakow (Milewska)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Experimental dataset on the structural changes during cell cycling and overall electrochemical performance of a synthesized alluaudite sodium iron sulfate cathode material",
+  "url": "https://doi.org/10.58032/agh/miahcw"
+ },
+ "batt_biochar16_tga": {
+  "authors": "Nathan Howell",
+  "laboratory": "biochar TGA deposit",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Figshare/DataCite record: licence ['cc-by-4.0']",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Thermogravimetric analysis (TGA) original data files, biochar samples 1-16",
+  "url": "https://doi.org/10.6084/m9.figshare.25513396.v1"
+ },
+ "batt_biochar_arundo": {
+  "authors": "Malucelli, Giulio",
+  "laboratory": "biochar authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raman Spectrum Dataset for Biochar derived from the pyrolysis of Arundo Donax performed at 550°C_Spoke11_WP6_Task6.1_MOST",
+  "url": "https://doi.org/10.5281/zenodo.14760446"
+ },
+ "batt_biochar_gd": {
+  "authors": "Krzysztof Cendrowski",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "TGE results for biochar and recycled concrete fines",
+  "url": "https://doi.org/10.34808/5c5t-ea28"
+ },
+ "batt_biochar_pap_ftir": {
+  "authors": "AUTH, Zoi Terzopoulou",
+  "laboratory": "Aristotle University of Thessaloniki (Papadopoulou)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "FTIR of bioachar pyrolysis Data from the results published in Papadopoulou, K., Klonos, P. A., Kyritsis, A., Tarani, E., Chrissafis, K., Mašek, O., ... & Bikiaris, D. N. (2025). Synthesis and characterization of PLA/biochar bio-composites containing different biochar types and content. Polymers, 17(3), 263. https://doi.org/10.3390/polym17030263",
+  "url": "https://doi.org/10.5281/zenodo.15968135"
+ },
+ "batt_biochar_pap_ftir3": {
+  "authors": "AUTH, Zoi Terzopoulou",
+  "laboratory": "Aristotle University of Thessaloniki (Papadopoulou)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "FTIR Data from the publication Papadopoulou, K., Ainali, N. M., Mašek, O., & Bikiaris, D. N. (2024). Biochar as a UV Stabilizer: Its Impact on the Photostability of Poly (butylene succinate) Biocomposites. Polymers, 16(21), 3080. https://doi.org/10.3390/polym16213080",
+  "url": "https://doi.org/10.5281/zenodo.15969268"
+ },
+ "batt_biochar_pap_tga2": {
+  "authors": "AUTH, Zoi Terzopoulou",
+  "laboratory": "Aristotle University of Thessaloniki (Papadopoulou)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "TGA Data from the results published in Papadopoulou, K., Tarani, E., Ainali, N. M., Chrissafis, K., Wurzer, C., Mašek, O., & Bikiaris, D. N. (2023). The effect of biochar addition on thermal stability and decomposition mechanism of poly (butylene succinate) bionanocomposites. Molecules, 28(14), 5330.",
+  "url": "https://doi.org/10.5281/zenodo.15969000"
+ },
+ "batt_biochar_pap_xrd2": {
+  "authors": "AUTH, Zoi Terzopoulou",
+  "laboratory": "Aristotle University of Thessaloniki (Papadopoulou)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "XRD Data from the results published in Papadopoulou, K., Klonos, P. A., Kyritsis, A., Mašek, O., Wurzer, C., Tsachouridis, K., ... & Bikiaris, D. N. (2023). Synthesis and study of fully biodegradable composites based on poly (butylene succinate) and biochar. Polymers, 15(4), 1049. https://doi.org/10.3390/polym15041049",
+  "url": "https://doi.org/10.5281/zenodo.15968890"
+ },
+ "batt_biochar_tobacco": {
+  "authors": "he, shuyang",
+  "laboratory": "Kunming",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Experimental Data for CO₂ Adsorption on Tobacco-Stalk-Derived Porous Biochar",
+  "url": "https://doi.org/10.5281/zenodo.25058013"
+ },
+ "batt_blackmass_gd": {
+  "authors": "Marta Dorota Kowalkińska",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Experimental data related to size-fractionated black mass from spent lithium-ion batteries for catalytic peroxymonosulfate activation",
+  "url": "https://doi.org/10.34808/dqcd-xh28"
+ },
+ "batt_graphite_stage": {
+  "authors": "Okabe, Jugo; Lindbergh, Göran; Furo, Istvan",
+  "laboratory": "graphite staging authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Sparse Dynamic and Dense Immobile States of Li-ions in Graphite Staging as Seen by 7Li NMR Relaxation",
+  "url": "https://doi.org/10.5281/zenodo.22254386"
+ },
+ "batt_lirich_src": {
+  "authors": "Yong Yang; Yuqi Wu; Fucheng Ren; Cheng Li; Chuanjing Xu; Huanran Wang; Jianrong Lin; Hanyan Wu; Qin Wang; Yiming Zou; Weidong Zhang; Guozhen Wei; Hongxin Lin; Ying Lin; Zhenyu Wang; Zhengliang Gong",
+  "laboratory": "lithium-rich cathode authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Figshare/DataCite record: licence ['cc-by-4.0']",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Interplay between oxygen redox and interfacial stability of Li-rich positive electrodes in sulfide-based all-solid-state batteries",
+  "url": "https://doi.org/10.6084/m9.figshare.29834927.v1"
+ },
+ "batt_naion_96": {
+  "authors": "McCalla, Eric",
+  "laboratory": "McGill University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "X-ray diffraction data of 96 Na-ion cathodes both before and after accelerated aging.",
+  "url": "https://doi.org/10.5281/zenodo.14947576"
+ },
+ "batt_nbmow": {
+  "authors": "McCalla, Eric",
+  "laboratory": "McGill University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Dataset for \"The Role of Mo in Promoting Large Niobate Crystals for Li-ion Battery Anodes\"",
+  "url": "https://doi.org/10.5281/zenodo.22966270"
+ },
+ "batt_porous_carbon": {
+  "authors": "Xuecheng Chen",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raman spectra of  PCMCA-X (potassium citrate derived porous carbon materials obtained at various temperatures of carbonization)",
+  "url": "https://doi.org/10.34808/j4t7-pc02"
+ },
+ "batt_teacarbon": {
+  "authors": "Rajaramanan, Tharmakularasa; Haritharan, Harini; Chetty, Raghuram; Batabyal, Sudip Kumar; Senthilnanthanan, Meena; Ravirajan, Punniamoorthy; Velauthapillai, Dhayalan",
+  "laboratory": "biomass carbon authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Biomass-derived Activated Carbon as a Low-Cost Multifunctional Electrode for Dye-Sensitized Solar Cells, Hydrovoltaic Generators, and Supercapacitors",
+  "url": "https://doi.org/10.5281/zenodo.23924407"
+ },
+ "batt_textile_carbon": {
+  "authors": "Bury, Marcelina",
+  "laboratory": "AGH University of Krakow",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC0 1.0\" (http://creativecommons.org/publicdomain/zero/1.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Study of the physicochemical properties and sorption capacity of carbons produced from textile waste in the pyrolysis process",
+  "url": "https://doi.org/10.58032/agh/i3eyqq"
+ },
+ "batt_v2o5_gd_dsc_in": {
+  "authors": "Marta Prześniak-Welenc",
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Changes in heat flow of V2O5 nanorods under inert atmosphere",
+  "url": "https://doi.org/10.34808/g4ra-j883"
+ },
+ "batt_v2o5_gd_dsc_ox": {
+  "authors": "Jacek Ryl; Marta Prześniak-Welenc",
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Changes in heat flow of V2O5 nanorods under oxidizing atmosphere",
+  "url": "https://doi.org/10.34808/qctv-fm12"
+ },
+ "batt_v2o5_gd_ir": {
+  "authors": "Marta Prześniak-Welenc",
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "FTIR spectra of V2O5 nanostructures",
+  "url": "https://doi.org/10.34808/r5gg-7a50"
+ },
+ "batt_v2o5_gd_tg_in": {
+  "authors": "Marta Prześniak-Welenc",
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Thermal stability of V2O5 nanorods under inert atmosphere",
+  "url": "https://doi.org/10.34808/dwn1-h661"
+ },
+ "batt_v2o5_gd_xrd": {
+  "authors": "Marta Prześniak-Welenc; Barbara Kościelska",
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "XRD patterns of V2O5 nanostructures",
+  "url": "https://doi.org/10.34808/7qds-e175"
+ },
+ "cem_aab_oxyanion": {
+  "authors": "Król, Magdalena",
+  "laboratory": "AGH University of Krakow (Krol)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Influence of inorganic oxyanions on the structure of alkali-activated binders - research data",
+  "url": "https://doi.org/10.58032/agh/a0oors"
+ },
+ "cem_afm_aft": {
+  "authors": "Kapeluszna, Ewa",
+  "laboratory": "AGH University of Krakow (Kapeluszna)",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC0 1.0\" (http://creativecommons.org/publicdomain/zero/1.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Synthesis and Characterization of Calcium Sulfoaluminate Hydrates—Ettringite (AFt) and Monosulfate (AFm) - research data",
+  "url": "https://doi.org/10.58032/agh/qkm8zh"
+ },
+ "cem_byf_clinker": {
+  "authors": "Kapeluszna, Ewa",
+  "laboratory": "AGH University of Krakow (Kapeluszna)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Synthesis and hydration of Belite-Ye’elimite-Ferrite clinkers with different phase compositions",
+  "url": "https://doi.org/10.58032/agh/yi4xsf"
+ },
+ "cem_c3s_c3a": {
+  "authors": "Kapeluszna, Ewa",
+  "laboratory": "AGH University of Krakow (Kapeluszna)",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC0 1.0\" (http://creativecommons.org/publicdomain/zero/1.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "New insights into the role of highly reactive pozzolans in the early hydration process of C3S and C3A monitored by conductometry, calorimetry, phase composition and microstructure analyses - research data",
+  "url": "https://doi.org/10.58032/agh/pbaadq"
+ },
+ "cem_cash_corundum": {
+  "authors": "Mesecke, Karsten",
+  "laboratory": "Hochschule Wismar",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "XRD data C-(A)-S-H + corundum",
+  "url": "https://doi.org/10.5281/zenodo.5861604"
+ },
+ "cem_glass_mortar": {
+  "authors": "Gu, Liangjun; Li, Wei; Liu, Yuyang; Zhong, Taifeng; Ling, Yueyue; Qiu, Likang",
+  "laboratory": "glass powder mortar authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Calcium leaching resistance and mechanism of early-age mortar with combined incorporation of glass powder and sodium sulfate under leaching condition",
+  "url": "https://doi.org/10.5281/zenodo.17580346"
+ },
+ "cem_mixmeasure3": {
+  "authors": "Fernandez-Sanchez, Jaime; CUESTA, ANA; De la Torre, Angeles G.; Isabel Santacruz; Leon-Reina, Laura; Aranda, Miguel A.G.",
+  "laboratory": "University of Malaga",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Dataset for Mix and Measure III: Accurate Quantitative Measurement of Pozzolanic Products in Limestone Calcined Clay Cements",
+  "url": "https://doi.org/10.5281/zenodo.17659041"
+ },
+ "cer_bioglass_gd2": {
+  "authors": "Natalia Anna Wójcik; Stefania Wolff; Jakub Karczewski; Małgorzata Rutkowska; Sharafat Ali; Hiroyo Segawa",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Modifications of silicate bioglass synthesis and composition for in vitro dissolution control: Static and dynamic assessment - raw data",
+  "url": "https://doi.org/10.34808/p7wa-3j42"
+ },
+ "cer_ceo2_gd": {
+  "authors": "Patryk Błaszczak",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-NC-4.0",
+  "public_ok": false,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by-nc/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "The XRD diffraction patterns of Ce0.8La0.2O2 and CeO2 prepared using soft template method",
+  "url": "https://doi.org/10.34808/tg9m-dn72"
+ },
+ "cer_coesite": {
+  "authors": "Boero, Federica; Ghignone, Stefano; Gilio, Mattia; Borghini, Alessia; Scaramuzzo, Emanuele; Gasco, Ivano; Bruno, Marco",
+  "laboratory": "AGH University of Krakow",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Mineral chemistry and Raman spectra of coesite and quartz inclusions dataset of the Orco Valley UHP garnet-bearing quartzite (Western Alps, Italy)",
+  "url": "https://doi.org/10.58032/agh/qz3fcv"
+ },
+ "cer_corundum_heo": {
+  "authors": "Mancilla, Abraham A; Dicks, Oliver; Aamlid, Solveig Stubmo; González Rivas, Mario Ulises; Tsang, Karl; Song, Dongjoon; Rottler, Joerg; Hallas, Alannah",
+  "laboratory": "University of British Columbia",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Machine Learning Guided Discovery of Corundum High Entropy Oxides",
+  "url": "https://doi.org/10.5281/zenodo.24706282"
+ },
+ "cer_corundum_quartz": {
+  "authors": "Pabst, Willi; Bezdička, Petr; Špringer Šimonová, Petra; Mikula, Matyáš; Uhlířová, Tereza",
+  "laboratory": "University of Chemistry and Technology Prague",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Quantitative phase analysis of model powder mixtures of corundum, quartz, and amorphous silica via X-ray diffraction with and without internal standards",
+  "url": "https://doi.org/10.5281/zenodo.18235708"
+ },
+ "cer_glassceramic_waste": {
+  "authors": "Natalia Anna Wójcik; Zuzanna Krupa; Maria Gazda; Sharafat Ali; Jacek Ryl; Stefania Wolff",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Glass ceramics from agricultural and marine waste: Sustainable synthesis and bioactivity evaluation- raw data",
+  "url": "https://doi.org/10.34808/x2xf-pg25"
+ },
+ "cer_knn_ferrite": {
+  "authors": "Lubszczyk, Marta",
+  "laboratory": "AGH University of Krakow",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Properties of K0.5Na0.5NbO3 – Ni0.4Zn0.6Fe2O4 composites synthesised by wet chemistry methods",
+  "url": "https://doi.org/10.58032/agh/zxiue1"
+ },
+ "cer_knn_ybnd": {
+  "authors": "Lubszczyk, Marta",
+  "laboratory": "AGH University of Krakow (Lubszczyk)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Properties of K0.5Na0.5NbO3 doped with ytterbium and neodymium",
+  "url": "https://doi.org/10.58032/agh/b9prep"
+ },
+ "cer_mgkp_cement": {
+  "authors": "Aleksandra Dorota Mielewczyk-Gryń",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Phase composition (XRD patterns) of the tested magnesium potassium phosphate bone cements with varying Mg/P, P/L ratios and MgO particle sizes",
+  "url": "https://doi.org/10.34808/gwpr-ns40"
+ },
+ "cer_mxene_acetic": {
+  "authors": "Gurzeda, Bartosz Piotr; Boulanger, Nicolas; Li, Gui; Jørgensen, Mads Ry Vogel; Kantor, Innokenty; Baburin, Igor; Petre, Marta; Enachescu, Marius; Talyzin, Alexandr V.",
+  "laboratory": "Helmholtz-Zentrum Dresden-Rossendorf",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Rodare record: license {\"id\": \"CC-BY-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data publication: Titanium Carbide MXene Synthesis by Etching of Titanium Aluminum Carbide in Acetic Acid Solution",
+  "url": "https://doi.org/10.14278/rodare.4578"
+ },
+ "cer_mxene_raman_gd": {
+  "authors": "Bartosz Sławomir Środa; Beata Zielińska",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raman spectroscopy data of MXenes samples",
+  "url": "https://doi.org/10.34808/7fb2-w362"
+ },
+ "cer_quartz_cold": {
+  "authors": "Nečina, Vojtěch; Pabst, Willi",
+  "laboratory": "University of Chemistry and Technology Prague",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Cold sintering of quartz ceramics and their peculiar effective properties",
+  "url": "https://doi.org/10.5281/zenodo.18244921"
+ },
+ "cer_quartz_garnet": {
+  "authors": "Schwarzenbach, Esther M.; Zhong, Xin; Caddick, Mark J.; Schmalholz, Stefan; Menneken, Martina; Hecht, Lutz; John, Timm",
+  "laboratory": "quartz standards measured with a garnet study",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raman data of quartz inclusions in garnet from the Tianshan HP metamorphic belt, China",
+  "url": "https://doi.org/10.5281/zenodo.4890872"
+ },
+ "cer_shamlu_ftir": {
+  "authors": "Lewis, Michael",
+  "laboratory": "University of Reading and partners",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "FTIR Spectra for paper \"Investigating the firing temperature of Late Chalcolithic ceramics from archaeological sites of the Adhaim-Sirwan Basin, Iraqi Kurdistan using FTIR\"",
+  "url": "https://doi.org/10.5281/zenodo.14698862"
+ },
+ "cer_spinel_ga": {
+  "authors": "González Rivas, Mario Ulises; Chang, Chun-Fu; Bluschke, Martin; Freese, Jessica; Sutarto, Ronny; Boyko, Teak; Bencok, Peter; Green, Robert; Sawatzky, George A; Tjeng, Liu Hao; Hallas, Alannah",
+  "laboratory": "University of British Columbia",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Dataset for the manuscript: Disentangling the contributions of individual cations to magnetic order in a spinel high entropy oxide",
+  "url": "https://doi.org/10.5281/zenodo.19493154"
+ },
+ "cer_spinel_qandilite": {
+  "authors": "Izawa, Matthew R. M.; Flemming, Roberta L.; Kirby, Christopher W.; Peterson, Ronald C.",
+  "laboratory": "neutron powder diffractometer, 1.331 angstrom",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data and code for \"Cation distribution across the MgAl₂O₄–Mg₂TiO₄ (spinel–qandilite) join from neutron powder diffraction and ²⁷Al MAS NMR\"",
+  "url": "https://doi.org/10.5281/zenodo.23114133"
+ },
+ "cer_sr2laruteo6": {
+  "authors": "Murthy, P S Ramu",
+  "laboratory": "Sr2La1-xRuxTeO6 authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raw Experimental data for Structural, Spectroscopic, Optical and Dielectric characterization of Sr2La1-xRuxTeO6 double perovskite ceramics",
+  "url": "https://doi.org/10.5281/zenodo.22065745"
+ },
+ "cer_yagce": {
+  "authors": "Pisarik, Petr; Maruyama, Yuki; Akabe, Yugo; Hibino, Kota; Kohout, Michal; Hubicka, Zdenek; Kato, Kosaku; Nakajima, Makoto; Sarukura, Nobuhiko; Cadatal-Raduban, Marilou; Ono, Shingo; Yamanoi, Kohei; Olejnicek, Jiri",
+  "laboratory": "Czech Academy of Sciences (Pisarik)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Reactive sputtering of luminescent YAG:Ce thin films by dual hollow cathode plasma-jet",
+  "url": "https://doi.org/10.5281/zenodo.18682255"
+ },
+ "cer_zro2_defect": {
+  "authors": "Proniewicz, Edyta",
+  "laboratory": "AGH University of Krakow",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Defect-Engineered Tetragonal ZrO2 Nanoparticles",
+  "url": "https://doi.org/10.58032/agh/xnnzyy"
+ },
+ "semi_bdd_raman": {
+  "authors": "Robert Bogdanowicz; Michał Sobaszek",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raman data of deuterium and hydrogen grown boron-doped diamond",
+  "url": "https://doi.org/10.34808/80jy-zk15"
+ },
+ "semi_bgcn": {
+  "authors": "Mech, Krzysztof; Sławek, Andrzej; Podborska, Agnieszka; Abdi, Gisya; Muzaffar, Sidra; Jarczewski, Sebastian; Sokołowski, Krystian; Musielak, Bogdan; Cechosz, Ewelina; Janioł, Marta; Szaciłowski, Konrad; Ponce de Leon, Carlos",
+  "laboratory": "AGH University of Krakow (Mech)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "B-doped graphitic carbon nitride",
+  "url": "https://doi.org/10.58032/agh/8xjfiv"
+ },
+ "semi_bivo4_facet": {
+  "authors": "Marta Dorota Kowalkińska",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Bi-rich crystal facets of bismuth orthovanadate - numerical data from powder diffraction, optical measurements, photocurrents, photocatalytic activity and simulated potential profiles",
+  "url": "https://doi.org/10.34808/8hmt-8b78"
+ },
+ "semi_bivo4_gd": {
+  "authors": "Marta Dorota Kowalkińska",
+  "laboratory": "Gdansk University of Technology (Kowalkinska)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Dataset for BiVO4, NH4VO3 and CuOx/BiVO4: XRD, SEM, FTIR, UV-Vis, Photocurrent, PL spectra, Microtox test",
+  "url": "https://doi.org/10.34808/9n99-jq12"
+ },
+ "semi_bivo4_wrap": {
+  "authors": "Sebastian D. Pike",
+  "laboratory": "University of Warwick",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Figshare/DataCite record: licence ['cc-by-4.0']",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data for Thermal transformation of V+Bi+Zn single-source precursors: identification of amorphous intermediates and a new kinetic phase of BiVO4",
+  "url": "https://doi.org/10.82444/warw.33907552.v1"
+ },
+ "semi_cspbbr3_yb": {
+  "authors": "Stefanski Mariusz; Goncalves Joao Marcos; Strek Wieslaw",
+  "laboratory": "CsPbBr3 authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Broad luminescence generated by IR laser excitation from  CsPbBr3:Yb3+ perovskite ceramics",
+  "url": "https://doi.org/10.5281/zenodo.8006575"
+ },
+ "semi_cu2o_silar": {
+  "authors": "Patwary, Md; Hossain, Md; Farhad, Syed; Tanvir, Nazmul; Chang, Jang; Tanaka, Tooru; Guo, Qixin; Rahman, Mohammad; Uddin, Jamal",
+  "laboratory": "Cu2O SILAR authors",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-zero\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Facile synthesis of Cu2O nanorods in the presence of NaCl by SILAR method and its characterizations",
+  "url": "https://doi.org/10.5061/dryad.37pvmcvmm"
+ },
+ "semi_gcn_anneal": {
+  "authors": "Belko, Nikita",
+  "laboratory": "University of Eastern Finland and partners",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data accompanying manuscript \"Oxidative and reductive annealing of graphitic carbon nitride: contrasting effects on electronic structure and photocatalytic activity\"",
+  "url": "https://doi.org/10.5281/zenodo.25094364"
+ },
+ "semi_gcn_exfol": {
+  "authors": "Plaza Morales, Jorge; Arencibia, Amaya; López-Muñoz, María-José",
+  "laboratory": "g-C3N4 exfoliation authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Dataset of Paper \"Optimization of thermal exfoliation of graphitic carbon nitride for methylparaben photocatalytic degradation under simulated solar radiation\"",
+  "url": "https://doi.org/10.5281/zenodo.17699898"
+ },
+ "semi_gcn_oxides": {
+  "authors": "Matějka, Vlastimil; Kristina, Schmidtová; Foniok, Kryštof",
+  "laboratory": "VSB Technical University of Ostrava",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "THERMAL STABILITY OF g-C3N4 IN THE PRESENCE OF SELECTED OXIDES",
+  "url": "https://doi.org/10.5281/zenodo.17348206"
+ },
+ "semi_gcn_ps_tio2": {
+  "authors": "Elvana Çako",
+  "laboratory": "Gdansk University of Technology (Cako)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Research 1: Heterojunction of (P, S) co-doped g-C3N4 and 2D TiO2 for improved carbamazepine and acetaminophen photocatalytic degradation",
+  "url": "https://doi.org/10.34808/jer5-7g11"
+ },
+ "semi_kesterite_mn": {
+  "authors": "Waluś, Edyta; Banaś, Wojciech; Manecki, Maciej",
+  "laboratory": "AGH University of Krakow (Walus)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Hydrothermal synthesis and photocatalytic properties of Cu2(Fe1-xMnx)SnS4 solid solutions - research data",
+  "url": "https://doi.org/10.58032/agh/uchk7y"
+ },
+ "semi_moo3_gd_xrd": {
+  "authors": "Konrad Trzciński",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/zero/1.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "XRD and electrochemical results for MoO3 films deposited using pulsed laser deposition system",
+  "url": "https://doi.org/10.34808/8dvd-d053"
+ },
+ "semi_sno2_np": {
+  "authors": "Proniewicz, Edyta",
+  "laboratory": "AGH University of Krakow",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "RODBUK AGH record: \"license\": \"CC BY 4.0\" (http://creativecommons.org/licenses/by/4.0)",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Spectroscopic and Structural Characterization of SnO₂ Nanoparticles for Sensing and Bone Regeneration",
+  "url": "https://doi.org/10.58032/agh/oz3hz0"
+ },
+ "semi_sns_c": {
+  "authors": "Zuzanna Zarach; Mirosław Sawczak",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raman spectra for SnSx@C composite electrode materials",
+  "url": "https://doi.org/10.34808/yqyb-5c59"
+ },
+ "semi_tio2_berard": {
+  "authors": "Bérard, Rémi; Sassoye, Capucine; Terrisse, Helene; Bertoncini, Patricia; Humbert, Bernard; Cassaignon, Sophie; Le Caer, Sophie",
+  "laboratory": "TiO2 nanocrystal authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data of figures from: Berard et al, Effect of Crystalline Phase and Facet Nature on the Adsorption of Phosphate Species onto TiO2 Nanoparticles, Langmuir 2024",
+  "url": "https://doi.org/10.5281/zenodo.12760689"
+ },
+ "semi_tio2_ecoli": {
+  "authors": "Ahmed, Faheem; Awada, Chawki; Ansari, Sajid; Aljaafari, Abdullah; Alshoaibi, Adil",
+  "laboratory": "TiO2 authors",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-zero\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data from: Photocatalytic Inactivation of E. coli under UV Light Irradiation using Large Surface Area Anatase TiO2 Quantum Dots",
+  "url": "https://doi.org/10.5061/dryad.9pc7mj1"
+ },
+ "semi_tio2_facet_gd": {
+  "authors": "Szymon Dudziak",
+  "laboratory": "Gdansk University of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Bridge of Knowledge (Gdansk University of Technology) record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Physicochemial data of the faceted anatase TiO2 nanoparticles",
+  "url": "https://doi.org/10.34808/1dq9-6p79"
+ },
+ "semi_tio2_gcn": {
+  "authors": "Kuzhir, Polina; Maltanava, Hanna; Belko, Nikita",
+  "laboratory": "University of Eastern Finland",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "X-ray diffractograms for titanium dioxide, graphitic carbon nitride, and their composites",
+  "url": "https://doi.org/10.5281/zenodo.14608815"
+ },
+ "semi_tio2_pod": {
+  "authors": "Wang, Shang; Han, Zhaolian; Di, Tingting; Li, Rui; Liu, Siyuan; Cheng, Zhiqiang",
+  "laboratory": "TiO2 nano burst tube authors",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-zero\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data from: Preparation of pod-shaped TiO2 and Ag@TiO2 nano burst tubes and their photocatalytic activity",
+  "url": "https://doi.org/10.5061/dryad.bd74r0t"
+ },
+ "semi_tio2_spray": {
+  "authors": "Dundar, Ibrahim; Kritsevskaja, Marina; Katerski, Atanas; Acik, Ilona",
+  "laboratory": "spray pyrolysis TiO2 authors",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-zero\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Data from: TiO2 thin films by ultrasonic spray pyrolysis as photocatalytic material for air purification",
+  "url": "https://doi.org/10.5061/dryad.b24p647"
+ },
+ "semi_ws2_thermo": {
+  "authors": "Lee, Gyeongjun",
+  "laboratory": "WS2 temperature authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Raw data for \"Optical Thermometry in Monolayer WS2: Raman and Photoluminescence Spectroscopy from 5~K to 1273~K\"",
+  "url": "https://doi.org/10.5281/zenodo.23396397"
+ },
+ "semi_wse2_layers": {
+  "authors": "Dimitrievska, Mirjana",
+  "laboratory": "Empa (Dimitrievska)",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Unveiling the Complex Phonon Nature and Phonon Cascades in 1L to 5L WSe2  Using Multiwavelength Excitation Raman Scattering",
+  "url": "https://doi.org/10.1039/D4NA00399C"
+ },
+ "semi_wse2_strain": {
+  "authors": "Gomes, Mariana; Ares, Pablo; Castellanos-Gomez, Andres; Munuera, Carmen; Rodriguez, Alvaro",
+  "laboratory": "WSe2 strain authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Dataset for Symmetry-resolved Raman fingerprints of uniaxial and biaxial strain in WSe2",
+  "url": "https://doi.org/10.5281/zenodo.22819683"
+ },
+ "semi_zno_se": {
+  "authors": "Zahra Rezaei; Morteza Gholami; Saeed Jafarirad; Morteza Kosari-Nasab",
+  "laboratory": "Artemisia nanoparticle authors",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "inorganics_4",
+  "title": "Supporting characterization and microscopy data for SeO₂ NPs, ZnO NPs, Se-modified ZnO NCs, and CQD-coated Se/ZnO NCs in Artemisia vulgaris shoot cultures",
+  "url": "https://doi.org/10.5281/zenodo.24285006"
+ },
+ "cer_sic_nanowire": {
+  "authors": "you, aichun; Xiao, Yupeng; Fu, Xianliang; Shen, Jinni; Xu, Man",
+  "laboratory": "Wuhan Institute of Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\"",
+  "same_laboratory": [],
+  "set": "inorganics_5",
+  "title": "Refining Crude SiC Nanowires for Highly Efficient Nitroarene Reduction",
+  "url": "https://doi.org/10.17632/d6jv47y4gw.1"
+ },
+ "cer_sic_neutron": {
+  "authors": "Jagiełło, Jakub",
+  "laboratory": "Lukasiewicz Institute of Microelectronics and Photonics",
+  "licence_id": "not stated",
+  "public_ok": false,
+  "quote": "no licence in the files or in the DOI record; not yet read from the RepOD page, so training only until it is",
+  "same_laboratory": [],
+  "set": "inorganics_5",
+  "title": "Raw data for the article: Dosimetric platform and a genuine Raman protocol for passive estimation of fast-neutron fluence in irradiated SiC and SiC topped with epitaxial graphene",
+  "url": "https://doi.org/10.18150/QHUNZ7"
+ },
+ "duv_perchlorate_jpl": {
+  "authors": [
+   "Scheller, Eva"
+  ],
+  "laboratory": "Jet Propulsion Laboratory",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "minerals_open",
+  "title": "Laboratory datasets - Raman spectra",
+  "url": "https://doi.org/10.5281/zenodo.7212486"
+ },
+ "fe_sulfates_sdu": {
+  "authors": [
+   "Zhuo, Xiai",
+   "Zhang, Ruize",
+   "Shi, Erbin",
+   "Ling, Zongcheng",
+   "Liu, Jiahui"
+  ],
+  "laboratory": "Shandong University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"rightsIdentifier\": \"cc-by-4.0\"",
+  "same_laboratory": [],
+  "set": "minerals_open",
+  "title": "Raman, MIR, VNIR, and LIBS spectra of szomolnokite, rozenite, and melanterite: Martian implications",
+  "url": "https://doi.org/10.6084/m9.figshare.26861194"
+ },
+ "lunar_minerals_must": {
+  "authors": [
+   "Jin, Ziliang"
+  ],
+  "laboratory": "Macau University of Science and Technology",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "minerals_open",
+  "title": "Data for Earth wind-driven formation of hematite on the lunar surface",
+  "url": "https://doi.org/10.5281/zenodo.15833242"
+ },
+ "mg_salts_ucsc": {
+  "authors": [
+   "Berlanga, Genesis",
+   "Williams, Quentin",
+   "Bristow, Thomas",
+   "Meusburger, Johannes M."
+  ],
+  "laboratory": "University of California Santa Cruz",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "Zenodo record: \"license\": {\"id\": \"cc-by-4.0\"}",
+  "same_laboratory": [],
+  "set": "minerals_open",
+  "title": "Data and Scripts for Temperature-Dependent Raman and X-ray Investigation of Magnesium Perchlorate and Magnesium Sulfate Hydrates: Force Constants, Fermi Resonance, and Implications for Mars",
+  "url": "https://doi.org/10.5281/zenodo.21524255"
+ },
+ "curtin_filaments": {
+  "authors": [
+   "Adamos, Michael V.",
+   "Pitts, Kari",
+   "Lewis, Simon W.",
+   "Sauzier, Georgina"
+  ],
+  "laboratory": "Curtin University",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "\"This dataset is provided under a CC BY 4.0 license\"",
+  "same_laboratory": [],
+  "set": "plastics_oils_sb2se3",
+  "title": "Exploratory data analysis of infrared spectra from 3D-printing polymers",
+  "url": "https://doi.org/10.25917/fn6a-az80"
+ },
+ "drying_oils_uva": {
+  "authors": [
+   "Hermans, J.J.",
+   "dePolo, Gwen"
+  ],
+  "laboratory": "University of Amsterdam",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "DataCite record of the DOI: \"rightsIdentifier\": \"cc-by-4.0\"",
+  "same_laboratory": [],
+  "set": "plastics_oils_sb2se3",
+  "title": "ATR-FTIR spectroscopy data of drying oil polymerization",
+  "url": "https://doi.org/10.21942/uva.25399810"
+ },
+ "sb2se3_liverpool": {
+  "authors": [
+   "Fleck, Nicole",
+   "Hobson, Theo",
+   "Savory, Christopher",
+   "Buckeridge, John",
+   "Veal, Tim",
+   "Rosario Correia, Maria",
+   "O'Scanlon, David",
+   "Durose, Ken",
+   "Jaeckel, Frank"
+  ],
+  "laboratory": "University of Liverpool",
+  "licence_id": "CC-BY-3.0",
+  "public_ok": true,
+  "quote": "\"Creative Commons: Attribution 3.0\"",
+  "same_laboratory": [],
+  "set": "plastics_oils_sb2se3",
+  "title": "Raw data for \"Identifying Raman Modes of Sb2Se3 and their Symmetries using Angle-Resolved Polarised Raman Spectra\"",
+  "url": "https://doi.org/10.17638/datacat.liverpool.ac.uk/1062"
  }
 }
