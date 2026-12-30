@@ -33,3 +33,16 @@ def test_only_oil_layers_of_the_door():
 def test_tables_reads_csv():
     (_, _, d), = tables("DATA_FTIR_BC-X.csv", b"Sample,BC\n599.7,90.1\n", "FTIR_BC-")
     assert isinstance(d, pd.DataFrame) and d.iloc[1, 1] == "90.1"
+
+
+def test_only_tanned_hide_is_leather():
+    import inspect
+    import agents.soft_next as n
+    assert "not tanned" in n.PICKLED and "pickled, then tanned" in n.TANNED
+    code = inspect.getsource(n.hide_curves)
+    assert all("None)" in ln.split("PICKLED")[1][:7] for ln in code.splitlines() if "PICKLED" in ln)
+
+
+def test_exotherm_sign_with_and_without_plus():
+    from pathlib import Path
+    assert Path("agents/soft_materials.py").read_text().count('h.get("EXO", "").lstrip("+")') == 2

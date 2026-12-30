@@ -30,11 +30,14 @@ NEXT = {
     "lignin_birch": zen(15189190, r"xlsx$"),
     "tapes_electrical": zen(17495977, r"xlsx$"),
     "bitumen_vienna": doi("10.48436/8fga8-q5257"),
+    "leather_zeolite": doi("10.24339/3ffe0d06-04ba-415d-82c7-27b15f93c3eb", paper="10.1039/D3GC00381G"),
+    "collagen_des": doi("10.24339/4620715c-398f-4454-b6d2-f9da10afa12a", paper="10.1007/s42452-023-05460-2"),
 }
 LAB = {
     "rubber_mullins": "Polish group with Tomas Bata University in Zlin", "rubber_nr_cellulose": "VSB - Technical University of Ostrava",
     "rubber_ssbr_ldh": "University of Pretoria", "paint_kiruna": "Swedish National Heritage Board", "paint_boglosa": "Swedish National Heritage Board", "lignin_birch": "Polish Academy of Sciences, Lodz",
     "tapes_electrical": "Bundelkhand University", "bitumen_vienna": "TU Wien",
+    "leather_zeolite": "University of Northampton and New Zealand partners", "collagen_des": "University of Northampton and University of Leicester",
 }
 
 # ---------------------------------------------------------------- papers: (number, laboratory, licence, curves)
@@ -104,7 +107,7 @@ PAPERS = {
         ("xlsx", "Figure S8", 0, 2, "hard carbon", "hard carbon", "xrd", None, dict(sample="HC")), ("xlsx", "Figure S11", 10, 11, "hard carbon", "hard carbon", "raman", None, dict(sample="HC"))]),
 }
 FAMILY = {BIO: "carbon", "hard carbon": "carbon", HYD: "inorganic", LIME: "crystalline"}
-SAME_LAB = [("pmc_7959347", "pmc_8376042", "pmc_10104313"), ("paint_kiruna", "paint_boglosa", "adh_prisma", "lacquer_nitrocellulose", "wood_medieval", "leather_vasa2"), ("rubber_ssbr_ldh", "wood_pulp_tga")]
+SAME_LAB = [("pmc_7959347", "pmc_8376042", "pmc_10104313"), ("paint_kiruna", "paint_boglosa", "adh_prisma", "lacquer_nitrocellulose", "wood_medieval", "leather_vasa2"), ("rubber_ssbr_ldh", "wood_pulp_tga"), ("leather_zeolite", "collagen_des")]
 for _sid, (_lab, _lic, *_rest) in PAPERS.items():
     NEXT[_sid] = doi("10.0/pmc", **(ND if _lic == "ND" else dict(lic=_lic))) | dict(url=f"https://pmc.ncbi.nlm.nih.gov/articles/{_sid.replace('pmc_', 'PMC')}/", rec=_sid)
     LAB[_sid] = _lab
@@ -299,7 +302,66 @@ def dma_pretoria():
     return pd.DataFrame(out)
 
 
-# ---------------------------------------------------------------- run
+# ================================================================ leather and hide: what was done to the skin decides the class
+# Pickled hide, dissolved collagen and collagen plasticised with a solvent are neither plain collagen nor leather, so they carry a name and no class.
+DES = "choline chloride and ethylene glycol (1:2)"
+PICKLED, TANNED = "bovine hide, limed, delimed and pickled in acid and salt, not tanned", "bovine hide, limed, delimed, pickled, then tanned with {}"
+READ_OFF = "few, unevenly spaced points: looks read off a printed figure"
+
+
+def numbers(m, *cols):
+    a = m.iloc[:, list(cols)].map(num).to_numpy(float)
+    return a[np.isfinite(a).all(axis=1)].T
+
+
+@adapter("leather_zeolite")
+def _(s):
+    f = next((RAW / s.sid).glob("*figure_data.xlsx"))
+    m = sheets(f)["Figure 1 FTIR"]
+    base = "tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132)"
+    for j, code, how in ((1, "ZL-P", "as supplied"), (2, "ZL-A", "stirred in formic acid, sulfuric acid and salt, filtrate dried 48 h at 105 C"), (3, "ZL-B", "as ZL-A, then brought to pH 5.5 with sodium hydroxide and dried at 120 C")):
+        put(s, "tanning chemical", f"{base}, {how}", "infrared", *(lambda x, y: (x, percent(y)))(*numbers(m, 0, j)), instrument="PerkinElmer Spectrum 65, ZnSe ATR", sample=code, raw_file=f"{f.name}#Figure 1#{j}", form="powder", prep=how,
+            family="inorganic", cond=dict(mode="ATR", scans=8, converted_from="percent transmittance", note="the chemical, not leather"))
+
+
+@adapter("collagen_des")
+def _(s):
+    f = next((RAW / s.sid).glob("*.xlsx"))
+    m = sheets(f)
+    gel = f"collagen gel from bovine hide, dissolved in hydrochloric acid, precipitated with {DES} and chestnut tannin, extruded"
+    how = "dissolved in 1 M HCl; precipitated with the solvent holding 10 wt% chestnut tannin; extruded at 40 C; hot-pressed"
+    x = dict(diffraction_type="powder", specimen="sheet", radiation="not stated", note=READ_OFF)
+    put(s, None, gel, "xrd", *numbers(m["XRD"], 0, 1), instrument="not stated", sample="extruded tanned gel", raw_file=f"{f.name}#XRD#0", form="sheet", prep=how, mix="other", family="animal fibre and hide", cond=x)
+    put(s, "leather", "leather, commercial, tanning agent not stated", "xrd", *numbers(m["XRD"], 4, 5), instrument="not stated", sample="pure tanned leather", raw_file=f"{f.name}#XRD#4", form="sheet", prep="tanned; agent not stated", cond=x)
+    for j, src in ((0, "DEVRO collagen gel"), (4, "hide powder")):
+        put(s, None, gel.replace("collagen gel from bovine hide", src), "dsc", *numbers(m["DSC"], j, j + 1), kind="heat flow mW", instrument="Mettler Toledo DSC 1", sample=src, raw_file=f"{f.name}#DSC#{j}", form="sheet", prep=how, mix="other",
+            family="animal fibre and hide", cond=dict(segment="heating", heating_rate_K_min=10, exotherm_direction="up", atmosphere="nitrogen", note=READ_OFF))
+
+
+def hide_curves():
+    """Aluminium NMR, X-ray scattering and damping curves of treated hide, one row per curve."""
+    out, zeo, des = [], RAW / "leather_zeolite", RAW / "collagen_des"
+    m, d = sheets(next(zeo.glob("*figure_data.xlsx"))), sheets(next(des.glob("*.xlsx")))["DMTA"]
+
+    def row(sid, technique, material, label, sample, cond, inst, note, xu, yu, x, y):
+        title, authors, url, _ = record(sid)
+        out.append(dict(record_id=f"{sid}-t{len(out):03d}", source_id=sid, technique=technique, material=material, material_label=label, material_family="animal fibre and hide", formula="", composition="", sample=sample, specimen=sample,
+                        laboratory=LAB[sid], conditions=cond, instrument=inst, authors="; ".join(authors), publication=NEXT[sid]["paper"], licence_id="CC-BY-4.0", url=url, public_ok=True, measured=True, notes=note, x_unit=xu, y_unit=yu, x=x, y=y, y2=None))
+    act = "a zeolite tanning product (Zeology)"
+    for j, code, agent, label in ((0, "COL-ZA", act + ", stopped in the acid stage before the tanning was fixed at pH 5", None), (2, "COL-ZB", act, "leather"), (4, "COL-ALF", "aluminium triformate", "leather")):
+        y, x = numbers(m["Figure 2 NMR"], j, j + 1)
+        row("leather_zeolite", "27Al solid-state NMR", TANNED.format(agent), label, code, "dried, ground below 2 mm, spun at 18 kHz", "Bruker Avance III HD, 700 MHz for 1H", "shows the aluminium of the tanning agent, not the hide; spinning sidebands present", "ppm", "counts", x, y)
+    saxs = next(v for k, v in m.items() if k.startswith("Figure 3 SAXS"))
+    for j, code, mat, label in ((0, "W_D1", PICKLED, None), (4, "SZ_H1", PICKLED, None), (7, "SZ_h3", TANNED.format(act), "leather"), (11, "W_A2", TANNED.format("chromium(III) sulfate"), "leather"), (15, "W_D2", TANNED.format("a triazine"), "leather")):
+        x, y = numbers(saxs, j, j + 1)
+        row("leather_zeolite", "SAXS", mat, label, code, "wet, sealed in polyimide film", "NSRRC beamline 23A1, 15 keV", "below 0.0065 the beam stop hides the signal; collagen banding near 65 nm", "q (1/A)", "intensity", x, y)
+    for j, src in ((0, "DEVRO collagen gel"), (5, "hide powder")):
+        x, y = numbers(d, j, j + 1)
+        row("collagen_des", "DMA", f"{src}, dissolved, precipitated with {DES} and chestnut tannin, extruded", None, src, "dual cantilever, 10 K/min", "Mettler Toledo DMA 1", "loss factor only; " + READ_OFF, "C", "tan delta", x, y)
+    return pd.DataFrame(out)
+
+
+# ================================================================ run
 def record(sid):
     """Title, authors, link and the licence as the source's own record words it."""
     if sid not in PAPERS:
@@ -314,9 +376,11 @@ def handover(target):
     info = json.load(open(t / "sources.json"))
     curves = dma_pretoria()
     curves.to_parquet(t / "dma.parquet", index=False)
+    hide = hide_curves()
+    hide.to_parquet(t / "hide_curves.parquet", index=False)
     for sid, s in NEXT.items():
         title, authors, url, quote = record(sid)
-        counts = {"DMA": len(curves)} if sid == "rubber_ssbr_ldh" else {}
+        counts = {"DMA": len(curves)} if sid == "rubber_ssbr_ldh" else hide[hide.source_id == sid].technique.value_counts().to_dict()
         if (OUT / f"{sid}.parquet").exists():
             d = pd.read_parquet(OUT / f"{sid}.parquet")
             assert not d.simulated_flag.any()
