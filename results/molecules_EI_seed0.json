@@ -1,40 +1,40 @@
 {
  "family": "EI",
  "rows": "all",
- "library_spectra": 11337,
- "library_molecules": 8417,
+ "library_spectra": 11528,
+ "library_molecules": 8448,
  "search_score": "weighted cosine",
  "search_scores_on_dev": {
-  "cosine": 0.5882352941176471,
-  "weighted cosine": 0.6235294117647059,
-  "entropy similarity": 0.5764705882352941
+  "cosine": 0.6,
+  "weighted cosine": 0.6888888888888889,
+  "entropy similarity": 0.6044444444444445
  },
- "dev_queries": 700,
- "dev_queries_in_library": 85,
- "dev_groups": 4,
+ "dev_queries": 891,
+ "dev_queries_in_library": 225,
+ "dev_groups": 5,
  "limits": {
   "search": Infinity,
   "model": Infinity
  },
  "search": {
-  "records": 236,
-  "molecules": 202,
+  "records": 237,
+  "molecules": 203,
   "groups": 5,
-  "accuracy": 0.7372881355932204,
+  "accuracy": 0.7341772151898734,
   "accuracy_ci": [
-   0.6873239436619718,
+   0.6834733893557423,
    0.9147771317829456
   ],
-  "mean_over_groups": 0.7561640211640211,
+  "mean_over_groups": 0.7553539338154723,
   "answered": 0.0,
   "right_when_answered": null,
-  "not_in_library": 777,
+  "not_in_library": 776,
   "abstained_on_them": 1.0,
   "all_answers": 0,
   "all_answers_right": null,
-  "same_formula": 0.8389830508474576,
-  "in_first_five": 0.8813559322033898,
-  "dev_accuracy": 0.6235294117647059,
+  "same_formula": 0.8396624472573839,
+  "in_first_five": 0.8818565400843882,
+  "dev_accuracy": 0.6888888888888889,
   "by_group": {
    "Empa_Air_Pollution": [
     0.963,
@@ -45,30 +45,30 @@
     24
    ],
    "RECETOX": [
-    0.685,
-    168
+    0.68,
+    169
    ]
   }
  },
  "model": {
-  "records": 236,
-  "molecules": 202,
+  "records": 237,
+  "molecules": 203,
   "groups": 5,
-  "accuracy": 0.7372881355932204,
+  "accuracy": 0.7341772151898734,
   "accuracy_ci": [
-   0.6873239436619718,
+   0.6834733893557423,
    0.9147771317829456
   ],
-  "mean_over_groups": 0.7561640211640211,
+  "mean_over_groups": 0.7553539338154723,
   "answered": 0.0,
   "right_when_answered": null,
-  "not_in_library": 777,
+  "not_in_library": 776,
   "abstained_on_them": 1.0,
   "all_answers": 0,
   "all_answers_right": null,
-  "same_formula": 0.8389830508474576,
-  "in_first_five": 0.8940677966101694,
-  "dev_accuracy": 0.6235294117647059,
+  "same_formula": 0.8396624472573839,
+  "in_first_five": 0.8818565400843882,
+  "dev_accuracy": 0.6844444444444444,
   "by_group": {
    "Empa_Air_Pollution": [
     0.963,
@@ -79,8 +79,8 @@
     24
    ],
    "RECETOX": [
-    0.685,
-    168
+    0.68,
+    169
    ]
   }
  },

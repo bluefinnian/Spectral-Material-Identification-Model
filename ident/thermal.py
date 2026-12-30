@@ -19,7 +19,7 @@ from scipy.signal import find_peaks, peak_widths
 from agents.harvest import OUT, ROOT
 from agents.splits import MERGE
 
-from .data import label
+from .data import few, label
 
 T = np.arange(-60., 301.)
 AXIS = np.r_[T, T + 1000]  # second half: cooling. The offset only keeps the two apart.
@@ -200,8 +200,9 @@ def grade(tr):
     tm = next((a.value for a in tr if a.name == "Tm" and a.convention == PEAK), None)
     if tm is None:
         return {}
+    # PA6 spun or cast from solution melts from 192 degC (its source says so); PA6 from the melt at 212 to 230
     pe = "LDPE or LLDPE" if tm < 126 else "HDPE" if tm > 129 else "undecided between LDPE/LLDPE and HDPE"
-    pa = "PA6" if 212 <= tm <= 230 else "PA66" if 248 <= tm <= 270 else "undecided between PA6 and PA66"
+    pa = "PA6" if 192 <= tm <= 230 else "PA66" if 248 <= tm <= 270 else "undecided between PA6 and PA66"
     es = "PBT" if 218 <= tm <= 230 else "PET" if 238 <= tm <= 262 else "undecided between PET and PBT"      # badly degraded PET melts down to 223 and then reads as PBT
     return {"PE": pe, "PA": pa, "PET": es}
 
@@ -231,6 +232,7 @@ def table(include_mixtures=False):
         t = pq.read_table(f, filters=[("measurement_type", "=", "dsc")]).to_pandas()
         out.append(t[t.record_id.isin(g.index) | (t.mixture_kind.notna() if include_mixtures else False)])
     d = pd.concat(out, ignore_index=True)
+    d = d[few(d)].reset_index(drop=True)
     res = [_one((a.axis, a["values"], a.value_kind, json.loads(a.conditions) if isinstance(a.conditions, str) else {})) for _, a in d.iterrows()]
     ok = np.array([not isinstance(v, str) for v in res])
     res = [v for v in res if not isinstance(v, str)]

@@ -52,6 +52,21 @@ dsc_sodis_pp:94ea9ba9b27aeb2d89e2,dsc_sodis_pp,"dsc_sodis_pp/(2, 0)",PP,ABSTAIN,
 dsc_sodis_pp:3781e4f7a4892a08bcc9,dsc_sodis_pp,"dsc_sodis_pp/(2, 3)",PP,ABSTAIN,PVDF,other polymer,,148.0,
 dsc_sodis_pp:5cbecf762b281531f6ab,dsc_sodis_pp,"dsc_sodis_pp/(2, 6)",PP,ABSTAIN,PVDF,other polymer,,142.0,
 dsc_sodis_pp:a50571662bbcc42ae050,dsc_sodis_pp,"dsc_sodis_pp/(2, 12)",PP,ABSTAIN,PVDF,other polymer,,141.0,
+eva_can:f15675e1eeecccd11292,eva_can,eva_can/EVA-28-6 10-2 CAN 1st (1),other polymer,ABSTAIN,PCL,other polymer,,69.0,Tg+Tm
+eva_can:67079da9c8ec82901899,eva_can,eva_can/EVA-28-3 10-2 CAN 1st (1),other polymer,ABSTAIN,PCL,other polymer,,70.0,Tg+Tm
+eva_can:b508bfed8bb3374b6b35,eva_can,eva_can/EVA-18-2.5 10-2 CAN 1st (1),other polymer,ABSTAIN,EVA,other polymer,,82.0,Tg+Tm
+eva_can:0da4ec39379fe6e051aa,eva_can,eva_can/EVA-12-2.5 10-2 CAN 1st (1),other polymer,EVA,EVA,other polymer,,89.0,Tg+Tm
+eva_can:19ccbb9c4e586296b205,eva_can,eva_can/EVA-9-7 10-2 CAN 1st (1),other polymer,ABSTAIN,EVA,other polymer,,92.0,Tg+Tm
+eva_can:3cf4cbae29077fc0e358,eva_can,eva_can/EVA-28-6,other polymer,ABSTAIN,PCL,other polymer,,72.0,Tg+Tm
+eva_can:71835ff8096104bac100,eva_can,eva_can/EVA-28-3,other polymer,ABSTAIN,PCL,other polymer,,74.0,Tg+Tm
+eva_can:60b543408c10a66e7a13,eva_can,eva_can/EVA-28-6,other polymer,ABSTAIN,EVA,other polymer,,86.0,Tg+Tm
+eva_can:d4c3a82cfa0dc61bf4c1,eva_can,eva_can/EVA-18-2.5,other polymer,ABSTAIN,EVA,other polymer,,93.0,Tg+Tm
+eva_can:6370ddf8c391c8409920,eva_can,eva_can/EVA-9-7,other polymer,ABSTAIN,EVA,other polymer,,95.0,Tg+Tm
+exeter_filaments:022f601a80f2e13b9d8d,exeter_filaments,exeter_filaments/ABS ,ABS,ABSTAIN,LDPE,PE,,133.0,Tg
+exeter_filaments:b0c7a8f25615e306c59f,exeter_filaments,exeter_filaments/Nylon,PA,ABSTAIN,PHBV,other polymer,,189.0,Tg
+exeter_filaments:59e02c81edb950d37eb5,exeter_filaments,exeter_filaments/PAEK AM 200,other polymer,ABSTAIN,PHBV,other polymer,,194.0,Tg+Tm
+exeter_paek:d66b5955adeec949699d,exeter_paek,exeter_paek/PEEK (Victrex 450G),other polymer,ABSTAIN,PC,PC,153.1878038388433,,Tg+Tm
+exeter_paek:f7db3e3ad07fb885c58f,exeter_paek,exeter_paek/PAEK (Victrex AM 200),other polymer,ABSTAIN,PHBV,other polymer,,191.0,Tg+Tm
 fdm_space:d53170474bfdf541312d,fdm_space,fdm_space/PA6,PA,ABSTAIN,ABS,ABS,,240.0,Tg
 ldpe_modifiers:1251bbaf2c5c8cbf21af,ldpe_modifiers,ldpe_modifiers/LDPE,PE,ABSTAIN,LDPE,PE,,109.0,Tg+Tm
 ldpe_modifiers:3c108b8dd911c910ce3c,ldpe_modifiers,ldpe_modifiers/LDPE after extraction,PE,ABSTAIN,LDPE,PE,,109.0,Tg+Tm
@@ -60,6 +75,44 @@ ldpe_modifiers:4ad11bc8142080256ed5,ldpe_modifiers,ldpe_modifiers/LDPE/pwax9.1 a
 ldpe_modifiers:4910fecf098130b0575f,ldpe_modifiers,ldpe_modifiers/LDPE/poil8.3 after extraction,PE,ABSTAIN,LDPE,PE,,109.0,Tg+Tm
 lignin_carbon_precursor:47c6cd57ef4931002690,lignin_carbon_precursor,lignin_carbon_precursor/organosolv,other polymer,ABSTAIN,ABS,ABS,,209.0,Tg+Tm
 lignin_carbon_precursor:4ebeec3fe5df7cb31f80,lignin_carbon_precursor,lignin_carbon_precursor/modified k,other polymer,ABSTAIN,ABS,ABS,,,Tg+Tm
+pa6_pet_edmond:691dede2e94bac754d92,pa6_pet_edmond,pa6_pet_edmond/250204_RG_2,PA,ABSTAIN,ABS,ABS,,,Tg
+pa6_pet_edmond:5d1997c02aad4c95d7ad,pa6_pet_edmond,pa6_pet_edmond/250225_RG_1,PA,ABSTAIN,PHBV,other polymer,,203.0,Tg
+pa6_pet_edmond:0a2aad39a9e14a9dd44d,pa6_pet_edmond,pa6_pet_edmond/250225_RG_2,PA,ABSTAIN,PHBV,other polymer,,205.0,Tg
+pa6_pet_edmond:075d4c4d7f904e1ce310,pa6_pet_edmond,pa6_pet_edmond/250225_RG_3,PA,ABSTAIN,ABS,ABS,,206.0,Tg
+pa6_pet_edmond:acff359a5cfb92752ef9,pa6_pet_edmond,pa6_pet_edmond/250225_RG_4,PA,ABSTAIN,PHBV,other polymer,,205.0,Tg
+pa6_pet_edmond:f09c0a748bf82d7b16ec,pa6_pet_edmond,pa6_pet_edmond/250225_RG_5,PA,ABSTAIN,ABS,ABS,,206.0,Tg
+pa6_pet_edmond:2c219b0cd30c1d3306ab,pa6_pet_edmond,pa6_pet_edmond/250225_RG_6,PA,ABSTAIN,ABS,ABS,,206.0,Tg
+pa6_pet_edmond:329829a6800dc5788002,pa6_pet_edmond,pa6_pet_edmond/250225_RG_7,PA,ABSTAIN,ABS,ABS,,206.0,Tg
+pa6_pet_edmond:6ccf579f01f587fb76d2,pa6_pet_edmond,pa6_pet_edmond/250225_RG_8,PA,ABSTAIN,PHBV,other polymer,,205.0,Tg
+pa6_pet_edmond:2d8b012db77ad3d0c16f,pa6_pet_edmond,pa6_pet_edmond/250226_RG_1,PA,ABSTAIN,ABS,ABS,,206.0,Tg
+pa6_pet_edmond:51401ed2d16918ccdfc6,pa6_pet_edmond,pa6_pet_edmond/250226_RG_2,PA,ABSTAIN,PHBV,other polymer,,205.0,Tg
+pa6_pet_edmond:a3eb1eccbf8a0de2d380,pa6_pet_edmond,pa6_pet_edmond/250226_RG_3,PA,ABSTAIN,PHBV,other polymer,,203.0,Tg
+pa6_pet_edmond:357c6da64ea2a231d7cf,pa6_pet_edmond,pa6_pet_edmond/250226_RG_4,PA,ABSTAIN,PHBV,other polymer,,203.0,Tg
+pa6_pet_edmond:002e4118287805553169,pa6_pet_edmond,pa6_pet_edmond/250226_RG_5,PA,ABSTAIN,PHBV,other polymer,,204.0,Tg
+pa6_pet_edmond:a9b1667fffb8473a52c0,pa6_pet_edmond,pa6_pet_edmond/250304_JPJ_2,PA,ABSTAIN,PHBV,other polymer,,192.0,Tg
+pa6_pet_edmond:d30fb32b3502d8b5bb64,pa6_pet_edmond,pa6_pet_edmond/250304_JPJ_3,PA,ABSTAIN,PHBV,other polymer,,192.0,Tg
+pa6_pet_edmond:fe75dad92c0dcdb20b74,pa6_pet_edmond,pa6_pet_edmond/250304_JPJ_4,PA,ABSTAIN,PHBV,other polymer,,192.0,Tg
+pa6_pet_edmond:0a7ff342175ff42f17f7,pa6_pet_edmond,pa6_pet_edmond/250512_RG_4,PA,ABSTAIN,PHBV,other polymer,,195.0,Tg
+pa6_pet_edmond:3cc996b38a58899a9e60,pa6_pet_edmond,pa6_pet_edmond/250512_RG_5,PA,ABSTAIN,PHBV,other polymer,,194.0,Tg
+pa6_pet_edmond:7056d4279990b397a135,pa6_pet_edmond,pa6_pet_edmond/250512_RG_6,PA,ABSTAIN,PHBV,other polymer,,195.0,Tg
+pa6_pet_edmond:90dcb29e7a4e9d87a8f2,pa6_pet_edmond,pa6_pet_edmond/250319_JPJ_3,PET,ABSTAIN,ABS,ABS,,249.0,
+pa6_pet_edmond:0f3da859ea690ad582f9,pa6_pet_edmond,pa6_pet_edmond/250319_JPJ_4,PET,ABSTAIN,ABS,ABS,,249.0,
+pa6_pet_edmond:442e5031d256d807a870,pa6_pet_edmond,pa6_pet_edmond/250319_JPJ_5,PET,ABSTAIN,ABS,ABS,,249.0,
+pa6_pet_edmond:614ca298288802c09b45,pa6_pet_edmond,pa6_pet_edmond/250319_JPJ_6,PET,ABSTAIN,ABS,ABS,,251.0,
+pa6_pet_edmond:a052ae728e827ab0b2a1,pa6_pet_edmond,pa6_pet_edmond/250319_JPJ_7,PET,ABSTAIN,ABS,ABS,,251.0,
+pa6_pet_edmond:5d688480bc4e0aa90d2e,pa6_pet_edmond,pa6_pet_edmond/250319_JPJ_8,PET,ABSTAIN,ABS,ABS,,251.0,
+pa6_pet_edmond:ec4105ca10a1a2d52188,pa6_pet_edmond,pa6_pet_edmond/250512_RG_1,PET,ABSTAIN,ABS,ABS,,252.0,
+pa6_pet_edmond:7e5a033fbdacb96faff7,pa6_pet_edmond,pa6_pet_edmond/250512_RG_2,PET,ABSTAIN,ABS,ABS,,252.0,
+pa6_pet_edmond:e9482a8fd2f52e814760,pa6_pet_edmond,pa6_pet_edmond/250512_RG_3,PET,ABSTAIN,ABS,ABS,,252.0,
+pbt_annealed:fc3ac6d36e871076710f,pbt_annealed,pbt_annealed/B 13-7-15,other polymer,ABSTAIN,ABS,ABS,,228.0,Tg+Tm
+pbt_annealed:a72b7ea78c132c2d1ce3,pbt_annealed,pbt_annealed/B13 22-1V,other polymer,ABSTAIN,ABS,ABS,,227.0,Tg+Tm
+pbt_annealed:267e055e8f05978f7254,pbt_annealed,pbt_annealed/PBT Mepo 22-1V,other polymer,ABSTAIN,ABS,ABS,,221.0,Tg+Tm
+pbt_annealed:7cf1ea601cb938681bfd,pbt_annealed,pbt_annealed/PBT2po 22-1V,other polymer,ABSTAIN,PMMA,PMMA,124.55701652052342,240.0,Tg+Tm
+pcl_clay:28a5917345f934c359e1,pcl_clay,pcl_clay/PCL,PCL,ABSTAIN,PCL,other polymer,,62.0,
+pcl_clay:948290da1a66066da44c,pcl_clay,pcl_clay/PCL_15V,PCL,ABSTAIN,PCL,other polymer,,63.0,
+pcl_clay:1f67dcdf705906e082a5,pcl_clay,pcl_clay/PCL_30V,PCL,ABSTAIN,PCL,other polymer,,63.0,
+pcl_clay:c164d7b28310e7976214,pcl_clay,pcl_clay/PCL_45V,PCL,PCL,PCL,other polymer,,64.0,
+pcl_clay:9b8d0733e88eb44703a5,pcl_clay,pcl_clay/PCL_5V,PCL,ABSTAIN,PCL,other polymer,,63.0,
 pcl_peo_peg:c59f6b7bb6030aad34c0,pcl_peo_peg,pcl_peo_peg/PCL BME,PCL,ABSTAIN,PCL,other polymer,,62.0,
 pcl_peo_peg:e3261b2728621680e543,pcl_peo_peg,pcl_peo_peg/PEG BME,other polymer,ABSTAIN,PCL,other polymer,,69.0,Tg+Tm
 pcl_peo_peg:4556bd81761dd544ded3,pcl_peo_peg,pcl_peo_peg/PEO BME,other polymer,ABSTAIN,PCL,other polymer,,69.0,Tg+Tm
@@ -77,6 +130,13 @@ pla_biopa:dae3a9348b03bd487e93,pla_biopa,pla_biopa/DSC_2,PLA,ABSTAIN,PLA,PLA,58.
 pla_biopa:56851df22a91f2093d46,pla_biopa,pla_biopa/DSC_3,PLA,ABSTAIN,PLA,PLA,59.0529553283863,168.0,Tg
 pla_biopa:c26b4cc5c9ffaabafa1a,pla_biopa,pla_biopa/DSC_4,PLA,ABSTAIN,PLA,PLA,59.33586169052269,167.0,Tg
 pla_biopa:311b174f71d2c62927b0,pla_biopa,pla_biopa/DSC_5,PLA,ABSTAIN,PLA,PLA,58.51414335830878,168.0,Tg
+pla_drawn:30f8913b7ca353ef8957,pla_drawn,pla_drawn/PLA 1.00,PLA,ABSTAIN,PCL,other polymer,,59.0,Tg
+pla_drawn:55dea2f4ccc1adc18227,pla_drawn,pla_drawn/PLA 1.27,PLA,ABSTAIN,PCL,other polymer,,58.0,Tg
+pla_drawn:07bb4bf8e1339e0eb587,pla_drawn,pla_drawn/PLA 1.72,PLA,ABSTAIN,PCL,other polymer,,61.0,Tg
+pla_drawn:67d955f9cc3acf65d06f,pla_drawn,pla_drawn/PLA 2.03,PLA,ABSTAIN,PCL,other polymer,,59.0,Tg
+pla_drawn:41da5eed696825ab6f56,pla_drawn,pla_drawn/PLA 2.72,PLA,ABSTAIN,PCL,other polymer,,63.0,Tg
+pla_drawn:b3dd139ffb62820df736,pla_drawn,pla_drawn/PLA 2.99,PLA,ABSTAIN,PCL,other polymer,,60.0,Tg
+pla_drawn:474f964350f64c9df136,pla_drawn,pla_drawn/PLA 3.49,PLA,ABSTAIN,PCL,other polymer,,62.0,Tg
 pla_dsc_rates:9db3137a56238bb50468,pla_dsc_rates,pla_dsc_rates/PLA 5 K/min,PLA,ABSTAIN,PHBV,other polymer,,172.0,Tg
 pla_dsc_rates:39b81469943e11041227,pla_dsc_rates,pla_dsc_rates/PLA 7.5 K/min,PLA,PCL,PCL,other polymer,,66.0,Tg
 pla_dsc_rates:6b77e71fc1cf012bf022,pla_dsc_rates,pla_dsc_rates/PLA 10 K/min,PLA,ABSTAIN,PHBV,other polymer,,174.0,Tg
@@ -116,6 +176,10 @@ pmc_13740254:5bf5e1cbba339e66b65d,pmc_13740254,pmc_13740254/PAA | PAA,other poly
 pmc_13740254:71d5591a025ccae72946,pmc_13740254,pmc_13740254/CMC | CMC,other polymer,ABSTAIN,PCL,other polymer,,75.0,Tg+Tm
 pmc_5367279:be99c9a101c2ccdc2d71,pmc_5367279,pmc_5367279/PCL | Neat PCL,PCL,ABSTAIN,PCL,other polymer,,56.0,
 pmc_6689608:2c529142dc6239885289,pmc_6689608,pmc_6689608/CMC (carboxymethyl cellulose) | CMC,other polymer,ABSTAIN,ABS,ABS,,,Tg+Tm
+pmma_ldpe_dsc:0aafab4db8effcc03ceb,pmma_ldpe_dsc,pmma_ldpe_dsc/0:100 0,PE,ABSTAIN,LDPE,PE,,108.0,Tg+Tm
+polyolefin_bitumen_dsc:3ae2ea1555dd9c82c41c,polyolefin_bitumen_dsc,polyolefin_bitumen_dsc/LDPE,PE,ABSTAIN,ABS,ABS,110.0215297702872,124.0,Tg+Tm
+polyolefin_bitumen_dsc:0818846e041ae7134172,polyolefin_bitumen_dsc,polyolefin_bitumen_dsc/HDPE,PE,ABSTAIN,LDPE,PE,,132.0,Tg+Tm
+polyolefin_bitumen_dsc:74c8f0aa718d7118e9e6,polyolefin_bitumen_dsc,polyolefin_bitumen_dsc/PP,PP,ABSTAIN,PVDF,other polymer,,164.0,
 pp_labware:dba3995b7b3e29bdddc7,pp_labware,pp_labware/PP_REG,PP,ABSTAIN,PVDF,other polymer,,157.0,
 pp_labware:19c7470382a71a11e302,pp_labware,pp_labware/PP_VIRnak,PP,ABSTAIN,PVDF,other polymer,,162.0,
 pvc_waste:28d97fa8bb687481ddc2,pvc_waste,pvc_waste/waste-red,PVC,ABSTAIN,EVA,other polymer,,82.0,Tg

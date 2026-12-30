@@ -5,3 +5,5 @@ reflectance,PET,search,9,8,1.0,
 reflectance,PET,model,9,8,1.0,
 reflectance,PVC,search,5,4,1.0,
 reflectance,PVC,model,5,4,1.0,
+reflectance,iron oxide,search,59,41,0.966,PE
+reflectance,iron oxide,model,59,41,1.0,

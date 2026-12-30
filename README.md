@@ -32,12 +32,12 @@ python -m ident.xrd_benchmark results            # all seeds of the alloy runs a
 python -m ident.seeds results                    # several seeds of training, sweep and infrared mixtures as tables
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
-python -m ident.versions                         # the tool on corpus version 5 against version 6, same held-out records
+python -m ident.versions                         # the tool on corpus version 6 against version 7, same held-out records
 python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
 python -m ident.relabel                         # new labels proposed for some of them
 python -m ident.advice                           # which measurement to take next, checked on held-out cases
 python -m ident.grades && python -m ident.nitrile                 # HDPE or LDPE, PA6 or PA66, PET or PBT; the nitrile line of ABS
-python -m ident.version4 models/identify_v5.pkl 6   # laboratories new in version 6, scored once with the version 5 model
+python -m ident.version4 models/identify_v6.pkl 7   # laboratories new in version 7, scored once with the version 6 model
 python -m ident.teach                            # which new materials are recognised in a laboratory the training has not seen
 python -m ident.powder                           # powder diffraction beside the other techniques: minerals, metals, named classes
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured

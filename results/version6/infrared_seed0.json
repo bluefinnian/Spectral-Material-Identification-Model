@@ -1,0 +1,3478 @@
+{
+ "channel": "infrared",
+ "dev_records": 15603,
+ "test_records": 4716,
+ "calibration": {
+  "basis": "each dev source predicted by a model that did not see it",
+  "records": 11827,
+  "groups": 14,
+  "alpha_set": 0.1,
+  "alpha_novel": 0.05,
+  "t_search": 19.85048,
+  "t_model": 1.23011,
+  "novel": 0.52507,
+  "q": {
+   "search": 0.91914,
+   "model": 0.86481
+  }
+ },
+ "dev_out_of_source": {
+  "search": {
+   "accuracy": 0.82954,
+   "accuracy_ci": [
+    0.81527,
+    0.84267
+   ],
+   "class_recall": 0.45948,
+   "class_recall_ci": [
+    0.43529,
+    0.49228
+   ],
+   "source_mean": 0.75146,
+   "records": 11827,
+   "specimens": 5251,
+   "sources": 61,
+   "classes": 19,
+   "by_source": {
+    "adh_dicy_epoxy": [
+     0.0,
+     4
+    ],
+    "adh_prisma": [
+     0.0,
+     8
+    ],
+    "asr_ftir": [
+     0.54884,
+     215
+    ],
+    "coating_radical_scavenger": [
+     0.78571,
+     14
+    ],
+    "dsc_agriplast": [
+     0.33333,
+     3
+    ],
+    "dsc_ebeam": [
+     1.0,
+     4
+    ],
+    "dsc_trex": [
+     1.0,
+     4
+    ],
+    "epoxy_pes_scidb": [
+     0.0,
+     2
+    ],
+    "ftir_plastics": [
+     0.91022,
+     4979
+    ],
+    "ftir_platereader": [
+     0.75321,
+     4591
+    ],
+    "ftir_pllatap": [
+     1.0,
+     7
+    ],
+    "hair_yarn_leeds": [
+     1.0,
+     4
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     3
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     6
+    ],
+    "hemp_thailand": [
+     0.05263,
+     19
+    ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
+    "jute_geotextile": [
+     0.0,
+     2
+    ],
+    "keratin_gdansk": [
+     1.0,
+     6
+    ],
+    "microwpc_ftir": [
+     1.0,
+     60
+    ],
+    "mp_sorption": [
+     1.0,
+     3
+    ],
+    "mulch_slovenia": [
+     1.0,
+     9
+    ],
+    "nrel_ftir": [
+     0.90909,
+     44
+    ],
+    "os_flopp": [
+     0.86032,
+     315
+    ],
+    "os_gorzsas": [
+     1.0,
+     1
+    ],
+    "os_kozloski": [
+     0.85294,
+     374
+    ],
+    "os_moore": [
+     0.89394,
+     264
+    ],
+    "pasuruan": [
+     0.46154,
+     13
+    ],
+    "pe_rotomould": [
+     1.0,
+     36
+    ],
+    "pet_interlab": [
+     0.86777,
+     363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
+    ],
+    "pla_ldh": [
+     1.0,
+     5
+    ],
+    "pmc_10023783": [
+     1.0,
+     1
+    ],
+    "pmc_10499202": [
+     0.0,
+     2
+    ],
+    "pmc_10628284": [
+     1.0,
+     2
+    ],
+    "pmc_10897479": [
+     0.0,
+     1
+    ],
+    "pmc_12594329": [
+     0.0,
+     8
+    ],
+    "pmc_12700423": [
+     1.0,
+     1
+    ],
+    "pmc_12753306": [
+     1.0,
+     1
+    ],
+    "pmc_13149638": [
+     1.0,
+     1
+    ],
+    "pmc_13470477": [
+     1.0,
+     1
+    ],
+    "pmc_13601560": [
+     1.0,
+     1
+    ],
+    "pmc_6731257": [
+     0.0,
+     1
+    ],
+    "pmc_7428285": [
+     0.5,
+     4
+    ],
+    "pmc_7904774": [
+     1.0,
+     2
+    ],
+    "pmc_8292539": [
+     1.0,
+     5
+    ],
+    "pmc_8480893": [
+     0.0,
+     1
+    ],
+    "pmc_9213515": [
+     1.0,
+     1
+    ],
+    "pmc_9532405": [
+     1.0,
+     6
+    ],
+    "pom_aged": [
+     0.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
+    "pvc_waste": [
+     1.0,
+     9
+    ],
+    "rpp_compatibilised": [
+     1.0,
+     4
+    ],
+    "textile_ftir": [
+     1.0,
+     7
+    ],
+    "textiles_archaeological": [
+     1.0,
+     4
+    ],
+    "tpu_lignin": [
+     1.0,
+     1
+    ],
+    "wood_acetylated": [
+     0.829,
+     269
+    ],
+    "wood_coir_silk": [
+     1.0,
+     2
+    ],
+    "wood_fire": [
+     0.34722,
+     72
+    ],
+    "wood_medieval": [
+     1.0,
+     4
+    ],
+    "wood_myrtle": [
+     1.0,
+     1
+    ],
+    "wood_nonwood_plasma": [
+     0.93333,
+     30
+    ]
+   }
+  },
+  "model": {
+   "accuracy": 0.83749,
+   "accuracy_ci": [
+    0.82316,
+    0.85186
+   ],
+   "class_recall": 0.51446,
+   "class_recall_ci": [
+    0.49277,
+    0.55177
+   ],
+   "source_mean": 0.782,
+   "records": 11827,
+   "specimens": 5251,
+   "sources": 61,
+   "classes": 19,
+   "by_source": {
+    "adh_dicy_epoxy": [
+     0.0,
+     4
+    ],
+    "adh_prisma": [
+     0.0,
+     8
+    ],
+    "asr_ftir": [
+     0.88837,
+     215
+    ],
+    "coating_radical_scavenger": [
+     0.71429,
+     14
+    ],
+    "dsc_agriplast": [
+     0.66667,
+     3
+    ],
+    "dsc_ebeam": [
+     1.0,
+     4
+    ],
+    "dsc_trex": [
+     1.0,
+     4
+    ],
+    "epoxy_pes_scidb": [
+     0.0,
+     2
+    ],
+    "ftir_plastics": [
+     0.95943,
+     4979
+    ],
+    "ftir_platereader": [
+     0.70203,
+     4591
+    ],
+    "ftir_pllatap": [
+     1.0,
+     7
+    ],
+    "hair_yarn_leeds": [
+     1.0,
+     4
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     3
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     6
+    ],
+    "hemp_thailand": [
+     0.05263,
+     19
+    ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
+    "jute_geotextile": [
+     1.0,
+     2
+    ],
+    "keratin_gdansk": [
+     1.0,
+     6
+    ],
+    "microwpc_ftir": [
+     1.0,
+     60
+    ],
+    "mp_sorption": [
+     1.0,
+     3
+    ],
+    "mulch_slovenia": [
+     1.0,
+     9
+    ],
+    "nrel_ftir": [
+     0.97727,
+     44
+    ],
+    "os_flopp": [
+     0.95873,
+     315
+    ],
+    "os_gorzsas": [
+     1.0,
+     1
+    ],
+    "os_kozloski": [
+     0.85294,
+     374
+    ],
+    "os_moore": [
+     0.95076,
+     264
+    ],
+    "pasuruan": [
+     1.0,
+     13
+    ],
+    "pe_rotomould": [
+     1.0,
+     36
+    ],
+    "pet_interlab": [
+     0.83196,
+     363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
+    ],
+    "pla_ldh": [
+     1.0,
+     5
+    ],
+    "pmc_10023783": [
+     1.0,
+     1
+    ],
+    "pmc_10499202": [
+     0.0,
+     2
+    ],
+    "pmc_10628284": [
+     1.0,
+     2
+    ],
+    "pmc_10897479": [
+     0.0,
+     1
+    ],
+    "pmc_12594329": [
+     0.0,
+     8
+    ],
+    "pmc_12700423": [
+     1.0,
+     1
+    ],
+    "pmc_12753306": [
+     1.0,
+     1
+    ],
+    "pmc_13149638": [
+     1.0,
+     1
+    ],
+    "pmc_13470477": [
+     1.0,
+     1
+    ],
+    "pmc_13601560": [
+     1.0,
+     1
+    ],
+    "pmc_6731257": [
+     0.0,
+     1
+    ],
+    "pmc_7428285": [
+     1.0,
+     4
+    ],
+    "pmc_7904774": [
+     1.0,
+     2
+    ],
+    "pmc_8292539": [
+     1.0,
+     5
+    ],
+    "pmc_8480893": [
+     0.0,
+     1
+    ],
+    "pmc_9213515": [
+     1.0,
+     1
+    ],
+    "pmc_9532405": [
+     1.0,
+     6
+    ],
+    "pom_aged": [
+     0.25,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
+    "pvc_waste": [
+     1.0,
+     9
+    ],
+    "rpp_compatibilised": [
+     1.0,
+     4
+    ],
+    "textile_ftir": [
+     1.0,
+     7
+    ],
+    "textiles_archaeological": [
+     1.0,
+     4
+    ],
+    "tpu_lignin": [
+     1.0,
+     1
+    ],
+    "wood_acetylated": [
+     0.7026,
+     269
+    ],
+    "wood_coir_silk": [
+     1.0,
+     2
+    ],
+    "wood_fire": [
+     0.36111,
+     72
+    ],
+    "wood_medieval": [
+     1.0,
+     4
+    ],
+    "wood_myrtle": [
+     0.0,
+     1
+    ],
+    "wood_nonwood_plasma": [
+     0.83333,
+     30
+    ]
+   }
+  }
+ },
+ "within": {
+  "search": {
+   "accuracy": 0.94921,
+   "accuracy_ci": [
+    0.94138,
+    0.95731
+   ],
+   "class_recall": 0.85938,
+   "class_recall_ci": [
+    0.83471,
+    0.9018
+   ],
+   "source_mean": 0.94851,
+   "records": 11951,
+   "specimens": 5375,
+   "sources": 64,
+   "classes": 24,
+   "by_source": {
+    "adh_dicy_epoxy": [
+     1.0,
+     4
+    ],
+    "adh_prisma": [
+     1.0,
+     8
+    ],
+    "asr_ftir": [
+     0.9814,
+     215
+    ],
+    "coating_radical_scavenger": [
+     1.0,
+     14
+    ],
+    "dsc_agriplast": [
+     0.66667,
+     3
+    ],
+    "dsc_ebeam": [
+     1.0,
+     4
+    ],
+    "dsc_trex": [
+     1.0,
+     4
+    ],
+    "epoxy_pes_scidb": [
+     1.0,
+     2
+    ],
+    "ftir_plastics": [
+     0.99859,
+     4979
+    ],
+    "ftir_platereader": [
+     0.8826,
+     4591
+    ],
+    "ftir_pllatap": [
+     1.0,
+     7
+    ],
+    "hair_yarn_leeds": [
+     1.0,
+     4
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     3
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     6
+    ],
+    "hemp_thailand": [
+     1.0,
+     19
+    ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
+    "jute_geotextile": [
+     1.0,
+     2
+    ],
+    "keratin_gdansk": [
+     1.0,
+     6
+    ],
+    "lignin_kraft_fractions": [
+     1.0,
+     13
+    ],
+    "lignin_organosolv": [
+     1.0,
+     2
+    ],
+    "lignin_poznan": [
+     1.0,
+     4
+    ],
+    "microwpc_ftir": [
+     1.0,
+     60
+    ],
+    "mp_sorption": [
+     1.0,
+     3
+    ],
+    "mulch_slovenia": [
+     1.0,
+     9
+    ],
+    "nrel_ftir": [
+     0.95455,
+     44
+    ],
+    "os_flopp": [
+     0.96508,
+     315
+    ],
+    "os_gorzsas": [
+     1.0,
+     5
+    ],
+    "os_kozloski": [
+     0.96791,
+     374
+    ],
+    "os_moore": [
+     0.95041,
+     363
+    ],
+    "pasuruan": [
+     0.92308,
+     13
+    ],
+    "pe_rotomould": [
+     1.0,
+     36
+    ],
+    "pet_interlab": [
+     0.98072,
+     363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
+    ],
+    "pla_ldh": [
+     1.0,
+     5
+    ],
+    "pmc_10023783": [
+     1.0,
+     1
+    ],
+    "pmc_10499202": [
+     0.5,
+     2
+    ],
+    "pmc_10628284": [
+     1.0,
+     2
+    ],
+    "pmc_10897479": [
+     0.0,
+     1
+    ],
+    "pmc_12594329": [
+     1.0,
+     8
+    ],
+    "pmc_12700423": [
+     1.0,
+     1
+    ],
+    "pmc_12753306": [
+     1.0,
+     1
+    ],
+    "pmc_13149638": [
+     1.0,
+     1
+    ],
+    "pmc_13470477": [
+     1.0,
+     1
+    ],
+    "pmc_13601560": [
+     1.0,
+     1
+    ],
+    "pmc_6731257": [
+     1.0,
+     1
+    ],
+    "pmc_7428285": [
+     1.0,
+     4
+    ],
+    "pmc_7904774": [
+     1.0,
+     2
+    ],
+    "pmc_8292539": [
+     1.0,
+     5
+    ],
+    "pmc_8480893": [
+     0.0,
+     1
+    ],
+    "pmc_9213515": [
+     1.0,
+     1
+    ],
+    "pmc_9532405": [
+     1.0,
+     6
+    ],
+    "pom_aged": [
+     1.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
+    "pvc_waste": [
+     1.0,
+     9
+    ],
+    "rpp_compatibilised": [
+     1.0,
+     4
+    ],
+    "textile_ftir": [
+     1.0,
+     7
+    ],
+    "textiles_archaeological": [
+     1.0,
+     4
+    ],
+    "tpu_lignin": [
+     1.0,
+     3
+    ],
+    "wood_acetylated": [
+     1.0,
+     269
+    ],
+    "wood_coir_silk": [
+     1.0,
+     2
+    ],
+    "wood_fire": [
+     1.0,
+     72
+    ],
+    "wood_medieval": [
+     1.0,
+     4
+    ],
+    "wood_myrtle": [
+     1.0,
+     1
+    ],
+    "wood_nonwood_plasma": [
+     0.93333,
+     30
+    ]
+   }
+  },
+  "model": {
+   "accuracy": 0.9518,
+   "accuracy_ci": [
+    0.9443,
+    0.95924
+   ],
+   "class_recall": 0.88548,
+   "class_recall_ci": [
+    0.86247,
+    0.92721
+   ],
+   "source_mean": 0.94939,
+   "records": 11951,
+   "specimens": 5375,
+   "sources": 64,
+   "classes": 24,
+   "by_source": {
+    "adh_dicy_epoxy": [
+     1.0,
+     4
+    ],
+    "adh_prisma": [
+     1.0,
+     8
+    ],
+    "asr_ftir": [
+     0.94884,
+     215
+    ],
+    "coating_radical_scavenger": [
+     0.92857,
+     14
+    ],
+    "dsc_agriplast": [
+     0.66667,
+     3
+    ],
+    "dsc_ebeam": [
+     1.0,
+     4
+    ],
+    "dsc_trex": [
+     1.0,
+     4
+    ],
+    "epoxy_pes_scidb": [
+     1.0,
+     2
+    ],
+    "ftir_plastics": [
+     0.99337,
+     4979
+    ],
+    "ftir_platereader": [
+     0.89196,
+     4591
+    ],
+    "ftir_pllatap": [
+     1.0,
+     7
+    ],
+    "hair_yarn_leeds": [
+     1.0,
+     4
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     3
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     6
+    ],
+    "hemp_thailand": [
+     1.0,
+     19
+    ],
+    "hips_yogurt": [
+     1.0,
+     8
+    ],
+    "jute_geotextile": [
+     1.0,
+     2
+    ],
+    "keratin_gdansk": [
+     1.0,
+     6
+    ],
+    "lignin_kraft_fractions": [
+     1.0,
+     13
+    ],
+    "lignin_organosolv": [
+     1.0,
+     2
+    ],
+    "lignin_poznan": [
+     1.0,
+     4
+    ],
+    "microwpc_ftir": [
+     1.0,
+     60
+    ],
+    "mp_sorption": [
+     1.0,
+     3
+    ],
+    "mulch_slovenia": [
+     1.0,
+     9
+    ],
+    "nrel_ftir": [
+     0.97727,
+     44
+    ],
+    "os_flopp": [
+     0.98095,
+     315
+    ],
+    "os_gorzsas": [
+     1.0,
+     5
+    ],
+    "os_kozloski": [
+     0.98663,
+     374
+    ],
+    "os_moore": [
+     0.9697,
+     363
+    ],
+    "pasuruan": [
+     1.0,
+     13
+    ],
+    "pe_rotomould": [
+     1.0,
+     36
+    ],
+    "pet_interlab": [
+     0.98347,
+     363
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     9
+    ],
+    "pla_ldh": [
+     1.0,
+     5
+    ],
+    "pmc_10023783": [
+     1.0,
+     1
+    ],
+    "pmc_10499202": [
+     1.0,
+     2
+    ],
+    "pmc_10628284": [
+     1.0,
+     2
+    ],
+    "pmc_10897479": [
+     0.0,
+     1
+    ],
+    "pmc_12594329": [
+     1.0,
+     8
+    ],
+    "pmc_12700423": [
+     1.0,
+     1
+    ],
+    "pmc_12753306": [
+     1.0,
+     1
+    ],
+    "pmc_13149638": [
+     1.0,
+     1
+    ],
+    "pmc_13470477": [
+     1.0,
+     1
+    ],
+    "pmc_13601560": [
+     1.0,
+     1
+    ],
+    "pmc_6731257": [
+     1.0,
+     1
+    ],
+    "pmc_7428285": [
+     1.0,
+     4
+    ],
+    "pmc_7904774": [
+     0.5,
+     2
+    ],
+    "pmc_8292539": [
+     1.0,
+     5
+    ],
+    "pmc_8480893": [
+     0.0,
+     1
+    ],
+    "pmc_9213515": [
+     1.0,
+     1
+    ],
+    "pmc_9532405": [
+     1.0,
+     6
+    ],
+    "pom_aged": [
+     1.0,
+     4
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     6
+    ],
+    "pvc_waste": [
+     1.0,
+     9
+    ],
+    "rpp_compatibilised": [
+     1.0,
+     4
+    ],
+    "textile_ftir": [
+     1.0,
+     7
+    ],
+    "textiles_archaeological": [
+     1.0,
+     4
+    ],
+    "tpu_lignin": [
+     1.0,
+     3
+    ],
+    "wood_acetylated": [
+     1.0,
+     269
+    ],
+    "wood_coir_silk": [
+     1.0,
+     2
+    ],
+    "wood_fire": [
+     1.0,
+     72
+    ],
+    "wood_medieval": [
+     1.0,
+     4
+    ],
+    "wood_myrtle": [
+     1.0,
+     1
+    ],
+    "wood_nonwood_plasma": [
+     0.93333,
+     30
+    ]
+   }
+  }
+ },
+ "held_out": {
+  "search": {
+   "accuracy": 0.8312,
+   "accuracy_ci": [
+    0.69669,
+    0.91807
+   ],
+   "class_recall": 0.65645,
+   "class_recall_ci": [
+    0.6199,
+    0.79607
+   ],
+   "source_mean": 0.82964,
+   "records": 3673,
+   "specimens": 1500,
+   "sources": 61,
+   "classes": 24,
+   "by_source": {
+    "aged_env_ftir": [
+     1.0,
+     102
+    ],
+    "blop": [
+     0.86364,
+     22
+    ],
+    "cellulose_ma": [
+     1.0,
+     1
+    ],
+    "coffee_husk_lignin": [
+     0.0,
+     1
+    ],
+    "dsc_biolldpe": [
+     1.0,
+     192
+    ],
+    "dsc_blacktea": [
+     1.0,
+     1
+    ],
+    "dsc_cups": [
+     1.0,
+     6
+    ],
+    "dsc_ldpefill": [
+     1.0,
+     3
+    ],
+    "dsc_pepp_env": [
+     0.87755,
+     49
+    ],
+    "dsc_plamwcnt": [
+     1.0,
+     2
+    ],
+    "dsc_ppcf": [
+     1.0,
+     4
+    ],
+    "fdm_space": [
+     1.0,
+     1
+    ],
+    "ftir_biochar": [
+     1.0,
+     1
+    ],
+    "ftir_filter": [
+     0.42667,
+     900
+    ],
+    "ftir_metalloid": [
+     0.875,
+     48
+    ],
+    "ftir_plalignin": [
+     1.0,
+     1
+    ],
+    "hdpe_waste": [
+     1.0,
+     1
+    ],
+    "hemp_antibacterial": [
+     1.0,
+     5
+    ],
+    "keratin_feathers": [
+     0.66667,
+     3
+    ],
+    "ldpe_modifiers": [
+     1.0,
+     1
+    ],
+    "mnhn": [
+     0.38235,
+     34
+    ],
+    "nanocellulose": [
+     1.0,
+     1
+    ],
+    "nylon6_yarn": [
+     1.0,
+     21
+    ],
+    "os_adamopoulou": [
+     0.97788,
+     452
+    ],
+    "os_davidson": [
+     0.98333,
+     300
+    ],
+    "pc_fibres": [
+     1.0,
+     6
+    ],
+    "pe_tire": [
+     1.0,
+     2
+    ],
+    "pe_weathered_film": [
+     1.0,
+     9
+    ],
+    "pet_mp_aged": [
+     1.0,
+     2
+    ],
+    "phbv_eva": [
+     1.0,
+     1
+    ],
+    "pla_jute": [
+     0.5,
+     2
+    ],
+    "pla_pbs_nfc": [
+     1.0,
+     3
+    ],
+    "pla_peaz": [
+     1.0,
+     1
+    ],
+    "pmc_10247702": [
+     1.0,
+     1
+    ],
+    "pmc_10338494": [
+     1.0,
+     3
+    ],
+    "pmc_10480443": [
+     0.0,
+     1
+    ],
+    "pmc_10873403": [
+     1.0,
+     1
+    ],
+    "pmc_10881973": [
+     0.0,
+     1
+    ],
+    "pmc_11004134": [
+     1.0,
+     1
+    ],
+    "pmc_11061138": [
+     1.0,
+     5
+    ],
+    "pmc_13280842": [
+     0.5,
+     2
+    ],
+    "pmc_13324026": [
+     1.0,
+     4
+    ],
+    "pmc_13385818": [
+     0.0,
+     4
+    ],
+    "pmc_13488340": [
+     1.0,
+     9
+    ],
+    "pmc_13873915": [
+     1.0,
+     1
+    ],
+    "pmc_6506600": [
+     0.0,
+     1
+    ],
+    "pmc_8586446": [
+     1.0,
+     1
+    ],
+    "pmc_9329472": [
+     0.0,
+     1
+    ],
+    "pmc_9334262": [
+     1.0,
+     3
+    ],
+    "pmc_9468150": [
+     1.0,
+     1
+    ],
+    "pmc_9468159": [
+     0.81818,
+     11
+    ],
+    "pmc_9499976": [
+     1.0,
+     1
+    ],
+    "pmc_9617538": [
+     0.0,
+     2
+    ],
+    "pmc_9895034": [
+     1.0,
+     12
+    ],
+    "pp_grid": [
+     1.0,
+     4
+    ],
+    "ps_lids": [
+     0.9787,
+     1127
+    ],
+    "sequential_poly": [
+     1.0,
+     1
+    ],
+    "textile_fibres_kcl": [
+     0.91743,
+     109
+    ],
+    "treat_polymers": [
+     0.98324,
+     179
+    ],
+    "wood_historical": [
+     1.0,
+     2
+    ],
+    "wood_pulp_tga": [
+     0.85714,
+     7
+    ]
+   },
+   "ece": 0.26774,
+   "reliability": [
+    [
+     0.25034,
+     0.52446,
+     368
+    ],
+    [
+     0.30837,
+     0.75815,
+     368
+    ],
+    [
+     0.34375,
+     0.68207,
+     368
+    ],
+    [
+     0.4002,
+     0.6594,
+     367
+    ],
+    [
+     0.47573,
+     0.85286,
+     367
+    ],
+    [
+     0.59011,
+     0.87738,
+     367
+    ],
+    [
+     0.68898,
+     0.99728,
+     367
+    ],
+    [
+     0.72649,
+     0.9891,
+     367
+    ],
+    [
+     0.85748,
+     0.97548,
+     367
+    ],
+    [
+     0.99532,
+     0.99728,
+     367
+    ]
+   ],
+   "abstain": {
+    "answered": 0.23251,
+    "answered_ci": [
+     0.1698,
+     0.27844
+    ],
+    "right_when_answered": 0.9918,
+    "right_when_answered_ci": [
+     0.97726,
+     1.0
+    ],
+    "answered_records": 854,
+    "unseen": {
+     "PAN": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PBAT": {
+      "records": 75,
+      "specimens": 16,
+      "abstained": 0.98667,
+      "ci": [
+       0.8125,
+       1.0
+      ]
+     },
+     "PEI": {
+      "records": 60,
+      "specimens": 1,
+      "abstained": 0.98333,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PVA": {
+      "records": 66,
+      "specimens": 7,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "other crystalline": {
+      "records": 335,
+      "specimens": 335,
+      "abstained": 0.88955,
+      "ci": [
+       0.85373,
+       0.92239
+      ]
+     },
+     "other polymer": {
+      "records": 495,
+      "specimens": 242,
+      "abstained": 0.89899,
+      "ci": [
+       0.83155,
+       0.93806
+      ]
+     },
+     "silk": {
+      "records": 11,
+      "specimens": 7,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "curve": [
+    {
+     "alpha": 0.01,
+     "answered": 0.04193,
+     "right": 1.0,
+     "unseen_abstained": 0.99329
+    },
+    {
+     "alpha": 0.02,
+     "answered": 0.05608,
+     "right": 1.0,
+     "unseen_abstained": 0.99137
+    },
+    {
+     "alpha": 0.05,
+     "answered": 0.11898,
+     "right": 0.99771,
+     "unseen_abstained": 0.96836
+    },
+    {
+     "alpha": 0.1,
+     "answered": 0.36482,
+     "right": 0.99254,
+     "unseen_abstained": 0.89453
+    },
+    {
+     "alpha": 0.15,
+     "answered": 0.73891,
+     "right": 0.94805,
+     "unseen_abstained": 0.67018
+    },
+    {
+     "alpha": 0.2,
+     "answered": 0.7449,
+     "right": 0.93933,
+     "unseen_abstained": 0.64621
+    },
+    {
+     "alpha": 0.3,
+     "answered": 0.66975,
+     "right": 0.92846,
+     "unseen_abstained": 0.61649
+    }
+   ]
+  },
+  "model": {
+   "accuracy": 0.80697,
+   "accuracy_ci": [
+    0.667,
+    0.9023
+   ],
+   "class_recall": 0.62293,
+   "class_recall_ci": [
+    0.59408,
+    0.76045
+   ],
+   "source_mean": 0.82686,
+   "records": 3673,
+   "specimens": 1500,
+   "sources": 61,
+   "classes": 24,
+   "by_source": {
+    "aged_env_ftir": [
+     1.0,
+     102
+    ],
+    "blop": [
+     0.86364,
+     22
+    ],
+    "cellulose_ma": [
+     1.0,
+     1
+    ],
+    "coffee_husk_lignin": [
+     0.0,
+     1
+    ],
+    "dsc_biolldpe": [
+     1.0,
+     192
+    ],
+    "dsc_blacktea": [
+     1.0,
+     1
+    ],
+    "dsc_cups": [
+     1.0,
+     6
+    ],
+    "dsc_ldpefill": [
+     1.0,
+     3
+    ],
+    "dsc_pepp_env": [
+     1.0,
+     49
+    ],
+    "dsc_plamwcnt": [
+     1.0,
+     2
+    ],
+    "dsc_ppcf": [
+     1.0,
+     4
+    ],
+    "fdm_space": [
+     1.0,
+     1
+    ],
+    "ftir_biochar": [
+     1.0,
+     1
+    ],
+    "ftir_filter": [
+     0.31889,
+     900
+    ],
+    "ftir_metalloid": [
+     0.875,
+     48
+    ],
+    "ftir_plalignin": [
+     1.0,
+     1
+    ],
+    "hdpe_waste": [
+     1.0,
+     1
+    ],
+    "hemp_antibacterial": [
+     1.0,
+     5
+    ],
+    "keratin_feathers": [
+     0.66667,
+     3
+    ],
+    "ldpe_modifiers": [
+     1.0,
+     1
+    ],
+    "mnhn": [
+     0.41176,
+     34
+    ],
+    "nanocellulose": [
+     1.0,
+     1
+    ],
+    "nylon6_yarn": [
+     1.0,
+     21
+    ],
+    "os_adamopoulou": [
+     0.99558,
+     452
+    ],
+    "os_davidson": [
+     0.98667,
+     300
+    ],
+    "pc_fibres": [
+     1.0,
+     6
+    ],
+    "pe_tire": [
+     1.0,
+     2
+    ],
+    "pe_weathered_film": [
+     1.0,
+     9
+    ],
+    "pet_mp_aged": [
+     1.0,
+     2
+    ],
+    "phbv_eva": [
+     1.0,
+     1
+    ],
+    "pla_jute": [
+     1.0,
+     2
+    ],
+    "pla_pbs_nfc": [
+     1.0,
+     3
+    ],
+    "pla_peaz": [
+     1.0,
+     1
+    ],
+    "pmc_10247702": [
+     1.0,
+     1
+    ],
+    "pmc_10338494": [
+     1.0,
+     3
+    ],
+    "pmc_10480443": [
+     0.0,
+     1
+    ],
+    "pmc_10873403": [
+     1.0,
+     1
+    ],
+    "pmc_10881973": [
+     0.0,
+     1
+    ],
+    "pmc_11004134": [
+     1.0,
+     1
+    ],
+    "pmc_11061138": [
+     1.0,
+     5
+    ],
+    "pmc_13280842": [
+     0.5,
+     2
+    ],
+    "pmc_13324026": [
+     1.0,
+     4
+    ],
+    "pmc_13385818": [
+     0.5,
+     4
+    ],
+    "pmc_13488340": [
+     1.0,
+     9
+    ],
+    "pmc_13873915": [
+     1.0,
+     1
+    ],
+    "pmc_6506600": [
+     0.0,
+     1
+    ],
+    "pmc_8586446": [
+     0.0,
+     1
+    ],
+    "pmc_9329472": [
+     0.0,
+     1
+    ],
+    "pmc_9334262": [
+     0.66667,
+     3
+    ],
+    "pmc_9468150": [
+     1.0,
+     1
+    ],
+    "pmc_9468159": [
+     0.81818,
+     11
+    ],
+    "pmc_9499976": [
+     1.0,
+     1
+    ],
+    "pmc_9617538": [
+     0.0,
+     2
+    ],
+    "pmc_9895034": [
+     1.0,
+     12
+    ],
+    "pp_grid": [
+     1.0,
+     4
+    ],
+    "ps_lids": [
+     0.97516,
+     1127
+    ],
+    "sequential_poly": [
+     1.0,
+     1
+    ],
+    "textile_fibres_kcl": [
+     0.89908,
+     109
+    ],
+    "treat_polymers": [
+     0.96089,
+     179
+    ],
+    "wood_historical": [
+     1.0,
+     2
+    ],
+    "wood_pulp_tga": [
+     1.0,
+     7
+    ]
+   },
+   "ece": 0.04279,
+   "reliability": [
+    [
+     0.14517,
+     0.03533,
+     368
+    ],
+    [
+     0.27693,
+     0.3125,
+     368
+    ],
+    [
+     0.64867,
+     0.76359,
+     368
+    ],
+    [
+     0.92929,
+     0.99183,
+     367
+    ],
+    [
+     0.95917,
+     0.99728,
+     367
+    ],
+    [
+     0.97147,
+     1.0,
+     367
+    ],
+    [
+     0.9811,
+     1.0,
+     367
+    ],
+    [
+     0.98819,
+     0.99183,
+     367
+    ],
+    [
+     0.99348,
+     0.98093,
+     367
+    ],
+    [
+     0.99701,
+     1.0,
+     367
+    ]
+   ],
+   "abstain": {
+    "answered": 0.82603,
+    "answered_ci": [
+     0.71294,
+     0.89652
+    ],
+    "right_when_answered": 0.93342,
+    "right_when_answered_ci": [
+     0.85277,
+     0.97414
+    ],
+    "answered_records": 3034,
+    "unseen": {
+     "PAN": {
+      "records": 1,
+      "specimens": 1,
+      "abstained": 1.0,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PBAT": {
+      "records": 75,
+      "specimens": 16,
+      "abstained": 0.94667,
+      "ci": [
+       0.75,
+       1.0
+      ]
+     },
+     "PEI": {
+      "records": 60,
+      "specimens": 1,
+      "abstained": 0.63333,
+      "ci": [
+       NaN,
+       NaN
+      ]
+     },
+     "PVA": {
+      "records": 66,
+      "specimens": 7,
+      "abstained": 0.93939,
+      "ci": [
+       0.42857,
+       0.9697
+      ]
+     },
+     "other crystalline": {
+      "records": 335,
+      "specimens": 335,
+      "abstained": 0.8597,
+      "ci": [
+       0.8209,
+       0.89552
+      ]
+     },
+     "other polymer": {
+      "records": 495,
+      "specimens": 242,
+      "abstained": 0.50101,
+      "ci": [
+       0.31651,
+       0.65419
+      ]
+     },
+     "silk": {
+      "records": 11,
+      "specimens": 7,
+      "abstained": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "curve": [
+    {
+     "alpha": 0.01,
+     "answered": 0.24612,
+     "right": 0.99004,
+     "unseen_abstained": 0.94823
+    },
+    {
+     "alpha": 0.02,
+     "answered": 0.41628,
+     "right": 0.99346,
+     "unseen_abstained": 0.93001
+    },
+    {
+     "alpha": 0.05,
+     "answered": 0.70106,
+     "right": 0.99456,
+     "unseen_abstained": 0.85139
+    },
+    {
+     "alpha": 0.1,
+     "answered": 0.82875,
+     "right": 0.94054,
+     "unseen_abstained": 0.64525
+    },
+    {
+     "alpha": 0.15,
+     "answered": 0.81868,
+     "right": 0.96242,
+     "unseen_abstained": 0.69415
+    },
+    {
+     "alpha": 0.2,
+     "answered": 0.76341,
+     "right": 0.98787,
+     "unseen_abstained": 0.76222
+    },
+    {
+     "alpha": 0.3,
+     "answered": 0.70188,
+     "right": 0.99496,
+     "unseen_abstained": 0.84851
+    }
+   ]
+  }
+ },
+ "classes": [
+  "ABS",
+  "EVA",
+  "EVOH",
+  "PA",
+  "PAN",
+  "PBAT",
+  "PBT",
+  "PC",
+  "PE",
+  "PEI",
+  "PET",
+  "PHB",
+  "PLA",
+  "PMMA",
+  "POM",
+  "PP",
+  "PS",
+  "PTFE",
+  "PU",
+  "PVA",
+  "PVC",
+  "PVDF",
+  "SAN",
+  "calcite",
+  "cellulose",
+  "epoxy",
+  "iron oxide",
+  "keratin (wool, hair, feather)",
+  "lignin",
+  "quartz",
+  "silicone",
+  "silk",
+  "talc",
+  "wood"
+ ],
+ "model_minus_search": {
+  "difference": -0.02423,
+  "ci": [
+   -0.078,
+   0.01295
+  ]
+ },
+ "confusions": [
+  {
+   "true": "PET",
+   "called": "silicone",
+   "records": 60,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PU",
+   "called": "PA",
+   "records": 60,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PTFE",
+   "called": "silicone",
+   "records": 58,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PC",
+   "called": "silicone",
+   "records": 53,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "silicone",
+   "records": 53,
+   "specimens": 2,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "cellulose",
+   "records": 41,
+   "specimens": 2,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "silicone",
+   "records": 34,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PP",
+   "called": "silicone",
+   "records": 32,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "POM",
+   "called": "silicone",
+   "records": 30,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "PA",
+   "records": 27,
+   "specimens": 3,
+   "sources": [
+    "ftir_filter",
+    "pmc_10480443",
+    "pmc_6506600"
+   ]
+  },
+  {
+   "true": "POM",
+   "called": "PS",
+   "records": 24,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "iron oxide",
+   "records": 21,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "silicone",
+   "records": 19,
+   "specimens": 2,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "silicone",
+   "records": 13,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "PA",
+   "records": 12,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "silicone",
+   "records": 11,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PLA",
+   "called": "silicone",
+   "records": 10,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "EVA",
+   "records": 9,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "talc",
+   "records": 9,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "PP",
+   "records": 8,
+   "specimens": 8,
+   "sources": [
+    "ftir_metalloid",
+    "os_adamopoulou",
+    "os_davidson"
+   ]
+  },
+  {
+   "true": "PC",
+   "called": "iron oxide",
+   "records": 7,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "PA",
+   "records": 6,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "PHB",
+   "records": 6,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "ABS",
+   "records": 6,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "POM",
+   "called": "PA",
+   "records": 5,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "ABS",
+   "called": "PS",
+   "records": 4,
+   "specimens": 4,
+   "sources": [
+    "treat_polymers"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "wood",
+   "records": 4,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "PE",
+   "records": 4,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "PP",
+   "records": 4,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "calcite",
+   "records": 4,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "wood",
+   "records": 4,
+   "specimens": 4,
+   "sources": [
+    "blop",
+    "pmc_9334262",
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "PE",
+   "records": 4,
+   "specimens": 4,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "ABS",
+   "called": "SAN",
+   "records": 3,
+   "specimens": 3,
+   "sources": [
+    "treat_polymers"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "EVA",
+   "records": 3,
+   "specimens": 2,
+   "sources": [
+    "ftir_filter",
+    "os_davidson"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "quartz",
+   "records": 3,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "PS",
+   "records": 3,
+   "specimens": 3,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "PET",
+   "called": "PBT",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "PLA",
+   "called": "iron oxide",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "PMMA",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "wood",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "PTFE",
+   "called": "cellulose",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PU",
+   "called": "PVC",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "pmc_13385818"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "PP",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "pmc_9468159"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "PE",
+   "records": 2,
+   "specimens": 1,
+   "sources": [
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "PU",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "blop",
+    "pmc_9617538"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "PP",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "cellulose",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "mnhn",
+    "pmc_9329472"
+   ]
+  },
+  {
+   "true": "keratin (wool, hair, feather)",
+   "called": "PP",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "keratin_feathers",
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "wood",
+   "called": "PE",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "wood",
+   "called": "cellulose",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "PET",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "os_davidson"
+   ]
+  },
+  {
+   "true": "PE",
+   "called": "iron oxide",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PLA",
+   "called": "ABS",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "pmc_8586446"
+   ]
+  },
+  {
+   "true": "PLA",
+   "called": "PA",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PLA",
+   "called": "PE",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "blop"
+   ]
+  },
+  {
+   "true": "PMMA",
+   "called": "PVC",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "POM",
+   "called": "wood",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PP",
+   "called": "wood",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "PET",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "PU",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_metalloid"
+   ]
+  },
+  {
+   "true": "PS",
+   "called": "keratin (wool, hair, feather)",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ps_lids"
+   ]
+  },
+  {
+   "true": "PU",
+   "called": "PMMA",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "pmc_10881973"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "PS",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "os_davidson"
+   ]
+  },
+  {
+   "true": "PVC",
+   "called": "wood",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "ftir_filter"
+   ]
+  },
+  {
+   "true": "calcite",
+   "called": "PE",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "calcite",
+   "called": "PVC",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "PET",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "PVC",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "pmc_9617538"
+   ]
+  },
+  {
+   "true": "cellulose",
+   "called": "silk",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "PET",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "talc",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "keratin (wool, hair, feather)",
+   "called": "PMMA",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "keratin (wool, hair, feather)",
+   "called": "cellulose",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "textile_fibres_kcl"
+   ]
+  },
+  {
+   "true": "lignin",
+   "called": "PAN",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "pmc_13280842"
+   ]
+  },
+  {
+   "true": "lignin",
+   "called": "wood",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "coffee_husk_lignin"
+   ]
+  },
+  {
+   "true": "quartz",
+   "called": "ABS",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  },
+  {
+   "true": "quartz",
+   "called": "PS",
+   "records": 1,
+   "specimens": 1,
+   "sources": [
+    "mnhn"
+   ]
+  }
+ ],
+ "leaked": {
+  "search": {
+   "accuracy": 0.98351,
+   "accuracy_ci": [
+    0.97782,
+    0.98842
+   ],
+   "class_recall": 0.97482,
+   "class_recall_ci": [
+    0.95723,
+    0.98737
+   ],
+   "source_mean": 0.96341,
+   "records": 3215,
+   "specimens": 2127,
+   "sources": 89,
+   "classes": 24,
+   "by_source": {
+    "adh_prisma": [
+     1.0,
+     4
+    ],
+    "aged_env_ftir": [
+     1.0,
+     30
+    ],
+    "asr_ftir": [
+     1.0,
+     39
+    ],
+    "blop": [
+     0.66667,
+     3
+    ],
+    "cellulose_ma": [
+     1.0,
+     1
+    ],
+    "coating_radical_scavenger": [
+     1.0,
+     2
+    ],
+    "dsc_agriplast": [
+     1.0,
+     1
+    ],
+    "dsc_biolldpe": [
+     1.0,
+     32
+    ],
+    "dsc_blacktea": [
+     1.0,
+     1
+    ],
+    "dsc_cups": [
+     1.0,
+     4
+    ],
+    "dsc_ebeam": [
+     1.0,
+     1
+    ],
+    "dsc_ldpefill": [
+     1.0,
+     1
+    ],
+    "dsc_pepp_env": [
+     1.0,
+     9
+    ],
+    "dsc_ppcf": [
+     1.0,
+     1
+    ],
+    "dsc_trex": [
+     1.0,
+     2
+    ],
+    "ftir_biochar": [
+     1.0,
+     1
+    ],
+    "ftir_filter": [
+     0.9711,
+     173
+    ],
+    "ftir_metalloid": [
+     0.625,
+     8
+    ],
+    "ftir_plalignin": [
+     1.0,
+     1
+    ],
+    "ftir_plastics": [
+     0.99901,
+     1010
+    ],
+    "ftir_platereader": [
+     0.97368,
+     988
+    ],
+    "ftir_pllatap": [
+     1.0,
+     3
+    ],
+    "hair_yarn_leeds": [
+     1.0,
+     1
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     1
+    ],
+    "hemp_antibacterial": [
+     1.0,
+     2
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     1
+    ],
+    "hemp_thailand": [
+     1.0,
+     4
+    ],
+    "hips_yogurt": [
+     1.0,
+     1
+    ],
+    "keratin_feathers": [
+     1.0,
+     1
+    ],
+    "keratin_gdansk": [
+     1.0,
+     1
+    ],
+    "lignin_kraft_fractions": [
+     1.0,
+     3
+    ],
+    "lignin_organosolv": [
+     1.0,
+     1
+    ],
+    "lignin_poznan": [
+     1.0,
+     1
+    ],
+    "microwpc_ftir": [
+     1.0,
+     14
+    ],
+    "mnhn": [
+     0.88889,
+     9
+    ],
+    "mp_sorption": [
+     1.0,
+     2
+    ],
+    "mulch_slovenia": [
+     1.0,
+     1
+    ],
+    "nrel_ftir": [
+     0.83333,
+     6
+    ],
+    "nylon6_yarn": [
+     1.0,
+     3
+    ],
+    "os_adamopoulou": [
+     0.9881,
+     84
+    ],
+    "os_davidson": [
+     0.96364,
+     55
+    ],
+    "os_flopp": [
+     0.96774,
+     62
+    ],
+    "os_kozloski": [
+     0.98413,
+     63
+    ],
+    "os_moore": [
+     0.97468,
+     79
+    ],
+    "pasuruan": [
+     0.0,
+     1
+    ],
+    "pc_fibres": [
+     1.0,
+     1
+    ],
+    "pe_rotomould": [
+     1.0,
+     3
+    ],
+    "pe_tire": [
+     1.0,
+     1
+    ],
+    "pe_weathered_film": [
+     1.0,
+     2
+    ],
+    "pet_interlab": [
+     0.95122,
+     82
+    ],
+    "pet_mp_aged": [
+     1.0,
+     1
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     3
+    ],
+    "pla_jute": [
+     1.0,
+     1
+    ],
+    "pla_peaz": [
+     1.0,
+     1
+    ],
+    "pmc_10338494": [
+     1.0,
+     1
+    ],
+    "pmc_10873403": [
+     1.0,
+     1
+    ],
+    "pmc_10897479": [
+     1.0,
+     1
+    ],
+    "pmc_11061138": [
+     1.0,
+     1
+    ],
+    "pmc_12594329": [
+     1.0,
+     1
+    ],
+    "pmc_12700423": [
+     1.0,
+     1
+    ],
+    "pmc_13324026": [
+     1.0,
+     1
+    ],
+    "pmc_13385818": [
+     1.0,
+     2
+    ],
+    "pmc_13470477": [
+     1.0,
+     1
+    ],
+    "pmc_13488340": [
+     1.0,
+     3
+    ],
+    "pmc_13873915": [
+     0.0,
+     1
+    ],
+    "pmc_6506600": [
+     1.0,
+     1
+    ],
+    "pmc_7428285": [
+     1.0,
+     2
+    ],
+    "pmc_8292539": [
+     1.0,
+     3
+    ],
+    "pmc_8586446": [
+     1.0,
+     1
+    ],
+    "pmc_9334262": [
+     1.0,
+     1
+    ],
+    "pmc_9468159": [
+     1.0,
+     4
+    ],
+    "pmc_9532405": [
+     1.0,
+     1
+    ],
+    "pmc_9895034": [
+     1.0,
+     1
+    ],
+    "pom_aged": [
+     1.0,
+     2
+    ],
+    "pp_grid": [
+     1.0,
+     3
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     3
+    ],
+    "ps_lids": [
+     1.0,
+     213
+    ],
+    "pvc_waste": [
+     1.0,
+     5
+    ],
+    "rpp_compatibilised": [
+     1.0,
+     2
+    ],
+    "textile_fibres_kcl": [
+     0.95652,
+     23
+    ],
+    "textile_ftir": [
+     1.0,
+     2
+    ],
+    "textiles_archaeological": [
+     1.0,
+     1
+    ],
+    "tpu_lignin": [
+     1.0,
+     2
+    ],
+    "treat_polymers": [
+     1.0,
+     38
+    ],
+    "wood_acetylated": [
+     1.0,
+     61
+    ],
+    "wood_fire": [
+     1.0,
+     20
+    ],
+    "wood_myrtle": [
+     1.0,
+     1
+    ],
+    "wood_nonwood_plasma": [
+     1.0,
+     4
+    ],
+    "wood_pulp_tga": [
+     1.0,
+     1
+    ]
+   }
+  },
+  "model": {
+   "accuracy": 0.94619,
+   "accuracy_ci": [
+    0.92724,
+    0.96048
+   ],
+   "class_recall": 0.93634,
+   "class_recall_ci": [
+    0.91576,
+    0.96817
+   ],
+   "source_mean": 0.97033,
+   "records": 3215,
+   "specimens": 2127,
+   "sources": 89,
+   "classes": 24,
+   "by_source": {
+    "adh_prisma": [
+     1.0,
+     4
+    ],
+    "aged_env_ftir": [
+     1.0,
+     30
+    ],
+    "asr_ftir": [
+     0.94872,
+     39
+    ],
+    "blop": [
+     0.66667,
+     3
+    ],
+    "cellulose_ma": [
+     1.0,
+     1
+    ],
+    "coating_radical_scavenger": [
+     1.0,
+     2
+    ],
+    "dsc_agriplast": [
+     1.0,
+     1
+    ],
+    "dsc_biolldpe": [
+     1.0,
+     32
+    ],
+    "dsc_blacktea": [
+     1.0,
+     1
+    ],
+    "dsc_cups": [
+     1.0,
+     4
+    ],
+    "dsc_ebeam": [
+     1.0,
+     1
+    ],
+    "dsc_ldpefill": [
+     1.0,
+     1
+    ],
+    "dsc_pepp_env": [
+     1.0,
+     9
+    ],
+    "dsc_ppcf": [
+     1.0,
+     1
+    ],
+    "dsc_trex": [
+     1.0,
+     2
+    ],
+    "ftir_biochar": [
+     1.0,
+     1
+    ],
+    "ftir_filter": [
+     0.7052,
+     173
+    ],
+    "ftir_metalloid": [
+     0.625,
+     8
+    ],
+    "ftir_plalignin": [
+     1.0,
+     1
+    ],
+    "ftir_plastics": [
+     0.98812,
+     1010
+    ],
+    "ftir_platereader": [
+     0.90992,
+     988
+    ],
+    "ftir_pllatap": [
+     1.0,
+     3
+    ],
+    "hair_yarn_leeds": [
+     1.0,
+     1
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     1
+    ],
+    "hemp_antibacterial": [
+     1.0,
+     2
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     1
+    ],
+    "hemp_thailand": [
+     1.0,
+     4
+    ],
+    "hips_yogurt": [
+     1.0,
+     1
+    ],
+    "keratin_feathers": [
+     1.0,
+     1
+    ],
+    "keratin_gdansk": [
+     1.0,
+     1
+    ],
+    "lignin_kraft_fractions": [
+     1.0,
+     3
+    ],
+    "lignin_organosolv": [
+     1.0,
+     1
+    ],
+    "lignin_poznan": [
+     1.0,
+     1
+    ],
+    "microwpc_ftir": [
+     1.0,
+     14
+    ],
+    "mnhn": [
+     0.88889,
+     9
+    ],
+    "mp_sorption": [
+     1.0,
+     2
+    ],
+    "mulch_slovenia": [
+     1.0,
+     1
+    ],
+    "nrel_ftir": [
+     0.83333,
+     6
+    ],
+    "nylon6_yarn": [
+     1.0,
+     3
+    ],
+    "os_adamopoulou": [
+     1.0,
+     84
+    ],
+    "os_davidson": [
+     0.96364,
+     55
+    ],
+    "os_flopp": [
+     0.96774,
+     62
+    ],
+    "os_kozloski": [
+     0.98413,
+     63
+    ],
+    "os_moore": [
+     0.97468,
+     79
+    ],
+    "pasuruan": [
+     1.0,
+     1
+    ],
+    "pc_fibres": [
+     1.0,
+     1
+    ],
+    "pe_rotomould": [
+     1.0,
+     3
+    ],
+    "pe_tire": [
+     1.0,
+     1
+    ],
+    "pe_weathered_film": [
+     1.0,
+     2
+    ],
+    "pet_interlab": [
+     0.96341,
+     82
+    ],
+    "pet_mp_aged": [
+     1.0,
+     1
+    ],
+    "pet_pa6_fil": [
+     1.0,
+     3
+    ],
+    "pla_jute": [
+     1.0,
+     1
+    ],
+    "pla_peaz": [
+     1.0,
+     1
+    ],
+    "pmc_10338494": [
+     1.0,
+     1
+    ],
+    "pmc_10873403": [
+     1.0,
+     1
+    ],
+    "pmc_10897479": [
+     1.0,
+     1
+    ],
+    "pmc_11061138": [
+     1.0,
+     1
+    ],
+    "pmc_12594329": [
+     1.0,
+     1
+    ],
+    "pmc_12700423": [
+     1.0,
+     1
+    ],
+    "pmc_13324026": [
+     1.0,
+     1
+    ],
+    "pmc_13385818": [
+     1.0,
+     2
+    ],
+    "pmc_13470477": [
+     1.0,
+     1
+    ],
+    "pmc_13488340": [
+     1.0,
+     3
+    ],
+    "pmc_13873915": [
+     1.0,
+     1
+    ],
+    "pmc_6506600": [
+     1.0,
+     1
+    ],
+    "pmc_7428285": [
+     1.0,
+     2
+    ],
+    "pmc_8292539": [
+     1.0,
+     3
+    ],
+    "pmc_8586446": [
+     0.0,
+     1
+    ],
+    "pmc_9334262": [
+     1.0,
+     1
+    ],
+    "pmc_9468159": [
+     1.0,
+     4
+    ],
+    "pmc_9532405": [
+     1.0,
+     1
+    ],
+    "pmc_9895034": [
+     1.0,
+     1
+    ],
+    "pom_aged": [
+     1.0,
+     2
+    ],
+    "pp_grid": [
+     1.0,
+     3
+    ],
+    "pp_recycled_nzeh": [
+     1.0,
+     3
+    ],
+    "ps_lids": [
+     1.0,
+     213
+    ],
+    "pvc_waste": [
+     1.0,
+     5
+    ],
+    "rpp_compatibilised": [
+     1.0,
+     2
+    ],
+    "textile_fibres_kcl": [
+     0.95652,
+     23
+    ],
+    "textile_ftir": [
+     1.0,
+     2
+    ],
+    "textiles_archaeological": [
+     1.0,
+     1
+    ],
+    "tpu_lignin": [
+     1.0,
+     2
+    ],
+    "treat_polymers": [
+     1.0,
+     38
+    ],
+    "wood_acetylated": [
+     0.98361,
+     61
+    ],
+    "wood_fire": [
+     1.0,
+     20
+    ],
+    "wood_myrtle": [
+     1.0,
+     1
+    ],
+    "wood_nonwood_plasma": [
+     1.0,
+     4
+    ],
+    "wood_pulp_tga": [
+     1.0,
+     1
+    ]
+   }
+  }
+ },
+ "corpus": "37708 split records, deb2dd27fcc7"
+}

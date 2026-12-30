@@ -1,25 +1,25 @@
 channel,what,records,sources,old,new,gain_lo,gain_hi
-infrared,search,3531,53,0.8301,0.8301,-0.0014,0.0013
-infrared,model,3531,53,0.7865,0.8043,0.0076,0.0317
-infrared,answers,3531,53,0.7624,0.7638,,
-infrared,right when it answers,3531,53,0.9903,0.9885,,
-infrared,wrong names,3531,53,26.0,31.0,,
-infrared,materials it may not name: names one anyway,938,42,0.2825,0.2036,,
-raman,search,1528,12,0.8685,0.8613,-0.0116,-0.0033
-raman,model,1528,12,0.8783,0.8737,-0.0184,0.0085
-raman,answers,1528,12,0.6473,0.7264,,
-raman,right when it answers,1528,12,0.9949,0.9874,,
-raman,wrong names,1528,12,5.0,14.0,,
-raman,materials it may not name: names one anyway,1167,9,0.0805,0.1448,,
+infrared,search,3672,60,0.8312,0.8145,-0.0305,0.0025
+infrared,model,3672,60,0.8069,0.7745,-0.0592,0.0085
+infrared,answers,3672,60,0.7663,0.756,,
+infrared,right when it answers,3672,60,0.9876,0.9881,,
+infrared,wrong names,3672,60,35.0,33.0,,
+infrared,materials it may not name: names one anyway,1042,55,0.1987,0.2351,,
+raman,search,1531,12,0.8609,0.8576,-0.0095,0.002
+raman,model,1531,12,0.8739,0.8759,-0.011,0.0145
+raman,answers,1531,12,0.7263,0.7433,,
+raman,right when it answers,1531,12,0.9874,0.9842,,
+raman,wrong names,1531,12,14.0,18.0,,
+raman,materials it may not name: names one anyway,1164,9,0.1443,0.201,,
 reflectance,search,42,3,0.7619,0.7619,0.0,0.0
-reflectance,model,42,3,0.6905,0.6905,0.0,0.0
-reflectance,answers,42,3,0.4048,0.4048,,
-reflectance,right when it answers,42,3,0.9412,0.9412,,
-reflectance,wrong names,42,3,1.0,1.0,,
-reflectance,materials it may not name: names one anyway,1357,2,0.0228,0.0228,,
-dsc,search,126,19,0.6429,0.6349,-0.0342,0.017
-dsc,model,126,19,0.8016,0.8413,0.0,0.0866
-dsc,answers,126,19,0.0476,0.0,,
-dsc,right when it answers,126,19,1.0,,,
-dsc,wrong names,126,19,0.0,0.0,,
-dsc,materials it may not name: names one anyway,57,14,0.0,0.0,,
+reflectance,model,42,3,0.6905,0.6667,-0.075,0.0
+reflectance,answers,42,3,0.4048,0.3095,,
+reflectance,right when it answers,42,3,0.9412,1.0,,
+reflectance,wrong names,42,3,1.0,0.0,,
+reflectance,materials it may not name: names one anyway,1299,2,0.0239,0.0115,,
+dsc,search,144,22,0.5972,0.6042,-0.0148,0.0327
+dsc,model,144,22,0.8611,0.8889,-0.0066,0.0629
+dsc,answers,144,22,0.0,0.0,,
+dsc,right when it answers,144,22,,,,
+dsc,wrong names,144,22,0.0,0.0,,
+dsc,materials it may not name: names one anyway,40,13,0.0,0.0,,

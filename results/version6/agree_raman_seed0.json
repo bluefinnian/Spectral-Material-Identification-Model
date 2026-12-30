@@ -1,0 +1,221 @@
+{
+ "rules": [
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "search",
+   "known_records": 4119,
+   "answers_known": 0.6623,
+   "right_when_answered": 0.9366,
+   "unfamiliar_records": 801,
+   "abstains_unfamiliar": 0.4769,
+   "no_wrong_name_unfamiliar": 0.5293
+  },
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "model",
+   "known_records": 4119,
+   "answers_known": 0.8842,
+   "right_when_answered": 0.8871,
+   "unfamiliar_records": 801,
+   "abstains_unfamiliar": 0.6292,
+   "no_wrong_name_unfamiliar": 0.6804
+  },
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "agree",
+   "known_records": 4119,
+   "answers_known": 0.8366,
+   "right_when_answered": 0.9179,
+   "unfamiliar_records": 801,
+   "abstains_unfamiliar": 0.8102,
+   "no_wrong_name_unfamiliar": 0.8602
+  },
+  {
+   "sources": "dev, one left out in turn",
+   "rule": "agree, nothing untaught closer",
+   "known_records": 4119,
+   "answers_known": 0.8271,
+   "right_when_answered": 0.9187,
+   "unfamiliar_records": 801,
+   "abstains_unfamiliar": 0.8489,
+   "no_wrong_name_unfamiliar": 0.8951
+  },
+  {
+   "sources": "held out",
+   "rule": "search",
+   "known_records": 1536,
+   "answers_known": 0.7077,
+   "right_when_answered": 0.9586,
+   "unfamiliar_records": 1169,
+   "abstains_unfamiliar": 0.3798,
+   "no_wrong_name_unfamiliar": 0.4029
+  },
+  {
+   "sources": "held out",
+   "rule": "model",
+   "known_records": 1536,
+   "answers_known": 0.7598,
+   "right_when_answered": 0.9734,
+   "unfamiliar_records": 1169,
+   "abstains_unfamiliar": 0.5783,
+   "no_wrong_name_unfamiliar": 0.6056
+  },
+  {
+   "sources": "held out",
+   "rule": "agree",
+   "known_records": 1536,
+   "answers_known": 0.7272,
+   "right_when_answered": 0.9866,
+   "unfamiliar_records": 1169,
+   "abstains_unfamiliar": 0.8546,
+   "no_wrong_name_unfamiliar": 0.8785
+  },
+  {
+   "sources": "held out",
+   "rule": "agree, nothing untaught closer",
+   "known_records": 1536,
+   "answers_known": 0.6165,
+   "right_when_answered": 0.9884,
+   "unfamiliar_records": 1169,
+   "abstains_unfamiliar": 0.9085,
+   "no_wrong_name_unfamiliar": 0.929
+  }
+ ],
+ "removed_class_abstained": [
+  {
+   "removed": "ABS",
+   "records": 13,
+   "specimens": 13,
+   "search": 0.538,
+   "model": 0.231,
+   "agree": 0.308,
+   "agree, nothing untaught closer": 0.615
+  },
+  {
+   "removed": "PA",
+   "records": 17,
+   "specimens": 17,
+   "search": 0.059,
+   "model": 0.412,
+   "agree": 0.471,
+   "agree, nothing untaught closer": 0.647
+  },
+  {
+   "removed": "PC",
+   "records": 11,
+   "specimens": 11,
+   "search": 0.182,
+   "model": 0.182,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
+  },
+  {
+   "removed": "PE",
+   "records": 325,
+   "specimens": 286,
+   "search": 0.194,
+   "model": 0.406,
+   "agree": 0.415,
+   "agree, nothing untaught closer": 0.994
+  },
+  {
+   "removed": "PET",
+   "records": 91,
+   "specimens": 51,
+   "search": 0.681,
+   "model": 0.978,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
+  },
+  {
+   "removed": "PLA",
+   "records": 19,
+   "specimens": 19,
+   "search": 0.158,
+   "model": 0.368,
+   "agree": 0.842,
+   "agree, nothing untaught closer": 0.842
+  },
+  {
+   "removed": "PMMA",
+   "records": 206,
+   "specimens": 206,
+   "search": 0.034,
+   "model": 0.087,
+   "agree": 0.112,
+   "agree, nothing untaught closer": 0.136
+  },
+  {
+   "removed": "PP",
+   "records": 135,
+   "specimens": 69,
+   "search": 0.815,
+   "model": 0.696,
+   "agree": 0.815,
+   "agree, nothing untaught closer": 0.837
+  },
+  {
+   "removed": "PS",
+   "records": 233,
+   "specimens": 233,
+   "search": 0.601,
+   "model": 0.039,
+   "agree": 0.039,
+   "agree, nothing untaught closer": 0.245
+  },
+  {
+   "removed": "PTFE",
+   "records": 202,
+   "specimens": 202,
+   "search": 1.0,
+   "model": 1.0,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
+  },
+  {
+   "removed": "PU",
+   "records": 12,
+   "specimens": 12,
+   "search": 0.333,
+   "model": 0.667,
+   "agree": 0.833,
+   "agree, nothing untaught closer": 0.917
+  },
+  {
+   "removed": "PVC",
+   "records": 221,
+   "specimens": 221,
+   "search": 0.584,
+   "model": 0.588,
+   "agree": 0.946,
+   "agree, nothing untaught closer": 0.982
+  },
+  {
+   "removed": "calcite",
+   "records": 17,
+   "specimens": 17,
+   "search": 0.529,
+   "model": 0.471,
+   "agree": 0.706,
+   "agree, nothing untaught closer": 0.941
+  },
+  {
+   "removed": "cellulose",
+   "records": 26,
+   "specimens": 26,
+   "search": 0.346,
+   "model": 0.385,
+   "agree": 0.462,
+   "agree, nothing untaught closer": 0.923
+  },
+  {
+   "removed": "ceria",
+   "records": 5,
+   "specimens": 5,
+   "search": 0.4,
+   "model": 0.4,
+   "agree": 0.8,
+   "agree, nothing untaught closer": 1.0
+  }
+ ]
+}
