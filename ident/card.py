@@ -138,8 +138,10 @@ def version4():
     k = k[k.known & ~k.y.str.contains("cement")]
     out |= dict(tga_p_n=len(k), tga_p_s=P((k.search_label == k.y).mean()), tga_p_m=P((k.model_label == k.y).mean()))
     out |= dict(ir_old_m=P(w.old["infrared", "model"]), ir_new_m=P(w.new["infrared", "model"]), ds_old_m=P(w.old["dsc", "model"]), ds_new_m=P(w.new["dsc", "model"]), ir_gain=gain("infrared"), ds_gain=gain("dsc"), ra_old_m=P(w.old["raman", "model"]), ra_new_m=P(w.new["raman", "model"]), ir_wr_old=int(w.old["infrared", "wrong names"]), ir_wr_new=int(w.new["infrared", "wrong names"]), ir_un_old=P(w.old["infrared", untold]), ir_un_new=P(w.new["infrared", untold]), ra_wr_old=int(w.old["raman", "wrong names"]), ra_wr_new=int(w.new["raman", "wrong names"]), ra_un_old=P(w.old["raman", untold]), ra_un_new=P(w.new["raman", untold]))
-    fu = lambda f: P(next(r["accuracy"] for r in json.loads((ROOT / f).read_text())["table"] if r["channels"] == "infrared + raman"))
-    out |= dict(fu_new=fu("results/fusion_seed0.json"), fu_old=fu("results/version6/fusion_seed0.json"))
+    fu = lambda f: next(r["by_material"] for r in json.loads((ROOT / f).read_text())["table"] if r["channels"] == "infrared + raman")
+    a, b = fu("results/version6/fusion_seed0.json"), fu("results/fusion_seed0.json")
+    both = sorted(set(a) & set(b))      # the same materials in both, 200 cases each
+    out |= dict(fu_new=P(np.mean([b[m]["accuracy"] for m in both])), fu_old=P(np.mean([a[m]["accuracy"] for m in both])), fu_m=len(both), fu_iron=P(b["iron oxide"]["accuracy"]))
     d = pd.read_csv(ROOT / "data/label_proposals.csv")
     ring, nit = d.reason.str.contains("ring"), d.reason.str.contains("nitrile")
     out |= dict(doubts=len(d), doubt_text=f"{int(ring.sum())} were labelled PS and lack the ring line of styrene at 698 cm-1. {int(nit.sum())} were labelled PS or PVC and show the nitrile line of ABS or SAN. "
