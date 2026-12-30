@@ -150,3 +150,13 @@ def test_xrf_amounts_come_back():
     y = X.shapes(x, .0145, .04, .1, .03) @ np.r_[3000 * a / a.max(), 10, 0, 0]
     area, gain, _ = X.fit(x, np.random.default_rng(0).poisson(np.maximum(y, 0)).astype(float)); got = X.amounts(area)
     assert abs(gain - .0145) < 1e-4 and all(abs(got[e] - at[e]) < 1.5 for e in at)
+
+
+def test_tin_and_solder():
+    """SIMULATED tin, cold and near melting, alone and with the hcp-like Ag3Sn of solder. Tin used to be called hcp. Without tin among the elements it isn't an answer."""
+    for a, c in ((5.832, 3.181), (5.856, 3.203)):
+        r = alloy.identify(*pattern([("bct", a, c, 4000)])); f = r["phases"][0]
+        assert r["answer"] == "bct" and abs(f["a"] / a - 1) < .002 and abs(f["c"] / c - 1) < .002 and f["families"] == ["tin or tin-based solder"]
+    r = alloy.identify(*pattern([("bct", 5.832, 3.181, 4000), ("hcp", 2.985, 4.785, 1200)]), elements=["Sn", "Ag"])
+    assert r["answer"] == "bct+hcp" and r["phases"][1]["families"] == ["silver-tin compound of solder (Ag3Sn)"]
+    assert "bct" not in alloy.identify(*pattern([("bct", 5.832, 3.181, 4000)]), elements=["Fe", "Cr"])["answer"]

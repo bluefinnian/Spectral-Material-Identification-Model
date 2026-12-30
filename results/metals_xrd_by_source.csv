@@ -42,6 +42,8 @@ held out,ti64_anodised,2,2,2,2,2,2,2,1.0,0
 "held out, later",cofeni_coating,1,0,0,0,0,0,0,,0
 "held out, later",cu_porous,25,0,0,0,0,0,0,,0
 "held out, later",high_mn_steel,2,2,2,2,2,2,2,1.0,0
+"held out, later",bainitic_steel,4,0,0,0,0,0,0,,0
+"held out, later",cocrfemnni_coating,9,9,9,9,8,2,8,4.0,2
 held out,opxrd,1,0,0,0,1,0,0,0.0,0
 held out,opxrd_usc,304,250,246,246,0,0,0,,0
 held out,pmc_10275897,1,1,1,1,1,1,1,1.0,1
@@ -52,8 +54,6 @@ held out,pmc_12069521,1,0,0,0,0,0,0,,0
 held out,pmc_13176337,2,2,2,2,2,0,0,0.5,1
 held out,pmc_9633801,2,2,2,2,2,2,2,1.0,2
 held out,pmc_9755215,1,1,1,1,1,1,1,1.0,1
-"held out, later",bainitic_steel,4,0,0,0,0,0,0,,0
-"held out, later",cocrfemnni_coating,9,9,9,9,8,2,8,4.0,2
 "held out, third search",tifemoal,6,6,6,6,6,0,3,2.5,0
 "held out, third search",tinbzr_omega,20,17,17,17,17,11,17,2.0,0
 "held out, third search",co_ta,8,8,8,8,8,0,7,2.9,0

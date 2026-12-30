@@ -22,3 +22,5 @@ refractory metal or alloy,bcc,3.02,3.32,,,W Mo Ta Nb V,,"COD cells of V, Mo, W, 
 ruthenium or rhenium alloy,hcp,2.69,2.78,1.57,1.62,Ru Re Os,,"COD cells of Ru, Re, Os"
 high-entropy or other mixed fcc alloy,fcc,3.55,3.67,,,,,"three or more metals above 10 at %; cell from the mixture"
 high-entropy or other mixed bcc alloy,bcc,2.86,3.32,,,,,"three or more metals above 10 at %; cell from the mixture"
+tin or tin-based solder,bct,5.8,5.885,0.54,0.553,Sn,,COD cells of white tin; the upper end allows for heating
+silver-tin compound of solder (Ag3Sn),hcp,2.975,3.01,1.59,1.62,Ag Sn,Ag Sn,"COD cells of hcp Ag-Sn, and Ag3Sn (9011118), whose atoms sit close to an hcp lattice"
