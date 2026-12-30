@@ -742,32 +742,32 @@ Records marked CC-BY-NC-4.0 or NC-authors-terms may be used for this non-commerc
 | nrel_tga_air | https://doi.org/10.6084/m9.figshare.24595626 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 17 | `-` |
 | exeter_paek | https://doi.org/10.6084/m9.figshare.29664659 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 4 | `-` |
 | exeter_filaments | https://doi.org/10.6084/m9.figshare.32578791 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 4 | `-` |
-| eva_can | https://doi.org/10.5281/zenodo.16863562 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.16863562 | publication | - | 0 | 0 | 20 | `-` |
-| tpu_cnf | https://doi.org/10.5281/zenodo.1098206 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.1098206 | publication | - | 0 | 0 | 5 | `-` |
-| pmma_ldpe_dsc | https://doi.org/10.5281/zenodo.25599402 | not stated | see https://doi.org/10.5281/zenodo.25599402 | publication | - | 0 | 0 | 23 | `-` |
-| polyolefin_bitumen_dsc | https://doi.org/10.5281/zenodo.25599198 | not stated | see https://doi.org/10.5281/zenodo.25599198 | publication | - | 0 | 0 | 6 | `-` |
-| abs_alnp | https://doi.org/10.5281/zenodo.4002693 | CC0-1.0 | see https://doi.org/10.5281/zenodo.4002693 | publication | - | 0 | 0 | 4 | `-` |
-| pva_gly_tga | https://doi.org/10.5281/zenodo.18394963 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.18394963 | publication | - | 0 | 0 | 10 | `-` |
-| pcl_clay | https://doi.org/10.5281/zenodo.10953819 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.10953819 | publication | - | 0 | 0 | 42 | `-` |
-| pcl_taurine | https://doi.org/10.5281/zenodo.20774730 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.20774730 | publication | - | 0 | 0 | 2 | `-` |
-| pp_flax_basalt | https://doi.org/10.5281/zenodo.25517214 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.25517214 | publication | - | 0 | 0 | 18 | `-` |
-| pp_basalt_silica | https://doi.org/10.5281/zenodo.25560741 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.25560741 | publication | - | 0 | 0 | 4 | `-` |
-| implanted_films | https://doi.org/10.5281/zenodo.14627133 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.14627133 | publication | - | 0 | 0 | 14 | `-` |
-| alginate_pva | https://doi.org/10.5281/zenodo.5791529 | CC0-1.0 | see https://doi.org/10.5281/zenodo.5791529 | publication | - | 0 | 0 | 5 | `-` |
-| mask_fabrics | https://doi.org/10.5281/zenodo.5392755 | CC0-1.0 | see https://doi.org/10.5281/zenodo.5392755 | publication | - | 0 | 0 | 6 | `-` |
-| mars_salts | https://doi.org/10.5281/zenodo.7671724 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.7671724 | publication | - | 0 | 0 | 227 | `-` |
-| glass_lightning | https://doi.org/10.5281/zenodo.8048524 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.8048524 | publication | - | 0 | 0 | 84 | `-` |
-| olivine_pressure | https://doi.org/10.5281/zenodo.24313035 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.24313035 | publication | - | 0 | 0 | 13 | `-` |
-| fdm_aged | https://doi.org/10.5281/zenodo.20392350 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.20392350 | publication | - | 0 | 0 | 44 | `-` |
-| pla_drawn | https://doi.org/10.5281/zenodo.15237061 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.15237061 | publication | - | 0 | 0 | 14 | `-` |
-| wpc_outdoor | https://doi.org/10.5281/zenodo.14603552 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.14603552 | publication | - | 0 | 0 | 24 | `-` |
-| pbt_annealed | https://doi.org/10.5281/zenodo.20339374 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.20339374 | publication | - | 0 | 0 | 4 | `-` |
-| regolith_midir | https://doi.org/10.5281/zenodo.13308246 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.13308246 | publication | - | 0 | 0 | 26 | `-` |
-| pyroxene_relab | https://doi.org/10.5281/zenodo.7805671 | CC-BY-4.0 | see https://doi.org/10.5281/zenodo.7805671 | publication | - | 0 | 0 | 147 | `-` |
+| eva_can | https://doi.org/10.5281/zenodo.16863562 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 20 | `-` |
+| tpu_cnf | https://doi.org/10.5281/zenodo.1098206 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 5 | `-` |
+| pmma_ldpe_dsc | https://doi.org/10.5281/zenodo.25599402 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | - | 0 | 0 | 23 | `-` |
+| polyolefin_bitumen_dsc | https://doi.org/10.5281/zenodo.25599198 | no licence stated | none found; used for training only, under the project owner's decision of 2026-12-25, and never shared | record page | - | 0 | 0 | 6 | `-` |
+| abs_alnp | https://doi.org/10.5281/zenodo.4002693 | CC0-1.0 | Zenodo record: "license": {"id": "cc-zero"} | publication | - | 0 | 0 | 4 | `-` |
+| pva_gly_tga | https://doi.org/10.5281/zenodo.18394963 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 10 | `-` |
+| pcl_clay | https://doi.org/10.5281/zenodo.10953819 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 42 | `-` |
+| pcl_taurine | https://doi.org/10.5281/zenodo.20774730 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 2 | `-` |
+| pp_flax_basalt | https://doi.org/10.5281/zenodo.25517214 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 18 | `-` |
+| pp_basalt_silica | https://doi.org/10.5281/zenodo.25560741 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 4 | `-` |
+| implanted_films | https://doi.org/10.5281/zenodo.14627133 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 14 | `-` |
+| alginate_pva | https://doi.org/10.5281/zenodo.5791529 | CC0-1.0 | Zenodo record: "license": {"id": "cc-zero"} | publication | - | 0 | 0 | 5 | `-` |
+| mask_fabrics | https://doi.org/10.5281/zenodo.5392755 | CC0-1.0 | Zenodo record: "license": {"id": "cc-zero"} | publication | - | 0 | 0 | 6 | `-` |
+| mars_salts | https://doi.org/10.5281/zenodo.7671724 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 227 | `-` |
+| glass_lightning | https://doi.org/10.5281/zenodo.8048524 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 84 | `-` |
+| olivine_pressure | https://doi.org/10.5281/zenodo.24313035 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 13 | `-` |
+| fdm_aged | https://doi.org/10.5281/zenodo.20392350 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 44 | `-` |
+| pla_drawn | https://doi.org/10.5281/zenodo.15237061 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 14 | `-` |
+| wpc_outdoor | https://doi.org/10.5281/zenodo.14603552 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 24 | `-` |
+| pbt_annealed | https://doi.org/10.5281/zenodo.20339374 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 4 | `-` |
+| regolith_midir | https://doi.org/10.5281/zenodo.13308246 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 26 | `-` |
+| pyroxene_relab | https://doi.org/10.5281/zenodo.7805671 | CC-BY-4.0 | Zenodo record: "license": {"id": "cc-by-4.0"} | publication | - | 0 | 0 | 147 | `-` |
 | hdpe_raman_surrey | https://doi.org/10.6084/m9.figshare.28816238 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 31 | `-` |
 | pigments_granada | https://doi.org/10.6084/m9.figshare.28639103 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 488 | `-` |
 | bed_minerals | https://doi.org/10.6084/m9.figshare.1536469 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 262 | `-` |
-| uftir_tamu | https://doi.org/10.6084/m9.figshare.29911817 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 564 | `-` |
+| uftir_tamu | https://doi.org/10.6084/m9.figshare.29911817 | CC-BY-4.0 | DataCite record of the deposit: Creative Commons Attribution 4.0 International | publication | - | 0 | 0 | 1260 | `-` |
 
 ## Credits
 
@@ -1511,8 +1511,8 @@ Authors, title, address and licence of every set used. We changed all of them in
 | exeter_filaments | Melany McBean, Monis Luqman Mohammed, Nan Yi, Adam Chaplin, Oana Ghita | How temperature affects extensional viscosity of high-performance semicrystalline filaments | https://doi.org/10.6084/m9.figshare.32578791 | CC-BY-4.0 |
 | eva_can | Logan Fenimore, Mathew Suazo, Boran Chen, et al. | Recyclable Ethylene-Vinyl Acetate Covalent Adaptable Networks and Their Structure-Property Relationships | https://doi.org/10.5281/zenodo.16863562 | CC-BY-4.0 |
 | tpu_cnf | Tongfei Wu, Biqiong Chen | Facile Fabrication of Porous Conductive Thermoplastic Polyurethane Nanocomposite Films via Solution Casting | https://doi.org/10.5281/zenodo.1098206 | CC-BY-4.0 |
-| pmma_ldpe_dsc | Claudia Roman, Moises Garcia Morales, Jaipal Gupta, Tony McNally | On the phase affinity of multi-walled carbon nanotubes in PMMA:LDPE immiscible polymer blends | https://doi.org/10.5281/zenodo.25599402 | not stated |
-| polyolefin_bitumen_dsc | Claudia Roman, Moises Garcia Morales | Linear rheology of bituminous mastics modified with various polyolefins | https://doi.org/10.5281/zenodo.25599198 | not stated |
+| pmma_ldpe_dsc | Claudia Roman, Moises Garcia Morales, Jaipal Gupta, Tony McNally | On the phase affinity of multi-walled carbon nanotubes in PMMA:LDPE immiscible polymer blends | https://doi.org/10.5281/zenodo.25599402 | no licence stated |
+| polyolefin_bitumen_dsc | Claudia Roman, Moises Garcia Morales | Linear rheology of bituminous mastics modified with various polyolefins | https://doi.org/10.5281/zenodo.25599198 | no licence stated |
 | abs_alnp | Xueqing Liu, Xue Yang, Hao Wang, et al. | Synthesis of a novel aluminum salt of nitrogen-containing alkylphosphinate with high char formation to flame retard acrylonitrile-butadiene-styrene | https://doi.org/10.5281/zenodo.4002693 | CC0-1.0 |
 | pva_gly_tga | Ganna Kovtun, Teresa Cuberes | Raw TGA-DTA data for PVA and PVA/glycerol films under different heating rates | https://doi.org/10.5281/zenodo.18394963 | CC-BY-4.0 |
 | pcl_clay | Sylva Holešová, Karla Čech Barabaszová, Marianna Hudánková, et al. | Comprehensive study of antimicrobial polycaprolactone/clay nanocomposite films | https://doi.org/10.5281/zenodo.10953819 | CC-BY-4.0 |

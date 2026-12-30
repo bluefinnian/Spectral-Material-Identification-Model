@@ -11,6 +11,7 @@ weddell,infrared,styrene_butyl_methacrylate,unmapped,49
 weddell,infrared,algae_fucus_serratus,unmapped,48
 weddell,infrared,crangon _chitin_exuvie,unmapped,25
 raman_aspex,raman,PKSD 82 poly(vinyl stearate) powder,unmapped,25
+uftir_tamu,infrared,CPVC (CPVC),polymer,24
 ftir_platereader,infrared,Paraffin,unmapped,24
 ftir_platereader,infrared,Umweltprobe,unmapped,24
 ftir_platereader,infrared,amber,unmapped,24
@@ -36,9 +37,9 @@ weddell,infrared,fur_wild_boar,unmapped,13
 weddell,infrared,sealing_ring_Gardena_2824_small,unmapped,13
 weddell,infrared,styrene_ethylene_butylene,unmapped,13
 weddell,infrared,sealing_ring_EPDM,unmapped,12
-uftir_tamu,infrared,CPVC (CPVC),polymer,12
 uftir_tamu,infrared,insect fragments (BSF insect fragments),unmapped,12
 uftir_tamu,infrared,sand (Large sand granules),unmapped,12
+uftir_tamu,infrared,sand (Small sand granules),unmapped,12
 weddell,infrared,fibre_grass,unmapped,11
 weddell,infrared,fur_red_deer,unmapped,10
 weddell,infrared,merino_scoured_wool_made_rough,unmapped,10

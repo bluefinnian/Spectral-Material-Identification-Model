@@ -10715,51 +10715,92 @@ treat_polymers,raman,PS,PS,polymer,13
 treat_polymers,raman,PVC,PVC,polymer,27
 treat_polymers,raman,TPU,PU,polymer,7
 tyre_pyrolysis,tga,waste tyre rubber,tyre rubber,polymer,1
-uftir_tamu,infrared,ABS (ABS),ABS,polymer,12
-uftir_tamu,infrared,CPVC (CPVC),unmapped,polymer,12
+uftir_tamu,infrared,ABS (ABS),ABS,polymer,24
+uftir_tamu,infrared,ASA (ASA),other polymer,polymer,12
+uftir_tamu,infrared,CPVC (CPVC),unmapped,polymer,24
+uftir_tamu,infrared,EVA (EVA 33%),other polymer,polymer,24
+uftir_tamu,infrared,EVA (EVA 40%),other polymer,polymer,12
+uftir_tamu,infrared,"EVA (EVA, 14% run1)",other polymer,polymer,12
+uftir_tamu,infrared,"EVA (EVA, 14% run2)",other polymer,polymer,12
 uftir_tamu,infrared,"EVA (EVA, 14%)",other polymer,polymer,12
+uftir_tamu,infrared,"EVA (EVA, 18% run1)",other polymer,polymer,12
+uftir_tamu,infrared,"EVA (EVA, 18% run2)",other polymer,polymer,12
+uftir_tamu,infrared,"EVA (EVA, 28%)",other polymer,polymer,12
 uftir_tamu,infrared,"HDPE (H2O2 bottle, HDPE)",HDPE,polymer,24
+uftir_tamu,infrared,HDPE (HDPE run1),HDPE,polymer,12
+uftir_tamu,infrared,HDPE (HDPE run2),HDPE,polymer,12
 uftir_tamu,infrared,HDPE (HDPE),HDPE,polymer,12
 uftir_tamu,infrared,LDPE (LDPE),LDPE,polymer,12
+uftir_tamu,infrared,"LDPE (Lemon juice bottle, LDPE)",LDPE,polymer,12
 uftir_tamu,infrared,PA11 (Nylon 11),other polymer,polymer,12
-uftir_tamu,infrared,PA6 (Nylon 6),PA6,polymer,12
+uftir_tamu,infrared,PA12 (Nylon 12),other polymer,polymer,24
+uftir_tamu,infrared,PA6 (Nylon 6),PA6,polymer,24
+uftir_tamu,infrared,PA612 (Nylon 6/12),other polymer,polymer,12
+uftir_tamu,infrared,PA66 (Nylon 6/6 run1),PA66,polymer,12
+uftir_tamu,infrared,PA66 (Nylon 6/6 run2),PA66,polymer,12
 uftir_tamu,infrared,PA66 (Nylon 6/6),PA66,polymer,12
-uftir_tamu,infrared,PC (Polycarbonate #47),PC,polymer,12
-uftir_tamu,infrared,PC (Polycarbonate),PC,polymer,12
+uftir_tamu,infrared,PBT (PBT),other polymer,polymer,12
+uftir_tamu,infrared,PC (Polycarbonate #46),PC,polymer,12
+uftir_tamu,infrared,PC (Polycarbonate #47),PC,polymer,24
+uftir_tamu,infrared,PC (Polycarbonate),PC,polymer,24
 uftir_tamu,infrared,PE (PE Mesh Fibers),PE (grade not stated),polymer,12
 uftir_tamu,infrared,PE (PE Thermal Degraded),PE (grade not stated),polymer,12
 uftir_tamu,infrared,PE (PE UV Degraded),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PE (PE foam run1),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PE (PE foam run2),PE (grade not stated),polymer,12
 uftir_tamu,infrared,PE (PE),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PET (PET Bottle),PET,polymer,12
 uftir_tamu,infrared,PET (PET Thermal Degraded),PET,polymer,12
 uftir_tamu,infrared,PET (PET UV Degraded),PET,polymer,12
 uftir_tamu,infrared,PET (Polyester fibers from pants),PET,polymer,12
 uftir_tamu,infrared,PET (Polyester fibers from shorts),PET,polymer,12
-uftir_tamu,infrared,PET (Polyester),PET,polymer,12
+uftir_tamu,infrared,PET (Polyester),PET,polymer,24
 uftir_tamu,infrared,PETG (PETG),other polymer,polymer,24
+uftir_tamu,infrared,PLA (Blue PLA Filament),PLA,polymer,12
 uftir_tamu,infrared,PLA (Luminous PLA- Orange),PLA,polymer,12
 uftir_tamu,infrared,PLA (Orange PLA Filament),PLA,polymer,12
 uftir_tamu,infrared,PLA (Red PLA Filament),PLA,polymer,12
-uftir_tamu,infrared,"PMMA (Acrylic, Cast)",PMMA,polymer,12
+uftir_tamu,infrared,PLA (Titanium PLA Filament),PLA,polymer,12
+uftir_tamu,infrared,PLA (Translucent Yellow PLA Filament),PLA,polymer,12
+uftir_tamu,infrared,PLA (White PLA Filament),PLA,polymer,12
+uftir_tamu,infrared,"PMMA (Acrylic, Cast)",PMMA,polymer,24
+uftir_tamu,infrared,"PMMA (Acrylic, Extruded)",PMMA,polymer,24
+uftir_tamu,infrared,POM (Delrin Acetal),POM,polymer,12
+uftir_tamu,infrared,PP (Corrogated black tubing),PP,polymer,12
 uftir_tamu,infrared,PP (PP Thermal Degraded),PP,polymer,12
 uftir_tamu,infrared,PP (PP UV Degraded),PP,polymer,12
 uftir_tamu,infrared,"PP (Pipet tips, PP)",PP,polymer,12
-uftir_tamu,infrared,PP (Polypropylene),PP,polymer,12
+uftir_tamu,infrared,PP (Polypropylene),PP,polymer,24
 uftir_tamu,infrared,"PP (Polypropylene, Isotactic)",PP,polymer,12
 uftir_tamu,infrared,"PP (Starbucks cup, PP)",PP,polymer,12
+uftir_tamu,infrared,PPS (PPS ),other polymer,polymer,12
+uftir_tamu,infrared,PPS (Poly(Phenylene Sulfide) #66),other polymer,polymer,12
 uftir_tamu,infrared,PS (Filter archive holder run1),PS,polymer,12
+uftir_tamu,infrared,PS (Filter archive holder run2),PS,polymer,12
 uftir_tamu,infrared,PS (PS Thermal Degraded),PS,polymer,12
 uftir_tamu,infrared,PS (PS UV Degraded),PS,polymer,12
-uftir_tamu,infrared,PU (Polyurethane foam),PU,polymer,12
-uftir_tamu,infrared,PVC (PVC run1),PVC,polymer,12
-uftir_tamu,infrared,PVC (PVC run2),PVC,polymer,12
-uftir_tamu,infrared,UHMWPE (UHMW Polyethylene),HDPE,polymer,12
+uftir_tamu,infrared,PS (Polystyrene #69),PS,polymer,24
+uftir_tamu,infrared,PS (Polystyrene),PS,polymer,24
+uftir_tamu,infrared,PS (Rexolite),PS,polymer,12
+uftir_tamu,infrared,PU (HEB Buddy Foam),PU,polymer,12
+uftir_tamu,infrared,PU (Polyurethane foam),PU,polymer,24
+uftir_tamu,infrared,PVC (PVC run1),PVC,polymer,24
+uftir_tamu,infrared,PVC (PVC run2),PVC,polymer,24
+uftir_tamu,infrared,"SAN (Styrene/Acrylonitrile Copolymer 22%, #86)",other polymer,polymer,12
+uftir_tamu,infrared,"SAN (Styrene/Acrylonitrile Copolymer 32%, #87)",other polymer,polymer,12
+uftir_tamu,infrared,TPU (TPU Filament),PU,polymer,12
+uftir_tamu,infrared,UHMWPE (UHMW Polyethylene),HDPE,polymer,24
 uftir_tamu,infrared,cellulose acetate (Cellulose Acetate),other polymer,polymer,12
 uftir_tamu,infrared,cotton (Cotton fibers from collection bag),cellulose,polymer,12
 uftir_tamu,infrared,insect fragments (BSF insect fragments),unmapped,unmapped,12
+uftir_tamu,infrared,nylon (type not stated) (Cast Nylon),PA (type not stated),polymer,12
 uftir_tamu,infrared,nylon (type not stated) (Nylon Thermal Degraded),PA (type not stated),polymer,12
 uftir_tamu,infrared,nylon (type not stated) (Nylon UV Degraded),PA (type not stated),polymer,12
 uftir_tamu,infrared,nylon (type not stated) (Polyamide Resin),PA (type not stated),polymer,12
+uftir_tamu,infrared,phenoxy resin (Phenoxy Resin),other polymer,polymer,12
 uftir_tamu,infrared,sand (Large sand granules),unmapped,unmapped,12
+uftir_tamu,infrared,sand (Small sand granules),unmapped,unmapped,12
+uftir_tamu,infrared,silicone (Silicone foam),silicone,polymer,12
 umn_hdpe_ipp,dsc,HDPE,HDPE,polymer,5
 umn_hdpe_ipp,dsc,HDPE/E35 50/50,mixture,polymer,2
 umn_hdpe_ipp,dsc,HDPE/E35 75/25,mixture,polymer,1
