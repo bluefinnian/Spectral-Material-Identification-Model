@@ -1,5 +1,5 @@
 """Load one spectral channel with its census split. Every record is preprocessed by preprocess.process and by nothing else."""
-import dataclasses, hashlib
+import dataclasses, functools, hashlib
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np, pandas as pd, pyarrow.parquet as pq
@@ -10,13 +10,28 @@ from agents.splits import MERGE
 from .preprocess import SPECS, process
 
 CACHE = ROOT / "cache"
+CEMENT = "hydrated cement paste, mortar or concrete"
+KERATIN = "keratin (wool, hair, feather)"
+TOO_SHORT = {"infrared": ("wood_beech_oak",)}
 # Grab-bags of many substances. They are never trained as a class: they serve as materials the identifier has not seen.
 UNSEEN = {"other polymer", "other crystalline", "pigment or paint"}
+
+# The materials of the first five corpus versions that are taught wherever a channel has records of them.
+ALWAYS = {"ABS", "PA", "PC", "PE", "PET", "PLA", "PMMA", "POM", "PP", "PS", "PTFE", "PU", "PVC", "calcite", "cellulose", "epoxy", "iron oxide", "quartz", "silicone", "silk", "talc"}
+# Corpus version 6 named 121 more classes. CANDIDATES are those a channel has at least 5 records of from at least 2 laboratories in its development part. ident/teach.py leaves each
+# laboratory out in turn and says which are recognised in a laboratory the training had not seen: those are taught (TEACH). The others took spectra away from known materials
+# without being found themselves, so they are looked up by name in ident/names.py and count as materials the identifier has not been taught.
+CANDIDATES = {"infrared": ("wood", KERATIN, "natural rubber or polyisoprene", "tyre rubber", "oil paint", "acrylic coating", "lignin", "collagen or gelatin", "wax or natural resin",
+                           "hydroxyapatite / calcium phosphate", CEMENT, "clay mineral / raw clay", "graphene oxide", "silicate glass", "manganese dioxide"),
+              "raman": ("MoS2", "MXene", "SBR", "ceria", "diamond", "germanium", "graphene oxide", "hard carbon", "kesterite / chalcopyrite absorber", "silicate glass", "silicon carbide", "tungsten trioxide"),
+              "dsc": ("collagen or gelatin",), "tga": ("wood", CEMENT, "collagen or gelatin", KERATIN, "lignin")}
+# Reflectance keeps the glass class it had: version 6 brought no new reflectance spectra, so there was nothing to decide again.
+TEACH = {"infrared": ("wood", KERATIN, "lignin"), "raman": ("MoS2", "ceria", "diamond", "hard carbon", "silicate glass"), "reflectance": ("silicate glass",), "tga": (CEMENT,)}
 
 # Plastics the corpus files under "other polymer" with their own name in the `grade` column. A channel teaches one as a class when its development part has at least 5 records of
 # it from at least 2 laboratories; the held-out part was not looked at for this. `python -m ident.data` lists the counts.
 # EVA is not taught in Raman: on the development sources the trained model knew 6 of 15 EVA spectra and called 8 of polyethylene EVA. ident/names.py keeps its spectra for the search.
-NAMED = {"infrared": ("EVA", "EVOH", "PAN", "PBAT", "PBT", "PEI", "PHB", "PVA", "PVDF", "SAN", "wool"), "raman": ("PBT", "PEG"), "dsc": ("PCL",)}
+NAMED = {"infrared": ("EVA", "EVOH", "PAN", "PBAT", "PBT", "PEI", "PHB", "PVA", "PVDF", "SAN"), "raman": ("PBT", "PEG"), "dsc": ("PCL",)}
 # Of these, only EVA was recognised in laboratories the training had not seen (development sources, each left out in turn; the others 0 to 10 % of the time or one spectrum).
 # The rest are taught so that they show up in a shortlist and are not mistaken for a relative (PBAT was named PET before). They are never named, and set no limit.
 THIN = {c for v in NAMED.values() for c in v} - {"EVA"} | {"silk"}
@@ -25,12 +40,26 @@ NYLONS = {"PA11", "PA12", "PA69", "PA612"}
 SHORT = {"PVA (polyvinyl alcohol)": "PVA"}
 
 
-def label(channel, material, grade):
+def label(channel, material, grade, teach=None):
     """Class names for one channel: PE grades are one class, nylons are one, and the plastics in NAMED go by their own name."""
-    g = pd.Series(grade).replace(SHORT).to_numpy()
+    g = pd.Series(grade if grade is not None else [None] * len(material)).replace(SHORT).to_numpy()
     m = pd.Series(material).replace(MERGE).to_numpy()
     m = np.where((m == "other polymer") & np.isin(g.astype(str), list(NYLONS)), "PA", m)
-    return np.where((m == "other polymer") & np.isin(g.astype(str), NAMED.get(channel, ())), g, m)
+    m = np.where((m == "other polymer") & (g.astype(str) == "wool"), KERATIN, m)
+    m = np.where((m == "other polymer") & np.isin(g.astype(str), NAMED.get(channel, ())), g, m)
+    keep = ALWAYS | UNSEEN | set(TEACH.get(channel, ()) if teach is None else teach) | set(NAMED.get(channel, ())) | {"unmapped", "mixture"}
+    return np.array([v if v in keep or not isinstance(v, str) else pool(v) for v in m], object)
+
+
+def pool(name):
+    """The grab-bag a class that is not taught belongs to."""
+    return "other polymer" if name in _soft() else "other crystalline"
+
+
+@functools.lru_cache
+def _soft():
+    c = pd.read_csv(ROOT / "data/classes.csv")
+    return set(c["class"][c.group == "soft materials"]) | {"SBR", "NBR", "EPDM"}
 
 
 def grades():
@@ -79,6 +108,10 @@ def load(channel, spec=None, doubts=True):
     d["y"] = label(channel, d.material_label, d.grade)
     d["specimen"], d["source"] = d.sample_id, d.source_id
     d["dev"] = d.part != "test"
+    # wood_beech_oak can only be read from 1100 to 1800 cm-1 (the corpus README says so). That is less of the range than preprocess.process asks of a spectrum, so it is left out like
+    # the others that are too short. It was scored once with the unreadable part masked, before this line was added: reports/ident_card.md gives the number.
+    k = ~d.source_id.isin(TOO_SHORT.get(channel, ())).to_numpy()
+    d, X, M = d[k].reset_index(drop=True), X[k], M[k]
     f = ROOT / "data/label_doubts.csv"
     if doubts and f.exists():       # see ident/label_check.py
         k = ~d.record_id.isin(pd.read_csv(f).record_id).to_numpy()

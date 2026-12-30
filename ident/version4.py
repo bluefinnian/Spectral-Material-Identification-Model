@@ -1,6 +1,7 @@
 """The laboratories a corpus version added, looked at once with the tool as it was delivered on the version before:
 python -m ident.version4 models/identify_v3.pkl 4  -> results/version4_look.csv
 python -m ident.version4 models/identify_v4.pkl 5  -> results/version5_look.csv
+python -m ident.version4 models/identify_v5.pkl 6  -> results/version6_look.csv  (every source data/version5_parts.csv does not know)
 
 Set before looking: only sources nobody had scored (new_by_laboratory.csv); the tool's own thresholds; PE grades, nylons and polystyrene with rubber count as one class each,
 as the tool names them; blends are kept apart and only show what the tool does with them. A pair is an infrared spectrum and a DSC ramp of the same material and laboratory,
@@ -24,8 +25,16 @@ NEW = {4: ("fdm_space hdpe_waste hips_yogurt nrel_ftir nylon6_yarn p3hb_fibres p
            "pla_cu pla_pbs_nfc pla_peaz plastictrace_fraunhofer plastictrace_inrim plastictrace_parma plla_pcl_cha plla_peo pp_labware ps_electro treat_polymers").split()}
 
 
+def new_sources(version):
+    if version in NEW:
+        return NEW[version]
+    old = set(pd.read_csv(ROOT / "data/version5_parts.csv").source_id)
+    t = pd.concat([pd.read_csv(ROOT / f"splits/grouped_{c}.csv", usecols=["source_id"]) for c in ("infrared", "raman", "reflectance", "dsc_tga_polymer")])
+    return sorted(set(t.source_id) - old)
+
+
 def records(version):
-    for s in NEW[version]:
+    for s in new_sources(version):
         t = pd.read_parquet(OUT / f"{s}.parquet")
         if version > 4:
             t = t[~t.label_basis.isin(["library_match", "doubtful"]) & (t.material_label != "unmapped")]

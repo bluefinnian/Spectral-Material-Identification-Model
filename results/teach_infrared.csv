@@ -1,0 +1,15 @@
+channel,material,records,laboratories,found_model,found_search,found_average_laboratory,laboratories_found,given_this_name,really_it,mostly_called,may_be_named,taught_before_search_without,taught_before_search_with,taught_before_model_without,taught_before_model_with
+infrared,acrylic coating,521,2,0.2879,0.1209,0.5,1,79,0.7848,PMMA,False,0.8459,0.8206,0.8811,0.9
+infrared,clay mineral / raw clay,2,2,0.0,0.0,0.0,0,2,0.0,graphene oxide,False,0.8459,0.8206,0.8811,0.9
+infrared,collagen or gelatin,1,1,0.0,0.0,0.0,0,5,0.0,PHB,False,0.8459,0.8206,0.8811,0.9
+infrared,graphene oxide,13,3,0.6923,0.7692,0.5926,2,39,0.2308,graphene oxide,False,0.8459,0.8206,0.8811,0.9
+infrared,"hydrated cement paste, mortar or concrete",34,3,0.4118,0.2353,0.3077,1,8,0.75,"hydrated cement paste, mortar or concrete",False,0.8459,0.8206,0.8811,0.9
+infrared,hydroxyapatite / calcium phosphate,22,6,0.1818,0.1818,0.5556,3,13,0.3077,PE,False,0.8459,0.8206,0.8811,0.9
+infrared,"keratin (wool, hair, feather)",142,4,0.1197,0.1127,0.7615,3,16,1.0,epoxy,True,0.8459,0.8206,0.8811,0.9
+infrared,lignin,25,4,1.0,1.0,1.0,4,25,1.0,lignin,True,0.8459,0.8206,0.8811,0.9
+infrared,manganese dioxide,22,2,0.0,0.0,0.0,0,4,0.0,PE,False,0.8459,0.8206,0.8811,0.9
+infrared,natural rubber or polyisoprene,2,1,0.0,0.0,0.0,0,1,0.0,PP,False,0.8459,0.8206,0.8811,0.9
+infrared,oil paint,122,2,0.0,0.0,0.0,0,85,0.0,PVC,False,0.8459,0.8206,0.8811,0.9
+infrared,tyre rubber,15,2,0.0,0.0,0.0,0,0,,PVC,False,0.8459,0.8206,0.8811,0.9
+infrared,wax or natural resin,1,1,0.0,0.0,0.0,0,0,,PE,False,0.8459,0.8206,0.8811,0.9
+infrared,wood,372,5,0.8172,0.7285,0.7167,4,243,0.9753,wood,True,0.8459,0.8206,0.8811,0.9

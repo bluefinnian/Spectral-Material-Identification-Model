@@ -46,7 +46,7 @@
    "known_records": 42,
    "answers_known": 0.1429,
    "right_when_answered": 1.0,
-   "unfamiliar_records": 1357,
+   "unfamiliar_records": 1358,
    "abstains_unfamiliar": 0.9455,
    "no_wrong_name_unfamiliar": 0.9477
   },
@@ -56,7 +56,7 @@
    "known_records": 42,
    "answers_known": 0.4048,
    "right_when_answered": 0.9412,
-   "unfamiliar_records": 1357,
+   "unfamiliar_records": 1358,
    "abstains_unfamiliar": 0.9772,
    "no_wrong_name_unfamiliar": 0.9779
   },
@@ -66,7 +66,7 @@
    "known_records": 42,
    "answers_known": 0.4048,
    "right_when_answered": 0.9412,
-   "unfamiliar_records": 1357,
+   "unfamiliar_records": 1358,
    "abstains_unfamiliar": 0.9772,
    "no_wrong_name_unfamiliar": 0.9779
   },
@@ -76,7 +76,7 @@
    "known_records": 42,
    "answers_known": 0.4048,
    "right_when_answered": 0.9412,
-   "unfamiliar_records": 1357,
+   "unfamiliar_records": 1358,
    "abstains_unfamiliar": 0.9772,
    "no_wrong_name_unfamiliar": 0.9779
   }
@@ -88,7 +88,8 @@
    "specimens": 21,
    "search": 1.0,
    "model": 1.0,
-   "agree": 1.0
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PET",
@@ -96,7 +97,8 @@
    "specimens": 8,
    "search": 1.0,
    "model": 1.0,
-   "agree": 1.0
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   },
   {
    "removed": "PVC",
@@ -104,7 +106,8 @@
    "specimens": 4,
    "search": 1.0,
    "model": 1.0,
-   "agree": 1.0
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
   }
  ]
 }

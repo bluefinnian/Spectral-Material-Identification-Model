@@ -4,14 +4,14 @@ It has no setting to tune. It was added after the first held-out run showed the 
 are a second look at those sources and are reported as such. The dev numbers here were not used by anything else and are the cleaner check.
 Unfamiliar materials are the records the corpus only knows as "other polymer" and "other crystalline", the plastics that are taught but never named (data.THIN), plus one class at a time removed from training.
 """
-import argparse, json
+import argparse, hashlib, json, pickle
 
 import numpy as np, pandas as pd
 
 from agents.harvest import ROOT
 
 from . import names
-from .channels import Calibration, Channel, Fitted, cross, named
+from .channels import MODEL, SEARCH, Calibration, Channel, Fitted, dev_predictions, named
 from .data import THIN, UNSEEN
 
 RULES = ("search", "model", "agree", "agree, nothing untaught closer")
@@ -48,11 +48,23 @@ def tally(rows, where, y, classes, d, own):
                          no_wrong_name_unfamiliar=(~(a & foreign(own, classes[b])))[~known].mean() if (~known).any() else np.nan))
 
 
+def raw(ch, train, te, seed):
+    """(classes, raw output on te) of an identifier trained on train. Kept in cache/, so that the rules can be compared again without training again."""
+    ids = ch.d.record_id.to_numpy()
+    f = ROOT / f"cache/agree_{ch.name}_{hashlib.sha256('|'.join([str(seed), str(MODEL[ch.name]), str(SEARCH[ch.name]), *ids[train], *ch.d.y.iloc[train], '>', *ids[te]]).encode()).hexdigest()[:12]}.pkl"
+    if f.exists():
+        return pickle.loads(f.read_bytes())
+    m = Fitted(ch, train, seed)
+    out = m.classes, m.raw(ch.X[te], ch.M[te], ch.z(te))
+    f.write_bytes(pickle.dumps(out))
+    return out
+
+
 def main(name, seed=0, removed=True):
     ch, rows, gone = Channel(name), [], []
     _, g = ch.folds()
     y = ch.d.y.to_numpy()
-    cal = Calibration.fit(cross(ch, ch.dev, g, seed=seed))
+    cal = Calibration.fit(dev_predictions(ch, seed))
     parts, own = [], own_names(ch)
     far = names.of(name, ch)[0] if name in ("infrared", "raman") else None
     if far:
@@ -61,22 +73,23 @@ def main(name, seed=0, removed=True):
     def brake(i, use):
         return (lambda labels, top: far.closer(ch.X[i], ch.M[i], labels, top, (home.notna() & use).to_numpy())) if far else None
     for v in pd.unique(g):       # each dev source predicted by a model that did not see it, unfamiliar materials included
-        te, f = ch.dev[g == v], Fitted(ch, ch.dev[g != v], seed)
-        d = decide(cal, f.raw(ch.X[te], ch.M[te], ch.z(te)), f.classes, brake(te, home != v) if far else None)
-        parts.append((y[te], own[te], named(y[te], f.classes), {m: (f.classes[b], a) for m, (b, a) in d.items()}))
+        te = ch.dev[g == v]
+        cl, r = raw(ch, ch.dev[g != v], te, seed)
+        d = decide(cal, r, cl, brake(te, home != v) if far else None)
+        parts.append((y[te], own[te], named(y[te], cl), {m: (cl[b], a) for m, (b, a) in d.items()}))
     for m in RULES:
         Y, O, K = (np.concatenate([p[i] for p in parts]) for i in (0, 1, 2))
         L, A = (np.concatenate([p[3][m][i] for p in parts]) for i in (0, 1))
         U = np.isin(Y, list(UNSEEN | THIN))
         rows.append(dict(sources="dev, one left out in turn", rule=m, known_records=int(K.sum()), answers_known=A[K].mean(), right_when_answered=(L == Y)[K & A].mean(),
                          unfamiliar_records=int(U.sum()), abstains_unfamiliar=(~A[U]).mean() if U.any() else np.nan, no_wrong_name_unfamiliar=(~(A & foreign(O, L)))[U].mean() if U.any() else np.nan))
-    f = Fitted(ch, ch.dev, seed)
-    tally(rows, "held out", y[ch.test], f.classes, decide(cal, f.raw(ch.X[ch.test], ch.M[ch.test], ch.z(ch.test)), f.classes, brake(ch.test, True)), own[ch.test])
+    cl, r = raw(ch, ch.dev, ch.test, seed)
+    tally(rows, "held out", y[ch.test], cl, decide(cal, r, cl, brake(ch.test, True)), own[ch.test])
     for c in sorted(set(y[ch.dev]) - UNSEEN - THIN) if removed else ():
         te = ch.test[y[ch.test] == c]
         if len(te) >= 5:
-            f = Fitted(ch, ch.dev[y[ch.dev] != c], seed)
-            gone.append(dict(removed=c, records=len(te), specimens=ch.d.specimen.iloc[te].nunique(), **{m: round(float((~a).mean()), 3) for m, (_, a) in decide(cal, f.raw(ch.X[te], ch.M[te], ch.z(te)), f.classes, brake(te, True)).items()}))
+            cl, r = raw(ch, ch.dev[y[ch.dev] != c], te, seed)
+            gone.append(dict(removed=c, records=len(te), specimens=ch.d.specimen.iloc[te].nunique(), **{m: round(float((~a).mean()), 3) for m, (_, a) in decide(cal, r, cl, brake(te, True)).items()}))
     if not removed:         # the slow part: keep what an earlier run found
         gone = json.loads((ROOT / f"results/agree_{name}_seed{seed}.json").read_text())["removed_class_abstained"]
     out = dict(rules=json.loads(pd.DataFrame(rows).round(4).to_json(orient="records")), removed_class_abstained=gone)

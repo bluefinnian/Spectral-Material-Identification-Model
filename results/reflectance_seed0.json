@@ -1,7 +1,7 @@
 {
  "channel": "reflectance",
  "dev_records": 1804,
- "test_records": 1399,
+ "test_records": 1400,
  "calibration": {
   "basis": "each dev source predicted by a model that did not see it",
   "records": 1291,
@@ -233,15 +233,6 @@
        NaN
       ]
      },
-     "TiO2 rutile": {
-      "records": 2,
-      "specimens": 1,
-      "abstained": 1.0,
-      "ci": [
-       NaN,
-       NaN
-      ]
-     },
      "calcite": {
       "records": 26,
       "specimens": 18,
@@ -270,21 +261,21 @@
       ]
      },
      "other crystalline": {
-      "records": 1224,
-      "specimens": 789,
-      "abstained": 0.94444,
+      "records": 1226,
+      "specimens": 790,
+      "abstained": 0.94454,
       "ci": [
-       0.92931,
-       0.95922
+       0.92856,
+       0.95949
       ]
      },
      "other polymer": {
-      "records": 7,
-      "specimens": 7,
-      "abstained": 0.57143,
+      "records": 8,
+      "specimens": 8,
+      "abstained": 0.625,
       "ci": [
-       0.28571,
-       0.85714
+       0.25,
+       0.875
       ]
      },
      "quartz": {
@@ -339,25 +330,25 @@
      "alpha": 0.1,
      "answered": 0.14286,
      "right": 1.0,
-     "unseen_abstained": 0.94547
+     "unseen_abstained": 0.94551
     },
     {
      "alpha": 0.15,
      "answered": 0.14286,
      "right": 1.0,
-     "unseen_abstained": 0.8703
+     "unseen_abstained": 0.8704
     },
     {
      "alpha": 0.2,
      "answered": 0.21429,
      "right": 1.0,
-     "unseen_abstained": 0.67576
+     "unseen_abstained": 0.67599
     },
     {
      "alpha": 0.3,
      "answered": 0.21429,
      "right": 1.0,
-     "unseen_abstained": 0.58732
+     "unseen_abstained": 0.58763
     }
    ]
   },
@@ -465,15 +456,6 @@
        NaN
       ]
      },
-     "TiO2 rutile": {
-      "records": 2,
-      "specimens": 1,
-      "abstained": 1.0,
-      "ci": [
-       NaN,
-       NaN
-      ]
-     },
      "calcite": {
       "records": 26,
       "specimens": 18,
@@ -502,20 +484,20 @@
       ]
      },
      "other crystalline": {
-      "records": 1224,
-      "specimens": 789,
-      "abstained": 0.97712,
+      "records": 1226,
+      "specimens": 790,
+      "abstained": 0.97716,
       "ci": [
-       0.96677,
-       0.98624
+       0.96621,
+       0.9862
       ]
      },
      "other polymer": {
-      "records": 7,
-      "specimens": 7,
-      "abstained": 0.85714,
+      "records": 8,
+      "specimens": 8,
+      "abstained": 0.875,
       "ci": [
-       0.57143,
+       0.625,
        1.0
       ]
      },
@@ -571,25 +553,25 @@
      "alpha": 0.1,
      "answered": 0.40476,
      "right": 0.94118,
-     "unseen_abstained": 0.97716
+     "unseen_abstained": 0.97717
     },
     {
      "alpha": 0.15,
      "answered": 0.42857,
      "right": 0.94444,
-     "unseen_abstained": 0.95063
+     "unseen_abstained": 0.95066
     },
     {
      "alpha": 0.2,
      "answered": 0.61905,
      "right": 0.84615,
-     "unseen_abstained": 0.88725
+     "unseen_abstained": 0.88733
     },
     {
      "alpha": 0.3,
      "answered": 0.80952,
      "right": 0.73529,
-     "unseen_abstained": 0.50847
+     "unseen_abstained": 0.5081
     }
    ]
   }
@@ -650,19 +632,19 @@
  ],
  "leaked": {
   "search": {
-   "accuracy": 0.97561,
+   "accuracy": 0.98365,
    "accuracy_ci": [
-    0.95195,
-    0.99134
+    0.96593,
+    0.99498
    ],
-   "class_recall": 0.88154,
+   "class_recall": 0.90182,
    "class_recall_ci": [
-    0.82697,
-    0.95562
+    0.81488,
+    0.96347
    ],
-   "source_mean": 0.92742,
-   "records": 369,
-   "specimens": 78,
+   "source_mean": 0.94828,
+   "records": 367,
+   "specimens": 79,
    "sources": 4,
    "classes": 10,
    "by_source": {
@@ -679,25 +661,25 @@
      336
     ],
     "usgs_splib07": [
-     0.70968,
-     31
+     0.7931,
+     29
     ]
    }
   },
   "model": {
-   "accuracy": 0.98103,
+   "accuracy": 0.98638,
    "accuracy_ci": [
-    0.96173,
-    0.99519
+    0.97207,
+    0.99721
    ],
-   "class_recall": 0.90923,
+   "class_recall": 0.91091,
    "class_recall_ci": [
-    0.85453,
-    0.98001
+    0.8275,
+    0.97145
    ],
-   "source_mean": 0.94355,
-   "records": 369,
-   "specimens": 78,
+   "source_mean": 0.9569,
+   "records": 367,
+   "specimens": 79,
    "sources": 4,
    "classes": 10,
    "by_source": {
@@ -714,11 +696,11 @@
      336
     ],
     "usgs_splib07": [
-     0.77419,
-     31
+     0.82759,
+     29
     ]
    }
   }
  },
- "corpus": "32017 split records, 06f0f0da2b42"
+ "corpus": "37708 split records, deb2dd27fcc7"
 }

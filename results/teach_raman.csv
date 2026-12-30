@@ -1,0 +1,11 @@
+channel,material,records,laboratories,found_model,found_search,found_average_laboratory,laboratories_found,given_this_name,really_it,mostly_called,may_be_named,taught_before_search_without,taught_before_search_with,taught_before_model_without,taught_before_model_with
+raman,MXene,11,3,0.0909,0.0909,0.0556,0,0,,PTFE,False,0.89,0.8871,0.8198,0.8213
+raman,MoS2,6,3,1.0,1.0,1.0,3,6,1.0,MoS2,True,0.89,0.8871,0.8198,0.8213
+raman,SBR,1,1,1.0,1.0,1.0,1,1,1.0,SBR,False,0.89,0.8871,0.8198,0.8213
+raman,ceria,7,2,0.7143,1.0,0.75,2,5,1.0,ceria,True,0.89,0.8871,0.8198,0.8213
+raman,diamond,45,4,0.9778,0.9778,0.75,3,44,1.0,diamond,True,0.89,0.8871,0.8198,0.8213
+raman,graphene oxide,7,5,0.8571,0.7143,0.8,4,8,0.625,graphene oxide,False,0.89,0.8871,0.8198,0.8213
+raman,hard carbon,35,3,0.8286,0.8857,0.6522,2,28,1.0,hard carbon,True,0.89,0.8871,0.8198,0.8213
+raman,silicate glass,196,4,0.8673,0.8418,0.9072,4,164,0.9939,silicate glass,True,0.89,0.8871,0.8198,0.8213
+raman,silicon carbide,39,3,0.7949,0.7179,0.8402,3,34,0.8235,silicon carbide,False,0.89,0.8871,0.8198,0.8213
+raman,tungsten trioxide,1,1,1.0,1.0,1.0,1,1,1.0,tungsten trioxide,False,0.89,0.8871,0.8198,0.8213

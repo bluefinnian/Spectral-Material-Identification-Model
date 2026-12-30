@@ -11,7 +11,7 @@ raman,"dev, one left out in turn",raman_aged,raman_aged:2f525f675202019a6860,PS,
 raman,"dev, one left out in turn",raman_aged,raman_aged:29fd0cb9e90923f40c82,PS,1.54,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:bd2f64e7d00133e0ab03,PS,2.094,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:7fa31a894046075d7f4c,PS,1.909,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_aged,raman_aged:969ac77615b3f3f4c2ff,PS,-0.218,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_aged,raman_aged:969ac77615b3f3f4c2ff,PS,-0.218,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:a4fb6b3e6174c9aa08d9,PS,-0.276,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:e2e1aafea08648960cc8,PS,0.889,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:d51c455a1d4a525e3d06,PS,-0.949,PS,PS,True,PS,PS,True
@@ -19,7 +19,7 @@ raman,"dev, one left out in turn",raman_aged,raman_aged:f929ab93483a9a7a634a,PS,
 raman,"dev, one left out in turn",raman_aged,raman_aged:f6879df530ec847abd47,PS,0.907,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:b0a1b983642834dc6c28,PS,0.518,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_aged,raman_aged:8f24fc9b41cd86086d51,PS,-0.106,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_aged,raman_aged:86b4038689fe676eb99d,PS,-0.04,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_aged,raman_aged:86b4038689fe676eb99d,PS,-0.04,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:294205e490423f24726d,PS,1.944,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:8e2b013f8a625bc634bc,PS,-1.749,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:598e48ba477cbd775126,PS,0.757,PS,PS,True,PS,PS,True
@@ -28,7 +28,7 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:c604eb0bed1f9e189aa2,PS,2.
 raman,"dev, one left out in turn",raman_agh,raman_agh:2aece3b22af349863030,PS,2.546,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:ad9f00c4ce63b6f6eb15,PS,1.746,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f126775819832a6fcd33,PS,0.176,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:28a1bee42bb551c4dad0,PS,1.634,PP,PS,False,PP,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:28a1bee42bb551c4dad0,PS,1.634,PA,PS,False,PA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:65eb7d817ccbbdda8ab9,PS,2.553,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6b55c7e04f1fe07bfa15,PS,0.279,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:2034c80b49acd751ae05,PS,3.185,PS,PS,True,PS,PS,True
@@ -63,11 +63,11 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:0c083590409506a0b1fe,PS,0.
 raman,"dev, one left out in turn",raman_agh,raman_agh:5fdfacb282c7ea714401,PS,2.473,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:a11caffa6f926e06d7da,PS,2.667,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:be8f1c5f0aba6a94075d,PS,3.195,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:72e2aff510ae8c344cd1,PS,2.241,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:177411c988e12f070add,PS,2.961,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:a18da8b60cb09cece573,PS,6.515,PS,PS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:c95cf86f0757fd8da967,PS,0.679,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:9c356c3a85b49e2cc183,PS,3.324,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:72e2aff510ae8c344cd1,PS,2.241,PTFE,PS,False,PTFE,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:177411c988e12f070add,PS,2.961,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:a18da8b60cb09cece573,PS,6.515,PS,PS,True,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:c95cf86f0757fd8da967,PS,0.679,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:9c356c3a85b49e2cc183,PS,3.324,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:29712cc68d1f4d36c2f1,PS,2.253,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:fde857e34b991181112a,PS,3.553,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:112303d280c634d812e8,PS,1.283,PMMA,ABS,False,PMMA,PS,False
@@ -76,50 +76,50 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:ced17049fbbcb81ab9bb,PS,0.
 raman,"dev, one left out in turn",raman_agh,raman_agh:0ade3f10cf5dadc7b668,PS,-1.127,ABS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:e77e3b1ffdad53f83b89,PS,1.626,PMMA,ABS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:c4d6b02bad20e04d87de,PS,-1.351,PC,PS,False,PC,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:b6fbccf8398ed43870d3,PS,2.156,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:088c0328109be905de3e,PS,0.995,PS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:333f360bd5d05fbdaa85,PS,1.872,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:1513c90dcc7e3b991bc1,PS,1.569,PMMA,ABS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:b6fbccf8398ed43870d3,PS,2.156,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:088c0328109be905de3e,PS,0.995,PS,ABS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:333f360bd5d05fbdaa85,PS,1.872,PMMA,PS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:1513c90dcc7e3b991bc1,PS,1.569,PC,ABS,False,PC,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:f73cd58a043da633afde,PS,0.114,PMMA,ABS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:31441e0289f3120c962a,PS,-0.039,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:72390f99e0f5e3483236,PS,1.935,PMMA,PS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:214d344d5ebefbdda850,PS,-0.338,PMMA,PS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:30162235bb7f7475c658,PS,-1.081,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:31441e0289f3120c962a,PS,-0.039,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:72390f99e0f5e3483236,PS,1.935,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:214d344d5ebefbdda850,PS,-0.338,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:30162235bb7f7475c658,PS,-1.081,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:c67421e507602ca25cb1,PS,0.75,PMMA,ABS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:d42f6640a8b8ac3637c3,PS,0.718,PMMA,PS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:2c8d1c0b299951d18123,PS,4.537,PMMA,ABS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:0b533313e0ddb778a344,PS,1.959,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:515396100992e5b07622,PS,0.736,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:d793ae9cf369cf8f6d9e,PS,0.627,PMMA,ABS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:0b533313e0ddb778a344,PS,1.959,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:515396100992e5b07622,PS,0.736,PMMA,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:d793ae9cf369cf8f6d9e,PS,0.627,PMMA,ABS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:ad9ebd0ecbadffa9c2fd,PS,1.389,PMMA,ABS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:5ae86229cc2f10f02afa,PS,0.704,PMMA,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:5cc5d7861ffcb1929f47,PS,1.589,PMMA,PS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:5b452904eee060965b28,PS,2.645,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:5b452904eee060965b28,PS,2.645,PS,PS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b883279f3f042bab1c94,PS,0.204,PMMA,ABS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:a508242717d247cf4471,PS,1.606,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:a508242717d247cf4471,PS,1.606,PMMA,PS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:4719dccb0cb09bd2adf8,PS,2.26,PMMA,PS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:c2bd3c581d057b66edcc,PS,1.725,ABS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:26b888f4a2876b05f3d9,PS,-1.739,PMMA,PS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:dcc0e9d728115eb3f7ec,PS,2.682,ABS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:c2bd3c581d057b66edcc,PS,1.725,ABS,ABS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:26b888f4a2876b05f3d9,PS,-1.739,PET,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:dcc0e9d728115eb3f7ec,PS,2.682,ABS,ABS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:7f19b5ed0bf3acc6ac4a,PS,0.3,ABS,ABS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:f64c640dfd7031423567,PS,1.396,ABS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:22b4ad742927e0db2d12,PS,1.797,PS,PS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:eb704883842e06415ecf,PS,-1.33,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:3401d9355af881640f94,PS,2.766,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3401d9355af881640f94,PS,2.766,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:9529ec7d14a8de9d703e,PS,-0.303,ABS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:a38ca5b85e0d75eb393c,PS,0.928,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b9ea19f6e984cdb0d39a,PS,4.004,PP,PS,False,PP,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:47e4d3affab06e746180,PS,2.544,PMMA,ABS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:1724923da5ea8409cf24,PS,1.107,PMMA,ABS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:605e3557c6d5f32372a5,PS,0.291,PMMA,PS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:605e3557c6d5f32372a5,PS,0.291,PC,PS,False,PC,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:683500273bcfe486e9a3,PS,1.013,PMMA,PS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:527df93a06d7a713a5fa,PS,1.981,PP,PS,False,PP,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:4b432afaec1f23ce7a30,PS,0.769,PC,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:120dc4983f8a7550554d,PS,0.504,ABS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:d41b87d63242e1451314,PS,1.4,PMMA,POM,False,PMMA,POM,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:492cda4610bb02d106ea,PS,1.61,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:2dc861fa55d8b76e4b6f,PS,0.191,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:48f82907808dcb083221,PS,3.095,PP,PS,False,PP,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:4b432afaec1f23ce7a30,PS,0.769,PC,ABS,False,PC,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:120dc4983f8a7550554d,PS,0.504,ABS,ABS,True,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:d41b87d63242e1451314,PS,1.4,PMMA,silicate glass,False,PMMA,silicate glass,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:492cda4610bb02d106ea,PS,1.61,PMMA,PS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:2dc861fa55d8b76e4b6f,PS,0.191,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:48f82907808dcb083221,PS,3.095,ABS,PS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:9805703dd0fd99688109,PS,0.642,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:3a46575d168cfdd896cb,PS,0.915,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:e98a4f480ee1430f0dfa,PS,0.596,PS,PS,True,PS,PS,True
@@ -220,26 +220,26 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:f4ed87a61d1501dee04a,PS,0.
 raman,"dev, one left out in turn",raman_agh,raman_agh:45097a95bf10bc3a8d07,PS,0.227,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:84ab8d7fe0afbd7515ad,PS,0.17,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:5f646aa29b41c2efb8ae,PS,-0.055,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:8f5b09282eb429bcf82c,PS,2.124,PS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:84166ff7d4935d814da4,PS,6.27,ABS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:df8ad30a99b34694d7de,PS,3.049,PMMA,ABS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:8f5b09282eb429bcf82c,PS,2.124,PS,ABS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:84166ff7d4935d814da4,PS,6.27,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:df8ad30a99b34694d7de,PS,3.049,ABS,ABS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:c84d509d4502476b6a2f,PS,4.575,PMMA,ABS,False,PMMA,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:c9ff88ae54727bf613eb,PS,3.704,PMMA,ABS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:6520d264eb091282864d,PS,3.23,PS,PS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:c734e94c38971b41c8a9,PS,1.973,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:6520d264eb091282864d,PS,3.23,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:c734e94c38971b41c8a9,PS,1.973,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:66e9d4b36684ae75e41a,PS,2.738,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:06dfbbd0599372a66677,PS,4.214,PS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:dd08594765df58fd97cc,PS,3.703,ABS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:06dfbbd0599372a66677,PS,4.214,PS,ABS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:dd08594765df58fd97cc,PS,3.703,ABS,ABS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:737f15ca8c9d06cb9095,PS,5.423,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b1eacee8116f3924164d,PS,3.152,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:811f2b26492385983be2,PS,3.782,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:811f2b26492385983be2,PS,3.782,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:72adec785a5ec7bdc36c,PS,3.798,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:945007fa92850ceadb5b,PS,4.43,PS,ABS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:f20a42410b0a6a93833b,PS,5.315,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:111e0a49c36da4a9643d,PS,0.924,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:cafdf72d45c5f0986204,PS,3.594,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:2f4500e9eafb14184c7f,PS,6.629,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:211e25d8e5c62163195b,PS,7.487,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:2f4500e9eafb14184c7f,PS,6.629,PS,ABS,False,PS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:211e25d8e5c62163195b,PS,7.487,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:8b60cc9977397a480d47,PS,3.892,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:3bfe719a5234c5012e87,PS,4.498,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:719aa07c836a7cf9b101,PS,3.384,PS,PS,True,PS,PS,True
@@ -270,25 +270,25 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:fbb8cc26e39842deff8b,PS,0.
 raman,"dev, one left out in turn",raman_agh,raman_agh:a59e7a1f8317a36d0060,PS,0.668,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:25872f3b810b7a306a7f,PS,0.762,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6875d8f3a95c85c6877e,PS,0.876,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:3fd9d21578f2c0983f72,PS,2.948,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:0b9e1067f1cfc5f070db,PS,3.004,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3fd9d21578f2c0983f72,PS,2.948,ABS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:0b9e1067f1cfc5f070db,PS,3.004,PS,PS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:99081a25b4b61eb231d9,PS,0.999,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:89c204729563b77db86c,PS,2.119,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:006c5ffd6976c44bf78a,PS,2.441,ABS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:89c204729563b77db86c,PS,2.119,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:006c5ffd6976c44bf78a,PS,2.441,ABS,PS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:7493de4cf081d3efa13e,PS,2.089,PS,PS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:fa2847dff707ed3c8c52,PS,1.251,PS,PS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:00375b957328f0771bfb,PS,3.121,ABS,PS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:ac1230addd9460aa88a9,PS,6.256,PS,PS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:fa2847dff707ed3c8c52,PS,1.251,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:00375b957328f0771bfb,PS,3.121,PS,PS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:ac1230addd9460aa88a9,PS,6.256,PS,PS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:975bed33f5c9e9936244,PS,2.368,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:e43ead54f14abc2c4e5c,PS,3.247,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:e43ead54f14abc2c4e5c,PS,3.247,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:3eae117b09247c06356f,PS,2.851,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:43529d212f34cb2567c4,PS,5.201,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:a96a92a455357706f909,PS,2.447,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:db45f086c7ab8034c2b7,PS,3.572,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:db45f086c7ab8034c2b7,PS,3.572,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:697aa79aa042d7cdca51,PS,3.682,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:781dbf8b6c9ea1333646,PS,3.232,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:ee8e10ae0cb484b58005,PS,1.705,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:50b4e49044abf5a681bf,PS,4.699,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:50b4e49044abf5a681bf,PS,4.699,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f02f48433f8170de2788,PS,2.154,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:37afa99717b11b24b54f,PS,3.285,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:0535a23b7772045f93a8,PS,3.473,PS,PS,True,PS,PS,True
@@ -320,29 +320,29 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:92dc9bcefbd7e21707af,PS,0.
 raman,"dev, one left out in turn",raman_agh,raman_agh:955607491b1663e0a9e2,PS,0.622,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b3699ce75bb61c1ba475,PS,0.449,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:82706ea686af8316b425,PS,0.435,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:a61c235596b709bf44c1,ABS,19.558,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:a61c235596b709bf44c1,ABS,19.558,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:07e97e2d0d24fad11ae2,ABS,19.276,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:a188d4996ca0827a732a,ABS,19.605,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:cacea02295f6324021a5,ABS,21.468,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:d8b8e88b283e1450d9fd,ABS,18.092,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:a188d4996ca0827a732a,ABS,19.605,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:cacea02295f6324021a5,ABS,21.468,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:d8b8e88b283e1450d9fd,ABS,18.092,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:5a249cab674d1afb6086,ABS,19.806,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:cc533dd0e42d95b1915c,ABS,19.892,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:4ada042610a41cd04e98,ABS,19.477,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:2773ce1e49ee65397ee0,ABS,21.143,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:ab601b3a2bf0d29d5e08,ABS,18.956,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:d7c06c4e3a2843980a75,ABS,19.567,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:cc533dd0e42d95b1915c,ABS,19.892,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:4ada042610a41cd04e98,ABS,19.477,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:2773ce1e49ee65397ee0,ABS,21.143,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:ab601b3a2bf0d29d5e08,ABS,18.956,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:d7c06c4e3a2843980a75,ABS,19.567,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:4cc0baf060131b118f47,ABS,21.391,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:f6a0df1edf28c8816733,ABS,20.224,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:f6a0df1edf28c8816733,ABS,20.224,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:531280e55c7d5c62d2da,ABS,19.186,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b2877bce4ece7b00b321,ABS,20.062,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:6495c52c1b0ac2e8b2cf,ABS,19.118,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:5b51fb273146b1b26b58,ABS,21.383,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:01ca2b47701161eea5e3,ABS,20.435,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:6495c52c1b0ac2e8b2cf,ABS,19.118,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:5b51fb273146b1b26b58,ABS,21.383,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:01ca2b47701161eea5e3,ABS,20.435,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:06e551dd35b3a6886945,ABS,21.293,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6b1bcac7cde99b9c6b1d,ABS,19.191,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:5221c9ed08e0e2870125,ABS,19.277,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:9e5a45e5f9e1d0a093f6,ABS,18.412,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:54a72516e3d7b06ee442,ABS,17.324,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:54a72516e3d7b06ee442,ABS,17.324,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:654a3437ec50c845ed0b,ABS,21.948,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:5d74c99f22926077df1f,ABS,18.413,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:5cef00a1983727f0a4f6,ABS,4.525,PS,PS,True,PS,PS,True
@@ -351,7 +351,7 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:9a41a3b72ade2d95f82f,ABS,5
 raman,"dev, one left out in turn",raman_agh,raman_agh:efc930cdf24ed5cff231,ABS,3.773,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:c6e6115cfb3bf279bc77,ABS,4.288,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f093a6a39e986dba2cf5,ABS,5.848,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:ddea1978d6b4507bddfd,ABS,5.879,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:ddea1978d6b4507bddfd,ABS,5.879,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:31c921cfb681d2732cac,ABS,4.429,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:86b92137a534b8bcce3e,ABS,5.008,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:0d706b84cdb6b01da5cd,ABS,4.707,PS,PS,True,PS,PS,True
@@ -361,64 +361,64 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:650ad1222d75b0ee14b6,ABS,5
 raman,"dev, one left out in turn",raman_agh,raman_agh:9582e0fd6c68c8ecfb1f,ABS,4.79,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:34b85488a1234e806a9d,ABS,5.558,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:9a0dc8e644c12f1eae04,ABS,4.761,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:e359b1ce588c231622d7,ABS,5.218,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:e359b1ce588c231622d7,ABS,5.218,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6fe4f168fa94fd7a2356,ABS,5.754,ABS,ABS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:bb666533e08e4a244ff3,ABS,5.662,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:e02b432c9c706418ec97,ABS,4.995,PS,PS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:fbdb39d1aa86d5270f36,ABS,5.18,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:e02b432c9c706418ec97,ABS,4.995,PS,PS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:fbdb39d1aa86d5270f36,ABS,5.18,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:d4292904f2052c50e642,ABS,5.495,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b69b933e6c3c0de06dfc,ABS,5.353,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f6aeff04549f2e2194b0,ABS,4.857,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:668e25c411ed431d173d,ABS,4.595,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:a1d6bc21b24f2a4fe3a1,ABS,15.722,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:a1d6bc21b24f2a4fe3a1,ABS,15.722,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:360c95dc4cbd6072f23b,ABS,15.99,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:eceeba439d0ed25ade97,ABS,15.779,PS,ABS,False,ABS,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:58d71eee402196645a56,ABS,16.52,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:c0a7c234473bd045b05d,ABS,15.328,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:21737093293c1de6efbc,ABS,14.392,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:b8e4ab93a563919af0a7,ABS,13.388,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:b8e4ab93a563919af0a7,ABS,13.388,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:370045fed250018358ec,ABS,15.112,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f4a5a6cb53f0067bc508,ABS,14.783,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6946d9227cfcd4c4742f,ABS,12.788,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:55d31843ee70e8a4dffb,ABS,14.871,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:c90ce41b3f9ef5f37c24,ABS,14.884,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:b6b64d083e64b7bf28e9,ABS,15.53,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:c90ce41b3f9ef5f37c24,ABS,14.884,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:b6b64d083e64b7bf28e9,ABS,15.53,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:cd6587d4235626db9d8a,ABS,15.732,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:2ff314492fe59b8d38de,ABS,11.544,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:828a70335a2a571f386b,ABS,14.279,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:bae8ab35895300518782,ABS,15.303,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:828a70335a2a571f386b,ABS,14.279,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:bae8ab35895300518782,ABS,15.303,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:d1dc1442252e53d2284d,ABS,16.301,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:2413c7e5c3a5d8be7be1,ABS,11.959,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:4be0c4acc1e0c18ee250,ABS,14.193,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:2413c7e5c3a5d8be7be1,ABS,11.959,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:4be0c4acc1e0c18ee250,ABS,14.193,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:236861efa716753edbc1,ABS,14.275,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:7518209fd07253c2e633,ABS,15.409,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:9842ef17c68980cabcb4,ABS,17.886,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:9842ef17c68980cabcb4,ABS,17.886,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:3d7d8c0042bdaba48324,ABS,17.225,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:1f0e726cd9432e831357,ABS,16.776,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:9aede5accadef8c33077,ABS,4.21,PET,PS,False,PET,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:1f0e726cd9432e831357,ABS,16.776,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:9aede5accadef8c33077,ABS,4.21,PS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:7480805e9ac22013ff98,ABS,8.015,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:ba8849259527768f18c3,ABS,6.954,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:95a9ad290b6b472eae10,ABS,6.384,PET,PET,False,PET,PET,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:a31da200dab89568c701,ABS,5.93,PET,PS,False,PET,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:ef9af91c9912749d0e62,ABS,4.982,PET,PS,False,PET,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:2b252b4046d5beb82fd6,ABS,1.699,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:2b252b4046d5beb82fd6,ABS,1.699,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:e454459bd946e19dd336,ABS,4.605,PET,PS,False,PET,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:7648b43732217b2b1186,ABS,8.825,PET,PS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:3cdb6f0909a45ba31f45,ABS,7.659,PET,PS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:9630693f004853482385,ABS,6.677,PET,PET,True,PET,PET,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3cdb6f0909a45ba31f45,ABS,7.659,PS,PS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:9630693f004853482385,ABS,6.677,PET,PET,True,PET,PET,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:87691b058ee8f282ba9c,ABS,8.354,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:0431b345bdaeeec23bcc,ABS,7.403,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:cfd90a2da4aab6f3ee3d,ABS,9.88,PET,PS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:e3facd24ee7e62ef37d1,ABS,8.734,PET,PET,True,PET,PET,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:aee9152ed14aefadd730,ABS,7.649,PET,PET,False,PET,PET,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:e3facd24ee7e62ef37d1,ABS,8.734,PET,PET,True,PET,PET,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:aee9152ed14aefadd730,ABS,7.649,PET,PET,True,PET,PET,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:e4e89f9d9dadf756b5dd,ABS,6.352,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:c866d450444717bb7c3c,ABS,6.831,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:48fd65ff339fc3ce262f,ABS,4.464,PET,PS,False,PET,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:3038580fbf51079b7ded,ABS,6.806,PET,PS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:d6875d34f8b5cc144ab2,ABS,5.931,PET,PS,False,PET,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3038580fbf51079b7ded,ABS,6.806,PS,PS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:d6875d34f8b5cc144ab2,ABS,5.931,PS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:d88b03ca935122a49b4f,ABS,7.242,PET,PS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:e00a651beaa8f7b2fc6b,ABS,4.363,PET,PS,False,PET,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:3c782c47096b2ea78236,ABS,6.865,PET,PET,False,PET,PET,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:e00a651beaa8f7b2fc6b,ABS,4.363,PS,PS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3c782c47096b2ea78236,ABS,6.865,PET,PET,True,PET,PET,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:08b699f6b9a67203cfc4,ABS,5.747,PET,PS,False,PET,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:44ac9d2fab7058c81bed,ABS,21.517,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:81c476c0b9725135ef36,ABS,21.833,ABS,ABS,True,ABS,ABS,True
@@ -440,62 +440,62 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:d522d3c7ac9a44f07629,ABS,2
 raman,"dev, one left out in turn",raman_agh,raman_agh:f90668d8aa630f5e4351,ABS,22.067,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b7f72eaf63a5c26a6751,ABS,21.707,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f25de7a88f13a743dd8f,ABS,21.952,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:d6d976355224cd773dc6,ABS,6.625,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:9919ef1277d05acca1c8,ABS,6.452,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:d6d976355224cd773dc6,ABS,6.625,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:9919ef1277d05acca1c8,ABS,6.452,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:cc61272d843e6f682a12,ABS,5.903,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:4726e8f7d0c8fc342279,ABS,6.415,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:a79bda3cf9f0de5f0223,ABS,6.501,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:af3e350dc8ad98e6e00c,ABS,6.567,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:4726e8f7d0c8fc342279,ABS,6.415,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:a79bda3cf9f0de5f0223,ABS,6.501,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:af3e350dc8ad98e6e00c,ABS,6.567,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6824d65617c76c20c886,ABS,6.832,PS,ABS,False,ABS,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:8033b5f61198dfd1133e,ABS,6.839,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:1915bfb073f35edb9a35,ABS,6.825,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:df5a5f5a3e9c06853df8,ABS,6.511,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:1915bfb073f35edb9a35,ABS,6.825,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:df5a5f5a3e9c06853df8,ABS,6.511,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:16dfd342e7a00803da60,ABS,6.311,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:077ea05f56d1f157f3ec,ABS,6.316,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:077ea05f56d1f157f3ec,ABS,6.316,PS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:2bf194c1d291e807d444,ABS,5.654,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:8a6162cd908f5718f64c,ABS,5.736,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:337b29814f7e650bbfc2,ABS,5.488,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:8ea6d22587e62947b55b,ABS,5.495,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6eb296fdf59bf51790d2,ABS,5.388,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:ce79395ce4b2c24a901f,ABS,5.668,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:b295cba3d9e23447f67e,ABS,6.666,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:cf8d374c463692caa632,ABS,6.55,PS,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:c69e43d6eaa7fb0144c4,ABS,16.145,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:fd365d22f4339d5268b5,ABS,17.098,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:b295cba3d9e23447f67e,ABS,6.666,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:cf8d374c463692caa632,ABS,6.55,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:c69e43d6eaa7fb0144c4,ABS,16.145,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:fd365d22f4339d5268b5,ABS,17.098,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:60881e3ee7e4000f23f0,ABS,17.172,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:8c93672577454bbdb370,ABS,17.681,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:8c93672577454bbdb370,ABS,17.681,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:dba57bf481bef6e0f4c6,ABS,5.921,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:6c45e9ff1fd2e5c30c5c,ABS,5.08,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:d34b7bb19b0f3efd77d2,ABS,4.813,PE,PE,True,PE,PE,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:9551b6aa4df6ece6d8d6,ABS,16.202,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:3dacbd4eee495d6378f5,ABS,15.357,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:175d103e6d7c4a32c8ec,ABS,15.956,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:30390bba6c11aca36f99,ABS,11.711,PS,ABS,False,PS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:a6b214053eb316d633a2,ABS,17.047,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:fb73fe9ed2964c12e78f,ABS,15.995,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:77befbd379ccf694f016,ABS,16.891,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:2b3a2c43817d7e037874,ABS,17.19,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:e2fb4930bbdd26170c17,ABS,16.832,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:e656dd33fb5ef47d2129,ABS,15.842,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:242a52b047c0ca7d9fc2,ABS,16.753,PS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:9551b6aa4df6ece6d8d6,ABS,16.202,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:3dacbd4eee495d6378f5,ABS,15.357,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:175d103e6d7c4a32c8ec,ABS,15.956,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:30390bba6c11aca36f99,ABS,11.711,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:a6b214053eb316d633a2,ABS,17.047,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:fb73fe9ed2964c12e78f,ABS,15.995,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:77befbd379ccf694f016,ABS,16.891,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:2b3a2c43817d7e037874,ABS,17.19,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:e2fb4930bbdd26170c17,ABS,16.832,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:e656dd33fb5ef47d2129,ABS,15.842,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:242a52b047c0ca7d9fc2,ABS,16.753,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:57edf81c58c2f34fe646,ABS,4.69,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:34de30bd42d94693511c,ABS,4.557,PS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:e4a114292616fcebabb6,ABS,17.269,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:8a1ec6a70c7f0300a055,ABS,18.428,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:3ce3188fae2aa0695ed7,ABS,17.738,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:3588431b0777e92248c8,ABS,17.403,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:3588431b0777e92248c8,ABS,17.403,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:25d2149a56d7f2268eba,ABS,18.852,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f92486ac10917a6e3df6,ABS,18.352,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:57ae868bda8d8df5e830,ABS,17.835,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:9e31a0e57788c3094fce,ABS,18.794,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:57ae868bda8d8df5e830,ABS,17.835,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:9e31a0e57788c3094fce,ABS,18.794,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:614d3bdfb5b6c2927df8,ABS,18.237,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:d980843f6156d95a3fc9,ABS,18.891,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:d980843f6156d95a3fc9,ABS,18.891,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:f2949e3c4f7af5f09a53,ABS,18.406,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:a96312cac6e2c66994bf,ABS,18.221,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:046e4af9337707408b74,ABS,19.216,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:db528c9c4cc12ac5973f,ABS,18.949,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:9b35961c0a98ced9c579,ABS,18.688,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:afb33b8fbc154784a779,ABS,16.972,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:afb33b8fbc154784a779,ABS,16.972,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:03e8bd9e281e68535a77,ABS,17.78,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:c89863e6176100384556,ABS,18.242,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b6715e496d79d75259ff,ABS,17.218,ABS,ABS,True,ABS,ABS,True
@@ -520,55 +520,55 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:8ba3202140f61c6836cc,ABS,1
 raman,"dev, one left out in turn",raman_agh,raman_agh:f0690bc8d0df956783fe,ABS,10.717,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:83b2a1938fabb48206eb,ABS,8.312,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:dab2a3eef41b5262469f,ABS,10.94,PET,ABS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:c7f2317a73e2a208d4e9,ABS,3.926,PMMA,ABS,False,PMMA,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:c7f2317a73e2a208d4e9,ABS,3.926,PET,ABS,False,PET,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:b6c29b76b5dd4dc81978,ABS,4.097,PET,ABS,False,PET,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:16aacb71b2cc1c6b1eef,ABS,4.274,PMMA,ABS,False,PMMA,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:ef1263f602aeda3eade6,ABS,8.697,PET,ABS,False,PET,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:16aacb71b2cc1c6b1eef,ABS,4.274,PET,ABS,False,PET,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:ef1263f602aeda3eade6,ABS,8.697,PU,ABS,False,PU,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:e6189395b3cce7263f1d,ABS,4.19,PE,PU,False,PE,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:e4ec67ed01a3667e5db6,ABS,9.344,PMMA,PP,False,PMMA,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:e4ec67ed01a3667e5db6,ABS,9.344,PP,PP,False,PP,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:7e6480fd41ddd58de2ee,ABS,11.128,PS,PP,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:dd4cf541dbdb04e1da60,ABS,12.059,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:dd4cf541dbdb04e1da60,ABS,12.059,ABS,ABS,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:b493094488c5a5aaa45b,ABS,4.846,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:053259b5b97b9673e878,ABS,7.965,PET,ABS,False,ABS,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:efc2b991ff6ccdecae10,ABS,21.32,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:63232c239942ea9faa57,ABS,21.128,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:0d39c9b335e30bcc133e,ABS,19.638,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:864420b88567537470e4,ABS,15.364,PS,PP,False,ABS,PP,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:053259b5b97b9673e878,ABS,7.965,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:efc2b991ff6ccdecae10,ABS,21.32,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:63232c239942ea9faa57,ABS,21.128,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:0d39c9b335e30bcc133e,ABS,19.638,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:864420b88567537470e4,ABS,15.364,ABS,PP,False,ABS,PP,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:54cb68ab54e737ff250c,ABS,14.607,PS,PP,False,ABS,PP,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:3d8b0b556f6f0318e388,ABS,15.628,PS,PP,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3d8b0b556f6f0318e388,ABS,15.628,ABS,PP,False,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:ac18f9b90c293327f3fb,ABS,15.227,PS,PP,False,ABS,PP,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:f7f071835aff930744ad,ABS,20.456,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:53c886862ab631cba7b1,ABS,19.706,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:1551485f780dec0f3250,ABS,19.74,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:f7f071835aff930744ad,ABS,20.456,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:53c886862ab631cba7b1,ABS,19.706,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:1551485f780dec0f3250,ABS,19.74,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:7dea215f73af00a35370,ABS,20.824,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:3efd897edf4f0322b197,ABS,21.315,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:ddb3de480f6d87f59359,ABS,20.443,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:22c707018fb4538fc169,ABS,10.524,PS,ABS,False,ABS,ABS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:3efd897edf4f0322b197,ABS,21.315,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:ddb3de480f6d87f59359,ABS,20.443,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:22c707018fb4538fc169,ABS,10.524,ABS,ABS,False,ABS,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:a5db86e1f535ff3d2ba1,ABS,14.004,PS,PP,False,ABS,PP,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:62d4a1c98fc5b612aaef,ABS,1.635,PET,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:2c9eec7fc60f3f3f6fbf,ABS,0.496,ABS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:1fcb895ed844ebdc938b,ABS,0.856,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:62d4a1c98fc5b612aaef,ABS,1.635,ABS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:2c9eec7fc60f3f3f6fbf,ABS,0.496,ABS,ABS,True,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:1fcb895ed844ebdc938b,ABS,0.856,ABS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:e2e66b50740f777ae185,ABS,2.604,ABS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:9a8fc6da77e2cd74d807,ABS,2.77,PS,ABS,False,PS,PS,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:9a8fc6da77e2cd74d807,ABS,2.77,ABS,ABS,False,PS,PS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:17bf9848b161aa3a8119,ABS,6.61,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:3fdb158e994876ff14cd,ABS,3.58,ABS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:840475249bd278d3418f,ABS,5.142,PS,ABS,False,PS,PS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:4e3abead20773200acb9,ABS,3.714,PS,ABS,False,PS,PS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:6e513fb840e47c370991,ABS,6.421,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:3fdb158e994876ff14cd,ABS,3.58,ABS,ABS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:840475249bd278d3418f,ABS,5.142,ABS,ABS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:4e3abead20773200acb9,ABS,3.714,ABS,ABS,False,PS,PS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:6e513fb840e47c370991,ABS,6.421,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:cc0253ee47dda2d710f7,ABS,16.62,PS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:e14672c0647f5058d24c,ABS,25.718,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:beebb8b7210b1eb6e62a,ABS,21.964,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:82f90999e4099f534cd4,ABS,22.472,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:f62c50d8b0833dd2cb4f,ABS,24.496,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:e14672c0647f5058d24c,ABS,25.718,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:beebb8b7210b1eb6e62a,ABS,21.964,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:82f90999e4099f534cd4,ABS,22.472,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:f62c50d8b0833dd2cb4f,ABS,24.496,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:552cadce6c6bc41a7b30,ABS,26.054,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:643738dde4cb05afa10d,ABS,30.218,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:aadedd3286a9f10a3d2c,ABS,29.414,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:643738dde4cb05afa10d,ABS,30.218,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:aadedd3286a9f10a3d2c,ABS,29.414,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:1ac93bbd7edd41bbb7c8,ABS,27.333,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:d73d1e272a9f96678206,ABS,26.964,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:77225bbe600ddef36380,ABS,25.76,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:2e1ca638d1c2d5642b35,ABS,27.349,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:ae376a9604d0c626d7d5,ABS,28.722,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:ec4a6fd9659ee8e15c09,ABS,30.359,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:ec4a6fd9659ee8e15c09,ABS,30.359,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:7e53b7fc3255a503acf0,ABS,26.336,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:acc8ce8f29669ca4cbbf,ABS,3.14,PET,PET,True,PET,PS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:c0aac381c20dea4206fd,ABS,1.327,PET,PS,False,PET,PS,False
@@ -583,11 +583,11 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:663fe2a69eb73b56f8a7,ABS,6
 raman,"dev, one left out in turn",raman_agh,raman_agh:fce2493133111d0fea50,ABS,6.015,PET,PET,True,PET,PET,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:fe328be23cc82bc98d84,ABS,7.791,PET,PS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:a307d854905f45cfbda1,ABS,9.112,PET,PS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:0f67efc77e06fdc5d138,ABS,8.316,PET,PET,False,PET,PET,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:567941089dfbb1a839a9,ABS,7.601,PET,PET,False,PET,PET,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:0f67efc77e06fdc5d138,ABS,8.316,PET,PET,True,PET,PET,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:567941089dfbb1a839a9,ABS,7.601,PET,PET,True,PET,PET,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:446f666a5095c2d8f11d,ABS,7.657,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:8cda0678f35f3165f396,ABS,8.056,PET,ABS,False,PET,ABS,False
-raman,"dev, one left out in turn",raman_agh,raman_agh:7c10692a1bab6e5764d2,ABS,8.088,PET,PET,False,PET,PET,False
+raman,"dev, one left out in turn",raman_agh,raman_agh:7c10692a1bab6e5764d2,ABS,8.088,PET,PET,True,PET,PET,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:1350a542383fee3bc207,ABS,9.022,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:05a317ae489f829a6678,ABS,9.172,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:f68754800fa3821f76da,ABS,8.298,PET,ABS,False,PET,ABS,False
@@ -596,14 +596,14 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:ab9c7c26e92bf68c9e13,ABS,1
 raman,"dev, one left out in turn",raman_agh,raman_agh:43cd6a7b6604f4f78bfb,ABS,10.066,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:625c8e7d9796e0ba22d0,ABS,11.616,PET,ABS,False,PET,ABS,False
 raman,"dev, one left out in turn",raman_agh,raman_agh:8746822a050200b6be9e,ABS,10.227,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:2df7930863daf809d70f,ABS,12.831,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:c2631d0f2fcd21f62ca5,ABS,13.108,ABS,ABS,False,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:04583162e0243bade1ad,ABS,12.852,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:2df7930863daf809d70f,ABS,12.831,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:c2631d0f2fcd21f62ca5,ABS,13.108,ABS,ABS,True,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:04583162e0243bade1ad,ABS,12.852,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:7984c6e29d2fd753994b,ABS,17.719,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:428da2b86a4787e95e9a,ABS,22.077,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:428da2b86a4787e95e9a,ABS,22.077,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:aea81e9847b9f239194d,ABS,23.152,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:eee1046a791050f26fe1,ABS,22.368,ABS,ABS,True,ABS,ABS,True
-raman,"dev, one left out in turn",raman_agh,raman_agh:33fe0a7144a501acea97,ABS,21.118,ABS,ABS,False,ABS,ABS,True
+raman,"dev, one left out in turn",raman_agh,raman_agh:33fe0a7144a501acea97,ABS,21.118,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:9ff8531c0a95722020d6,ABS,23.175,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:083b5197e7094f2c73aa,ABS,22.004,ABS,ABS,True,ABS,ABS,True
 raman,"dev, one left out in turn",raman_agh,raman_agh:efc483d215c6a8cb916e,ABS,22.41,ABS,ABS,True,ABS,ABS,True
@@ -623,7 +623,7 @@ raman,"dev, one left out in turn",raman_agh,raman_agh:f31ca03377ec2c1d6f88,ABS,2
 raman,"dev, one left out in turn",raman_aspex,raman_aspex:ce99ab8b8224c5d46a92,ABS,,PS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_aspex,raman_aspex:a8acdcfa5f48af97545f,ABS,,PS,PS,False,PS,PS,False
 raman,"dev, one left out in turn",raman_aspex,raman_aspex:9dad439a61a4039080fe,PS,,PS,PS,True,PS,PS,True
-raman,"dev, one left out in turn",raman_aspex,raman_aspex:cd4707cd3f74eaa1f7e4,ABS,,PVC,PVC,False,PVC,PVC,False
+raman,"dev, one left out in turn",raman_aspex,raman_aspex:cd4707cd3f74eaa1f7e4,ABS,,PU,PVC,False,PU,PVC,False
 raman,"dev, one left out in turn",raman_mpsl,raman_mpsl:7bca47537031ba5cb698,ABS,62.546,ABS,ABS,False,ABS,ABS,False
 raman,"dev, one left out in turn",raman_mpsl,raman_mpsl:165cdff84ff09ed984c8,PS,-1.292,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",raman_raspi,raman_raspi:ff2d4b7f57c922690839,PS,-0.156,PS,PS,True,PS,PS,True
@@ -699,14 +699,14 @@ raman,"dev, one left out in turn",treat_polymers,treat_polymers:ecb9bf924d15eab2
 raman,"dev, one left out in turn",treat_polymers,treat_polymers:b38bf9f633d2b6a03f84,PS,1.1,PS,PS,True,PS,PS,True
 raman,"dev, one left out in turn",treat_polymers,treat_polymers:bfe60ab5770d081a431f,PS,-0.131,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:12d9f427396b4c229ebb,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:02a84fb783f0d983de66,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:02a84fb783f0d983de66,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:6629f63df924b99e30de,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:58b406a5cf2710d124f9,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:56dc3e7a3f17d42449e1,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:c3b5b02ab9c14e759a81,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:1941a7c6428f29f10ff3,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:7d28b23384b3b96cfa74,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:5af4140c642625f6b43f,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:7d28b23384b3b96cfa74,PS,,ABS,ABS,False,ABS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:5af4140c642625f6b43f,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:da8d5b2a451f2751d02d,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:0960195c4d322dc0ef72,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:22aaf92064b36f84c4a1,PS,,PS,PS,False,PS,PS,False
@@ -718,41 +718,41 @@ raman,held out,nanoplastics_raman,nanoplastics_raman:9e50482d32a3813c4fe8,PS,,PS
 raman,held out,nanoplastics_raman,nanoplastics_raman:2cd39dd8849871e23f90,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:4d501e8429afcfe5fea1,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:9cacd65afedebed8b41c,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:b834b39e7dfd0d6c6d16,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:b834b39e7dfd0d6c6d16,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:f7129a92d0801daa5d0d,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:defe9cc365ad4ee1da16,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:ff9ec5425435864a4ccd,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:a6e3a42f7da5160a4cc0,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:a8835a231cef1f462e5f,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:475348621c08568641d7,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:7f16c1b85f7bbc562471,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:df51ce9f9b545bab3231,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:063edeb20cd0c2c5e1b7,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:7f16c1b85f7bbc562471,PS,,ABS,PS,False,ABS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:df51ce9f9b545bab3231,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:063edeb20cd0c2c5e1b7,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:4197fd66020a5b8e452b,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:bbe52e58b92fb9760e08,PS,,ABS,ABS,True,ABS,ABS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:7f35b34e6fef848f56b7,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:7f35b34e6fef848f56b7,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:d118d10a561e3c4732e0,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:650ea83612baa15ad174,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:2ced1af629ea6a6f88e0,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:302d4400701bbfccb875,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:79d4c310b8ca01377526,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:d16993583c984ebf5d9e,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:d16993583c984ebf5d9e,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:c6053e2d4dec2a657fa3,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:e0725324f04fe301e38c,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:cc67c21eb40a794ba61c,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:3f8e08f7a99374a1697b,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:77d36408585a43e2b935,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:eeb4ac552cc7be6d179a,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:85fec89fc41af1c0f80c,PS,,PS,PU,False,PS,PU,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:85fec89fc41af1c0f80c,PS,,hard carbon,hard carbon,True,hard carbon,hard carbon,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:94bb46a6e7161a9aa085,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:a22cba609d223b757bb1,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:8985ca5c71c760e78128,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:b6d4561087a8c874f392,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:a22cba609d223b757bb1,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:8985ca5c71c760e78128,PS,,ABS,PS,False,ABS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:b6d4561087a8c874f392,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:05ae9e7316e9dc8be76e,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:a4301dc387232ee024a2,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:7e38269c7d76e3a608de,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:626ded02a39cb5ba1e10,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:eef6c8b7aa62c0416c7e,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:eef6c8b7aa62c0416c7e,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:ed9193d0b208c2933c43,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:991d04a5e1804c617b40,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:09e9d6e2dd9bb28a17a8,PS,,PS,PS,True,PS,PS,True
@@ -763,7 +763,7 @@ raman,held out,nanoplastics_raman,nanoplastics_raman:6d721b51bce07cdf3718,PS,,PS
 raman,held out,nanoplastics_raman,nanoplastics_raman:36ecb039b1d71a5b3e9a,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:3cfb99723666cd3e8708,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:6c59a4476ce622d97970,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:aa51ff21237f010ee999,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:aa51ff21237f010ee999,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:7b945786a4b6f131be6a,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:c3f310ebd47c6f709205,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:3341f8a9d672a68d629f,PS,,PS,PS,True,PS,PS,True
@@ -774,42 +774,42 @@ raman,held out,nanoplastics_raman,nanoplastics_raman:b241dae838ae9cdea8fe,PS,,PS
 raman,held out,nanoplastics_raman,nanoplastics_raman:a92150b3596778451c8a,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:f9a7584707197703ed56,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:32387138daee78579dd8,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:a7c2cae0b428268879c2,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:a7c2cae0b428268879c2,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:0fe33950450abcc15629,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:3153a0726cd0f2a0dddf,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:2e7783bbaeda634cb8f2,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:0774ed9ada1018225729,PS,,PS,PU,False,PS,PU,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:0774ed9ada1018225729,PS,,hard carbon,hard carbon,True,hard carbon,hard carbon,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:a9d1a771e511963819d7,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:6e814b8d1adbabe9a899,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:c44c394dd6b41323c7e5,PS,,ABS,PS,False,ABS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:a7ec8b9e032e983cc617,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:772ba532fa0150f5aa8c,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:5acd2cd3e818f44f5678,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:a7ec8b9e032e983cc617,PS,,ABS,PS,False,ABS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:772ba532fa0150f5aa8c,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:5acd2cd3e818f44f5678,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:194687988fb801cae29d,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:e45066145a4464f622f1,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:e45066145a4464f622f1,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:59eecef76a6d5c8f6dee,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:462b5780d1e2a60f9e9f,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:66267c526ba66a5d21a8,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:c0ee31973756658af483,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:c0ee31973756658af483,PS,,hard carbon,PS,False,hard carbon,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:259fb9e816fd8fa41205,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:ac030ff8e13f8e1a9f44,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:54ce05449c40a56fdf45,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:fff54b33cd28b6e3e9d7,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:73a529db3104a97ee514,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:73a529db3104a97ee514,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:55492d700a35a7b57ba8,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:1ef3f56944186a6cc12f,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:1ef3f56944186a6cc12f,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:98a53a0997f1851ba69d,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:d0ae99272e51261a5ad9,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:74813d592595ceec455f,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:8fee2fcf024fdea90813,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:f1bea79f55c65f9623c9,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:daab1e21c484b88699b8,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:4ebe94c28a2c0cac1aa2,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:daab1e21c484b88699b8,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:4ebe94c28a2c0cac1aa2,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:1f169b0f33691b99c61a,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:4e08ed46bc1edcaf898e,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:8742696956df124c3969,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:bd31f2ccabfa2e527186,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:69bdd844daa31a2c09e3,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:69bdd844daa31a2c09e3,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:95acb1582af1aa23318d,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:d2b02d0a64397d436240,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:48f0f26950bf95635d4c,PS,,ABS,ABS,False,ABS,ABS,False
@@ -822,58 +822,58 @@ raman,held out,nanoplastics_raman,nanoplastics_raman:eeb2f9e5a3aaa21233ab,PS,,PS
 raman,held out,nanoplastics_raman,nanoplastics_raman:672be33e8428012c06cc,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:052b595f0760b080a338,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:602eef571cdfa26b230f,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:17dd8de78d31ed26771c,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:17dd8de78d31ed26771c,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:489b4eaea2ef0800ad0c,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:e270953b1a6b4cb8b6c4,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:49475423b468cf79ce48,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:620a2e64b27ac90ced94,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:7f25f5ab57c8756db36a,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:f3edc5a0d3bb3f705b7b,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:f3edc5a0d3bb3f705b7b,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:a9ec5612baf7d1eb1fb6,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:c244cd594a72c280f646,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:2db90204927035206502,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:c244cd594a72c280f646,PS,,hard carbon,PS,False,hard carbon,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:2db90204927035206502,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:38e8742512308349a1e2,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:01bfc3f35ff6d1f126f1,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:27e6a4a3d916b5c271a5,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:970d60630fa14a471129,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:01bfc3f35ff6d1f126f1,PS,,ABS,PS,False,ABS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:27e6a4a3d916b5c271a5,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:970d60630fa14a471129,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:61cd18552feed5367ab8,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:987a3c1bca09b6ffd20b,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:624687c62a94cb8a5bac,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:a9fdebe710c1139e0e67,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:516f3cdaa6413d97565f,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:516f3cdaa6413d97565f,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:67c35891c3ae722bec4d,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:0af81f0ce8878cffb246,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:766a650949ca3c6ea1b5,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:0320719c76ae584b96b7,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:922402702bb75126f546,PS,,ABS,ABS,False,ABS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:766a650949ca3c6ea1b5,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:0320719c76ae584b96b7,PS,,ABS,PS,False,ABS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:922402702bb75126f546,PS,,ABS,ABS,True,ABS,ABS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:b78b538b25d9d5ab64a0,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:25046abae09772fd1e6c,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:09400714265d0d3b8131,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:72b13d2e8153161395cd,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:09400714265d0d3b8131,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:72b13d2e8153161395cd,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:3d3dc7305d4ebcedd92d,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:69a9dad039920e51b4fc,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:b90748e11e5e08d6bf52,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:1132a592151d2208cb91,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:06adf5478be371867ceb,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:cb8d8d8deef9ae0b891d,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:1132a592151d2208cb91,PS,,hard carbon,hard carbon,True,hard carbon,hard carbon,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:06adf5478be371867ceb,PS,,ABS,ABS,False,ABS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:cb8d8d8deef9ae0b891d,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:6f16fa1ed878d9685cd6,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:57c99c4a2b4e0e54bf0f,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:fd94cd6ed458b710add0,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:fd94cd6ed458b710add0,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:989f1b23a6d15138761f,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:dcafb06bf120bf7abd52,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:13b5b3456d19ea3b0391,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:4c70a2d9af1b01cdb40a,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:86ee2701bd8592651b76,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:86ee2701bd8592651b76,PS,,hard carbon,PS,False,hard carbon,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:dd39b7b7adc28e4a7baf,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:cdad95081a1e6fbd5928,PS,,PS,PS,False,PS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:3a88c0538350e7114684,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:cdad95081a1e6fbd5928,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:3a88c0538350e7114684,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:a4ea69fb7b241c86f9c6,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:46a88cacd12f9a68a0e8,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:1e07bb71a112a127f9b6,PS,,PS,ABS,False,PS,ABS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:45b54e68192d6f4dbfc0,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:45b54e68192d6f4dbfc0,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:7f253217cd43c1386a14,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:129a6ab271f65f022f6a,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:e0c2be472ed6acb8b121,PS,,PS,ABS,False,PS,ABS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:e0c2be472ed6acb8b121,PS,,ABS,ABS,False,ABS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:9b650b29d90820c3def6,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:04f7d6c2464e44429ba4,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:5d0fe30acfc982076dbe,PS,,PS,PS,False,PS,PS,False
@@ -883,34 +883,34 @@ raman,held out,nanoplastics_raman,nanoplastics_raman:73fbf5da0e39da77605c,PS,,PS
 raman,held out,nanoplastics_raman,nanoplastics_raman:5edf43962ab7d199be12,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:397ac7c76d289c0ac5aa,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:20cfd992905bc5a7b031,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:145d7796f5175917a9af,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:aa1e2755b0e19214b076,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:145d7796f5175917a9af,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:aa1e2755b0e19214b076,PS,,hard carbon,PS,False,hard carbon,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:6743ca47f449c8496e34,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:aab5e353a517ab6d5954,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:aab5e353a517ab6d5954,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:7d058c026b0420123421,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:9c9d8d6da19587de1071,PS,,PS,PS,True,PS,PS,True
+raman,held out,nanoplastics_raman,nanoplastics_raman:9c9d8d6da19587de1071,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:f5cf4e340f88c16f1e35,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:68904390a85b000d3491,PS,,PS,ABS,False,PS,ABS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:96504830ebf05482ab50,PS,,PS,PS,False,PS,PS,False
 raman,held out,nanoplastics_raman,nanoplastics_raman:39dddecc5d0a76447c98,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:5700619cb42d34d00bec,PS,,ABS,PS,False,ABS,PS,False
-raman,held out,nanoplastics_raman,nanoplastics_raman:a5b7ab57007149edc95b,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:a5b7ab57007149edc95b,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:e9d8217f1504159e701f,PS,,PS,PS,True,PS,PS,True
 raman,held out,nanoplastics_raman,nanoplastics_raman:ef62df47957f5f2a848d,PS,,PS,PS,True,PS,PS,True
-raman,held out,nanoplastics_raman,nanoplastics_raman:fad5cbeaad6334e37c37,PS,,PS,PS,False,PS,PS,False
+raman,held out,nanoplastics_raman,nanoplastics_raman:fad5cbeaad6334e37c37,PS,,PS,PS,True,PS,PS,True
 raman,held out,os_slopp,os_slopp:1bae489dbd1fc99ecd06,ABS,88.321,ABS,ABS,True,ABS,ABS,True
 raman,held out,os_slopp,os_slopp:767c50e29c55321f1338,ABS,,ABS,ABS,True,ABS,ABS,True
 raman,held out,os_slopp,os_slopp:93c9c0f77e8b5d01c95e,ABS,,ABS,ABS,True,ABS,ABS,True
-raman,held out,os_slopp,os_slopp:c1b5179d2e0fd13bccfd,ABS,25.086,PVC,ABS,False,ABS,ABS,False
+raman,held out,os_slopp,os_slopp:c1b5179d2e0fd13bccfd,ABS,25.086,ABS,ABS,False,ABS,ABS,False
 raman,held out,os_slopp,os_slopp:10d63686b17376331532,ABS,,ABS,ABS,True,ABS,ABS,True
 raman,held out,os_slopp,os_slopp:f89162ced901f0f2af8a,ABS,,ABS,ABS,False,ABS,ABS,False
-raman,held out,os_slopp,os_slopp:8a5b942b594f481b6c53,ABS,8.844,ABS,ABS,False,ABS,ABS,True
+raman,held out,os_slopp,os_slopp:8a5b942b594f481b6c53,ABS,8.844,PS,ABS,False,ABS,ABS,True
 raman,held out,os_slopp,os_slopp:26e1a037b6c68cf6e9fa,ABS,,ABS,ABS,True,ABS,ABS,True
-raman,held out,os_slopp,os_slopp:3654f4d1158d1d2a433e,ABS,,ABS,ABS,False,ABS,ABS,False
+raman,held out,os_slopp,os_slopp:3654f4d1158d1d2a433e,ABS,,ABS,ABS,True,ABS,ABS,True
 raman,held out,os_slopp,os_slopp:33aad97d5b5300627a49,ABS,,ABS,ABS,True,ABS,ABS,True
 raman,held out,os_slopp,os_slopp:37bc2c8762b8fb7c85cb,PS,1.282,PS,PS,True,PS,PS,True
 raman,held out,os_slopp,os_slopp:e5198208b6991f606099,PS,-1.052,PS,PS,True,PS,PS,True
-raman,held out,os_slopp,os_slopp:695dc6a3f34e204ff483,PS,-2.704,PP,PP,False,PP,PP,False
+raman,held out,os_slopp,os_slopp:695dc6a3f34e204ff483,PS,-2.704,PP,PP,True,PP,PP,True
 raman,held out,os_slopp,os_slopp:a742f761a09a90ca544d,PS,0.495,PS,PS,True,PS,PS,True
 raman,held out,os_slopp,os_slopp:d272d69717b8965c6411,PS,-0.27,PS,PS,True,PS,PS,True
 raman,held out,os_slopp,os_slopp:897cc5457fd1f3bbe1b2,PS,0.08,PS,PS,True,PS,PS,True
@@ -934,7 +934,7 @@ raman,held out,plastictrace_inrim,plastictrace_inrim:3cbe61e922c5aed20954,PS,,AB
 raman,held out,plastictrace_inrim,plastictrace_inrim:b8b19d0aa9c49d62bf78,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,plastictrace_inrim,plastictrace_inrim:116e72aea38a02c60a7c,PS,,ABS,PS,False,ABS,PS,False
 raman,held out,pmc_12201965,pmc_12201965:e9b41bd4b50e1cda461d,PS,,PS,PS,True,PS,PS,True
-raman,held out,pmc_12201965,pmc_12201965:fcca70b8dc2005a7b905,PS,,PS,PS,False,PS,PS,False
+raman,held out,pmc_12201965,pmc_12201965:fcca70b8dc2005a7b905,PS,,PS,PS,True,PS,PS,True
 raman,held out,pmc_9842651,pmc_9842651:1d628243e276cbc28c7c,PS,-0.159,PS,PS,True,PS,PS,True
 raman,held out,ps_electro,ps_electro:50ddb2fefc78f4824588,PS,3.188,PS,PS,True,PS,PS,True
 raman,held out,ps_electro,ps_electro:59fbe6648d7911c6341c,PS,-1.077,PS,PS,True,PS,PS,True
@@ -942,17 +942,17 @@ raman,held out,ps_electro,ps_electro:79921db3f584d97225f5,PS,1.89,PS,PS,True,PS,
 raman,held out,ps_electro,ps_electro:46fe4f80da261eee5b63,PS,-3.559,PS,PS,True,PS,PS,True
 raman,held out,ramses_vib,ramses_vib:31cfed4630ef58f23892,ABS,51.686,ABS,ABS,True,ABS,ABS,True
 raman,held out,ramses_vib,ramses_vib:4f0e35b55e3e4ed7d90d,ABS,10.647,ABS,PS,False,ABS,ABS,True
-raman,held out,ramses_vib,ramses_vib:92805e236d28adf64151,ABS,8.849,PS,PS,True,ABS,ABS,False
+raman,held out,ramses_vib,ramses_vib:92805e236d28adf64151,ABS,8.849,PS,PS,True,ABS,ABS,True
 raman,held out,ramses_vib,ramses_vib:5f6a0943ed479d603f4c,PS,0.648,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:26b94ce55db4e447a22d,ABS,,EVA,PS,False,EVA,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:26b94ce55db4e447a22d,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:c96c95c1d7d3e7fc50ae,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:db2ec63feb5a24b43638,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:db2ec63feb5a24b43638,ABS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7c8375432a11812ee1dd,ABS,,EVA,PS,False,EVA,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f62da08b66b7cfddc6a3,PS,,EVA,PS,False,EVA,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f62da08b66b7cfddc6a3,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a24b5a652d7e9e97ee27,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:cac9df554fc78e6704f6,ABS,38.641,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:001840e342c27baed0b2,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:6d496ae929a8ddd9988e,ABS,,PS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:6d496ae929a8ddd9988e,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:133d6f37858d9a820d97,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:873c5300497d31fbc1e1,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:13e7ed782bc7914fef0b,PS,,PS,PS,True,PS,PS,True
@@ -961,24 +961,24 @@ infrared,"dev, one left out in turn",asr_ftir,asr_ftir:96789e392563ce2f45a8,ABS,
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:9a0925da917770ced60a,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:46bc4cd59fee4a7dc486,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7a24fc38c6b17183cf23,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a44d40215e8ee5dc055f,ABS,24.508,PS,PS,True,ABS,SAN,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a44d40215e8ee5dc055f,ABS,24.508,ABS,PS,False,ABS,SAN,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:57fc3833c92df258f6b1,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:41830ea168465358f27d,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a773f05bf22bba752b48,ABS,36.351,ABS,PS,False,ABS,SAN,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:aa9729bb2fbd2583a917,ABS,22.425,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:8e902adf1d20f3aca498,PS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:aa9729bb2fbd2583a917,ABS,22.425,ABS,PS,False,ABS,SAN,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:8e902adf1d20f3aca498,PS,,PE,PS,False,PE,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5e8a2c3dd491a7e09c59,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:e915bf3860a04a2a8c23,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:6beaeff63ea1ce05b282,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:fc04d1920efcfc8b3ed2,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:72cf7e0aae475a0e94f5,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:637144ca7d19177a2121,PS,,EVA,PS,False,EVA,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:637144ca7d19177a2121,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0b6f5b2b98e50c0cb756,PS,-0.712,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f59a401479cfde44bb50,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:cef6623f919a201b51cb,PS,,EVA,PS,False,EVA,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:cef6623f919a201b51cb,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:758e646fcbe6a7f93ccb,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:504c89f90cb231ff1c74,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:12dee2b753441e0069d6,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:12dee2b753441e0069d6,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:554ea7059448840a2382,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:905d4b7738c8c68c43a1,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7d98be18ebe4e531beff,ABS,15.862,ABS,PS,False,ABS,PS,False
@@ -993,7 +993,7 @@ infrared,"dev, one left out in turn",asr_ftir,asr_ftir:2020b1ba8fe53f66e06c,PS,,
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:1e7d3dbf1cb794c1d310,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7dde9724020c8f5fa804,ABS,43.982,ABS,PS,False,ABS,PE,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0fc882d783acb5197930,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:4797b3f870e3cbbc1460,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:4797b3f870e3cbbc1460,ABS,,PP,PS,False,PP,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:c229871c662c209bac7c,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:9fac8f4488f963fd17b3,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:97ed4b9233bfa951a513,ABS,,ABS,PS,False,ABS,PS,False
@@ -1008,30 +1008,30 @@ infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5911bf60d1356d160385,ABS,
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:830a74a258b7a9998e30,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:38742841b1509af4d201,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:62f3da1795e29ad9881f,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a805d8e835a8e02cf08b,PS,,ABS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a805d8e835a8e02cf08b,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:8c053acf53372a38a624,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f5e1633fdc513f150411,ABS,15.928,PS,PS,True,ABS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f5e1633fdc513f150411,ABS,15.928,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:2d8e3b099132c9a64db7,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f2b537025c1bff4eadff,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f68e1b3cb9cbcd1a5f2f,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:3595449a792a42a3b834,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:fdde6015cb08e28b67c5,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:442c99904b4d13911ac9,ABS,48.232,ABS,PS,False,ABS,SAN,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:743ae4bca0d8878e2b06,ABS,43.412,EVA,PS,False,EVA,SAN,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:743ae4bca0d8878e2b06,ABS,43.412,PU,PS,False,PU,SAN,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:3c909a6cb6ca1c28549b,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:b3052aabe0d8fa0d10bb,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:719542d8dbea526a1060,PS,0.644,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0daf5a65d316948deb9c,PS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0daf5a65d316948deb9c,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:8abfb499c1ac3ce95091,ABS,,EVA,PVC,False,EVA,PVC,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0077022feb733d6aaad0,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7cf7f4e0e17cd765b1dd,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:39f6686e2c81ad945e99,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7d5fb6131f17abfa8738,PS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7d5fb6131f17abfa8738,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:bedfd2028aa240261ae6,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:e9595b075d53a3b153ea,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:b28d4ae47daed2672108,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:c34ec861058826775b87,ABS,17.591,PS,PS,True,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0befc48451d4fecfbca6,ABS,24.395,PS,PS,True,ABS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:c34ec861058826775b87,ABS,17.591,ABS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:0befc48451d4fecfbca6,ABS,24.395,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:ed37fa1a660b0625b269,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:98dfa42852eb7d9f5d04,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7c87b1aa859d04a4366c,ABS,,ABS,PS,False,ABS,PS,False
@@ -1040,16 +1040,16 @@ infrared,"dev, one left out in turn",asr_ftir,asr_ftir:c0f157d851ebfea9327a,ABS,
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:da1693640bd9aabef51e,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:09a40dd657b4ea28b450,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5dcc3c85cfca36480a24,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:92c340a45bc6bd80eba8,PS,0.094,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f48be211f1a4622f45ba,PS,-0.618,PVC,PP,False,PVC,PP,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:fcc09ab7a2465bbec1f3,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:92c340a45bc6bd80eba8,PS,0.094,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:f48be211f1a4622f45ba,PS,-0.618,PP,PP,False,PP,PP,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:fcc09ab7a2465bbec1f3,ABS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:1169e8493c644f945a5b,ABS,,PS,PS,False,PS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:9121fe112584f54bc76b,ABS,23.852,PS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:9121fe112584f54bc76b,ABS,23.852,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5b1015aefe14966d6c7d,ABS,26.754,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:cff6bae229e3114e3416,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:00e89c31b4995730b241,ABS,,ABS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:00e89c31b4995730b241,ABS,,PE,PS,False,PE,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:fd65ea8515ada9a53931,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:db50f0cabe0b349f144c,ABS,15.711,PS,PS,False,ABS,PE,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:db50f0cabe0b349f144c,ABS,15.711,ABS,PS,False,ABS,PE,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:64ae478c86fe8eec0e6e,PS,,PVC,PP,False,PVC,PP,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:2c51f8efb020e19a513c,PS,,PS,PE,False,PS,PE,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:864bb1bd4501f23428ca,ABS,,ABS,PS,False,ABS,PS,False
@@ -1058,25 +1058,27 @@ infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7b2c4dbf012dccb78d53,ABS,
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5a0aa9334267b961ddd1,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:89074e415ab96982bc16,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:d76d1cc87d1a238d6523,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:840e0d2180eb7ada236b,ABS,24.305,PS,PS,True,ABS,PE,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:3d3e6b3ec49d87338ac2,ABS,16.502,PS,PS,False,ABS,PE,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:840e0d2180eb7ada236b,ABS,24.305,PP,PS,False,PP,PE,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:3d3e6b3ec49d87338ac2,ABS,16.502,ABS,PS,False,ABS,PE,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5943d00e200915c54c2d,ABS,20.309,ABS,PS,False,ABS,PE,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:68d5717f957701be6fb5,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:709a131ff53c7d850143,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5be655b8c58e9fdc8275,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:5be655b8c58e9fdc8275,ABS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:b26d9159ffdd1a6b9c40,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:6ae9ffd732fbc9f2fec4,PS,,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:033459a4131fa5a8b0e3,ABS,10.141,PS,PE,False,PE,PE,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:033459a4131fa5a8b0e3,ABS,10.141,PE,PE,True,PE,PE,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:850d6c234e15a6d0f01a,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7c14173f2c2a38d99d35,ABS,16.327,PP,PS,False,ABS,PE,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:467f603a03cd18d07ba3,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:7c14173f2c2a38d99d35,ABS,16.327,PP,PS,False,PP,PE,False
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:467f603a03cd18d07ba3,ABS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:2affa01a71402023fa7f,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:abdda3c67ed8febdcca0,ABS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:abdda3c67ed8febdcca0,ABS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:33fc3114f3fc4a65ee42,ABS,,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:18c25f973a5ed6daba14,PS,,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:2e168daea9672b472ece,ABS,,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a7f0bb50b9eaecbf00a1,PS,,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",asr_ftir,asr_ftir:a7f0bb50b9eaecbf00a1,PS,,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",asr_ftir,asr_ftir:03737cbfb7c391e97c35,ABS,,ABS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",coating_radical_scavenger,coating_radical_scavenger:8f688571c41f3edf8c20,PS,0.184,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",coating_radical_scavenger,coating_radical_scavenger:9ea5c003c96eb7ca8edb,PS,0.152,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:863f535a5c082361dac0,ABS,16.275,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e33479de89d3f5c43913,ABS,15.988,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:8e6732d565e85ebb3c5b,ABS,14.388,ABS,ABS,True,ABS,ABS,True
@@ -1087,16 +1089,16 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:bd3fdf1277ac1cb
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:388522ec6f869056fadc,ABS,16.111,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:fab3f71d92fb8fbeed20,ABS,13.047,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:f23758888526b8d1f3d3,ABS,16.425,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:cd60e49913022d5348ab,ABS,10.862,ABS,ABS,False,ABS,ABS,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:cd60e49913022d5348ab,ABS,10.862,PS,ABS,False,ABS,ABS,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:fc8722c933f09d0c6c4a,ABS,16.128,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:bdbe3ff888d07525bb29,ABS,10.15,SAN,ABS,False,SAN,ABS,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:bdbe3ff888d07525bb29,ABS,10.15,PS,ABS,False,ABS,ABS,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:dac4941f526ac00777a2,ABS,8.98,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0d9c903a67546c6476a8,ABS,13.501,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:60b2db1cd141321ec5c0,ABS,16.074,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:96a1cf774dcb1754c39c,ABS,14.66,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e3b79ca15c47b6bb0259,ABS,12.931,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a7fac0aaa85c0c1734c6,ABS,16.228,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:df3ad69fe1c084da41b7,ABS,11.067,SAN,ABS,False,SAN,ABS,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e3b79ca15c47b6bb0259,ABS,12.931,ABS,ABS,False,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a7fac0aaa85c0c1734c6,ABS,16.228,ABS,ABS,False,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:df3ad69fe1c084da41b7,ABS,11.067,PS,ABS,False,ABS,ABS,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:257625587bfe2a502ece,ABS,18.237,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:46c78e3d10c5fc36a6f2,ABS,7.679,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:baff0ab22c6c9fc5a452,ABS,12.391,ABS,ABS,True,ABS,ABS,True
@@ -1104,11 +1106,11 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:9c28bc7fea13f96
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:177c289a9eef075be313,ABS,17.496,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:664e8f69b1a2f367052a,ABS,17.176,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:eeb0698dad862c0b9852,ABS,9.801,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:3bad7d09d9e0efce40e7,ABS,10.242,SAN,ABS,False,SAN,ABS,False
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:57510a8db108693dfede,ABS,11.468,ABS,ABS,False,ABS,ABS,False
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c78ec78e8e3190a889f9,ABS,11.298,ABS,ABS,True,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:3bad7d09d9e0efce40e7,ABS,10.242,PS,ABS,False,ABS,ABS,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:57510a8db108693dfede,ABS,11.468,PS,ABS,False,ABS,ABS,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c78ec78e8e3190a889f9,ABS,11.298,ABS,ABS,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:827d6655476d6172d12b,ABS,17.325,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:cf18b7cad46a6cc60542,ABS,12.803,ABS,ABS,True,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:cf18b7cad46a6cc60542,ABS,12.803,ABS,ABS,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:3269b17c594541cf4bce,ABS,12.898,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:f7c7daef2bb37072f0b5,ABS,14.235,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c302dbb78d0f25150eb7,ABS,9.984,ABS,ABS,True,ABS,ABS,True
@@ -1132,11 +1134,11 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ff163ecf5f7b2ab
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:042f77b9c7cae6f10059,ABS,15.607,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:b6f2dfcd6aec7529c831,ABS,17.183,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:19f02a1281236b3089ea,ABS,9.917,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e20940cce2e46d0aa680,ABS,13.709,ABS,ABS,True,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e20940cce2e46d0aa680,ABS,13.709,ABS,ABS,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:4bd9966bc81c0701871e,ABS,15.789,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:8e10202fa0b5f99370ae,ABS,9.764,ABS,PE,False,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:8e10202fa0b5f99370ae,ABS,9.764,PS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a9e0ee4e4da0c72b3b7a,ABS,10.448,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:eb38bce8411dd2d2b135,ABS,10.006,ABS,PE,False,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:eb38bce8411dd2d2b135,ABS,10.006,PS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1fee4545ac80768e4271,ABS,17.255,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e4c8a23c6791ed78fb30,ABS,12.931,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:39b8895556182c6fec88,ABS,14.086,ABS,PE,False,ABS,ABS,True
@@ -1152,7 +1154,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:7c4c5f993938b21
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d6ff5c0f759d26aa9d4a,ABS,19.075,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:24b1c812821565a5cb52,ABS,8.925,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0b3f3565b07743961cbe,ABS,13.633,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:97c69029f15454373025,ABS,9.114,ABS,PE,False,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:97c69029f15454373025,ABS,9.114,PS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e5ca443639437e914280,ABS,14.621,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:db8339b1d333761f3e54,ABS,17.699,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ec01766ce0c9ddc38941,ABS,9.833,ABS,ABS,True,ABS,ABS,True
@@ -1160,13 +1162,13 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:980b7e409b1c9dc
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:429d0655e919645d152d,ABS,15.562,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:da9d6cc96e84bbb42f26,ABS,18.932,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:f35bb9dc3fccbabbc7d3,ABS,13.655,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:7d2e3f57c740d803d82b,ABS,13.485,ABS,ABS,True,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:7d2e3f57c740d803d82b,ABS,13.485,ABS,ABS,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:810d00701815c962a95e,ABS,15.748,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0805e9aec90f90dc2677,PS,0.765,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0344ab89604a3a6e3046,PS,0.592,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:eb359559f0fc0a0a2233,PS,0.87,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:3947c69daf442ddb36b2,ABS,16.584,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:5d2c54affe19ef530a34,ABS,5.263,ABS,ABS,False,ABS,ABS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:5d2c54affe19ef530a34,ABS,5.263,PS,ABS,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1c3834bda34ce7661b87,PS,0.876,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:fc051dd70218b9f60f6a,PS,0.4,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:b87e4833623a27dc13a3,PS,0.525,PS,PS,True,PS,PS,True
@@ -1189,12 +1191,12 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:09b5b95d0c1a257
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1cdd743e78978adad64d,PS,0.508,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:87801276d2a6d47b1f9c,PS,0.971,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:74ce95f8304e1bd7552f,ABS,16.425,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:2ef5e2b28454bc03ac72,PS,1.536,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:2ef5e2b28454bc03ac72,PS,1.536,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:41478662c02570909e2e,PS,0.693,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0be3a706693ac7c48d82,PS,0.466,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d52848f37eec3d0527eb,PS,0.007,PMMA,PMMA,True,PMMA,PMMA,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:81ac70591eb4ffb9c8ab,PS,0.97,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d593bb3127032e67febf,PS,2.046,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d593bb3127032e67febf,PS,2.046,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:550d246eab8f3b99e77d,PS,0.416,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c1977e19f5b7a2645f12,ABS,14.763,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c401615b83f0fe273592,PS,0.432,PS,PS,True,PS,PS,True
@@ -1217,7 +1219,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:848e2cd1cf281a5
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a9bd577d94174991f5d9,ABS,12.606,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d41e4aa1e24e136f7fa0,PS,1.158,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:2a2e47ad6db7e32182a6,PS,0.835,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:910011db278b7e0c412d,PS,1.435,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:910011db278b7e0c412d,PS,1.435,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a9d0e6d0b0b70d1c1e02,PS,0.627,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0cdf5bc7340fed3dffb0,PS,0.712,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:4498390b8be178583452,ABS,14.486,ABS,ABS,True,ABS,ABS,True
@@ -1226,7 +1228,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:10fe282588bf995
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c5e729938c3cc09db457,ABS,14.175,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:53b9259dcf389f04d4a9,PS,0.018,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:df18306821ae5b67accb,ABS,13.079,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:aba624f51aa7b26a32fc,PS,0.909,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:aba624f51aa7b26a32fc,PS,0.909,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e11e92625118f1297d28,ABS,17.968,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:db1f5f6b4c020b73711d,PS,0.672,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a2cdc534da6e35deaa1a,PS,0.52,PS,PS,True,PS,PS,True
@@ -1239,7 +1241,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0c450724c22e02c
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:871be338060f4f00226c,PS,0.769,PMMA,PMMA,True,PMMA,PMMA,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:84cec47ca9a9f98bab87,PS,0.718,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:61118a88ee7550842791,ABS,19.114,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:231df69d48d3237c18de,PS,1.453,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:231df69d48d3237c18de,PS,1.453,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ae8cbd9e613f9c80272c,ABS,13.307,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:adf80ade5765917dd830,PS,0.704,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:2460d2fcab08f3d64f32,PS,0.673,PS,PS,True,PS,PS,True
@@ -1278,16 +1280,16 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1446ad653b59e8f
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:97f1e3ffc2be31129652,PS,0.429,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d8ac2867c2830c48c5df,PS,0.8,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:cc233a100314b38be5f1,PS,1.117,PMMA,PU,False,PMMA,PU,False
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ceb157a17995c5d840f6,PS,1.473,PMMA,PU,False,PMMA,PU,False
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e7dd7eb6736bda4e5241,PS,2.315,PMMA,PU,False,PMMA,PU,False
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:473a1dfdb68a959c121d,PS,2.284,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ceb157a17995c5d840f6,PS,1.473,EVA,PU,False,EVA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e7dd7eb6736bda4e5241,PS,2.315,EVA,PU,False,EVA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:473a1dfdb68a959c121d,PS,2.284,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c5f2e3c9e7d36d6f9108,PS,1.178,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:36667435f68a8fe5a434,PS,0.54,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:8cb16a67242453638ece,PS,1.038,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e33541ead17b0a28ef36,PS,0.654,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:b851e0832bb56b02d47b,PS,0.659,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:a8a94b760ef7b6e4aa6c,ABS,16.527,ABS,ABS,True,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:2bfea76a71a63168eb27,PS,2.069,PMMA,PU,False,PMMA,PU,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:2bfea76a71a63168eb27,PS,2.069,EVA,PU,False,EVA,PU,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ff695fd8413481df481a,PS,0.674,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:6e1122e8b4229ef2e660,PS,0.613,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:55619f76a0ec7bdb8de9,PS,0.832,PS,PS,True,PS,PS,True
@@ -1409,7 +1411,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d88a7a11c1468ed
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:91f2ed80eba3f31828bf,ABS,17.973,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:5f7079fad478d7439853,ABS,12.845,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c92ca697bc17c508301d,ABS,33.305,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1e85ea269857b386a9ce,PS,0.982,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1e85ea269857b386a9ce,PS,0.982,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:3714d46a3e3d060bacf3,ABS,26.317,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0f04486e5b98ee78f8e4,PS,0.965,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:bdcc01227e6824d4a77c,PS,0.652,PS,PS,True,PS,PS,True
@@ -1423,7 +1425,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:6dc1bf2b31ad6ae
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:9e49296ed6d0639df2c5,PS,1.02,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:6f4543cd69d8d968eea2,ABS,23.634,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:e71297cd14457d533e5d,ABS,27.484,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:822030e0f8f8230a7271,PS,0.779,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:822030e0f8f8230a7271,PS,0.779,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d474ca9b262382476161,ABS,19.439,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:bb05b19c8a95b2484a85,PS,0.435,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:19036df0e4b0c103223f,ABS,30.069,ABS,PE,False,ABS,ABS,True
@@ -1496,7 +1498,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:6d3c77c5e268c1e
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:0e104e9347d7c0471858,ABS,27.115,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:f628d481c59596d7dab9,ABS,34.214,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:4441e3912fbfafcf5e80,ABS,30.706,ABS,PE,False,ABS,ABS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ebfe2e8bc969872c96d4,PS,2.083,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ebfe2e8bc969872c96d4,PS,2.083,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:7cdaa6f5946075186e39,PS,3.75,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:91e9d4f1304b179cb08f,PS,1.078,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:80c07e4594d00a7845f2,ABS,30.943,ABS,PE,False,ABS,ABS,True
@@ -1523,7 +1525,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:81a8a9c3fc0994a
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:db00f0ffbbb1045a4328,PS,1.29,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:da4207e7655c678c92e2,PS,1.594,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:744f0148cacafa194bbe,PS,1.399,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:39f98e0c7b50fb75e268,PS,0.908,ABS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:39f98e0c7b50fb75e268,PS,0.908,ABS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:28d059554781060c2b43,PS,3.791,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:d1663020667bcb26a2fb,PS,0.746,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:c681a18b6f21abd2fd10,PS,0.949,PS,PS,True,PS,PS,True
@@ -1533,7 +1535,7 @@ infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:bfd790bde6b78f8
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:1aa724cf23baf4622fe0,PS,1.13,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:8fbc45b03a4e1271c914,PS,1.133,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ace09ae87d426428677f,PS,0.689,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:aaee7d337c61b71e4f74,PS,2.641,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:aaee7d337c61b71e4f74,PS,2.641,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:f98f504027805d130810,PS,0.639,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:50e467ba253f7c8f4c87,PS,3.226,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_plastics,ftir_plastics:ce7439c3e71c6a94067a,ABS,28.103,ABS,PE,False,ABS,ABS,True
@@ -1570,7 +1572,7 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:039af1582
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fc7aa1478d433a747346,PS,0.117,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:4cb84bbc527ae4bc8983,PS,-0.145,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b1eacc6eef78965219bc,PS,-0.036,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:76445a38b29d5bc7a3d7,PS,-0.219,ABS,PS,False,ABS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:76445a38b29d5bc7a3d7,PS,-0.219,ABS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a6c1947fb58892e3d8e5,PS,0.16,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c0001fd303120a7c70f6,PS,-0.117,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:5ca7358650ac54377909,PS,0.032,PS,PS,True,PS,PS,True
@@ -1608,16 +1610,16 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:1676fcf2d
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:63c4eecea450e98aa631,PS,0.166,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7463e2ce9bad5e0c61bb,PS,0.916,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fe0529d99385d5896385,PS,1.259,PE,PE,True,PE,PE,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6bd4009f4f6b7b0d8edc,PS,1.068,ABS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6bd4009f4f6b7b0d8edc,PS,1.068,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:be5400dc71dcf9cfc07f,PS,0.656,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c690ecbb3641a2b72d62,PS,0.559,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c690ecbb3641a2b72d62,PS,0.559,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:e3eb9035987d72a1068b,PS,1.404,PP,PP,True,PP,PP,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:203329597097bb9e9138,PS,1.571,PP,PP,True,PP,PP,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:2275f8b5caa0163d6832,PS,0.267,PP,PP,True,PP,PP,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:1f28338753be2a220294,PS,1.607,PE,PE,True,PE,PE,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:270c30b7f853d4332524,PS,1.975,PE,PE,True,PE,PE,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:0c0b6d9f1a3ac7180272,PS,0.302,PS,PS,False,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:692222dcc3364035d93e,PS,0.999,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:0c0b6d9f1a3ac7180272,PS,0.302,ABS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:692222dcc3364035d93e,PS,0.999,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c38071f23fdee9bf3538,PS,0.897,PE,PE,True,PE,PE,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b6ff85d9877fbf78dd96,PS,0.741,PE,PE,True,PE,PE,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:3a522a3f945419cd5eea,PS,-0.282,PP,PP,True,PP,PP,True
@@ -1635,7 +1637,7 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:ef27d167c
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:268c2c8b326476c2b601,PS,1.306,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:03d72b2b8e4daf856bbd,PS,1.088,ABS,PS,False,ABS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:02b9bfafe2a7606d68e2,PS,0.624,ABS,PS,False,ABS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a6d2040ddad797203cee,PS,0.908,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a6d2040ddad797203cee,PS,0.908,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:2c14e4597ad155d28b11,PS,2.842,PET,PS,False,PET,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:71bf5b2958e734991538,PS,2.845,PET,PS,False,PET,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:ed2a6d457d7ffb6d2a42,PS,2.841,PET,PS,False,PET,PS,False
@@ -1699,7 +1701,7 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8a418e170
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bb3b92c2445bb527c48d,PS,2.764,PET,iron oxide,False,PET,iron oxide,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:e463fa091559af2f3a53,PS,2.803,PET,iron oxide,False,PET,iron oxide,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:268bb630c29be1b81df7,PS,2.784,PET,iron oxide,False,PET,iron oxide,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:f280b841e7b37290f9f1,ABS,15.755,PET,PET,True,PET,PET,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:f280b841e7b37290f9f1,ABS,15.755,PET,PET,False,PET,PET,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:28cb07870bc31b03c031,ABS,7.5,PET,PET,False,PET,PET,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:ab25480062fa320fc974,ABS,9.021,ABS,PE,False,ABS,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8e4fd375c929b3f44337,ABS,9.5,ABS,PET,False,ABS,PET,False
@@ -1718,10 +1720,10 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:5592be1f2
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a854ff601d6b3839875b,PS,2.924,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b05c603c5a685a60b557,PS,2.912,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8bf24ceaac930185a3a1,PS,2.922,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:1155f584688666176bbc,PS,2.498,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d47b22e9349e9ccb418c,PS,2.534,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bfa6ed45a735017cf61c,PS,2.484,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:44d009ad2a0213d42ac0,PS,2.585,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:1155f584688666176bbc,PS,2.498,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d47b22e9349e9ccb418c,PS,2.534,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bfa6ed45a735017cf61c,PS,2.484,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:44d009ad2a0213d42ac0,PS,2.585,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d4fc42828de14851f9de,PS,2.946,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c27fbf7175481e669f58,PS,2.887,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:4eb7beae1a36d5ab7f2d,PS,3.27,PS,PS,True,PS,PS,True
@@ -1747,9 +1749,9 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:faf8c0782
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7868cb7a89283f79fc84,PS,0.849,PS,ABS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:46c677fff2cf4840bb10,PS,0.846,PS,ABS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:59cebd61f4180cab828c,PS,3.049,cellulose,cellulose,False,cellulose,cellulose,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fbdc5ceb4148a945dc9b,PS,2.682,PE,PE,False,PE,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b55a7e8fa0b9b0254abc,PS,2.615,PE,PE,False,PE,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c278c0ed27964d8c23b1,PS,4.049,PE,PE,False,PE,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fbdc5ceb4148a945dc9b,PS,2.682,cellulose,PE,False,cellulose,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b55a7e8fa0b9b0254abc,PS,2.615,cellulose,PE,False,cellulose,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c278c0ed27964d8c23b1,PS,4.049,cellulose,PE,False,cellulose,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d32920e8e4e8d38ef499,PS,0.866,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:ee6c8e644de1502210f8,PS,1.409,PS,ABS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:e165a9bfbcdd140767ba,PS,1.401,PS,ABS,False,PS,PS,True
@@ -1767,8 +1769,8 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:80e1841e3
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:ef406c8e9ddf5bdb4e7c,PS,3.266,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a5441a1844532d6a4094,PS,3.287,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:4103d7ce0d6d7d900d25,PS,3.317,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fd9a22f63e1c9d86444b,PS,2.953,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:39eb9f828d3da16e35bd,PS,2.912,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fd9a22f63e1c9d86444b,PS,2.953,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:39eb9f828d3da16e35bd,PS,2.912,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bf4562884a9c2caa47b2,PS,2.865,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:79472dd04cc459797078,PS,2.873,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:78e67d88922cd4959fa9,PS,2.794,PS,PS,True,PS,PS,True
@@ -1816,10 +1818,10 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8804acf41
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8ae6ec2dac66581a2741,PS,1.062,PE,PE,True,PE,PE,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c7ba0cfa702ec219ee8d,PS,0.548,PE,PE,True,PE,PE,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:83c61a2acab5f8d9a335,PS,0.696,PE,PE,True,PE,PE,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:77e2336b7d5bb95cbde3,PS,1.542,ABS,ABS,False,PS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c30bfe16fb8d99995f47,PS,1.572,ABS,ABS,False,PS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fba7fb75463cf2e51109,PS,1.647,ABS,ABS,False,PS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:3415e6cae5a993547aae,PS,1.627,ABS,ABS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:77e2336b7d5bb95cbde3,PS,1.542,ABS,ABS,False,ABS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c30bfe16fb8d99995f47,PS,1.572,ABS,ABS,False,ABS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fba7fb75463cf2e51109,PS,1.647,ABS,ABS,False,ABS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:3415e6cae5a993547aae,PS,1.627,ABS,ABS,False,ABS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7a6dd3a480bfd2da1e8b,PS,2.934,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:5132209289f2cfcf21bc,PS,2.951,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c5b207abf7d0f200a3d5,PS,2.984,PS,PS,True,PS,PS,True
@@ -1881,17 +1883,17 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:856bd4bad
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c2245ab27d12ca420e8e,PS,2.869,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:788f196e07c075ac45a2,PS,2.898,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:48dcca44b97154e2ef63,ABS,3.758,PVC,PE,False,PVC,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:914473f009ed2e8faacb,ABS,3.858,PVC,PE,False,PVC,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:732b0f55b2f84a0f2936,ABS,3.934,PVC,PE,False,PVC,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fb762de239ade3fa4a2f,ABS,3.925,PVC,PE,False,PVC,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:914473f009ed2e8faacb,ABS,3.858,PE,PE,False,PE,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:732b0f55b2f84a0f2936,ABS,3.934,PE,PE,False,PE,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fb762de239ade3fa4a2f,ABS,3.925,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:df571e215e5786c5ce57,ABS,1.616,PET,silicone,False,PET,silicone,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:066ae54ccea1c6382984,ABS,1.36,PET,PE,False,PET,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:066ae54ccea1c6382984,ABS,1.36,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a2c181140bfcedc022ac,ABS,0.998,PET,PE,False,PET,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:baf447956482eaf863e0,ABS,1.791,PET,PE,False,PET,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:4cb0b7cbf3756a1e8e73,ABS,0.452,PET,PE,False,PET,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d93bb6b1bb2426513c35,ABS,3.67,quartz,PE,False,quartz,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:baf447956482eaf863e0,ABS,1.791,PE,PE,False,PE,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:4cb0b7cbf3756a1e8e73,ABS,0.452,PE,PE,False,PE,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d93bb6b1bb2426513c35,ABS,3.67,PVC,PE,False,PVC,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:986fe6ff96f69710db82,ABS,4.096,EVA,PET,False,EVA,PET,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:041208ab0809ae2d71e3,ABS,1.338,PET,PE,False,PET,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:041208ab0809ae2d71e3,ABS,1.338,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7b8e14af9c048e53cc2b,PS,2.159,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b2c118c6fa06c6c9f595,PS,3.889,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:24eadbca1eab9634787a,PS,2.767,PS,PS,True,PS,PS,True
@@ -1899,7 +1901,7 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a40e6fe97
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:5ffffe922523eaa7b63c,ABS,1.478,PET,silicone,False,PET,silicone,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d731d3e0cce68646da31,ABS,1.874,PET,PBAT,False,PET,PBAT,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c9ab380fb7149114f037,ABS,2.534,PET,PET,False,PET,PET,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:65cf507d0d4945f82da0,ABS,0.516,iron oxide,PE,False,iron oxide,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:65cf507d0d4945f82da0,ABS,0.516,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:eadf02c385a6f1faaf08,PS,2.259,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:91f525f4aaeff24f3481,PS,2.272,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:1ada08486196d711cb1f,PS,2.265,PS,PS,True,PS,PS,True
@@ -1916,10 +1918,10 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:526af2f8f
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bebbbb9416762d43f5a2,PS,2.072,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7725e85810d7b12b2a85,PS,3.644,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:71d75ab51fa8567c9344,PS,3.736,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c7266b71afcd6f809eca,PS,1.93,PET,PE,False,PET,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c7266b71afcd6f809eca,PS,1.93,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:66e81f1810d61f0461f4,PS,1.219,PET,PE,False,PET,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7dee956860a772c3ff5e,PS,2.08,PET,PE,False,PET,PE,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6d805812ede492534d8d,PS,0.815,PET,PE,False,PET,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7dee956860a772c3ff5e,PS,2.08,PE,PE,False,PE,PE,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6d805812ede492534d8d,PS,0.815,PE,PE,False,PE,PE,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:3789b5f5851367587ea7,PS,2.808,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:9ae9be1fb00025f455ee,PS,2.858,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:02d84ba33373d54dcc90,PS,2.709,PS,PS,True,PS,PS,True
@@ -1996,14 +1998,14 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:e9f42ea92
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6780c463ee1fe1760cfc,PS,2.151,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bf36e149ed76563f717d,PS,2.675,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:7f35486923645d43bfd8,PS,1.859,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:091cabcd497e868ae9de,PS,2.289,ABS,PS,False,PS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8d340d7250fad967b448,PS,2.994,ABS,PS,False,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b632c9c4a06f1e856991,PS,2.571,ABS,PS,False,PS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6f3ed0cc2cb5d96883c0,PS,3.731,ABS,PS,False,PS,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a128c582831785267d70,PS,2.199,PET,PS,False,PET,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:38e00bc813dbb85a5456,PS,2.945,PET,PS,False,PET,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:47f06d689d64be5a21ff,PS,3.121,PET,PS,False,PET,PS,False
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:90d9fd25444d2c371fb5,PS,1.563,PET,PS,False,PET,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:091cabcd497e868ae9de,PS,2.289,PS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8d340d7250fad967b448,PS,2.994,PS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b632c9c4a06f1e856991,PS,2.571,PS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6f3ed0cc2cb5d96883c0,PS,3.731,PS,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a128c582831785267d70,PS,2.199,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:38e00bc813dbb85a5456,PS,2.945,PU,PS,False,PS,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:47f06d689d64be5a21ff,PS,3.121,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:90d9fd25444d2c371fb5,PS,1.563,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:3250a596cc727ebf4e02,PS,2.912,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:06df6d8432ae66f5e0f6,PS,2.248,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:50cbd28391b54ce7cbe7,PS,3.438,PS,PS,True,PS,PS,True
@@ -2012,10 +2014,10 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:366b920fb
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:03e97890f52d720e6f78,PS,2.843,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c6d1ebdc83cfb94202b6,PS,2.799,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:cd27e1f57b769cbafd9d,PS,2.782,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d419372f325e27a36f72,PS,1.395,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bd415c146b3c540feb4e,PS,1.333,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c2be1af1ef89d9f80f17,PS,1.895,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:e23c6533fd2f245f1342,PS,2.017,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:d419372f325e27a36f72,PS,1.395,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:bd415c146b3c540feb4e,PS,1.333,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c2be1af1ef89d9f80f17,PS,1.895,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:e23c6533fd2f245f1342,PS,2.017,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c445837e0fc9cd2c7757,PS,2.814,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:02963ea8f8d49967b1b2,PS,3.159,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:b29e8453bc3aa9634cad,PS,3.06,PS,PS,True,PS,PS,True
@@ -2037,11 +2039,11 @@ infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:6298587b6
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:c07c7ba37349adad64d4,PS,1.336,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:9953f6fe5e37a7f69219,PS,3.292,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:1f474fa9d933aa86dbdb,PS,2.838,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:2255040ff318892a5f35,PS,0.391,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:73261f1e2b1572ddbd18,PS,2.313,PET,PS,False,PET,PS,False
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:2255040ff318892a5f35,PS,0.391,PS,PS,False,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:73261f1e2b1572ddbd18,PS,2.313,PS,PS,False,PS,PS,False
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:818d702806b6a3f2a7b1,PS,2.39,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:fdcfd98c8c6e536d6fd0,PS,2.722,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8f07d640bfcf3f6fc7af,PS,0.4,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:8f07d640bfcf3f6fc7af,PS,0.4,PS,PS,False,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:a82952adfe3140d13f47,PS,2.805,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",ftir_platereader,ftir_platereader:072c1b8fe49c8eff8027,PS,1.117,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",hips_yogurt,hips_yogurt:31b74f1d07e05a5396bc,PS,0.666,PS,PS,True,PS,PS,True
@@ -2054,13 +2056,13 @@ infrared,"dev, one left out in turn",hips_yogurt,hips_yogurt:e74afebd24dde3fa808
 infrared,"dev, one left out in turn",hips_yogurt,hips_yogurt:11210453da63b57570b8,PS,0.577,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",mp_sorption,mp_sorption:cc9df1fb9c993a5bf097,PS,2.64,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:ff0e58425496b30a7d50,ABS,32.596,ABS,PE,False,ABS,SAN,False
-infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:359f31e9349ab425a5cc,ABS,0.0,ABS,quartz,False,PS,quartz,False
-infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:22e76fdd17bf82161fcd,ABS,33.886,SAN,PE,False,SAN,SAN,False
+infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:359f31e9349ab425a5cc,ABS,0.0,ABS,quartz,False,ABS,quartz,False
+infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:22e76fdd17bf82161fcd,ABS,33.886,ABS,PE,False,ABS,SAN,False
 infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:55bcad5c1018b37f6012,PS,0.254,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:e0ffabc9327a09e3b355,PS,0.311,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:451eccfe180fd715393a,PS,0.577,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",nrel_ftir,nrel_ftir:1ac1883214946ea0ad99,PS,0.412,PS,PS,True,PS,PS,True
-infrared,"dev, one left out in turn",os_flopp,os_flopp:fededcb6176c1b110d50,ABS,48.921,ABS,ABS,True,ABS,ABS,True
+infrared,"dev, one left out in turn",os_flopp,os_flopp:fededcb6176c1b110d50,ABS,48.921,ABS,ABS,False,ABS,ABS,False
 infrared,"dev, one left out in turn",os_flopp,os_flopp:72549874e167f154a055,ABS,23.66,ABS,PE,False,ABS,ABS,True
 infrared,"dev, one left out in turn",os_flopp,os_flopp:4f7a5c96bf30c1b94718,ABS,35.098,ABS,ABS,True,ABS,ABS,True
 infrared,"dev, one left out in turn",os_flopp,os_flopp:e1c3fa492443eddf5637,ABS,47.601,ABS,ABS,True,ABS,ABS,True
@@ -2202,6 +2204,12 @@ infrared,"dev, one left out in turn",os_moore,os_moore:0eef78996a7f2f5028d3,PS,2
 infrared,"dev, one left out in turn",os_moore,os_moore:990d3e22a4d767fb46eb,PS,2.388,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",os_moore,os_moore:65b995643032eec7d540,PS,1.839,PS,PS,True,PS,PS,True
 infrared,"dev, one left out in turn",pmc_12700423,pmc_12700423:5e2c9d18a6cb81b678d0,PS,0.765,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",wood_nonwood_plasma,wood_nonwood_plasma:1d583dff968b33040970,PS,0.065,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",wood_nonwood_plasma,wood_nonwood_plasma:1b61266315e4f3895e6d,PS,0.054,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",wood_nonwood_plasma,wood_nonwood_plasma:1b4ae01117954602ab3b,PS,0.056,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",wood_nonwood_plasma,wood_nonwood_plasma:21a89c65c32655e606da,PS,0.058,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",wood_nonwood_plasma,wood_nonwood_plasma:3968854331116145b529,PS,0.13,PS,PS,True,PS,PS,True
+infrared,"dev, one left out in turn",wood_nonwood_plasma,wood_nonwood_plasma:fbd43c1b6c9db4c21500,PS,0.174,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:ef7ec5bd67462ecad883,PS,0.117,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:b49a93c6f57da23e2c4a,PS,0.523,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:75229077b18290404e1d,PS,1.032,PS,PS,True,PS,PS,True
@@ -2218,25 +2226,25 @@ infrared,held out,ftir_filter,ftir_filter:2ba537c736a05071856e,PS,1.389,PS,PS,Tr
 infrared,held out,ftir_filter,ftir_filter:8618345f6dd8241abb18,PS,1.632,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:976a75ec5372b3e3106f,PS,2.088,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:e898c338d9cd09cf0c6c,PS,1.872,PS,PP,False,PS,PS,True
-infrared,held out,ftir_filter,ftir_filter:c7fc909ccf43004cc82f,PS,0.492,silicone,PA,False,silicone,PA,False
+infrared,held out,ftir_filter,ftir_filter:c7fc909ccf43004cc82f,PS,0.492,PS,PA,False,PS,PA,False
 infrared,held out,ftir_filter,ftir_filter:8aa34b80c02d718b723b,PS,0.73,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:a9b429a0dc5e41d568f5,PS,1.576,silicone,PA,False,silicone,PA,False
 infrared,held out,ftir_filter,ftir_filter:a18eb15e416211dba73b,PS,1.331,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:5eb9bbd475a16a14b5fa,PS,1.279,silicone,PA,False,silicone,PA,False
+infrared,held out,ftir_filter,ftir_filter:5eb9bbd475a16a14b5fa,PS,1.279,silicone,PA,False,PS,PA,False
 infrared,held out,ftir_filter,ftir_filter:e7e438e50cb56c72db16,PS,1.177,PS,PS,True,PS,PS,True
-infrared,held out,ftir_filter,ftir_filter:24a9f1fcae9805c9a7bc,PS,0.343,silicone,PE,False,silicone,PS,False
+infrared,held out,ftir_filter,ftir_filter:24a9f1fcae9805c9a7bc,PS,0.343,PS,PE,False,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:31c2d979174f5628f0d4,PS,0.747,silicone,PA,False,silicone,PA,False
 infrared,held out,ftir_filter,ftir_filter:462d8875cccd0795e58c,PS,1.018,silicone,PA,False,silicone,PA,False
 infrared,held out,ftir_filter,ftir_filter:486b5691461049bb9c22,PS,0.386,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:54b0bfa5b9d1e3b49eae,PS,1.993,silicone,PA,False,silicone,PA,False
+infrared,held out,ftir_filter,ftir_filter:54b0bfa5b9d1e3b49eae,PS,1.993,PS,PA,False,PS,PA,False
 infrared,held out,ftir_filter,ftir_filter:2591e45829b7ad5087ee,PS,1.45,silicone,PA,False,silicone,PA,False
 infrared,held out,ftir_filter,ftir_filter:8c717d1f006d3308c2dd,PS,1.48,silicone,PA,False,silicone,PA,False
 infrared,held out,ftir_filter,ftir_filter:b795b2b1b9cd7e6c379a,PS,0.602,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:d93b2443c13b95a48bd1,PS,1.225,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:c7fe7316c1aae42218a3,PS,0.624,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:02c3e9ab08abc8f10ccd,PS,1.186,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:62173bd04fe58c1d329d,PS,0.962,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:486c847f1078011104fd,PS,1.498,silicone,PA,False,silicone,PA,False
+infrared,held out,ftir_filter,ftir_filter:d93b2443c13b95a48bd1,PS,1.225,PS,PA,False,PS,PA,False
+infrared,held out,ftir_filter,ftir_filter:c7fe7316c1aae42218a3,PS,0.624,PS,PA,False,PS,PA,False
+infrared,held out,ftir_filter,ftir_filter:02c3e9ab08abc8f10ccd,PS,1.186,PS,PA,False,PS,PA,False
+infrared,held out,ftir_filter,ftir_filter:62173bd04fe58c1d329d,PS,0.962,PS,PA,False,PS,PA,False
+infrared,held out,ftir_filter,ftir_filter:486c847f1078011104fd,PS,1.498,PS,PA,False,PS,PA,False
 infrared,held out,ftir_filter,ftir_filter:69c3fb730ca2e513cdac,PS,0.601,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:090c479b167f4ccedd70,PS,1.001,PS,PA,False,PS,PA,False
 infrared,held out,ftir_filter,ftir_filter:c130cd23d650480eac5c,PS,0.693,PS,PS,True,PS,PS,True
@@ -2246,17 +2254,17 @@ infrared,held out,ftir_filter,ftir_filter:73fc2b9b7d5567b9a473,PS,0.341,PS,PS,Tr
 infrared,held out,ftir_filter,ftir_filter:a064a02788201772813a,PS,0.288,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:4fc5388f082739e1648f,PS,1.272,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:ee15cc42d7c92eb766b1,PS,0.269,PS,PS,True,PS,PS,True
-infrared,held out,ftir_filter,ftir_filter:4a31684bdcbc2792df0e,PS,0.524,PS,PP,False,PS,PS,True
+infrared,held out,ftir_filter,ftir_filter:4a31684bdcbc2792df0e,PS,0.524,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:73cfab5379d020ece3ac,PS,0.298,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:5a2eee127f028629aaf9,PS,0.433,PS,PP,False,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:773beb6a1dfe93a3f204,PS,0.525,PS,PP,False,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:dcb2fb754b3fbf94a8df,PS,0.498,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:7d5acf74fdbc28bcbab6,PS,1.368,PS,PP,False,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:4220785af09d32f06666,PS,0.509,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:e848f5edaa494267e294,PS,0.944,silicone,PA,False,silicone,PA,False
+infrared,held out,ftir_filter,ftir_filter:e848f5edaa494267e294,PS,0.944,PET,PA,False,PET,PA,False
 infrared,held out,ftir_filter,ftir_filter:d44cef7262d0359abf3b,PS,0.671,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:cf5eb2aa97e6efed093d,PS,0.38,silicone,PA,False,silicone,PA,False
-infrared,held out,ftir_filter,ftir_filter:75a5e800f20f07e08eee,PS,-0.65,silicone,PA,False,silicone,PS,False
+infrared,held out,ftir_filter,ftir_filter:cf5eb2aa97e6efed093d,PS,0.38,PS,PA,False,PS,PA,False
+infrared,held out,ftir_filter,ftir_filter:75a5e800f20f07e08eee,PS,-0.65,PS,PA,False,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:21268f54f77b2ac84022,PS,-0.047,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:9efaef1b35ef0c030dd0,PS,0.116,PS,PS,True,PS,PS,True
 infrared,held out,ftir_filter,ftir_filter:7d751680181a3ae66258,PS,-1.056,PS,PS,True,PS,PS,True
@@ -2271,12 +2279,12 @@ infrared,held out,ftir_metalloid,ftir_metalloid:6e84a7890978f65bd44a,PS,21.968,P
 infrared,held out,ftir_metalloid,ftir_metalloid:762b2b65409803d475e2,PS,4.056,PS,PS,True,PS,PS,True
 infrared,held out,os_davidson,os_davidson:047e59106896660d4784,ABS,23.61,ABS,ABS,True,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:92668e230ef1a6c42a1b,ABS,7.145,ABS,ABS,True,ABS,ABS,True
-infrared,held out,os_davidson,os_davidson:4f1717c84c41e7d44c4c,ABS,9.424,ABS,ABS,True,ABS,ABS,True
+infrared,held out,os_davidson,os_davidson:4f1717c84c41e7d44c4c,ABS,9.424,ABS,ABS,False,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:3ed052aa761f4ac39012,ABS,35.434,ABS,ABS,True,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:e88bde733f8de7b88ee2,ABS,33.133,ABS,ABS,True,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:3ecb910feaa40cbf409c,ABS,31.804,ABS,ABS,True,ABS,ABS,True
-infrared,held out,os_davidson,os_davidson:7e7d3604dc2764b3dd5e,ABS,19.712,ABS,ABS,True,ABS,ABS,True
-infrared,held out,os_davidson,os_davidson:c74e9dc328ead851c31c,ABS,27.295,ABS,ABS,True,ABS,ABS,True
+infrared,held out,os_davidson,os_davidson:7e7d3604dc2764b3dd5e,ABS,19.712,ABS,ABS,False,ABS,ABS,True
+infrared,held out,os_davidson,os_davidson:c74e9dc328ead851c31c,ABS,27.295,ABS,ABS,False,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:21fc6be9bd20b8cf1905,ABS,34.353,ABS,ABS,True,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:c106bfa6492a81abe8d9,ABS,7.55,ABS,ABS,False,ABS,ABS,True
 infrared,held out,os_davidson,os_davidson:bd98861c37da68975754,ABS,26.316,ABS,ABS,True,ABS,ABS,True
@@ -2359,7 +2367,7 @@ infrared,held out,os_davidson,os_davidson:6ad43f873808965a749c,PS,0.31,PS,PS,Tru
 infrared,held out,os_davidson,os_davidson:fdf8179133bf604513a0,PS,0.12,PS,PS,True,PS,PS,True
 infrared,held out,os_davidson,os_davidson:e318938724183303c259,PS,1.201,PS,PS,True,PS,PS,True
 infrared,held out,os_davidson,os_davidson:e698189cf8d112175c05,PS,0.75,PS,PS,True,PS,PS,True
-infrared,held out,pmc_13324026,pmc_13324026:1aefaf5e4cce37c46de2,PS,,PS,PS,True,PS,PS,True
+infrared,held out,pmc_13324026,pmc_13324026:1aefaf5e4cce37c46de2,PS,,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:6b5891373c02d461711f,PS,0.947,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:fa35c9cc2cb2450d4548,PS,0.912,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:5b240c075ddafb37ac64,PS,2.19,PS,PS,True,PS,PS,True
@@ -2383,12 +2391,12 @@ infrared,held out,ps_lids,ps_lids:f04355c4728d66f749b5,PS,1.109,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:789043f482f7098d485e,PS,-0.079,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:ab0e77e8e6fa9b66551c,PS,1.235,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:2f4a683e27ff1afca877,PS,-0.167,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:aa0f1a5d1975d4af6bd2,PS,0.657,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:5c79eb038ec48df0ec2e,PS,0.69,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:aa0f1a5d1975d4af6bd2,PS,0.657,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:5c79eb038ec48df0ec2e,PS,0.69,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:c387d7acb27cdf43283c,PS,0.577,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:32c58e62b892debe26fe,PS,1.631,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:8b4782a3ef08d8f7d836,PS,0.949,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:9e7b5a5ac9ec318a3ca7,PS,1.549,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:9e7b5a5ac9ec318a3ca7,PS,1.549,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:8d9e9fc30a06a6958f12,PS,3.734,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:cacd4a991b107c68ddd3,PS,1.047,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:864215b852e8b5b69a34,PS,2.331,PS,PS,True,PS,PS,True
@@ -2418,7 +2426,7 @@ infrared,held out,ps_lids,ps_lids:8a58fe404fbaf48e09a4,PS,1.783,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:42a14e212833cbc9c426,PS,0.536,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:c781c0e921c92acff211,PS,0.012,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:fba625367c3a77acbcb8,PS,1.312,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:1f2fda78bb3f2255bbf3,PS,1.117,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:1f2fda78bb3f2255bbf3,PS,1.117,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a047dcc9d0f13f62c538,PS,1.366,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:c4ecfc3c9540cb5b03c1,PS,0.984,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:96b06206a4fb817be2fb,PS,1.591,PS,PS,True,PS,PS,True
@@ -2604,7 +2612,7 @@ infrared,held out,ps_lids,ps_lids:63df3c5079b50018e279,PS,1.7,PS,PS,True,PS,PS,T
 infrared,held out,ps_lids,ps_lids:0d53b9deb1c471d3751f,PS,0.577,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:dec63ee6a94db237f104,PS,0.412,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:63c1e031b5525a433488,PS,0.242,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:a93aa285e8a59692f5da,PS,1.105,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:a93aa285e8a59692f5da,PS,1.105,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:253535f3f86b3b46bf0b,PS,0.679,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:88561cdd8b3d77a80f48,PS,1.285,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:dd395f0546026779cb79,PS,0.107,PS,PS,True,PS,PS,True
@@ -2674,7 +2682,7 @@ infrared,held out,ps_lids,ps_lids:0fbc92b58b36375f2ddb,PS,0.87,PS,PS,True,PS,PS,
 infrared,held out,ps_lids,ps_lids:e46541eac48d85569c01,PS,0.353,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:ee07b514a248fb682f2e,PS,-0.787,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:9d366420c98011389bd3,PS,0.656,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:41d57036f04ad19538ed,PS,-1.81,PS,PE,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:41d57036f04ad19538ed,PS,-1.81,PE,PE,False,PE,PS,False
 infrared,held out,ps_lids,ps_lids:136d27c5b9b396ff0d9b,PS,-0.134,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:14752eed879e682a0362,PS,-2.042,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:83d0de801e14e7db0cfc,PS,-2.727,PS,PS,True,PS,PS,True
@@ -2751,9 +2759,9 @@ infrared,held out,ps_lids,ps_lids:ef8e7e103c4b8cd570c2,PS,0.845,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:7d3c529dc0f02e095fe1,PS,1.422,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:3e277bcbb82075c76d81,PS,-0.204,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:2afe06cb7427d21a522b,PS,0.89,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:2a0df955773ab9989b7e,PS,0.518,PTFE,PE,False,PTFE,PS,False
+infrared,held out,ps_lids,ps_lids:2a0df955773ab9989b7e,PS,0.518,PS,PE,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:528af3bbb5874585a645,PS,0.42,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:a23a950873139d92b827,PS,0.365,PP,PP,True,PP,PP,True
+infrared,held out,ps_lids,ps_lids:a23a950873139d92b827,PS,0.365,PP,PP,False,PP,PP,False
 infrared,held out,ps_lids,ps_lids:0f896dcf10baa5af444d,PS,1.47,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:19ec09a58f1fb05151e8,PS,0.544,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:4232fd75fd15b6c3d2ab,PS,0.505,PS,PS,True,PS,PS,True
@@ -2771,7 +2779,7 @@ infrared,held out,ps_lids,ps_lids:01ab7e79284645ddb782,PS,2.302,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:3232dbb0c9bf05bb094d,PS,2.077,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:d9f70d7bc200bca4ebe6,PS,1.437,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:211ea39dd40fabc20e09,PS,1.0,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:14a564d515a3bb43fe53,PS,0.155,PP,PP,True,PP,PP,True
+infrared,held out,ps_lids,ps_lids:14a564d515a3bb43fe53,PS,0.155,PP,PP,False,PP,PP,False
 infrared,held out,ps_lids,ps_lids:2f5c0505c026a687b1f8,PS,0.109,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e8c8433d3c8d5a7dd828,PS,1.396,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:27f3b4d3e4174f315975,PS,0.243,PS,PS,True,PS,PS,True
@@ -2803,7 +2811,7 @@ infrared,held out,ps_lids,ps_lids:2069e40d289711be2960,PS,-0.478,PS,PS,True,PS,P
 infrared,held out,ps_lids,ps_lids:8412e0c8b4ef755b0cdf,PS,1.527,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:4907ff139fceed0e329d,PS,1.314,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:0d87d910e03b19c2dfe9,PS,1.502,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:f73a2d6ae451e6aea8c0,PS,0.165,PP,PP,True,PP,PP,True
+infrared,held out,ps_lids,ps_lids:f73a2d6ae451e6aea8c0,PS,0.165,PP,PP,False,PP,PP,False
 infrared,held out,ps_lids,ps_lids:4dc587b1708e80620e95,PS,1.073,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:29f9e9a6f52682c55fdc,PS,0.924,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:dcc4ee8a6a213328e4ea,PS,0.926,PS,PS,True,PS,PS,True
@@ -2930,7 +2938,7 @@ infrared,held out,ps_lids,ps_lids:ff40a1e8d220c324638e,PS,0.271,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:cecf419cf0aeca349de3,PS,0.433,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:be775545e9fc7fbed57e,PS,0.139,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:6ca0fa4a1bec279436e5,PS,1.466,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:dcaab35130a34f7cd34f,PS,0.534,ABS,PS,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:dcaab35130a34f7cd34f,PS,0.534,ABS,PS,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:a7c981a43e11a7f4746a,PS,-0.016,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:6561131d923ae106dab5,PS,0.582,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:fa5d652323f678389444,PS,0.644,PS,PS,True,PS,PS,True
@@ -2955,7 +2963,7 @@ infrared,held out,ps_lids,ps_lids:e0ee1d741ba9c4bb95b4,PS,0.372,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:fcba2086e49cc5552bf0,PS,0.168,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:96641e83e67ecec58a72,PS,0.474,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:650803eacd245ac435c9,PS,0.054,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:c22327a390b01130175c,PS,1.15,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:c22327a390b01130175c,PS,1.15,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:d20cb98d5892a2a3492b,PS,0.656,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:b1768dbc9cb304a3deb6,PS,3.519,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:59e0d8e32b73c27174d6,PS,2.818,PS,PS,True,PS,PS,True
@@ -3017,15 +3025,15 @@ infrared,held out,ps_lids,ps_lids:a2e762856b40bf9252cb,PS,1.408,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:5aa44422d80382ea3dea,PS,1.283,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:751cbf4fe2762be0faf5,PS,0.381,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:21acb318199bd8536b77,PS,1.218,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:b8aa505343f11e79be03,PS,1.674,EVA,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:b8aa505343f11e79be03,PS,1.674,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:55de2fea268770ba70d0,PS,1.075,PS,PS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:2d4904af0c8fe9b5f483,PS,1.801,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:0f07cb76e9d3d6c0a498,PS,0.86,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:2d4904af0c8fe9b5f483,PS,1.801,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:0f07cb76e9d3d6c0a498,PS,0.86,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:caa5b0ec53052328b4be,PS,0.585,PS,ABS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:3c75ed76ba34f4850226,PS,0.484,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:eef263b785350c1ca09d,PS,0.028,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:eef263b785350c1ca09d,PS,0.028,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:ba5af22c51daf737fcad,PS,-0.639,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:a85a7fdfb263733598e9,PS,1.409,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:a85a7fdfb263733598e9,PS,1.409,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:7ee98dfcf2b4f0db10b6,PS,0.302,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e1822d73bc03b5a4fc91,PS,1.87,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:181a8a9fb4e0f2191665,PS,0.501,PS,PS,True,PS,PS,True
@@ -3083,20 +3091,20 @@ infrared,held out,ps_lids,ps_lids:5589a3cbacddd14bba53,PS,0.344,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:99ae526b199d173cdac2,PS,0.373,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:85b1cbb6cc44f9b45e2f,PS,0.774,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:7bcfa54490f6f5bb04ad,PS,0.864,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:e0ab472ca4345b6c8569,PS,0.876,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:7ab683b68eadac0ab817,PS,0.411,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:e0ab472ca4345b6c8569,PS,0.876,PS,PS,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:7ab683b68eadac0ab817,PS,0.411,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:2e8a3e3888402b6931a3,PS,1.479,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:64465eb94b8b681fbae5,PS,1.217,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:d2c90d4deec42ede4edd,PS,1.18,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e6820b7fc0384504741a,PS,0.106,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:403bdf7464b17399a04e,PS,0.921,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:e5fa9b734f7c4065960b,PS,0.049,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:e5fa9b734f7c4065960b,PS,0.049,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:410bd43880d0f83833f1,PS,0.069,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:9d50d302f2248061bc52,PS,2.801,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:de43897637ef55527761,PS,0.342,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:2976d8c9c7c9c4c9322f,PS,0.731,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:2976d8c9c7c9c4c9322f,PS,0.731,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e414e493a5aff12a0cfc,PS,0.969,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:cebc650ba12d40ef4fb3,PS,1.354,cellulose,PE,False,cellulose,PE,False
+infrared,held out,ps_lids,ps_lids:cebc650ba12d40ef4fb3,PS,1.354,wood,PE,False,wood,PE,False
 infrared,held out,ps_lids,ps_lids:821d602cb868375aad4c,PS,1.099,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a205bb020dfe75ff580c,PS,0.962,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:490bec67bf55671063bb,PS,1.549,PS,PS,True,PS,PS,True
@@ -3151,22 +3159,22 @@ infrared,held out,ps_lids,ps_lids:18bed41459473e91ffc2,PS,1.111,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:2f77acca6077582c4ec5,PS,1.577,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:1c318f29bf5ab15f481b,PS,2.716,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e2963ee6a836fe5beb11,PS,0.592,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:fc79eb62dd96ecc3bbdc,PS,0.0,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:fc79eb62dd96ecc3bbdc,PS,0.0,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:47a39656672b50e077a9,PS,0.084,PS,ABS,False,PS,PS,True
-infrared,held out,ps_lids,ps_lids:c4a89338a964338aa931,PS,0.115,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:14954872886bba3d5941,PS,1.138,PS,PS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:6a1a17b19d76fe3a1a12,PS,0.025,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:ea2df004a4f9073c7cdf,PS,1.208,PS,PS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:f41d780874c5261ba25e,PS,2.593,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:c4a89338a964338aa931,PS,0.115,PS,PS,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:14954872886bba3d5941,PS,1.138,ABS,PS,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:6a1a17b19d76fe3a1a12,PS,0.025,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:ea2df004a4f9073c7cdf,PS,1.208,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:f41d780874c5261ba25e,PS,2.593,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:0d6cfaa000558f36f45a,PS,2.056,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e59d6043cfbd1e0e2870,PS,1.424,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:352e393922691793fdb5,PS,1.955,EVA,PS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:9e88ffc00e800bd45b40,PS,2.081,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:352e393922691793fdb5,PS,1.955,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:9e88ffc00e800bd45b40,PS,2.081,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:aa2aca12740b14515d85,PS,2.976,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:9eb6da569b1e80b23535,PS,3.999,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:9eb6da569b1e80b23535,PS,3.999,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:95c73371220f2d382b38,PS,2.877,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a450d1bae5f34b913938,PS,4.907,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:51c89676758d8b3e25d4,PS,2.693,EVA,PS,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:51c89676758d8b3e25d4,PS,2.693,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:043ec21cf26988e05864,PS,3.516,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:9f5c5ee8195a439b05f4,PS,3.003,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a360b9da1ce5dd9e0f55,PS,0.046,PS,PS,True,PS,PS,True
@@ -3181,11 +3189,11 @@ infrared,held out,ps_lids,ps_lids:d66f37a644c1223356d5,PS,1.319,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:1d2b44393841df7770e6,PS,0.998,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:f3d2423a1056d2023db1,PS,0.676,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:36aff10206df7fb10958,PS,1.062,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:6f18673caf8fdd26bc91,PS,1.01,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:6f18673caf8fdd26bc91,PS,1.01,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:10265b821e91ae83ea77,PS,1.747,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:8e945668bf90ef57ef3a,PS,0.737,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:df57beb6ca697a784092,PS,0.285,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:501c0809a70fc142d2db,PS,2.086,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:501c0809a70fc142d2db,PS,2.086,PS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:f59cfdffe37e319a8c46,PS,0.885,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:5ca78f9022a470da5f96,PS,0.108,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:c1dd4de11d07b00a2f4f,PS,0.426,PS,PS,True,PS,PS,True
@@ -3242,7 +3250,7 @@ infrared,held out,ps_lids,ps_lids:72b7be55a8064ca5c6eb,PS,0.353,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:48025ff7e6ba600643dd,PS,1.759,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:0ae48a0ddb7feeb28c34,PS,-1.699,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:3f5e7206c4c520d14e39,PS,2.83,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:e298f46b67649ff5268a,PS,-1.045,EVA,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:e298f46b67649ff5268a,PS,-1.045,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:6a6e9a9ae75c7e1cfe5d,PS,1.35,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a595958bbad9af2b7b66,PS,3.029,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:3609ffe5f0ab859f91b3,PS,-0.031,PS,PS,False,PS,PS,False
@@ -3256,7 +3264,7 @@ infrared,held out,ps_lids,ps_lids:b5fa54d1ec1894f02f38,PS,-1.594,PS,PS,True,PS,P
 infrared,held out,ps_lids,ps_lids:4af43d0a1b0e7e5b0326,PS,0.897,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:6328df23560a909082c9,PS,-0.71,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:71b8084b91b4fb7f113d,PS,0.102,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:9cf83dc31d6a0c036a2d,PS,-1.072,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:9cf83dc31d6a0c036a2d,PS,-1.072,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:22c6ea86a8386414f663,PS,0.559,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:eccb06a48b3df56f7b9c,PS,-0.259,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a04569c2849b3f78e4a5,PS,0.874,PS,PS,True,PS,PS,True
@@ -3288,7 +3296,7 @@ infrared,held out,ps_lids,ps_lids:dee10c18c637626c3778,PS,-1.097,PS,PS,True,PS,P
 infrared,held out,ps_lids,ps_lids:b67936741a3032ae497b,PS,1.6,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:f40e8cebc1281c461200,PS,0.066,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:35b1ac913ebec079d973,PS,-1.67,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:7a6845c13aea0898f963,PS,1.233,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:7a6845c13aea0898f963,PS,1.233,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:01cb871b6eb516365f0a,PS,-0.726,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:7c9d26ef353335466852,PS,1.725,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:83885010a6173486be3a,PS,0.52,PS,PS,True,PS,PS,True
@@ -3312,19 +3320,19 @@ infrared,held out,ps_lids,ps_lids:c3c6f227bde41190f7f0,PS,0.537,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:b1b5668f079c98f1373e,PS,0.482,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:c084cd5b57871f509c6d,PS,1.932,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:adafecfd0438464a1169,PS,0.688,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:d36bc4739cf88f2106c2,PS,0.778,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:d36bc4739cf88f2106c2,PS,0.778,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:60181602f694f966fe71,PS,0.672,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:765b0c4ec3b1d5689292,PS,0.26,PA,PE,False,PA,PE,False
-infrared,held out,ps_lids,ps_lids:28febd0baa427a223127,PS,0.735,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:765b0c4ec3b1d5689292,PS,0.26,PE,PE,False,PE,PE,False
+infrared,held out,ps_lids,ps_lids:28febd0baa427a223127,PS,0.735,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:8db99e8391bc0f4ff1d6,PS,1.459,ABS,PP,False,PS,PP,False
-infrared,held out,ps_lids,ps_lids:30f06863eff5b37d1867,PS,-1.24,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:30f06863eff5b37d1867,PS,-1.24,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:e4e0f61189c37068993c,PS,-0.111,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:6960adff284723ee0806,PS,-1.657,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:4bafc1ab7585287df4da,PS,0.715,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:5a5f8d8b9980fa7f9037,PS,0.38,silk,wool,False,silk,wool,False
+infrared,held out,ps_lids,ps_lids:6960adff284723ee0806,PS,-1.657,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:4bafc1ab7585287df4da,PS,0.715,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:5a5f8d8b9980fa7f9037,PS,0.38,"keratin (wool, hair, feather)","keratin (wool, hair, feather)",True,"keratin (wool, hair, feather)","keratin (wool, hair, feather)",True
 infrared,held out,ps_lids,ps_lids:dd3d34c48e30c374f46b,PS,1.483,ABS,PP,False,ABS,PP,False
 infrared,held out,ps_lids,ps_lids:fe2d9cf4aa1b645d0316,PS,0.836,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:e8d081216e7eabc440a7,PS,0.653,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:e8d081216e7eabc440a7,PS,0.653,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:c7c7180d89436e6f9e32,PS,0.564,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:b094f236c80470ae0937,PS,0.55,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:37117373e7cb371106d3,PS,-0.575,PS,PS,True,PS,PS,True
@@ -3343,7 +3351,7 @@ infrared,held out,ps_lids,ps_lids:4f542c7951c51d52119e,PS,1.895,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:eeaec839c7525352407c,PS,-0.467,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:1d45d43596340fdd44c6,PS,1.972,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:2db1bd74a7f062aa3f19,PS,-0.769,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:ccb90b54890c7cad999d,PS,2.281,PS,PE,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:ccb90b54890c7cad999d,PS,2.281,PE,PE,False,PE,PS,False
 infrared,held out,ps_lids,ps_lids:aaa2301a3c5fba4aeaa6,PS,0.742,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:b20be6f3b14a9fcac232,PS,0.051,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:134572f9898147c91a94,PS,-0.37,PS,PS,True,PS,PS,True
@@ -3381,19 +3389,19 @@ infrared,held out,ps_lids,ps_lids:4271dfc52b9bda0c90f4,PS,1.303,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:ef56b11d2381997c5ad9,PS,0.539,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:0077bb52e685c450909b,PS,2.365,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:31af895e0a0066cd277d,PS,0.42,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:a2e9aa0a5b9e08aa0206,PS,1.384,EVA,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:a2e9aa0a5b9e08aa0206,PS,1.384,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:921254d3c33e3b988f9b,PS,1.665,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:3b2dcf80ef37ec39c044,PS,1.925,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:50ec27a6a23d1594103e,PS,1.072,PS,ABS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:3370eab4753f5b5dc2bd,PS,0.632,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:50ec27a6a23d1594103e,PS,1.072,PS,ABS,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:3370eab4753f5b5dc2bd,PS,0.632,EVA,PS,False,EVA,PS,False
 infrared,held out,ps_lids,ps_lids:6433bc397a847e26c7eb,PS,0.402,EVA,PS,False,EVA,PS,False
 infrared,held out,ps_lids,ps_lids:168137241c0a402b9596,PS,-2.418,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:3db37d983d1ed5601ffa,PS,1.525,EVA,ABS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:4a6c2d26eb601cdf1f84,PS,-2.499,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:baefa912b8dc5b4802b3,PS,1.754,ABS,PS,False,ABS,PS,False
+infrared,held out,ps_lids,ps_lids:3db37d983d1ed5601ffa,PS,1.525,EVA,ABS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:4a6c2d26eb601cdf1f84,PS,-2.499,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:baefa912b8dc5b4802b3,PS,1.754,ABS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:8738609305ac384f3a40,PS,-0.84,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:7e823fd02cd067aebfb3,PS,1.444,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:388225d8682d994a0386,PS,0.387,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:388225d8682d994a0386,PS,0.387,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:f5bae0a3fae5b79f3e9f,PS,2.983,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:3fdb6b0c0f3580a1f0cf,PS,-0.525,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:a2ba6a9dea970f9a8e63,PS,0.584,PS,PS,False,PS,PS,False
@@ -3401,7 +3409,7 @@ infrared,held out,ps_lids,ps_lids:4cfc5998938798686795,PS,-0.667,PS,PS,True,PS,P
 infrared,held out,ps_lids,ps_lids:3e44055085c4f0c16624,PS,1.513,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:669e152e847e18ee7914,PS,-0.147,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:8416ec03c164c5de7a06,PS,1.678,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:b46ff0f3c41060ff8f23,PS,2.266,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:b46ff0f3c41060ff8f23,PS,2.266,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:b8fc2ebfc18a42484025,PS,-0.176,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:f082a8a0e939b367a164,PS,3.565,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:456df9abf9fb5e74e4cf,PS,1.493,PS,PS,True,PS,PS,True
@@ -3434,20 +3442,20 @@ infrared,held out,ps_lids,ps_lids:b941ca9be1638869c8de,PS,1.384,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:c60b35c72f94aa0948fc,PS,0.118,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:fad23de0fe440224f0aa,PS,1.73,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:221e6e27dc35ba003c69,PS,0.434,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:d8ba48b4247a341404df,PS,1.893,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:4a458fcd06ba77a03960,PS,0.772,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:9b9249a78ce133f1b1c7,PS,-1.77,PS,PS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:128c4d1fdc621aaac85d,PS,0.593,EVA,PS,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:e970465a425544393b32,PS,-0.854,EVA,PS,False,EVA,PS,False
+infrared,held out,ps_lids,ps_lids:d8ba48b4247a341404df,PS,1.893,PS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:4a458fcd06ba77a03960,PS,0.772,EVA,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:9b9249a78ce133f1b1c7,PS,-1.77,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:128c4d1fdc621aaac85d,PS,0.593,wood,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:e970465a425544393b32,PS,-0.854,EVA,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:636942615e385ee6079a,PS,-2.38,PS,ABS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:c5b65abe71efa86baff1,PS,1.389,PS,ABS,False,PS,PS,True
-infrared,held out,ps_lids,ps_lids:ad51050ec3a3fe4e41d1,PS,-1.625,ABS,PE,False,PS,PE,False
-infrared,held out,ps_lids,ps_lids:90bbe29c861dc97d81c7,PS,-4.338,ABS,ABS,False,ABS,ABS,False
+infrared,held out,ps_lids,ps_lids:ad51050ec3a3fe4e41d1,PS,-1.625,PMMA,PE,False,PMMA,PS,False
+infrared,held out,ps_lids,ps_lids:90bbe29c861dc97d81c7,PS,-4.338,PE,ABS,False,PE,ABS,False
 infrared,held out,ps_lids,ps_lids:75895067806d6e72d631,PS,2.456,PS,ABS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:4378cdbf457e25c60e7d,PS,-3.053,PS,ABS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:18c0f72f6683358ae1f2,PS,1.85,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:ca8f76f8f26aaf596326,PS,1.974,EVA,PE,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:ea4e0b82e45f6a83187a,PS,2.518,PA,PP,False,PA,PP,False
+infrared,held out,ps_lids,ps_lids:ca8f76f8f26aaf596326,PS,1.974,ABS,PE,False,PS,PS,True
+infrared,held out,ps_lids,ps_lids:ea4e0b82e45f6a83187a,PS,2.518,PMMA,PP,False,PMMA,PP,False
 infrared,held out,ps_lids,ps_lids:9b64914725cc51526fa4,PS,1.576,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:14ef260e56aea46f4349,PS,-1.663,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:fbff949483128daa3a1d,PS,-2.682,PS,PS,True,PS,PS,True
@@ -3481,7 +3489,7 @@ infrared,held out,ps_lids,ps_lids:e75eac8988e1dc01e753,PS,-0.863,PS,PS,True,PS,P
 infrared,held out,ps_lids,ps_lids:56d8036927473b96159f,PS,1.686,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:82bb81070042b1943495,PS,2.351,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:a4b420ba650124b54ef2,PS,0.665,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:f6f757cc082b2fdf32c0,PS,-0.924,PS,PS,True,PS,PS,True
+infrared,held out,ps_lids,ps_lids:f6f757cc082b2fdf32c0,PS,-0.924,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:97f38385705aad217c6f,PS,0.441,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:aefc01225ba6f9bfdde0,PS,-1.492,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:6d9b66d9bddcd2dbfd56,PS,4.128,PS,PS,True,PS,PS,True
@@ -3491,8 +3499,8 @@ infrared,held out,treat_polymers,treat_polymers:6989d623ebea26d0df22,ABS,33.715,
 infrared,held out,treat_polymers,treat_polymers:bfaf1e9673c41597f4ee,ABS,34.296,SAN,ABS,False,SAN,ABS,False
 infrared,held out,treat_polymers,treat_polymers:17ad883e422e4821b1e4,ABS,26.129,SAN,ABS,False,SAN,ABS,False
 infrared,held out,treat_polymers,treat_polymers:c0cfbf90572baf14febc,ABS,21.67,SAN,ABS,False,SAN,ABS,False
-infrared,held out,treat_polymers,treat_polymers:e54b719e9b18f0a43080,ABS,32.623,ABS,ABS,True,ABS,ABS,True
-infrared,held out,treat_polymers,treat_polymers:bbe517543e165722ecbc,ABS,29.961,ABS,ABS,True,ABS,ABS,True
+infrared,held out,treat_polymers,treat_polymers:e54b719e9b18f0a43080,ABS,32.623,ABS,ABS,False,ABS,ABS,False
+infrared,held out,treat_polymers,treat_polymers:bbe517543e165722ecbc,ABS,29.961,ABS,ABS,False,ABS,ABS,False
 infrared,held out,treat_polymers,treat_polymers:35c1b56523184fe4a654,ABS,30.941,ABS,ABS,False,ABS,ABS,False
 infrared,held out,treat_polymers,treat_polymers:6e491a76a2250391f0d4,ABS,29.717,ABS,ABS,False,ABS,ABS,False
 infrared,held out,treat_polymers,treat_polymers:62252c0f051c15b37ce7,ABS,33.154,PS,ABS,False,SAN,ABS,False

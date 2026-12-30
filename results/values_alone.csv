@@ -8,27 +8,37 @@ density,PE,1,33,False
 density,PE,1,33,False
 density,PE,1,33,False
 density,PP,1,33,False
-density,PET,2,33,False
+density,PET,3,33,False
 density,ABS,2,33,False
 density,PS,1,33,False
 density,PA,1,33,False
 density,PA,1,33,False
 density,PVC,2,33,False
-density,PVC,27,33,True
+density,PVC,29,33,True
+density,PA,6,33,True
 density,PA,4,33,True
-density,PA,2,33,True
 density,ABS,1,33,False
 density,PP,1,33,False
 density,PE,1,33,False
 density,PE,1,33,True
 density,PE,1,33,False
-density,PC,26,33,True
+density,PC,25,33,True
 density,PA,1,33,False
-density,POM,24,33,False
-density,PAN,24,33,False
-density,PVC,25,33,False
+density,POM,27,33,False
+density,PAN,21,33,False
+density,PVC,22,33,False
 density,PS,1,33,False
-density,PC,25,33,False
+density,PC,22,33,False
+density,PLA,22,33,False
+density,PTFE,1,33,False
+density,PTFE,1,33,False
+density,silicone,22,33,False
+density,POM,3,33,False
+density,POM,3,33,False
+density,PMMA,6,33,False
+density,PA,1,33,False
+density,PU,5,33,False
+density,PU,5,33,False
 CHNS,PP,2,33,False
 CHNS,PS,1,33,False
 CHNS,PE,2,33,False
@@ -253,7 +263,7 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,3,33,False
-density and CHNS,PE,14,33,False
+density and CHNS,PE,15,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
@@ -275,7 +285,7 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,3,33,False
-density and CHNS,PE,14,33,False
+density and CHNS,PE,15,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
@@ -290,9 +300,9 @@ density and CHNS,PP,1,33,False
 density and CHNS,PET,1,33,False
 density and CHNS,PET,1,33,False
 density and CHNS,PET,1,33,False
-density and CHNS,ABS,2,33,False
-density and CHNS,ABS,3,33,False
-density and CHNS,ABS,2,33,False
+density and CHNS,ABS,4,33,False
+density and CHNS,ABS,4,33,False
+density and CHNS,ABS,4,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
@@ -307,15 +317,15 @@ density and CHNS,PA,1,33,False
 density and CHNS,PA,1,33,False
 density and CHNS,PVC,1,33,False
 density and CHNS,PVC,1,33,False
-density and CHNS,PVC,3,33,True
-density and CHNS,PVC,3,33,True
+density and CHNS,PVC,2,33,True
+density and CHNS,PVC,2,33,True
 density and CHNS,PA,1,33,True
 density and CHNS,PA,1,33,True
 density and CHNS,PA,1,33,True
 density and CHNS,PA,1,33,True
 density and CHNS,ABS,3,33,False
-density and CHNS,ABS,3,33,False
-density and CHNS,ABS,2,33,False
+density and CHNS,ABS,4,33,False
+density and CHNS,ABS,4,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
 density and CHNS,PP,1,33,False
@@ -348,7 +358,7 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,3,33,False
-density and CHNS,PE,16,33,False
+density and CHNS,PE,15,33,False
 density and CHNS,PE,1,33,True
 density and CHNS,PE,1,33,True
 density and CHNS,PE,1,33,True
@@ -370,7 +380,7 @@ density and CHNS,PE,1,33,True
 density and CHNS,PE,1,33,True
 density and CHNS,PE,3,33,True
 density and CHNS,PE,3,33,True
-density and CHNS,PE,16,33,True
+density and CHNS,PE,15,33,True
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
@@ -392,16 +402,16 @@ density and CHNS,PE,1,33,False
 density and CHNS,PE,1,33,False
 density and CHNS,PE,3,33,False
 density and CHNS,PE,3,33,False
-density and CHNS,PE,16,33,False
-density and CHNS,PC,5,33,True
+density and CHNS,PE,15,33,False
+density and CHNS,PC,2,33,True
 density and CHNS,PA,1,33,False
 density and CHNS,PA,1,33,False
 density and CHNS,PAN,1,33,False
 density and CHNS,PAN,1,33,False
 density and CHNS,PAN,1,33,False
 density and CHNS,PAN,1,33,False
-density and CHNS,PVC,1,33,False
-density and CHNS,PVC,1,33,False
+density and CHNS,PVC,2,33,False
+density and CHNS,PVC,2,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
@@ -411,3 +421,14 @@ density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PS,1,33,False
 density and CHNS,PC,3,33,False
+density and CHNS,PLA,1,33,False
+density and CHNS,PMMA,1,33,False
+density and CHNS,PMMA,1,33,False
+density and CHNS,PMMA,1,33,False
+density and CHNS,PMMA,1,33,False
+density and CHNS,PMMA,1,33,False
+density and CHNS,PMMA,1,33,False
+density and CHNS,PA,1,33,False
+density and CHNS,PA,1,33,False
+density and CHNS,PU,4,33,False
+density and CHNS,PU,5,33,False

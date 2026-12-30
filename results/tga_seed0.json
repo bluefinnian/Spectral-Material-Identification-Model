@@ -1,6 +1,6 @@
 {
  "channel": "tga",
- "dev_records": 231,
+ "dev_records": 658,
  "test_records": 0,
  "classes": [
   "PA",
@@ -13,30 +13,101 @@
   "PU",
   "PVC",
   "cellulose",
-  "silicone"
+  "epoxy",
+  "hydrated cement paste, mortar or concrete",
+  "silicone",
+  "silk"
  ],
  "thin": true,
  "held_out": {
   "search": {
-   "accuracy": 0.65574,
+   "accuracy": 0.875,
    "accuracy_ci": [
-    0.54379,
-    0.77197
+    0.83751,
+    0.90957
    ],
-   "class_recall": 0.60406,
+   "class_recall": 0.41361,
    "class_recall_ci": [
-    0.48328,
-    0.80422
+    0.37581,
+    0.6267
    ],
-   "source_mean": 0.60222,
-   "records": 61,
-   "specimens": 52,
-   "sources": 29,
-   "classes": 6,
+   "source_mean": 0.64817,
+   "records": 376,
+   "specimens": 331,
+   "sources": 56,
+   "classes": 9,
    "by_source": {
     "cellulose_ma": [
      1.0,
      1
+    ],
+    "cem_amines_csic": [
+     1.0,
+     35
+    ],
+    "cem_bfs_tga": [
+     1.0,
+     38
+    ],
+    "cem_bi2o3": [
+     0.5,
+     2
+    ],
+    "cem_bioconcrete": [
+     1.0,
+     12
+    ],
+    "cem_circular_tud": [
+     1.0,
+     6
+    ],
+    "cem_glass_microsphere": [
+     1.0,
+     28
+    ],
+    "cem_gypsum_tailings": [
+     1.0,
+     6
+    ],
+    "cem_isotopic_csic": [
+     1.0,
+     11
+    ],
+    "cem_lc3_co2_csic": [
+     1.0,
+     52
+    ],
+    "cem_low_clinker": [
+     1.0,
+     5
+    ],
+    "cem_malaga_bcsa": [
+     1.0,
+     3
+    ],
+    "cem_malaga_lc3": [
+     1.0,
+     12
+    ],
+    "cem_mineral_water": [
+     1.0,
+     10
+    ],
+    "cem_paste_tga": [
+     1.0,
+     42
+    ],
+    "cem_printed_flyash": [
+     1.0,
+     8
+    ],
+    "cem_ternary_tga": [
+     1.0,
+     8
+    ],
+    "cem_waste_fines_fungi": [
+     1.0,
+     6
     ],
     "dsc_agriplast": [
      0.66667,
@@ -59,12 +130,32 @@
      1
     ],
     "dsc_plaphsq": [
-     1.0,
+     0.0,
      1
     ],
     "dsc_ppcf": [
      1.0,
      4
+    ],
+    "epoxy_pes_scidb": [
+     0.0,
+     1
+    ],
+    "hdpe_pla_fibre": [
+     1.0,
+     2
+    ],
+    "hemp_antibacterial": [
+     0.0,
+     5
+    ],
+    "hemp_nanocellulose": [
+     0.0,
+     8
+    ],
+    "ldpe_modifiers": [
+     0.0,
+     1
     ],
     "nanocellulose": [
      1.0,
@@ -94,6 +185,10 @@
      0.0,
      1
     ],
+    "plastics_tga_gdansk": [
+     0.25,
+     4
+    ],
     "pmc_11004134": [
      1.0,
      1
@@ -114,7 +209,15 @@
      0.33333,
      3
     ],
+    "rubber_carbon_fabric": [
+     0.5,
+     2
+    ],
     "sequential_poly": [
+     1.0,
+     1
+    ],
+    "silk_cellulose_leeds1": [
      1.0,
      1
     ],
@@ -142,6 +245,10 @@
      1.0,
      1
     ],
+    "tga_textiles": [
+     0.25,
+     4
+    ],
     "thermal_plastarch": [
      1.0,
      1
@@ -149,95 +256,167 @@
     "thermal_softrobotics": [
      0.0,
      2
+    ],
+    "wood_pulp_tga": [
+     0.33333,
+     3
     ]
    },
-   "ece": 0.29035,
+   "ece": 0.1027,
    "reliability": [
     [
-     0.23101,
-     0.57143,
-     7
+     0.24066,
+     0.26316,
+     38
     ],
     [
-     0.26777,
-     0.33333,
-     6
+     0.36196,
+     0.71053,
+     38
     ],
     [
-     0.29175,
-     0.83333,
-     6
+     0.62085,
+     0.78947,
+     38
     ],
     [
-     0.30237,
-     0.66667,
-     6
-    ],
-    [
-     0.322,
-     0.83333,
-     6
-    ],
-    [
-     0.36322,
-     0.66667,
-     6
-    ],
-    [
-     0.46297,
-     0.83333,
-     6
-    ],
-    [
-     0.5103,
-     0.5,
-     6
-    ],
-    [
-     0.64238,
-     0.33333,
-     6
-    ],
-    [
-     0.92121,
+     0.7687,
      1.0,
-     6
+     38
+    ],
+    [
+     0.88129,
+     1.0,
+     38
+    ],
+    [
+     0.94288,
+     1.0,
+     38
+    ],
+    [
+     0.9649,
+     1.0,
+     37
+    ],
+    [
+     0.98098,
+     1.0,
+     37
+    ],
+    [
+     0.98764,
+     1.0,
+     37
+    ],
+    [
+     0.99523,
+     1.0,
+     37
     ]
    ],
    "abstain": {
-    "answered": 0.08197,
+    "answered": 0.68085,
     "answered_ci": [
-     0.02814,
-     0.15873
+     0.6234,
+     0.73777
     ],
     "right_when_answered": 1.0,
     "right_when_answered_ci": [
-     NaN,
-     NaN
+     1.0,
+     1.0
     ],
-    "answered_records": 5
+    "answered_records": 256
    }
   },
   "model": {
-   "accuracy": 0.59016,
+   "accuracy": 0.91489,
    "accuracy_ci": [
-    0.46028,
-    0.7231
+    0.88071,
+    0.94542
    ],
-   "class_recall": 0.54496,
+   "class_recall": 0.56437,
    "class_recall_ci": [
-    0.42185,
-    0.72699
+    0.47268,
+    0.74498
    ],
-   "source_mean": 0.57718,
-   "records": 61,
-   "specimens": 52,
-   "sources": 29,
-   "classes": 6,
+   "source_mean": 0.73937,
+   "records": 376,
+   "specimens": 331,
+   "sources": 56,
+   "classes": 9,
    "by_source": {
     "cellulose_ma": [
      1.0,
      1
+    ],
+    "cem_amines_csic": [
+     1.0,
+     35
+    ],
+    "cem_bfs_tga": [
+     1.0,
+     38
+    ],
+    "cem_bi2o3": [
+     1.0,
+     2
+    ],
+    "cem_bioconcrete": [
+     1.0,
+     12
+    ],
+    "cem_circular_tud": [
+     1.0,
+     6
+    ],
+    "cem_glass_microsphere": [
+     1.0,
+     28
+    ],
+    "cem_gypsum_tailings": [
+     1.0,
+     6
+    ],
+    "cem_isotopic_csic": [
+     1.0,
+     11
+    ],
+    "cem_lc3_co2_csic": [
+     1.0,
+     52
+    ],
+    "cem_low_clinker": [
+     1.0,
+     5
+    ],
+    "cem_malaga_bcsa": [
+     1.0,
+     3
+    ],
+    "cem_malaga_lc3": [
+     1.0,
+     12
+    ],
+    "cem_mineral_water": [
+     1.0,
+     10
+    ],
+    "cem_paste_tga": [
+     1.0,
+     42
+    ],
+    "cem_printed_flyash": [
+     1.0,
+     8
+    ],
+    "cem_ternary_tga": [
+     1.0,
+     8
+    ],
+    "cem_waste_fines_fungi": [
+     1.0,
+     6
     ],
     "dsc_agriplast": [
      0.66667,
@@ -267,12 +446,32 @@
      0.75,
      4
     ],
+    "epoxy_pes_scidb": [
+     0.0,
+     1
+    ],
+    "hdpe_pla_fibre": [
+     0.5,
+     2
+    ],
+    "hemp_antibacterial": [
+     1.0,
+     5
+    ],
+    "hemp_nanocellulose": [
+     1.0,
+     8
+    ],
+    "ldpe_modifiers": [
+     0.0,
+     1
+    ],
     "nanocellulose": [
      1.0,
      1
     ],
     "pe_rotomould": [
-     0.0,
+     1.0,
      1
     ],
     "pe_tire": [
@@ -295,6 +494,10 @@
      0.0,
      1
     ],
+    "plastics_tga_gdansk": [
+     0.25,
+     4
+    ],
     "pmc_11004134": [
      1.0,
      1
@@ -315,7 +518,15 @@
      0.33333,
      3
     ],
+    "rubber_carbon_fabric": [
+     0.5,
+     2
+    ],
     "sequential_poly": [
+     1.0,
+     1
+    ],
+    "silk_cellulose_leeds1": [
      1.0,
      1
     ],
@@ -324,7 +535,7 @@
      1
     ],
     "tga_ldpe_pvoh": [
-     0.0,
+     1.0,
      1
     ],
     "tga_pla_stearate": [
@@ -343,6 +554,10 @@
      1.0,
      1
     ],
+    "tga_textiles": [
+     0.75,
+     4
+    ],
     "thermal_plastarch": [
      1.0,
      1
@@ -350,95 +565,99 @@
     "thermal_softrobotics": [
      0.0,
      2
+    ],
+    "wood_pulp_tga": [
+     0.66667,
+     3
     ]
    },
-   "ece": 0.09779,
+   "ece": 0.02577,
    "reliability": [
     [
-     0.3108,
-     0.14286,
-     7
+     0.39648,
+     0.47368,
+     38
     ],
     [
-     0.42313,
-     0.5,
-     6
+     0.65473,
+     0.76316,
+     38
     ],
     [
-     0.47831,
-     0.5,
-     6
+     0.91039,
+     0.92105,
+     38
     ],
     [
-     0.52003,
-     0.5,
-     6
-    ],
-    [
-     0.55714,
-     0.5,
-     6
-    ],
-    [
-     0.66242,
-     0.5,
-     6
-    ],
-    [
-     0.7136,
-     0.83333,
-     6
-    ],
-    [
-     0.75567,
-     0.83333,
-     6
-    ],
-    [
-     0.80662,
-     0.66667,
-     6
-    ],
-    [
-     0.8772,
+     0.97624,
      1.0,
-     6
+     38
+    ],
+    [
+     0.98701,
+     1.0,
+     38
+    ],
+    [
+     0.9938,
+     1.0,
+     38
+    ],
+    [
+     0.99542,
+     1.0,
+     37
+    ],
+    [
+     0.99601,
+     1.0,
+     37
+    ],
+    [
+     0.9961,
+     1.0,
+     37
+    ],
+    [
+     0.99625,
+     1.0,
+     37
     ]
    ],
    "abstain": {
-    "answered": 0.03279,
+    "answered": 0.73138,
     "answered_ci": [
-     0.0,
-     0.08772
+     0.67814,
+     0.78458
     ],
     "right_when_answered": 1.0,
     "right_when_answered_ci": [
-     NaN,
-     NaN
+     1.0,
+     1.0
     ],
-    "answered_records": 2
+    "answered_records": 275
    }
   }
  },
  "confusions": [],
  "calibration": {
   "basis": "each source predicted without itself",
-  "records": 61,
-  "groups": 29,
-  "t_search": 11.7848,
-  "t_model": 1.06809,
-  "novel": 0.94526,
+  "records": 376,
+  "groups": 56,
+  "t_search": 15.7497,
+  "t_model": 1.16741,
+  "novel": 0.95325,
   "q": {
-   "search": 0.90128,
-   "model": 0.95239
+   "search": 0.88816,
+   "model": 0.94116
   }
  },
  "model_minus_search": {
-  "difference": -0.06557,
+  "difference": 0.03989,
   "ci": [
-   -0.17862,
-   0.04617
+   0.0105,
+   0.07053
   ]
  },
- "corpus": "32017 split records, 06f0f0da2b42"
+ "corpus": "37708 split records, deb2dd27fcc7"
 }

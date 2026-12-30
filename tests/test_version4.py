@@ -188,3 +188,11 @@ def test_a_map_saved_as_one_list_is_refused():
     x = np.tile(np.linspace(200, 1800, 400), 3)
     with pytest.raises(ValueError, match="several spectra"):
         process(x, np.random.default_rng(0).random(len(x)), "raman")
+
+
+def test_new_classes_are_taught_only_where_they_were_recognised():
+    from ident.data import CANDIDATES, TEACH, label
+    assert label("infrared", ["wood", "oil paint", "zirconia"], None).tolist() == ["wood", "other polymer", "other crystalline"]
+    assert label("raman", ["wood", "diamond"], None).tolist() == ["other polymer", "diamond"]
+    assert label("infrared", ["other polymer"], ["wool"]).tolist() == ["keratin (wool, hair, feather)"]
+    assert all(set(v) <= set(CANDIDATES[k]) for k, v in TEACH.items() if k in CANDIDATES)

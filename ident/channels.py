@@ -159,7 +159,7 @@ def dev_predictions(ch, seed=0):
 
     from agents.harvest import ROOT
     kind, g = ch.folds()
-    tag = hashlib.sha256("|".join([*ch.d.record_id.iloc[ch.dev], *ch.d.y.iloc[ch.dev], *sorted(THIN), *map(str, g), str(MODEL[ch.name]), str(SEARCH[ch.name])]).encode()).hexdigest()[:10]
+    tag = hashlib.sha256("|".join([str(len(ch.d)), *ch.d.record_id.iloc[ch.dev], *ch.d.y.iloc[ch.dev], *sorted(THIN), *map(str, g), str(MODEL[ch.name]), str(SEARCH[ch.name])]).encode()).hexdigest()[:10]
     f = ROOT / f"cache/dev_{ch.name}_{seed}_{tag}.pkl"
     if f.exists():
         return pickle.loads(f.read_bytes())

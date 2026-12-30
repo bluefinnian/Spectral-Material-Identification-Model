@@ -1,0 +1,4 @@
+channel,material,records,laboratories,found_model,found_search,found_average_laboratory,laboratories_found,given_this_name,really_it,mostly_called,may_be_named,taught_before_search_without,taught_before_search_with,taught_before_model_without,taught_before_model_with
+tga,"hydrated cement paste, mortar or concrete",284,12,1.0,0.9894,1.0,12,281,1.0,"hydrated cement paste, mortar or concrete",True,0.2984,0.2661,0.5905,0.5113
+tga,"keratin (wool, hair, feather)",1,1,1.0,1.0,1.0,1,3,0.3333,"keratin (wool, hair, feather)",False,0.2984,0.2661,0.5905,0.5113
+tga,wood,12,3,0.0,0.5,0.0,0,2,0.0,cellulose,False,0.2984,0.2661,0.5905,0.5113

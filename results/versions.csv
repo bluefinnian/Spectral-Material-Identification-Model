@@ -1,25 +1,25 @@
 channel,what,records,sources,old,new,gain_lo,gain_hi
-infrared,search,3335,47,0.8192,0.821,0.0006,0.0045
-infrared,model,3335,47,0.758,0.776,-0.0005,0.0566
-infrared,answers,3335,47,0.7493,0.752,,
-infrared,right when it answers,3335,47,0.9852,0.9896,,
-infrared,wrong names,3335,47,37.0,26.0,,
-infrared,materials it may not name: names one anyway,932,40,0.2639,0.279,,
-raman,search,485,8,0.699,0.6804,-0.0357,-0.002
-raman,model,485,8,0.7588,0.7649,-0.0215,0.0344
-raman,answers,485,8,0.5031,0.5031,,
-raman,right when it answers,485,8,0.9918,0.9918,,
-raman,wrong names,485,8,2.0,2.0,,
-raman,materials it may not name: names one anyway,1168,8,0.1053,0.0779,,
+infrared,search,3531,53,0.8301,0.8301,-0.0014,0.0013
+infrared,model,3531,53,0.7865,0.8043,0.0076,0.0317
+infrared,answers,3531,53,0.7624,0.7638,,
+infrared,right when it answers,3531,53,0.9903,0.9885,,
+infrared,wrong names,3531,53,26.0,31.0,,
+infrared,materials it may not name: names one anyway,938,42,0.2825,0.2036,,
+raman,search,1528,12,0.8685,0.8613,-0.0116,-0.0033
+raman,model,1528,12,0.8783,0.8737,-0.0184,0.0085
+raman,answers,1528,12,0.6473,0.7264,,
+raman,right when it answers,1528,12,0.9949,0.9874,,
+raman,wrong names,1528,12,5.0,14.0,,
+raman,materials it may not name: names one anyway,1167,9,0.0805,0.1448,,
 reflectance,search,42,3,0.7619,0.7619,0.0,0.0
 reflectance,model,42,3,0.6905,0.6905,0.0,0.0
 reflectance,answers,42,3,0.4048,0.4048,,
 reflectance,right when it answers,42,3,0.9412,0.9412,,
 reflectance,wrong names,42,3,1.0,1.0,,
 reflectance,materials it may not name: names one anyway,1357,2,0.0228,0.0228,,
-dsc,search,120,16,0.625,0.625,0.0,0.0
-dsc,model,120,16,0.775,0.7917,-0.0323,0.0684
-dsc,answers,120,16,0.0333,0.0417,,
-dsc,right when it answers,120,16,1.0,1.0,,
-dsc,wrong names,120,16,0.0,0.0,,
+dsc,search,126,19,0.6429,0.6349,-0.0342,0.017
+dsc,model,126,19,0.8016,0.8413,0.0,0.0866
+dsc,answers,126,19,0.0476,0.0,,
+dsc,right when it answers,126,19,1.0,,,
+dsc,wrong names,126,19,0.0,0.0,,
 dsc,materials it may not name: names one anyway,57,14,0.0,0.0,,
