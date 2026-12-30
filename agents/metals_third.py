@@ -11,6 +11,7 @@ import json
 import re
 import sys
 import tarfile
+import struct
 import time
 import urllib.parse
 import urllib.request
@@ -53,6 +54,14 @@ THIRD = {
     "fe_la_b": ("zenodo", "22119793", "Amorphous Fe-La-B-Si-Nb ribbons", r"(?i)\.xy$"),
     "kit_noble": ("karlsruhe", "FUDQNqUMDFCwcEYC", "Au-Cu-Ni-Pd-Pt alloys", r"/XRD/.*\.xy$"),
     "kit_mo_cr": ("karlsruhe", "chztmmk3ahbjr669", "Cr-Mo and Cr-Mo-Si, as cast, homogenised and oxidised", r"FigS[14].*\.dat$"),
+    # downloaded by hand in a browser: Mendeley Data shows a human check
+    "sn_ag_ht": ("mendeley", "c9p5wttk22.1", "Tin-silver solder, heated to 180 C and cooled", ""),
+    "co_ept": ("mendeley", "9ydzkrht8v.1", "Cobalt alloy ISO 5832-7 before and after electropulsing", ""),
+    "mg_1ca": ("mendeley", "ccrp8sc3sj.1", "Mg-1Ca, coarse, ultrafine and nanocrystalline", ""),
+    "nab_coating": ("mendeley", "k3kxy2sh3y.2", "Nickel-aluminium bronze coating on Q235 steel", ""),
+    "cu_al_be_gd": ("mendeley", "nn57h27km4.1", "Cu-Al-Be shape-memory alloy with 0 to 3 steps of gadolinium", ""),
+    "fe_3si": ("mendeley", "d24fmr56db.1", "Cold-rolled Fe-3Si steel", ""),
+    "ss316l_worked": ("mendeley", "trn635ktjv.2", "316L as received, shot-peened and cold-rolled", ""),
 }
 ITEM = {"tinbzr_omega": "c079d3cf-d571-41e8-a453-7684433283e8", "co_ta": "c5509eb5-7fd4-4651-837e-b56fefd39d52", "co_csi": "56e3b49e-0f9d-41bb-858b-78f7d5de0dbf", "co_carbide": "66d6f8da-8c9a-410a-a5ce-2723a07f4cf2", "toughmet3": "2b52617b-bb16-443a-b8bd-0f93ddb7a39c",
         "hea_alcu": "eff03f74-a927-421f-aabc-66cc157c823e", "hea_alcu_aged": "a5235532-066a-4da5-b382-828fefc639c7", "ni_tcp": "28b5f41e-689a-44e0-ba4a-65ef47431322", "ni_alnb": "a7081daa-6169-4c44-ab89-be3686943b6c", "cmsx4_couple": "628745b9-30b4-4c49-8dd3-9ea97fbb0506",
@@ -67,7 +76,7 @@ NITI = {"132407": ("50-0", {0: 18.7, 246: 150, 782: -150}), "132408": ("44-9", {
 def url(name):
     where, rec = THIRD[name][:2]
     return {"cambridge": "https://www.repository.cam.ac.uk/items/" + (rec or ITEM.get(name, "")), "zenodo": f"https://zenodo.org/records/{rec}", "figshare": f"https://doi.org/10.6084/m9.figshare.{rec}",
-            "karlsruhe": f"https://radar.kit.edu/radar/en/dataset/{rec}"}[where] if name != "cu_ni_al" else "https://doi.org/10.15131/shef.data.12752705"
+            "mendeley": f"https://doi.org/10.17632/{rec}", "karlsruhe": f"https://radar.kit.edu/radar/en/dataset/{rec}"}[where] if name != "cu_ni_al" else "https://doi.org/10.15131/shef.data.12752705"
 
 
 def xrdml(p):
@@ -87,6 +96,22 @@ def vamas(p):
         y = np.array(L[j:j + N], float).reshape(-1, m)[:, 0]; j += N; x = a + s * np.arange(len(y)); yield name, hv - x if kinetic else x, y
 
 
+def raw4_all(p, points=2937, stride=12483):
+    """Every range of the solder's Bruker file: (temperature in C as stored, angle, counts). The temperature is a float32 in kelvin 687 bytes after the scan's name."""
+    b = p.read_bytes(); o = [m.start() for m in re.finditer(b"Locked Coupled", b)]
+    for i, q in enumerate(o):
+        a, s, n = struct.unpack_from("<ddI", b, q + 40); end = len(b) - (len(o) - 1 - i) * stride; assert n == points
+        yield struct.unpack_from("<f", b, q + 687)[0] - 273.15, a + s * np.arange(n), np.frombuffer(b[end - 4 * n:end], "<f4").astype(float)
+
+
+def shimadzu(p):
+    """Shimadzu XRD .RAW, version 4.5: start and end as integers in ten-thousandths of a degree, the counts as int32 at the end of the file."""
+    b = p.read_bytes(); assert b[:12] == b"Shimadzu XRD"
+    o = next(k for k in range(500, 900) if struct.unpack_from("<i", b, k)[0] == 100000 and 200000 < struct.unpack_from("<i", b, k + 4)[0] < 1700000)
+    a, z = (v / 1e4 for v in struct.unpack_from("<ii", b, o)); n = (len(b) - 968) // 4
+    return np.linspace(a, z, n), np.frombuffer(b, "<i4", n, 968).astype(float)
+
+
 def rows(name, d, F, r, H):
     """The rows of one source, in the form agents/metals.py uses. H is that module."""
     two, CU, CO, MO, parse = H.two, H.CU, H.CO, H.MO, H.parse
@@ -95,6 +120,27 @@ def rows(name, d, F, r, H):
         for p in F(r"laboratory"):
             q = re.search(r"laboratory_(\d+)Mo(\d+)Fe(\d+)Al_(\d+)[Cc]", p.name); mo, fe, al, t = map(int, q.groups())
             yield r(*two(p), CU, f"{mo}Mo{fe}Fe{al}Al {t} C", "Ti-Fe-Mo-Al", dict(Ti=70, Mo=mo, Fe=fe, Al=al), "bcc" if t == 1000 else "", "source", state=f"held at {t} C", other_phases="TiFe (B2) or Ti2(Fe,Al,Mo) possible", **at)
+    elif name == "sn_ag_ht":           # the amount of silver isn't given. Tin is body-centred tetragonal, which the route doesn't know, so no structure is entered
+        for i, (t, x, y) in enumerate(raw4_all(F(r"raw$")[0])):
+            yield r(x, y, CU, f"scan {i + 1}, {t:.0f} C", "Sn-Ag solder", {}, state=f"{'heating' if i < 5 else 'hottest' if i == 5 else 'cooling'}, {t:.0f} C",
+                    other_phases="tin (tetragonal) and Ag3Sn, our reading" if i < 5 else "molten or nearly so, our reading" if i in (5, 6) else "Ag3Sn, with tin in coarse grains, our reading")
+    elif name == "co_ept":             # composition: nominal of the standard's alloy, our entry
+        q = pd.read_excel(F(r"XRD")[0], header=1).apply(pd.to_numeric, errors="coerce")
+        for c, w in ((0, "before"), (3, "after")):
+            yield r(*q.iloc[:, [c, c + 1]].dropna().to_numpy(float).T, CU, f"{w} electropulsing", "cobalt alloy ISO 5832-7", dict(Co=40, Cr=20, Fe=16, Ni=15, Mo=7, Mn=2), "fcc", state=f"{w} electropulsing")
+    elif name == "mg_1ca":
+        for p in F(r"raw$"):
+            g = p.stem.split()[-1]; yield r(*H.rigaku(p), CU, g, "Mg-1Ca", dict(Mg=99, Ca=1), "hcp", state={"CG": "coarse-grained", "UFG": "ultrafine-grained", "NC": "nanocrystalline"}[g], other_phases="Mg2Ca possible")
+    elif name == "nab_coating":        # every line sits 1.1 to 1.4 degrees too low
+        yield r(*shimadzu(F(r"RAW$")[0]), CU, "coating", "nickel-aluminium bronze", {}, "fcc", "source", state="coating laid by laser and wire", other_phases="AlFe3 and AlNi (B2) by the source")
+    elif name == "cu_al_be_gd":        # austenite or martensite at room temperature: the deposit doesn't say
+        for p in F(r"csv$"):
+            yield r(*two(p), CU, p.stem, "Cu-Al-Be" if p.stem == "G0" else "Cu-Al-Be-Gd", {}, state="gadolinium step " + p.stem[1])
+    elif name == "fe_3si":             # the file's header names the two columns the wrong way round
+        yield r(*two(F(r"txt$")[0]), CU, "cold-rolled", "Fe-3Si", dict(Fe=97, Si=3), "bcc", state="cold-rolled")
+    elif name == "ss316l_worked":      # both phases are in the source's own fits
+        for p in F(r"xy$"):
+            k = p.stem[:-3]; yield r(*two(p), CU, k.upper(), "316L", dict(Fe=68, Cr=17, Ni=12, Mo=2.5), "fcc+bcc", "source", state={"r": "as received", "sp": "shot-peened"}.get(k, f"cold-rolled {k[2:]} %"))
     elif name == "tinbzr_omega":
         for p in F(r"Fig 7"):
             zr = 2 * (int(re.search(r"_(1[1-5])-", p.name)[1]) - 11); t = re.search(r"-(AQ|\d+h)_", p.name)[1]
@@ -233,7 +279,7 @@ def fetch(raw, only=()):
     from agents.metals import Remote
     for name, (where, rec, _, want) in THIRD.items():
         d = raw / f"metals_{name}"; j = d / "_record.json"
-        if (only and name not in only) or j.exists():
+        if (only and name not in only) or j.exists() or where == "mendeley":
             continue
         put = lambda n, b: (d.mkdir(parents=True, exist_ok=True), (d / re.sub(r"[^\w.+,()\- ]", "_", n)[-180:]).write_bytes(b))      # folders become part of the file name, which the reader uses
         if where == "karlsruhe":
