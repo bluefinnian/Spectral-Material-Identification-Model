@@ -1,4 +1,8 @@
 source_id,measurement_type,material_raw,material_label,material_family,records
+abs_alnp,tga,ABS,ABS,polymer,1
+abs_alnp,tga,ABS with 20 % aluminium phosphinate flame retardant,mixture,polymer,1
+abs_alnp,tga,ABS with 25 % aluminium phosphinate flame retardant,mixture,polymer,1
+abs_alnp,tga,ABS with 30 % aluminium phosphinate flame retardant,mixture,polymer,1
 adh_cyanoacrylate,xps,"ethyl cyanoacrylate film on gold, 0,50 wt.% ECA in Anisole",mixture,adhesive or coating,1
 adh_cyanoacrylate,xps,"ethyl cyanoacrylate film on gold, 1,00 wt.% ECA in Anisole",mixture,adhesive or coating,1
 adh_cyanoacrylate,xps,"ethyl cyanoacrylate film on gold, 1,51 wt.% ECA in Anisole",mixture,adhesive or coating,1
@@ -50,6 +54,11 @@ adh_prisma,infrared,"adhesive of the glass sculpture Prisma, sample 9, epoxy",ep
 aged_env_ftir,infrared,PE,PE (grade not stated),polymer,34
 aged_env_ftir,infrared,PLA,PLA,polymer,34
 aged_env_ftir,infrared,PP,PP,polymer,34
+alginate_pva,infrared,Ag/Ca-alginate fibers,other polymer,polymer,1
+alginate_pva,infrared,Ca-alginate fibers,other polymer,polymer,1
+alginate_pva,infrared,PVA fibres,other polymer,polymer,1
+alginate_pva,infrared,PVA/Ag/Ca-alginate,mixture,polymer,1
+alginate_pva,infrared,PVA/Ca-alginate,mixture,polymer,1
 amphibole_raman,raman,amphibole (calcic),other crystalline,crystalline,17
 amphibole_raman,raman,amphibole (mg-fe-mn-li),other crystalline,crystalline,22
 amphibole_raman,raman,amphibole (sodic),other crystalline,crystalline,1
@@ -476,6 +485,57 @@ batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p6Mo0p4O5",vanadium pentoxide,crystall
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p85Mo0p15O5",vanadium pentoxide,crystalline,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p8Mo0p2O5",vanadium pentoxide,crystalline,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p9Mo0p1O5",vanadium pentoxide,crystalline,1
+bed_minerals,infrared,albite,other crystalline,crystalline,4
+bed_minerals,infrared,andesine,other crystalline,crystalline,4
+bed_minerals,infrared,anorthite,other crystalline,crystalline,4
+bed_minerals,infrared,anorthosite lp,unmapped,soil or rock mixture,20
+bed_minerals,infrared,augite,other crystalline,crystalline,8
+bed_minerals,infrared,basaltglass,unmapped,soil or rock mixture,4
+bed_minerals,infrared,biotite,other crystalline,crystalline,4
+bed_minerals,infrared,bytownite,other crystalline,crystalline,8
+bed_minerals,infrared,calcite,calcite,crystalline,8
+bed_minerals,infrared,chlorite,other crystalline,crystalline,4
+bed_minerals,infrared,diopside,other crystalline,crystalline,4
+bed_minerals,infrared,dolomite,other crystalline,crystalline,4
+bed_minerals,infrared,dolomite-ankerite,other crystalline,crystalline,4
+bed_minerals,infrared,enstatite,other crystalline,crystalline,4
+bed_minerals,infrared,fayalite,other crystalline,crystalline,4
+bed_minerals,infrared,glass,silicate glass,soil or rock mixture,4
+bed_minerals,infrared,goethite,iron oxide,crystalline,4
+bed_minerals,infrared,grossular,other crystalline,crystalline,4
+bed_minerals,infrared,hedenbergite,other crystalline,crystalline,4
+bed_minerals,infrared,hematite,iron oxide,crystalline,8
+bed_minerals,infrared,hypersthene,other crystalline,crystalline,8
+bed_minerals,infrared,ilmenite,other crystalline,crystalline,8
+bed_minerals,infrared,labradorite,other crystalline,crystalline,8
+bed_minerals,infrared,leucite,other crystalline,crystalline,4
+bed_minerals,infrared,leucitite,unmapped,soil or rock mixture,4
+bed_minerals,infrared,magnesite,other crystalline,crystalline,4
+bed_minerals,infrared,melilite-nephrite,unmapped,soil or rock mixture,4
+bed_minerals,infrared,montmorillonite,other crystalline,crystalline,8
+bed_minerals,infrared,muscovite,other crystalline,crystalline,2
+bed_minerals,infrared,nepheline,other crystalline,crystalline,4
+bed_minerals,infrared,nepheline-leucitite,unmapped,soil or rock mixture,4
+bed_minerals,infrared,nepheline-syenite,unmapped,soil or rock mixture,4
+bed_minerals,infrared,nephelinite,unmapped,soil or rock mixture,4
+bed_minerals,infrared,nontronite,other crystalline,crystalline,8
+bed_minerals,infrared,oligoclase,other crystalline,crystalline,4
+bed_minerals,infrared,olivine,other crystalline,crystalline,4
+bed_minerals,infrared,orthoclase,other crystalline,crystalline,4
+bed_minerals,infrared,palagonite,unmapped,soil or rock mixture,8
+bed_minerals,infrared,palagonite pa2-,unmapped,soil or rock mixture,4
+bed_minerals,infrared,peridote,unmapped,soil or rock mixture,4
+bed_minerals,infrared,pigeonite,other crystalline,crystalline,8
+bed_minerals,infrared,pyrope,other crystalline,crystalline,4
+bed_minerals,infrared,quartz,quartz,crystalline,4
+bed_minerals,infrared,salten skov,unmapped,soil or rock mixture,4
+bed_minerals,infrared,sanidine,other crystalline,crystalline,4
+bed_minerals,infrared,saponite,other crystalline,crystalline,4
+bed_minerals,infrared,serpentine,other crystalline,crystalline,4
+bed_minerals,infrared,siderite,other crystalline,crystalline,4
+bed_minerals,infrared,sodalite,other crystalline,crystalline,4
+bed_minerals,infrared,talc,talc,crystalline,4
+bed_minerals,infrared,tektite,unmapped,soil or rock mixture,4
 blade_gfrp_tga,dsc,glass fibres with organic matter (GFs Cocoon),mixture,fibre composite,2
 blade_gfrp_tga,dsc,glass fibres with organic matter (GFs General),mixture,fibre composite,2
 blade_gfrp_tga,dsc,"wind turbine blade waste, glass fibre composite",glass fibre composite,fibre composite,2
@@ -2795,6 +2855,33 @@ epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 10 parts PES-C per 100 of 
 epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 15 parts PES-C per 100 of resin",mixture,polymer,1
 epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 3 parts PES-C per 100 of resin",mixture,polymer,1
 epoxy_pes_scidb,tga,"epoxy E51 cured with DETDA, with 5 parts PES-C per 100 of resin",mixture,polymer,1
+eva_can,dsc,"EVA with 12 % vinyl acetate, crosslinked (dynamic network)",other polymer,polymer,2
+eva_can,dsc,EVA with 18 % vinyl acetate,other polymer,polymer,2
+eva_can,dsc,"EVA with 18 % vinyl acetate, crosslinked (dynamic network)",other polymer,polymer,2
+eva_can,dsc,EVA with 28 % vinyl acetate,other polymer,polymer,6
+eva_can,dsc,"EVA with 28 % vinyl acetate, crosslinked (dynamic network)",other polymer,polymer,4
+eva_can,dsc,EVA with 9 % vinyl acetate,other polymer,polymer,2
+eva_can,dsc,"EVA with 9 % vinyl acetate, crosslinked (dynamic network)",other polymer,polymer,2
+exeter_filaments,dsc,ABS filament,ABS,polymer,1
+exeter_filaments,dsc,PAEK (Victrex AM 200),unmapped,polymer,1
+exeter_filaments,dsc,PAEK with 10 % carbon fibre,mixture,polymer,1
+exeter_filaments,dsc,nylon filament (type not stated),PA (type not stated),polymer,1
+exeter_paek,dsc,PAEK (Victrex AM 200),unmapped,polymer,2
+exeter_paek,dsc,PEEK (Victrex 450G),other polymer,polymer,2
+fdm_aged,infrared,"ABS, black",ABS,polymer,3
+fdm_aged,infrared,"ABS, white",ABS,polymer,3
+fdm_aged,infrared,"ASA, black",other polymer,polymer,2
+fdm_aged,infrared,"ASA, white",other polymer,polymer,2
+fdm_aged,infrared,"PETG, black",other polymer,polymer,3
+fdm_aged,infrared,"PLA, black",PLA,polymer,3
+fdm_aged,infrared,"PLA, white",PLA,polymer,3
+fdm_aged,raman,"ABS, black",ABS,polymer,3
+fdm_aged,raman,"ABS, white",ABS,polymer,3
+fdm_aged,raman,"ASA, black",other polymer,polymer,2
+fdm_aged,raman,"ASA, white",other polymer,polymer,2
+fdm_aged,raman,"PETG, black",other polymer,polymer,3
+fdm_aged,raman,"PLA, black",PLA,polymer,6
+fdm_aged,raman,"PLA, white",PLA,polymer,6
 fdm_space,dsc,PA12 with carbon fibre,mixture,polymer,1
 fdm_space,dsc,PC/PBT blend,mixture,polymer,1
 fdm_space,dsc,PETG with carbon fibre,mixture,polymer,1
@@ -3146,6 +3233,16 @@ ftir_rusanda,infrared,pp 9. green fragment,PP,polymer,2
 ftir_rusanda,infrared,ps,PS,polymer,1
 ftir_rusanda,infrared,trilithionite,other crystalline,crystalline,3
 ftir_rusanda,infrared,zwieselite,unmapped,unmapped,1
+glass_lightning,raman,"albite, struck by a 25 kA discharge",other crystalline,crystalline,5
+glass_lightning,raman,"albite, struck by a 40 kA discharge",other crystalline,crystalline,4
+glass_lightning,raman,"augite, struck by a 25 kA discharge",other crystalline,crystalline,12
+glass_lightning,raman,"augite, struck by a 40 kA discharge",other crystalline,crystalline,11
+glass_lightning,raman,"hornblende, struck by a 25 kA discharge",other crystalline,crystalline,14
+glass_lightning,raman,"hornblende, struck by a 40 kA discharge",other crystalline,crystalline,13
+glass_lightning,raman,"labradorite, struck by a 25 kA discharge",other crystalline,crystalline,8
+glass_lightning,raman,"labradorite, struck by a 40 kA discharge",other crystalline,crystalline,4
+glass_lightning,raman,"magnetite, struck by a 25 kA discharge",iron oxide,crystalline,8
+glass_lightning,raman,"magnetite, struck by a 40 kA discharge",iron oxide,crystalline,5
 hair_yarn_leeds,infrared,cashmere yarn,"keratin (wool, hair, feather)",animal fibre and hide,1
 hair_yarn_leeds,infrared,"cashmere yarn, treated with sodium bisulfite","keratin (wool, hair, feather)",animal fibre and hide,1
 hair_yarn_leeds,infrared,merino wool yarn,"keratin (wool, hair, feather)",animal fibre and hide,1
@@ -3163,6 +3260,7 @@ hdpe_pla_fibre,infrared,HDPE/PLA 50/50,mixture,polymer,1
 hdpe_pla_fibre,infrared,PLA,PLA,polymer,1
 hdpe_pla_fibre,tga,HDPE,HDPE,polymer,2
 hdpe_pla_fibre,tga,HDPE/PLA 30/70,mixture,polymer,2
+hdpe_raman_surrey,raman,HDPE,HDPE,polymer,31
 hdpe_tire_carbon,dsc,recycled HDPE with tyre rubber,mixture,polymer,2
 hdpe_tire_carbon,dsc,recycled HDPE with tyre rubber and 10 % expandable graphite,mixture,polymer,2
 hdpe_tire_carbon,dsc,recycled HDPE with tyre rubber and 10 % graphite nanoplatelets,mixture,polymer,2
@@ -3261,6 +3359,8 @@ hips_yogurt,tga,"HIPS, virgin with 40 wt% recycled",PS,polymer,1
 hips_yogurt,tga,"HIPS, virgin with 50 wt% recycled",PS,polymer,1
 ilmenite_raman,raman,geikielite,other crystalline,crystalline,6
 ilmenite_raman,raman,ilmenite,other crystalline,crystalline,3
+implanted_films,infrared,PMMA film,PMMA,polymer,7
+implanted_films,infrared,polyimide film (Kapton),other polymer,polymer,7
 jute_geotextile,infrared,"jute fabric composite, treated with unsaturated polyester resin",natural fibre composite,fibre composite,2
 jute_geotextile,infrared,jute geotextile fabric,cellulose,polymer,2
 keratin_feathers,infrared,keratin from broiler chicken feather,"keratin (wool, hair, feather)",animal fibre and hide,1
@@ -3363,6 +3463,67 @@ lignin_poznan,infrared,lignin recovered from urea and lactic acid at 50 C,lignin
 lignin_poznan,infrared,"lignin, as bought",lignin,polymer,1
 macfp_pmma,dsc,PMMA,PMMA,polymer,72
 macfp_pmma,tga,PMMA,PMMA,polymer,77
+mars_salts,infrared,basalt (rock),other crystalline,crystalline,3
+mars_salts,infrared,basalt mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,infrared,basalt mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,infrared,gypsum,other crystalline,crystalline,3
+mars_salts,infrared,gypsum mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,infrared,gypsum mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,infrared,hematite,iron oxide,crystalline,3
+mars_salts,infrared,hematite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,infrared,hematite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,infrared,magnesite,other crystalline,crystalline,3
+mars_salts,infrared,magnesite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,infrared,magnesite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,infrared,mikasaite,other crystalline,crystalline,1
+mars_salts,infrared,nontronite,other crystalline,crystalline,3
+mars_salts,infrared,nontronite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,infrared,nontronite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,raman,amorphous ferric sulfate,unmapped,unmapped,1
+mars_salts,raman,basalt (rock),other crystalline,crystalline,1
+mars_salts,raman,basalt mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,raman,basalt mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,raman,botryogen,other crystalline,crystalline,1
+mars_salts,raman,butlerite,other crystalline,crystalline,1
+mars_salts,raman,ferricopiapite,other crystalline,crystalline,1
+mars_salts,raman,gypsum,other crystalline,crystalline,1
+mars_salts,raman,gypsum mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,raman,gypsum mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,raman,hematite,iron oxide,crystalline,1
+mars_salts,raman,hematite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,raman,hematite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,raman,magnesite,other crystalline,crystalline,1
+mars_salts,raman,magnesite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,raman,magnesite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,raman,metasideronatrite,other crystalline,crystalline,1
+mars_salts,raman,nontronite,other crystalline,crystalline,1
+mars_salts,raman,nontronite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,raman,nontronite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,raman,rhomboclase,other crystalline,crystalline,1
+mars_salts,reflectance,amorphous ferric sulfate,unmapped,unmapped,1
+mars_salts,reflectance,basalt (rock),other crystalline,crystalline,3
+mars_salts,reflectance,basalt mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,reflectance,basalt mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,reflectance,botryogen,other crystalline,crystalline,1
+mars_salts,reflectance,butlerite,other crystalline,crystalline,1
+mars_salts,reflectance,ferricopiapite,other crystalline,crystalline,1
+mars_salts,reflectance,gypsum,other crystalline,crystalline,3
+mars_salts,reflectance,gypsum mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,reflectance,gypsum mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,reflectance,hematite,iron oxide,crystalline,3
+mars_salts,reflectance,hematite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,reflectance,hematite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,reflectance,magnesite,other crystalline,crystalline,2
+mars_salts,reflectance,magnesite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,reflectance,magnesite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,reflectance,metasideronatrite,other crystalline,crystalline,1
+mars_salts,reflectance,nontronite,other crystalline,crystalline,3
+mars_salts,reflectance,nontronite mixed with amorphous ferric sulfate,mixture,crystalline,6
+mars_salts,reflectance,nontronite mixed with amorphous ferric sulfate and sodium chloride,mixture,crystalline,6
+mars_salts,reflectance,rhomboclase,other crystalline,crystalline,1
+mask_fabrics,infrared,PET fabric (polyester),PET,polymer,2
+mask_fabrics,infrared,cotton fabric,cellulose,polymer,2
+mask_fabrics,infrared,silk fabric,silk,polymer,2
 metal_aa2024_chips,xrd,AA2024,Al (fcc),crystalline,5
 metal_ag_ti,xrd,Ag0.43Ti0.57,other crystalline,crystalline,1
 metal_al_cu_fe_ce,xrd,Al63Cu25Fe12,other crystalline,crystalline,5
@@ -4169,6 +4330,67 @@ nb_minerals,xrd,"cerianite, Nb-doped",other crystalline,crystalline,1
 nb_minerals,xrd,"goethite, Nb-doped",iron oxide,crystalline,1
 nb_minerals,xrd,"hematite, Nb-doped",iron oxide,crystalline,1
 nb_minerals,xrd,"rutile, Nb-doped",TiO2 rutile,crystalline,1
+nrel_dsc,dsc,ABS (ABS-Black Tube),ABS,polymer,18
+nrel_dsc,dsc,ABS (ABS-Black-Aug2021),ABS,polymer,18
+nrel_dsc,dsc,ABS (ABS-Yellow-Feb2021),ABS,polymer,18
+nrel_dsc,dsc,EVA (EVA-25%vinylacetate-Sigma),other polymer,polymer,18
+nrel_dsc,dsc,EVA (EVA-40%vinylacetate-Sigma),other polymer,polymer,18
+nrel_dsc,dsc,EVA (Poly(EVA)-Goodfellow-Feb2021),other polymer,polymer,18
+nrel_dsc,dsc,EVOH (EVOH-29mol%ethylene-Soarnol),other polymer,polymer,18
+nrel_dsc,dsc,EVOH (EVOH-32mol%ethylene-Sigma),other polymer,polymer,18
+nrel_dsc,dsc,EVOH (EVOH-32mol%ethylene-Soarnol),other polymer,polymer,18
+nrel_dsc,dsc,EVOH (EVOH-38mol%ethylene-Soarnol),other polymer,polymer,18
+nrel_dsc,dsc,EVOH (EVOH-44mol%ethylene-Soarnol),other polymer,polymer,18
+nrel_dsc,dsc,HDPE (PE-Granule-Goodfellow-HD-5mm-May2021),HDPE,polymer,18
+nrel_dsc,dsc,HDPE (PE-Granule-Goodfellow-HD-May2021),HDPE,polymer,18
+nrel_dsc,dsc,HDPE (PE-High Density-Goodfellow-Feb2021),HDPE,polymer,18
+nrel_dsc,dsc,HDPE (PE-Pellet-125kDa),HDPE,polymer,18
+nrel_dsc,dsc,HDPE (PE-Pellet-NIST-54kDa),HDPE,polymer,18
+nrel_dsc,dsc,HDPE (PE-Post Consumer-EDA Plastics),HDPE,polymer,18
+nrel_dsc,dsc,LDPE (PE-Granule-Goodfellow-LD-2mm-May2021),LDPE,polymer,18
+nrel_dsc,dsc,LDPE (PE-Granule-Goodfellow-LD-5mm-May2021),LDPE,polymer,18
+nrel_dsc,dsc,LDPE (PE-Low Density-Goodfellow-Feb2021),LDPE,polymer,18
+nrel_dsc,dsc,LDPE (PE-Low Density-Goodfellow-Sep2022),LDPE,polymer,18
+nrel_dsc,dsc,LDPE (PE-Powder-Goodfellow-LD-300um-May2021),LDPE,polymer,9
+nrel_dsc,dsc,PA6 (Nylon(6)-Goodfellow-Feb2021),PA6,polymer,36
+nrel_dsc,dsc,"PA66 (Nylon(6,6)-Goodfellow-Feb2021)",PA66,polymer,36
+nrel_dsc,dsc,PAN (PAN-230kDa-Goodfellow-Feb2021),other polymer,polymer,9
+nrel_dsc,dsc,PBT (PBT-Goodfellow-Feb2021),other polymer,polymer,18
+nrel_dsc,dsc,PC (PC-Goodfellow-Feb2021),PC,polymer,18
+nrel_dsc,dsc,PE (Polyethylene-Powder-1.8kDa),PE (grade not stated),polymer,9
+nrel_dsc,dsc,PET (PET-Amorphous Film-Goodfellow-Feb2021),PET,polymer,18
+nrel_dsc,dsc,PET (PET-Biaxial Film-Goodfellow-Feb2021),PET,polymer,18
+nrel_dsc,dsc,PET (PET-Powder-Goodfellow-Jan2021),PET,polymer,9
+nrel_dsc,dsc,PHB (PHB-Goodfellow-Nov2021),other polymer,polymer,18
+nrel_dsc,dsc,PLA (PLA-Goodfellow-Feb2021),PLA,polymer,18
+nrel_dsc,dsc,PMMA (Acrylic-Blue-2022),PMMA,polymer,9
+nrel_dsc,dsc,PMMA (Acrylic-Clear-2022),PMMA,polymer,18
+nrel_dsc,dsc,PMMA (Acrylic-Green-2022),PMMA,polymer,18
+nrel_dsc,dsc,PMMA (Acrylic-Red-2022),PMMA,polymer,18
+nrel_dsc,dsc,PMMA (Acyrlic-Blue-2022),PMMA,polymer,9
+nrel_dsc,dsc,PMMA (PMMA-Goodfellow-Feb2021),PMMA,polymer,18
+nrel_dsc,dsc,PMMA (PMMA-Scientific-2021),PMMA,polymer,9
+nrel_dsc,dsc,PP (PP-Goodfellow-Feb2021),PP,polymer,18
+nrel_dsc,dsc,PP (PP-Granule-Goodfellow-3mm-May2021),PP,polymer,9
+nrel_dsc,dsc,PP (PP-Granule-Goodfellow-4mm-May2021),PP,polymer,18
+nrel_dsc,dsc,PP (PP-Granule-Goodfellow-5mm-May2021),PP,polymer,9
+nrel_dsc,dsc,PP (PP-Sigma-12kDa-Mar2021),PP,polymer,18
+nrel_dsc,dsc,PP (PP-Sigma-250kDa),PP,polymer,18
+nrel_dsc,dsc,PP (PP-Sigma-Amorphous-Mar2021),PP,polymer,18
+nrel_dsc,dsc,PS (PS-Amorphous Granule-Goodfellow-Feb2021),PS,polymer,9
+nrel_dsc,dsc,PS (PS-Biaxial-Goodfellow-Feb2021),PS,polymer,18
+nrel_dsc,dsc,PS (PS-Granule-Goodfellow-May2021),PS,polymer,18
+nrel_dsc,dsc,PS (PS-Pellet-280kDa),PS,polymer,18
+nrel_dsc,dsc,PS (PS-Pellet-35kDa),PS,polymer,18
+nrel_dsc,dsc,PU (PU-Goodfellow-Feb2021),PU,polymer,18
+nrel_dsc,dsc,PVAc (PVA-Mw-100k-Sigma),unmapped,polymer,18
+nrel_dsc,dsc,PVC (PVC-Goodfellow-Feb2021),PVC,polymer,18
+nrel_dsc,dsc,PVC (PVC-Powder-Goodfellow-2020),PVC,polymer,9
+nrel_dsc,dsc,PVOH (PVOH-Mw-130k-Sigma),other polymer,polymer,18
+nrel_dsc,dsc,PVOH (PVOH-Mw-205k-Sigma),other polymer,polymer,18
+nrel_dsc,dsc,PVOH (PVOH-Mw-31k-Sigma),other polymer,polymer,18
+nrel_dsc,dsc,SAN (SAN-30%-Acrylonitrile),other polymer,polymer,18
+nrel_dsc,dsc,polyketone (Polyketone-Goodfellow-Feb2021),unmapped,polymer,9
 nrel_ftir,infrared,ABS,ABS,polymer,3
 nrel_ftir,infrared,EVA,other polymer,polymer,3
 nrel_ftir,infrared,EVOH,other polymer,polymer,5
@@ -4192,8 +4414,90 @@ nrel_ftir,infrared,PVC,PVC,polymer,2
 nrel_ftir,infrared,PVOH,other polymer,polymer,3
 nrel_ftir,infrared,SAN,other polymer,polymer,1
 nrel_ftir,infrared,polyketone,unmapped,unmapped,1
+nrel_tga,tga,ABS (ABS-Black Tube),ABS,polymer,2
+nrel_tga,tga,ABS (ABS-Black-Aug2021),ABS,polymer,2
+nrel_tga,tga,ABS (ABS-Yellow-Feb2021),ABS,polymer,2
+nrel_tga,tga,EVA (EVA-25%vinylacetate-Sigma),other polymer,polymer,2
+nrel_tga,tga,EVA (EVA-40%vinylacetate-Sigma),other polymer,polymer,2
+nrel_tga,tga,EVA (Poly(EVA)-Goodfellow-Feb2021),other polymer,polymer,2
+nrel_tga,tga,EVOH (EVOH-29mol%ethylene-Soarnol),other polymer,polymer,2
+nrel_tga,tga,EVOH (EVOH-32mol%ethylene-Sigma),other polymer,polymer,2
+nrel_tga,tga,EVOH (EVOH-32mol%ethylene-Soarnol),other polymer,polymer,2
+nrel_tga,tga,EVOH (EVOH-38mol%ethylene-Soarnol),other polymer,polymer,2
+nrel_tga,tga,EVOH (EVOH-44mol%ethylene-Soarnol),other polymer,polymer,2
+nrel_tga,tga,HDPE (PE-Granule-Goodfellow-HD-May2021),HDPE,polymer,2
+nrel_tga,tga,HDPE (PE-Granule-Goodfellow-LD-5mm-May2021),HDPE,polymer,2
+nrel_tga,tga,HDPE (PE-High Density-Goodfellow-Feb2021),HDPE,polymer,1
+nrel_tga,tga,HDPE (PE-High-Density-Goodfellow-Feb2021),HDPE,polymer,1
+nrel_tga,tga,HDPE (PE-Pellet-125kDa),HDPE,polymer,2
+nrel_tga,tga,HDPE (PE-Pellet-NIST-54kDa),HDPE,polymer,2
+nrel_tga,tga,HDPE (PE-Post Consumer-EDA Plastics),HDPE,polymer,2
+nrel_tga,tga,LDPE (PE-Granule-Goodfellow-HD-5mm-May2021),LDPE,polymer,2
+nrel_tga,tga,LDPE (PE-Granule-Goodfellow-LD-2mm-May2021),LDPE,polymer,2
+nrel_tga,tga,LDPE (PE-Low Density-Goodfellow-Feb2021),LDPE,polymer,2
+nrel_tga,tga,LDPE (PE-Powder-Goodfellow-LD-300um-May2021),LDPE,polymer,1
+nrel_tga,tga,PA6 (Nylon(6)-Goodfellow-Feb2021),PA6,polymer,2
+nrel_tga,tga,"PA66 (Nylon(6,6)-Goodfellow-Feb2021)",PA66,polymer,2
+nrel_tga,tga,PAN (PAN-230kDa-Goodfellow-Feb2021),other polymer,polymer,1
+nrel_tga,tga,PBT (PBT-Goodfellow-Feb2021),other polymer,polymer,2
+nrel_tga,tga,PC (PC-Goodfellow-Feb2021),PC,polymer,2
+nrel_tga,tga,PE (Polyethylene-Powder-1.8kDa),PE (grade not stated),polymer,1
+nrel_tga,tga,PET (PET-Amorphous Film-Goodfellow-Feb2021),PET,polymer,2
+nrel_tga,tga,PET (PET-Biaxial Film-Goodfellow-Feb2021),PET,polymer,2
+nrel_tga,tga,PET (PET-Powder-Goodfellow-Jan2021),PET,polymer,1
+nrel_tga,tga,PHB (PHB-Goodfellow-Nov2021),other polymer,polymer,2
+nrel_tga,tga,PLA (PLA-Goodfellow-Feb2021),PLA,polymer,2
+nrel_tga,tga,PMMA (Acrylic-Blue-2022),PMMA,polymer,2
+nrel_tga,tga,PMMA (Acrylic-Clear-2022),PMMA,polymer,2
+nrel_tga,tga,PMMA (Acrylic-Green-2022),PMMA,polymer,2
+nrel_tga,tga,PMMA (Acrylic-Red-2022),PMMA,polymer,2
+nrel_tga,tga,PMMA (PMMA-Goodfellow-Feb2021),PMMA,polymer,2
+nrel_tga,tga,PMMA (PMMA-Scientific-2021),PMMA,polymer,1
+nrel_tga,tga,PP (PP-Goodfellow-Feb2021),PP,polymer,2
+nrel_tga,tga,PP (PP-Granule-Goodfellow-3mm-May2021),PP,polymer,2
+nrel_tga,tga,PP (PP-Granule-Goodfellow-4mm-May2021),PP,polymer,2
+nrel_tga,tga,PP (PP-Granule-Goodfellow-5mm-May2021),PP,polymer,2
+nrel_tga,tga,PP (PP-Sigma-12kDa-Mar2021),PP,polymer,2
+nrel_tga,tga,PP (PP-Sigma-250kDa),PP,polymer,2
+nrel_tga,tga,PP (PP-Sigma-Amorphous-Mar2021),PP,polymer,2
+nrel_tga,tga,PS (PS-Biaxial-Goodfellow-Feb2021),PS,polymer,2
+nrel_tga,tga,PS (PS-Granule-Goodfellow-May2021),PS,polymer,2
+nrel_tga,tga,PS (PS-Pellet-280kDa-Sigma),PS,polymer,2
+nrel_tga,tga,PS (PS-Pellet-35kDa),PS,polymer,2
+nrel_tga,tga,PS (PS-amorphous granule-Goodfellow-Feb2021),PS,polymer,1
+nrel_tga,tga,PU (PU-Goodfellow-Feb2021),PU,polymer,1
+nrel_tga,tga,PVAc (PVA-Mw-100k-Sigma),unmapped,polymer,2
+nrel_tga,tga,PVC (PVC-Goodfellow-Feb2021),PVC,polymer,2
+nrel_tga,tga,PVC (PVC-Powder-Goodfellow-2020),PVC,polymer,1
+nrel_tga,tga,PVOH (PVOH-Mw-130k-Sigma),other polymer,polymer,2
+nrel_tga,tga,PVOH (PVOH-Mw-205k-Sigma),other polymer,polymer,2
+nrel_tga,tga,PVOH (PVOH-Mw-31k-Sigma),other polymer,polymer,2
+nrel_tga,tga,SAN (SAN-30%-Acrylonitirle),other polymer,polymer,2
+nrel_tga,tga,polyketone (Polyketone-Goodfellow-Feb2021),unmapped,polymer,1
+nrel_tga_air,tga,ABS (ABS-Black-Aug20210NC-Char),ABS,polymer,1
+nrel_tga_air,tga,EVA (Poly(EVA)-Goodfellow-Feb2021-C-Char),other polymer,polymer,1
+nrel_tga_air,tga,PAN (PAN-230kDa-Goodfellow-Feb2021-C-Char),other polymer,polymer,1
+nrel_tga_air,tga,PBT (PBT-Goodfellow-Feb2021-C-Char),other polymer,polymer,1
+nrel_tga_air,tga,PC (PC-Goodfellow-Feb2021-C-Char),PC,polymer,1
+nrel_tga_air,tga,PET (PET-AmorphousFilm-Feb2021-C-R-Char),PET,polymer,1
+nrel_tga_air,tga,PET (PET-BiaxialFilm-Feb2021-C-R-Char),PET,polymer,1
+nrel_tga_air,tga,PET (PET-Powder-Goodfellow-Jan2021-NC-R-Char),PET,polymer,1
+nrel_tga_air,tga,PP (PP-Goodfellow-Feb2021-C-Char),PP,polymer,1
+nrel_tga_air,tga,PS (PS-AmorphousGranule-Goodfellow-Feb2021-NC-Char),PS,polymer,1
+nrel_tga_air,tga,PVAc (PVA-Mw-100k-Sigma-C-Char),unmapped,polymer,1
+nrel_tga_air,tga,PVC (PVC-Goodfellow-Feb2021-C-Char),PVC,polymer,1
+nrel_tga_air,tga,PVC (PVC-Powder-Goodfellow-2020-NC-Char),PVC,polymer,1
+nrel_tga_air,tga,PVOH (PVOH-Mw-130k-Sigma-C-Char),other polymer,polymer,1
+nrel_tga_air,tga,PVOH (PVOH-Mw-205k-Sigma-C-Char),other polymer,polymer,1
+nrel_tga_air,tga,PVOH (PVOH-Mw-31k-Sigma-C-Char),other polymer,polymer,1
+nrel_tga_air,tga,polyketone (Polyketone-Goodfellow-Feb2021-NC-Char),unmapped,polymer,1
 nylon6_yarn,infrared,PA6 dyed yarn,PA6,polymer,12
 nylon6_yarn,infrared,"PA6 dyed yarn, hydrophobic coating",PA6,polymer,9
+olivine_pressure,raman,fayalite,other crystalline,crystalline,3
+olivine_pressure,raman,forsterite,other crystalline,crystalline,2
+olivine_pressure,raman,olivine Fo29,other crystalline,crystalline,3
+olivine_pressure,raman,olivine Fo48,other crystalline,crystalline,2
+olivine_pressure,raman,olivine Fo73,other crystalline,crystalline,3
 opxrd,xrd,Ag27S,other crystalline,crystalline,1
 opxrd,xrd,Ag2MoO4,other crystalline,crystalline,1
 opxrd,xrd,Ag2O8P2V,other crystalline,crystalline,1
@@ -5869,6 +6173,13 @@ os_slopp,raman,Styrene/isoprene copolymer,other polymer,polymer,2
 os_slopp,raman,Tall oil rosin,wax or natural resin,adhesive or coating,1
 p3hb_fibres,dsc,PHB,other polymer,polymer,17
 p3hb_fibres,infrared,PHB,other polymer,polymer,14
+pa6_pet_edmond,dsc,PA6 filament (Spectrum Nylon Filament),PA6,polymer,6
+pa6_pet_edmond,dsc,PA6 powder,PA6,polymer,28
+pa6_pet_edmond,dsc,"PA6, recovered from solution (rPA6)",PA6,polymer,6
+pa6_pet_edmond,dsc,PET powder,PET,polymer,18
+pa6_pet_edmond,xrd,PA6 powder,PA6,polymer,1
+pa6_pet_edmond,xrd,"PA6, recovered from solution (rPA6)",PA6,polymer,1
+pa6_pet_edmond,xrd,PET powder,PET,polymer,1
 pa6_tio2,dsc,PA6,PA6,polymer,1
 pa6_tio2,dsc,PA6 with 1.6 wt% TiO2,mixture,polymer,1
 pa6_tio2,dsc,PA6 with 4 wt% TiO2,mixture,polymer,2
@@ -6432,8 +6743,50 @@ pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sa
 pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 1; ratio not in the file),other polymer,polymer,1
 pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 8; ratio not in the file),other polymer,polymer,1
 pbat_tdca,infrared,PBAT or a copolymer of it with thiophenedicarboxylic acid (sample 9; ratio not in the file),other polymer,polymer,1
+pbt_annealed,dsc,PBT (B 13-7-15),other polymer,polymer,1
+pbt_annealed,dsc,PBT (B13 22-1V),other polymer,polymer,1
+pbt_annealed,dsc,PBT (PBT Mepo 22-1V),other polymer,polymer,1
+pbt_annealed,dsc,PBT (PBT2po 22-1V),other polymer,polymer,1
 pc_fibres,dsc,PC,PC,polymer,30
 pc_fibres,infrared,PC,PC,polymer,6
+pcl_clay,dsc,PCL,other polymer,polymer,5
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_15V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_30V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_45V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_5V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_CH),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_CH_15V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_CH_30V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_CH_45V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_CH_5V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_OCT),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_OCT_15V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_OCT_30V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_OCT_45V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (VER_OCT_5V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_15V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_30V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_45V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_5V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_CH),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_CH_15V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_CH_30V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_CH_45V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_CH_5V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_OCT),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_OCT_15V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_OCT_30V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_OCT_45V),mixture,polymer,1
+pcl_clay,dsc,PCL with 3 % vermiculite clay filler (ZnOVER_OCT_5V),mixture,polymer,1
+pcl_clay,tga,PCL,other polymer,polymer,1
+pcl_clay,tga,PCL with 3 % vermiculite clay filler (VER),mixture,polymer,1
+pcl_clay,tga,PCL with 3 % vermiculite clay filler (VERCH),mixture,polymer,1
+pcl_clay,tga,PCL with 3 % vermiculite clay filler (VEROCT),mixture,polymer,1
+pcl_clay,tga,PCL with 3 % vermiculite clay filler (ZnOVER),mixture,polymer,1
+pcl_clay,tga,PCL with 3 % vermiculite clay filler (ZnOVERCH),mixture,polymer,1
+pcl_clay,tga,PCL with 3 % vermiculite clay filler (ZnOVEROCT),mixture,polymer,1
 pcl_peo_peg,dsc,PCL,other polymer,polymer,4
 pcl_peo_peg,dsc,PCL-PEG,mixture,polymer,4
 pcl_peo_peg,dsc,PCL-PEO,mixture,polymer,4
@@ -6453,6 +6806,8 @@ pcl_peo_peg,xrd,PEO,other polymer,polymer,1
 pcl_peo_peg,xrd,PEO-PEG,other polymer,polymer,1
 pcl_polymer,dsc,PCL,other polymer,polymer,2
 pcl_polymer,tga,PCL,other polymer,polymer,1
+pcl_taurine,tga,"PCL, as supplied",other polymer,polymer,1
+pcl_taurine,tga,"PCL, electrospun fibres",other polymer,polymer,1
 pe_cell,xrd,PE (grade not stated),PE (grade not stated),polymer,1
 pe_rotomould,dsc_oxidation,PE,LDPE,polymer,6
 pe_rotomould,dsc_oxidation,PE with 5 % spent coffee grounds,mixture,polymer,6
@@ -7035,6 +7390,112 @@ piezo_pla,infrared,PLA 2003D,PLA,polymer,6
 piezo_pla,infrared,PLA 4032D,PLA,polymer,6
 piezo_pla,xrd,PLA 2003D,PLA,polymer,6
 piezo_pla,xrd,PLA 4032D,PLA,polymer,6
+pigments_granada,infrared,Azurite (coarse),pigment or paint,pigment or paint,4
+pigments_granada,infrared,Azurite (extra coarse),pigment or paint,pigment or paint,4
+pigments_granada,infrared,Azurite (extra fine),pigment or paint,pigment or paint,4
+pigments_granada,infrared,Azurite (medium),pigment or paint,pigment or paint,4
+pigments_granada,infrared,Azurite-Coarse,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Azurite-Extra Coarse,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Azurite-Extra Fine,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Azurite-Medium,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Buckthorn,pigment or paint,pigment or paint,2
+pigments_granada,infrared,Buckthorn berries,pigment or paint,pigment or paint,2
+pigments_granada,infrared,Burnt Umber,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Burnt umber,pigment or paint,pigment or paint,4
+pigments_granada,infrared,Calcite,calcite,pigment or paint,1
+pigments_granada,infrared,Calcite,pigment or paint,pigment or paint,4
+pigments_granada,infrared,Carmine,pigment or paint,pigment or paint,3
+pigments_granada,infrared,Cinnabar,pigment or paint,pigment or paint,5
+pigments_granada,infrared,Egg glair,unmapped,binder,2
+pigments_granada,infrared,Gamboge,pigment or paint,pigment or paint,3
+pigments_granada,infrared,Grape Seed Black,pigment or paint,pigment or paint,3
+pigments_granada,infrared,Gum arabic,unmapped,binder,2
+pigments_granada,infrared,Hematite,iron oxide,pigment or paint,1
+pigments_granada,infrared,Hematite,pigment or paint,pigment or paint,4
+pigments_granada,infrared,Imperial yellow ink,pigment or paint,pigment or paint,2
+pigments_granada,infrared,Indigo,pigment or paint,pigment or paint,3
+pigments_granada,infrared,Lapislazuli,pigment or paint,pigment or paint,5
+pigments_granada,infrared,Lead Tin Yellow (Type I),pigment or paint,pigment or paint,1
+pigments_granada,infrared,Lead White,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Lead white,pigment or paint,pigment or paint,4
+pigments_granada,infrared,Lead-tin yellow,pigment or paint,pigment or paint,4
+pigments_granada,infrared,Malachite,other crystalline,pigment or paint,1
+pigments_granada,infrared,Malachite,pigment or paint,pigment or paint,4
+pigments_granada,infrared,Minium,pigment or paint,pigment or paint,5
+pigments_granada,infrared,Mixture of azurite and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Mixture of carmine and gamboge,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of carmine and lead white,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of cinnabar and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,"Mixture of cinnabar, lead-tin yellow and lead white",mixture,pigment or paint,3
+pigments_granada,infrared,Mixture of gamboge and azurite,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of gamboge and malachite,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of gamboge and verdigris,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of grape seed black and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Mixture of indigo and orpiment,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of lead-tin yellow and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Mixture of malachite and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Mixture of minium and lead-tin yellow,mixture,pigment or paint,4
+pigments_granada,infrared,Mixture of saffron and gamboge,mixture,pigment or paint,2
+pigments_granada,infrared,Mixture of verdigris and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Orpiment,pigment or paint,pigment or paint,5
+pigments_granada,infrared,Saffron,pigment or paint,pigment or paint,2
+pigments_granada,infrared,Smalt,pigment or paint,pigment or paint,5
+pigments_granada,infrared,Superposition of azurite and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Superposition of cinnabar and lead white,mixture,pigment or paint,3
+pigments_granada,infrared,Superposition of grape seed black and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Superposition of lead-tin yellow and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Superposition of malachite and lead white,mixture,pigment or paint,3
+pigments_granada,infrared,Superposition of verdigris and lead white,mixture,pigment or paint,4
+pigments_granada,infrared,Verdigris,pigment or paint,pigment or paint,5
+pigments_granada,infrared,Yellow Moroccan Ochre,pigment or paint,pigment or paint,1
+pigments_granada,infrared,Yellow ochre,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Azurite (coarse),pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Azurite (extra coarse),pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Azurite (extra fine),pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Azurite (medium),pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Buckthorn,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Burnt umber,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Calcite,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Carmine,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Cinnabar,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Egg glair,unmapped,binder,4
+pigments_granada,reflectance,Gamboge,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Grape Seed Black,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Gum arabic,unmapped,binder,4
+pigments_granada,reflectance,Hematite,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Imperial yellow ink,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Indigo,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Lapislazuli,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Lead white,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Lead-tin yellow,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Malachite,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Minium,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Mixture of azurite and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Mixture of carmine and gamboge,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of carmine and lead white,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of cinnabar and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,"Mixture of cinnabar, lead-tin yellow and lead white",mixture,pigment or paint,8
+pigments_granada,reflectance,Mixture of gamboge and azurite,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of gamboge and malachite,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of gamboge and verdigris,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of grape seed black and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Mixture of indigo and orpiment,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of lead-tin yellow and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Mixture of malachite and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Mixture of minium and lead-tin yellow,mixture,pigment or paint,8
+pigments_granada,reflectance,Mixture of saffron and gamboge,mixture,pigment or paint,4
+pigments_granada,reflectance,Mixture of verdigris and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Orpiment,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Saffron,pigment or paint,pigment or paint,4
+pigments_granada,reflectance,Smalt,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Superposition of azurite and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Superposition of cinnabar and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Superposition of grape seed black and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Superposition of lead-tin yellow and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Superposition of malachite and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Superposition of verdigris and lead white,mixture,pigment or paint,8
+pigments_granada,reflectance,Verdigris,pigment or paint,pigment or paint,8
+pigments_granada,reflectance,Yellow ochre,pigment or paint,pigment or paint,8
 pigments_qcl,infrared,Pigment Blue 15,pigment or paint,pigment or paint,1
 pigments_qcl,infrared,Pigment Brown 25,pigment or paint,pigment or paint,1
 pigments_qcl,infrared,Pigment Green 36,pigment or paint,pigment or paint,1
@@ -7079,6 +7540,8 @@ pla_biopa,dsc,"PLA, plain or with 5 % bio-polyamide (0 to 4 % Joncryl)",PLA,poly
 pla_cu,dsc,"PLA with copper, share not in the file",mixture,polymer,5
 pla_cu,tga,PLA,PLA,polymer,1
 pla_cu,tga,"PLA with copper, share not in the file",mixture,polymer,5
+pla_drawn,dsc,PLA film,PLA,polymer,7
+pla_drawn,infrared,PLA film,PLA,polymer,7
 pla_dsc_rates,dsc,PLA,PLA,polymer,8
 pla_hemp,dsc,PLA,PLA,polymer,1
 pla_hemp,dsc,"PLA with 10 wt% hemp fibre, APTES",mixture,polymer,1
@@ -7973,8 +8436,45 @@ pmc_9921971,infrared,Rayon [Sample 017 By Administrator Date Monday],cellulose,p
 pmc_9925792,infrared,PAA,other polymer,polymer,1
 pmc_9925792,infrared,PAM,other polymer,polymer,1
 pmc_9985615,xrd,TiO2 [TiO2 powder],TiO2 (phase not stated),crystalline,1
+pmma_ldpe_dsc,dsc,LDPE,LDPE,polymer,2
+pmma_ldpe_dsc,dsc,LDPE with 2 % carbon nanotubes,mixture,polymer,1
+pmma_ldpe_dsc,dsc,PMMA/LDPE 20/80,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 20/80 with 2 % carbon nanotubes,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 40/60,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 40/60 with 2 % carbon nanotubes,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 50/50,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 50/50 with 2 % carbon nanotubes,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 60/40,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 60/40 with 2 % carbon nanotubes,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 80/20,mixture,polymer,2
+pmma_ldpe_dsc,dsc,PMMA/LDPE 80/20 with 2 % carbon nanotubes,mixture,polymer,2
+polyolefin_bitumen_dsc,dsc,"HDPE, recycled",HDPE,polymer,2
+polyolefin_bitumen_dsc,dsc,"LDPE, recycled",LDPE,polymer,2
+polyolefin_bitumen_dsc,dsc,"PP, recycled",PP,polymer,2
 pom_aged,infrared,POM copolymer,POM,polymer,4
 pom_aged,xrd,POM copolymer,POM,polymer,4
+pp_basalt_silica,xrd,PP with 15 % silica gel,mixture,polymer,1
+pp_basalt_silica,xrd,PP with 35 % basalt fibre,mixture,polymer,1
+pp_basalt_silica,xrd,"PP with 35 % basalt fibre, 6 % rice husk biochar, 15 % silica gel",mixture,polymer,1
+pp_basalt_silica,xrd,PP with 9 % rice husk biochar,mixture,polymer,1
+pp_flax_basalt,infrared,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 12 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,infrared,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 12 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,infrared,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 18 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,infrared,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 18 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,infrared,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 6 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,infrared,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 6 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,tga,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 12 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,tga,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 12 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,tga,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 18 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,tga,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 18 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,tga,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 6 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,tga,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 6 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,xrd,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 12 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,xrd,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 12 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,xrd,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 18 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,xrd,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 18 phr rice husk biochar",mixture,polymer,1
+pp_flax_basalt,xrd,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 6 phr rice husk and eggshell char",mixture,polymer,1
+pp_flax_basalt,xrd,"PP with 25 phr flax fabric, 20 phr basalt fibre, 6 phr maleated PP, 6 phr rice husk biochar",mixture,polymer,1
 pp_grid,infrared,PP,PP,polymer,1
 pp_grid,infrared,"PP, recycled",PP,polymer,3
 pp_grid,infrared,"PP, recycled, with the filler coded C12",mixture,polymer,3
@@ -8018,6 +8518,10 @@ ps_electro,raman,PS,PS,polymer,4
 ps_lids,infrared,PS,PS,polymer,1127
 pulp_kraft,infrared_near,"birch pulp, bleached kraft",cellulose,polymer,29
 pulp_kraft,infrared_near,"conifer pulp, bleached kraft",cellulose,polymer,25
+pva_gly_tga,tga,PVA film,other polymer,polymer,5
+pva_gly_tga,tga,PVA film with 22 % glycerol,mixture,polymer,1
+pva_gly_tga,tga,PVA film with 36 % glycerol,mixture,polymer,2
+pva_gly_tga,tga,PVA film with 55 % glycerol,mixture,polymer,2
 pvc_flooring,infrared,"PVC flooring (plasticised, filled)",mixture,polymer,394
 pvc_waste,dsc,PVC filament from waste (may hold PVAc),PVC,polymer,8
 pvc_waste,dsc,"PVC waste (recycled material, may hold PVAc)",PVC,polymer,5
@@ -8025,6 +8529,11 @@ pvc_waste,infrared,PVC filament from waste (may hold PVAc),PVC,polymer,8
 pvc_waste,infrared,"PVC waste (recycled material, may hold PVAc)",PVC,polymer,1
 pvc_waste,tga,PVC filament from waste (may hold PVAc),PVC,polymer,8
 pvc_waste,tga,"PVC waste (recycled material, may hold PVAc)",PVC,polymer,4
+pyroxene_relab,reflectance,"pyroxene, clinopyroxene",other crystalline,crystalline,4
+pyroxene_relab,reflectance,"pyroxene, diogenite",other crystalline,crystalline,5
+pyroxene_relab,reflectance,"pyroxene, enstatite chondrite",other crystalline,crystalline,7
+pyroxene_relab,reflectance,"pyroxene, orthopyroxene",other crystalline,crystalline,2
+pyroxene_relab,reflectance,"pyroxene, synthetic",other crystalline,crystalline,129
 raman_aged,raman,PA,PA (type not stated),polymer,16
 raman_aged,raman,"PA, thermally degraded (category 3)",unmapped,unmapped,8
 raman_aged,raman,"PA, thermally degraded (category 4)",unmapped,unmapped,5
@@ -8052,13 +8561,15 @@ raman_aged,raman,"PVC, thermally degraded (category 4)",unmapped,unmapped,5
 raman_agh,raman,ABS,ABS,polymer,300
 raman_agh,raman,HDPE,HDPE,polymer,300
 raman_agh,raman,LDPE,LDPE,polymer,300
-raman_agh,raman,PC,PC,polymer,300
+raman_agh,raman,PC,PC,polymer,200
+raman_agh,raman,PC,PP,polymer,100
 raman_agh,raman,PET,PET,polymer,300
 raman_agh,raman,PLA,PLA,polymer,300
 raman_agh,raman,PP,PP,polymer,300
 raman_agh,raman,PS,PS,polymer,300
 raman_agh,raman,PTFE,PTFE,polymer,300
-raman_agh,raman,PVC,PVC,polymer,300
+raman_agh,raman,PVC,ABS,polymer,75
+raman_agh,raman,PVC,PVC,polymer,225
 raman_aspex,raman,Alroko Polyethylenwachs CWF 101 Powder,unmapped,unmapped,4
 raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,unmapped,2
 raman_aspex,raman,Alroko Polyethylenwachs CWO 312 Powder,unmapped,unmapped,8
@@ -8896,6 +9407,8 @@ refl_vnir_mp,reflectance,PET,PET,polymer,203
 refl_vnir_mp,reflectance,PP,PP,polymer,304
 refl_vnir_mp,reflectance,PS,PS,polymer,302
 refl_vnir_mp,reflectance,PVC,PVC,polymer,563
+regolith_midir,infrared,olivine,other crystalline,crystalline,18
+regolith_midir,infrared,pyroxene,other crystalline,crystalline,8
 rod,raman,Abhurite,other crystalline,crystalline,2
 rod,raman,Actinolite,other crystalline,crystalline,8
 rod,raman,Adamite,other crystalline,crystalline,2
@@ -10150,6 +10663,11 @@ thermal_softrobotics,tga,Mold Max 14NV,silicone,polymer,1
 thermal_softrobotics,tga,Mold Star 30,silicone,polymer,1
 tpae_pa1012,infrared,thermoplastic polyamide elastomer (TPAE) from PA1012,polyether block amide,polymer,2
 tpae_pa1012,infrared,"thermoplastic polyamide elastomer (TPAE) from PA1012, aged in hydrochloric acid",polyether block amide,polymer,2
+tpu_cnf,infrared,TPU,PU,polymer,1
+tpu_cnf,infrared,TPU with 10 % carbon nanofibres,mixture,polymer,1
+tpu_cnf,infrared,TPU with 20 % carbon nanofibres,mixture,polymer,1
+tpu_cnf,infrared,TPU with 30 % carbon nanofibres,mixture,polymer,1
+tpu_cnf,infrared,TPU with 40 % carbon nanofibres,mixture,polymer,1
 tpu_lignin,infrared,100% PU,PU,polymer,1
 tpu_lignin,infrared,100% TcA,lignin,polymer,1
 tpu_lignin,infrared,100% TcC,lignin,polymer,1
@@ -10197,6 +10715,51 @@ treat_polymers,raman,PS,PS,polymer,13
 treat_polymers,raman,PVC,PVC,polymer,27
 treat_polymers,raman,TPU,PU,polymer,7
 tyre_pyrolysis,tga,waste tyre rubber,tyre rubber,polymer,1
+uftir_tamu,infrared,ABS (ABS),ABS,polymer,12
+uftir_tamu,infrared,CPVC (CPVC),unmapped,polymer,12
+uftir_tamu,infrared,"EVA (EVA, 14%)",other polymer,polymer,12
+uftir_tamu,infrared,"HDPE (H2O2 bottle, HDPE)",HDPE,polymer,24
+uftir_tamu,infrared,HDPE (HDPE),HDPE,polymer,12
+uftir_tamu,infrared,LDPE (LDPE),LDPE,polymer,12
+uftir_tamu,infrared,PA11 (Nylon 11),other polymer,polymer,12
+uftir_tamu,infrared,PA6 (Nylon 6),PA6,polymer,12
+uftir_tamu,infrared,PA66 (Nylon 6/6),PA66,polymer,12
+uftir_tamu,infrared,PC (Polycarbonate #47),PC,polymer,12
+uftir_tamu,infrared,PC (Polycarbonate),PC,polymer,12
+uftir_tamu,infrared,PE (PE Mesh Fibers),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PE (PE Thermal Degraded),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PE (PE UV Degraded),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PE (PE),PE (grade not stated),polymer,12
+uftir_tamu,infrared,PET (PET Thermal Degraded),PET,polymer,12
+uftir_tamu,infrared,PET (PET UV Degraded),PET,polymer,12
+uftir_tamu,infrared,PET (Polyester fibers from pants),PET,polymer,12
+uftir_tamu,infrared,PET (Polyester fibers from shorts),PET,polymer,12
+uftir_tamu,infrared,PET (Polyester),PET,polymer,12
+uftir_tamu,infrared,PETG (PETG),other polymer,polymer,24
+uftir_tamu,infrared,PLA (Luminous PLA- Orange),PLA,polymer,12
+uftir_tamu,infrared,PLA (Orange PLA Filament),PLA,polymer,12
+uftir_tamu,infrared,PLA (Red PLA Filament),PLA,polymer,12
+uftir_tamu,infrared,"PMMA (Acrylic, Cast)",PMMA,polymer,12
+uftir_tamu,infrared,PP (PP Thermal Degraded),PP,polymer,12
+uftir_tamu,infrared,PP (PP UV Degraded),PP,polymer,12
+uftir_tamu,infrared,"PP (Pipet tips, PP)",PP,polymer,12
+uftir_tamu,infrared,PP (Polypropylene),PP,polymer,12
+uftir_tamu,infrared,"PP (Polypropylene, Isotactic)",PP,polymer,12
+uftir_tamu,infrared,"PP (Starbucks cup, PP)",PP,polymer,12
+uftir_tamu,infrared,PS (Filter archive holder run1),PS,polymer,12
+uftir_tamu,infrared,PS (PS Thermal Degraded),PS,polymer,12
+uftir_tamu,infrared,PS (PS UV Degraded),PS,polymer,12
+uftir_tamu,infrared,PU (Polyurethane foam),PU,polymer,12
+uftir_tamu,infrared,PVC (PVC run1),PVC,polymer,12
+uftir_tamu,infrared,PVC (PVC run2),PVC,polymer,12
+uftir_tamu,infrared,UHMWPE (UHMW Polyethylene),HDPE,polymer,12
+uftir_tamu,infrared,cellulose acetate (Cellulose Acetate),other polymer,polymer,12
+uftir_tamu,infrared,cotton (Cotton fibers from collection bag),cellulose,polymer,12
+uftir_tamu,infrared,insect fragments (BSF insect fragments),unmapped,unmapped,12
+uftir_tamu,infrared,nylon (type not stated) (Nylon Thermal Degraded),PA (type not stated),polymer,12
+uftir_tamu,infrared,nylon (type not stated) (Nylon UV Degraded),PA (type not stated),polymer,12
+uftir_tamu,infrared,nylon (type not stated) (Polyamide Resin),PA (type not stated),polymer,12
+uftir_tamu,infrared,sand (Large sand granules),unmapped,unmapped,12
 umn_hdpe_ipp,dsc,HDPE,HDPE,polymer,5
 umn_hdpe_ipp,dsc,HDPE/E35 50/50,mixture,polymer,2
 umn_hdpe_ipp,dsc,HDPE/E35 75/25,mixture,polymer,1
@@ -12358,6 +12921,8 @@ wood_rot_nir2,infrared_near,"Scots pine wood, brown rot test",wood,wood and bark
 wood_rot_nir2,infrared_near,"Scots pine wood, heat treated at 200 C, brown rot test",wood,wood and bark,24
 wood_rot_nir2,infrared_near,"Scots pine wood, heat treated at 230 C, brown rot test",wood,wood and bark,23
 wood_waste_nir,infrared_near,waste wood for particle board,wood,wood and bark,512
+wpc_outdoor,infrared,wood and polypropylene composite,mixture,polymer,18
+wpc_outdoor,infrared,wood and recycled polypropylene composite,mixture,polymer,6
 xas_as,xas,As2O3,other crystalline,crystalline,1
 xas_as,xas,K-feldspar with As,other crystalline,crystalline,1
 xas_as,xas,arsenopyrite,other crystalline,crystalline,1

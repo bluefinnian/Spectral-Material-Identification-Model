@@ -26,8 +26,8 @@ DEST = OUT / "techniques"
 SOURCES = {
     "pe_soil_pygcms": _z(12697969, "Pyrolysis GC-MS of eight plastics, for microplastics in soil", "Bartnick, Rodionov, Oster, Löder, Lehndorff", "none stated", files=[r"Data\.zip$"], public=False,
                          note="The record states no licence. For training here only (Finn, 25 December 2026), never shared. The detector was overloaded in about a quarter of the scans; single products are read on the clean flank of their peak."),
-    "nrel_pygcms": dict(kind="figshare", rec=24463669, url="https://figshare.com/articles/dataset/24463669", licence_id="none stated", public=False, by="National Renewable Energy Laboratory (deposit author: Material Characterization)",
-                        title="Pyrolysis GC-MS of 58 research plastics", note="The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067."),
+    "nrel_pygcms": dict(kind="figshare", rec=24463669, url="https://figshare.com/articles/dataset/24463669", licence_id="CC-BY-4.0", by="National Renewable Energy Laboratory (deposit author: Material Characterization)",
+                        title="Pyrolysis GC-MS of 58 research plastics", note="Licence read from the DataCite record of the deposit. Paper: Green Chem. 2024, 26, 7067."),
     "agri_plastics": _z(13980629, "Plastic films and nets used in farming: pyrolysis GC-MS, MALDI-TOF, GPC", "Institute of Polymers, Composites and Biomaterials", files=[r"MS RAW|MALDI|GPC"],
                         note="Total ion curves only: the deposit leaves out the masses."),
     "pu_foam": _z(23689334, "Aliphatic polyurethane foam aged 0 to 8 years: pyrolysis GC-MS, MALDI-TOF, solid-state NMR, WAXS",

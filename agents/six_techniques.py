@@ -27,8 +27,8 @@ def _m(rec, title, by, **k):
 
 
 def _nrel(rec, title):
-    return dict(kind="figshare", rec=rec, url=f"https://figshare.com/articles/dataset/{rec}", licence_id="none stated", public=False, title=title, by="National Renewable Energy Laboratory (deposit author: Material Characterization)",
-                note="The record states no licence. For training here only (Finn, 25 December 2026), never shared. Paper: Green Chem. 2024, 26, 7067.")
+    return dict(kind="figshare", rec=rec, url=f"https://figshare.com/articles/dataset/{rec}", licence_id="CC-BY-4.0", title=title, by="National Renewable Energy Laboratory (deposit author: Material Characterization)",
+                note="Licence read from the DataCite record of the deposit. Paper: Green Chem. 2024, 26, 7067.")
 
 
 SOURCES = {
@@ -62,7 +62,6 @@ NOT_USED = {
     "Zenodo 18864159": "Elemental analysis of sulfonated plastics, which are no longer the plastic itself.",
     "Zenodo 13377060": "River plastics whose number codes couldn't be matched to a material.",
     "Zenodo 23040141": "DMA of an epoxy resin; access to the files is restricted. One curve was read off the figure of its paper instead (epoxy_fatigue).",
-    "NREL thermal analysis (figshare 24462004, 24593118, 24595626)": "Files of the instrument maker's own format (.tri).",
     "MDPI Polymers 18, 2628": "Its table gives PVC 68.5 % carbon and PP 73.7 %, which doesn't fit the formulas (38.4 and 85.6 %).",
 }
 

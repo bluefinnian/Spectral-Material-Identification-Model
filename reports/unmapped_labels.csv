@@ -18,10 +18,12 @@ ftir_platereader,infrared,tomato skin,unmapped,24
 raman_aspex,raman,Honigwachs weiss Drohnen,unmapped,23
 os_moore,infrared,Alcojet evap solid,unmapped,23
 os_moore,infrared,Limonite,unmapped,20
+bed_minerals,infrared,anorthosite lp,soil or rock mixture,20
 weddell,infrared,amber,unmapped,19
 raman_aspex,raman,Honigwachs ausgebrütet hellbraun,unmapped,19
 weddell,infrared,algae_desmarestia_viridis,unmapped,18
 os_moore,infrared,Opal,unmapped,18
+nrel_dsc,dsc,PVAc (PVA-Mw-100k-Sigma),polymer,18
 weddell,infrared,hydroxypropyl_cellulose,unmapped,16
 raman_aspex,raman,Expandable polystyrene weiss,unmapped,16
 ftir_platereader,infrared,C5/C9 Copolymer Harz,unmapped,16
@@ -34,6 +36,9 @@ weddell,infrared,fur_wild_boar,unmapped,13
 weddell,infrared,sealing_ring_Gardena_2824_small,unmapped,13
 weddell,infrared,styrene_ethylene_butylene,unmapped,13
 weddell,infrared,sealing_ring_EPDM,unmapped,12
+uftir_tamu,infrared,CPVC (CPVC),polymer,12
+uftir_tamu,infrared,insect fragments (BSF insect fragments),unmapped,12
+uftir_tamu,infrared,sand (Large sand granules),unmapped,12
 weddell,infrared,fibre_grass,unmapped,11
 weddell,infrared,fur_red_deer,unmapped,10
 weddell,infrared,merino_scoured_wool_made_rough,unmapped,10
@@ -43,6 +48,7 @@ weddell,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,9
 weddell,infrared,polyethylene_chlorinated,unmapped,9
 raman_aspex,raman,Kunstfaser Viskose,unmapped,9
 raman_aspex,raman,PKSD 87 styrene/butyl methacrylate copolymer powder,unmapped,9
+nrel_dsc,dsc,polyketone (Polyketone-Goodfellow-Feb2021),polymer,9
 weddell,infrared,sealing_ring_Gardena_2824_medium,unmapped,8
 raman_aspex,raman,Alroko Polyethylenwachs CWO 312 Powder,unmapped,8
 raman_aspex,raman,Edeka Gut und Günstig Kerze weiss Teelicht,unmapped,8
@@ -72,6 +78,7 @@ ftir_platereader,infrared,honeycomb_freshly_removed,unmapped,8
 ftir_platereader,infrared,honeycomb_freshly_removed_with_nectar,unmapped,8
 ftir_platereader,infrared,honeycomb_middle_wall,unmapped,8
 ftir_platereader,infrared,honeycomb_top_bar,unmapped,8
+bed_minerals,infrared,palagonite,soil or rock mixture,8
 raman_aspex,raman,Honigwachs Mittelland weiss,unmapped,7
 raman_aged,raman,"PET, thermally degraded (category 4)",unmapped,7
 raman_aged,raman,"PS, thermally degraded (category 4)",unmapped,7
@@ -106,6 +113,8 @@ raman_aspex,raman,Merck Paraffin dickflüssig,unmapped,4
 raman_aspex,raman,ORBITA FILM Polypropylen,unmapped,4
 raman_aged,raman,"PE, thermally degraded (category 4)",unmapped,4
 raman_aged,raman,"PP, thermally degraded (category 3)",unmapped,4
+pigments_granada,reflectance,Egg glair,binder,4
+pigments_granada,reflectance,Gum arabic,binder,4
 mnhn,infrared,"Amber (Ethiopia, Cenozoic)",unmapped,4
 mnhn,infrared,"Amber (Oise-France, Lower Eocene)",unmapped,4
 miller_2022,raman,bone,unmapped,4
@@ -113,6 +122,16 @@ miller_2022,raman,cellulose,unmapped,4
 miller_2022,raman,not known,unmapped,4
 miller_2022,raman,polyethylene terephthalate (PETE),unmapped,4
 dsc_mulch_uv,dsc,"biodegradable mulch film (commercial, blend not stated)",unmapped,4
+bed_minerals,infrared,basaltglass,soil or rock mixture,4
+bed_minerals,infrared,leucitite,soil or rock mixture,4
+bed_minerals,infrared,melilite-nephrite,soil or rock mixture,4
+bed_minerals,infrared,nepheline-leucitite,soil or rock mixture,4
+bed_minerals,infrared,nepheline-syenite,soil or rock mixture,4
+bed_minerals,infrared,nephelinite,soil or rock mixture,4
+bed_minerals,infrared,palagonite pa2-,soil or rock mixture,4
+bed_minerals,infrared,peridote,soil or rock mixture,4
+bed_minerals,infrared,salten skov,soil or rock mixture,4
+bed_minerals,infrared,tektite,soil or rock mixture,4
 weddell,infrared,broodcomb,unmapped,3
 weddell,infrared,fur_dog,unmapped,3
 weddell,infrared,lahmian_medium_acrylic_paint,unmapped,3
@@ -240,14 +259,18 @@ raman_selfbuilt,raman,chloroform,unmapped,2
 raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,2
 raman_aspex,raman,Merck Quartz fine granular,unmapped,2
 raman_aspex,raman,ORBITA FILM Low Densitiy Polyethylen,unmapped,2
+pigments_granada,infrared,Egg glair,binder,2
+pigments_granada,infrared,Gum arabic,binder,2
 os_gorzsas,raman,"Pectin, citrus",unmapped,2
 os_davidson,infrared,Poly(vinyl.butyral),unmapped,2
+nrel_tga,tga,PVAc (PVA-Mw-100k-Sigma),polymer,2
 mnhn,infrared,Amber,unmapped,2
 mnhn,infrared,Bauxite,unmapped,2
 mnhn,infrared,Bitumen,unmapped,2
 mnhn,infrared,Ocher,unmapped,2
 miller_2022,raman,myofibrillar protein,unmapped,2
 miller_2022,raman,polypropylene (PP),unmapped,2
+exeter_paek,dsc,PAEK (Victrex AM 200),polymer,2
 cellulose_ma,dsc,MA,liquid,2
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3-900",crystalline,2
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-900",crystalline,2
@@ -1575,6 +1598,9 @@ os_chsos,raman,Viridian 44250 532,unmapped,1
 os_chsos,raman,Yellow ochre 40010 532,unmapped,1
 os_chsos,raman,Yellow ochre 40010 785,unmapped,1
 os_chsos,raman,Zinc white 46300 532,unmapped,1
+nrel_tga_air,tga,PVAc (PVA-Mw-100k-Sigma-C-Char),polymer,1
+nrel_tga_air,tga,polyketone (Polyketone-Goodfellow-Feb2021-NC-Char),polymer,1
+nrel_tga,tga,polyketone (Polyketone-Goodfellow-Feb2021),polymer,1
 nrel_ftir,infrared,PVAc,unmapped,1
 nrel_ftir,infrared,polyketone,unmapped,1
 mnhn,infrared,"Amber (Archingeay-les-Nouillers - France, Cretaceous)",unmapped,1
@@ -1786,6 +1812,8 @@ miller_2022,raman,polyvinyl alcohol (PVA),unmapped,1
 miller_2022,raman,polyvinyl chloride (PVC),unmapped,1
 miller_2022,raman,pressure sensitive adhesive (PSA),unmapped,1
 miller_2022,raman,ultra high molecular weight (UHMW),unmapped,1
+mars_salts,raman,amorphous ferric sulfate,unmapped,1
+mars_salts,reflectance,amorphous ferric sulfate,unmapped,1
 ldpe_modifiers,dsc,paraffin wax,unmapped,1
 ldpe_modifiers,dsc,tetracosane,unmapped,1
 ldpe_modifiers,infrared,paraffin oil,unmapped,1
@@ -1795,6 +1823,7 @@ ftir_rusanda,infrared,algae fucus serratus,unmapped,1
 ftir_rusanda,infrared,zwieselite,unmapped,1
 ftir_prezero,infrared,PreZero recyclate 06HH06T10,unmapped,1
 ftir_prezero,infrared,PreZero recyclate 06MT05C15,unmapped,1
+exeter_filaments,dsc,PAEK (Victrex AM 200),polymer,1
 dsc_plaphsq,tga,phSQ,unmapped,1
 dsc_pa6can,dsc,polyamide covalent adaptable network CANFR10,unmapped,1
 dsc_ftpo_rex,dsc,not stated: sample 0005_01,unmapped,1

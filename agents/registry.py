@@ -216,9 +216,7 @@ SOURCES.update({
     "athas": _held("https://materialsdata.nist.gov", "No licence found for the ATHAS heat-capacity tables."),
     "polyid": _held("https://github.com/NREL/polyid", "The code is open, but the 1,791-polymer property table is in the paper's supporting information, which carries no reuse licence."),
     "kimw_identify": _held("https://analyzing-testing.netzsch.com/en/products/software/identify", "Commercial NETZSCH/KIMW library. Benchmark only, if the department has a licence.", "commercial"),
-    "figshare_25661520": _held("https://doi.org/10.6084/m9.figshare.25661520", "The API returns no licence."),
-    "figshare_29664659": _held("https://doi.org/10.6084/m9.figshare.29664659", "The API returns no licence."),
-    "figshare_28816238": _held("https://doi.org/10.6084/m9.figshare.28816238", "The API returns no licence."),
+    "figshare_25661520": _held("https://doi.org/10.6084/m9.figshare.25661520", "CC BY 4.0 at DataCite, but it repeats a library that others measured, and its table has no wavenumbers."),
     "zenodo_13822606": _held("https://zenodo.org/records/13822606", "Restricted access (also 13822577).", "restricted"),
     "huan_2016": _held("https://doi.org/10.5061/dryad.5ht3n", "CC0. Holds crystal structures of PE, isotactic PP and PET. datadryad.org answers 403 to this machine, so it has to be downloaded by hand.", "CC0-1.0"),
 })
