@@ -98,7 +98,7 @@ def versions():
     lab = {"search": "Library search, right if forced", "model": "Trained model, right if forced", "answers": "Answers", "right when it answers": "Right when it answers", "wrong names": "Wrong names", "materials it may not name: names one anyway": "Materials it may not name: names one anyway"}
     f = lambda a, v: "n/a" if v != v else f"{int(v)}" if a.what == "wrong names" else P(v)
     return md([(NAMES[a.channel], lab[a.what], f"{a.records:,} / {a.sources}", f(a, a.old), f(a, a.new) + (f" ({100 * a.gain_lo:+.1f} to {100 * a.gain_hi:+.1f} points)" if a.gain_lo == a.gain_lo else "")) for a in t.itertuples()],
-              ["Channel", "What", "Records / sources", "Version 5", "Version 6 (95 % interval of the change)"])
+              ["Channel", "What", "Records / sources", "Version 6", "Version 7 (95 % interval of the change)"])
 
 
 def version4():
@@ -107,22 +107,26 @@ def version4():
     from .nitrile import table as line
     from .version4 import table as look
     named, what = lambda v: ~v.answer.isin(["ABSTAIN", "CONFLICT"]), {"infrared": "Infrared", "raman": "Raman", "dsc": "DSC", "tga": "TGA", "infrared + dsc": "Infrared with DSC"}
-    t = pd.read_csv(ROOT / "results/version6_look.csv")
+    t = pd.read_csv(ROOT / "results/version7_look.csv")
     t = t[t.channel.notna()]
     q = look(t)
     q = q[(q.taught > 0) & ~q.channel.str.contains("+", regex=False)]
     out = dict(look=md([(what[r.channel], f"`{r.source}`", r.taught, P(r.search_first), P(r["first"]), P(r.five), r.named, r.right) for _, r in q.iterrows()],
                        ["Measurement", "New source", "Spectra", "Search, right one first", "Model, right one first", "In the first five", "Named", "Right when named"]))
-    old = pd.read_csv(ROOT / "results/version5_look.csv")
-    for v, k, f in ((6, t, t.taught == True), (5, old, (old.taught == True) & (old.source != "asr_ftir"))):
+    old = pd.read_csv(ROOT / "results/version6_look.csv")
+    for v, k, f in ((7, t, t.taught == True), (6, old, old.taught == True)):
         for a, c in (("ir", "infrared"), ("ra", "raman"), ("ds", "dsc"), ("tg", "tga")):
             q = k[f & (k.channel == c)]
             out |= {f"{a}{v}_n": f"{len(q):,}", f"{a}{v}_src": q.source.nunique(), f"{a}{v}_named": int(named(q).sum()), f"{a}{v}_right": int((q.answer == q.y).sum()), f"{a}{v}_m": int((q["rank"] == 1).sum())}
     u = t[(t.taught == False) & ~t.mixed.astype(bool)]
     for a, c in (("ir", "infrared"), ("ra", "raman")):
-        out |= {f"un6_{a}": f"{(u.channel == c).sum():,}", f"un6_{a}_named": int(named(u[u.channel == c]).sum())}
+        out |= {f"un7_{a}": f"{(u.channel == c).sum():,}", f"un7_{a}_named": int(named(u[u.channel == c]).sum())}
     ir = u[(u.channel == "infrared") & named(u)]
-    out |= dict(un6_wood=int(((ir.material == "wood") & (ir.answer == "cellulose")).sum()), un6_coat=int(ir.material.str.contains("coating|paint").sum()))
+    out |= dict(un7_tape=int((ir.source == "tapes_electrical").sum()), un7_paint=int((ir.y == "pigment or paint").sum()))
+    one = t[(t.taught == True) & (t.channel == "infrared") & (t.source == "uftir_tamu")]
+    out |= dict(ta_n=f"{len(one):,}", ta_spec=one.specimen.nunique(), ta_named=int(named(one).sum()), ta_right=int((one.answer == one.y).sum()))
+    rest = t[(t.taught == True) & (t.channel == "infrared") & (t.source != "uftir_tamu")]
+    out |= dict(re_n=len(rest), re_src=rest.source.nunique(), re_named=int(named(rest).sum()), re_right=int((rest.answer == rest.y).sum()))
     h = pd.concat([pd.read_csv(ROOT / f"results/teach_{c}.csv") for c in ("infrared", "raman", "tga")])
     out["teach"] = md([(NAMES[r.channel], r.material, f"{r.records} / {r.laboratories}", P(r.found_average_laboratory), r.laboratories_found, "none got it" if r.really_it != r.really_it else P(r.really_it), "**taught**" if r.may_be_named else "looked up") for r in h.itertuples()],
                       ["Channel", "New material", "Records / laboratories", "Found, average unseen laboratory", "Laboratories where it is found", "Really it, when called so", "Decision"])
@@ -133,9 +137,11 @@ def version4():
     k = pd.read_csv(ROOT / "results/pred_tga_seed0.csv")
     k = k[k.known & ~k.y.str.contains("cement")]
     out |= dict(tga_p_n=len(k), tga_p_s=P((k.search_label == k.y).mean()), tga_p_m=P((k.model_label == k.y).mean()))
-    out |= dict(ir_old_m=P(w.old["infrared", "model"]), ir_new_m=P(w.new["infrared", "model"]), ds_old_m=P(w.old["dsc", "model"]), ds_new_m=P(w.new["dsc", "model"]), ir_gain=gain("infrared"), ds_gain=gain("dsc"), ra_wr_old=int(w.old["raman", "wrong names"]), ra_wr_new=int(w.new["raman", "wrong names"]), ra_un_old=P(w.old["raman", untold]), ra_un_new=P(w.new["raman", untold]))
-    fu = lambda f: P(next(r["accuracy"] for r in json.loads((ROOT / f).read_text())["table"] if r["channels"] == "infrared + raman"))
-    out |= dict(fu_new=fu("results/fusion_seed0.json"), fu_old=fu("results/version5/fusion_seed0.json"))
+    out |= dict(ir_old_m=P(w.old["infrared", "model"]), ir_new_m=P(w.new["infrared", "model"]), ds_old_m=P(w.old["dsc", "model"]), ds_new_m=P(w.new["dsc", "model"]), ir_gain=gain("infrared"), ds_gain=gain("dsc"), ra_old_m=P(w.old["raman", "model"]), ra_new_m=P(w.new["raman", "model"]), ir_wr_old=int(w.old["infrared", "wrong names"]), ir_wr_new=int(w.new["infrared", "wrong names"]), ir_un_old=P(w.old["infrared", untold]), ir_un_new=P(w.new["infrared", untold]), ra_wr_old=int(w.old["raman", "wrong names"]), ra_wr_new=int(w.new["raman", "wrong names"]), ra_un_old=P(w.old["raman", untold]), ra_un_new=P(w.new["raman", untold]))
+    fu = lambda f: next(r["by_material"] for r in json.loads((ROOT / f).read_text())["table"] if r["channels"] == "infrared + raman")
+    a, b = fu("results/version6/fusion_seed0.json"), fu("results/fusion_seed0.json")
+    both = sorted(set(a) & set(b))      # the same materials in both, 200 cases each
+    out |= dict(fu_new=P(np.mean([b[m]["accuracy"] for m in both])), fu_old=P(np.mean([a[m]["accuracy"] for m in both])), fu_m=len(both), fu_iron=P(b["iron oxide"]["accuracy"]))
     d = pd.read_csv(ROOT / "data/label_proposals.csv")
     ring, nit = d.reason.str.contains("ring"), d.reason.str.contains("nitrile")
     out |= dict(doubts=len(d), doubt_text=f"{int(ring.sum())} were labelled PS and lack the ring line of styrene at 698 cm-1. {int(nit.sum())} were labelled PS or PVC and show the nitrile line of ABS or SAN. "
@@ -145,6 +151,8 @@ def version4():
                        ["Read from", "Question", "Tested on", "Records / laboratories", "Right if forced", "Says", "Right when it says"])
     out["gr_pe"] = int(g[(g.read_from == "DSC, heating") & (g.family == "PE")].records.iloc[0])
     n = line(pd.read_csv(ROOT / "results/nitrile.csv"))
+    ps = n[(n.channel == "infrared") & (n.part == "held out") & (n.y == "PS")].iloc[0]
+    out |= dict(ps_with=P(ps.model_with), ps_without=P(ps.model_without))
     out["nitrile"] = md([(NAMES[r.channel], r.part, r.y, f"{r.records:,} / {r.sources}", P(r.model_without), f"**{P(r.model_with)}**", f"{r.named_right_without} / {r.named_wrong_without}", f"**{r.named_right_with} / {r.named_wrong_with}**") for r in n.itertuples()],
                         ["Channel", "Sources", "Material", "Records / sources", "Model right, without the line", "with it", "Named right / wrong, without the line", "with it"])
     q = pd.read_csv(ROOT / "data/label_proposals.csv")
@@ -346,7 +354,7 @@ def molecules(seed):
         for m, a in (("library search", r["search"]), ("trained model", r["model"])):
             rows.append((n, m, f"{a['records']:,} / {a['molecules']:,} / {a['groups']:,}", f"**{P(a['accuracy'])}**{CI(a['accuracy_ci'])}", P(a["in_first_five"]), P(a["same_formula"]) if f in ("EI", "MS/MS") else "", P(a["answered"]), one(a["right_when_answered"]), P(a["abstained_on_them"]) + f" of {a['not_in_library']:,}", one(a["all_answers_right"])))
         k = f.replace("/", "")
-        out |= {f"mo_dev_{k}": r["dev_queries_in_library"], f"mo_lib_{k}": f"{r['library_spectra']:,} spectra of {r['library_molecules']:,} molecules", f"mo_gain_{k}": f"{100 * d.mean():+.1f} points ({100 * lo:+.1f} to {100 * hi:+.1f})"}
+        out |= {f"mo_first_{k}": P(r['model']['accuracy']), f"mo_dev_{k}": r["dev_queries_in_library"], f"mo_lib_{k}": f"{r['library_spectra']:,} spectra of {r['library_molecules']:,} molecules", f"mo_gain_{k}": f"{100 * d.mean():+.1f} points ({100 * lo:+.1f} to {100 * hi:+.1f})"}
     who = pd.read_parquet(ROOT / "corpus/molecules/nmr.parquet", columns=["authors"]).authors
     out["mo_authors"] = f"{int(who.str.startswith('authors of the paper').sum()):,} of the {len(who):,} NMR spectra name the paper by its DOI, because no author list was found for it."
     t = pd.read_csv(ROOT / "results/pyrolysis.csv")

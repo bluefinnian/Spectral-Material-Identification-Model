@@ -48,44 +48,46 @@ FEW = "Too few specimens to say"
 
 CARD = """# Identification card
 
-**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is often sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in {{pair_irra}} of the held-out cases, and in {{pair_noeva}} without EVA, which Raman takes for PE. Retraining on corpus version 6 moved the model on the same held-out spectra from {{ir_old_m}} to {{ir_new_m}} in infrared and from {{ds_old_m}} to {{ds_new_m}} in DSC, left Raman where it was, and taught the tool wood, lignin and keratin, glass, diamond, hard carbon, MoS2 and ceria, and hydrated cement. Powder diffraction is scored beside the other techniques now: on {{pw_min_lin_patterns}} patterns of minerals and compounds it had never seen, the pattern alone puts the right one in the first ten {{pw_min_lin_in_10}} of the time, and with the elements the tool named {{pw_min_ele_named}} and was right on {{pw_min_ele_named_right}}.**
+**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is often sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is {{ag_ans}} of the records, and {{ag_right}} of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in {{pair_irra}} of the held-out cases, and in {{pair_noeva}} without EVA, which Raman takes for PE. Retraining on corpus version 7 did not make the plastics scores better: on the same held-out spectra the model went from {{ir_old_m}} to {{ir_new_m}} in infrared, from {{ra_old_m}} to {{ra_new_m}} in Raman and from {{ds_old_m}} to {{ds_new_m}} in DSC, all within what one laboratory can move. What version 7 adds is materials: acrylic coatings and silicon carbide can be named, bitumen and other new classes can be looked up, and the molecule library doubled. Powder diffraction is scored beside the other techniques now: on {{pw_min_lin_patterns}} patterns of minerals and compounds it had never seen, the pattern alone puts the right one in the first ten {{pw_min_lin_in_10}} of the time, and with the elements the tool named {{pw_min_ele_named}} and was right on {{pw_min_ele_named_right}}.**
 
-Corpus: version 6 of 2026-12-26 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster and used version 3.
+Corpus: version 7 of 2026-12-30 ({{corpus}}). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster and used version 3.
 
 ## Old corpus against new
 
-The identifier as delivered on version 5 against this one, on the same held-out records. An answer means that model and search agree. The rule about untaught materials (see "Calibration") is left out here, because both versions have it.
+The identifier as delivered on version 6 against this one, on the same held-out records. An answer means that model and search agree. The rule about untaught materials (see "Calibration") is left out here, because both versions have it.
 
 {{versions}}
 
-**On the same held-out records version 6 is a small step for the plastics.** The infrared model gains {{ir_gain}}, and DSC {{ds_gain}}. In Raman nothing gains: it answers more often, makes {{ra_wr_new}} wrong names instead of {{ra_wr_old}}, and now gives {{ra_un_new}} of the materials it may not name some name, {{ra_un_old}} before: minerals that look like the new classes glass, ceria and MoS2. The random start alone moves the model by 2 to 5 points. Infrared with Raman puts the right one first in {{fu_new}} of the assembled cases, {{fu_old}} on version 5. The cases are assembled again for each version, so part of that is chance. The scores further down hold more laboratories and materials than this table, so don't compare them with the version 5 card.
+**On the same held-out records version 7 is not a step forward for the plastics.** The infrared model goes from {{ir_old_m}} to {{ir_new_m}}, a change of {{ir_gain}}. Most of that is one laboratory, `ps_lids`, where 93 polystyrene spectra are now read as ABS first; the search does not confirm them, so only one of its 1,127 spectra gets a wrong name. This table leaves out the nitrile line, which the tool reads as a second step (see the grade section): with it the model is right on {{ps_with}} of the held-out polystyrene, {{ps_without}} without. Wrong names went from {{ir_wr_old}} to {{ir_wr_new}}. DSC gains {{ds_gain}}. Raman stays where it was, with {{ra_wr_new}} wrong names instead of {{ra_wr_old}}. **Materials the tool may not name get a name more often than before**, {{ir_un_new}} instead of {{ir_un_old}} in infrared and {{ra_un_new}} instead of {{ra_un_old}} in Raman, before the rule about untaught materials is applied. The random start alone moves the model by 2 to 5 points. Infrared with Raman puts the right one first in {{fu_new}} of the assembled cases of the {{fu_m}} materials both versions were tested on, {{fu_old}} on version 6. Iron oxide joined that test in version 7, and only {{fu_iron}} of its pairs put it first, so the average over all materials further down is lower. The cases are assembled again for each version, so part of that is chance. The scores further down hold more laboratories and materials than this table, so don't compare them with the version 6 card.
 
 ### New laboratories, looked at once
 
-This is the cleanest test in this card. Before any training on them, the version 5 tool was given every new source of version 6 with an infrared, Raman, DSC or TGA record, with its own thresholds. Nobody had scored these laboratories before, and the tool had never been changed because of them. The table shows the materials the tool had been taught:
+This is the cleanest test in this card. Before any training on them, the version 6 tool was given every new source of version 7 with an infrared, Raman, DSC or TGA record, with its own thresholds. Nobody had scored these laboratories before, and the tool had never been changed because of them. The table shows the materials the tool had been taught:
 
 {{look}}
 
-- **Infrared named {{ir6_named}} of {{ir6_n}} spectra of materials it knows, and {{ir6_right}} were right**, from {{ir6_src}} laboratories. Half of the spectra are cellulose. The two mistakes are a hemp called PE and a cotton called PET.
-- **DSC and TGA almost never name anything**, and their first guess on new laboratories is weak: right on {{ds6_m}} of {{ds6_n}} DSC and {{tg6_m}} of {{tg6_n}} TGA curves. The silicone and most of the epoxy curves are a single laboratory each.
-- **Most of version 6 is materials the tool did not know, and there it was too ready to give a name.** It named {{un6_ir_named}} of {{un6_ir}} infrared spectra of such materials. {{un6_wood}} of those are wood called cellulose, which is half true. {{un6_coat}} are paints and coatings that got the name of a plastic, often that of a similar binder. In Raman it named {{un6_ra_named}} of {{un6_ra}}.
-- Raman's {{ra6_n}} known spectra are all silicate glass, which the version 5 tool knew from three spectra of one mineral library. It named {{ra6_named}}, all right.
-- The same look one version earlier: {{ir5_named}} names on {{ir5_n}} infrared and {{ra5_named}} on {{ra5_n}} Raman spectra of plastics, {{ir5_right}} and {{ra5_right}} of them right.
+- **Infrared named {{ir7_named}} of {{ir7_n}} spectra of materials it knows, and {{ir7_right}} were right**, from {{ir7_src}} laboratories. That is mostly one of them: `uftir_tamu` (microscope infrared of consumer plastics) has {{ta_n}} of the spectra on only {{ta_spec}} specimens, {{ta_named}} named and {{ta_right}} right. The other {{re_src}} laboratories have {{re_n}} spectra, {{re_named}} named and {{re_right}} right. The mistakes are two polycarbonates called epoxy, an ABS called PMMA and a cellulose called PA.
+- **DSC names little and TGA next to nothing.** DSC named {{ds7_named}} of {{ds7_n}} curves, {{ds7_right}} right. Its first guess was right on {{ds7_m}}, and TGA's on {{tg7_m}} of {{tg7_n}}. Most of the DSC curves are repeats: `nrel_dsc` ran each of its specimens several times.
+- **A material it does not know still gets a name too often.** It named {{un7_ir_named}} of {{un7_ir}} infrared spectra of such materials, against 930 of 2,258 one version earlier. {{un7_tape}} of those are electrical tapes called PVC, which is what most such tapes are made of, and {{un7_paint}} are pigments and paints that got the name of a filler, fibre or binder. In Raman it named {{un7_ra_named}} of {{un7_ra}}.
+- **Raman named {{ra7_named}} of {{ra7_n}} spectra of materials it knows, and {{ra7_right}} were right.** The search did badly there (diamond films and quartz inside garnet), the model did not.
+- The same look one version earlier: {{ir6_named}} names on {{ir6_n}} infrared and {{ra6_named}} on {{ra6_n}} Raman spectra, {{ir6_right}} and {{ra6_right}} of them right.
 
 The laboratories have since been used as the corpus split says: some train the tool, the rest are held out in the tables below. For the held-out ones this was a first look, so the tables below are a second.
 
 ### What changed in the training
 
-- **New materials had to earn their name.** Version 6 has 121 new classes. A technique got a new class only if its development part has at least 5 records of it from at least 2 laboratories. Then each laboratory was left out in turn (`ident/teach.py`). The rule, set before looking: found in at least two unseen laboratories, at least half the time in the average one, and nine in ten of the spectra given that name really are it.
+- **New materials had to earn their name.** Version 6 brought 121 new classes and version 7 another 27. A technique got a new class only if its development part has at least 5 records of it from at least 2 laboratories. Then each laboratory was left out in turn (`ident/teach.py`). The rule, set before looking on version 6 and kept: found in at least two unseen laboratories, at least half the time in the average one, and nine in ten of the spectra given that name really are it.
 
 {{teach}}
 
-- **The materials that failed are not taught.** Teaching all the infrared candidates made the library search worse on the materials taught before ({{te_s_a}} to {{te_s_b}} in the average laboratory), because oil paint, manganese dioxide and others took spectra away without being found themselves. They are looked up by name instead, and can hold a wrong name back.
-- **Rubbers still can't be taught.** Natural rubber and tyre rubber were not recognised in any laboratory left out, and the EPDM spectra belong to a held-out laboratory. Version 6 brought no new spectra of the common rubbers. One deposit of nitrile rubber arrived after it.
-- **41 of the new classes rest on one source each.** They are in the lookup list, and no score shows that they are recognised.
-- `wood_beech_oak` (320 infrared spectra) is left out. It can be read only from 1,100 to 1,800 cm-1, less than the tool asks of any spectrum. I scored it once before leaving it out: the model called 3 % of it wood and most of it cellulose.
-- **Labels.** {{doubts}} infrared labels were found wrong or doubtful on version 4: {{rl_new}} have a new label, {{rl_out}} are left out, and the source's label is kept in [label_proposals.csv](../data/label_proposals.csv) (`ident/label_check.py`, `ident/relabel.py`).
-- **Ten plastics are listed and never named**: EVOH, PAN, PBAT, PBT, PEI, PHB, PVA, PVDF and SAN in infrared, silk beside them, PBT and PEG in Raman and PCL in DSC. On version 4 each was recognised in at most a tenth of the spectra from a laboratory left out. In the tables they count as materials it may not name.
+- **Acrylic coatings are new in infrared and silicon carbide in Raman.** MoS2 and ceria passed on version 6 and fail now, so they are looked up by name again. Silicon carbide failed then. One or two spectra decide each of these three, so read them as borderline.
+- **The materials that failed are not taught.** Teaching all the infrared candidates made the library search worse on the materials taught before ({{te_s_a}} to {{te_s_b}} in the average laboratory), because oil paint, biochar, zirconia and others took spectra away without being found themselves. They are looked up by name instead, and can hold a wrong name back.
+- **Rubbers still can't be taught.** Natural rubber and tyre rubber were not recognised in any laboratory left out, and nitrile rubber comes from one laboratory. Infrared and Raman of SBR and EPDM have not been found openly.
+- **Bitumen and most other new classes of version 7 rest on one or two sources.** About 50 classes in all have a single source. They are in the lookup list, and no score shows that they are recognised.
+- **Repeats count once.** `nrel_dsc` has about 18 curves of each specimen and `uftir_tamu` about 12 spectra. At most 6 and 4 per specimen are kept, so that one laboratory doesn't outweigh the rest.
+- Two infrared sources are left out: `bed_minerals` is thermal emission, which dips where absorption peaks, and `pmc_9824361` is external reflection, whose bands are shaped like a derivative. So is `wood_beech_oak`, which can be read only from 1,100 to 1,800 cm-1.
+- **Labels.** {{doubts}} infrared labels were found wrong or doubtful on version 4: {{rl_new}} have a new label, {{rl_out}} are left out, and the source's label is kept in [label_proposals.csv](../data/label_proposals.csv) (`ident/label_check.py`, `ident/relabel.py`). The same check on version 7's new spectra found no further doubts.
+- **Some plastics are listed and never named**: ASA, EVOH, PAN, PBAT, PBT, PEI, PHB, PVA, PVDF and SAN in infrared, silk beside them, PBT and PEG in Raman and PCL in DSC. On version 4 each was recognised in at most a tenth of the spectra from a laboratory left out. In the tables they count as materials it may not name.
 - **EVA is taught in infrared and not in Raman**, see "Channel by channel".
 
 ### How the answering threshold is set
@@ -144,7 +146,7 @@ So the tool uses a second-opinion rule: it answers only when the model is sure *
 
 Agreement helps in both ways and cures neither. **Many of the remaining names for unfamiliar materials are a close relative**, such as an unnamed polyester called PET or a propylene copolymer called PP. The last column doesn't count those as mistakes. The rest are wrong, mostly rubbers called PE and some minerals called a plastic. I tried a stricter limit on how closely the best library spectrum must match. On the development sources, before the rule about untaught materials, asking for 0.60 where the limit is now 0.51 raised the last column of the infrared by 3 points, and in an average laboratory the share of known plastics it names fell from 82 to 74 %. I left the limit where it was. On held-out infrared the tool now names nothing for more of the materials it wasn't taught than on version 5, where the last two columns stood at 74 and 85 %. Wood is taught now, and paints and minerals of version 6 are on file. The set of such materials has grown too, so part of the change is the set. In Raman the rule costs known plastics: paints on file look like the plastic that binds them. On the development sources the rule paid for itself, so it stays.
 
-On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still gives half of the PP the name of something else in infrared when it was never taught, about a third of the EVA, and it calls cellulose wood when it doesn't know cellulose. In Raman nothing here rejects polystyrene or PMMA once they are missing from training.
+On held-out infrared the rule answers {{ag_ans}} of the records and is right on {{ag_right}} of those, and it is the answer the tool prints. It still gives seven in ten of the PP spectra the name of something else in infrared when it was never taught, about a third of the EVA, and it calls cellulose wood when it doesn't know cellulose. In Raman nothing here rejects polystyrene or PMMA once they are missing from training.
 
 {{names}}
 
@@ -185,7 +187,7 @@ Once a sample is named PE, nylon or PET, a second step looks for the grade. "Say
 
 {{grades}}
 
-- **The melting point is the way to do it.** All {{gr_pe}} heating ramps of polyethylene came out right, among them all 29 of HDPE from laboratories that were not looked at when the limits (126 and 129 degC) were set. The two nylons have 3 ramps from one laboratory. PET that has degraded badly melts as low as 223 degC and then reads as PBT, which happened once.
+- **The melting point is the way to do it.** Of {{gr_pe}} heating ramps of polyethylene, 148 came out right and none wrong. The other 7, all HDPE from one laboratory, melted between the two limits (126 and 129 degC), and the tool says it can't decide. 45 of 46 nylon ramps came out right. The lower limit for PA6 went from 212 to 192 degC in version 7, because films cast from solution melt that low by their source's own account, so the 20 ramps of that source are no test of it. Two of 69 polyester ramps got the wrong grade: a badly degraded PET melting at 223 degC reads as PBT, and one PBT reads as PET.
 - **Infrared only leans.** Between HDPE and LDPE it is right about 5 times in 6 in a laboratory left out, and it fails on the filter source, where it called all 60 LDPE spectra HDPE. The tool prints it as a lean. Without the filter source it made no mistake on the held-out records it spoke on, but these are nearly all one LDPE study.
 - **Raman does not separate HDPE from LDPE between laboratories,** and neither infrared nor Raman has enough laboratories for PA6 against PA66, so the tool says nothing there. The held-out nylon spectra that came out right are one yarn study and one polymer library.
 - A density settles PE as well: from 0.941 g/cm3 it is HDPE, up to 0.925 LDPE or LLDPE. These are the usual classes for unfilled material, and this step was not tested.
@@ -216,7 +218,7 @@ Where the spectrum shows the material it is labelled as, both methods named ever
 
 ### Reflectance ({{n_refl}} held-out records)
 
-Classes: {{classes_reflectance}}. All its training data comes from one source.
+Classes: {{classes_reflectance}}. Nearly all its training data comes from one source.
 
 {{conf_reflectance}}
 
@@ -240,7 +242,7 @@ Classes: {{classes_tga}}.
 
 {{conf_tga}}
 
-Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With {{tga_c}} classes and {{tga_src}} sources the score is {{tga_s}} for the search and {{tga_m}} for the model, but three quarters of the curves are now hydrated cement, which is easy: every one was found in a laboratory left out. **On the other {{tga_p_n}} curves the search is right on {{tga_p_s}} and the model on {{tga_p_m}}.** For plastics it almost never answers, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
+Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With {{tga_c}} classes and {{tga_src}} sources the score is {{tga_s}} for the search and {{tga_m}} for the model, but more than half of the curves are now hydrated cement, which is easy: every one was found in a laboratory left out. **On the other {{tga_p_n}} curves the search is right on {{tga_p_s}} and the model on {{tga_p_m}}.** For plastics it almost never answers, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
 
 ## Powder diffraction
 
@@ -315,6 +317,8 @@ The library search compares the peak list with every library spectrum. The train
 
 {{molecules}}
 
+- **The fragment-spectra (MS/MS) model is more careful than before.** The library went from 7,230 to 41,704 molecules, so there are more look-alikes. The right molecule still comes first in {{mo_first_MSMS}}, but the limit that keeps names 95 % right is stricter and the model names 14 % of the known molecules, 40 % before. The test holds other molecules than last time, so the two are not strictly comparable.
+- **Left out:** 2.56 million more NMR spectra of 1.43 million other molecules, read by software from papers. They would make the NMR search about eleven times as large and mostly add molecules far from materials.
 - **Library sizes:** GC-MS type {{mo_lib_EI}}, MS/MS {{mo_lib_MSMS}}, 13C {{mo_lib_13C}}, 1H {{mo_lib_1H}}.
 - **Gain of the model over the search:** GC-MS type {{mo_gain_EI}}, MS/MS {{mo_gain_MSMS}}, 13C {{mo_gain_13C}}, 1H {{mo_gain_1H}}, with 95 % intervals over laboratories or papers.
 - **GC-MS type spectra never get a name, only a ranked list.** Too few development spectra had their molecule in the library ({{mo_dev_EI}}) to set a limit that holds. Isomers and relatives also look alike: most phthalates share one main peak at m/z 149.
@@ -561,7 +565,7 @@ The shipped model is trained on every source, held-out ones included. The accura
 ## Limits of this card
 
 - The model in the tool is one random start (seed 0). "Five random starts" shows how far others differ.
-- The mixture, older diffraction, EDS, pyrolysis and molecule sections were scored on version 3 and not repeated: versions 4 to 6 added little pure material to them, apart from powder diffraction, which has new tests.
+- The mixture, older diffraction, EDS and pyrolysis sections were scored on version 3 and not repeated: versions 4 to 7 added little pure material to them, apart from powder diffraction, which has new tests.
 - 80 held-out infrared records are labelled "PET or polyester" and count as an unfamiliar material. The tool calls most of them PET, so its rate of false names is overstated by about that much.
 - The corpus labels cellulose acetate as cellulose, and one PS and PVC blend as PS. Both show up as "errors" in Raman.
 - Search or model was chosen on dev sources, where the model looked slightly better. On the held-out sources the search leads in infrared, reflectance and TGA and the model in Raman and DSC. I have not switched, because choosing on the test set would spoil it.

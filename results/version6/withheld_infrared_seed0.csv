@@ -1,0 +1,43 @@
+channel,withheld,method,records,specimens,abstained,most_often_called
+infrared,ABS,search,24,24,1.0,
+infrared,ABS,model,24,24,0.625,PS
+infrared,EVA,search,16,16,0.062,PE
+infrared,EVA,model,16,16,0.188,PE
+infrared,PA,search,167,107,0.922,PE
+infrared,PA,model,167,107,0.916,PE
+infrared,PC,search,76,17,0.855,epoxy
+infrared,PC,model,76,17,0.868,epoxy
+infrared,PE,search,909,655,0.95,PA
+infrared,PE,model,909,655,0.865,EVA
+infrared,PET,search,101,40,0.941,ABS
+infrared,PET,model,101,40,1.0,
+infrared,PLA,search,131,72,1.0,
+infrared,PLA,model,131,72,0.931,cellulose
+infrared,PMMA,search,133,15,0.962,PA
+infrared,PMMA,model,133,15,0.962,PA
+infrared,POM,search,60,1,1.0,
+infrared,POM,model,60,1,1.0,
+infrared,PP,search,252,191,1.0,
+infrared,PP,model,252,191,0.341,PE
+infrared,PS,search,1287,102,0.999,PU
+infrared,PS,model,1287,102,0.924,ABS
+infrared,PTFE,search,60,1,1.0,
+infrared,PTFE,model,60,1,1.0,
+infrared,PU,search,85,21,1.0,
+infrared,PU,model,85,21,0.8,PVC
+infrared,PVC,search,171,108,0.661,PS
+infrared,PVC,model,171,108,0.579,ABS
+infrared,calcite,search,6,6,1.0,
+infrared,calcite,model,6,6,0.5,PVC
+infrared,cellulose,search,124,57,0.565,wood
+infrared,cellulose,model,124,57,0.516,wood
+infrared,iron oxide,search,13,13,0.923,PE
+infrared,iron oxide,model,13,13,0.769,PE
+infrared,"keratin (wool, hair, feather)",search,28,24,1.0,
+infrared,"keratin (wool, hair, feather)",model,28,24,0.929,PE
+infrared,lignin,search,5,5,0.8,wood
+infrared,lignin,model,5,5,0.8,epoxy
+infrared,silicone,search,5,5,1.0,
+infrared,silicone,model,5,5,1.0,
+infrared,wood,search,14,14,0.857,cellulose
+infrared,wood,model,14,14,0.214,cellulose

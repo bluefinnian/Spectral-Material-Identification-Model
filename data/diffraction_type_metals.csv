@@ -1,10 +1,63 @@
 record_id,source_id,method,specimen,basis
+metal_ag_ti:f74ed0a5dd1652673b7f,metal_ag_ti,not stated,not stated,the source gives a curve only
+metal_bainitic_steel:20fec6d38d7a3f9daf7f,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_bainitic_steel:2d042ead9de738737bab,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_bainitic_steel:6cf4e11ead409ac8bcdc,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_bainitic_steel:a9e9c9e224cfa52e4ae6,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metal_cocrfemnni_coating:00cbc9ef45c0e7640ce4,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:26fa6d28c0a02c6f2a7e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:281a56963f5459615a5b,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:6f256b9d14eea0ca6a70,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:a024452c9d608ae6625e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:a5dac605aa278412118b,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:b49ef2bf3d38c1a04a70,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:c2cc3b538bc7f173a5aa,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cocrfemnni_coating:fe2ccf21b0edab71ea4d,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metal_cu_mg:9b735660fa93c901bedc,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metal_cu_mg:c36e641f35567f889504,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metal_cu_mg:ecf62784d762e9c79707,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metal_cu_porous:09dce9fe6070199c5378,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:09e2981b4838c3afc2ac,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:0a8328f4d195f8a1c97d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:0baa77644efbf2acba2f,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:12da924457e62397c8da,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:257448d57802c3c578b5,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:26681ae3045cd600beeb,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:4a9bb19503d48ff0d910,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:4bd1f6f73994d87e714d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:4f61ee6f4b0907249776,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:582949378cc81481a2fa,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:5c248f0d94a95b1191d4,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:777e66cce3d8fea73d47,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:7ffb5dd90296b516ec37,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:912251c39d614d51d9f5,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:b4349817db590ce81a09,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:bbad548b311148a099fe,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:c07dfa10e7af69c9e148,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:c73999f64d46a1a88398,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:ccd8223217649b86cdaa,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:d1e15ac3ced722d6421a,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:da6e454be6d6263fec42,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:de1dcb092e6dea6ddd1d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:f13c8b3dd336d447859d,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_cu_porous:f16e1559ad0f3141b0d6,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metal_high_mn_steel:0e95156a9361d234fb2a,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
+metal_high_mn_steel:8cdfbc8563f9b6a94a4d,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
+metal_niti_hvaf:0bd84964d169ff769805,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_niti_hvaf:5ab6e8f5a5cdadd3abdf,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_niti_hvaf:de95da8a03024d7f1e3a,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_niti_hvaf:fe77d4c7cb123a4ae1f9,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metal_pd_os:4f9b6654a12a13b5ec27,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:57a934ea6299170caf26,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:5fc49272dacd842bc150,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:983e10cbabe1a599246a,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:a9fed7f3f689e047c5f9,metal_pd_os,not stated,solid,an electrodeposited film
+metal_pd_os:fc3bc2c2d17c88bf089a,metal_pd_os,not stated,solid,an electrodeposited film
 metal_aa2024_chips:20a8738f52119ec1c032,metal_aa2024_chips,powder,powder,the specimen was a powder
 metal_aa2024_chips:511a8865a7a4a4f2eab5,metal_aa2024_chips,powder,powder,the specimen was a powder
 metal_aa2024_chips:a4c66e5807aa2338b011,metal_aa2024_chips,not stated,solid,the source gives a curve but does not name the method
 metal_aa2024_chips:b8bd4cd9c7fb4fd6b087,metal_aa2024_chips,powder,powder,the specimen was a powder
 metal_aa2024_chips:d4192a277bb36b9e45a3,metal_aa2024_chips,powder,powder,the specimen was a powder
-metal_ag_ti:f74ed0a5dd1652673b7f,metal_ag_ti,not stated,not stated,the source gives a curve only
 metal_al_cu_fe_ce:0b266d8ca4ecaa86559f,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
 metal_al_cu_fe_ce:775a0f5eb93e1144a8ea,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
 metal_al_cu_fe_ce:870bae98e970f93ab30c,metal_al_cu_fe_ce,not stated,not stated,the source gives a curve but does not name the method
@@ -44,10 +97,6 @@ metal_b319_ce:09d231aac9f67b4d3841,metal_b319_ce,not stated,solid,the source giv
 metal_b319_ce:0ee64866cb08a071a44c,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
 metal_b319_ce:5589fa0766b7f0dad51d,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
 metal_b319_ce:79d157ef6a21a85ddeca,metal_b319_ce,not stated,solid,the source gives a curve but does not name the method
-metal_bainitic_steel:20fec6d38d7a3f9daf7f,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
-metal_bainitic_steel:2d042ead9de738737bab,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
-metal_bainitic_steel:6cf4e11ead409ac8bcdc,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
-metal_bainitic_steel:a9e9c9e224cfa52e4ae6,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
 metal_ca60_nitrided:03ae961abfc6c7cd0457,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
 metal_ca60_nitrided:192aaee6a1d4cb78ad16,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
 metal_ca60_nitrided:438e2f2d81ec1010ec5a,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
@@ -57,15 +106,6 @@ metal_ca60_nitrided:bb840bdc34004a38152d,metal_ca60_nitrided,powder,solid,"depos
 metal_ca60_nitrided:ca30b8a8b5e4389ab9a7,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
 metal_ca60_nitrided:d3ab98e7e3957313b205,metal_ca60_nitrided,grazing incidence,solid,"deposit: ""grazing-incidence X-ray diffraction patterns""; nitrided steel surface"
 metal_ca60_nitrided:f7a1f2de64f6bdca75f7,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
-metal_cocrfemnni_coating:00cbc9ef45c0e7640ce4,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:26fa6d28c0a02c6f2a7e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:281a56963f5459615a5b,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:6f256b9d14eea0ca6a70,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:a024452c9d608ae6625e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:a5dac605aa278412118b,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:b49ef2bf3d38c1a04a70,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:c2cc3b538bc7f173a5aa,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
-metal_cocrfemnni_coating:fe2ccf21b0edab71ea4d,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
 metal_cr_nb_ti_zr:53f6495bdc35368715ec,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
 metal_cr_nb_ti_zr:a92a9802d74de16a61b6,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
 metal_cr_nb_ti_zr:fe0ee58270f86cd5cadd,metal_cr_nb_ti_zr,not stated,solid,the source gives a curve but does not name the method
@@ -80,34 +120,6 @@ metal_cu_al_ni:73dac5c7de45d3aa7d1b,metal_cu_al_ni,not stated,solid,"deposit: ""
 metal_cu_al_ni:7ebf1b3c726939079b19,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
 metal_cu_al_ni:d2bf8858dd0487c4cb12,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
 metal_cu_al_ni:fdad9638fc809ffce01a,metal_cu_al_ni,not stated,solid,"deposit: ""samples of the Cu81.6Al14.4Ni4 alloy produced by the powder bed fusion method"""
-metal_cu_mg:9b735660fa93c901bedc,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
-metal_cu_mg:c36e641f35567f889504,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
-metal_cu_mg:ecf62784d762e9c79707,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
-metal_cu_porous:09dce9fe6070199c5378,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:09e2981b4838c3afc2ac,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:0a8328f4d195f8a1c97d,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:0baa77644efbf2acba2f,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:12da924457e62397c8da,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:257448d57802c3c578b5,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:26681ae3045cd600beeb,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:4a9bb19503d48ff0d910,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:4bd1f6f73994d87e714d,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:4f61ee6f4b0907249776,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:582949378cc81481a2fa,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:5c248f0d94a95b1191d4,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:777e66cce3d8fea73d47,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:7ffb5dd90296b516ec37,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:912251c39d614d51d9f5,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:b4349817db590ce81a09,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:bbad548b311148a099fe,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:c07dfa10e7af69c9e148,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:c73999f64d46a1a88398,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:ccd8223217649b86cdaa,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:d1e15ac3ced722d6421a,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:da6e454be6d6263fec42,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:de1dcb092e6dea6ddd1d,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:f13c8b3dd336d447859d,metal_cu_porous,not stated,solid,a film on a silicon wafer
-metal_cu_porous:f16e1559ad0f3141b0d6,metal_cu_porous,not stated,solid,a film on a silicon wafer
 metal_duplex_neutron:0de941cd17ed4ba58bb7,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:430d81e54fc1d186a90f,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
 metal_duplex_neutron:506efa766be5d8bf5631,metal_duplex_neutron,powder,solid,"deposit README: ""reduced 1D neutron powder diffraction patterns""; printed steel, probed with neutrons"
@@ -151,8 +163,6 @@ metal_heaf_b2:a338f5e1aa5d9134ce6a,metal_heaf_b2,not stated,solid,the source giv
 metal_heaf_b2:d2ac67f2d6f6e1bb0fbf,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
 metal_heaf_b2:e989c872a2874da4971e,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
 metal_heaf_b2:f6a8f892cff448e6bd4e,metal_heaf_b2,not stated,solid,the source gives a curve but does not name the method
-metal_high_mn_steel:0e95156a9361d234fb2a,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
-metal_high_mn_steel:8cdfbc8563f9b6a94a4d,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
 metal_in718_powder:0d88acbb4af990595190,metal_in718_powder,powder,powder,the specimen was a powder
 metal_in718_powder:196801256cc4045dbc46,metal_in718_powder,powder,powder,the specimen was a powder
 metal_in718_powder:1bd1e43c1bbb24f52310,metal_in718_powder,powder,powder,the specimen was a powder
@@ -237,16 +247,6 @@ metal_martensitic_powder:d7024c23307ce1f74f8d,metal_martensitic_powder,powder,po
 metal_martensitic_powder:e85420f858382caec9a3,metal_martensitic_powder,powder,powder,the specimen was a powder
 metal_martensitic_powder:f338f6d45506d302f838,metal_martensitic_powder,powder,powder,the specimen was a powder
 metal_ni_foam:91e5fe7e907d3fa22422,metal_ni_foam,not stated,solid,the source gives a curve but does not name the method
-metal_niti_hvaf:0bd84964d169ff769805,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
-metal_niti_hvaf:5ab6e8f5a5cdadd3abdf,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
-metal_niti_hvaf:de95da8a03024d7f1e3a,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
-metal_niti_hvaf:fe77d4c7cb123a4ae1f9,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
-metal_pd_os:4f9b6654a12a13b5ec27,metal_pd_os,not stated,solid,an electrodeposited film
-metal_pd_os:57a934ea6299170caf26,metal_pd_os,not stated,solid,an electrodeposited film
-metal_pd_os:5fc49272dacd842bc150,metal_pd_os,not stated,solid,an electrodeposited film
-metal_pd_os:983e10cbabe1a599246a,metal_pd_os,not stated,solid,an electrodeposited film
-metal_pd_os:a9fed7f3f689e047c5f9,metal_pd_os,not stated,solid,an electrodeposited film
-metal_pd_os:fc3bc2c2d17c88bf089a,metal_pd_os,not stated,solid,an electrodeposited film
 metal_ss304l_h2:2b7a47be753797c6072b,metal_ss304l_h2,not stated,solid,the source gives a curve but does not name the method
 metal_ss304l_h2:aebae0a670ef4747248b,metal_ss304l_h2,not stated,solid,the source gives a curve but does not name the method
 metal_ss304l_h2:e0d690a6df4d755afaed,metal_ss304l_h2,not stated,solid,the source gives a curve but does not name the method
@@ -341,3 +341,324 @@ metal_zn_mg:917bf4c47df5ab3478b0,metal_zn_mg,powder,powder,the specimen was a po
 metal_zn_mg:9568051f6a5ff3ea5d5c,metal_zn_mg,not stated,solid,the source gives a curve but does not name the method
 metal_zn_mg:cfcaf5979f7aabd7f618,metal_zn_mg,powder,powder,the specimen was a powder
 metal_zn_mg:d720c253b45c87a9ca87,metal_zn_mg,powder,powder,the specimen was a powder
+metals-niti_hvaf-coating 2,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metals-niti_hvaf-coating 3,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metals-niti_hvaf-coating 4,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metals-niti_hvaf-coating 1,metal_niti_hvaf,not stated,solid,a sprayed coating; the source does not name the method
+metals-cu_mg-Fig_2c_XRD_Cu2Mg,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metals-cu_mg-Fig_3c_XRD_CuMg2,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metals-cu_mg-Fig_4c_XRD_CuMg2_after_annealing,metal_cu_mg,powder,powder,the source calls the annealed specimen a powder
+metals-ag_ti-Fig_3_XRD_after_direct_synthesis,metal_ag_ti,not stated,not stated,the source gives a curve only
+metals-pd_os-XRD_PdOs909_H_3,metal_pd_os,not stated,solid,an electrodeposited film
+metals-pd_os-XRD_PdOs909_He_2,metal_pd_os,not stated,solid,an electrodeposited film
+metals-pd_os-XRD_PdOs909_He_4,metal_pd_os,not stated,solid,an electrodeposited film
+metals-pd_os-XRD_PdOs990_H_3,metal_pd_os,not stated,solid,an electrodeposited film
+metals-pd_os-XRD_PdOs990_He_2,metal_pd_os,not stated,solid,an electrodeposited film
+metals-pd_os-XRD_PdOs990_He_4,metal_pd_os,not stated,solid,an electrodeposited film
+metals-cu_porous-101A,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-101B,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-101C,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-101D,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-101E,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-102A,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-102B,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-102C,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-102D,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-102E,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-151A,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-151B,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-151C,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-151D,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-151E,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-201A,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-201B,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-201C,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-201D,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-201E,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-251A,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-251B,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-251C,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-251D,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-cu_porous-251E,metal_cu_porous,not stated,solid,a film on a silicon wafer
+metals-high_mn_steel-21Mn-1.5Si-4Al-Nb-Ti,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
+metals-high_mn_steel-23Mn-1.5Si-1Al-Nb-Ti,metal_high_mn_steel,not stated,solid,a rolled sheet; curve read from a drawing
+metals-bainitic_steel-sample A,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metals-bainitic_steel-sample B,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metals-bainitic_steel-sample C,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metals-bainitic_steel-sample D,metal_bainitic_steel,powder,solid,a steel piece on a powder diffractometer; 42 to 53 degrees only
+metals-cocrfemnni_coating-047 003d,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-047 003e,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-047 009a,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-047 009b,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-047 011,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-047 017,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-nickel on copper,metal_cocrfemnni_coating,powder,film,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-copper substrate,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-cocrfemnni_coating-steel substrate,metal_cocrfemnni_coating,powder,solid,ordinary scan of a flat piece; two of the raw files name a Rigaku MiniFlex II powder diffractometer
+metals-tifemoal-10Mo10Fe10Al 1000 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-10Mo10Fe10Al 600 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-10Mo10Fe10Al 800 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-10Mo15Fe5Al 1000 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-10Mo15Fe5Al 600 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-10Mo15Fe5Al 800 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-15Mo10Fe5Al 1000 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-15Mo10Fe5Al 600 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-15Mo10Fe5Al 800 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo10Fe15Al 1000 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo10Fe15Al 600 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo10Fe15Al 800 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo15Fe10Al 1000 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo15Fe10Al 600 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo15Fe10Al 800 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo20Fe5Al 1000 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo20Fe5Al 600 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tifemoal-5Mo20Fe5Al 800 C,metal_tifemoal,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-0Zr 100h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-2Zr 100h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-4Zr 100h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-6Zr 100h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-8Zr 100h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-0Zr 10h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-2Zr 10h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-4Zr 10h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-6Zr 10h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-8Zr 10h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-0Zr 1h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-2Zr 1h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-4Zr 1h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-6Zr 1h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-8Zr 1h,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-0Zr AQ,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-2Zr AQ,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-4Zr AQ,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-6Zr AQ,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbzr_omega-8Zr AQ,metal_tinbzr_omega,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 1 Ta, as cast",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 2 Ta, as cast",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 4 Ta, as cast",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 0 Ta, as cast",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 0 Ta, 1200 C 24 h",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 1 Ta, 1200 C 24 h",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 2 Ta, 1200 C 24 h",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 4 Ta, 1200 C 24 h",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 1 Ta, 1000 C 50 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 2 Ta, 1000 C 50 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 4 Ta, 1000 C 50 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 0 Ta, 1000 C 50 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 1 Ta, 1200 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 2 Ta, 1200 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 4 Ta, 1200 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 0 Ta, 1200 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 1 Ta, 800 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 2 Ta, 800 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 0 Ta, 800 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_ta-Co-101a + 4 Ta, 800 C 100 h in air",metal_co_ta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 1Si, as cast",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 4Si, as cast",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 1Si, as cast",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 4Si, as cast",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 1Si, 1000 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 4Si, 1000 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 1Si, 1000 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 4Si, 1000 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 1Si, 1200 C 50 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 4Si, 1200 C 50 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 1Si, 1200 C 50 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 4Si, 1200 C 50 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 1Si, 800 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.25C 4Si, 800 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 1Si, 800 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-co_csi-0.50C 4Si, 800 C 100 h",metal_co_csi,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-co_carbide-1000 C in air,metal_co_carbide,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-co_carbide-1100 C in air,metal_co_carbide,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-co_carbide-1200 C in air,metal_co_carbide,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-co_carbide-900 C in air,metal_co_carbide,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-350 C 10 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-350 C 100 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-350 C 1000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-350 C 10000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-350 C 100000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 10 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 100 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 1000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 10000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 30 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 300 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-400 C 3000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 10 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 100 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 1000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 10000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 30 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 300 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-450 C 3000 min,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-toughmet3-as received,metal_toughmet3,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-700 700C_6min,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-700 700C_1hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-700 700C_10hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-700 700C_50hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-700 700C_100hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-700 700C_1000hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-800 800C_6min,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-800 800C_1hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-800 800C_10hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-800 800C_50hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-800 800C_100hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-800 800C_1000hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-900 900C_6min,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-900 900C_1hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-900 900C_10hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-900 900C_50hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-900 900C_100hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-900 900C_1000hr,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu-Homogenised Homogenised,metal_hea_alcu,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-hea_alcu_aged-aged,metal_hea_alcu_aged,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_tcp-15h,metal_ni_tcp,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_tcp-2525h,metal_ni_tcp,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_tcp-5000h,metal_ni_tcp,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_alnb-Alloy1_900C_100hr,metal_ni_alnb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_alnb-Alloy1_SC,metal_ni_alnb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_alnb-Alloy2_SC,metal_ni_alnb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ni_alnb-Alloy3_SC,metal_ni_alnb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cmsx4_couple-1100 C 100 h,metal_cmsx4_couple,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cmsx4_couple-as bonded,metal_cmsx4_couple,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-in718_repair-new alloy Mk3,metal_in718_repair,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-in718_repair-IN718,metal_in718_repair,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_co_beta-Ti4405,metal_ti_co_beta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_co_beta-Ti440,metal_ti_co_beta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_co_beta-Ti441,metal_ti_co_beta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_co_beta-Ti442,metal_ti_co_beta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_co_beta-Ti444,metal_ti_co_beta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_co_beta-Ti640,metal_ti_co_beta,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_au-Nb18,metal_ti_nb_au,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_au-Nb18Au2,metal_ti_nb_au,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_au-Nb18Au4,metal_ti_nb_au,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_au-Nb24Au2,metal_ti_nb_au,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_au-Nb24Au4,metal_ti_nb_au,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-ti_nb_sn-Ti-24Nb-8Sn, as cast",metal_ti_nb_sn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_sn-Ti-24Nb-0Sn,metal_ti_nb_sn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_sn-Ti-24Nb-4Sn,metal_ti_nb_sn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_nb_sn-Ti-24Nb-8Sn,metal_ti_nb_sn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti2448-0.5mm,metal_ti2448,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti2448-2mm,metal_ti2448,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-44-9 at 17 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-44-9 at 150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-44-9 at -150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-45-6 at 13 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-45-6 at 150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-45-6 at -150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-46-4 at 18 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-46-4 at 150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-46-4 at -175 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-46-6 at 16 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-46-6 at 150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-46-6 at -150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-47-6 at 18 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-47-6 at 150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-47-6 at -150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-50-0 at 19 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-50-0 at 150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_nb-50-0 at -150 C,metal_niti_nb,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy A, 700 C 100hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy A, 700 C 10hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy A, 700 C 1hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy B, 700 C 100hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy B, 700 C 10hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy B, 700 C 1hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy C, 700 C 100hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy C, 700 C 10hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cu_ni_al-alloy C, 700 C 1hr",metal_cu_ni_al,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_annealed-50010,metal_niti_annealed,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_annealed-50030,metal_niti_annealed,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_annealed-60010,metal_niti_annealed,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_annealed-60030,metal_niti_annealed,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_annealed-70010,metal_niti_annealed,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-niti_annealed-70030,metal_niti_annealed,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_y_zr-as extruded,metal_mg_y_zr,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_y_zr--80 C,metal_mg_y_zr,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_y_zr-liquid nitrogen,metal_mg_y_zr,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbtasn-3D,metal_tinbtasn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbtasn-PM,metal_tinbtasn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-tinbtasn-cast,metal_tinbtasn,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_pd_pt-Mg7Pt,metal_mg_pd_pt,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_pd_pt-Mg_reference,metal_mg_pd_pt,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_pd_pt-Pt0,metal_mg_pd_pt,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-mg_pd_pt-Pt100,metal_mg_pd_pt,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-alsi10mg_ecap-heat treated,metal_alsi10mg_ecap,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-alsi10mg_ecap-deformed,metal_alsi10mg_ecap,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-film304-glass-10-120-0.05-2h-inc3,metal_film304,not stated,film,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-film304-steel-1-10-120-0.02-2h,metal_film304,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-film304-steel-2-10-120-0.02-2h,metal_film304,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-film304-glass-10-120-0.05-2h-inc05,metal_film304,not stated,film,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-0Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-15Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-25Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-36Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-50Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-5Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-cr_mo_si-Cr-60Mo-3Si,metal_cr_mo_si,not stated,powder,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-altinb_rcca-AlTiNbMoCr,metal_altinb_rcca,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-altinb_rcca-AlTiNbMoV,metal_altinb_rcca,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-altinb_rcca-AlTiNbTaZr,metal_altinb_rcca,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 2, single phase",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 2, bottom",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 2, middle",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 2, top",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 4, single phase",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 4, bottom",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 4, middle",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-cr_nb_ti_zr_grad-gradient 4, top",metal_cr_nb_ti_zr_grad,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_near_alpha-Ti-6242S,metal_ti_near_alpha,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-ti_near_alpha-Timetal 834,metal_ti_near_alpha,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-fe_la_b-XRD_Dataset_1,metal_fe_la_b,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-fe_la_b-XRD_Dataset_2,metal_fe_la_b,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-fe_la_b-XRD_Dataset_3,metal_fe_la_b,not stated,solid,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-236,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-237,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-238,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-239,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-240,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-241,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-242,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-243,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-248,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-249,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-250,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-251,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-252,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_noble-253,metal_kit_noble,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MC-AC,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MSC-AC,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MSC-H,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MC-AC_800C-100h,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MSC-AC_800C-100h,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MSC-AC_1100C-100h,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MSC-H_800C-100h,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+metals-kit_mo_cr-MSC-H_1100C-100h,metal_kit_mo_cr,not stated,not stated,"polycrystalline; read by us from the sample description, the method was not looked up in the paper"
+"metals-sn_ag_ht-scan 1, 30 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 2, 60 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 3, 90 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 4, 120 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 5, 150 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 6, 180 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 7, 150 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 8, 120 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 9, 90 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 10, 60 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+"metals-sn_ag_ht-scan 11, 30 C",metal_sn_ag_ht,not stated,not stated,heated stage; the deposit gives no more
+metals-co_ept-before electropulsing,metal_co_ept,not stated,solid,a metal piece; the method is not named
+metals-co_ept-after electropulsing,metal_co_ept,not stated,solid,a metal piece; the method is not named
+metals-mg_1ca-CG,metal_mg_1ca,not stated,solid,bulk alloy; file names a Rigaku Ultima IV
+metals-mg_1ca-NC,metal_mg_1ca,not stated,solid,bulk alloy; file names a Rigaku Ultima IV
+metals-mg_1ca-UFG,metal_mg_1ca,not stated,solid,bulk alloy; file names a Rigaku Ultima IV
+metals-nab_coating-coating,metal_nab_coating,not stated,solid,a coating on steel; the method is not named
+metals-cu_al_be_gd-G0,metal_cu_al_be_gd,not stated,solid,a metal piece; the method is not named
+metals-cu_al_be_gd-G1,metal_cu_al_be_gd,not stated,solid,a metal piece; the method is not named
+metals-cu_al_be_gd-G2,metal_cu_al_be_gd,not stated,solid,a metal piece; the method is not named
+metals-cu_al_be_gd-G3,metal_cu_al_be_gd,not stated,solid,a metal piece; the method is not named
+metals-fe_3si-cold-rolled,metal_fe_3si,not stated,solid,"a cold-rolled steel; scan parameters in the deposit, method not named"
+metals-ss316l_worked-CR10,metal_ss316l_worked,powder,solid,"deposit: ""X-ray powder diffraction""; steel pieces, cold-worked"
+metals-ss316l_worked-CR20,metal_ss316l_worked,powder,solid,"deposit: ""X-ray powder diffraction""; steel pieces, cold-worked"
+metals-ss316l_worked-CR30,metal_ss316l_worked,powder,solid,"deposit: ""X-ray powder diffraction""; steel pieces, cold-worked"
+metals-ss316l_worked-R,metal_ss316l_worked,powder,solid,"deposit: ""X-ray powder diffraction""; steel pieces, cold-worked"
+metals-ss316l_worked-SP,metal_ss316l_worked,powder,solid,"deposit: ""X-ray powder diffraction""; steel pieces, cold-worked"

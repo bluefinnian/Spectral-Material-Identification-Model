@@ -1,0 +1,2038 @@
+{
+ "universe": [
+  "ABS",
+  "EVA",
+  "EVOH",
+  "MoS2",
+  "PA",
+  "PAN",
+  "PBAT",
+  "PBT",
+  "PC",
+  "PCL",
+  "PE",
+  "PEG",
+  "PEI",
+  "PET",
+  "PHB",
+  "PLA",
+  "PMMA",
+  "POM",
+  "PP",
+  "PS",
+  "PTFE",
+  "PU",
+  "PVA",
+  "PVC",
+  "PVDF",
+  "SAN",
+  "calcite",
+  "cellulose",
+  "ceria",
+  "diamond",
+  "epoxy",
+  "hard carbon",
+  "iron oxide",
+  "keratin (wool, hair, feather)",
+  "lignin",
+  "quartz",
+  "silicate glass",
+  "silicone",
+  "silk",
+  "talc",
+  "wood"
+ ],
+ "weight": {
+  "infrared": 0.5,
+  "raman": 1.0,
+  "reflectance": 1.0,
+  "dsc": 0.5,
+  "tga": 1.0
+ },
+ "limit": {
+  "dsc": 0.15392,
+  "infrared": 0.16455,
+  "raman": 0.17576,
+  "reflectance": 1.01,
+  "tga": 0.73314,
+  "dsc+infrared": 0.24539,
+  "dsc+raman": 0.02439,
+  "dsc+reflectance": 0.28908,
+  "dsc+tga": 0.54038,
+  "infrared+raman": 0.02439,
+  "infrared+reflectance": 0.15438,
+  "infrared+tga": 0.24541,
+  "raman+reflectance": 0.02439,
+  "raman+tga": 0.14507,
+  "reflectance+tga": 0.84109,
+  "dsc+infrared+raman": 0.18108,
+  "dsc+infrared+reflectance": 0.12942,
+  "dsc+infrared+tga": 0.31594,
+  "dsc+raman+reflectance": 0.06624,
+  "dsc+raman+tga": 0.31042,
+  "dsc+reflectance+tga": 0.5815,
+  "infrared+raman+reflectance": 0.20139,
+  "infrared+raman+tga": 0.18594,
+  "infrared+reflectance+tga": 0.36611,
+  "raman+reflectance+tga": 0.36611,
+  "dsc+infrared+raman+reflectance": 0.38917,
+  "dsc+infrared+raman+tga": 0.38396,
+  "dsc+infrared+reflectance+tga": 0.49333,
+  "dsc+raman+reflectance+tga": 0.74057,
+  "infrared+raman+reflectance+tga": 0.49771,
+  "dsc+infrared+raman+reflectance+tga": 0.99177
+ },
+ "reliability": {
+  "infrared": 0.84053,
+  "raman": 0.87337,
+  "reflectance": 0.35938,
+  "dsc": 0.57193,
+  "tga": 0.73937
+ },
+ "best_single_on_dev": "raman",
+ "fusion_minus_single": {
+  "infrared": {
+   "difference": 0.12167,
+   "ci": [
+    0.1026,
+    0.18133
+   ]
+  },
+  "raman": {
+   "difference": 0.0775,
+   "ci": [
+    0.05279,
+    0.1215
+   ]
+  },
+  "reflectance": {
+   "difference": 0.32667,
+   "ci": [
+    0.2165,
+    0.41333
+   ]
+  },
+  "dsc": {
+   "difference": 0.34563,
+   "ci": [
+    0.27238,
+    0.42762
+   ]
+  }
+ },
+ "table": [
+  {
+   "channels": "infrared",
+   "cases": 3000,
+   "accuracy": 0.859,
+   "accuracy_ci": [
+    0.80393,
+    0.88267
+   ],
+   "answered": 0.85433,
+   "right_when_answered": 0.98439,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.675,
+     "answered": 0.775,
+     "wrong_answers": 20,
+     "said_wrongly": {
+      "PS": 20
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 0.955,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 0.99,
+     "wrong_answers": 3,
+     "said_wrongly": {
+      "PP": 2,
+      "EVA": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 0.965,
+     "answered": 0.95,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.955,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.905,
+     "answered": 0.9,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PA": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.985,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 1.0,
+     "wrong_answers": 3,
+     "said_wrongly": {
+      "PU": 3
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.875,
+     "answered": 0.855,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.98,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 0.74,
+     "answered": 0.585,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.86,
+     "answered": 0.885,
+     "wrong_answers": 13,
+     "said_wrongly": {
+      "wood": 11,
+      "PE": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "raman",
+   "cases": 2800,
+   "accuracy": 0.90179,
+   "accuracy_ci": [
+    0.8585,
+    0.93443
+   ],
+   "answered": 0.95429,
+   "right_when_answered": 0.92253,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.845,
+     "answered": 1.0,
+     "wrong_answers": 31,
+     "said_wrongly": {
+      "PS": 31
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 0.945,
+     "answered": 0.945,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.88,
+     "answered": 0.93,
+     "wrong_answers": 18,
+     "said_wrongly": {
+      "PP": 13,
+      "PA": 3,
+      "PVC": 2
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 0.88,
+     "answered": 0.81,
+     "wrong_answers": 6,
+     "said_wrongly": {
+      "PU": 6
+     }
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.91,
+     "answered": 0.96,
+     "wrong_answers": 10,
+     "said_wrongly": {
+      "PET": 10
+     }
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 1.0,
+     "wrong_answers": 13,
+     "said_wrongly": {
+      "PP": 10,
+      "PET": 2,
+      "PA": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.91,
+     "answered": 0.805,
+     "wrong_answers": 4,
+     "said_wrongly": {
+      "PLA": 2,
+      "PET": 1,
+      "PE": 1
+     }
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.83,
+     "answered": 1.0,
+     "wrong_answers": 34,
+     "said_wrongly": {
+      "ABS": 28,
+      "hard carbon": 5,
+      "PP": 1
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.7,
+     "answered": 1.0,
+     "wrong_answers": 60,
+     "said_wrongly": {
+      "PET": 43,
+      "PS": 17
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.955,
+     "answered": 0.98,
+     "wrong_answers": 5,
+     "said_wrongly": {
+      "PE": 2,
+      "PU": 1,
+      "hard carbon": 1,
+      "ABS": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.835,
+     "answered": 0.93,
+     "wrong_answers": 26,
+     "said_wrongly": {
+      "PET": 12,
+      "ceria": 9,
+      "PU": 5
+     }
+    }
+   }
+  },
+  {
+   "channels": "reflectance",
+   "cases": 1200,
+   "accuracy": 0.65333,
+   "accuracy_ci": [
+    0.56,
+    0.76
+   ],
+   "answered": 0.0,
+   "right_when_answered": NaN,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.565,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 0.875,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.48,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "dsc",
+   "cases": 1600,
+   "accuracy": 0.6525,
+   "accuracy_ci": [
+    0.57237,
+    0.725
+   ],
+   "answered": 0.16937,
+   "right_when_answered": 1.0,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "PA": {
+     "cases": 200,
+     "accuracy": 0.515,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.03,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.37,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.915,
+     "answered": 0.53,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.89,
+     "answered": 0.425,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + raman",
+   "cases": 3000,
+   "accuracy": 0.976,
+   "accuracy_ci": [
+    0.95467,
+    0.99467
+   ],
+   "answered": 0.964,
+   "right_when_answered": 0.98444,
+   "conflicts": 0.01367,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.905,
+     "answered": 0.765,
+     "wrong_answers": 16,
+     "said_wrongly": {
+      "PS": 16
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.98,
+     "answered": 0.965,
+     "wrong_answers": 2,
+     "said_wrongly": {
+      "PP": 1,
+      "PA": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.985,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.96,
+     "answered": 0.96,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.985,
+     "wrong_answers": 2,
+     "said_wrongly": {
+      "PP": 1,
+      "PET": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.99,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 0.97,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "hard carbon": 1
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.905,
+     "wrong_answers": 18,
+     "said_wrongly": {
+      "PMMA": 6,
+      "PET": 3,
+      "PE": 3,
+      "PS": 3,
+      "PA": 3
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.99,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "hard carbon": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 0.945,
+     "wrong_answers": 5,
+     "said_wrongly": {
+      "PU": 3,
+      "ceria": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + reflectance",
+   "cases": 3000,
+   "accuracy": 0.872,
+   "accuracy_ci": [
+    0.81193,
+    0.89333
+   ],
+   "answered": 0.827,
+   "right_when_answered": 0.98871,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.825,
+     "answered": 0.325,
+     "wrong_answers": 11,
+     "said_wrongly": {
+      "PS": 11
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 0.955,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.98,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.975,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.955,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.905,
+     "answered": 0.9,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PA": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 1.0,
+     "wrong_answers": 3,
+     "said_wrongly": {
+      "PU": 3
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.875,
+     "answered": 0.855,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.99,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 0.74,
+     "answered": 0.585,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.86,
+     "answered": 0.885,
+     "wrong_answers": 13,
+     "said_wrongly": {
+      "wood": 11,
+      "PE": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + dsc",
+   "cases": 3000,
+   "accuracy": 0.86833,
+   "accuracy_ci": [
+    0.81193,
+    0.89333
+   ],
+   "answered": 0.85267,
+   "right_when_answered": 0.98593,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.675,
+     "answered": 0.775,
+     "wrong_answers": 20,
+     "said_wrongly": {
+      "PS": 20
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.98,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 0.96,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.975,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.97,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.975,
+     "answered": 0.895,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.995,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 1.0,
+     "wrong_answers": 3,
+     "said_wrongly": {
+      "PU": 3
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.875,
+     "answered": 0.855,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.98,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 0.74,
+     "answered": 0.585,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.86,
+     "answered": 0.885,
+     "wrong_answers": 13,
+     "said_wrongly": {
+      "wood": 11,
+      "PE": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "raman + reflectance",
+   "cases": 2800,
+   "accuracy": 0.92107,
+   "accuracy_ci": [
+    0.8785,
+    0.95579
+   ],
+   "answered": 0.93821,
+   "right_when_answered": 0.93833,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.845,
+     "answered": 0.665,
+     "wrong_answers": 14,
+     "said_wrongly": {
+      "PS": 14
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 0.945,
+     "answered": 0.945,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.875,
+     "wrong_answers": 9,
+     "said_wrongly": {
+      "PP": 3,
+      "PVC": 3,
+      "PA": 2,
+      "ABS": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 0.98,
+     "answered": 0.86,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.91,
+     "answered": 0.96,
+     "wrong_answers": 10,
+     "said_wrongly": {
+      "PET": 10
+     }
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 1.0,
+     "wrong_answers": 13,
+     "said_wrongly": {
+      "PP": 10,
+      "PET": 2,
+      "PA": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 0.92,
+     "wrong_answers": 3,
+     "said_wrongly": {
+      "PVC": 2,
+      "PET": 1
+     }
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.895,
+     "answered": 1.0,
+     "wrong_answers": 21,
+     "said_wrongly": {
+      "ABS": 18,
+      "hard carbon": 2,
+      "PP": 1
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.7,
+     "answered": 1.0,
+     "wrong_answers": 60,
+     "said_wrongly": {
+      "PET": 43,
+      "PS": 17
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.965,
+     "answered": 0.98,
+     "wrong_answers": 6,
+     "said_wrongly": {
+      "PE": 2,
+      "ABS": 2,
+      "PET": 1,
+      "hard carbon": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.835,
+     "answered": 0.93,
+     "wrong_answers": 26,
+     "said_wrongly": {
+      "PET": 12,
+      "ceria": 9,
+      "PU": 5
+     }
+    }
+   }
+  },
+  {
+   "channels": "raman + dsc",
+   "cases": 3000,
+   "accuracy": 0.92633,
+   "accuracy_ci": [
+    0.89333,
+    0.95873
+   ],
+   "answered": 0.85967,
+   "right_when_answered": 0.93563,
+   "conflicts": 0.00067,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.845,
+     "answered": 1.0,
+     "wrong_answers": 31,
+     "said_wrongly": {
+      "PS": 31
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 0.945,
+     "answered": 0.92,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.905,
+     "answered": 0.755,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PP": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.79,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.96,
+     "answered": 0.91,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.95,
+     "answered": 0.86,
+     "wrong_answers": 8,
+     "said_wrongly": {
+      "PP": 6,
+      "PET": 2
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.97,
+     "answered": 0.75,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PET": 1
+     }
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.83,
+     "answered": 1.0,
+     "wrong_answers": 34,
+     "said_wrongly": {
+      "ABS": 28,
+      "hard carbon": 5,
+      "PP": 1
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.7,
+     "answered": 1.0,
+     "wrong_answers": 60,
+     "said_wrongly": {
+      "PET": 43,
+      "PS": 17
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.955,
+     "answered": 0.98,
+     "wrong_answers": 5,
+     "said_wrongly": {
+      "PE": 2,
+      "PU": 1,
+      "hard carbon": 1,
+      "ABS": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.835,
+     "answered": 0.93,
+     "wrong_answers": 26,
+     "said_wrongly": {
+      "PET": 12,
+      "ceria": 9,
+      "PU": 5
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "reflectance + dsc",
+   "cases": 2200,
+   "accuracy": 0.62227,
+   "accuracy_ci": [
+    0.54182,
+    0.69455
+   ],
+   "answered": 0.17818,
+   "right_when_answered": 1.0,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 0.515,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 0.405,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.365,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.915,
+     "answered": 0.53,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.66,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.48,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + raman + reflectance",
+   "cases": 3000,
+   "accuracy": 0.97733,
+   "accuracy_ci": [
+    0.9586,
+    0.99733
+   ],
+   "answered": 0.968,
+   "right_when_answered": 0.98485,
+   "conflicts": 0.01133,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.765,
+     "wrong_answers": 16,
+     "said_wrongly": {
+      "PS": 16
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 0.97,
+     "wrong_answers": 2,
+     "said_wrongly": {
+      "PP": 1,
+      "PA": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.995,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.96,
+     "answered": 0.96,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.985,
+     "wrong_answers": 2,
+     "said_wrongly": {
+      "PP": 1,
+      "PET": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.905,
+     "wrong_answers": 18,
+     "said_wrongly": {
+      "PMMA": 6,
+      "PET": 3,
+      "PE": 3,
+      "PS": 3,
+      "PA": 3
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.995,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PE": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 0.945,
+     "wrong_answers": 5,
+     "said_wrongly": {
+      "PU": 3,
+      "ceria": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + raman + dsc",
+   "cases": 3000,
+   "accuracy": 0.98,
+   "accuracy_ci": [
+    0.96127,
+    0.99733
+   ],
+   "answered": 0.96833,
+   "right_when_answered": 0.9852,
+   "conflicts": 0.00933,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.905,
+     "answered": 0.765,
+     "wrong_answers": 16,
+     "said_wrongly": {
+      "PS": 16
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.98,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PP": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.99,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.985,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PP": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.995,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 0.97,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "hard carbon": 1
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.905,
+     "wrong_answers": 18,
+     "said_wrongly": {
+      "PMMA": 6,
+      "PET": 3,
+      "PE": 3,
+      "PS": 3,
+      "PA": 3
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.99,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "hard carbon": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 0.945,
+     "wrong_answers": 5,
+     "said_wrongly": {
+      "PU": 3,
+      "ceria": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + reflectance + dsc",
+   "cases": 3000,
+   "accuracy": 0.87867,
+   "accuracy_ci": [
+    0.82373,
+    0.8974
+   ],
+   "answered": 0.82533,
+   "right_when_answered": 0.9891,
+   "conflicts": 0.0,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.825,
+     "answered": 0.325,
+     "wrong_answers": 11,
+     "said_wrongly": {
+      "PS": 11
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.98,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 0.96,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.98,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.975,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.97,
+     "answered": 0.955,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.975,
+     "answered": 0.895,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.985,
+     "answered": 1.0,
+     "wrong_answers": 3,
+     "said_wrongly": {
+      "PU": 3
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 0.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.875,
+     "answered": 0.855,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.99,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 0.74,
+     "answered": 0.585,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.86,
+     "answered": 0.885,
+     "wrong_answers": 13,
+     "said_wrongly": {
+      "wood": 11,
+      "PE": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "raman + reflectance + dsc",
+   "cases": 3000,
+   "accuracy": 0.935,
+   "accuracy_ci": [
+    0.9026,
+    0.96813
+   ],
+   "answered": 0.861,
+   "right_when_answered": 0.94503,
+   "conflicts": 0.00033,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.845,
+     "answered": 0.665,
+     "wrong_answers": 14,
+     "said_wrongly": {
+      "PS": 14
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 0.945,
+     "answered": 0.92,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 0.87,
+     "wrong_answers": 6,
+     "said_wrongly": {
+      "PP": 6
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.86,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 0.96,
+     "answered": 0.91,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.95,
+     "answered": 0.86,
+     "wrong_answers": 8,
+     "said_wrongly": {
+      "PP": 6,
+      "PET": 2
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.92,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PET": 1
+     }
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 0.895,
+     "answered": 1.0,
+     "wrong_answers": 21,
+     "said_wrongly": {
+      "ABS": 18,
+      "hard carbon": 2,
+      "PP": 1
+     }
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.7,
+     "answered": 1.0,
+     "wrong_answers": 60,
+     "said_wrongly": {
+      "PET": 43,
+      "PS": 17
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.965,
+     "answered": 0.98,
+     "wrong_answers": 6,
+     "said_wrongly": {
+      "PE": 2,
+      "ABS": 2,
+      "PET": 1,
+      "hard carbon": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.835,
+     "answered": 0.93,
+     "wrong_answers": 26,
+     "said_wrongly": {
+      "PET": 12,
+      "ceria": 9,
+      "PU": 5
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  },
+  {
+   "channels": "infrared + raman + reflectance + dsc",
+   "cases": 3000,
+   "accuracy": 0.98067,
+   "accuracy_ci": [
+    0.96253,
+    0.99873
+   ],
+   "answered": 0.971,
+   "right_when_answered": 0.98558,
+   "conflicts": 0.00833,
+   "conflict_one_side_right": null,
+   "by_material": {
+    "ABS": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.765,
+     "wrong_answers": 16,
+     "said_wrongly": {
+      "PS": 16
+     }
+    },
+    "PA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PC": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PE": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.98,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PP": 1
+     }
+    },
+    "PET": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 0.99,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PLA": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PMMA": {
+     "cases": 200,
+     "accuracy": 0.995,
+     "answered": 0.985,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PP": 1
+     }
+    },
+    "PP": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PS": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PTFE": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "PU": {
+     "cases": 200,
+     "accuracy": 0.9,
+     "answered": 0.905,
+     "wrong_answers": 18,
+     "said_wrongly": {
+      "PMMA": 6,
+      "PET": 3,
+      "PE": 3,
+      "PS": 3,
+      "PA": 3
+     }
+    },
+    "PVC": {
+     "cases": 200,
+     "accuracy": 0.99,
+     "answered": 0.995,
+     "wrong_answers": 1,
+     "said_wrongly": {
+      "PE": 1
+     }
+    },
+    "calcite": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    },
+    "cellulose": {
+     "cases": 200,
+     "accuracy": 0.935,
+     "answered": 0.945,
+     "wrong_answers": 5,
+     "said_wrongly": {
+      "PU": 3,
+      "ceria": 2
+     }
+    },
+    "epoxy": {
+     "cases": 200,
+     "accuracy": 1.0,
+     "answered": 1.0,
+     "wrong_answers": 0,
+     "said_wrongly": {}
+    }
+   }
+  }
+ ],
+ "gains": [
+  {
+   "channel": "infrared",
+   "gain_over_the_others": 0.04567,
+   "ci": [
+    0.02133,
+    0.0814
+   ],
+   "cases": 3000
+  },
+  {
+   "channel": "raman",
+   "gain_over_the_others": 0.10929,
+   "ci": [
+    0.08993,
+    0.16857
+   ],
+   "cases": 2800
+  },
+  {
+   "channel": "reflectance",
+   "gain_over_the_others": 0.00167,
+   "ci": [
+    -0.00667,
+    0.02667
+   ],
+   "cases": 1200
+  },
+  {
+   "channel": "dsc",
+   "gain_over_the_others": 0.00625,
+   "ci": [
+    0.0,
+    0.025
+   ],
+   "cases": 1600
+  }
+ ],
+ "note": "Cases are assembled from different specimens of the same material, one record per channel, all from held-out sources.",
+ "corpus": "37708 split records, deb2dd27fcc7"
+}

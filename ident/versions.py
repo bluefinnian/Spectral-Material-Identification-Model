@@ -1,7 +1,7 @@
-"""What corpus version 6 changed: python -m ident.versions
+"""What corpus version 7 changed: python -m ident.versions
 
-The identifier as it was delivered on version 5 (its held-out predictions are kept in results/version5/) against the one trained on version 6, on the same held-out records:
-the ones whose material both know. An answer needs the model to be sure and the library search to name the same material. Labels are version 6's. TGA has no fixed held-out
+The identifier as it was delivered on version 6 (its held-out predictions are kept in results/version6/) against the one trained on version 7, on the same held-out records:
+the ones whose material both know. An answer needs the model to be sure and the library search to name the same material. Labels are version 7's. TGA has no fixed held-out
 sources and is left out. The records of materials neither may name show how often each gives them a wrong name.
 """
 import numpy as np, pandas as pd
@@ -12,7 +12,7 @@ from .channels import cluster_ci
 
 
 def run(name, seed=0):
-    a = pd.read_csv(ROOT / f"results/version5/pred_{name}.csv").set_index("record_id")
+    a = pd.read_csv(ROOT / f"results/version6/pred_{name}.csv").set_index("record_id")
     b = pd.read_csv(ROOT / f"results/pred_{name}_seed{seed}.csv").set_index("record_id")
     j = a.join(b, rsuffix="_new", how="inner")
     for s in ("", "_new"):

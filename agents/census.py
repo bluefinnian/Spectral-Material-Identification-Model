@@ -116,7 +116,7 @@ def main():
     g = new.groupby("material_label")
     t = pd.DataFrame({"records": g.size(), "sources": g.source_id.nunique(), "measurement types": g.measurement_type.agg(lambda s: ", ".join(sorted(set(s))))}).sort_values("records", ascending=False)
     one = t.index[t.sources == 1]
-    L += ["## Classes added in version 6", "", f"{len(t)} of the {len(MORE)} new classes have records: {len(new):,} in all. {len(one)} of them rest on a single source, so they can't be tested on another laboratory: a tool may list them but has not shown that it recognises them.", "",
+    L += ["## Classes added since version 6", "", f"{len(t)} of the {len(MORE)} new classes have records: {len(new):,} in all. {len(one)} of them rest on a single source, so they can't be tested on another laboratory: a tool may list them but has not shown that it recognises them.", "",
           md(t, True), "", *([f"No record yet: {', '.join(sorted(set(MORE) - set(t.index)))}.", ""] if set(MORE) - set(t.index) else [])]
 
     L += ["## Real mixtures", "", f"{n(mix)} measured records are of real mixtures, on {mix.sample_id.nunique():,} specimens. By kind:", "",

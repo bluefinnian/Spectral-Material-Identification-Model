@@ -1,28 +1,90 @@
 {
  "per_channel": {
   "infrared": {
+   "on_file": [
+    {
+     "name": "PETG",
+     "formula": "",
+     "likeness": 0.609,
+     "laboratory": "uftir_tamu"
+    },
+    {
+     "name": "hornblende",
+     "formula": "",
+     "likeness": 0.605,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "barite",
+     "formula": "BaSO4",
+     "likeness": 0.594,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "augite",
+     "formula": "(CaxMgyFez)(Mgy1Fez1)Si2O6",
+     "likeness": 0.58,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "cristobalite",
+     "formula": "SiO2",
+     "likeness": 0.566,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "fluorite",
+     "formula": "CaF2",
+     "likeness": 0.556,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "malachite",
+     "formula": "Cu2(CO3)(OH)2",
+     "likeness": 0.539,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "Polyethylene terephthalate or polyester (PET/PEST)",
+     "formula": "",
+     "likeness": 0.538,
+     "laboratory": "os_davidson"
+    },
+    {
+     "name": "corundum",
+     "formula": "Al2O3",
+     "likeness": 0.538,
+     "laboratory": "os_moore"
+    },
+    {
+     "name": "cacl solid loudwolf",
+     "formula": "",
+     "likeness": 0.533,
+     "laboratory": "os_moore"
+    }
+   ],
    "answer": "ABSTAIN",
-   "reason": "the model says PMMA and the library search says PU",
+   "reason": "2 materials stay possible",
    "ranked": [
     [
-     "PMMA",
-     0.348
+     "wood",
+     0.447
     ],
     [
      "ABS",
-     0.123
+     0.328
+    ],
+    [
+     "PU",
+     0.041
     ],
     [
      "PBAT",
-     0.114
+     0.031
     ],
     [
-     "PS",
-     0.099
-    ],
-    [
-     "cellulose",
-     0.068
+     "PMMA",
+     0.028
     ]
    ],
    "library_search": [
@@ -31,12 +93,12 @@
      0.63
     ],
     [
-     "EVA",
-     0.57
+     "acrylic coating",
+     0.581
     ],
     [
-     "PS",
-     0.539
+     "EVA",
+     0.57
     ]
    ],
    "nearest_record": "pmc_7428285:96faaaf1af02e9275b57",
@@ -153,31 +215,15 @@
       "signal_share": 0.29,
       "interval_90": [
        0.0,
-       0.93
+       0.94
       ]
      },
      {
       "component": "PA",
-      "signal_share": 0.13,
-      "interval_90": [
-       0.0,
-       0.82
-      ]
-     },
-     {
-      "component": "PMMA",
       "signal_share": 0.11,
       "interval_90": [
        0.0,
        0.8
-      ]
-     },
-     {
-      "component": "PU",
-      "signal_share": 0.1,
-      "interval_90": [
-       0.0,
-       0.79
       ]
      }
     ],
@@ -187,27 +233,27 @@
   },
   "tga": {
    "answer": "ABSTAIN",
-   "reason": "5 materials stay possible",
+   "reason": "8 materials stay possible",
    "ranked": [
     [
      "PA",
-     0.398
+     0.309
     ],
     [
      "PP",
-     0.197
+     0.176
     ],
     [
      "PS",
-     0.112
+     0.103
     ],
     [
      "PU",
-     0.104
+     0.075
     ],
     [
-     "PE",
-     0.072
+     "cellulose",
+     0.075
     ]
    ],
    "library_search": [
@@ -217,7 +263,7 @@
     ],
     [
      "PP",
-     0.983
+     0.986
     ],
     [
      "PS",
@@ -259,40 +305,51 @@
    "notes": "Thin method: see the record count in the card."
   }
  },
- "corpus": "32017 split records, 06f0f0da2b42",
+ "corpus": "42741 split records, ccb0bbbfeeb0",
  "status": "ABSTAIN",
  "answer": "ABSTAIN",
  "ranked": [
   [
-   "PS",
-   0.321
-  ],
-  [
-   "PMMA",
-   0.22
-  ],
-  [
-   "cellulose",
-   0.092
-  ],
-  [
-   "ABS",
-   0.063
+   "PP",
+   0.142
   ],
   [
    "PU",
-   0.062
+   0.119
+  ],
+  [
+   "ABS",
+   0.1
+  ],
+  [
+   "PS",
+   0.096
+  ],
+  [
+   "wood",
+   0.086
   ]
  ],
  "reason": "no single measurement names a material, so the combination does not either",
+ "leading": "PP",
+ "stance": {
+  "infrared": [
+   "contradicts",
+   "wood"
+  ],
+  "tga": [
+   "leans elsewhere",
+   "PA"
+  ]
+ },
  "next": [
   {
    "measure": "Raman",
-   "why": "estimated chance that the right material then comes first: 77%"
+   "why": "estimated chance that the right material then comes first: 59%"
   },
   {
    "measure": "DSC, heating run",
-   "why": "estimated chance that the right material then comes first: 36%"
+   "why": "estimated chance that the right material then comes first: 19%"
   }
  ]
 }

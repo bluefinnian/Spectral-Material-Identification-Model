@@ -1,90 +1,82 @@
 {
  "family": "13C",
  "rows": "all",
- "library_spectra": 38289,
- "library_molecules": 27694,
+ "library_spectra": 53852,
+ "library_molecules": 34285,
  "search_score": "overlap",
  "search_scores_on_dev": {
-  "overlap": 0.8712087912087912
+  "overlap": 0.870635795663359
  },
  "dev_queries": 6000,
- "dev_queries_in_library": 4550,
- "dev_groups": 3163,
+ "dev_queries_in_library": 2721,
+ "dev_groups": 2658,
  "limits": {
-  "search": 0.8934639692306519,
-  "model": 0.39788862466915625
+  "search": 0.898283064365387,
+  "model": 0.4292996856199056
  },
  "search": {
-  "records": 4512,
-  "molecules": 1818,
-  "groups": 1609,
-  "accuracy": 0.8388741134751773,
+  "records": 4618,
+  "molecules": 2331,
+  "groups": 1587,
+  "accuracy": 0.8614118666089217,
   "accuracy_ci": [
-   0.7746909204690597,
-   0.8931708197439018
+   0.8182569932333495,
+   0.8956971055056526
   ],
-  "mean_over_groups": 0.8668785069526983,
-  "answered": 0.7839095744680851,
-  "right_when_answered": 0.9570257280180944,
-  "not_in_library": 1488,
-  "abstained_on_them": 0.9428763440860215,
-  "all_answers": 3622,
-  "all_answers_right": 0.9345665378244064,
-  "in_first_five": 0.8820921985815603,
-  "dev_accuracy": 0.8712087912087912,
+  "mean_over_groups": 0.8740940671117331,
+  "answered": 0.8096578605456908,
+  "right_when_answered": 0.9572078095747526,
+  "not_in_library": 1382,
+  "abstained_on_them": 0.9450072358900145,
+  "all_answers": 3815,
+  "all_answers_right": 0.9381389252948886,
+  "in_first_five": 0.900606323083586,
+  "dev_accuracy": 0.870635795663359,
   "by_group": {
-   "nmrshiftdb2/Heinz Kolshorn": [
-    0.969,
-    65
-   ],
    "nmrshiftdb2/Nadine Schenk": [
-    0.866,
-    82
+    0.871,
+    62
    ],
    "nmrshiftdb2/bulkload bulkload": [
-    0.27,
-    233
+    0.406,
+    160
    ],
    "nmrshiftdb2/dkfz dkfz": [
-    0.697,
-    409
+    0.696,
+    293
    ]
   }
  },
  "model": {
-  "records": 4512,
-  "molecules": 1818,
-  "groups": 1609,
-  "accuracy": 0.863031914893617,
+  "records": 4618,
+  "molecules": 2331,
+  "groups": 1587,
+  "accuracy": 0.8746210480727588,
   "accuracy_ci": [
-   0.8018065115975598,
-   0.9136343672612655
+   0.8341300960128989,
+   0.9065233509761463
   ],
-  "mean_over_groups": 0.8869161515497656,
-  "answered": 0.8470744680851063,
-  "right_when_answered": 0.967556253270539,
-  "not_in_library": 1488,
-  "abstained_on_them": 0.9543010752688172,
-  "all_answers": 3890,
-  "all_answers_right": 0.950642673521851,
-  "in_first_five": 0.8962765957446809,
-  "dev_accuracy": 0.8898901098901099,
+  "mean_over_groups": 0.8834456653929103,
+  "answered": 0.8726721524469467,
+  "right_when_answered": 0.9615384615384616,
+  "not_in_library": 1382,
+  "abstained_on_them": 0.9421128798842258,
+  "all_answers": 4110,
+  "all_answers_right": 0.9428223844282239,
+  "in_first_five": 0.9114335210047639,
+  "dev_accuracy": 0.8886438809261301,
   "by_group": {
-   "nmrshiftdb2/Heinz Kolshorn": [
-    0.985,
-    65
-   ],
    "nmrshiftdb2/Nadine Schenk": [
-    0.915,
-    82
+    0.903,
+    62
    ],
    "nmrshiftdb2/bulkload bulkload": [
-    0.309,
-    233
+    0.438,
+    160
    ],
    "nmrshiftdb2/dkfz dkfz": [
-    0.743,
-    409
+    0.734,
+    293
    ]
   }
  },

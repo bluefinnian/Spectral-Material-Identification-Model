@@ -1,66 +1,66 @@
 {
  "family": "1H",
  "rows": "all",
- "library_spectra": 25911,
- "library_molecules": 14274,
+ "library_spectra": 45234,
+ "library_molecules": 22620,
  "search_score": "overlap",
  "search_scores_on_dev": {
-  "overlap": 0.7490415806546742
+  "overlap": 0.745503355704698
  },
  "dev_queries": 6000,
- "dev_queries_in_library": 3391,
- "dev_groups": 2555,
+ "dev_queries_in_library": 3725,
+ "dev_groups": 3596,
  "limits": {
   "search": Infinity,
-  "model": 0.7893561910792497
+  "model": 0.7892078354778339
  },
  "search": {
-  "records": 4762,
-  "molecules": 1598,
-  "groups": 2019,
-  "accuracy": 0.7137757244855103,
+  "records": 4890,
+  "molecules": 2254,
+  "groups": 1904,
+  "accuracy": 0.7179959100204499,
   "accuracy_ci": [
-   0.6581086091836476,
-   0.756407854404578
+   0.6747027058336287,
+   0.7487648182347241
   ],
-  "mean_over_groups": 0.7248445404782404,
+  "mean_over_groups": 0.7233147566087511,
   "answered": 0.0,
   "right_when_answered": null,
-  "not_in_library": 1238,
+  "not_in_library": 1110,
   "abstained_on_them": 1.0,
   "all_answers": 0,
   "all_answers_right": null,
-  "in_first_five": 0.8063838723225536,
-  "dev_accuracy": 0.7490415806546742,
+  "in_first_five": 0.8067484662576687,
+  "dev_accuracy": 0.745503355704698,
   "by_group": {
    "nmrshiftdb2/bulkload bulkload": [
-    0.201,
-    224
+    0.286,
+    199
    ]
   }
  },
  "model": {
-  "records": 4762,
-  "molecules": 1598,
-  "groups": 2019,
-  "accuracy": 0.7381352372952541,
+  "records": 4890,
+  "molecules": 2254,
+  "groups": 1904,
+  "accuracy": 0.7390593047034765,
   "accuracy_ci": [
-   0.6798158883036912,
-   0.7804272826530119
+   0.6939196705163013,
+   0.7708872719128138
   ],
-  "mean_over_groups": 0.7527462390685536,
-  "answered": 0.6045779084418311,
-  "right_when_answered": 0.9586662035428969,
-  "not_in_library": 1238,
-  "abstained_on_them": 0.9781906300484653,
-  "all_answers": 2906,
-  "all_answers_right": 0.9497591190640055,
-  "in_first_five": 0.8257034859302814,
-  "dev_accuracy": 0.7732232379828959,
+  "mean_over_groups": 0.746613587576749,
+  "answered": 0.601840490797546,
+  "right_when_answered": 0.9599048589874278,
+  "not_in_library": 1110,
+  "abstained_on_them": 0.9621621621621622,
+  "all_answers": 2985,
+  "all_answers_right": 0.9463986599664992,
+  "in_first_five": 0.8229038854805726,
+  "dev_accuracy": 0.7667114093959732,
   "by_group": {
    "nmrshiftdb2/bulkload bulkload": [
-    0.21,
-    224
+    0.291,
+    199
    ]
   }
  },

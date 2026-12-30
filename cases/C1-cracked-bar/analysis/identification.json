@@ -6,22 +6,22 @@
    "ranked": [
     [
      "PC",
-     0.998
+     0.999
     ],
     [
-     "PET",
+     "silicone",
      0.0
     ],
     [
-     "silk",
+     "PTFE",
      0.0
     ],
     [
-     "ABS",
+     "epoxy",
      0.0
     ],
     [
-     "talc",
+     "keratin (wool, hair, feather)",
      0.0
     ]
    ],
@@ -31,12 +31,12 @@
      0.983
     ],
     [
-     "PET",
-     0.425
+     "epoxy",
+     0.553
     ],
     [
-     "PP",
-     0.405
+     "PU",
+     0.529
     ]
    ],
    "nearest_record": "treat_polymers:d89674f258aa12cd1969",
@@ -150,9 +150,9 @@
     "components": [
      {
       "component": "PC",
-      "signal_share": 0.84,
+      "signal_share": 0.82,
       "interval_90": [
-       0.55,
+       0.54,
        1.0
       ]
      }
@@ -162,30 +162,37 @@
    }
   }
  },
- "corpus": "32017 split records, 06f0f0da2b42",
+ "corpus": "42741 split records, ccb0bbbfeeb0",
  "answer": "PC",
  "ranked": [
   [
    "PC",
-   0.998
+   0.999
   ],
   [
-   "PET",
+   "silicone",
    0.0
   ],
   [
-   "silk",
+   "PTFE",
    0.0
   ],
   [
-   "ABS",
+   "epoxy",
    0.0
   ],
   [
-   "talc",
+   "keratin (wool, hair, feather)",
    0.0
   ]
  ],
  "status": "ANSWER",
+ "leading": "PC",
+ "stance": {
+  "infrared": [
+   "supports",
+   "PC"
+  ]
+ },
  "next": []
 }

@@ -1,6 +1,6 @@
 {
  "channel": "reflectance",
- "dev_records": 1804,
+ "dev_records": 2053,
  "test_records": 1400,
  "calibration": {
   "basis": "each dev source predicted by a model that did not see it",
@@ -8,12 +8,12 @@
   "groups": 2,
   "alpha_set": 0.1,
   "alpha_novel": 0.05,
-  "t_search": 3.30337,
-  "t_model": 0.18413,
+  "t_search": 4.11531,
+  "t_model": 0.26404,
   "novel": 0.08147,
   "q": {
-   "search": 0.8354,
-   "model": 0.85023
+   "search": 0.84769,
+   "model": 0.88846
   }
  },
  "dev_out_of_source": {
@@ -45,28 +45,28 @@
    }
   },
   "model": {
-   "accuracy": 0.43145,
+   "accuracy": 0.43919,
    "accuracy_ci": [
-    0.28295,
-    0.61159
+    0.29416,
+    0.62288
    ],
-   "class_recall": 0.19721,
+   "class_recall": 0.201,
    "class_recall_ci": [
-    0.19166,
-    0.32942
+    0.19802,
+    0.33415
    ],
-   "source_mean": 0.35938,
+   "source_mean": 0.43394,
    "records": 1291,
    "specimens": 52,
    "sources": 2,
    "classes": 5,
    "by_source": {
     "ramses_vib": [
-     0.28571,
+     0.42857,
      14
     ],
     "refl_vnir_mp": [
-     0.43305,
+     0.43931,
      1277
     ]
    }
@@ -74,24 +74,24 @@
  },
  "within": {
   "search": {
-   "accuracy": 0.96826,
+   "accuracy": 0.96938,
    "accuracy_ci": [
-    0.90683,
-    0.99836
+    0.90845,
+    0.99942
    ],
-   "class_recall": 0.96255,
+   "class_recall": 0.96351,
    "class_recall_ci": [
-    0.86447,
-    0.99805
+    0.86701,
+    0.99894
    ],
-   "source_mean": 0.7714,
+   "source_mean": 0.84283,
    "records": 1796,
    "specimens": 62,
    "sources": 2,
    "classes": 5,
    "by_source": {
     "ramses_vib": [
-     0.57143,
+     0.71429,
      14
     ],
     "refl_vnir_mp": [
@@ -101,28 +101,28 @@
    }
   },
   "model": {
-   "accuracy": 0.99443,
+   "accuracy": 0.99777,
    "accuracy_ci": [
-    0.98888,
-    0.99847
+    0.99513,
+    0.99951
    ],
-   "class_recall": 0.99379,
+   "class_recall": 0.99785,
    "class_recall_ci": [
-    0.98345,
-    0.99834
+    0.99338,
+    0.99969
    ],
-   "source_mean": 0.78459,
+   "source_mean": 0.85714,
    "records": 1796,
    "specimens": 62,
    "sources": 2,
    "classes": 5,
    "by_source": {
     "ramses_vib": [
-     0.57143,
+     0.71429,
      14
     ],
     "refl_vnir_mp": [
-     0.99776,
+     1.0,
      1782
     ]
    }
@@ -130,21 +130,21 @@
  },
  "held_out": {
   "search": {
-   "accuracy": 0.7619,
+   "accuracy": 0.63366,
    "accuracy_ci": [
-    0.61905,
-    0.88636
+    0.53152,
+    0.72922
    ],
-   "class_recall": 0.67694,
+   "class_recall": 0.65771,
    "class_recall_ci": [
-    0.51786,
-    0.90375
+    0.50908,
+    0.83918
    ],
-   "source_mean": 0.77137,
-   "records": 42,
-   "specimens": 38,
+   "source_mean": 0.72778,
+   "records": 101,
+   "specimens": 79,
    "sources": 3,
-   "classes": 6,
+   "classes": 7,
    "by_source": {
     "refl_mixtures": [
      0.75,
@@ -155,65 +155,75 @@
      12
     ],
     "usgs_splib07": [
-     0.73077,
-     26
+     0.6,
+     85
     ]
    },
-   "ece": 0.33787,
+   "ece": 0.23298,
    "reliability": [
     [
-     0.31373,
-     0.33333,
-     6
+     0.20051,
+     0.09091,
+     11
     ],
     [
-     0.34757,
-     0.33333,
-     6
+     0.24401,
+     0.3,
+     10
     ],
     [
-     0.3822,
+     0.30626,
+     0.3,
+     10
+    ],
+    [
+     0.35965,
+     0.4,
+     10
+    ],
+    [
+     0.39531,
+     0.6,
+     10
+    ],
+    [
+     0.42803,
      0.8,
-     5
+     10
     ],
     [
-     0.40084,
-     0.8,
-     5
-    ],
-    [
-     0.42341,
+     0.45983,
      1.0,
-     5
+     10
     ],
     [
-     0.45117,
-     1.0,
-     5
+     0.49847,
+     0.9,
+     10
     ],
     [
-     0.48723,
+     0.62902,
      1.0,
-     5
+     10
     ],
     [
-     0.65768,
+     0.7594,
      1.0,
-     5
+     10
     ]
    ],
    "abstain": {
-    "answered": 0.14286,
+    "answered": 0.25743,
     "answered_ci": [
-     0.04649,
-     0.26829
+     0.17922,
+     0.34343
     ],
-    "right_when_answered": 1.0,
+    "right_when_answered": 0.96154,
     "right_when_answered_ci": [
-     1.0,
+     0.88462,
      1.0
     ],
-    "answered_records": 6,
+    "answered_records": 26,
     "unseen": {
      "PA": {
       "records": 8,
@@ -236,9 +246,9 @@
      "calcite": {
       "records": 26,
       "specimens": 18,
-      "abstained": 1.0,
+      "abstained": 0.96154,
       "ci": [
-       1.0,
+       0.88,
        1.0
       ]
      },
@@ -251,22 +261,13 @@
        NaN
       ]
      },
-     "iron oxide": {
-      "records": 59,
-      "specimens": 41,
-      "abstained": 0.94915,
-      "ci": [
-       0.89281,
-       1.0
-      ]
-     },
      "other crystalline": {
       "records": 1226,
       "specimens": 790,
-      "abstained": 0.94454,
+      "abstained": 0.8801,
       "ci": [
-       0.92856,
-       0.95949
+       0.85913,
+       0.89891
       ]
      },
      "other polymer": {
@@ -281,9 +282,9 @@
      "quartz": {
       "records": 8,
       "specimens": 7,
-      "abstained": 1.0,
+      "abstained": 0.75,
       "ci": [
-       1.0,
+       0.5,
        1.0
       ]
      },
@@ -316,127 +317,137 @@
     },
     {
      "alpha": 0.02,
-     "answered": 0.02381,
+     "answered": 0.0297,
      "right": 1.0,
-     "unseen_abstained": 1.0
+     "unseen_abstained": 0.99538
     },
     {
      "alpha": 0.05,
-     "answered": 0.02381,
+     "answered": 0.0297,
      "right": 1.0,
-     "unseen_abstained": 1.0
+     "unseen_abstained": 0.99538
     },
     {
      "alpha": 0.1,
-     "answered": 0.14286,
-     "right": 1.0,
-     "unseen_abstained": 0.94551
+     "answered": 0.25743,
+     "right": 0.96154,
+     "unseen_abstained": 0.88222
     },
     {
      "alpha": 0.15,
-     "answered": 0.14286,
-     "right": 1.0,
-     "unseen_abstained": 0.8704
+     "answered": 0.25743,
+     "right": 0.96154,
+     "unseen_abstained": 0.86836
     },
     {
      "alpha": 0.2,
-     "answered": 0.21429,
-     "right": 1.0,
-     "unseen_abstained": 0.67599
+     "answered": 0.31683,
+     "right": 0.90625,
+     "unseen_abstained": 0.81139
     },
     {
      "alpha": 0.3,
-     "answered": 0.21429,
-     "right": 1.0,
-     "unseen_abstained": 0.58763
+     "answered": 0.34653,
+     "right": 0.88571,
+     "unseen_abstained": 0.77059
     }
    ]
   },
   "model": {
-   "accuracy": 0.69048,
+   "accuracy": 0.55446,
    "accuracy_ci": [
-    0.54739,
-    0.82609
+    0.45942,
+    0.65957
    ],
-   "class_recall": 0.67997,
+   "class_recall": 0.63475,
    "class_recall_ci": [
-    0.51772,
-    0.89656
+    0.48184,
+    0.80615
    ],
-   "source_mean": 0.81838,
-   "records": 42,
-   "specimens": 38,
+   "source_mean": 0.77582,
+   "records": 101,
+   "specimens": 79,
    "sources": 3,
-   "classes": 6,
+   "classes": 7,
    "by_source": {
     "refl_mixtures": [
      1.0,
      4
     ],
     "refl_soil_mp": [
-     0.91667,
+     0.83333,
      12
     ],
     "usgs_splib07": [
-     0.53846,
-     26
+     0.49412,
+     85
     ]
    },
-   "ece": 0.47434,
+   "ece": 0.30475,
    "reliability": [
     [
-     0.21122,
-     0.66667,
-     6
+     0.18802,
+     0.27273,
+     11
     ],
     [
-     0.24225,
+     0.21487,
+     0.2,
+     10
+    ],
+    [
+     0.23389,
      0.0,
-     6
+     10
     ],
     [
-     0.27168,
+     0.2711,
      0.4,
-     5
+     10
     ],
     [
-     0.28573,
-     0.6,
-     5
+     0.30274,
+     0.7,
+     10
     ],
     [
-     0.29672,
+     0.3231,
+     0.3,
+     10
+    ],
+    [
+     0.34697,
+     0.9,
+     10
+    ],
+    [
+     0.37005,
+     0.8,
+     10
+    ],
+    [
+     0.38738,
      1.0,
-     5
+     10
     ],
     [
-     0.32081,
+     0.40881,
      1.0,
-     5
-    ],
-    [
-     0.32767,
-     1.0,
-     5
-    ],
-    [
-     0.35017,
-     1.0,
-     5
+     10
     ]
    ],
    "abstain": {
-    "answered": 0.40476,
+    "answered": 0.12871,
     "answered_ci": [
-     0.23796,
-     0.56818
+     0.05825,
+     0.21361
     ],
-    "right_when_answered": 0.94118,
+    "right_when_answered": 1.0,
     "right_when_answered_ci": [
-     0.8125,
+     1.0,
      1.0
     ],
-    "answered_records": 17,
+    "answered_records": 13,
     "unseen": {
      "PA": {
       "records": 8,
@@ -474,39 +485,30 @@
        NaN
       ]
      },
-     "iron oxide": {
-      "records": 59,
-      "specimens": 41,
+     "other crystalline": {
+      "records": 1226,
+      "specimens": 790,
+      "abstained": 0.98777,
+      "ci": [
+       0.97917,
+       0.99443
+      ]
+     },
+     "other polymer": {
+      "records": 8,
+      "specimens": 8,
       "abstained": 1.0,
       "ci": [
        1.0,
        1.0
       ]
      },
-     "other crystalline": {
-      "records": 1226,
-      "specimens": 790,
-      "abstained": 0.97716,
-      "ci": [
-       0.96621,
-       0.9862
-      ]
-     },
-     "other polymer": {
-      "records": 8,
-      "specimens": 8,
-      "abstained": 0.875,
-      "ci": [
-       0.625,
-       1.0
-      ]
-     },
      "quartz": {
       "records": 8,
       "specimens": 7,
-      "abstained": 0.875,
+      "abstained": 1.0,
       "ci": [
-       0.57143,
+       1.0,
        1.0
       ]
      },
@@ -522,9 +524,9 @@
      "talc": {
       "records": 15,
       "specimens": 10,
-      "abstained": 0.93333,
+      "abstained": 1.0,
       "ci": [
-       0.76912,
+       1.0,
        1.0
       ]
      }
@@ -533,45 +535,45 @@
    "curve": [
     {
      "alpha": 0.01,
-     "answered": 0.0,
-     "right": NaN,
-     "unseen_abstained": 1.0
+     "answered": 0.0099,
+     "right": 1.0,
+     "unseen_abstained": 0.99846
     },
     {
      "alpha": 0.02,
-     "answered": 0.0,
-     "right": NaN,
-     "unseen_abstained": 1.0
+     "answered": 0.0099,
+     "right": 1.0,
+     "unseen_abstained": 0.99692
     },
     {
      "alpha": 0.05,
-     "answered": 0.0,
-     "right": NaN,
-     "unseen_abstained": 1.0
+     "answered": 0.0198,
+     "right": 1.0,
+     "unseen_abstained": 0.99461
     },
     {
      "alpha": 0.1,
-     "answered": 0.40476,
-     "right": 0.94118,
-     "unseen_abstained": 0.97717
+     "answered": 0.12871,
+     "right": 1.0,
+     "unseen_abstained": 0.98845
     },
     {
      "alpha": 0.15,
-     "answered": 0.42857,
-     "right": 0.94444,
-     "unseen_abstained": 0.95066
+     "answered": 0.12871,
+     "right": 1.0,
+     "unseen_abstained": 0.98691
     },
     {
      "alpha": 0.2,
-     "answered": 0.61905,
-     "right": 0.84615,
-     "unseen_abstained": 0.88733
+     "answered": 0.40594,
+     "right": 0.87805,
+     "unseen_abstained": 0.903
     },
     {
      "alpha": 0.3,
-     "answered": 0.80952,
-     "right": 0.73529,
-     "unseen_abstained": 0.5081
+     "answered": 0.58416,
+     "right": 0.74576,
+     "unseen_abstained": 0.83834
     }
    ]
   }
@@ -582,22 +584,69 @@
   "PET",
   "PP",
   "PS",
-  "PVC"
+  "PVC",
+  "iron oxide"
  ],
  "model_minus_search": {
-  "difference": -0.07143,
+  "difference": -0.07921,
   "ci": [
-   -0.21442,
-   0.06981
+   -0.14707,
+   -0.00971
   ]
  },
  "confusions": [
+  {
+   "true": "iron oxide",
+   "called": "PE",
+   "records": 19,
+   "specimens": 16,
+   "sources": [
+    "usgs_splib07"
+   ]
+  },
   {
    "true": "PE",
    "called": "PVC",
    "records": 9,
    "specimens": 9,
    "sources": [
+    "usgs_splib07"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "PVC",
+   "records": 4,
+   "specimens": 4,
+   "sources": [
+    "usgs_splib07"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "ABS",
+   "records": 3,
+   "specimens": 3,
+   "sources": [
+    "usgs_splib07"
+   ]
+  },
+  {
+   "true": "iron oxide",
+   "called": "PET",
+   "records": 3,
+   "specimens": 3,
+   "sources": [
+    "usgs_splib07"
+   ]
+  },
+  {
+   "true": "PET",
+   "called": "PVC",
+   "records": 2,
+   "specimens": 2,
+   "sources": [
+    "refl_soil_mp",
     "usgs_splib07"
    ]
   },
@@ -612,17 +661,17 @@
    ]
   },
   {
-   "true": "ABS",
-   "called": "PE",
-   "records": 1,
-   "specimens": 1,
+   "true": "iron oxide",
+   "called": "PP",
+   "records": 2,
+   "specimens": 2,
    "sources": [
     "usgs_splib07"
    ]
   },
   {
-   "true": "PET",
-   "called": "PVC",
+   "true": "ABS",
+   "called": "PE",
    "records": 1,
    "specimens": 1,
    "sources": [
@@ -632,75 +681,91 @@
  ],
  "leaked": {
   "search": {
-   "accuracy": 0.98365,
+   "accuracy": 0.98966,
    "accuracy_ci": [
-    0.96593,
-    0.99498
+    0.97707,
+    0.99785
    ],
-   "class_recall": 0.90182,
+   "class_recall": 0.85903,
    "class_recall_ci": [
-    0.81488,
-    0.96347
+    0.7817,
+    0.99444
    ],
-   "source_mean": 0.94828,
-   "records": 367,
-   "specimens": 79,
-   "sources": 4,
-   "classes": 10,
+   "source_mean": 0.90238,
+   "records": 387,
+   "specimens": 89,
+   "sources": 6,
+   "classes": 12,
    "by_source": {
-    "ramses_vib": [
+    "mars_salts": [
      1.0,
      1
+    ],
+    "ramses_vib": [
+     0.5,
+     2
     ],
     "refl_mixtures": [
      1.0,
      1
     ],
+    "refl_soil_mp": [
+     1.0,
+     3
+    ],
     "refl_vnir_mp": [
      1.0,
-     336
+     345
     ],
     "usgs_splib07": [
-     0.7931,
-     29
+     0.91429,
+     35
     ]
    }
   },
   "model": {
-   "accuracy": 0.98638,
+   "accuracy": 0.9845,
    "accuracy_ci": [
-    0.97207,
-    0.99721
+    0.96941,
+    0.99537
    ],
-   "class_recall": 0.91091,
+   "class_recall": 0.84792,
    "class_recall_ci": [
-    0.8275,
-    0.97145
+    0.76667,
+    0.98462
    ],
-   "source_mean": 0.9569,
-   "records": 367,
-   "specimens": 79,
-   "sources": 4,
-   "classes": 10,
+   "source_mean": 0.89286,
+   "records": 387,
+   "specimens": 89,
+   "sources": 6,
+   "classes": 12,
    "by_source": {
-    "ramses_vib": [
+    "mars_salts": [
      1.0,
      1
+    ],
+    "ramses_vib": [
+     0.5,
+     2
     ],
     "refl_mixtures": [
      1.0,
      1
     ],
+    "refl_soil_mp": [
+     1.0,
+     3
+    ],
     "refl_vnir_mp": [
      1.0,
-     336
+     345
     ],
     "usgs_splib07": [
-     0.82759,
-     29
+     0.85714,
+     35
     ]
    }
   }
  },
- "corpus": "37708 split records, deb2dd27fcc7"
+ "corpus": "42741 split records, ccb0bbbfeeb0"
 }

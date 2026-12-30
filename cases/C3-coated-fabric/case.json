@@ -24,5 +24,5 @@
   }
  ],
  "if_undecided": "Take an infrared spectrum of the uncoated back or of a scraped, washed fibre, because a coating hides the fabric under it. Run DSC on a heating ramp: a melting point would separate PET from polypropylene. Ask for the load and the history.",
- "known_outcome": "The fabric is PET with a lignin coating (doi:10.1021/acsomega.6c00738). The tool was never taught lignin or coated fabrics, so silence is the right answer."
+ "known_outcome": "The fabric is PET with a lignin coating (doi:10.1021/acsomega.6c00738). The tool was never taught a fabric under a coating, so silence is the right answer."
 }

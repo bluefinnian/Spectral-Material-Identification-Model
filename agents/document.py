@@ -8,7 +8,7 @@ import pandas as pd
 from .harvest import OUT, RAW, ROOT, SCHEMA
 from .registry import SOURCES
 from .version4 import NOT_STATED  # also adds the sources of version 4
-from . import gaps6, handover, version5, version6  # noqa: F401  adds the sources of versions 5 and 6
+from . import gaps6, handover, version5, version6, version7  # noqa: F401  adds the sources of versions 5 to 7
 
 LIC = ROOT / "data/licences"
 COD_QUOTE = "All data in the {} and the database itself are dedicated to the public domain and licensed under the CC0 License ."
@@ -63,6 +63,22 @@ def quote(sid, s):
     return s.get("quote", "see " + s["url"]), "publication"
 
 
+def credits():
+    """Who made each set: the attribution that CC BY asks for."""
+    more = json.loads((ROOT / "data/credits.json").read_text())
+    L = ["", "## Credits", "", "Authors, title, address and licence of every set used. We changed all of them in the same way: read into one common format, long curves thinned, material labels added; no author has endorsed this work.", "",
+         "| source_id | authors | title | link | licence |", "|" + "---|" * 5]
+    clean = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", str(t))).replace("|", "/").strip()  # noqa: E731
+    for sid, s in SOURCES.items():
+        if s["status"] != "cleared":
+            continue
+        a, t = s.get("authors") or more.get(sid, {}).get("authors"), s.get("title") or more.get(sid, {}).get("title")
+        a = a.split("; ") if isinstance(a, str) else a or []
+        a = [clean(" ".join(x.split(", ", 1)[::-1])) for x in a]
+        L.append(f"| {sid} | {', '.join(a[:8]) + (' et al.' if len(a) > 8 else '') if a else 'see link'} | {clean(t or 'see link')} | {s['url']} | {s['licence_id']} |")
+    return L
+
+
 def sources_md(counts):
     man = pd.DataFrame(map(json.loads, (ROOT / "data/manifest.jsonl").read_text().splitlines()))
     L = ["# Sources", "", f"Generated {dt.date.today()} by `python -m agents.document`. Licence words are copied from the source's own record, saved under "
@@ -80,6 +96,7 @@ def sources_md(counts):
         n = counts.get(sid)
         L.append(f"| {sid} | {s['url']} | {s['licence_id']} | {q.replace('|', '/')} | {where} | {m.retrieved_at.min()[:10] if len(m) else '-'} | {len(m)} | {m.bytes.sum():,} | "
                  f"{n if n else '0, ' + s['note']} | `{ck}` |")
+    L += credits()
     kv = pd.read_csv(ROOT / "data/papers/known_values_papers.csv")
     L += ["", "## Papers read for the table of known values", "", f"{len(kv)} open papers from PubMed Central gave the values read from papers. Only numbers were taken, no text or figures. Each paper's DOI, licence, URL, size and SHA-256 is in "
           "`data/papers/known_values_papers.csv`. By licence: " + ", ".join(f"{k} {v}" for k, v in kv.licence_id.value_counts().items()) + ".", "",

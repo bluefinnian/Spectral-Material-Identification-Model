@@ -4,11 +4,11 @@
    "sources": "dev, one left out in turn",
    "rule": "search",
    "known_records": 1291,
-   "answers_known": 0.0341,
-   "right_when_answered": 0.0,
-   "unfamiliar_records": 0,
-   "abstains_unfamiliar": null,
-   "no_wrong_name_unfamiliar": null
+   "answers_known": 0.0728,
+   "right_when_answered": 0.5319,
+   "unfamiliar_records": 246,
+   "abstains_unfamiliar": 0.9919,
+   "no_wrong_name_unfamiliar": 0.9919
   },
   {
    "sources": "dev, one left out in turn",
@@ -16,9 +16,9 @@
    "known_records": 1291,
    "answers_known": 0.0,
    "right_when_answered": null,
-   "unfamiliar_records": 0,
-   "abstains_unfamiliar": null,
-   "no_wrong_name_unfamiliar": null
+   "unfamiliar_records": 246,
+   "abstains_unfamiliar": 1.0,
+   "no_wrong_name_unfamiliar": 1.0
   },
   {
    "sources": "dev, one left out in turn",
@@ -26,9 +26,9 @@
    "known_records": 1291,
    "answers_known": 0.0,
    "right_when_answered": null,
-   "unfamiliar_records": 0,
-   "abstains_unfamiliar": null,
-   "no_wrong_name_unfamiliar": null
+   "unfamiliar_records": 246,
+   "abstains_unfamiliar": 1.0,
+   "no_wrong_name_unfamiliar": 1.0
   },
   {
    "sources": "dev, one left out in turn",
@@ -36,49 +36,49 @@
    "known_records": 1291,
    "answers_known": 0.0,
    "right_when_answered": null,
-   "unfamiliar_records": 0,
-   "abstains_unfamiliar": null,
-   "no_wrong_name_unfamiliar": null
+   "unfamiliar_records": 246,
+   "abstains_unfamiliar": 1.0,
+   "no_wrong_name_unfamiliar": 1.0
   },
   {
    "sources": "held out",
    "rule": "search",
-   "known_records": 42,
-   "answers_known": 0.1429,
-   "right_when_answered": 1.0,
-   "unfamiliar_records": 1358,
-   "abstains_unfamiliar": 0.9455,
-   "no_wrong_name_unfamiliar": 0.9477
+   "known_records": 101,
+   "answers_known": 0.2574,
+   "right_when_answered": 0.9615,
+   "unfamiliar_records": 1299,
+   "abstains_unfamiliar": 0.8822,
+   "no_wrong_name_unfamiliar": 0.8845
   },
   {
    "sources": "held out",
    "rule": "model",
-   "known_records": 42,
-   "answers_known": 0.4048,
-   "right_when_answered": 0.9412,
-   "unfamiliar_records": 1358,
-   "abstains_unfamiliar": 0.9772,
-   "no_wrong_name_unfamiliar": 0.9779
+   "known_records": 101,
+   "answers_known": 0.1287,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 1299,
+   "abstains_unfamiliar": 0.9885,
+   "no_wrong_name_unfamiliar": 0.9885
   },
   {
    "sources": "held out",
    "rule": "agree",
-   "known_records": 42,
-   "answers_known": 0.4048,
-   "right_when_answered": 0.9412,
-   "unfamiliar_records": 1358,
-   "abstains_unfamiliar": 0.9772,
-   "no_wrong_name_unfamiliar": 0.9779
+   "known_records": 101,
+   "answers_known": 0.1287,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 1299,
+   "abstains_unfamiliar": 0.9885,
+   "no_wrong_name_unfamiliar": 0.9885
   },
   {
    "sources": "held out",
    "rule": "agree, nothing untaught closer",
-   "known_records": 42,
-   "answers_known": 0.4048,
-   "right_when_answered": 0.9412,
-   "unfamiliar_records": 1358,
-   "abstains_unfamiliar": 0.9772,
-   "no_wrong_name_unfamiliar": 0.9779
+   "known_records": 101,
+   "answers_known": 0.1287,
+   "right_when_answered": 1.0,
+   "unfamiliar_records": 1299,
+   "abstains_unfamiliar": 0.9885,
+   "no_wrong_name_unfamiliar": 0.9885
   }
  ],
  "removed_class_abstained": [
@@ -105,6 +105,15 @@
    "records": 5,
    "specimens": 4,
    "search": 1.0,
+   "model": 1.0,
+   "agree": 1.0,
+   "agree, nothing untaught closer": 1.0
+  },
+  {
+   "removed": "iron oxide",
+   "records": 59,
+   "specimens": 41,
+   "search": 0.966,
    "model": 1.0,
    "agree": 1.0,
    "agree, nothing untaught closer": 1.0

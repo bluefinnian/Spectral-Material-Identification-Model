@@ -196,3 +196,11 @@ def test_new_classes_are_taught_only_where_they_were_recognised():
     assert label("raman", ["wood", "diamond"], None).tolist() == ["other polymer", "diamond"]
     assert label("infrared", ["other polymer"], ["wool"]).tolist() == ["keratin (wool, hair, feather)"]
     assert all(set(v) <= set(CANDIDATES[k]) for k, v in TEACH.items() if k in CANDIDATES)
+
+
+def test_repeats_are_thinned_per_specimen():
+    from ident import data
+    source, most = next(iter(data.REPEATS.items()))
+    d = pd.DataFrame(dict(source_id=[source] * (most + 5) + [source] * 2 + ["another"] * 40, sample_id=["a"] * (most + 5) + ["b"] * 2 + ["a"] * 40))
+    k = data.few(d)
+    assert k[:most + 5].sum() == most and k[most + 5:].all()

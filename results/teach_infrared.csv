@@ -1,15 +1,20 @@
 channel,material,records,laboratories,found_model,found_search,found_average_laboratory,laboratories_found,given_this_name,really_it,mostly_called,may_be_named,taught_before_search_without,taught_before_search_with,taught_before_model_without,taught_before_model_with
-infrared,acrylic coating,521,2,0.2879,0.1209,0.5,1,79,0.7848,PMMA,False,0.8459,0.8206,0.8811,0.9
-infrared,clay mineral / raw clay,2,2,0.0,0.0,0.0,0,2,0.0,graphene oxide,False,0.8459,0.8206,0.8811,0.9
-infrared,collagen or gelatin,1,1,0.0,0.0,0.0,0,5,0.0,PHB,False,0.8459,0.8206,0.8811,0.9
-infrared,graphene oxide,13,3,0.6923,0.7692,0.5926,2,39,0.2308,graphene oxide,False,0.8459,0.8206,0.8811,0.9
-infrared,"hydrated cement paste, mortar or concrete",34,3,0.4118,0.2353,0.3077,1,8,0.75,"hydrated cement paste, mortar or concrete",False,0.8459,0.8206,0.8811,0.9
-infrared,hydroxyapatite / calcium phosphate,22,6,0.1818,0.1818,0.5556,3,13,0.3077,PE,False,0.8459,0.8206,0.8811,0.9
-infrared,"keratin (wool, hair, feather)",142,4,0.1197,0.1127,0.7615,3,16,1.0,epoxy,True,0.8459,0.8206,0.8811,0.9
-infrared,lignin,25,4,1.0,1.0,1.0,4,25,1.0,lignin,True,0.8459,0.8206,0.8811,0.9
-infrared,manganese dioxide,22,2,0.0,0.0,0.0,0,4,0.0,PE,False,0.8459,0.8206,0.8811,0.9
-infrared,natural rubber or polyisoprene,2,1,0.0,0.0,0.0,0,1,0.0,PP,False,0.8459,0.8206,0.8811,0.9
-infrared,oil paint,122,2,0.0,0.0,0.0,0,85,0.0,PVC,False,0.8459,0.8206,0.8811,0.9
-infrared,tyre rubber,15,2,0.0,0.0,0.0,0,0,,PVC,False,0.8459,0.8206,0.8811,0.9
-infrared,wax or natural resin,1,1,0.0,0.0,0.0,0,0,,PE,False,0.8459,0.8206,0.8811,0.9
-infrared,wood,372,5,0.8172,0.7285,0.7167,4,243,0.9753,wood,True,0.8459,0.8206,0.8811,0.9
+infrared,acrylic coating,523,3,0.8164,0.2352,0.7189,3,118,0.9831,acrylic coating,True,0.8462,0.8043,0.9027,0.8795
+infrared,alumina,1,1,0.0,0.0,0.0,0,5,0.0,manganese dioxide,False,0.8462,0.8043,0.9027,0.8795
+infrared,bioactive glass,27,2,0.2222,0.6667,0.225,0,19,0.2105,clay mineral / raw clay,False,0.8462,0.8043,0.9027,0.8795
+infrared,biochar,21,5,0.0,0.0,0.0,0,1,0.0,PA,False,0.8462,0.8043,0.9027,0.8795
+infrared,bitumen,1,1,1.0,1.0,1.0,1,1,1.0,bitumen,False,0.8462,0.8043,0.9027,0.8795
+infrared,clay mineral / raw clay,39,4,0.9231,0.8462,0.4931,2,39,0.8462,clay mineral / raw clay,False,0.8462,0.8043,0.9027,0.8795
+infrared,collagen or gelatin,27,3,0.7037,0.5926,0.5556,2,25,0.64,collagen or gelatin,False,0.8462,0.8043,0.9027,0.8795
+infrared,graphene oxide,13,3,0.8462,0.7692,0.6667,2,13,0.7692,graphene oxide,False,0.8462,0.8043,0.9027,0.8795
+infrared,"hydrated cement paste, mortar or concrete",34,3,0.2059,0.2059,0.0897,0,7,0.8571,bioactive glass,False,0.8462,0.8043,0.9027,0.8795
+infrared,hydroxyapatite / calcium phosphate,22,6,0.2273,0.1818,0.6111,4,6,0.6667,hydroxyapatite / calcium phosphate,False,0.8462,0.8043,0.9027,0.8795
+infrared,"keratin (wool, hair, feather)",144,6,0.1389,0.125,0.8422,5,18,1.0,alumina,True,0.8462,0.8043,0.9027,0.8795
+infrared,lignin,26,4,0.9615,0.9615,0.9861,4,25,1.0,lignin,True,0.8462,0.8043,0.9027,0.8795
+infrared,manganese dioxide,22,2,0.0,0.0,0.0,0,3,0.0,PE,False,0.8462,0.8043,0.9027,0.8795
+infrared,natural rubber or polyisoprene,2,1,0.0,0.0,0.0,0,1,0.0,bitumen,False,0.8462,0.8043,0.9027,0.8795
+infrared,oil paint,151,3,0.3642,0.0596,0.2454,0,85,0.0588,PVC,False,0.8462,0.8043,0.9027,0.8795
+infrared,tyre rubber,15,2,0.0,0.0,0.0,0,0,,PE,False,0.8462,0.8043,0.9027,0.8795
+infrared,wax or natural resin,34,3,0.2941,0.2941,0.5383,1,17,0.4118,wax or natural resin,False,0.8462,0.8043,0.9027,0.8795
+infrared,wood,372,5,0.8306,0.7177,0.6856,3,242,0.9669,wood,True,0.8462,0.8043,0.9027,0.8795
+infrared,zirconia,10,2,0.0,0.0,0.0,0,34,0.0,iron oxide,False,0.8462,0.8043,0.9027,0.8795

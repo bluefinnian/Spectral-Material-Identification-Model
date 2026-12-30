@@ -17,7 +17,7 @@ from agents.harvest import ROOT
 DATA = ROOT / "corpus/molecules"        # built by agents.molecules; the spectra are not in git
 FAMILIES = ("EI", "MS/MS", "13C", "1H")
 TOP, TARGET = 20, .95
-LOW = r"QQ|QQQ|-IT$|QIT|EI-B|EI-Q$|EBEB"  # instruments that resolve about one mass unit
+LOW = r"QQ|QQQ|-IT$|QIT|[Ii]on [Tt]rap|EI-B|EI-Q$|EBEB"  # instruments that resolve about one mass unit
 MS_FEATURES = ["cosine", "weighted cosine", "entropy similarity", "query explained", "library explained", "peaks matched", "precursor error"]
 NMR_FEATURES = ["overlap", "matched close", "matched wide", "mean error", "shift offset", "peaks in library", "multiplicity agreement"]
 
@@ -403,6 +403,9 @@ def build():
     called = m.pubchem_name.fillna(m.molecule).replace("", None).fillna(m.smiles)       # PubChem's name, else the source's, else the structure as SMILES
     known = pd.concat([pd.read_parquet(DATA / f"{k}.parquet", columns=["inchikey14", "name"]) for k in ("ms", "nmr")])
     known = known[known.name.fillna("").str.strip() != ""].drop_duplicates("inchikey14").set_index("inchikey14").name       # most NMR rows carry a structure and no name
+    if (DATA / "natural_products.parquet").exists():      # COCONUT and LOTUS name many of them
+        more = pd.read_parquet(DATA / "natural_products.parquet", columns=["inchikey14", "name"]).dropna()
+        known = pd.concat([known, more[~more.inchikey14.isin(known.index) & (more.name.str.strip() != "")].drop_duplicates("inchikey14").set_index("inchikey14").name])
     out = dict(families={}, links={k: v for k, v in names.items() if v})
     for f in FAMILIES:
         S = load(f, shipped=True)

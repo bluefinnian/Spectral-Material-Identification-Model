@@ -32,12 +32,12 @@ python -m ident.xrd_benchmark results            # all seeds of the alloy runs a
 python -m ident.seeds results                    # several seeds of training, sweep and infrared mixtures as tables
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
-python -m ident.versions                         # the tool on corpus version 5 against version 6, same held-out records
+python -m ident.versions                         # the tool on corpus version 6 against version 7, same held-out records
 python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
 python -m ident.relabel                         # new labels proposed for some of them
 python -m ident.advice                           # which measurement to take next, checked on held-out cases
 python -m ident.grades && python -m ident.nitrile                 # HDPE or LDPE, PA6 or PA66, PET or PBT; the nitrile line of ABS
-python -m ident.version4 models/identify_v5.pkl 6   # laboratories new in version 6, scored once with the version 5 model
+python -m ident.version4 models/identify_v6.pkl 7   # laboratories new in version 7, scored once with the version 6 model
 python -m ident.teach                            # which new materials are recognised in a laboratory the training has not seen
 python -m ident.powder                           # powder diffraction beside the other techniques: minerals, metals, named classes
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured
@@ -127,15 +127,15 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 
 ## Classes
 
-`data/classes.csv` lists the classes added in version 6 and, for the soft materials, the words that find them in a source's own name. A few have records in the side tables only. Many rest on one laboratory: [reports/data_census.md](reports/data_census.md) says which can be tested on a laboratory that was left out. Some deposits' own names were not checked against the pattern; `label_basis` and `conditions` say so where it is known.
+`data/classes.csv` lists the classes added in versions 6 and 7 and, for the soft materials, the words that find them in a source's own name. A few have records in the side tables only. Many rest on one laboratory: [reports/data_census.md](reports/data_census.md) says which can be tested on a laboratory that was left out. Some deposits' own names were not checked against the pattern; `label_basis` and `conditions` say so where it is known.
 
 ## Corrected labels
 
-In two sources, `ftir_plastics` and `ftir_platereader`, some spectra show another plastic than their name says. `label_basis` is `relabelled` for the 498 where the lines, a search and a trained model all agreed on the other plastic, and `doubtful` for the 108 where they did not: those stay in the corpus but are not used for training or testing. `material_raw` keeps the source's own name, `conditions` gives the reason, and `data/label_proposals.csv` is the full list. The model that helped to choose was trained on this corpus, so scores on relabelled records are not evidence; none is in a held-out part.
+In three sources, `ftir_plastics`, `ftir_platereader` and `raman_agh`, some spectra show another plastic than their name says. `label_basis` is `relabelled` for the 673 where the evidence agreed on the other plastic (its lines, a search and, in the first two sources, a trained model), and `doubtful` for the 183 where they did not: those stay in the corpus but are not used for training or testing. `material_raw` keeps the source's own name, `conditions` gives the reason, and `data/label_proposals.csv` is the full list. The model that helped to choose was trained on this corpus, so scores on relabelled records are not evidence; none is in a held-out part.
 
 ## Powder and single-crystal diffraction
 
-`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder, grazing-incidence or single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 4,593 measured patterns 3,570 are powder diffraction, 10 are grazing-incidence scans of surfaces and 1,013 do not name the method. Six neutron powder patterns are kept apart (`measurement_type` neutron). None is single-crystal diffraction, which gives spots and a crystal structure instead of a curve; if such data is added it needs its own table. Built by `python -m agents.diffraction`.
+`data/diffraction_type.csv` says for every diffraction record whether the source calls it powder, grazing-incidence or single-crystal diffraction, or does not say (`method`), and whether the specimen was a powder or a solid piece, film or fibre (`specimen`). Of 5,458 measured patterns 4,124 are powder diffraction, 10 are grazing-incidence scans of surfaces and 1,324 do not name the method. Eleven neutron powder patterns are kept apart (`measurement_type` neutron). None is single-crystal diffraction: twelve scans of single-crystal gallium nitride films are in a table of their own (`corpus/techniques/single_crystal_xrd.parquet`). Built by `python -m agents.diffraction`.
 
 ## Mass spectra and NMR spectra
 
