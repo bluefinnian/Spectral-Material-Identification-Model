@@ -30,10 +30,30 @@ def held_out():
 
 def tool():
     """{channel: (answers known materials, right when it answers, silent on untaught ones)} for the rule the tool uses, on held-out sources."""
-    t = {c[0]: (c[3], c[4], c[5].split(" of ")[0]) for c in rows() if len(c) == 6 and c[1:3] == ["held out", "both agree"]}
+    t = {}
+    for rule in ("both agree", "both agree, and nothing untaught is closer"):       # the second one is what the tool does, where a channel has it
+        t.update({c[0]: (c[3], c[4], c[5].split(" of ")[0]) for c in rows() if len(c) == 7 and c[1:3] == ["held out", rule]})
     if not {"Infrared", "Raman"} <= set(t):
         raise SystemExit("reports/ident_card.md: no held-out rows for the second-opinion rule")
     return t
+
+
+def compared():
+    """Says in which channels the intervals of model and search overlap, from held_out()."""
+    n = lambda s: [int(x) for x in re.search(r"\((\d+) to (\d+)\)", s).groups()]
+    better = [k for k, a, b, _ in held_out() if n(b)[0] > n(a)[1]]; worse = [k for k, a, b, _ in held_out() if n(a)[0] > n(b)[1]]
+    if not better + worse:
+        return "The intervals of model and search overlap in every channel"
+    return " and ".join([f"The model is clearly better than the search in {' and '.join(better)}"] * bool(better) + [f"{'the' if better else 'The'} search is clearly better in {' and '.join(worse)}"] * bool(worse)) + ". In the other channels their intervals overlap"
+
+
+def tga_mix():
+    """The weight-loss score hangs on one easy class when that class is most of the curves: say so, with the score without it."""
+    d = pd.read_csv(ROOT / "results/pred_tga_seed0.csv"); top, n = d.y.value_counts().index[0], d.y.value_counts().iloc[0]
+    if n <= len(d) / 2:
+        return ""
+    r = d[d.y != top]; right = lambda c: f"{100 * (r[c] == r.y).mean():.0f} %"
+    return f"{n} of the {len(d)} TGA curves are {top.replace('hydrated cement paste, mortar or concrete', 'cement')}, which is easy to tell: without them the search is right on {right('search_label')} and the model on {right('model_label')}. "
 
 
 def corpus():
