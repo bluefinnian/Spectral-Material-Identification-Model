@@ -1,7 +1,7 @@
 claim,file,field,sha256
 Coated technical fabric of unknown make,case.json,title,5b573d7f30341f6976efaa196114b8c27fe058297a38cc935dfb12898d0665d5
 "Demonstration, not a real customer case. Both curves are real, published and from the same material: a PET fabric with a lignin coating. The image is of PET from another study. The curves are in the corpus, so the identifier used here was built without that whole study. The image was not used in training.",case.json,demonstration,5b573d7f30341f6976efaa196114b8c27fe058297a38cc935dfb12898d0665d5
-"No single measurement names a material, so the combination does not either.",analysis/identification.json,reason,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
+"No single measurement names a material, so the combination does not either.",analysis/identification.json,reason,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
 The features in the image do not settle it.,analysis/fracture.json,reason,749f35a961fcaffeeb269166a1110623c42877abc56b932e59d9c67838fe2223
 The material and the fracture mode could not be settled.,analysis/cause.json,why_none,c04cf9736974befa693edaa30aae6283f047e4ec2f7943192272181af484d915
 "Take an infrared spectrum of the uncoated back or of a scraped, washed fibre, because a coating hides the fabric under it. Run DSC on a heating ramp: a melting point would separate PET from polypropylene. Ask for the load and the history.",case.json,if_undecided,5b573d7f30341f6976efaa196114b8c27fe058297a38cc935dfb12898d0665d5
@@ -10,23 +10,23 @@ LOW,analysis/confidence.json,level,f66ff8484d9e6bee98f3c448c90411e83d40b7797d334
 "Coated fabric. The submitter does not know the plastic, the load or the history.",case.json,part,5b573d7f30341f6976efaa196114b8c27fe058297a38cc935dfb12898d0665d5
 "Fabric as received, Nicolet spectrometer, record pmc_13280842:8f4aa4bf9d043a27be20, doi:10.1021/acsomega.6c00738, CC BY 4.0.",case.json,measurements.infrared,5b573d7f30341f6976efaa196114b8c27fe058297a38cc935dfb12898d0665d5
 Curve as recorded in ftir.csv.,ftir.csv,,1b34971da53d0cbb01fdec07428ee74e0f406a2f9f6a6e268997e870bc82ffa1
-On its own this measurement names no material: 2 materials stay possible.,analysis/identification.json,per_channel.infrared.answer,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-"Bands found, with one possible reading each: 2924 cm-1, CH2 asymmetric stretch; 1706 cm-1, conjugated ester C=O stretch; 980 cm-1, CH3 rocking and C-C stretch; 722 cm-1, CH2 rocking of long chains; split 717/730 when crystalline; 722 cm-1, aromatic ring C-H bending with the ester.",analysis/identification.json,per_channel.infrared.bands,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-"Published band positions, compared without any library spectrum, settle nothing. That table covers 22 materials and does not change the answer.",analysis/identification.json,per_channel.infrared.table_lookup,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
+On its own this measurement names no material: 2 materials stay possible.,analysis/identification.json,per_channel.infrared.answer,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+"Bands found, with one possible reading each: 2924 cm-1, CH2 asymmetric stretch; 1706 cm-1, conjugated ester C=O stretch; 980 cm-1, CH3 rocking and C-C stretch; 722 cm-1, CH2 rocking of long chains; split 717/730 when crystalline; 722 cm-1, aromatic ring C-H bending with the ester.",analysis/identification.json,per_channel.infrared.bands,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+"Published band positions, compared without any library spectrum, settle nothing. That table covers 22 materials and does not change the answer.",analysis/identification.json,per_channel.infrared.table_lookup,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
 "The same fabric, Mettler Toledo, 10 K/min, record pmc_13280842:289502162c202c9ad6c8, doi:10.1021/acsomega.6c00738, CC BY 4.0.",case.json,measurements.tga,5b573d7f30341f6976efaa196114b8c27fe058297a38cc935dfb12898d0665d5
 Curve as recorded in tga.csv.,tga.csv,,ef1b581c679c65ae7a5e0845af0ba9742be2c6d8fbcb25a6ee52e517e711c842
-On its own this measurement names no material: 8 materials stay possible.,analysis/identification.json,per_channel.tga.answer,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-Read from the curve: T5% 257.3 degC; T50% 427.9 degC; Tmax 428.0 degC; residue 9.7 %.,analysis/identification.json,per_channel.tga.read,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-14 %,analysis/identification.json,ranked.0,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-12 %,analysis/identification.json,ranked.1,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-10 %,analysis/identification.json,ranked.2,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-10 %,analysis/identification.json,ranked.3,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-9 %,analysis/identification.json,ranked.4,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-This ranking is shown for completeness and was not accepted.,analysis/identification.json,status,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-"wood 45 %, ABS 33 %, PU 4 %",analysis/identification.json,per_channel.infrared.ranked,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-"PU 0.63, acrylic coating 0.58, EVA 0.57",analysis/identification.json,per_channel.infrared.library_search,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-"PA 31 %, PP 18 %, PS 10 %",analysis/identification.json,per_channel.tga.ranked,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
-"PA 0.99, PP 0.99, PS 0.98",analysis/identification.json,per_channel.tga.library_search,9f63f35603d00c41b3a81375ba74bb515e36a3dede9c835fc1bfd2c1185240c8
+On its own this measurement names no material: 8 materials stay possible.,analysis/identification.json,per_channel.tga.answer,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+Read from the curve: T5% 257.3 degC; T50% 427.9 degC; Tmax 428.0 degC; residue 9.7 %.,analysis/identification.json,per_channel.tga.read,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+14 %,analysis/identification.json,ranked.0,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+12 %,analysis/identification.json,ranked.1,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+10 %,analysis/identification.json,ranked.2,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+10 %,analysis/identification.json,ranked.3,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+9 %,analysis/identification.json,ranked.4,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+This ranking is shown for completeness and was not accepted.,analysis/identification.json,status,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+"wood 26 %, PU 22 %, ABS 16 %",analysis/identification.json,per_channel.infrared.ranked,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+"PU 0.63, acrylic coating 0.58, EVA 0.57",analysis/identification.json,per_channel.infrared.library_search,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+"PA 31 %, PP 18 %, PS 10 %",analysis/identification.json,per_channel.tga.ranked,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
+"PA 0.99, PP 0.99, PS 0.98",analysis/identification.json,per_channel.tga.library_search,f464e1e12cf68a80056d876f211baf256233116fb8b5fc44310f0c0c01ec5c61
 "Fracture surface of virgin PET pulled in repeated tension. Figure 12 (fourth panel) of doi:10.3390/polym14173466, CC BY 4.0, cropped.",sem.jpg,,682a64dc0f7a25b3cfed96ececb34d0bf4b48fbcb2dba21e1e4f900c53769ab0
 Cannot tell,analysis/fracture.json,images.0.answer,749f35a961fcaffeeb269166a1110623c42877abc56b932e59d9c67838fe2223
 64 %,analysis/fracture.json,images.0.ranked.0,749f35a961fcaffeeb269166a1110623c42877abc56b932e59d9c67838fe2223

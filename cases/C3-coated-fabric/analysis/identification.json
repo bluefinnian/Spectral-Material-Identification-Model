@@ -68,23 +68,23 @@
    "ranked": [
     [
      "wood",
-     0.447
-    ],
-    [
-     "ABS",
-     0.328
+     0.264
     ],
     [
      "PU",
-     0.041
+     0.216
     ],
     [
-     "PBAT",
-     0.031
+     "ABS",
+     0.164
     ],
     [
-     "PMMA",
-     0.028
+     "acrylic coating",
+     0.063
+    ],
+    [
+     "EVA",
+     0.055
     ]
    ],
    "library_search": [
@@ -103,7 +103,6 @@
    ],
    "nearest_record": "pmc_7428285:96faaaf1af02e9275b57",
    "nearest_correlation": 0.63,
-   "nitrile_line": "not seen near 2237 cm-1: PS rather than ABS, though about a quarter of ABS infrared spectra don't show it",
    "read_as": "absorbance",
    "bands": [
     {
@@ -319,7 +318,7 @@
   ],
   [
    "ABS",
-   0.1
+   0.101
   ],
   [
    "PS",

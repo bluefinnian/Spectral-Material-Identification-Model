@@ -47,6 +47,12 @@ def compared():
     return " and ".join([f"The model is clearly better than the search in {' and '.join(better)}"] * bool(better) + [f"{'the' if better else 'The'} search is clearly better in {' and '.join(worse)}"] * bool(worse)) + ". In the other channels their intervals overlap"
 
 
+def listed():
+    """{channel: share of held-out spectra whose right material comes first in the list the tool shows}, model and search together."""
+    d = pd.read_csv(ROOT / "results/ranking.csv"); d = d[(d.part == "held out") & (d.ranked_by == "both")]
+    return {r.channel: f"{100 * r['first']:.0f} %" for _, r in d.iterrows()}
+
+
 def tga_mix():
     """The weight-loss score hangs on one easy class when that class is most of the curves: say so, with the score without it."""
     d = pd.read_csv(ROOT / "results/pred_tga_seed0.csv"); top, n = d.y.value_counts().index[0], d.y.value_counts().iloc[0]

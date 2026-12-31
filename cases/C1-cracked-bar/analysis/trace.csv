@@ -1,7 +1,7 @@
 claim,file,field,sha256
 "Plastic test bars, cracked in a plasticiser oil",case.json,title,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
 "Demonstration, not a real customer case. The curve and the images are real, published measurements of polycarbonate, but they come from two laboratories and two different specimens. The curve is in the corpus, so the identifier used here was built without its whole study. The images were not used in training.",case.json,demonstration,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
-"PC, probability over 99 %.",analysis/identification.json,answer,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
+"PC, probability over 99 %.",analysis/identification.json,answer,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
 "Crazing-led brittle fracture of a plastic, probability 92 %.",analysis/fracture.json,probability,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
 Environmental stress cracking: a chemical and a standing stress together open crazes that no load alone would open.,analysis/cause.json,rule.mechanism,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
 "Keep that chemical off the part, or approve one by a stressed-coupon test; lower assembly and moulded-in stress; if contact cannot be avoided, use a semicrystalline resin.",analysis/cause.json,rule.change,d8af18aa27b58587f80531b6dd6cd42124fcf949c26aace56a70eb46c41ceabd
@@ -11,16 +11,16 @@ MODERATE,analysis/confidence.json,level,6b5f8db5c7033198c9a5693d4291325f16faa975
 Context given to the rule table: load static; plasticizer.,case.json,context,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
 "Polycarbonate fibre mat, Thermo Nicolet iS5, record pc_fibres:c9bdc4a0a32a2697f1e3, https://zenodo.org/records/23808798, CC BY 4.0.",case.json,measurements.infrared,c2482f72f787f1674caa69ea5d4c9670019687327787849cb4527059cf2fe033
 Curve as recorded in ftir.csv.,ftir.csv,,4a91892dfab69349f5ea50866c326e4a633048a4566517b46197d3cfd2486e5d
-On its own this measurement names PC.,analysis/identification.json,per_channel.infrared.answer,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-"Bands that fit PC: 1190 cm-1, C-O stretch of the carbonate; 1772 cm-1, carbonate C=O stretch.",analysis/identification.json,per_channel.infrared.bands,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-"Published band positions, compared without any library spectrum, point to PC. That table covers 22 materials and does not change the answer.",analysis/identification.json,per_channel.infrared.table_lookup,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-over 99 %,analysis/identification.json,ranked.0,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-below 1 %,analysis/identification.json,ranked.1,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-below 1 %,analysis/identification.json,ranked.2,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-below 1 %,analysis/identification.json,ranked.3,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-below 1 %,analysis/identification.json,ranked.4,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-"PC over 99 %, silicone below 1 %, PTFE below 1 %",analysis/identification.json,per_channel.infrared.ranked,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
-"PC 0.98, epoxy 0.55, PU 0.53",analysis/identification.json,per_channel.infrared.library_search,64346c6ad6011acc6ec385d7d661b73f80f3308e544abde4b7952140a88bc414
+On its own this measurement names PC.,analysis/identification.json,per_channel.infrared.answer,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+"Bands that fit PC: 1190 cm-1, C-O stretch of the carbonate; 1772 cm-1, carbonate C=O stretch.",analysis/identification.json,per_channel.infrared.bands,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+"Published band positions, compared without any library spectrum, point to PC. That table covers 22 materials and does not change the answer.",analysis/identification.json,per_channel.infrared.table_lookup,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+over 99 %,analysis/identification.json,ranked.0,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+below 1 %,analysis/identification.json,ranked.1,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+below 1 %,analysis/identification.json,ranked.2,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+below 1 %,analysis/identification.json,ranked.3,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+below 1 %,analysis/identification.json,ranked.4,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+"PC over 99 %, silicone below 1 %, epoxy below 1 %",analysis/identification.json,per_channel.infrared.ranked,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
+"PC 0.98, epoxy 0.55, PU 0.53",analysis/identification.json,per_channel.infrared.library_search,2f68cfb251ef4a6a5c877542f4ec544c2c5bc76cd79d4f39109ad04ab8f6af39
 "Middle of the fracture surface. Figure 10 (c) of doi:10.3390/polym14173693, CC BY 4.0, cropped.",sem_middle.jpg,,1d87ab172241d10950465265b5f050e056cbb86119f6e4d56f5d61e110b421c8
 Crazing-led brittle fracture of a plastic,analysis/fracture.json,images.0.answer,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878
 92 %,analysis/fracture.json,images.0.ranked.0,4b9b27910654b9caf626527aff210842ef6ed319822695074f9b97a9f9ad0878

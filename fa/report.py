@@ -23,7 +23,7 @@ SAID = "stated by the submitter"
 
 
 def pct(p):
-    return "below 1 %" if 0 <= p < .005 else "over 99 %" if .995 <= p < 1 else f"{100 * p:.0f} %"  # never a false 0 or 100
+    return "below 1 %" if p < .005 else "over 99 %" if p >= .995 else f"{100 * p:.0f} %"  # never a false 0 or 100
 
 
 def withhold(r):
@@ -301,7 +301,7 @@ def build(folder):
         out.append(para(t("The measurements contradict each other, so no combined ranking is given: " + "; ".join(f"{k} allows {' or '.join(v)}" for k, v in idn["conflict"]["say"].items()) + ".", A("identification"), "conflict")))
     else:
         out.append(para("No infrared, Raman, reflectance, DSC or TGA curve was measured, so there is no ranking with probabilities." if not metal else "The material is the submitter's statement. Check it by chemical analysis."))
-    rows = [["Measurement", "Trained model, best three", "Library search, best three (similarity, not probability)"]]
+    rows = [["Measurement", "Most likely, best three", "Library search, best three (similarity, not probability)"]]
     for ch in meas:
         q = idn["per_channel"].get(ch, {})
         if q.get("ranked"):
