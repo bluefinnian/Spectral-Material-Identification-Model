@@ -338,17 +338,43 @@ On held-out infrared the rule answers 73 % of the records and is right on 99 % o
 
 **The untaught materials are also offered as a shortlist of names**, never as an answer. The test compares each spectrum with those of other laboratories only, and every name counts once. "With its elements" uses the elements of the ideal formula, so a real EDS or XRF result will do somewhat worse.
 
-| Channel | Untaught materials | Used | Spectra / names / laboratories | Names to choose from | Right one first | In the first five | In the first ten |
-|---|---|---|---|---|---|---|---|
-| Infrared | rubbers and rarer plastics | spectrum alone | 992 / 25 / 58 | 671 | **16 %** | 33 % | 42 % |
-| Infrared | minerals and compounds | spectrum alone | 1199 / 64 / 55 | 394 | **16 %** | 27 % | 34 % |
-| Infrared | minerals and compounds | with its elements | 844 / 39 / 10 | 394 | **19 %** | 28 % | 32 % |
-| Raman | rubbers and rarer plastics | spectrum alone | 104 / 13 / 11 | 620 | **48 %** | 81 % | 92 % |
-| Raman | minerals and compounds | spectrum alone | 453 / 87 / 44 | 501 | **50 %** | 69 % | 73 % |
-| Raman | minerals and compounds | with its elements | 383 / 75 / 18 | 473 | **62 %** | 76 % | 81 % |
+**Minerals are now compared in a way of their own** ([ident/minerals.py](../ident/minerals.py)). "Before" is the comparison made for plastics, asked the same questions. The new one starts at lower wavenumbers (400 cm-1 in infrared, 100 in Raman), compares the square root of the intensity so that one strong band cannot decide alone, and lets a Raman curve slide by up to 8 cm-1. Names for one substance, such as red lead and minium, now count as one; that alone moved infrared from 16 to 19 % right first, and hardly touched Raman. The rule that holds back a plastic's name was not touched.
 
-- **Raman with the elements is worth using for minerals.** Infrared is weak: nearly all of its test is one laboratory's reflection spectra against another's ATR spectra, and those two look different for a mineral. Converting the reflection spectra (Kramers-Kronig) made it worse, so nothing is converted.
-- Only names measured in two laboratories can be tested, and they are the common ones.
+| Channel | Untaught materials | Used | Spectra / names / laboratories | Names to choose from | Right one first, before / now | In the first five, before / now | In the first ten, before / now |
+|---|---|---|---|---|---|---|---|
+| Infrared | rubbers and rarer plastics | spectrum alone | 992 / 25 / 58 | 613 | 16 % / **16 %** | 33 % / **34 %** | 42 % / **41 %** |
+| Infrared | minerals and compounds | spectrum alone | 1279 / 71 / 56 | 336 | 19 % / **21 %** | 31 % / **33 %** | 37 % / **39 %** |
+| Infrared | minerals and compounds | with its elements | 950 / 47 / 22 | 336 | 23 % / **25 %** | 35 % / **36 %** | 39 % / **41 %** |
+| Raman | rubbers and rarer plastics | spectrum alone | 104 / 13 / 11 | 617 | 48 % / **53 %** | 81 % / **82 %** | 92 % / **92 %** |
+| Raman | minerals and compounds | spectrum alone | 455 / 86 / 46 | 498 | 51 % / **68 %** | 69 % / **83 %** | 73 % / **87 %** |
+| Raman | minerals and compounds | with its elements | 384 / 74 / 19 | 470 | 62 % / **77 %** | 77 % / **87 %** | 81 % / **88 %** |
+
+I chose the comparison on half of the mineral names and then scored the other half. The gain in Raman holds on names it was not chosen on. In infrared the gain there is too small to count. The infrared average of old and new comparison was settled after I had seen the second half once with the new comparison alone.
+
+| Channel | Minerals, spectrum alone | Spectra / names / laboratories | Right one first, before / now | In the first five, before / now | In the first ten, before / now |
+|---|---|---|---|---|---|
+| Infrared | names the comparison was chosen on | 716 / 37 / 37 | 24 % / **28 %** | 39 % / **44 %** | 46 % / **48 %** |
+| Infrared | names only scored | 563 / 34 / 23 | 14 % / **14 %** | 22 % / **21 %** | 28 % / **29 %** |
+| Infrared | contact or transmission, the same on file | 393 / 40 / 53 | 46 % / **54 %** | 66 % / **73 %** | 74 % / **80 %** |
+| Infrared | contact or transmission, only reflection on file | 52 / 31 / 2 | 9 % / **5 %** | 19 % / **14 %** | 23 % / **21 %** |
+| Infrared | reflection from powder | 834 / 50 / 3 | 9 % / **8 %** | 15 % / **15 %** | 19 % / **19 %** |
+| Raman | names the comparison was chosen on | 240 / 45 / 28 | 54 % / **75 %** | 73 % / **88 %** | 77 % / **93 %** |
+| Raman | names only scored | 215 / 41 / 26 | 48 % / **60 %** | 65 % / **77 %** | 68 % / **79 %** |
+
+- **What holds infrared back is how the spectrum was measured, not the comparison.** Two in three of the infrared test spectra are light reflected from powder, nearly all from one laboratory, and the same minerals are otherwise on file as ATR spectra from another. The two kinds look different for a mineral. Where another laboratory measured the mineral in contact or transmission too, infrared does far better. I also tried to compute the reflection of a powder from the ATR spectra (Kramers-Kronig, then Hapke's scattering), and it did not help.
+- **More minerals with a second laboratory would help most.** Only names measured in two laboratories can be tested, and most minerals on file come from one.
+- "Contact or transmission" means every spectrum not marked as reflection; many sources do not say how they measured.
+
+**Infrared and Raman of one mineral go into one list.** The likenesses are added. These pairs are put together from different spectra of the same mineral, not measured on one sample, and spectra marked as reflection are left out of the infrared half. There are few minerals to test this on, so take the figures as a direction.
+
+| Measured | Used | Pairs / names | Right one first, before / now | In the first five, before / now | In the first ten, before / now |
+|---|---|---|---|---|---|
+| infrared | spectra alone | 672 / 19 | 34 % / **42 %** | 50 % / **55 %** | 51 % / **57 %** |
+| infrared | with its elements | 542 / 16 | 38 % / **45 %** | 54 % / **56 %** | 59 % / **58 %** |
+| Raman | spectra alone | 672 / 19 | 40 % / **57 %** | 69 % / **79 %** | 75 % / **83 %** |
+| Raman | with its elements | 542 / 16 | 49 % / **66 %** | 77 % / **88 %** | 77 % / **90 %** |
+| infrared and Raman | spectra alone | 672 / 19 | 52 % / **64 %** | 75 % / **81 %** | 79 % / **86 %** |
+| infrared and Raman | with its elements | 542 / 16 | 63 % / **77 %** | 81 % / **88 %** | 82 % / **92 %** |
 
 ### Five random starts
 

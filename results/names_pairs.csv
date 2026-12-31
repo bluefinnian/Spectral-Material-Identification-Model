@@ -1,0 +1,673 @@
+name,infrared_record,raman_record,infrared_now,infrared_now_elements,raman_now,raman_now_elements,both_now,both_now_elements,infrared_before,infrared_before_elements,raman_before,raman_before_elements,both_before,both_before_elements
+albite,mnhn:8cb01573810270cf1454,rod:9421dd546051161e8aaf,40,26.0,4,4.0,1,1.0,999,999.0,4,4.0,4,4.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:88433d2f6e4c4fdb176e,31,21.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:8cb01573810270cf1454,rod:5e06396c1479667902fd,40,26.0,1,1.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:f0296ed1dca0f9876714,rod:695a6029a2a66b22e97b,19,10.0,1,1.0,1,1.0,14,10.0,4,4.0,1,1.0
+albite,mnhn:f0296ed1dca0f9876714,rod:22d25eb282640d8826ac,19,10.0,2,2.0,1,1.0,14,10.0,2,2.0,1,1.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:22d25eb282640d8826ac,31,21.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:774e2e0fe4300a263033,rod:9421dd546051161e8aaf,40,24.0,4,4.0,1,1.0,999,999.0,4,4.0,5,5.0
+albite,mnhn:8cb01573810270cf1454,rod:d0b14145654b78d3de68,40,26.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:f0296ed1dca0f9876714,rod:5e06396c1479667902fd,19,10.0,1,1.0,1,1.0,14,10.0,2,2.0,1,1.0
+albite,mnhn:f0296ed1dca0f9876714,rod:d0b14145654b78d3de68,19,10.0,2,2.0,1,1.0,14,10.0,2,2.0,1,1.0
+albite,mnhn:f0296ed1dca0f9876714,rod:469eb8015181273ed223,19,10.0,1,1.0,1,1.0,14,10.0,4,4.0,1,1.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:695a6029a2a66b22e97b,31,21.0,1,1.0,1,1.0,999,999.0,4,4.0,8,5.0
+albite,mnhn:233482308db4b6594c4d,rod:e05b4de9d9802a0f6065,999,999.0,4,4.0,7,6.0,15,9.0,3,3.0,1,1.0
+albite,mnhn:774e2e0fe4300a263033,rod:d0b14145654b78d3de68,40,24.0,2,2.0,1,1.0,999,999.0,2,2.0,3,2.0
+albite,mnhn:8cb01573810270cf1454,rod:469eb8015181273ed223,40,26.0,1,1.0,1,1.0,999,999.0,4,4.0,5,4.0
+albite,mnhn:233482308db4b6594c4d,rod:9421dd546051161e8aaf,999,999.0,4,4.0,7,6.0,15,9.0,4,4.0,1,1.0
+albite,mnhn:774e2e0fe4300a263033,rod:88433d2f6e4c4fdb176e,40,24.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:469eb8015181273ed223,31,21.0,1,1.0,1,1.0,999,999.0,4,4.0,6,5.0
+albite,mnhn:f0296ed1dca0f9876714,rod:9421dd546051161e8aaf,19,10.0,4,4.0,1,1.0,14,10.0,4,4.0,1,1.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:d0b14145654b78d3de68,31,21.0,2,2.0,1,1.0,999,999.0,2,2.0,3,2.0
+albite,mnhn:8cb01573810270cf1454,rod:98ac5f88372c1cabe3a4,40,26.0,1,1.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:98ac5f88372c1cabe3a4,31,21.0,1,1.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:233482308db4b6594c4d,rod:88433d2f6e4c4fdb176e,999,999.0,2,2.0,2,2.0,15,9.0,2,2.0,1,1.0
+albite,mnhn:774e2e0fe4300a263033,rod:98ac5f88372c1cabe3a4,40,24.0,1,1.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:8cb01573810270cf1454,rod:695a6029a2a66b22e97b,40,26.0,1,1.0,1,1.0,999,999.0,4,4.0,6,5.0
+albite,mnhn:f0296ed1dca0f9876714,rod:e05b4de9d9802a0f6065,19,10.0,4,4.0,1,1.0,14,10.0,3,3.0,1,1.0
+albite,mnhn:f0296ed1dca0f9876714,rod:88433d2f6e4c4fdb176e,19,10.0,2,2.0,1,1.0,14,10.0,2,2.0,1,1.0
+albite,mnhn:233482308db4b6594c4d,rod:5e06396c1479667902fd,999,999.0,1,1.0,1,1.0,15,9.0,2,2.0,1,1.0
+albite,mnhn:f0296ed1dca0f9876714,rod:98ac5f88372c1cabe3a4,19,10.0,1,1.0,1,1.0,14,10.0,2,2.0,1,1.0
+albite,mnhn:233482308db4b6594c4d,rod:469eb8015181273ed223,999,999.0,1,1.0,1,1.0,15,9.0,4,4.0,1,1.0
+albite,mnhn:774e2e0fe4300a263033,rod:695a6029a2a66b22e97b,40,24.0,1,1.0,1,1.0,999,999.0,4,4.0,8,6.0
+albite,mnhn:8cb01573810270cf1454,rod:e05b4de9d9802a0f6065,40,26.0,4,4.0,1,1.0,999,999.0,3,3.0,3,3.0
+albite,mnhn:233482308db4b6594c4d,rod:695a6029a2a66b22e97b,999,999.0,1,1.0,1,1.0,15,9.0,4,4.0,1,1.0
+albite,mnhn:233482308db4b6594c4d,rod:d0b14145654b78d3de68,999,999.0,2,2.0,2,2.0,15,9.0,2,2.0,1,1.0
+albite,mnhn:774e2e0fe4300a263033,rod:5e06396c1479667902fd,40,24.0,1,1.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:774e2e0fe4300a263033,rod:469eb8015181273ed223,40,24.0,1,1.0,1,1.0,999,999.0,4,4.0,5,4.0
+albite,mnhn:8cb01573810270cf1454,rod:88433d2f6e4c4fdb176e,40,26.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:233482308db4b6594c4d,rod:98ac5f88372c1cabe3a4,999,999.0,1,1.0,1,1.0,15,9.0,2,2.0,1,1.0
+albite,mnhn:8cb01573810270cf1454,rod:22d25eb282640d8826ac,40,26.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:774e2e0fe4300a263033,rod:22d25eb282640d8826ac,40,24.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:9421dd546051161e8aaf,31,21.0,4,4.0,1,1.0,999,999.0,4,4.0,6,5.0
+albite,mnhn:233482308db4b6594c4d,rod:22d25eb282640d8826ac,999,999.0,2,2.0,2,2.0,15,9.0,2,2.0,1,1.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:e05b4de9d9802a0f6065,31,21.0,4,4.0,1,1.0,999,999.0,3,3.0,5,4.0
+albite,mnhn:774e2e0fe4300a263033,rod:e05b4de9d9802a0f6065,40,24.0,4,4.0,1,1.0,999,999.0,3,3.0,5,4.0
+albite,mnhn:ea5cd7601a2bc5ce1a41,rod:5e06396c1479667902fd,31,21.0,1,1.0,1,1.0,999,999.0,2,2.0,2,2.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:5c884c45735598056efd,4,4.0,1,1.0,1,1.0,3,3.0,2,2.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:ea6ddc79bbb30f991d79,21,19.0,1,1.0,1,1.0,13,12.0,2,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:282d7a5c765dfdd822ab,21,19.0,1,1.0,1,1.0,13,12.0,2,2.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:ea6ddc79bbb30f991d79,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:282d7a5c765dfdd822ab,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:3d8aa649772439bd7191,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:5c884c45735598056efd,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:b1cb15ff6d4ecd061333,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:282d7a5c765dfdd822ab,4,4.0,1,1.0,1,1.0,3,3.0,2,2.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:d9f946a3129d3deb50e1,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:d9f946a3129d3deb50e1,21,19.0,1,1.0,1,1.0,13,12.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,semi_gcn_ps_tio2:f129fbdf178ce93566df,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:1a1672169b841d9e460d,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:ea6ddc79bbb30f991d79,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:1a1672169b841d9e460d,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:437aeaa10e38d3aefdf7,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:b1cb15ff6d4ecd061333,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:437aeaa10e38d3aefdf7,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:14253cc0083be58961ec,4,4.0,1,1.0,1,1.0,3,3.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:14253cc0083be58961ec,21,19.0,1,1.0,1,1.0,13,12.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:121df78275b87d98f0da,4,4.0,1,1.0,1,1.0,3,3.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:3d8aa649772439bd7191,21,19.0,1,1.0,1,1.0,13,12.0,2,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,semi_gcn_ps_tio2:f129fbdf178ce93566df,21,19.0,2,2.0,1,1.0,13,12.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:d9f946a3129d3deb50e1,4,4.0,1,1.0,1,1.0,3,3.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:437aeaa10e38d3aefdf7,21,19.0,1,1.0,1,1.0,13,12.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:b1cb15ff6d4ecd061333,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:121df78275b87d98f0da,21,19.0,1,1.0,1,1.0,13,12.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:5c884c45735598056efd,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,semi_gcn_ps_tio2:f129fbdf178ce93566df,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:14253cc0083be58961ec,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:d9f946a3129d3deb50e1,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:3d8aa649772439bd7191,4,4.0,1,1.0,1,1.0,3,3.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:14253cc0083be58961ec,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:437aeaa10e38d3aefdf7,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:3d8aa649772439bd7191,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:1a1672169b841d9e460d,21,19.0,1,1.0,1,1.0,13,12.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:ea6ddc79bbb30f991d79,4,4.0,1,1.0,1,1.0,3,3.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:437aeaa10e38d3aefdf7,4,4.0,1,1.0,1,1.0,3,3.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:1a1672169b841d9e460d,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:14253cc0083be58961ec,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:282d7a5c765dfdd822ab,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:121df78275b87d98f0da,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,semi_gcn_ps_tio2:f129fbdf178ce93566df,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:ea6ddc79bbb30f991d79,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:b1cb15ff6d4ecd061333,4,4.0,1,1.0,1,1.0,3,3.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:ffa2586507b5dbbf8440,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:5c884c45735598056efd,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:ffa2586507b5dbbf8440,4,4.0,1,1.0,1,1.0,3,3.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:b1cb15ff6d4ecd061333,21,19.0,1,1.0,1,1.0,13,12.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,semi_gcn_ps_tio2:f129fbdf178ce93566df,4,4.0,2,2.0,1,1.0,3,3.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:ffa2586507b5dbbf8440,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:121df78275b87d98f0da,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_tio2_facet_gd:5fd9072d9190a7597c56,rod:d9f946a3129d3deb50e1,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:282d7a5c765dfdd822ab,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:3d8aa649772439bd7191,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:f42d95767d3f0f38754a,rod:1a1672169b841d9e460d,4,4.0,1,1.0,1,1.0,3,3.0,2,1.0,1,1.0
+anatase,semi_tio2_facet_gd:220a6c34e852483339ea,rod:121df78275b87d98f0da,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,semi_gcn_ps_tio2:7160027323088911ac04,rod:ffa2586507b5dbbf8440,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:ffa2586507b5dbbf8440,21,19.0,1,1.0,1,1.0,13,12.0,1,1.0,1,1.0
+anatase,mnhn:85ff0a5e7a5f3ea65da4,rod:5c884c45735598056efd,21,19.0,1,1.0,1,1.0,13,12.0,2,2.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:ea2d00deba206894a4bd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:5ab640b6a6c01512fa5d,1,1.0,2,2.0,1,1.0,1,1.0,3,3.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:9887ba9eb19776182db1,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:58e06d4bfa67fb56711e,1,1.0,3,2.0,1,1.0,1,1.0,4,4.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:ea2d00deba206894a4bd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:9887ba9eb19776182db1,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:a14fd91d468864ad8419,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:58e06d4bfa67fb56711e,1,1.0,3,2.0,1,1.0,1,1.0,4,4.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:5ab640b6a6c01512fa5d,1,1.0,2,2.0,1,1.0,1,1.0,3,3.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:773768dd32b540dc9702,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:a14fd91d468864ad8419,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:ea2d00deba206894a4bd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:a14fd91d468864ad8419,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:9887ba9eb19776182db1,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:ad4a0b1d46940bd630d6,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:8fcbe063db182fe7e9dc,rod:773768dd32b540dc9702,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:ad4a0b1d46940bd630d6,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:58e06d4bfa67fb56711e,1,1.0,3,2.0,1,1.0,1,1.0,4,4.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:9887ba9eb19776182db1,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:ad4a0b1d46940bd630d6,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:58e06d4bfa67fb56711e,1,1.0,3,2.0,1,1.0,1,1.0,4,4.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:773768dd32b540dc9702,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:a14fd91d468864ad8419,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:773768dd32b540dc9702,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:9887ba9eb19776182db1,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:46119bb6e1d90cf80e82,rod:5ab640b6a6c01512fa5d,1,1.0,2,2.0,1,1.0,1,1.0,3,3.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:773768dd32b540dc9702,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:ea2d00deba206894a4bd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:5ab640b6a6c01512fa5d,1,1.0,2,2.0,1,1.0,1,1.0,3,3.0,1,1.0
+aragonite,tartu_atr:6366e22367b80098b167,rod:a14fd91d468864ad8419,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:ad4a0b1d46940bd630d6,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:ad4a0b1d46940bd630d6,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:5ab640b6a6c01512fa5d,1,1.0,2,2.0,1,1.0,1,1.0,3,3.0,1,1.0
+aragonite,mnhn:1ac2307e8eccd8ed9ba9,rod:58e06d4bfa67fb56711e,1,1.0,3,2.0,1,1.0,1,1.0,4,4.0,1,1.0
+aragonite,mnhn:66cc335a44b1adfd34b6,rod:ea2d00deba206894a4bd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:0dd9070131f9eb07e88a,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:a5093f30a233e50b6d51,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:8ebaf5af30733399d76c,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:023bb9f00b29b547335b,3,2.0,2,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:9b3e6538da5548e03000,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:d572840caadb8a74088f,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:414414fdb7aa20902908,3,2.0,2,1.0,1,1.0,14,5.0,999,999.0,30,9.0
+barite,mnhn:383d4c0940fc59acb74c,rod:414414fdb7aa20902908,3,2.0,2,1.0,1,1.0,4,2.0,999,999.0,23,7.0
+barite,mnhn:c174dba5041f24510cb2,rod:64f061bbd61e136010b4,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:9b3e6538da5548e03000,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:8ebaf5af30733399d76c,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:414414fdb7aa20902908,5,4.0,2,1.0,1,1.0,4,4.0,999,999.0,20,8.0
+barite,mnhn:c174dba5041f24510cb2,rod:be45586eb93e235d449a,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:023bb9f00b29b547335b,3,2.0,2,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:be45586eb93e235d449a,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:9ff0571ffe6c2488bffa,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:a5093f30a233e50b6d51,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:8ebaf5af30733399d76c,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:8ebaf5af30733399d76c,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:0dd9070131f9eb07e88a,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:9b3e6538da5548e03000,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:023bb9f00b29b547335b,3,2.0,2,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:64f061bbd61e136010b4,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:7d7190f7ce8c6c4eb807,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:d572840caadb8a74088f,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:9ff0571ffe6c2488bffa,3,2.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:9ff0571ffe6c2488bffa,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:9b3e6538da5548e03000,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:be45586eb93e235d449a,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:a5093f30a233e50b6d51,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:a5093f30a233e50b6d51,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:0dd9070131f9eb07e88a,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:023bb9f00b29b547335b,5,4.0,2,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:64f061bbd61e136010b4,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:9ff0571ffe6c2488bffa,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:7d7190f7ce8c6c4eb807,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:be45586eb93e235d449a,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:7d7190f7ce8c6c4eb807,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:64f061bbd61e136010b4,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,mnhn:c174dba5041f24510cb2,rod:414414fdb7aa20902908,3,2.0,2,1.0,1,1.0,3,2.0,999,999.0,21,6.0
+barite,mnhn:cd87a96af0472bf6836b,rod:d572840caadb8a74088f,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+barite,mnhn:383d4c0940fc59acb74c,rod:d572840caadb8a74088f,3,2.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+barite,tartu_atr:58551175386546694d56,rod:7d7190f7ce8c6c4eb807,3,2.0,1,1.0,1,1.0,14,5.0,1,1.0,1,1.0
+barite,mnhn:cd87a96af0472bf6836b,rod:0dd9070131f9eb07e88a,5,4.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+biochar,batt_biochar_pap_ftir:12cb670ea0d1ae1b2165,batt_biochar_arundo:a2d9ced691055c41d916,7,,3,,2,,1,,6,,3,
+biochar,pmc_12396728:d9f8a7d5e0410dfaa06b,batt_biochar_arundo:a2d9ced691055c41d916,3,,3,,2,,999,,6,,6,
+biochar,batt_textile_carbon:0bc1a4f8c13825ab558d,batt_biochar_arundo:126b2d3cde521353000b,12,,3,,3,,999,,4,,5,
+biochar,pmc_13396522:a1e45494430394757978,pmc_12526432:c209279652a597dac563,12,,6,,1,,23,,5,,3,
+biochar,pmc_12526432:25a9d45b79912dc50603,pmc_12526432:c209279652a597dac563,2,,6,,1,,5,,5,,2,
+biochar,pmc_12396728:d9f8a7d5e0410dfaa06b,pmc_12526432:b7c2414345ac51cffa93,3,,6,,2,,999,,7,,7,
+biochar,batt_biochar_tobacco:0fbb25b8225e87ee3293,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_biochar_pap_ftir:12cb670ea0d1ae1b2165,pmc_12526432:c209279652a597dac563,7,,6,,2,,1,,5,,2,
+biochar,batt_biochar_tobacco:35a8e269b33886bca019,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_biochar_tobacco:88a8a64cfe610af5d477,pmc_12526432:b7c2414345ac51cffa93,999,,6,,7,,999,,7,,7,
+biochar,batt_biochar_tobacco:c348293e3a5c38d4f1d0,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,4,,999,,4,,4,
+biochar,batt_biochar_tobacco:1ef628d92cd57f416df3,pmc_12526432:b7c2414345ac51cffa93,999,,6,,7,,999,,7,,7,
+biochar,batt_biochar_tobacco:b91ea35d15af00804164,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_biochar_tobacco:d4a924799024f5fd498d,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,5,,999,,6,,8,
+biochar,batt_biochar_tobacco:35a8e269b33886bca019,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,4,,999,,6,,6,
+biochar,batt_biochar_tobacco:c348293e3a5c38d4f1d0,pmc_12526432:b7c2414345ac51cffa93,999,,6,,7,,999,,7,,7,
+biochar,batt_biochar_tobacco:6a9d39cf5d1d9d1d9a90,pmc_12526432:b7c2414345ac51cffa93,999,,6,,6,,999,,7,,7,
+biochar,pmc_12526432:25a9d45b79912dc50603,pmc_12526432:b7c2414345ac51cffa93,2,,6,,1,,5,,7,,2,
+biochar,batt_textile_carbon:b610bd3fbfeb14c6271b,pmc_12526432:b7c2414345ac51cffa93,2,,6,,2,,5,,7,,5,
+biochar,pmc_13765172:9017ad31581791c6eb2c,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,3,,999,,6,,8,
+biochar,pmc_12526432:25a9d45b79912dc50603,batt_biochar_arundo:a2d9ced691055c41d916,2,,3,,1,,5,,6,,2,
+biochar,batt_biochar_tobacco:9c22c9a3c2e5a6afe11a,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,3,,999,,4,,4,
+biochar,batt_biochar_tobacco:c348293e3a5c38d4f1d0,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_biochar_tobacco:2531c5f58df2dee6cc06,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,3,,999,,6,,6,
+biochar,pmc_12396728:d9f8a7d5e0410dfaa06b,pmc_12526432:c209279652a597dac563,3,,6,,2,,999,,5,,5,
+biochar,batt_biochar_tobacco:35a8e269b33886bca019,pmc_12526432:b7c2414345ac51cffa93,999,,6,,7,,999,,7,,7,
+biochar,batt_biochar_tobacco:6a9d39cf5d1d9d1d9a90,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,3,,999,,4,,4,
+biochar,batt_biochar_tobacco:88a8a64cfe610af5d477,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,4,,999,,6,,6,
+biochar,batt_biochar_tobacco:2531c5f58df2dee6cc06,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,3,,999,,4,,4,
+biochar,batt_biochar_tobacco:0fbb25b8225e87ee3293,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,4,,999,,4,,4,
+biochar,batt_textile_carbon:b610bd3fbfeb14c6271b,batt_biochar_arundo:126b2d3cde521353000b,2,,3,,1,,5,,4,,2,
+biochar,pmc_13396522:a1e45494430394757978,batt_biochar_arundo:a2d9ced691055c41d916,12,,3,,1,,23,,6,,3,
+biochar,batt_biochar_tobacco:88a8a64cfe610af5d477,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_textile_carbon:1776811c519b45fca57c,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,3,,999,,6,,6,
+biochar,batt_biochar_pap_ftir:ec121c95863656bd85f7,batt_biochar_arundo:126b2d3cde521353000b,5,,3,,2,,2,,4,,2,
+biochar,batt_textile_carbon:1776811c519b45fca57c,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,3,,999,,4,,4,
+biochar,pmc_12526432:cf253c637bf56aa0def7,pmc_12526432:c209279652a597dac563,5,,6,,1,,6,,5,,2,
+biochar,batt_biochar_tobacco:238d2251b98104bda8b8,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_biochar_tobacco:5584769752b7a74bd93c,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,4,,999,,4,,4,
+biochar,batt_biochar_tobacco:d4a924799024f5fd498d,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,5,,999,,4,,5,
+biochar,batt_biochar_tobacco:67cadb7df54510b3fb50,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,4,,999,,4,,4,
+biochar,pmc_13396522:a1e45494430394757978,pmc_12526432:b7c2414345ac51cffa93,12,,6,,1,,23,,7,,3,
+biochar,pmc_13765172:e181683d108f358d1a5a,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,3,,999,,6,,6,
+biochar,batt_biochar_tobacco:67cadb7df54510b3fb50,pmc_12526432:b7c2414345ac51cffa93,999,,6,,7,,999,,7,,7,
+biochar,batt_biochar_tobacco:6a9d39cf5d1d9d1d9a90,pmc_12526432:c209279652a597dac563,999,,6,,6,,999,,5,,5,
+biochar,pmc_12526432:cf253c637bf56aa0def7,pmc_12526432:b7c2414345ac51cffa93,5,,6,,1,,6,,7,,2,
+biochar,batt_biochar_tobacco:d4a924799024f5fd498d,pmc_12526432:c209279652a597dac563,999,,6,,8,,999,,5,,6,
+biochar,batt_textile_carbon:1776811c519b45fca57c,pmc_12526432:c209279652a597dac563,999,,6,,6,,999,,5,,5,
+biochar,batt_biochar_tobacco:238d2251b98104bda8b8,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,4,,999,,6,,6,
+biochar,batt_biochar_tobacco:5584769752b7a74bd93c,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,4,,999,,6,,6,
+biochar,batt_biochar_tobacco:35a8e269b33886bca019,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,4,,999,,4,,4,
+biochar,batt_biochar_pap_ftir:ec121c95863656bd85f7,batt_biochar_arundo:a2d9ced691055c41d916,5,,3,,2,,2,,6,,2,
+biochar,batt_biochar_tobacco:1ef628d92cd57f416df3,batt_biochar_arundo:126b2d3cde521353000b,999,,3,,4,,999,,4,,4,
+biochar,batt_biochar_tobacco:2531c5f58df2dee6cc06,pmc_12526432:b7c2414345ac51cffa93,999,,6,,6,,999,,7,,7,
+biochar,batt_biochar_tobacco:b91ea35d15af00804164,batt_biochar_arundo:a2d9ced691055c41d916,999,,3,,4,,999,,6,,6,
+biochar,batt_biochar_tobacco:9c22c9a3c2e5a6afe11a,pmc_12526432:b7c2414345ac51cffa93,999,,6,,6,,999,,7,,7,
+biochar,batt_biochar_tobacco:2531c5f58df2dee6cc06,pmc_12526432:c209279652a597dac563,999,,6,,6,,999,,5,,5,
+biochar,batt_biochar_tobacco:1ef628d92cd57f416df3,pmc_12526432:c209279652a597dac563,999,,6,,7,,999,,5,,5,
+biochar,batt_biochar_tobacco:9c22c9a3c2e5a6afe11a,pmc_12526432:c209279652a597dac563,999,,6,,6,,999,,5,,5,
+biochar,batt_biochar_tobacco:0fbb25b8225e87ee3293,pmc_12526432:b7c2414345ac51cffa93,999,,6,,7,,999,,7,,7,
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:b49ef02d66d2eed5cef9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:b49ef02d66d2eed5cef9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:21e57825a32dbeff88f6,1,1.0,2,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:56b26a94f51253ec079a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:0262344100b9347a7025,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cdd6a3fb26ff56ecadc5,rod:093cd4c12869f0bd6a38,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:db231fd9319228dd5319,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,pmc_13534651:f061c19cb7e3ab51269e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:675fd9e727fae37a2d94,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cdd6a3fb26ff56ecadc5,rod:6928e41be42a2b85977e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:0c80910b58f35f2e5bf0,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:675fd9e727fae37a2d94,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:21e57825a32dbeff88f6,1,1.0,2,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cdd6a3fb26ff56ecadc5,rod:22779183d05e772eb638,1,1.0,2,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:0c80910b58f35f2e5bf0,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:8dfcf1fc1c91e48b2b93,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:6928e41be42a2b85977e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:22779183d05e772eb638,1,1.0,2,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:f6d2980a9c1756230620,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:e1419c28e71f176e9b7b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:22779183d05e772eb638,1,1.0,2,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:8dfcf1fc1c91e48b2b93,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:f6d2980a9c1756230620,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:7de81e79b41006055430,rod:6928e41be42a2b85977e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:f6d2980a9c1756230620,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:675fd9e727fae37a2d94,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:db231fd9319228dd5319,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:6928e41be42a2b85977e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:56b26a94f51253ec079a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:8dfcf1fc1c91e48b2b93,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:b49ef02d66d2eed5cef9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:8dfcf1fc1c91e48b2b93,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:0c80910b58f35f2e5bf0,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,mnhn:7de81e79b41006055430,rod:b799e971f20cc4567cd2,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:0262344100b9347a7025,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cdd6a3fb26ff56ecadc5,pmc_13534651:f061c19cb7e3ab51269e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:a40a6c6472723d8837e3,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:675fd9e727fae37a2d94,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:0c80910b58f35f2e5bf0,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:f6d2980a9c1756230620,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:c12bae46d2d60555fa0f,rod:e1419c28e71f176e9b7b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:093cd4c12869f0bd6a38,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:b799e971f20cc4567cd2,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:db231fd9319228dd5319,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:7de81e79b41006055430,rod:db231fd9319228dd5319,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:093cd4c12869f0bd6a38,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:b799e971f20cc4567cd2,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:0262344100b9347a7025,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:56b26a94f51253ec079a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,pmc_13534651:f061c19cb7e3ab51269e,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:db231fd9319228dd5319,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:cdd6a3fb26ff56ecadc5,rod:db231fd9319228dd5319,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:b49ef02d66d2eed5cef9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:cf0e129eeda3cc2e547a,rod:21e57825a32dbeff88f6,1,1.0,2,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:8ff423aebdfd43feb524,rod:21e57825a32dbeff88f6,1,1.0,2,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:7de81e79b41006055430,rod:a40a6c6472723d8837e3,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:6027f2cdb1f7291729a1,rod:e1419c28e71f176e9b7b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,tartu_atr:d5c7f909d70a6c69c95f,rod:a40a6c6472723d8837e3,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+calcite,mnhn:fddbb0431a0a29d78f2b,rod:35df20975b63f49c9f9d,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+calcite,mnhn:7de81e79b41006055430,rod:56b26a94f51253ec079a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+cassiterite,mnhn:e9b23d8853b4d8b92930,rod:4d285660149633ed7428,61,42.0,2,2.0,3,1.0,999,999.0,1,1.0,4,2.0
+cassiterite,mnhn:e9b23d8853b4d8b92930,rod:02360d942c9238f8569c,61,42.0,20,9.0,10,6.0,999,999.0,10,4.0,42,31.0
+cassiterite,mnhn:e9b23d8853b4d8b92930,rod:e2b3aeed449ff7768542,61,42.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+cassiterite,mnhn:e9b23d8853b4d8b92930,rod:27df685a38d79eac51e9,61,42.0,2,2.0,4,2.0,999,999.0,4,3.0,29,23.0
+cassiterite,mnhn:e9b23d8853b4d8b92930,rod:e4883fd6c9cab30ccf32,61,42.0,1,1.0,4,2.0,999,999.0,2,2.0,2,2.0
+cassiterite,mnhn:e9b23d8853b4d8b92930,rod:961eac359aaed04e2c01,61,42.0,999,999.0,71,44.0,999,999.0,999,999.0,999,999.0
+celestine,mnhn:a8ee4cbe2954ec39a49b,rod:4533cd93fcee7f1c9324,19,13.0,1,1.0,2,1.0,999,999.0,1,1.0,2,1.0
+celestine,mnhn:6e8b001657f568283c6c,rod:6e8dfa642792435532dc,20,13.0,1,1.0,3,1.0,999,999.0,1,1.0,4,2.0
+celestine,mnhn:6e8b001657f568283c6c,rod:74f092cdf4500558b1aa,20,13.0,1,1.0,3,1.0,999,999.0,1,1.0,4,2.0
+celestine,mnhn:a8ee4cbe2954ec39a49b,rod:74f092cdf4500558b1aa,19,13.0,1,1.0,2,1.0,999,999.0,1,1.0,2,1.0
+celestine,mnhn:a8ee4cbe2954ec39a49b,rod:108d4284e5e1828d3c23,19,13.0,1,1.0,3,1.0,999,999.0,1,1.0,2,1.0
+celestine,mnhn:a8ee4cbe2954ec39a49b,rod:81a1e9d15a9244e6c787,19,13.0,1,1.0,3,1.0,999,999.0,1,1.0,2,1.0
+celestine,mnhn:6e8b001657f568283c6c,rod:108d4284e5e1828d3c23,20,13.0,1,1.0,4,2.0,999,999.0,1,1.0,4,2.0
+celestine,mnhn:a8ee4cbe2954ec39a49b,rod:7df4be934c6d4baab01e,19,13.0,1,1.0,1,1.0,999,999.0,999,999.0,999,999.0
+celestine,mnhn:6e8b001657f568283c6c,rod:81a1e9d15a9244e6c787,20,13.0,1,1.0,4,2.0,999,999.0,1,1.0,4,2.0
+celestine,mnhn:6e8b001657f568283c6c,rod:7df4be934c6d4baab01e,20,13.0,1,1.0,2,2.0,999,999.0,999,999.0,999,999.0
+celestine,mnhn:6e8b001657f568283c6c,rod:4533cd93fcee7f1c9324,20,13.0,1,1.0,3,1.0,999,999.0,1,1.0,3,1.0
+celestine,mnhn:a8ee4cbe2954ec39a49b,rod:6e8dfa642792435532dc,19,13.0,1,1.0,2,1.0,999,999.0,1,1.0,2,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:41dbab34a0f063674196,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:4e6235be2e19969031fc,999,999.0,999,999.0,999,999.0,999,999.0,6,4.0,23,17.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:96c467803689d974d5ad,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:106e63476ec2711f79be,999,999.0,1,1.0,2,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:9855ce55422382f26fed,999,999.0,1,1.0,5,3.0,999,999.0,3,2.0,5,3.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:b78d0bfd163249266620,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:99912ee5ecb6ffa47fdc,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:fd3bb12ef46e027eeee1,999,999.0,1,1.0,4,3.0,999,999.0,2,2.0,4,3.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:db428ca8b08bad0a70e2,999,999.0,1,1.0,2,2.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:855f7063911d58f1b333,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:b90c5b3c343231f2de3e,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:41e89901b3aaacc789a3,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:5d148cecc174eb2f4aa8,999,999.0,1,1.0,2,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:863c8059a433e089b642,999,999.0,1,1.0,2,2.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:d1e16147e89ca6aba642,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:f8d5f472ad4039d4418b,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:b23253a565c37ef9a211,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0
+corundum,mnhn:376a83a3d8fa1f608ece,rod:4a25c3765012045dae96,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+dolomite,mnhn:0cd3130e8270ca90e72e,rod:c27677c4a0c4ce0aa039,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0,1,1.0
+dolomite,mnhn:0cd3130e8270ca90e72e,rod:90d734a3a073f0445ff3,1,1.0,2,2.0,1,1.0,3,3.0,2,2.0,1,1.0
+dolomite,mnhn:0cd3130e8270ca90e72e,rod:f26daa498bf321be67ab,1,1.0,1,1.0,1,1.0,3,3.0,9,5.0,2,2.0
+dolomite,mnhn:0cd3130e8270ca90e72e,rod:57d0071eb496ff209596,1,1.0,1,1.0,1,1.0,3,3.0,3,3.0,2,2.0
+dolomite,mnhn:6af2d68fb44245817a1e,rod:57d0071eb496ff209596,1,1.0,1,1.0,1,1.0,2,2.0,3,3.0,1,1.0
+dolomite,mnhn:e14ca5c7dbd4f9e07d12,rod:c27677c4a0c4ce0aa039,1,1.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+dolomite,tartu_atr:3272d6bcf5ad3bdc496f,rod:90d734a3a073f0445ff3,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+dolomite,mnhn:6af2d68fb44245817a1e,rod:4ed72c8804b4c97cb984,1,1.0,1,1.0,1,1.0,2,2.0,3,3.0,1,1.0
+dolomite,mnhn:03c9f8ca42ac69a54a60,rod:57d0071eb496ff209596,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+dolomite,tartu_atr:3272d6bcf5ad3bdc496f,rod:4ed72c8804b4c97cb984,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,2,2.0
+dolomite,tartu_atr:3272d6bcf5ad3bdc496f,rod:f26daa498bf321be67ab,1,1.0,1,1.0,1,1.0,1,1.0,9,5.0,3,3.0
+dolomite,mnhn:e14ca5c7dbd4f9e07d12,rod:4ed72c8804b4c97cb984,1,1.0,1,1.0,1,1.0,4,4.0,3,3.0,1,1.0
+dolomite,mnhn:e14ca5c7dbd4f9e07d12,rod:90d734a3a073f0445ff3,1,1.0,2,2.0,1,1.0,4,4.0,2,2.0,1,1.0
+dolomite,tartu_atr:3272d6bcf5ad3bdc496f,rod:0028b23901bf0b51292a,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+dolomite,mnhn:e14ca5c7dbd4f9e07d12,rod:57d0071eb496ff209596,1,1.0,1,1.0,1,1.0,4,4.0,3,3.0,1,1.0
+dolomite,mnhn:6af2d68fb44245817a1e,rod:0028b23901bf0b51292a,1,1.0,1,1.0,1,1.0,2,2.0,2,2.0,1,1.0
+dolomite,tartu_atr:3272d6bcf5ad3bdc496f,rod:57d0071eb496ff209596,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,2,2.0
+dolomite,mnhn:6af2d68fb44245817a1e,rod:c27677c4a0c4ce0aa039,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0,1,1.0
+dolomite,mnhn:03c9f8ca42ac69a54a60,rod:c27677c4a0c4ce0aa039,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+dolomite,mnhn:03c9f8ca42ac69a54a60,rod:0028b23901bf0b51292a,1,1.0,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0
+dolomite,mnhn:0cd3130e8270ca90e72e,rod:0028b23901bf0b51292a,1,1.0,1,1.0,1,1.0,3,3.0,2,2.0,1,1.0
+dolomite,mnhn:03c9f8ca42ac69a54a60,rod:4ed72c8804b4c97cb984,1,1.0,1,1.0,1,1.0,1,1.0,3,3.0,1,1.0
+dolomite,mnhn:03c9f8ca42ac69a54a60,rod:90d734a3a073f0445ff3,1,1.0,2,2.0,1,1.0,1,1.0,2,2.0,1,1.0
+dolomite,mnhn:e14ca5c7dbd4f9e07d12,rod:0028b23901bf0b51292a,1,1.0,1,1.0,1,1.0,4,4.0,2,2.0,1,1.0
+dolomite,mnhn:e14ca5c7dbd4f9e07d12,rod:f26daa498bf321be67ab,1,1.0,1,1.0,1,1.0,4,4.0,9,5.0,1,1.0
+dolomite,mnhn:6af2d68fb44245817a1e,rod:90d734a3a073f0445ff3,1,1.0,2,2.0,1,1.0,2,2.0,2,2.0,1,1.0
+dolomite,tartu_atr:3272d6bcf5ad3bdc496f,rod:c27677c4a0c4ce0aa039,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+dolomite,mnhn:03c9f8ca42ac69a54a60,rod:f26daa498bf321be67ab,1,1.0,1,1.0,1,1.0,1,1.0,9,5.0,2,2.0
+dolomite,mnhn:0cd3130e8270ca90e72e,rod:4ed72c8804b4c97cb984,1,1.0,1,1.0,1,1.0,3,3.0,3,3.0,2,2.0
+dolomite,mnhn:6af2d68fb44245817a1e,rod:f26daa498bf321be67ab,1,1.0,1,1.0,1,1.0,2,2.0,9,5.0,2,2.0
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,semi_go_aged:cd041c5aec3784b37861,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:4c2b8525dc686a36f345,semi_go_aged:cd041c5aec3784b37861,1,,1,,1,,1,,1,,1,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,semi_go_raman:133377cd39d7c317d509,999,,1,,3,,999,,1,,2,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,semi_go_laser:2238a10369394bd21487,999,,1,,2,,999,,1,,2,
+graphene oxide,semi_go_precursors:975875e9bd8a3ba32919,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:13745c69b19956f78de2,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:c59757134256da82e709,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:705df101958d413271be,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,3,
+graphene oxide,semi_go_precursors:ba084d644f86c3f47857,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:975875e9bd8a3ba32919,semi_go_raman:133377cd39d7c317d509,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:975875e9bd8a3ba32919,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:b71f3b6d184063e6ef6d,pmc_6733902:96937e790d11f756012f,1,,1,,1,,1,,1,,1,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,pmc_6733902:96937e790d11f756012f,999,,1,,2,,999,,1,,2,
+graphene oxide,pmc_6733902:b0bec03ee48d3ee4c54f,pmc_6733902:e1a37f06b84b274b9140,999,,1,,4,,999,,1,,3,
+graphene oxide,semi_go_precursors:7d07ffab339406748ad5,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:7d07ffab339406748ad5,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,1,
+graphene oxide,semi_go_aged:b71f3b6d184063e6ef6d,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:b71f3b6d184063e6ef6d,semi_go_raman:c414e1d1af17b79a1ab1,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:705df101958d413271be,pmc_6733902:96937e790d11f756012f,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:13745c69b19956f78de2,semi_go_aged:cd041c5aec3784b37861,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:b71f3b6d184063e6ef6d,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:975875e9bd8a3ba32919,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:27011c62532cbcfb308c,pmc_6733902:96937e790d11f756012f,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:d7ad5fd78bc06c733915,semi_go_aged:cd041c5aec3784b37861,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:4c2b8525dc686a36f345,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,pmc_6733902:e1a37f06b84b274b9140,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:13745c69b19956f78de2,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,2,
+graphene oxide,semi_go_precursors:d7ad5fd78bc06c733915,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:ba084d644f86c3f47857,pmc_6733902:96937e790d11f756012f,1,,1,,1,,1,,1,,1,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,semi_go_raman:c414e1d1af17b79a1ab1,999,,1,,2,,999,,1,,2,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,pmc_6733902:e1a37f06b84b274b9140,999,,1,,2,,999,,1,,2,
+graphene oxide,semi_go_precursors:975875e9bd8a3ba32919,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,1,
+graphene oxide,semi_go_precursors:27011c62532cbcfb308c,semi_go_aged:cd041c5aec3784b37861,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:7d07ffab339406748ad5,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:d7ad5fd78bc06c733915,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,2,
+graphene oxide,semi_go_precursors:c59757134256da82e709,semi_go_raman:c414e1d1af17b79a1ab1,1,,1,,1,,1,,1,,1,
+graphene oxide,pmc_6733902:b0bec03ee48d3ee4c54f,semi_go_raman:133377cd39d7c317d509,999,,1,,4,,999,,1,,3,
+graphene oxide,semi_go_precursors:27011c62532cbcfb308c,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,1,
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,pmc_6733902:96937e790d11f756012f,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,semi_go_raman:133377cd39d7c317d509,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:705df101958d413271be,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:7d07ffab339406748ad5,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:c59757134256da82e709,semi_go_aged:cd041c5aec3784b37861,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:ba084d644f86c3f47857,semi_go_raman:133377cd39d7c317d509,1,,1,,1,,1,,1,,1,
+graphene oxide,pmc_6733902:b0bec03ee48d3ee4c54f,semi_go_laser:2238a10369394bd21487,999,,1,,3,,999,,1,,2,
+graphene oxide,semi_go_precursors:7d07ffab339406748ad5,semi_go_raman:133377cd39d7c317d509,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_aged:13745c69b19956f78de2,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,batt_mno2_graphene:b80a342bacf5c5516fcf,999,,3,,4,,999,,999,,999,
+graphene oxide,semi_go_precursors:c59757134256da82e709,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,1,
+graphene oxide,semi_go_aged:b71f3b6d184063e6ef6d,semi_go_laser:2238a10369394bd21487,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,3,
+graphene oxide,semi_go_precursors:ba084d644f86c3f47857,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,1,
+graphene oxide,semi_go_precursors:4c2b8525dc686a36f345,batt_mno2_graphene:b80a342bacf5c5516fcf,1,,3,,1,,1,,999,,1,
+graphene oxide,pmc_6733902:62d2ca922e72a308a356,semi_go_aged:cd041c5aec3784b37861,999,,1,,2,,999,,1,,2,
+graphene oxide,semi_go_precursors:705df101958d413271be,semi_go_raman:133377cd39d7c317d509,1,,1,,1,,1,,1,,1,
+graphene oxide,semi_go_precursors:705df101958d413271be,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:3cd0db1c3559ceedf5e8,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:d7ad5fd78bc06c733915,pmc_11541988:3a6f0c29e3b090a19598,1,,1,,1,,1,,2,,1,
+graphene oxide,semi_go_precursors:4c2b8525dc686a36f345,semi_go_raman:133377cd39d7c317d509,1,,1,,1,,1,,1,,1,
+gypsum,mars_salts:ddd368376e5246694504,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:91f95de8622845f3928e,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,tartu_atr:c6c404c0caaddddc77cd,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:ddd368376e5246694504,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:3f2b27a0711568c42ec5,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,tartu_atr:c6c404c0caaddddc77cd,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,1,1.0
+gypsum,mnhn:2a0adf3fd08e359744b3,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:539d7fc05c470c7b27d7,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:ddd368376e5246694504,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,tartu_atr:c6c404c0caaddddc77cd,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:3f2b27a0711568c42ec5,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:d7274c1b2fcb569eb480,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,mnhn:539d7fc05c470c7b27d7,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:d7274c1b2fcb569eb480,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:d7274c1b2fcb569eb480,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,1,1.0
+gypsum,mnhn:539d7fc05c470c7b27d7,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,mnhn:91f95de8622845f3928e,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:91f95de8622845f3928e,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:91f95de8622845f3928e,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,1,1.0
+gypsum,mars_salts:d7274c1b2fcb569eb480,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:2a0adf3fd08e359744b3,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,tartu_atr:c6c404c0caaddddc77cd,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:539d7fc05c470c7b27d7,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:d7274c1b2fcb569eb480,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:539d7fc05c470c7b27d7,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,1,1.0
+gypsum,mnhn:2a0adf3fd08e359744b3,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,1,1.0
+gypsum,mars_salts:3f2b27a0711568c42ec5,rod:9533ab1e9af6562fe5fd,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mars_salts:3f2b27a0711568c42ec5,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:91f95de8622845f3928e,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,mars_salts:ddd368376e5246694504,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,2,2.0
+gypsum,mars_salts:ddd368376e5246694504,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,mars_salts:3f2b27a0711568c42ec5,os_chsos:57ec298bcbd75bf8406b,1,1.0,5,2.0,1,1.0,1,1.0,9,5.0,2,2.0
+gypsum,tartu_atr:c6c404c0caaddddc77cd,os_chsos:45d024736a54204851f8,1,1.0,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0
+gypsum,mnhn:2a0adf3fd08e359744b3,mars_salts:883ec202a78103220327,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+gypsum,mnhn:2a0adf3fd08e359744b3,rod:a5a8f022000716497fd9,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,mnhn:6e2e45ff70b6750515af,rod:62c2d20ac96e63372112,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:d9c7d4ebbff25d6dec2d,rod:80fbe4d88e2fb6b53070,45,23.0,1,1.0,1,1.0,45,29.0,1,1.0,1,1.0
+hematite,tartu_atr:eebceefca28ac8c04d90,rod:6d41c4fa3b8e32a7cc3b,1,1.0,2,1.0,1,1.0,1,1.0,3,2.0,1,1.0
+hematite,tartu_atr:1865ec60da612e25f08b,rod:62c2d20ac96e63372112,16,5.0,1,1.0,1,1.0,20,5.0,1,1.0,1,1.0
+hematite,tartu_atr:d9c7d4ebbff25d6dec2d,rod:6d41c4fa3b8e32a7cc3b,45,23.0,2,1.0,1,1.0,45,29.0,3,2.0,1,1.0
+hematite,tartu_atr:eebceefca28ac8c04d90,rod:80fbe4d88e2fb6b53070,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:9316dc2909dbea1e2753,rod:52de250483921d276f5a,24,7.0,1,1.0,1,1.0,22,6.0,1,1.0,1,1.0
+hematite,tartu_atr:66cf4b4278535b19376a,rod:62c2d20ac96e63372112,1,1.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+hematite,mnhn:0d1b8a706b759936c8a2,rod:52de250483921d276f5a,2,2.0,1,1.0,1,1.0,5,4.0,1,1.0,1,1.0
+hematite,mnhn:ae863a86208d2e04bc72,rod:62c2d20ac96e63372112,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:02ccb05e4aa1fe54cf43,rod:62c2d20ac96e63372112,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+hematite,tartu_atr:1865ec60da612e25f08b,rod:52de250483921d276f5a,16,5.0,1,1.0,1,1.0,20,5.0,1,1.0,1,1.0
+hematite,tartu_atr:02ccb05e4aa1fe54cf43,rod:6d41c4fa3b8e32a7cc3b,1,1.0,2,1.0,1,1.0,2,1.0,3,2.0,1,1.0
+hematite,mnhn:ae863a86208d2e04bc72,rod:80fbe4d88e2fb6b53070,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,mnhn:0d1b8a706b759936c8a2,rod:6d41c4fa3b8e32a7cc3b,2,2.0,2,1.0,1,1.0,5,4.0,3,2.0,2,2.0
+hematite,tartu_atr:02ccb05e4aa1fe54cf43,rod:80fbe4d88e2fb6b53070,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+hematite,tartu_atr:66cf4b4278535b19376a,rod:80fbe4d88e2fb6b53070,1,1.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+hematite,tartu_atr:1865ec60da612e25f08b,rod:80fbe4d88e2fb6b53070,16,5.0,1,1.0,1,1.0,20,5.0,1,1.0,1,1.0
+hematite,mnhn:6e2e45ff70b6750515af,rod:80fbe4d88e2fb6b53070,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:06fc469af2b5570489a9,rod:80fbe4d88e2fb6b53070,1,1.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+hematite,mnhn:6e2e45ff70b6750515af,rod:52de250483921d276f5a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:9316dc2909dbea1e2753,rod:6d41c4fa3b8e32a7cc3b,24,7.0,2,1.0,1,1.0,22,6.0,3,2.0,1,1.0
+hematite,mnhn:0d1b8a706b759936c8a2,rod:80fbe4d88e2fb6b53070,2,2.0,1,1.0,1,1.0,5,4.0,1,1.0,1,1.0
+hematite,tartu_atr:1865ec60da612e25f08b,rod:6d41c4fa3b8e32a7cc3b,16,5.0,2,1.0,1,1.0,20,5.0,3,2.0,1,1.0
+hematite,mnhn:ae863a86208d2e04bc72,rod:52de250483921d276f5a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:d9c7d4ebbff25d6dec2d,rod:52de250483921d276f5a,45,23.0,1,1.0,1,1.0,45,29.0,1,1.0,1,1.0
+hematite,tartu_atr:06fc469af2b5570489a9,rod:62c2d20ac96e63372112,1,1.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+hematite,tartu_atr:9316dc2909dbea1e2753,rod:80fbe4d88e2fb6b53070,24,7.0,1,1.0,1,1.0,22,6.0,1,1.0,1,1.0
+hematite,tartu_atr:02ccb05e4aa1fe54cf43,rod:52de250483921d276f5a,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+hematite,tartu_atr:06fc469af2b5570489a9,rod:6d41c4fa3b8e32a7cc3b,1,1.0,2,1.0,1,1.0,4,2.0,3,2.0,1,1.0
+hematite,mnhn:ae863a86208d2e04bc72,rod:6d41c4fa3b8e32a7cc3b,1,1.0,2,1.0,1,1.0,1,1.0,3,2.0,1,1.0
+hematite,tartu_atr:66cf4b4278535b19376a,rod:6d41c4fa3b8e32a7cc3b,1,1.0,2,1.0,1,1.0,3,2.0,3,2.0,2,2.0
+hematite,tartu_atr:eebceefca28ac8c04d90,rod:52de250483921d276f5a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,tartu_atr:06fc469af2b5570489a9,rod:52de250483921d276f5a,1,1.0,1,1.0,1,1.0,4,2.0,1,1.0,1,1.0
+hematite,tartu_atr:eebceefca28ac8c04d90,rod:62c2d20ac96e63372112,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+hematite,mnhn:0d1b8a706b759936c8a2,rod:62c2d20ac96e63372112,2,2.0,1,1.0,1,1.0,5,4.0,1,1.0,1,1.0
+hematite,tartu_atr:9316dc2909dbea1e2753,rod:62c2d20ac96e63372112,24,7.0,1,1.0,1,1.0,22,6.0,1,1.0,1,1.0
+hematite,mnhn:6e2e45ff70b6750515af,rod:6d41c4fa3b8e32a7cc3b,1,1.0,2,1.0,1,1.0,1,1.0,3,2.0,1,1.0
+hematite,tartu_atr:66cf4b4278535b19376a,rod:52de250483921d276f5a,1,1.0,1,1.0,1,1.0,3,2.0,1,1.0,1,1.0
+hematite,tartu_atr:d9c7d4ebbff25d6dec2d,rod:62c2d20ac96e63372112,45,23.0,1,1.0,1,1.0,45,29.0,1,1.0,1,1.0
+iron oxide,tartu_atr:20f9315aae2b8fbed91c,lunar_minerals_must:8e7ed038801c3c6ac6f2,4,,999,,13,,14,,999,,19,
+iron oxide,mars_salts:a4e23843e7e301817770,lunar_minerals_must:8e7ed038801c3c6ac6f2,2,,999,,12,,9,,999,,14,
+iron oxide,mars_salts:60cf4bf652a8dffe776e,lunar_minerals_must:8e7ed038801c3c6ac6f2,2,,999,,11,,3,,999,,17,
+iron oxide,tartu_atr:95f59c20e14eb6ef8e2b,lunar_minerals_must:8e7ed038801c3c6ac6f2,18,,999,,36,,999,,999,,999,
+iron oxide,mars_salts:0048b7c30e07b09dbc3f,lunar_minerals_must:8e7ed038801c3c6ac6f2,5,,999,,16,,25,,999,,37,
+iron oxide,mars_salts:a4e23843e7e301817770,mars_salts:978fed793fbf88a24bbd,2,,999,,10,,9,,999,,14,
+iron oxide,tartu_atr:20f9315aae2b8fbed91c,mars_salts:978fed793fbf88a24bbd,4,,999,,10,,14,,999,,18,
+iron oxide,tartu_atr:95f59c20e14eb6ef8e2b,mars_salts:978fed793fbf88a24bbd,18,,999,,37,,999,,999,,999,
+iron oxide,mars_salts:60cf4bf652a8dffe776e,mars_salts:978fed793fbf88a24bbd,2,,999,,6,,3,,999,,11,
+iron oxide,mars_salts:0048b7c30e07b09dbc3f,mars_salts:978fed793fbf88a24bbd,5,,999,,12,,25,,999,,33,
+magnetite,mnhn:7291cfdb54ac37e68093,pmc_9329472:b9b2ab31e0e30a3a5e30,56,35.0,999,999.0,81,38.0,999,999.0,999,999.0,999,999.0
+magnetite,mnhn:b38d7eee1cc49f60701d,rod:cace072b10569ad1275d,1,1.0,999,999.0,11,5.0,12,7.0,999,999.0,36,12.0
+magnetite,pmc_9329472:377ec49b610d80347a99,pmc_9329472:b9b2ab31e0e30a3a5e30,42,25.0,999,999.0,48,26.0,38,22.0,999,999.0,41,23.0
+magnetite,pmc_9329472:377ec49b610d80347a99,rod:cace072b10569ad1275d,42,25.0,999,999.0,44,27.0,38,22.0,999,999.0,42,24.0
+magnetite,mnhn:f3d6d76c3c5b8ad2357f,pmc_9329472:b9b2ab31e0e30a3a5e30,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0
+magnetite,tartu_atr:f183374cbd48f0b213b1,rod:cace072b10569ad1275d,8,4.0,999,999.0,21,10.0,18,9.0,999,999.0,41,14.0
+magnetite,tartu_atr:f183374cbd48f0b213b1,pmc_9329472:b9b2ab31e0e30a3a5e30,8,4.0,999,999.0,18,6.0,18,9.0,999,999.0,55,14.0
+magnetite,mnhn:7291cfdb54ac37e68093,rod:cace072b10569ad1275d,56,35.0,999,999.0,80,43.0,999,999.0,999,999.0,999,999.0
+magnetite,mnhn:b38d7eee1cc49f60701d,pmc_9329472:b9b2ab31e0e30a3a5e30,1,1.0,999,999.0,11,3.0,12,7.0,999,999.0,50,12.0
+magnetite,mnhn:f3d6d76c3c5b8ad2357f,rod:cace072b10569ad1275d,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0,999,999.0
+portlandite,pmc_12541047:2e641b98917d194949a9,rod:4c8bf07a1c984aa4d7a0,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,8,3.0
+portlandite,pmc_12541047:70e418cc6a1f6f866e72,rod:fe936f431e6610588370,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,3,2.0
+portlandite,pmc_12541047:70e418cc6a1f6f866e72,rod:4c8bf07a1c984aa4d7a0,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,2,2.0
+portlandite,pmc_12541047:87d72c4718a95f99c184,rod:fe936f431e6610588370,2,2.0,1,1.0,1,1.0,2,2.0,999,999.0,6,3.0
+portlandite,pmc_12541047:87d72c4718a95f99c184,rod:4c8bf07a1c984aa4d7a0,2,2.0,1,1.0,1,1.0,2,2.0,999,999.0,7,4.0
+portlandite,pmc_12541047:f3ce09238fe0caf420cd,rod:fe936f431e6610588370,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,4,2.0
+portlandite,pmc_12541047:2e641b98917d194949a9,rod:fe936f431e6610588370,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,4,1.0
+portlandite,pmc_12541047:8c36507bc9d2255e5a34,rod:fe936f431e6610588370,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,3,2.0
+portlandite,pmc_12541047:8c36507bc9d2255e5a34,rod:4c8bf07a1c984aa4d7a0,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,3,2.0
+portlandite,mnhn:984d33595cc42934b469,rod:fe936f431e6610588370,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,4,2.0
+portlandite,mnhn:984d33595cc42934b469,rod:4c8bf07a1c984aa4d7a0,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,3,2.0
+portlandite,pmc_12541047:f3ce09238fe0caf420cd,rod:4c8bf07a1c984aa4d7a0,1,1.0,1,1.0,1,1.0,1,1.0,999,999.0,5,3.0
+pyrite,mnhn:c8f846a84e4c279097ca,rod:8c4d1c05dabf2c3955f0,999,999.0,16,2.0,35,9.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:661a2867ac97953db888,rod:8c4d1c05dabf2c3955f0,999,999.0,16,2.0,33,9.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:c8f846a84e4c279097ca,rod:a39e042c757818ba1073,999,999.0,2,2.0,2,2.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:567829a7337d6238541a,rod:a39e042c757818ba1073,32,14.0,2,2.0,1,1.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:567829a7337d6238541a,rod:913acf8a5d2871783ef1,32,14.0,2,2.0,1,1.0,999,999.0,3,1.0,3,1.0
+pyrite,mnhn:c8f846a84e4c279097ca,rod:c503b41bce868ef8e034,999,999.0,2,2.0,2,2.0,999,999.0,2,2.0,2,2.0
+pyrite,mnhn:661a2867ac97953db888,rod:913acf8a5d2871783ef1,999,999.0,2,2.0,3,3.0,999,999.0,3,1.0,3,1.0
+pyrite,mnhn:661a2867ac97953db888,rod:a39e042c757818ba1073,999,999.0,2,2.0,3,2.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:661a2867ac97953db888,rod:17c7bbb78884e9d36f30,999,999.0,12,2.0,19,5.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:567829a7337d6238541a,rod:c503b41bce868ef8e034,32,14.0,2,2.0,1,1.0,999,999.0,2,2.0,2,2.0
+pyrite,mnhn:c8f846a84e4c279097ca,rod:17c7bbb78884e9d36f30,999,999.0,12,2.0,20,3.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:c8f846a84e4c279097ca,rod:913acf8a5d2871783ef1,999,999.0,2,2.0,3,3.0,999,999.0,3,1.0,3,1.0
+pyrite,mnhn:567829a7337d6238541a,rod:8c4d1c05dabf2c3955f0,32,14.0,16,2.0,1,1.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:567829a7337d6238541a,rod:17c7bbb78884e9d36f30,32,14.0,12,2.0,1,1.0,999,999.0,999,999.0,999,999.0
+pyrite,mnhn:661a2867ac97953db888,rod:c503b41bce868ef8e034,999,999.0,2,2.0,2,2.0,999,999.0,2,2.0,2,2.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_coesite:a6261de1aed333e47ac3,1,1.0,2,2.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:4309326cfb86b94cefee,cer_quartz_garnet:83823a85dc9c3bc80257,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_quartz_garnet:9e7b0c78224b8ac9fe5d,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_quartz_garnet:8d3a2a251bf24345051a,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_quartz_garnet:603d0316cad87940ef57,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:9e7b0c78224b8ac9fe5d,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:3f412ed684d770ba237b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:2c38c9722c959e5d577b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:721bd7cb4a5aa15a5c19,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:a2eacfe787ce50f26105,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:83823a85dc9c3bc80257,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_coesite:949fb0df2cc9fae47726,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:4309326cfb86b94cefee,cer_quartz_garnet:721bd7cb4a5aa15a5c19,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:f6cb6d34bffee132b3c9,cer_quartz_garnet:8d3a2a251bf24345051a,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:9e7b0c78224b8ac9fe5d,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:3abe68f65d5af619af5f,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_quartz_garnet:a2eacfe787ce50f26105,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_quartz_garnet:3abe68f65d5af619af5f,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_quartz_garnet:13107d31c759da3cd504,1,1.0,2,2.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:f6cb6d34bffee132b3c9,rod:bf81c6ad51e2ef08e5f4,1,1.0,2,2.0,1,1.0,2,2.0,3,2.0,1,1.0
+quartz,mnhn:f6cb6d34bffee132b3c9,cer_quartz_garnet:a2eacfe787ce50f26105,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_quartz_garnet:01237c0db4cf7cbddafe,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,tartu_atr:65597b618075aa642cbe,cer_quartz_garnet:13d43fe0359e845736b4,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:01237c0db4cf7cbddafe,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2664990b472de7d53ff0,cer_quartz_garnet:a2eacfe787ce50f26105,1,1.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+quartz,mnhn:f6cb6d34bffee132b3c9,cer_quartz_garnet:13107d31c759da3cd504,1,1.0,2,2.0,1,1.0,2,2.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,rod:bf81c6ad51e2ef08e5f4,1,1.0,2,2.0,1,1.0,1,1.0,3,2.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_coesite:f2513e9b431d2f04cc00,1,1.0,7,4.0,1,1.0,1,1.0,6,1.0,2,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:603d0316cad87940ef57,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:13d43fe0359e845736b4,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_quartz_garnet:13d43fe0359e845736b4,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_quartz_garnet:9e7b0c78224b8ac9fe5d,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:2c38c9722c959e5d577b,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,tartu_atr:65597b618075aa642cbe,cer_quartz_garnet:2c38c9722c959e5d577b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:f6cb6d34bffee132b3c9,cer_quartz_garnet:01237c0db4cf7cbddafe,1,1.0,1,1.0,1,1.0,2,2.0,1,1.0,1,1.0
+quartz,mnhn:2664990b472de7d53ff0,cer_quartz_garnet:0a18677a9fbf39c69900,1,1.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_quartz_garnet:3abe68f65d5af619af5f,1,1.0,2,2.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:816b7c6d22d0532e7835,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,rod:bf81c6ad51e2ef08e5f4,1,1.0,2,2.0,1,1.0,2,1.0,3,2.0,1,1.0
+quartz,mnhn:2664990b472de7d53ff0,cer_coesite:f2513e9b431d2f04cc00,1,1.0,7,4.0,2,1.0,4,4.0,6,1.0,2,1.0
+quartz,mnhn:4309326cfb86b94cefee,cer_quartz_garnet:816b7c6d22d0532e7835,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:0a18677a9fbf39c69900,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,tartu_atr:65597b618075aa642cbe,cer_quartz_garnet:816b7c6d22d0532e7835,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2c2934af76c0b51cbad2,cer_quartz_garnet:2c38c9722c959e5d577b,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:4309326cfb86b94cefee,rod:bf81c6ad51e2ef08e5f4,1,1.0,2,2.0,1,1.0,1,1.0,3,2.0,1,1.0
+quartz,tartu_atr:65597b618075aa642cbe,cer_quartz_garnet:13107d31c759da3cd504,1,1.0,2,2.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,tartu_atr:65597b618075aa642cbe,cer_quartz_garnet:8d3a2a251bf24345051a,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:8e2d70abbdc73090b1e5,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:8d3a2a251bf24345051a,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:816b7c6d22d0532e7835,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:6360f2010a442ed6930f,cer_quartz_garnet:8e2d70abbdc73090b1e5,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:90d7e39d3302fbc1ef51,cer_quartz_garnet:2c38c9722c959e5d577b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:3f412ed684d770ba237b,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+quartz,mnhn:2664990b472de7d53ff0,cer_quartz_garnet:721bd7cb4a5aa15a5c19,1,1.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+quartz,mnhn:effe69ab8cd3e3dde2a1,cer_quartz_garnet:3f412ed684d770ba237b,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:4309326cfb86b94cefee,cer_quartz_garnet:8e2d70abbdc73090b1e5,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0,1,1.0
+quartz,mnhn:f6cb6d34bffee132b3c9,cer_coesite:f2513e9b431d2f04cc00,1,1.0,7,4.0,1,1.0,2,2.0,6,1.0,2,1.0
+quartz,mnhn:2664990b472de7d53ff0,rod:bf81c6ad51e2ef08e5f4,1,1.0,2,2.0,1,1.0,4,4.0,3,2.0,1,1.0
+quartz,mnhn:2664990b472de7d53ff0,cer_quartz_garnet:3f412ed684d770ba237b,1,1.0,1,1.0,1,1.0,4,4.0,1,1.0,1,1.0
+quartz,mnhn:2570479a75c8bda32f73,cer_quartz_garnet:603d0316cad87940ef57,1,1.0,1,1.0,1,1.0,2,1.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:55e23652acdef9212c2b,rod:ee3272a355140cee9287,999,999.0,1,1.0,1,1.0,999,999.0,3,1.0,3,1.0
+zirconia,cer_zro2_defect:cb6820ebbf9f4cbd565b,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,97,35.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:f41c6379167cfab37ed6,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,15,10.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:c10c7e1d7101c299b9da,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zro2_defect:33501dca293a52104067,rod:ee3272a355140cee9287,999,999.0,1,1.0,3,1.0,999,999.0,3,1.0,5,1.0
+zirconia,cer_zro2_defect:33501dca293a52104067,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,3,1.0,999,999.0,1,1.0,3,1.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,rod:ee3272a355140cee9287,999,999.0,1,1.0,3,1.0,999,999.0,3,1.0,6,2.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,3,1.0,999,999.0,1,1.0,2,1.0
+zirconia,cer_zirconia_film:f41c6379167cfab37ed6,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zro2_defect:95d86bed78d5d777d3a9,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:f41c6379167cfab37ed6,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,84,25.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:33501dca293a52104067,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,2,1.0,999,999.0,1,1.0,2,1.0
+zirconia,cer_zirconia_film:4dcae8f87c0d27563ca1,semi_gemstones:dbb2877eec883fcde4a1,999,999.0,23,8.0,47,22.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:cb6820ebbf9f4cbd565b,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,115,45.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:33501dca293a52104067,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,21,13.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:c10c7e1d7101c299b9da,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,100,24.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:c10c7e1d7101c299b9da,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,2,1.0
+zirconia,cer_zro2_defect:33501dca293a52104067,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,115,44.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:95d86bed78d5d777d3a9,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,89,22.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:c10c7e1d7101c299b9da,rod:431e4de02e5308d63260,999,999.0,2,2.0,2,2.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,23,14.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:7f1f48c8645c8d3139f9,semi_gemstones:dbb2877eec883fcde4a1,999,999.0,23,8.0,49,21.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:55e23652acdef9212c2b,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,10,9.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:95d86bed78d5d777d3a9,rod:ee3272a355140cee9287,999,999.0,1,1.0,1,1.0,999,999.0,3,1.0,3,1.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,rod:431e4de02e5308d63260,999,999.0,2,2.0,4,2.0,999,999.0,1,1.0,2,1.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,97,23.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:95d86bed78d5d777d3a9,rod:431e4de02e5308d63260,999,999.0,2,2.0,2,2.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zro2_defect:cb6820ebbf9f4cbd565b,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,17,10.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,11,9.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,79,21.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,rod:ee3272a355140cee9287,999,999.0,1,1.0,1,1.0,999,999.0,3,1.0,3,1.0
+zirconia,cer_zirconia_film:7f1f48c8645c8d3139f9,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,100,26.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:55e23652acdef9212c2b,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:4dcae8f87c0d27563ca1,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:55e23652acdef9212c2b,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,93,22.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:c10c7e1d7101c299b9da,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,82,22.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:cb6820ebbf9f4cbd565b,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,2,1.0,999,999.0,1,1.0,3,1.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,semi_gemstones:dbb2877eec883fcde4a1,999,999.0,23,8.0,92,41.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:33501dca293a52104067,semi_gemstones:dbb2877eec883fcde4a1,999,999.0,23,8.0,79,38.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:4dcae8f87c0d27563ca1,rod:431e4de02e5308d63260,999,999.0,2,2.0,2,2.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:7f1f48c8645c8d3139f9,rod:431e4de02e5308d63260,999,999.0,2,2.0,2,2.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zro2_defect:33501dca293a52104067,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,131,46.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,134,47.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:55e23652acdef9212c2b,semi_gemstones:dbb2877eec883fcde4a1,999,999.0,23,8.0,34,8.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:2e699046b6c755ad9917,semi_gemstones:dbb2877eec883fcde4a1,999,999.0,23,8.0,30,9.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:a878c2142f9f00530430,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,3,1.0,999,999.0,1,1.0,4,2.0
+zirconia,cer_zirconia_film:7f1f48c8645c8d3139f9,rod:ee3272a355140cee9287,999,999.0,1,1.0,1,1.0,999,999.0,3,1.0,3,1.0
+zirconia,cer_zro2_defect:95d86bed78d5d777d3a9,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:4dcae8f87c0d27563ca1,cer_zro2_defect:e478fa4b713a47ec1452,999,999.0,73,20.0,85,26.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:55e23652acdef9212c2b,rod:431e4de02e5308d63260,999,999.0,2,2.0,2,2.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:7f1f48c8645c8d3139f9,rod:e734c6ef08fbf4dd6937,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0
+zirconia,cer_zirconia_film:f41c6379167cfab37ed6,cer_zro2_defect:ca4f0eb4f4a3678cfa25,999,999.0,89,22.0,102,28.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zirconia_film:4dcae8f87c0d27563ca1,rod:ee3272a355140cee9287,999,999.0,1,1.0,1,1.0,999,999.0,3,1.0,3,1.0
+zirconia,cer_zirconia_film:7f1f48c8645c8d3139f9,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,14,11.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:95d86bed78d5d777d3a9,cer_zro2_defect:c0e09fda073acd197142,999,999.0,9,9.0,9,9.0,999,999.0,999,999.0,999,999.0
+zirconia,cer_zro2_defect:cb6820ebbf9f4cbd565b,rod:ee3272a355140cee9287,999,999.0,1,1.0,1,1.0,999,999.0,3,1.0,5,1.0
+zirconia,cer_zirconia_film:4dcae8f87c0d27563ca1,rod:f47a129f31a51bb016ae,999,999.0,1,1.0,1,1.0,999,999.0,1,1.0,1,1.0

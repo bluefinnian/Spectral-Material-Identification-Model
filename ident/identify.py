@@ -14,8 +14,9 @@ from pathlib import Path
 
 import numpy as np
 
-from . import bands, crystal, fusion, grades, mix, nitrile, phase, readout, thermal, xrd
+from . import bands, crystal, fusion, grades, minerals, mix, nitrile, phase, readout, thermal, xrd
 from .advice import advise
+from . import names as untaught
 from .channels import softmax, thin, together
 from .preprocess import absorption_index, process
 
@@ -70,9 +71,10 @@ class Identifier:
             raise FileNotFoundError(f"{path} is missing. Build it with: python -m ident.build")
         with open(path, "rb") as h:         # written by ident.build on this machine; do not load one from a stranger
             self.b = pickle.load(h)
+        self.listed = {}        # the full shortlists of untaught materials of the sample at hand
 
-    def channel(self, name, X, M, Z=None, line=None, elements=None):
-        """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN. line: strength of the nitrile line, see ident/nitrile.py."""
+    def channel(self, name, X, M, Z=None, line=None, elements=None, curve=None):
+        """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN. line: strength of the nitrile line, see ident/nitrile.py. curve: the spectrum as ident/minerals.py prepares it, for the shortlist."""
         c = self.b["channels"][name]
         f, cal = c["fitted"], c["cal"]
         r = f.raw(X[None], M[None], Z)
@@ -94,7 +96,8 @@ class Identifier:
         why = "" if ans[0] else f"it looks most like {f.classes[best[0]]} among the taught materials, but {nearer}, which is on file and not taught, is closer still" if nearer else f"it looks most like {f.classes[best[0]]}, which the tool knows from too few laboratories to name" if thin(f.classes, best)[0] and size[0] == 1 and not new[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
         more = {}
         if names and (elements or not ans[0]):
-            more["on_file"] = names.find(X, M, elements, crystals=bool(elements))
+            self.listed[name] = names.find(X, M, elements, None, bool(elements), curve)
+            more["on_file"] = self.listed[name][:10]
         return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(both[i]), 3)) for i in o[:5]],
                     library_search=[(str(f.classes[i]), round(float(r["search"][0][i]), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
                     nearest_correlation=round(float(r["top"][0]), 3)), ev
@@ -105,7 +108,7 @@ class Identifier:
         y, k = infrared_kind(y, kind)
         X, M = process(x, y, "infrared", k)
         z = nitrile.strength(x, y, k) if kind != "reflectance" else None
-        out, ev = self.channel("infrared", X, M, line=z, elements=elements)
+        out, ev = self.channel("infrared", X, M, line=z, elements=elements, curve=minerals.curve(x, y, "infrared", k))
         self.styrene(out, "infrared", z)
         if out["ranked"][0][0] == "PE" and "grade" in self.b:
             p = float(self.b["grade"]["PE"].predict_proba(grades.features(X[None], M[None]))[0, 1])
@@ -152,7 +155,7 @@ class Identifier:
     def spectrum(self, name, x, y, elements=None):
         X, M = process(x, y, name)
         z = nitrile.strength(x, y) if name == "raman" else None
-        out, ev = self.channel(name, X, M, line=z, elements=elements)
+        out, ev = self.channel(name, X, M, line=z, elements=elements, curve=minerals.curve(x, y, name) if name in minerals.SPEC else None)
         if name == "raman":
             self.styrene(out, name, z)
         if name in bands.TABLE:
@@ -218,6 +221,7 @@ class Identifier:
     def case(self, files, **o):
         """files: {channel: (axis, values)}. Returns the per-channel answers and the combined one."""
         res, ev, seen = {}, [], [*(o.get("xrd", {}).get("elements") or ()), *o.get("xrd", {}).get("maybe", ())] or None
+        self.listed = {}
         for k, (x, y) in files.items():
             try:
                 if k == "xrd":
@@ -227,6 +231,8 @@ class Identifier:
             except ValueError as err:
                 res[k] = dict(answer="ABSTAIN", reason=f"could not be read: {err}")
         out = dict(per_channel=res, corpus=self.b["corpus"])
+        if len(self.listed) > 1:
+            out["on_file_together"] = untaught.together(self.listed)
         if len(ev) == 1:
             k = ev[0].channel
             out["answer"], out["ranked"], out["status"] = res[k]["answer"], res[k]["ranked"], "ABSTAIN" if res[k]["answer"] == "ABSTAIN" else "ANSWER"
@@ -473,6 +479,8 @@ def show(r):
         L.append("  with the " + " and ".join(r["numbers"]) + ": " + ", ".join(f"{a} {p:.0%}" for a, p in r["with_numbers"]) + " (order only, it does not make an answer)")
     if "mixture" in r:
         L.append("  mixture: " + ", ".join(f"{c['component']} {c['signal_share']:.0%} ({c['interval_90'][0]:.0%} to {c['interval_90'][1]:.0%})" for c in r["mixture"]["components"]) + " of the signal, not weight")
+    if r.get("on_file_together"):
+        L.append("  materials on file that are not taught, by infrared and Raman together (a shortlist, never a name; likenesses added, 2 at most): " + ", ".join(f"{c['name']} {c['likeness']:.2f}" + ("" if len(c["seen_by"]) > 1 else f" ({dict(raman='Raman').get(c['seen_by'][0], c['seen_by'][0])} only)") for c in r["on_file_together"]))
     for q in r.get("next", []):
         L.append(f"  measure next: {q['measure']}. {q['why'][0].upper()}{q['why'][1:]}.")
     for k, a in r["per_channel"].items():

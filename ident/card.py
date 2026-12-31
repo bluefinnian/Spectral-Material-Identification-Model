@@ -240,8 +240,15 @@ def new_routes():
 def untaught(seed=0):
     """The shortlist of untaught materials (ident/names.py) and the cases with one odd measurement (ident/fusion.py)."""
     n = pd.read_csv(ROOT / "results/names_summary.csv")
-    t = md([(NAMES[r.channel], r.group, r.used, f"{r.spectra} / {r.names} / {r.laboratories}", r.compared, f"**{P(r['first'])}**", P(r.five), P(r.ten)) for _, r in n.iterrows()],
-           ["Channel", "Untaught materials", "Used", "Spectra / names / laboratories", "Names to choose from", "Right one first", "In the first five", "In the first ten"])
+    ab = lambda r, k: f"{P(r[k + '_before'])} / **{P(r[k])}**"
+    head3 = ["Right one first, before / now", "In the first five, before / now", "In the first ten, before / now"]
+    main = n[~n.group.str.startswith("minerals:")]
+    t = md([(NAMES[r.channel], r.group, r.used, f"{r.spectra} / {r.names} / {r.laboratories}", r.compared, *(ab(r, k) for k in ("first", "five", "ten"))) for _, r in main.iterrows()],
+           ["Channel", "Untaught materials", "Used", "Spectra / names / laboratories", "Names to choose from", *head3])
+    split = md([(NAMES[r.channel], r.group.split(": ")[1], f"{r.spectra} / {r.names} / {r.laboratories}", *(ab(r, k) for k in ("first", "five", "ten"))) for _, r in n[n.group.str.startswith("minerals:")].iterrows()],
+               ["Channel", "Minerals, spectrum alone", "Spectra / names / laboratories", *head3])
+    j = pd.read_csv(ROOT / "results/names_pairs_summary.csv")
+    pair = md([(dict(raman="Raman", both="infrared and Raman").get(r.measured, r.measured), r.used, f"{r.pairs} / {r.names}", *(ab(r, k) for k in ("first", "five", "ten"))) for _, r in j.iterrows()], ["Measured", "Used", "Pairs / names", *head3])
     o = pd.read_csv(ROOT / f"results/fusion_odd_seed{seed}.csv")
     q = md([(r.sources, r.measurements, r.cases, f"{r.n:,}", f"{P(r.right_before)} / {P(r.wrong_before)}", f"**{P(r.right)}** / {P(r.wrong)}", P(r.conflict), P(r.abstain), "" if r.odd_named != r.odd_named else P(r.odd_named)) for _, r in o.iterrows()],
            ["Sources", "Measurements", "Cases", "Number", "Named right / wrong, before", "Named right / wrong, now", "CONFLICT", "No name", "Odd one named, when the answer is right"])
@@ -253,12 +260,24 @@ def untaught(seed=0):
     wrong = f"Its most common wrong names, all four together: {' and '.join(f'{a} called {b} ({v} cases)' for (a, b), v in top)}."
     head = """**The untaught materials are also offered as a shortlist of names**, never as an answer. The test compares each spectrum with those of other laboratories only, and every name counts once. "With its elements" uses the elements of the ideal formula, so a real EDS or XRF result will do somewhat worse.
 
+**Minerals are now compared in a way of their own** ([ident/minerals.py](../ident/minerals.py)). "Before" is the comparison made for plastics, asked the same questions. The new one starts at lower wavenumbers (400 cm-1 in infrared, 100 in Raman), compares the square root of the intensity so that one strong band cannot decide alone, and lets a Raman curve slide by up to 8 cm-1. Names for one substance, such as red lead and minium, now count as one; that alone moved infrared from 16 to 19 % right first, and hardly touched Raman. The rule that holds back a plastic's name was not touched.
+
+"""
+    mid = """
+
+I chose the comparison on half of the mineral names and then scored the other half. The gain in Raman holds on names it was not chosen on. In infrared the gain there is too small to count. The infrared average of old and new comparison was settled after I had seen the second half once with the new comparison alone.
+
 """
     tail = """
 
-- **Raman with the elements is worth using for minerals.** Infrared is weak: nearly all of its test is one laboratory's reflection spectra against another's ATR spectra, and those two look different for a mineral. Converting the reflection spectra (Kramers-Kronig) made it worse, so nothing is converted.
-- Only names measured in two laboratories can be tested, and they are the common ones."""
-    return dict(names=head + t + tail, odd=q, fusion_wrong=wrong)
+- **What holds infrared back is how the spectrum was measured, not the comparison.** Two in three of the infrared test spectra are light reflected from powder, nearly all from one laboratory, and the same minerals are otherwise on file as ATR spectra from another. The two kinds look different for a mineral. Where another laboratory measured the mineral in contact or transmission too, infrared does far better. I also tried to compute the reflection of a powder from the ATR spectra (Kramers-Kronig, then Hapke's scattering), and it did not help.
+- **More minerals with a second laboratory would help most.** Only names measured in two laboratories can be tested, and most minerals on file come from one.
+- "Contact or transmission" means every spectrum not marked as reflection; many sources do not say how they measured.
+
+**Infrared and Raman of one mineral go into one list.** The likenesses are added. These pairs are put together from different spectra of the same mineral, not measured on one sample, and spectra marked as reflection are left out of the infrared half. There are few minerals to test this on, so take the figures as a direction.
+
+"""
+    return dict(names=head + t + mid + split + tail + pair, odd=q, fusion_wrong=wrong)
 
 
 def powder():

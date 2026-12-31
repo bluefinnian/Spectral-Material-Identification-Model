@@ -1,0 +1,7 @@
+measured,used,pairs,names,first,five,ten,first_before,five_before,ten_before
+infrared,spectra alone,672,19,0.4246,0.5544,0.5667,0.3447,0.4965,0.5088
+infrared,with its elements,542,16,0.4521,0.5625,0.5812,0.3771,0.5375,0.5938
+raman,spectra alone,672,19,0.5718,0.7921,0.8289,0.4044,0.6882,0.7473
+raman,with its elements,542,16,0.6623,0.876,0.901,0.4938,0.7738,0.7738
+both,spectra alone,672,19,0.6442,0.8082,0.8553,0.5162,0.749,0.7882
+both,with its elements,542,16,0.7708,0.8774,0.9188,0.6307,0.8106,0.8177

@@ -5,7 +5,7 @@ Two uses, both by plain comparison with every such spectrum:
   a brake: when an untaught material's spectrum is closer to the sample than any taught material's, the taught name is not given (ident/agree.py measures what that costs).
 
 python -m ident.names scores the shortlist between laboratories: a spectrum counts only spectra of other laboratories, and only names that another laboratory measured too can be found.
-Nothing was tuned for it: the curves are prepared and compared as for plastics.
+The brake compares the curves as for plastics, and nothing was tuned for it. In the shortlist, minerals are compared in a way of their own, ident/minerals.py; everything else as for plastics.
 """
 import json, re, sys
 
@@ -13,6 +13,7 @@ import numpy as np, pandas as pd, pyarrow.parquet as pq
 
 from agents.harvest import OUT, ROOT
 
+from . import minerals
 from .data import CEMENT, KERATIN, NAMED, NYLONS, SHORT, UNSEEN, label
 from .search import Library
 
@@ -52,6 +53,17 @@ def raw(channel):
     ids = pd.read_csv(ROOT / f"splits/grouped_{channel}.csv").set_index("record_id")
     t = pd.concat([pq.read_table(OUT / f"{s}.parquet", columns=["record_id", "material_raw"]).to_pandas() for s in ids.source_id.unique()]).drop_duplicates("record_id").set_index("record_id").material_raw
     return t[t.index.isin(ids.index)]
+
+
+def together(lists, n=10):
+    """One shortlist from the full shortlists of two techniques: the likenesses of a name are added, and a name that one technique does not have on file, or finds unlike the sample, gets nothing from it."""
+    total, formula = {}, {}
+    for technique, found in lists.items():
+        for c in found:
+            total.setdefault(c["name"], {})[technique] = c["likeness"]
+            formula[c["name"]] = formula.get(c["name"]) or c["formula"]
+    o = sorted(total, key=lambda k: -sum(total[k].values()))[:n]
+    return [dict(name=k, formula=formula[k], likeness=round(sum(total[k].values()), 3), seen_by=sorted(total[k])) for k in o]
 
 
 def variety(names, answer):
@@ -101,15 +113,32 @@ def fits(formula, given):
 
 
 class Names:
-    def __init__(self, t, X, M, axis):
+    def __init__(self, t, X, M, axis, channel=None, curves=None):
+        """channel, curves: the same spectra as ident/minerals.py prepares them."""
         self.t, self.lib = t.reset_index(drop=True), Library(X, M, t.name.to_numpy(), axis, min_overlap=.5)
+        self.t["listed"] = [minerals.one_name(n) if c else n for n, c in zip(self.t.name, self.t.crystal)]
+        known = self.t[self.t.formula != ""].drop_duplicates("listed").set_index("listed").formula
+        self.t["formula"] = self.t.formula.where(self.t.formula != "", self.t.listed.map(known)).fillna("")
+        self.channel, self.curves = channel, curves
 
     def likeness(self, X, M):
         return self.lib.correlate(X, M)
 
-    def find(self, X, M, given=None, n=10, crystals=False):
-        """The n closest names. given: elements seen in the sample; names whose formula needs another one are dropped."""
-        t = self.t.assign(likeness=self.likeness(X[None], M[None])[0])
+    def shortlist(self, X, M, S=None, N=None):
+        """Likeness for the shortlist: minerals by ident/minerals.py where the query (S, N) and the curve on file allow it, the rest as for plastics."""
+        C = self.likeness(X, M)
+        if S is None or self.curves is None:
+            return C
+        k = np.flatnonzero(self.t.crystal)
+        new, w = minerals.likeness(S, N, self.curves[0][k], self.curves[1][k], self.channel), minerals.WITH_OLD[self.channel]
+        old = C[:, k]
+        C[:, k] = np.where(new > -.9, np.where(old > -.9, w * old + (1 - w) * new, new), old)
+        return C
+
+    def find(self, X, M, given=None, n=10, crystals=False, curve=None):
+        """The n closest names. given: elements seen in the sample; names whose formula needs another one are dropped. curve: the sample as minerals.curve() prepares it."""
+        t = self.t.assign(likeness=self.shortlist(X[None], M[None], *(a[None] for a in curve or ()))[0])
+        t["name"] = t.listed
         t = t[(t.likeness >= LEAST) & (t.crystal | (not crystals))]
         t = t.sort_values("likeness", ascending=False).drop_duplicates("name")
         if given:
@@ -137,47 +166,123 @@ def of(channel, ch=None, without=()):
     i = pd.Series(np.arange(len(ch.d)), index=ch.d.record_id).reindex(t.record_id)
     ok = i.notna().to_numpy()
     i = i[ok].astype(int).to_numpy()
-    return Names(t[ok], ch.X[i], ch.M[i], ch.axis), ch
+    t = t[ok]
+    raw = {}
+    for s, g in t.groupby("source"):
+        q = pq.read_table(OUT / f"{s}.parquet", columns=["record_id", "axis", "values", "value_kind"]).to_pandas()
+        raw |= {r.record_id: (np.asarray(r.axis, float), np.asarray(r.values, float), r.value_kind) for r in q[q.record_id.isin(set(g.record_id))].itertuples()}
+    return Names(t, ch.X[i], ch.M[i], ch.axis, channel, minerals.curves([raw[r] for r in t.record_id], channel)), ch
+
+
+def modes():
+    """{record_id: how an infrared spectrum was measured}, see agents/ir_mode.py"""
+    return pd.read_csv(ROOT / "data/infrared_mode.csv").set_index("record_id")["mode"]
 
 
 def score(channel):
-    """Every untaught spectrum whose name another laboratory measured too, against the spectra of the other laboratories."""
+    """Every untaught spectrum whose name another laboratory measured too, against the spectra of the other laboratories.
+    rank is the tool's shortlist, rank_plastics the same question with minerals compared as plastics are."""
+    from .techniques import elements
     b, ch = of(channel)
     t = b.t
     i = pd.Series(np.arange(len(ch.d)), index=ch.d.record_id).reindex(t.record_id).astype(int).to_numpy()
-    C, rows = b.likeness(ch.X[i], ch.M[i]), []
+    mode = t.record_id.map(modes()) if channel == "infrared" else pd.Series("", index=t.index)
+    mirror = mode.eq("reflection").to_numpy()
+    C = dict(rank=b.shortlist(ch.X[i], ch.M[i], *b.curves), rank_plastics=b.likeness(ch.X[i], ch.M[i]))
+    formula, rows = t.drop_duplicates("listed").set_index("listed").formula, []
     for lab, g in t.groupby("laboratory"):
-        o = t[(t.laboratory != lab)]
-        have = set(o.name)
+        o = t[t.laboratory != lab]
         for j, r in g.iterrows():
-            if r["name"] not in have:
+            k = o[o.crystal] if r.crystal else o
+            mine = k.listed == r.listed
+            if not mine.any():
                 continue
-            s = pd.Series(C[j][o.index], index=o["name"].to_numpy())
-            s = s[o.crystal.to_numpy()] if r.crystal else s
-            s = s.groupby(level=0).max().sort_values(ascending=False)
-            if r["name"] not in s.index:
-                continue
-            row = dict(channel=channel, record_id=r.record_id, laboratory=lab, name=r["name"], crystal=r.crystal, compared=len(s), rank=int((s >= s[r["name"]]).sum()), first=s.index[0], likeness=s.iloc[0], rank_elements=np.nan)
-            from .techniques import elements
-            el = elements(r.formula) - {"C", "O"} if r.formula else set()
-            if el:
-                f = o.drop_duplicates("name").set_index("name").formula
-                k = s[[fits(f[n], el) is not False for n in s.index]]
-                row["rank_elements"] = int((k >= s[r["name"]]).sum()) if r["name"] in k.index else 999
+            row = dict(channel=channel, record_id=r.record_id, laboratory=lab, name=r.listed, crystal=r.crystal, mode=mode[j], same_mode=bool((mine & (mirror[k.index] == mirror[j])).any()), compared=k.listed.nunique())
+            for col, c in C.items():
+                s = pd.Series(c[j][k.index], index=k.listed.to_numpy()).groupby(level=0).max().sort_values(ascending=False)
+                row[col] = int((s >= s[r.listed]).sum())
+                if col == "rank":
+                    row |= dict(first=s.index[0], likeness=s.iloc[0])
+                el = elements(r.formula) - {"C", "O"} if r.formula else set()
+                if el:
+                    u = s[[fits(formula[n], el) is not False for n in s.index]]
+                    row[col + "_elements"] = int((u >= s[r.listed]).sum()) if r.listed in u.index else 999
             rows.append(row)
     return pd.DataFrame(rows)
 
 
-def summary(t):
-    """Each name counts once, however many spectra it has."""
+def pairs(most=60, seed=0):
+    """Infrared and Raman of the same mineral from different spectra, put together here: they are not two measurements of one sample. Infrared measured in contact or transmission only.
+    Every spectrum meets only curves of other laboratories."""
+    from .techniques import elements
+    side = {}
+    for channel in ("infrared", "raman"):
+        b, ch = of(channel)
+        t, i = b.t, pd.Series(np.arange(len(ch.d)), index=ch.d.record_id).reindex(b.t.record_id).astype(int).to_numpy()
+        use = t.crystal & (~t.record_id.map(modes()).eq("reflection") if channel == "infrared" else True)
+        q = np.flatnonzero(use)
+        best = {}
+        for how, C in (("now", b.shortlist(ch.X[i][q], ch.M[i][q], b.curves[0][q], b.curves[1][q])), ("before", b.likeness(ch.X[i][q], ch.M[i][q]))):
+            for a, j in enumerate(q):
+                k = (t.crystal & (t.laboratory != t.laboratory[j]) & (C[a] >= LEAST)).to_numpy()
+                best[how, j] = pd.Series(C[a][k], index=t.listed.to_numpy()[k]).groupby(level=0).max()
+        have = t[t.crystal].groupby("listed").laboratory.nunique()
+        side[channel] = t.loc[q][t.listed[q].isin(have[have > 1].index)], best, t.drop_duplicates("listed").set_index("listed").formula
+    (a, A, fa), (r, R, fr) = side["infrared"], side["raman"]
+    rng, rows, formula = np.random.default_rng(seed), [], fr.where(fr != "").combine_first(fa).fillna("")
+    for name in sorted(set(a.listed) & set(r.listed)):
+        p = [(i, j) for i in a.index[a.listed == name] for j in r.index[r.listed == name]]
+        el = elements(formula[name]) - {"C", "O"} if formula[name] else set()
+        for i, j in [p[k] for k in rng.permutation(len(p))[:most]]:
+            row = dict(name=name, infrared_record=a.record_id[i], raman_record=r.record_id[j])
+            for how in ("now", "before"):
+                x, y = A[how, i], R[how, j]
+                for col, s in (("infrared", x), ("raman", y), ("both", x.add(y, fill_value=0))):
+                    row[f"{col}_{how}"] = int((s >= s[name]).sum()) if name in s.index else 999
+                    if el:
+                        u = s[[fits(formula[n], el) is not False for n in s.index]]
+                        row[f"{col}_{how}_elements"] = int((u >= u[name]).sum()) if name in u.index else 999
+            rows.append(row)
+    return pd.DataFrame(rows)
+
+
+def pair_summary(d):
     rows = []
+    for k in ("infrared", "raman", "both"):
+        for e, used in (("", "spectra alone"), ("_elements", "with its elements")):
+            v = d[d[f"{k}_now{e}"].notna()]
+            rows.append(dict(measured=k, used=used, pairs=len(v), names=v.name.nunique(), **rates(v, f"{k}_now{e}"), **{a + "_before": b for a, b in rates(v, f"{k}_before{e}").items()}))
+    return pd.DataFrame(rows)
+
+
+def rates(v, col):
+    """Share with the right name first, in the first five and in the first ten. Each name counts once, however many spectra it has."""
+    q = v.groupby("name")[col]
+    return {w: q.agg(lambda r: (r <= n).mean()).mean() for w, n in (("first", 1), ("five", 5), ("ten", 10))}
+
+
+def summary(t):
+    rows = []
+
+    def add(c, group, how, v, col):
+        v = v[v[col].notna()]
+        if len(v):
+            before = rates(v, col.replace("rank", "rank_plastics"))
+            rows.append(dict(channel=c, group=group, used=how, spectra=len(v), names=v.name.nunique(), laboratories=v.laboratory.nunique(), compared=int(v.compared.median()), **rates(v, col), **{k + "_before": x for k, x in before.items()}))
+
     for (c, k), g in t.groupby(["channel", "crystal"]):
-        for col, how in (("rank", "spectrum alone"), ("rank_elements", "with its elements")):
-            v = g[g[col].notna()]
-            if len(v) and (k or col == "rank"):
-                q = v.groupby("name")[col]
-                rows.append(dict(channel=c, group="minerals and compounds" if k else "rubbers and rarer plastics", used=how, spectra=len(v), names=v.name.nunique(), laboratories=v.laboratory.nunique(), compared=int(v.compared.median()),
-                                 **{w: q.agg(lambda r: (r <= n).mean()).mean() for w, n in (("first", 1), ("five", 5), ("ten", 10))}))
+        add(c, "minerals and compounds" if k else "rubbers and rarer plastics", "spectrum alone", g, "rank")
+        if not k:
+            continue
+        add(c, "minerals and compounds", "with its elements", g, "rank_elements")
+        half = g.name.map(minerals.chosen_on)
+        add(c, "minerals: names the comparison was chosen on", "spectrum alone", g[half], "rank")
+        add(c, "minerals: names only scored", "spectrum alone", g[~half], "rank")
+        if c == "infrared":
+            m = g["mode"].eq("reflection")
+            add(c, "minerals: contact or transmission, the same on file", "spectrum alone", g[~m & g.same_mode], "rank")
+            add(c, "minerals: contact or transmission, only reflection on file", "spectrum alone", g[~m & ~g.same_mode], "rank")
+            add(c, "minerals: reflection from powder", "spectrum alone", g[m], "rank")
     return pd.DataFrame(rows)
 
 
@@ -185,6 +290,9 @@ def main():
     t = pd.concat([score(c) for c in ("infrared", "raman")])
     t.round(4).to_csv(ROOT / "results/names.csv", index=False)
     s = summary(t); s.round(4).to_csv(ROOT / "results/names_summary.csv", index=False)
+    print(s.round(3).to_string())
+    d = pairs(); d.to_csv(ROOT / "results/names_pairs.csv", index=False)
+    s = pair_summary(d); s.round(4).to_csv(ROOT / "results/names_pairs_summary.csv", index=False)
     print(s.round(3).to_string())
 
 
