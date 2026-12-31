@@ -779,7 +779,7 @@ def proteus(s, cls, raw, b, *, sample, raw_file, cond=None, **k):
         if name.startswith("Mass/%"):
             put(s, cls, raw, "tga", T, a[:, j], instrument=h.get("INSTRUMENT", "NETZSCH"), sample=sample, raw_file=raw_file, cond={x: v for x, v in c.items() if x != "segment"}, **k)
         elif name.startswith("DSC/(mW/mg)"):
-            way = "down" if h.get("EXO") == "-1" else "up" if h.get("EXO") == "1" else exo(T, a[:, j], c["segment"])
+            way = "down" if h.get("EXO", "").lstrip("+") == "-1" else "up" if h.get("EXO", "").lstrip("+") == "1" else exo(T, a[:, j], c["segment"])
             put(s, cls, raw, "dsc", T, a[:, j], instrument=h.get("INSTRUMENT", "NETZSCH"), sample=sample, raw_file=raw_file, cond={**c, "exotherm_direction": way}, **k)
 
 
@@ -1029,7 +1029,7 @@ def _(s):
             cond=dict(mode="diffuse reflectance", mean_of_readings=5, note="bark, heartwood and sapwood; the file gives codes only"))
 
 
-HIDE = {"Pickled collagen": ("leather", "hide collagen, pickled, before tanning"), "HAc-ZA-TL": ("leather", "leather tanned with zeolite"), "CSHAc-ZA-TL": ("leather", "leather tanned with zeolite and chitosan")}
+HIDE = {"Pickled collagen": ("pickled hide", "hide collagen, pickled, before tanning"), "HAc-ZA-TL": ("leather", "leather tanned with zeolite"), "CSHAc-ZA-TL": ("leather", "leather tanned with zeolite and chitosan")}
 
 
 @adapter("hide_tanning_scidb")
