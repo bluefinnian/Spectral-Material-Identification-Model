@@ -1,0 +1,456 @@
+name,laboratory,record_id,compared,place
+Ba1 C4 O4,ENSICAEN,rod:54fcaf28378856d600b1,468,1
+Ba1 C4 O4,ENSICAEN,rod:29571b5d18a33f682159,468,1
+Ba1 C4 O4,University of Trento,rod:472fb4bb483942a2563a,501,1
+Ba1 C4 O4,University of Verona,rod:816e8e82330c103a5fbc,496,1
+Ba1 O2,ENSICAEN,rod:ef07265a14f55cb3732b,468,3
+Ba1 O2,ENSICAEN,rod:95e70572df79df8f0167,468,1
+Ba1 O2,University of Trento,rod:a48881e59c2e2b443a4e,501,1
+Ba1 O2,University of Verona,rod:74e70ed286a7e26244f1,496,1
+MXene,cer_ha_mxene,cer_ha_mxene:129d206f5abf646508b7,502,2
+MXene,cer_max_ti3alc2,cer_max_ti3alc2:8da26bf857ffa7fbb419,501,1
+MXene,cer_mxene_pda,cer_mxene_pda:25afe1ddce3402f479be,502,87
+MXene,cer_mxene_pda,cer_mxene_pda:58434d546d84595dddad,502,30
+MXene,cer_mxene_pda,cer_mxene_pda:f10744438117acd50958,502,10
+MXene,cer_mxene_pda,cer_mxene_pda:3df4fee24427b8026029,502,34
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:f3c36438984055ecfc40,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:9e581625923dfc67b6f2,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:94e89568dd8ef8e53b75,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:62e2c9c376fe815b4b35,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:e0e6811db00015913fde,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:dcdafd6495c86cf4692c,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:4f447f5a82722ef987e3,502,1
+MXene,cer_mxene_raman_gd,cer_mxene_raman_gd:453ce1eba1f6bbc2f256,502,1
+MXene,cer_mxene_ti3c2,cer_mxene_ti3c2:4338e4fbed51422d805f,502,1
+MXene,cer_mxene_ti3c2,cer_mxene_ti3c2:70e2b81e34e163b34c0f,502,1
+MXene,cer_mxene_ti3c2,cer_mxene_ti3c2:d61427f2fef0092d97c6,502,1
+MXene,cer_mxene_ti3c2,cer_mxene_ti3c2:2c34cc8c708c73b33864,502,1
+MXene,cer_mxene_ti3c2,cer_mxene_ti3c2:213882e23e76f00e1097,502,1
+TiO2 (phase not stated),semi_tio2_wo3,semi_tio2_wo3:08d079e002735cf345e1,502,2
+TiO2 (phase not stated),semi_wo3_mo,semi_wo3_mo:8f895adcc666d215f3b1,502,2
+WSe2,semi_2d_res2,semi_2d_res2:c3567d80361849511d5d,501,1
+WSe2,semi_wse2_layers,semi_wse2_layers:a9653465573e8a51cbfc,502,1
+WSe2,semi_wse2_layers,semi_wse2_layers:baa76eb54bd4e67f52e8,502,1
+WSe2,semi_wse2_layers,semi_wse2_layers:9677bd9f987eecdae991,502,1
+WSe2,semi_wse2_layers,semi_wse2_layers:08e2ae0f4e43f1d56d11,502,1
+WSe2,semi_wse2_layers,semi_wse2_layers:f7614da2f465e0df30b1,502,1
+WSe2,semi_wse2_layers,semi_wse2_layers:3755680b8da8e7174306,502,1
+activated / porous carbon,batt_porous_carbon,batt_porous_carbon:e0f4ed405c3de04823f0,502,9
+activated / porous carbon,batt_porous_carbon,batt_porous_carbon:ab2631feaafad6bf897a,502,8
+activated / porous carbon,batt_porous_carbon,batt_porous_carbon:824b672d19139777a465,502,12
+activated / porous carbon,batt_teacarbon,batt_teacarbon:fbf78aadada3be0331da,502,9
+activated / porous carbon,batt_teacarbon,batt_teacarbon:7f3ada5fc4f4f4ca1496,502,9
+activated / porous carbon,batt_teacarbon,batt_teacarbon:72934fb70c8a654ff12f,502,8
+albite,Arizona University,rod:695a6029a2a66b22e97b,227,1
+albite,Arizona University,rod:d0b14145654b78d3de68,227,2
+albite,Arizona University,rod:9421dd546051161e8aaf,227,4
+albite,Arizona University,rod:469eb8015181273ed223,227,1
+albite,Arizona University,rod:5e06396c1479667902fd,227,1
+albite,Arizona University,rod:22d25eb282640d8826ac,227,2
+albite,Arizona University,rod:e05b4de9d9802a0f6065,227,4
+albite,Arizona University,rod:88433d2f6e4c4fdb176e,227,2
+albite,IMMM Maine university,rod:98ac5f88372c1cabe3a4,487,1
+alunite,Arizona University,rod:6e3d3e62463deb4b4159,227,78
+alunite,Arizona University,rod:4438d413307e72bf84cb,227,66
+alunite,ENSICAEN,rod:e6efac0f2d55b50afeae,468,124
+alunite,ENSICAEN,rod:8d2b0d90ee0ce04b0bd7,468,2
+alunite,University of Trento,rod:2d81ce46917381f2c69f,501,1
+ammonium paratungstate,ENSICAEN,rod:85496af40c16b08ecab8,468,1
+ammonium paratungstate,University of Trento,rod:a93a5436fe11e96c4d0e,501,1
+analcime,Arizona University,rod:614d0d5cde19edf9bc4e,227,1
+analcime,Arizona University,rod:088ca10ae90c82542a8c,227,1
+analcime,Arizona University,rod:62219439cffb44cdc4d2,227,1
+analcime,Arizona University,rod:934b4f97999101c9d8b6,227,1
+analcime,IMMM Maine university,rod:e88982e1f093ccc78713,487,1
+anatase,Arizona University,rod:3d8aa649772439bd7191,227,1
+anatase,Arizona University,rod:ea6ddc79bbb30f991d79,227,1
+anatase,Arizona University,rod:b1cb15ff6d4ecd061333,227,1
+anatase,Arizona University,rod:5c884c45735598056efd,227,1
+anatase,Arizona University,rod:1a1672169b841d9e460d,227,1
+anatase,Arizona University,rod:282d7a5c765dfdd822ab,227,1
+anatase,Arizona University,rod:ffa2586507b5dbbf8440,227,1
+anatase,ENSICAEN,rod:d9f946a3129d3deb50e1,468,1
+anatase,ENSICAEN,rod:437aeaa10e38d3aefdf7,468,1
+anatase,University of Trento,rod:121df78275b87d98f0da,501,1
+anatase,University of Verona,rod:14253cc0083be58961ec,496,1
+anatase,semi_gcn_ps_tio2,semi_gcn_ps_tio2:f129fbdf178ce93566df,502,2
+aragonite,Arizona University,rod:773768dd32b540dc9702,227,2
+aragonite,Arizona University,rod:ad4a0b1d46940bd630d6,227,2
+aragonite,Arizona University,rod:58e06d4bfa67fb56711e,227,3
+aragonite,Arizona University,rod:5ab640b6a6c01512fa5d,227,2
+aragonite,Arizona University,rod:9887ba9eb19776182db1,227,2
+aragonite,Arizona University,rod:ea2d00deba206894a4bd,227,1
+aragonite,University of Verona,rod:a14fd91d468864ad8419,496,1
+argutite,ENSICAEN,rod:d73d4b49f6e5048eba92,468,1
+argutite,ENSICAEN,rod:dd4cdbff9c9d6d0a5089,468,1
+argutite,University of Verona,rod:53823af0036575978c89,496,1
+barite,Arizona University,rod:d572840caadb8a74088f,227,1
+barite,Arizona University,rod:9b3e6538da5548e03000,227,1
+barite,Arizona University,rod:023bb9f00b29b547335b,227,2
+barite,Arizona University,rod:7d7190f7ce8c6c4eb807,227,1
+barite,Arizona University,rod:9ff0571ffe6c2488bffa,227,1
+barite,Arizona University,rod:be45586eb93e235d449a,227,1
+barite,Arizona University,rod:a5093f30a233e50b6d51,227,1
+barite,ENSICAEN,rod:8ebaf5af30733399d76c,468,1
+barite,ENSICAEN,rod:64f061bbd61e136010b4,468,1
+barite,University of Trento,rod:414414fdb7aa20902908,501,2
+barite,University of Verona,rod:0dd9070131f9eb07e88a,496,1
+barium hydroxide,University of Trento,rod:31e5b735b056f682e0d5,501,1
+barium hydroxide,University of Verona,rod:681f6fb1fb2087eff0b5,496,1
+barium titanate,ENSICAEN,rod:7d4a2aebb87f24386200,468,1
+barium titanate,ENSICAEN,rod:16f9c4bf358b79cb237c,468,1
+barium titanate,University of Trento,rod:2eee77b31574be439383,501,1
+barium titanate,University of Verona,rod:39691c8127725feba796,496,1
+biochar,batt_biochar_arundo,batt_biochar_arundo:126b2d3cde521353000b,502,3
+biochar,batt_biochar_arundo,batt_biochar_arundo:a2d9ced691055c41d916,502,3
+biochar,pmc_12526432,pmc_12526432:b7c2414345ac51cffa93,502,6
+biochar,pmc_12526432,pmc_12526432:c209279652a597dac563,502,6
+bismuth trinitrate,ENSICAEN,rod:6a97f29952752e79f4c1,468,1
+bismuth trinitrate,University of Trento,rod:0e205f82b4448f6631e9,501,6
+bismutite,Arizona University,rod:03b19874ba9732b41a48,227,1
+bismutite,Arizona University,rod:18668bec70c9937848ba,227,2
+bismutite,ENSICAEN,rod:f5e904104d6fd7b19ac6,468,1
+bismutite,University of Trento,rod:eb2116f82ef42828ff05,501,1
+bismutite,University of Verona,rod:0f1f85150f29e93351cf,496,1
+boric acid,ENSICAEN,rod:d34f585c6122ffe55417,468,2
+boric acid,ENSICAEN,rod:c3fab29a57fa68aaae01,468,2
+boric acid,University of Trento,rod:33bc2fe58b93cd134542,501,2
+boric acid,University of Verona,rod:962e9770bb4d54938fe0,496,1
+boron trioxide,ENSICAEN,rod:990a017fb52e5f8d141b,468,1
+boron trioxide,ENSICAEN,rod:2d9371d74d6c0b937600,468,1
+boron trioxide,University of Trento,rod:bada9793392f39b1d86f,501,1
+boron trioxide,University of Verona,rod:e0aa8dff7a0b446984b4,496,2
+brucite,Arizona University,rod:666d13f4f1b45d307b28,227,1
+brucite,Arizona University,rod:660fae13ac018d9cbb24,227,1
+brucite,University of Verona,rod:9729ddbbc6859b559c93,496,1
+butlerite,Arizona University,rod:b8e88e7451580728ae5a,227,1
+butlerite,Arizona University,rod:c458aa967cebae5a4477,227,1
+butlerite,mars_salts,mars_salts:c863d7d79eb189a7fcac,495,1
+cadmium iodide,ENSICAEN,rod:619d3ba2a7f262ac86a6,468,1
+cadmium iodide,ENSICAEN,rod:3a697feba5cc00ba650d,468,1
+cadmium iodide,University of Trento,rod:c7777eeb7e91b6099455,501,1
+cadmium iodide,University of Verona,rod:3b57ada0d646228c0a42,496,1
+caesium nitrate,ENSICAEN,rod:e33d701a5dd15e1ed6e2,468,1
+caesium nitrate,ENSICAEN,rod:eabaf6c82d9f3f6943b6,468,1
+caesium nitrate,University of Trento,rod:09e2e05363477b49a317,501,1
+caesium nitrate,University of Verona,rod:958bded2b16558723387,496,1
+calcite,Arizona University,rod:8dfcf1fc1c91e48b2b93,227,1
+calcite,Arizona University,rod:0c80910b58f35f2e5bf0,227,1
+calcite,Arizona University,rod:db231fd9319228dd5319,227,1
+calcite,Arizona University,rod:b49ef02d66d2eed5cef9,227,1
+calcite,Arizona University,rod:675fd9e727fae37a2d94,227,1
+calcite,Arizona University,rod:f6d2980a9c1756230620,227,1
+calcite,Arizona University,rod:21e57825a32dbeff88f6,227,2
+calcite,Arizona University,rod:e1419c28e71f176e9b7b,227,1
+calcite,Arizona University,rod:35df20975b63f49c9f9d,227,1
+calcite,Arizona University,rod:22779183d05e772eb638,227,2
+calcite,ENSICAEN,rod:0262344100b9347a7025,468,1
+calcite,ENSICAEN,rod:a40a6c6472723d8837e3,468,1
+calcite,IMMM Maine university,rod:6928e41be42a2b85977e,487,1
+calcite,University of Trento,rod:b799e971f20cc4567cd2,501,1
+calcite,University of Verona,rod:093cd4c12869f0bd6a38,496,1
+calcite,University of Verona,rod:56b26a94f51253ec079a,496,1
+calcite,pmc_13534651,pmc_13534651:f061c19cb7e3ab51269e,502,1
+calcium peroxide,ENSICAEN,rod:ccf1820db0c83b43ac3e,468,1
+calcium peroxide,ENSICAEN,rod:47225be95bce6e833c92,468,1
+calcium peroxide,University of Trento,rod:f14bc969bb618d9d3bcd,501,1
+calcium peroxide,University of Verona,rod:7a684ebc392f4b645312,496,1
+cassiterite,Arizona University,rod:e2b3aeed449ff7768542,227,1
+cassiterite,Arizona University,rod:27df685a38d79eac51e9,227,2
+cassiterite,Arizona University,rod:02360d942c9238f8569c,227,20
+cassiterite,Arizona University,rod:961eac359aaed04e2c01,227,47
+cassiterite,ENSICAEN,rod:e4883fd6c9cab30ccf32,468,1
+cassiterite,ENSICAEN,rod:4d285660149633ed7428,468,2
+celestine,Arizona University,rod:81a1e9d15a9244e6c787,227,1
+celestine,Arizona University,rod:108d4284e5e1828d3c23,227,1
+celestine,ENSICAEN,rod:6e8dfa642792435532dc,468,1
+celestine,ENSICAEN,rod:4533cd93fcee7f1c9324,468,1
+celestine,University of Trento,rod:7df4be934c6d4baab01e,501,1
+celestine,University of Verona,rod:74f092cdf4500558b1aa,496,1
+ceria,ENSICAEN,rod:0c74614b17f6ad907122,468,1
+ceria,ENSICAEN,rod:ce3e58fc85c1c9f73a67,468,1
+ceria,University of Verona,rod:5cb4540ef7eacf6165c9,496,1
+ceria,cer_ceria_gdpr,cer_ceria_gdpr:606fc7f2baeb105f2d73,502,1
+ceria,cer_ceria_gdpr,cer_ceria_gdpr:2f46d4c59acac2fc4df1,502,1
+ceria,cer_ceria_gdpr,cer_ceria_gdpr:c3cc8797f1c73b18a4be,502,4
+ceria,cer_ceria_gdpr,cer_ceria_gdpr:579eb847351324372522,502,4
+ceria,cer_ceria_nanoshape,cer_ceria_nanoshape:53081c5992eed4a52b72,502,1
+ceria,cer_ceria_nanoshape,cer_ceria_nanoshape:37672ef2bdcf512974de,502,1
+ceria,cer_ceria_nanoshape,cer_ceria_nanoshape:3c9458c46e57ad55d936,502,1
+ceria,location not stated,rod:2ad5ae61dc2c1fffa356,502,1
+corundum,Arizona University,rod:b90c5b3c343231f2de3e,227,1
+corundum,Arizona University,rod:96c467803689d974d5ad,227,1
+corundum,Arizona University,rod:4a25c3765012045dae96,227,1
+corundum,Arizona University,rod:fd3bb12ef46e027eeee1,227,1
+corundum,Arizona University,rod:5d148cecc174eb2f4aa8,227,1
+corundum,Arizona University,rod:db428ca8b08bad0a70e2,227,1
+corundum,Arizona University,rod:f8d5f472ad4039d4418b,227,1
+corundum,Arizona University,rod:863c8059a433e089b642,227,1
+corundum,Arizona University,rod:855f7063911d58f1b333,227,1
+corundum,Arizona University,rod:9855ce55422382f26fed,227,1
+corundum,Arizona University,rod:41e89901b3aaacc789a3,227,1
+corundum,Arizona University,rod:4e6235be2e19969031fc,227,56
+corundum,Arizona University,rod:106e63476ec2711f79be,227,1
+corundum,Arizona University,rod:99912ee5ecb6ffa47fdc,227,1
+corundum,Arizona University,rod:41dbab34a0f063674196,227,1
+corundum,ENSICAEN,rod:d1e16147e89ca6aba642,468,1
+corundum,ENSICAEN,rod:b23253a565c37ef9a211,468,85
+corundum,University of Verona,rod:b78d0bfd163249266620,496,149
+crocoite,ENSICAEN,rod:1304db8ee2f1d81e40d0,468,1
+crocoite,ENSICAEN,rod:ed050f34a0db7d78b6f2,468,1
+crocoite,University of Verona,rod:3797bc82bb2215e89c72,496,1
+diopside,University of Verona,rod:709476e4f03356140eb1,496,272
+diopside,silicate_grain_raman,silicate_grain_raman:a03c5a1ff92cde15fb84,499,307
+diopside,silicate_grain_raman,silicate_grain_raman:104f457640a1cb39ece2,499,396
+diopside,silicate_grain_raman,silicate_grain_raman:209201f1d77899de6c28,499,343
+diopside,silicate_grain_raman,silicate_grain_raman:eca5d64a1216f3989cc5,499,273
+diopside,silicate_grain_raman,silicate_grain_raman:e7b1fa5856b644707185,499,383
+diopside,silicate_grain_raman,silicate_grain_raman:6f1d5a7e1395020a9579,499,362
+diopside,silicate_grain_raman,silicate_grain_raman:3878dc42701bba660474,499,401
+diopside,silicate_grain_raman,silicate_grain_raman:e35d16794d474d36017f,499,300
+diopside,silicate_grain_raman,silicate_grain_raman:d31f766579abc55b9834,499,284
+diopside,silicate_grain_raman,silicate_grain_raman:ba0ff202f9ac6883237a,499,307
+dolomite,Arizona University,rod:57d0071eb496ff209596,227,1
+dolomite,Arizona University,rod:4ed72c8804b4c97cb984,227,1
+dolomite,Arizona University,rod:c27677c4a0c4ce0aa039,227,1
+dolomite,Arizona University,rod:0028b23901bf0b51292a,227,1
+dolomite,IMMM Maine university,rod:f26daa498bf321be67ab,487,1
+dolomite,University of Verona,rod:90d734a3a073f0445ff3,496,2
+erbium oxide,ENSICAEN,rod:d5dc48b0421f54acb61a,468,60
+erbium oxide,ENSICAEN,rod:76890c0c7e240fd99ec3,468,444
+erbium oxide,University of Trento,rod:dd217ff7ca92a67de46b,501,1
+erbium oxide,University of Verona,rod:1bdf6abb7666f0e55acc,496,1
+eskolaite,ENSICAEN,rod:a594e7894a96f8111c3d,468,1
+eskolaite,ENSICAEN,rod:d8a271531c6332791a63,468,1
+eskolaite,University of Verona,rod:bbe5e2ff02bd09afce61,496,1
+europium oxide,ENSICAEN,rod:499b2bccd5b34c0aaff4,468,81
+europium oxide,ENSICAEN,rod:b1985f9c9b0b54c2c208,468,443
+europium oxide,University of Verona,rod:aa94df3da74ef7353ac9,496,109
+forsterite,IMMM Maine university,rod:c318a7a58bf7dbeb3d04,487,1
+forsterite,University of Verona,rod:865312a98ee5e6aab477,496,1
+forsterite,olivine_pressure,olivine_pressure:61e16cc4bfe6487c330b,498,1
+forsterite,olivine_pressure,olivine_pressure:e66bd744f1abf18832f3,498,1
+forsterite,silicate_grain_raman,silicate_grain_raman:d585413954ee3f23d3ae,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:97f39e955ff4dd883a8b,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:1ed7c741b97da0d675eb,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:619c281f98b5d597b2a1,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:ad413e6facc0732cdb59,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:f82fd71050d8865ea3e4,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:9b4367bc1cdadda0f9c2,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:d866cff6ce6029a4120c,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:3f865ba994aa4bc74ad4,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:99b8bedd940d1f38cb4e,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:4850aebcade9987f75e0,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:ad83e4bd724c8a356595,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:fc42392f62419edd410d,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:ce337c9c9de4cae3fe1c,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:3a60756fe5075ed53a4f,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:de2e14c6eca2a2e2c3fc,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:004d2d7b13774210dd56,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:3c146688a3555891aeba,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:358831fe53c1b1225d02,499,1
+forsterite,silicate_grain_raman,silicate_grain_raman:3c5e4ea32cfaef5bfd8f,499,1
+gadolina,ENSICAEN,rod:7fd82158d270f7ec24b1,468,1
+gadolina,ENSICAEN,rod:a0bc23762ea3372215d8,468,1
+gadolina,University of Trento,rod:9880a940557735b781ec,501,1
+gadolina,University of Verona,rod:c08315e47f4620d2ec34,496,1
+goethite,ENSICAEN,rod:82e629efc242b7c37a45,468,1
+goethite,University of Verona,rod:1cb8af291c428c94ab4e,496,1
+graphene oxide,batt_mno2_graphene,batt_mno2_graphene:b80a342bacf5c5516fcf,502,3
+graphene oxide,pmc_11541988,pmc_11541988:3a6f0c29e3b090a19598,502,1
+graphene oxide,pmc_6733902,pmc_6733902:e1a37f06b84b274b9140,502,1
+graphene oxide,pmc_6733902,pmc_6733902:96937e790d11f756012f,502,1
+graphene oxide,semi_go_aged,semi_go_aged:cd041c5aec3784b37861,502,1
+graphene oxide,semi_go_laser,semi_go_laser:2238a10369394bd21487,501,1
+graphene oxide,semi_go_raman,semi_go_raman:133377cd39d7c317d509,502,1
+graphene oxide,semi_go_raman,semi_go_raman:c414e1d1af17b79a1ab1,502,1
+graphite,IMMM Maine university,rod:15bfc079f8d9c03e5705,487,1
+graphite,batt_graphite_stage,batt_graphite_stage:e53d864ea2ff61eb4ee5,501,2
+gypsum,IMMM Maine university,rod:a5a8f022000716497fd9,487,1
+gypsum,University of Verona,rod:9533ab1e9af6562fe5fd,496,1
+gypsum,mars_salts,mars_salts:883ec202a78103220327,495,1
+gypsum,os_chsos,os_chsos:45d024736a54204851f8,502,1
+gypsum,os_chsos,os_chsos:57ec298bcbd75bf8406b,502,5
+hashemite,ENSICAEN,rod:4002a4bb258b17dcdafa,468,1
+hashemite,ENSICAEN,rod:0cefab8c0ba7afafc59f,468,1
+hashemite,University of Trento,rod:a4a3ba6d587c3d8dcba4,501,1
+hedenbergite,Arizona University,rod:c67afb0b52eb31ca83bf,227,38
+hedenbergite,Arizona University,rod:027adc5574f9df72c835,227,97
+hedenbergite,Arizona University,rod:7d7cf8b6d9a90c32e405,227,67
+hedenbergite,Arizona University,rod:17a24df4c7910799fc58,227,127
+hedenbergite,Arizona University,rod:f107978ac3d2ce4f4f1d,227,119
+hedenbergite,Arizona University,rod:e02869e4d388b53c0821,227,105
+hedenbergite,IMMM Maine university,rod:04a6d9538c2d3354c471,487,82
+hematite,ENSICAEN,rod:80fbe4d88e2fb6b53070,468,1
+hematite,ENSICAEN,rod:6d41c4fa3b8e32a7cc3b,468,2
+hematite,IMMM Maine university,rod:52de250483921d276f5a,487,1
+hematite,University of Verona,rod:62c2d20ac96e63372112,496,1
+holmium oxide,ENSICAEN,rod:0613303929d8add0a212,468,45
+holmium oxide,ENSICAEN,rod:d75d421bcd11c76aa3ee,468,290
+holmium oxide,University of Trento,rod:7d3b08c6da5b5df75620,501,35
+ilmenite,ilmenite_raman,ilmenite_raman:5287ddea5ea56b32cdc2,501,5
+ilmenite,ilmenite_raman,ilmenite_raman:d528536760fa67ae12ce,501,15
+ilmenite,ilmenite_raman,ilmenite_raman:d6d77c0048d6bd9b8ecc,501,27
+ilmenite,lunar_minerals_must,lunar_minerals_must:1d4634255ac9ccbec4d7,500,6
+indium oxide,ENSICAEN,rod:70aa39206afa3fc11a3b,468,1
+indium oxide,University of Trento,rod:c5704b7fc7405030ed27,501,1
+indium oxide,University of Verona,rod:c45d0ea3a3b615d21d9e,496,1
+iron oxide,lunar_minerals_must,lunar_minerals_must:8e7ed038801c3c6ac6f2,500,172
+iron oxide,mars_salts,mars_salts:978fed793fbf88a24bbd,495,286
+iron sulfate,ENSICAEN,rod:f72bf47090933d36f96f,468,2
+iron sulfate,ENSICAEN,rod:46bc8711dfe35a6024fe,468,1
+iron sulfate,University of Verona,rod:f119f385cf42dbe47934,496,1
+iron sulfate,location not stated,rod:684954e1a9c46cc6acad,502,2
+lepidocrocite,Arizona University,rod:8b4be4f10aed948fd93f,227,1
+lepidocrocite,Arizona University,rod:24a6d55e24d488ad2122,227,1
+lepidocrocite,University of Verona,rod:e30de92fcb13aefdbf4c,496,1
+lithium carbonate,ENSICAEN,rod:b08f8d0680b999d0cd19,468,1
+lithium carbonate,ENSICAEN,rod:ac24860b45bd9a4d4fc9,468,1
+lithium carbonate,University of Trento,rod:e1cf0a6b7cd9c529572b,501,1
+lithium carbonate,University of Verona,rod:6c4b2fe941c11bcbffb5,496,1
+lithium carbonate,seidb,seidb:a332b04388f9209d4762,494,1
+lithium metaborate,ENSICAEN,rod:9c68329f2ec2287e5e83,468,123
+lithium metaborate,University of Trento,rod:015368ac6c9f139b4716,501,163
+lithium molybdate,ENSICAEN,rod:613018118713c613b7f6,468,1
+lithium molybdate,ENSICAEN,rod:62cb8d104afe9f91a840,468,1
+lithium molybdate,University of Trento,rod:97458f582ee5130120a8,501,1
+lithium molybdate,University of Verona,rod:eaf0df9b695e4473fb07,496,1
+magnetite,IMMM Maine university,rod:cace072b10569ad1275d,487,412
+magnetite,pmc_9329472,pmc_9329472:b9b2ab31e0e30a3a5e30,502,462
+molybdenite,semi_2d_res2,semi_2d_res2:4e0dc3677335d1ef67bf,501,1
+molybdenite,semi_mos2_flakes,semi_mos2_flakes:ffc2d045cffe1dab4d9c,502,1
+molybdenite,semi_mos2_flakes,semi_mos2_flakes:bf18e9a79211df0cc5c7,502,1
+molybdenite,semi_mos2_mbe,semi_mos2_mbe:feea6c951a9dcabc160a,502,2
+molybdenite,semi_mos2_mbe,semi_mos2_mbe:c35286cd831c8a26df03,502,2
+molybdenite,semi_mos2_mbe,semi_mos2_mbe:6200cc9280d9ce6fd8d6,502,1
+molybdite,ENSICAEN,rod:54e0fad735b549765e99,468,1
+molybdite,ENSICAEN,rod:7ce4f7d179577f270973,468,1
+molybdite,ENSICAEN,rod:2c55eead3ea1fba25b02,468,1
+molybdite,University of Trento,rod:e86af7774ec9d1b1231a,501,1
+molybdite,University of Verona,rod:f965cc9617b215d98fcb,496,1
+monetite,ENSICAEN,rod:40f33f4a5dec7f363196,468,1
+monetite,ENSICAEN,rod:762a3a523690494aa8f0,468,1
+monetite,University of Trento,rod:99458379337882b9903c,501,1
+monetite,University of Verona,rod:2c59cef2fd93a0cae41f,496,1
+nahcolite,ENSICAEN,rod:09358d57b8cde720c03c,468,1
+nahcolite,University of Trento,rod:958c7f9028fb7b839d5f,501,1
+nahcolite,University of Verona,rod:49d070ab7da9c13c8ded,496,1
+neodymium oxide,ENSICAEN,rod:f82afa8a7329f55969ba,468,1
+neodymium oxide,ENSICAEN,rod:35a71844d7591d95f051,468,135
+neodymium oxide,University of Trento,rod:220313c1d46a7c6ee721,501,1
+neodymium oxide,University of Verona,rod:2fbf2d7e1e47a9fcfc69,496,1
+niobite,ENSICAEN,rod:0aa4cd9e094a9c58d972,468,1
+niobite,ENSICAEN,rod:523073e1dfae63d53b05,468,1
+niobite,University of Trento,rod:6f97eac98a38f7ed4b96,501,1
+niobite,University of Verona,rod:c03ec1794823de8407bc,496,1
+niobium dioxide,ENSICAEN,rod:69ec091f40b85b33beea,468,189
+niobium dioxide,ENSICAEN,rod:87c9f41823f98eea8360,468,352
+niobium dioxide,University of Trento,rod:74bfed3bd3e2a5822cae,501,1
+niobium dioxide,University of Verona,rod:75a3c33bdd7202e53fad,496,1
+nitrobarite,ENSICAEN,rod:ae72445a5ec389add24a,468,1
+nitrobarite,ENSICAEN,rod:711fb34d7b73d196df82,468,1
+nitrobarite,University of Trento,rod:8a51aa585faeca1cf12e,501,1
+nitrobarite,University of Verona,rod:52a307037bea7cdebad4,496,1
+nitrocalcite,ENSICAEN,rod:174f16772115772ce827,468,1
+nitrocalcite,ENSICAEN,rod:a34c448cbb1be14bf606,468,1
+nitrocalcite,University of Trento,rod:95b8946ff7aaa773a517,501,1
+nitrocalcite,University of Verona,rod:155eda81bcc70882ad5d,496,1
+plattnerite,ENSICAEN,rod:9cc1a7e455e19dae8b56,468,1
+plattnerite,ENSICAEN,rod:812199ddad0a251313eb,468,29
+plattnerite,University of Trento,rod:6bd7d2efdb8a1437a7f9,501,2
+plattnerite,University of Verona,rod:7e6fe965fbaf4dde8b39,496,22
+portlandite,University of Trento,rod:fe936f431e6610588370,501,1
+portlandite,University of Verona,rod:4c8bf07a1c984aa4d7a0,496,1
+potassium nitrate,ENSICAEN,rod:06f69324e71996cdfab4,468,7
+potassium nitrate,ENSICAEN,rod:50e89f6025c42e3aeab6,468,5
+potassium nitrate,University of Trento,rod:d7b327f1e0c3ae7347e1,501,1
+pyrite,Arizona University,rod:8c4d1c05dabf2c3955f0,227,16
+pyrite,Arizona University,rod:a39e042c757818ba1073,227,2
+pyrite,Arizona University,rod:17c7bbb78884e9d36f30,227,12
+pyrite,Arizona University,rod:c503b41bce868ef8e034,227,2
+pyrite,IMMM Maine university,rod:913acf8a5d2871783ef1,487,2
+quartz,ENSICAEN,rod:bf81c6ad51e2ef08e5f4,468,2
+quartz,cer_coesite,cer_coesite:949fb0df2cc9fae47726,501,2
+quartz,cer_coesite,cer_coesite:a6261de1aed333e47ac3,501,2
+quartz,cer_coesite,cer_coesite:f2513e9b431d2f04cc00,501,7
+quartz,cer_quartz_garnet,cer_quartz_garnet:2c38c9722c959e5d577b,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:0a18677a9fbf39c69900,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:13d43fe0359e845736b4,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:3f412ed684d770ba237b,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:3abe68f65d5af619af5f,502,2
+quartz,cer_quartz_garnet,cer_quartz_garnet:603d0316cad87940ef57,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:721bd7cb4a5aa15a5c19,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:01237c0db4cf7cbddafe,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:9e7b0c78224b8ac9fe5d,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:816b7c6d22d0532e7835,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:8e2d70abbdc73090b1e5,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:13107d31c759da3cd504,502,2
+quartz,cer_quartz_garnet,cer_quartz_garnet:83823a85dc9c3bc80257,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:8d3a2a251bf24345051a,502,1
+quartz,cer_quartz_garnet,cer_quartz_garnet:a2eacfe787ce50f26105,502,1
+rutile,ENSICAEN,rod:41c146b36c2bc9397056,468,1
+rutile,University of Trento,rod:9455486fa439e5e6dd59,501,1
+rutile,University of Verona,rod:6199b90e9dba71394f1e,496,1
+samarium  oxide,ENSICAEN,rod:4714594740742c3dcc78,468,1
+samarium  oxide,University of Trento,rod:ca3df5286fbebb105bc1,501,3
+samarium  oxide,University of Verona,rod:5f45b30e2ee1e6f893c0,496,6
+scandia,ENSICAEN,rod:87576e900ba1becd8a08,468,1
+scandia,ENSICAEN,rod:067874ef944e4f65ac39,468,4
+scandia,University of Verona,rod:77e7b5a29e1cceb44b43,496,1
+shcherbianite,ENSICAEN,rod:98aea0dae327d0d439f1,468,5
+shcherbianite,ENSICAEN,rod:8712acdfe93d424072df,468,3
+shcherbianite,University of Trento,rod:220ea7abcbc8e1cd5703,501,2
+siderite,IMMM Maine university,rod:a7d8754b4c057e16ba51,487,5
+siderite,University of Verona,rod:88c5a264fb1578bbb171,496,6
+sodium borohydride,ENSICAEN,rod:35ba22596477b8759183,468,2
+sodium borohydride,ENSICAEN,rod:919a8491d85377ad4d37,468,1
+sodium borohydride,University of Trento,rod:ab22bd45ca651d3fdb84,501,1
+sodium borohydride,University of Verona,rod:8d5488e4510e1721a535,496,2
+sodium nitrate,ENSICAEN,rod:74cf715c0759aa723400,468,1
+sodium nitrate,ENSICAEN,rod:2f7a2c766f9d549d4a6d,468,1
+sodium nitrate,ENSICAEN,rod:ef975270496ec29c825b,468,1
+sodium nitrate,ENSICAEN,rod:0c626e39488ae13f75bc,468,1
+sodium nitrate,University of Trento,rod:b5c54609ea15f49e8842,501,1
+sodium nitrate,University of Trento,rod:be4abad8fba3a413ce0d,501,1
+sodium nitrate,University of Verona,rod:2e8efe4baad2f340e1c6,496,1
+sodium nitrate,University of Verona,rod:d16dba5506d9da2613cb,496,1
+sphaerobismoite,ENSICAEN,rod:59c1c265a4e465668a98,468,4
+sphaerobismoite,ENSICAEN,rod:f8d8ba644655f2996237,468,1
+sphaerobismoite,University of Trento,rod:ee8ba40843e198cb05c1,501,1
+sphaerobismoite,University of Verona,rod:34f7e7dec22b22dc7365,496,1
+strontium nitrate,ENSICAEN,rod:6c10ed1e54e35ef1f75a,468,1
+strontium nitrate,ENSICAEN,rod:96552ac226356c87cbf2,468,1
+strontium nitrate,University of Trento,rod:8ce673b6b9989392a80d,501,1
+strontium nitrate,University of Verona,rod:62bf0f0d9ac774fcb0cb,496,1
+tantalite,ENSICAEN,rod:29a58b0c6bbf03fc11a2,468,1
+tantalite,ENSICAEN,rod:d110241ffcd2afb0f965,468,1
+tantalite,University of Trento,rod:5bbac61484cb51b3d216,501,1
+tantalite,University of Verona,rod:710597ba53f526ab4419,496,1
+thenardite,ENSICAEN,rod:2b8ead2428272fc0fd37,468,1
+thenardite,ENSICAEN,rod:1b8f99dc0bf7ccbdef3e,468,1
+thenardite,University of Trento,rod:f85a3e96e2feb8fff07f,501,1
+thenardite,University of Verona,rod:457f3721266a29dbaae4,496,1
+tungsten dioxide,ENSICAEN,rod:36a9152183cde7bcd344,468,1
+tungsten dioxide,ENSICAEN,rod:16cfc2f78e052e302633,468,1
+tungsten dioxide,University of Trento,rod:3d8c58a156d4841359d7,501,1
+tungsten trioxide,semi_wo3_crystal,semi_wo3_crystal:fbf22c83ac65d954f815,502,2
+tungsten trioxide,semi_wo3_liion,semi_wo3_liion:2dd86e9c0603a0a26a24,502,1
+tungsten trioxide,semi_wo3_mo,semi_wo3_mo:20714e321e5cdc60d4c5,502,1
+tungsten trioxide,semi_wo3_mo,semi_wo3_mo:56b6db869b0f8894bed6,502,2
+tungsten trioxide,semi_wo3_mo,semi_wo3_mo:a0c5764373d9e72bc820,502,1
+tungsten trioxide,semi_wo3_mo,semi_wo3_mo:5c88e707c5d1ab053f52,502,2
+valentinite,ENSICAEN,rod:337429d77bc8df2a706a,468,1
+valentinite,ENSICAEN,rod:64ddbe29f4923ecb1508,468,1
+valentinite,University of Verona,rod:8476d323467f380d2a6d,496,1
+ytterbia,ENSICAEN,rod:e911295189e58bffcd9c,468,1
+ytterbia,ENSICAEN,rod:2599ffd9e6d7bf552ad6,468,1
+ytterbia,University of Trento,rod:62ad067f1d46ab4f648e,501,1
+ytterbia,University of Verona,rod:4475bcec00bc296c46b9,496,1
+zirconia,ENSICAEN,rod:f47a129f31a51bb016ae,468,1
+zirconia,ENSICAEN,rod:431e4de02e5308d63260,468,2
+zirconia,University of Trento,rod:ee3272a355140cee9287,501,1
+zirconia,University of Verona,rod:e734c6ef08fbf4dd6937,496,1
+zirconia,cer_zro2_defect,cer_zro2_defect:c0e09fda073acd197142,502,9
+zirconia,cer_zro2_defect,cer_zro2_defect:e478fa4b713a47ec1452,502,73
+zirconia,cer_zro2_defect,cer_zro2_defect:ca4f0eb4f4a3678cfa25,502,89
+zirconia,semi_gemstones,semi_gemstones:dbb2877eec883fcde4a1,502,23

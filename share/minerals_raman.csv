@@ -1,0 +1,95 @@
+name,laboratory,pattern,compared,spectrum,together,no_formula
+albite,Arizona University,mnhn,227,1,2,False
+albite,Arizona University,mnhn,227,2,2,False
+albite,Arizona University,mnhn,227,4,2,False
+albite,IMMM Maine university,feldspar_vtir,487,1,2,False
+alunite,Arizona University,mnhn,227,78,78,False
+alunite,Arizona University,mnhn,227,66,66,False
+alunite,ENSICAEN,mnhn,468,124,124,False
+alunite,ENSICAEN,mnhn,468,2,1,False
+alunite,University of Trento,mnhn,501,1,1,False
+analcime,Arizona University,mnhn,227,1,1,False
+analcime,Arizona University,mnhn,227,1,1,False
+analcime,Arizona University,mnhn,227,1,1,False
+analcime,IMMM Maine university,mnhn,487,1,1,False
+anatase,Arizona University,mnhn,227,1,1,False
+anatase,Arizona University,mnhn,227,1,1,False
+anatase,Arizona University,mnhn,227,1,1,False
+anatase,ENSICAEN,mnhn,468,1,1,False
+anatase,ENSICAEN,mnhn,468,1,1,False
+anatase,University of Trento,mnhn,501,1,1,False
+anatase,University of Verona,mnhn,496,1,1,False
+anatase,semi_gcn_ps_tio2,mnhn,502,2,1,False
+aragonite,Arizona University,mnhn,227,2,1,False
+aragonite,Arizona University,mnhn,227,2,1,False
+aragonite,Arizona University,mnhn,227,3,1,False
+aragonite,University of Verona,mnhn,496,1,1,False
+brucite,Arizona University,mnhn,227,1,1,False
+brucite,Arizona University,mnhn,227,1,1,False
+brucite,University of Verona,mnhn,496,1,1,False
+calcite,Arizona University,mnhn,227,1,1,False
+calcite,Arizona University,mnhn,227,1,1,False
+calcite,Arizona University,mnhn,227,1,1,False
+calcite,ENSICAEN,mnhn,468,1,1,False
+calcite,ENSICAEN,mnhn,468,1,1,False
+calcite,IMMM Maine university,mnhn,487,1,1,False
+calcite,University of Trento,mnhn,501,1,1,False
+calcite,University of Verona,mnhn,496,1,1,False
+calcite,University of Verona,mnhn,496,1,1,False
+calcite,pmc_13534651,mnhn,502,1,1,False
+cassiterite,Arizona University,mnhn,227,1,1,False
+cassiterite,Arizona University,mnhn,227,2,1,False
+cassiterite,Arizona University,mnhn,227,20,5,False
+cassiterite,ENSICAEN,mnhn,468,1,1,False
+cassiterite,ENSICAEN,mnhn,468,2,1,False
+celestine,Arizona University,mnhn,227,1,1,False
+celestine,Arizona University,mnhn,227,1,1,False
+celestine,ENSICAEN,mnhn,468,1,1,False
+celestine,ENSICAEN,mnhn,468,1,1,False
+celestine,University of Trento,mnhn,501,1,1,False
+celestine,University of Verona,mnhn,496,1,1,False
+dolomite,Arizona University,mnhn,227,1,1,False
+dolomite,Arizona University,mnhn,227,1,1,False
+dolomite,Arizona University,mnhn,227,1,1,False
+dolomite,IMMM Maine university,mnhn,487,1,1,False
+dolomite,University of Verona,mnhn,496,2,1,False
+goethite,ENSICAEN,mnhn,468,1,1,False
+goethite,University of Verona,mnhn,496,1,1,False
+gypsum,IMMM Maine university,mnhn,487,1,1,False
+gypsum,University of Verona,mnhn,496,1,1,False
+gypsum,mars_salts,mnhn,495,1,1,False
+gypsum,os_chsos,mnhn,502,1,1,False
+gypsum,os_chsos,mnhn,502,5,1,False
+hematite,ENSICAEN,mnhn,468,1,1,False
+hematite,ENSICAEN,mnhn,468,2,1,False
+hematite,IMMM Maine university,mnhn,487,1,1,False
+hematite,University of Verona,mnhn,496,1,1,False
+ilmenite,ilmenite_raman,mnhn,501,5,17,True
+ilmenite,ilmenite_raman,mnhn,501,15,23,True
+ilmenite,ilmenite_raman,mnhn,501,27,29,True
+ilmenite,lunar_minerals_must,mnhn,500,6,15,True
+lepidocrocite,Arizona University,mnhn,227,1,1,False
+lepidocrocite,Arizona University,mnhn,227,1,1,False
+lepidocrocite,University of Verona,mnhn,496,1,1,False
+lithium carbonate,ENSICAEN,seidb,468,1,1,False
+lithium carbonate,ENSICAEN,seidb,468,1,1,False
+lithium carbonate,University of Trento,seidb,501,1,1,False
+lithium carbonate,University of Verona,seidb,496,1,1,False
+lithium carbonate,seidb,seidb,494,1,1,False
+magnetite,IMMM Maine university,mnhn,487,412,412,False
+magnetite,pmc_9329472,mnhn,502,462,462,False
+portlandite,University of Trento,mnhn,501,1,1,False
+portlandite,University of Verona,mnhn,496,1,1,False
+pyrite,Arizona University,mnhn,227,16,6,False
+pyrite,Arizona University,mnhn,227,2,2,False
+pyrite,Arizona University,mnhn,227,12,3,False
+pyrite,IMMM Maine university,mnhn,487,2,2,False
+quartz,ENSICAEN,mnhn,468,2,2,False
+quartz,cer_coesite,feldspar_vtir,501,2,2,False
+quartz,cer_coesite,feldspar_vtir,501,2,2,False
+quartz,cer_coesite,mnhn,501,7,3,False
+quartz,cer_quartz_garnet,feldspar_vtir,502,1,1,False
+quartz,cer_quartz_garnet,mnhn,502,1,1,False
+quartz,cer_quartz_garnet,feldspar_vtir,502,1,1,False
+siderite,IMMM Maine university,mnhn,487,5,2,False
+siderite,University of Verona,mnhn,496,6,2,False

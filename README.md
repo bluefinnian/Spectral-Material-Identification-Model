@@ -57,6 +57,21 @@ python -m ident.build && python -m ident.near_infrared && python -m ident.figure
 
 Each job takes a config file and a seed and writes plain files to `results/`. On a cluster, set `MMI_SCHEDULER=slurm` (or `pbs`), `MMI_CPUS`, `MMI_HOURS` and `MMI_SETUP`, and give several seeds: `jobs/submit.sh jobs/configs/mixtures.yaml "0 1 2 3" --set series=500`. The scheduler lines are all in `jobs/submit.sh`.
 
+## The drop-a-file page
+
+`share/web/` is a page that does this in a browser: drop in an infrared, Raman or powder diffraction file, add a second measurement, see the shortlist, the closest measured spectrum and how well the tool does. The file never leaves the computer. Its model is trained only on spectra whose licence lets anyone share them with credit (`share/sources.csv` lists every source and the reason it is in or out), so it can be given away. The model and its library are spectra too, so they are not in git. Build them from the corpus:
+
+```
+python -m share.licences                              # which sources are open
+python -m share.score infrared open; python -m share.score infrared full; python -m share.score raman open; python -m share.score raman full
+python -m share.export share/web/data                 # the shareable model and library
+for c in infrared raman; do python -m share.minerals $c; done; python -m share.together share/web/data     # minerals by name, and two measurements
+python -m share.scorecard share/web/data              # the figures the page shows
+python -m share.check share/web/data                  # the page's engine against the Python tool
+```
+
+On the same held-out laboratories the shareable model puts the right material first for 87 % of infrared spectra (full model 86 %) and 88 % of Raman spectra (full model 92 %). It names fewer Raman spectra: 35 % against 66 %. The diffraction lines are SIMULATED.
+
 ## Check a structure you made
 
 `python -m ident.structure SMILES --c13 LIST --h1 LIST --mz MASS` compares a proposed structure with measured spectra, signal by signal, for compounds that need not be in any library. It answers that the structure is consistent, that it doesn't fit, that another isomer fits better, or that it can't tell, and it names the close isomers the data don't rule out. `--instead SMILES` adds a structure to compare with, such as a side product. It works from the repository alone: `data/structure/` holds weights and limits, no spectra. How often it catches a wrong structure, and what it can't see: [reports/structure_card.md](reports/structure_card.md).

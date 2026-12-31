@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Material identifier</title>
+<meta name="claude:search" content="A tool page that names a material from a measurement. Drop in an infrared, Raman or powder X-ray diffraction file and it lists the most likely materials beside a mirror plot of the sample and the closest library spectrum. A second measurement narrows the list. Bars show how well it does on laboratories it has never seen. Also called a spectral library search or spectrum matcher.">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <h1>Material identifier</h1>
+  <p>Drop in an infrared, Raman or powder X-ray diffraction file and get the most likely materials. It gives a name only when the match is clear. Your file is read in this browser and is never sent anywhere.</p>
+</header>
+
+<main class="band tool">
+  <section id="left" aria-label="Your measurements">
+    <label id="drop" for="file"><b>Drop files here</b><span>or choose them. Two columns as text or CSV, or JCAMP-DX. Up to one infrared, one Raman and one powder pattern of the same sample.</span></label>
+    <input id="file" type="file" multiple>
+    <div id="items"></div>
+    <p id="error" role="alert" hidden></p>
+    <div id="plotbox"><svg id="plot" role="img" aria-label="The sample above, the closest reference below"></svg><p id="caption"></p></div>
+    <div id="bands"></div>
+  </section>
+  <section id="answer" aria-live="polite">
+    <p id="loading">Loading the library…</p>
+  </section>
+</main>
+
+<div class="band examples"><span>Worked examples, from laboratories left out of the model:</span><span id="examples"></span></div>
+
+<section class="band how">
+  <h2>How it reaches an answer</h2>
+  <div class="cols">
+    <div><h3>It cleans the curve</h3><p>The background comes off, cosmic-ray spikes go, and the curve is put on one common axis. Parts your instrument did not cover are left blank, never filled in.</p></div>
+    <div><h3>Two methods look at it</h3><p>A small neural network, trained on many laboratories, gives each material it was taught a probability. A plain library search finds the closest measured spectrum. The list is ordered by the mean of the two.</p></div>
+    <div><h3>It decides whether to name</h3><p>It gives a name only if one material is left, both methods agree, the sample resembles something known, and nothing else on file is closer. Otherwise you get a shortlist.</p></div>
+    <div><h3>A second measurement narrows it</h3><p>Infrared and Raman are combined as probabilities. If they contradict each other, it says so. For minerals, a powder pattern reorders the shortlist against <strong>simulated</strong> lines of known crystal structures.</p></div>
+  </div>
+</section>
+
+<section class="band score">
+  <h2>What it does well, and where it is weak</h2>
+  <p class="lead">Every figure comes from laboratories whose spectra the scored model had never seen. The page's own model also learned from those laboratories, apart from the worked examples.</p>
+  <div id="scores"></div>
+  <h3>Material by material</h3>
+  <p>How often the right material came first. A result from one or two laboratories can change a lot with the next one.</p>
+  <div class="two" id="materials"></div>
+  <h3>What it can't do</h3>
+  <ul class="cannot">
+    <li><b>Blends and filled plastics.</b> It was not taught mixtures. At best it finds the main part.</li>
+    <li><b>Dark or fluorescent samples in Raman.</b> Carbon black and dyes can bury the signal. It then usually says that nothing matches.</li>
+    <li><b>Minerals by infrared.</b> The open library holds few of them, and band shapes change with how the sample was measured.</li>
+    <li><b>Close relatives.</b> It does not tell HDPE from LDPE, or nylon 6 from nylon 66, and it often takes ASA for ABS.</li>
+    <li><b>Plastics by diffraction.</b> The pattern library holds crystal structures of minerals, metals and compounds. The only plastic in it is polyethylene.</li>
+    <li><b>Single-crystal diffraction, food, tissue and drugs.</b> It was not made for these.</li>
+  </ul>
+</section>
+
+<section class="band data">
+  <h2>What this model learned from</h2>
+  <div id="data"></div>
+  <details id="credits"><summary>Who measured the spectra</summary><input id="find" type="search" placeholder="Search by author, title or licence" aria-label="Search the sources"><div id="sources"></div></details>
+</section>
+<footer class="band"><p>By Finn Kelly. A non-commercial student project, not a certified test method. <a href="https://github.com/bluefinnian/spectral-material-identification-model">Code and full report on GitHub</a></p></footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
