@@ -1,7 +1,7 @@
 """  python -m ident.alloy pattern.xy --tube Co --composition Fe=66 Cr=17 Ni=12 Mo=2.5
   python -m ident.alloy pattern.xy --elements Al Cu Zr
 
-Metals and alloys from a diffraction pattern: which simple structures (fcc, bcc, hcp, B2) are there, how large their cells are, and which metals have such cells.
+Metals and alloys from a diffraction pattern: which simple structures (fcc, bcc, hcp, B2, and bct for tin) are there, how large their cells are, and which metals have such cells.
 
 A solid solution keeps the structure of its main metal, while its cell stretches with the composition, so no fixed line list fits. Here the cell is free: every structure is tried
 over all cells that metals have, alone and with up to two more, and scored on the peaks it explains and on the lines it should show but doesn't. Preferred orientation is common in
@@ -29,6 +29,8 @@ SEEN, OWN = .85, .8          # share of expected lines that are seen, share of p
 NEW_PHASE = 4.               # log odds a further phase must bring
 TEXTURE = 1.                 # log odds lost per factor e by which a phase's highest peak exceeds ten times what its strongest line, seen or missing, allows. Grains lined up do that, but rarely that far
 MARGIN = 1.5                 # log odds over the best answer with another main structure. Chosen on measured patterns once rivals were kept in the comparison (see solve)
+TWO = {"hcp", "bct"}         # structures with two free lengths. bct is white tin and nothing else: 4 atoms, space group 141
+TIN = 3.                     # log odds against tin, which is rare beside the other metals and has many lines to fit by chance
 Z = np.round(np.r_[np.arange(-1.2, -.5, .2), np.arange(-.4, .41, .1), np.arange(.6, 1.21, .2)], 1)   # zero shifts tried, in degrees at low angle
 Z_SD = .15
 
@@ -36,12 +38,15 @@ Z_SD = .15
 def _lines():
     """{structure: (hkl, relative height in a powder)}. Heights: multiplicity x structure factor x Lorentz-polarisation x a falling scattering factor, for a typical metal and Cu K-alpha."""
     out = {}
-    for kind, a, ratio in (("fcc", 3.6, 1), ("bcc", 2.9, 1), ("B2", 2.9, 1), ("hcp", 2.7, 1.6)):
+    for kind, a, ratio in (("fcc", 3.6, 1), ("bcc", 2.9, 1), ("B2", 2.9, 1), ("hcp", 2.7, 1.6), ("bct", 5.831, .5456)):
         acc = {}
         for h, k, l in itertools.product(range(-6, 7), repeat=3):
             if kind == "hcp":
                 q, F = (4 / 3 * (h * h + h * k + k * k) / a ** 2 + (l / ratio / a) ** 2), 4 * np.cos(np.pi * ((h + 2 * k) / 3 + l / 2)) ** 2
                 key = tuple(sorted((abs(h), abs(k), abs(h + k)))[:2][::-1]) + (abs(l),)
+            elif kind == "bct":              # atoms at 0 0 0 and 0 1/2 1/4, and both again half a cell diagonal away
+                q, F = (h * h + k * k + (l / ratio) ** 2) / a ** 2, 16 * ((h + k + l) % 2 == 0) * np.cos(np.pi * (k / 2 + l / 4)) ** 2
+                key = tuple(sorted((abs(h), abs(k)), reverse=True)) + (abs(l),)
             else:
                 q = (h * h + k * k + l * l) / a ** 2
                 F = {"fcc": 16. * (h % 2 == k % 2 == l % 2), "bcc": 4. * ((h + k + l) % 2 == 0), "B2": 4. if (h + k + l) % 2 == 0 else .12}[kind]
@@ -61,11 +66,13 @@ LINES = _lines()
 
 
 def spacing(kind, a, c=None):
-    """d of every line; a (and c for hcp) may be arrays, the lines are the last axis."""
+    """d of every line; a (and c for hcp and bct) may be arrays, the lines are the last axis."""
     h, k, l = LINES[kind][0].T
     a = np.asarray(a, float)[..., None]
     if kind == "hcp":
         return 1 / np.sqrt(4 / 3 * (h * h + h * k + k * k) / a ** 2 + (l / np.asarray(c, float)[..., None]) ** 2)
+    if kind == "bct":
+        return 1 / np.sqrt((h * h + k * k) / a ** 2 + (l / np.asarray(c, float)[..., None]) ** 2)
     return a / np.sqrt(h * h + k * k + l * l)
 
 
@@ -153,6 +160,9 @@ def _grid(elements=None):
             a = np.exp(la); c = np.full(len(a), np.nan)
             u = np.exp(-.5 * (np.subtract.outer(la, np.log(q.a.to_numpy())) / .006) ** 2).sum(1) / max(len(q), 1) * 30 + .05
         out.append((kind, a, c, np.log(u) - (1.5 if kind == "B2" else 0)))
+    if not elements or "Sn" in elements:      # from room temperature to melting; c grows about twice as fast as a
+        a, c = (v.ravel() for v in np.meshgrid(np.arange(5.80, 5.885, .008), np.arange(3.165, 3.225, .005)))
+        out.append(("bct", a, c, np.full(len(a), -TIN)))
     return out
 
 
@@ -250,12 +260,12 @@ def refine(P, lam, z, phases):
         def unpack(p):
             out, q = [], 1
             for k, a, c in phases:
-                if k == "hcp":
+                if k in TWO:
                     out.append((k, a * np.exp(p[q]), c * np.exp(p[q + 1]))); q += 2
                 else:
                     out.append((k, a * np.exp(p[q]), c)); q += 1
             return out
-        n = 1 + sum(2 if k == "hcp" else 1 for k, *_ in phases)
+        n = 1 + sum(2 if k in TWO else 1 for k, *_ in phases)
         J = np.array(list(b)); S = .02 + .1 * w[J] / np.sqrt(np.clip(h[J], .05, 1))
         def res(p):
             ph = unpack(p); t = [angle(spacing(*q), lam, p[0]) for q in ph]
@@ -266,8 +276,8 @@ def refine(P, lam, z, phases):
     b = match(z, phases); out, q = [], 0
     for i, (k, a, c) in enumerate(phases):
         J = [j for j, v in b.items() if v[0] == i]
-        out.append(dict(structure=k, a=round(a, 4), c=round(c, 4) if k == "hcp" else None, a_error=round(float(a * se[q]), 4) if se is not None else None, lines=len(J), share=float(h[J].sum() / h.sum()) if J else 0.))
-        q += 2 if k == "hcp" else 1
+        out.append(dict(structure=k, a=round(a, 4), c=round(c, 4) if k in TWO else None, a_error=round(float(a * se[q]), 4) if se is not None else None, lines=len(J), share=float(h[J].sum() / h.sum()) if J else 0.))
+        q += 2 if k in TWO else 1
     return z, out
 
 
@@ -292,7 +302,7 @@ def relatives(structure, a, c=None, elements=None, sd=.004, top=6):
     return [(b, round(float(r.share), 3), r.formula, float(r.a)) for b, r in g.head(top).iterrows() if r.share > .01]
 
 
-NEED = {"fcc": 2, "bcc": 2, "B2": 2, "hcp": 5}      # lines a phase must show: hcp has one more free length
+NEED = {"fcc": 2, "bcc": 2, "B2": 2, "hcp": 5, "bct": 5}      # lines a phase must show: hcp and bct have one more free length
 FAMILY = {"B2": "bcc"}        # ordered B2 has every line of bcc and a few weak ones more: the two never compete
 
 
@@ -380,7 +390,7 @@ def extras(P, phases, shift, lam, elements, library, top=5):
             break
         if not q["comp"]:                                        # solid hydrogen
             continue
-        metal = {225: "fcc", 229: "bcc", 194: "hcp"}.get(int(q["space_group"]))
+        metal = {225: "fcc", 229: "bcc", 194: "hcp", 141: "bct"}.get(int(q["space_group"]))
         if not (len(q["comp"]) == 1 and metal in {f["structure"] for f in phases}) and not any(ph.same(q, c["_"]) for c in out):
             out.append(dict(phase=q["phase"], formula=q["formula"], structure=q["structure_basis"], reference=f"SIMULATED {q['library_id']}", log_odds=round(L, 1), space_group=int(q["space_group"]), _=q))
         if len(out) == top:

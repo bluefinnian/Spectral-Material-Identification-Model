@@ -584,6 +584,161 @@ Incoloy 825,Ni,38.0,46.0,38.0,46.0,True,,https://continentalsteel.com/wp-content
 Incoloy 825,Mo,2.5,3.5,2.5,3.5,True,,https://continentalsteel.com/wp-content/uploads/nickel-and-high-temp-alloys-letter-1.pdf
 Incoloy 825,Cu,1.5,3.0,1.5,3.0,True,,https://continentalsteel.com/wp-content/uploads/nickel-and-high-temp-alloys-letter-1.pdf
 Incoloy 825,Ti,0.6,1.2,0.6,1.2,True,,https://continentalsteel.com/wp-content/uploads/nickel-and-high-temp-alloys-letter-1.pdf
+C27000,Cu,63.0,68.5,63.0,68.5,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C27000,Pb,0,0.09,0,0.09,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C27000,Fe,0,0.07,0,0.07,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C27200,Cu,62.0,65.0,62.0,65.0,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C27200,Pb,0,0.07,0,0.07,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C27200,Fe,0,0.07,0,0.07,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C28000,Cu,59,63,59.0,63.0,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C28000,Pb,0,0.09,0,0.09,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C28000,Fe,0,0.07,0,0.07,True,,https://www.azom.com/article.aspx?ArticleID=6280
+C24000,Cu,78.5,81.5,78.5,81.5,True,,https://www.concast.com/files/wrought_chem_comp.pdf
+C24000,Pb,0,0.05,0,0.05,True,,https://www.concast.com/files/wrought_chem_comp.pdf
+C24000,Fe,0,0.05,0,0.05,True,,https://www.concast.com/files/wrought_chem_comp.pdf
+C33000,Cu,65.0,68.0,65.0,68.0,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C33000,Pb,0.25,0.7,0.25,0.7,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C33000,Fe,0,0.07,0,0.07,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C35300,Cu,60.0,63.0,60.0,63.0,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C35300,Pb,1.5,2.5,1.5,2.5,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C35300,Fe,0,0.15,0,0.15,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C37700,Cu,58.0,61.0,58.0,61.0,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C37700,Pb,1.5,2.5,1.5,2.5,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C37700,Fe,0,0.3,0,0.3,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38000,Cu,55.0,60.0,55.0,60.0,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38000,Pb,1.5,2.5,1.5,2.5,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38000,Fe,0,0.35,0,0.35,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38000,Al,0,0.5,0,0.5,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38000,Sn,0,0.3,0,0.3,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38500,Cu,55.0,59.0,55.0,59.0,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38500,Pb,2.5,3.5,2.5,3.5,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C38500,Fe,0,0.35,0,0.35,True,,https://www.azom.com/article.aspx?ArticleID=6287
+C93200,Sn,6.3,7.5,6.3,7.5,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93200,Pb,6.0,8.0,6.0,8.0,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93200,Zn,1.0,4.0,1.0,4.0,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93200,Fe,0,0.2,0,0.2,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93200,Ni,0,1.0,0,1.0,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93700,Sn,9.0,11.0,9.0,11.0,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93700,Pb,8.0,11.0,8.0,11.0,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93700,Zn,0,0.8,0,0.8,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C93700,Ni,0,0.5,0,0.5,True,,https://www.azom.com/article.aspx?ArticleID=6274
+C90300,Pb,0,0.3,0,0.3,True,,https://www.concast.com/files/C90300.pdf
+C90300,Sn,7.5,9.0,7.5,9.0,True,,https://www.concast.com/files/C90300.pdf
+C90300,Zn,3.0,5.0,3.0,5.0,True,,https://www.concast.com/files/C90300.pdf
+C90300,Fe,0,0.2,0,0.2,True,,https://www.concast.com/files/C90300.pdf
+C90300,Ni,0,1.0,0,1.0,True,,https://www.concast.com/files/C90300.pdf
+C52400,Sn,9.0,11.0,9.0,11.0,True,,https://www.azom.com/article.aspx?ArticleID=6419
+C52400,P,0.03,0.35,0.03,0.35,True,,https://www.azom.com/article.aspx?ArticleID=6419
+C52400,Zn,0,0.2,0,0.2,True,,https://www.azom.com/article.aspx?ArticleID=6419
+C52400,Fe,0,0.1,0,0.1,True,,https://www.azom.com/article.aspx?ArticleID=6419
+C52400,Pb,0,0.05,0,0.05,True,,https://www.azom.com/article.aspx?ArticleID=6419
+5160,C,0.56,0.64,0.56,0.64,True,,https://www.azom.com/article.aspx?ArticleID=6743
+5160,Mn,0.75,1.0,0.75,1.0,True,,https://www.azom.com/article.aspx?ArticleID=6743
+5160,Si,0.15,0.35,0.15,0.3,False,,https://www.azom.com/article.aspx?ArticleID=6743
+5160,Cr,0.7,0.9,0.7,0.9,True,,https://www.azom.com/article.aspx?ArticleID=6743
+52100,C,0.93,1.05,0.98,1.1,False,,https://www.azom.com/article.aspx?ArticleID=6704
+52100,Mn,0.25,0.45,0.25,0.45,True,,https://www.azom.com/article.aspx?ArticleID=6704
+52100,Cr,1.35,1.6,1.3,1.6,False,,https://www.azom.com/article.aspx?ArticleID=6704
+4118,C,0.18,0.23,0.18,0.23,True,,https://www.azom.com/article.aspx?ArticleID=6768
+4118,Mn,0.7,0.9,0.7,0.9,True,,https://www.azom.com/article.aspx?ArticleID=6768
+4118,Si,0.15,0.35,0.15,0.35,True,,https://www.azom.com/article.aspx?ArticleID=6768
+4118,Cr,0.4,0.6,0.4,0.6,True,,https://www.azom.com/article.aspx?ArticleID=6768
+4118,Mo,0.08,0.15,0.08,0.15,True,,https://www.azom.com/article.aspx?ArticleID=6768
+1340,C,0.38,0.43,0.38,0.43,True,,https://www.azom.com/article.aspx?ArticleID=6748
+1340,Mn,1.6,1.9,1.6,1.9,True,,https://www.azom.com/article.aspx?ArticleID=6748
+1340,Si,0.15,0.35,0.15,0.35,True,,https://www.azom.com/article.aspx?ArticleID=6748
+309S,C,0,0.08,0,0.08,True,,https://doi.org/10.5281/zenodo.17704410
+309S,Mn,0,2.0,0,2.0,True,,https://doi.org/10.5281/zenodo.17704410
+309S,Si,0,1.0,0,0.75,False,,https://doi.org/10.5281/zenodo.17704410
+309S,Cr,22.0,24.0,22.0,24.0,True,,https://doi.org/10.5281/zenodo.17704410
+309S,Ni,12.0,15.0,12.0,15.0,True,,https://doi.org/10.5281/zenodo.17704410
+310S,C,0,0.08,0,0.08,True,,https://doi.org/10.5281/zenodo.17704410
+310S,Mn,0,2.0,0,2.0,True,,https://doi.org/10.5281/zenodo.17704410
+310S,Si,0,1.5,0,1.5,True,,https://doi.org/10.5281/zenodo.17704410
+310S,Cr,24.0,26.0,24.0,26.0,True,,https://doi.org/10.5281/zenodo.17704410
+310S,Ni,19.0,22.0,19.0,22.0,True,,https://doi.org/10.5281/zenodo.17704410
+317L,C,0,0.03,0,0.03,True,,https://doi.org/10.5281/zenodo.17704410
+317L,Mn,0,2.0,0,2.0,True,,https://doi.org/10.5281/zenodo.17704410
+317L,Si,0,1.0,0,0.75,False,,https://doi.org/10.5281/zenodo.17704410
+317L,Cr,18.0,20.0,18.0,20.0,True,,https://doi.org/10.5281/zenodo.17704410
+317L,Ni,11.0,15.0,11.0,15.0,True,,https://doi.org/10.5281/zenodo.17704410
+317L,Mo,3.0,4.0,3.0,4.0,True,,https://doi.org/10.5281/zenodo.17704410
+317L,N,0,0.1,0,0.1,True,,https://doi.org/10.5281/zenodo.17704410
+2618,Cu,1.9,2.7,1.9,2.7,True,,https://www.azom.com/article.aspx?ArticleID=6617
+2618,Si,0.1,0.25,0,0.25,False,,https://www.azom.com/article.aspx?ArticleID=6617
+2618,Fe,0.9,1.3,0.9,1.3,True,,https://www.azom.com/article.aspx?ArticleID=6617
+2618,Mg,1.3,1.8,1.3,1.8,True,,https://www.azom.com/article.aspx?ArticleID=6617
+2618,Ti,0.04,0.1,0.04,0.1,True,,https://www.azom.com/article.aspx?ArticleID=6617
+2618,Ni,0.9,1.2,0.9,1.2,True,,https://www.azom.com/article.aspx?ArticleID=6617
+Ti grade 1,C,0,0.08,0,0.08,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 1,O,0,0.18,0,0.18,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 1,N,0,0.03,0,0.03,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 1,Fe,0,0.2,0,0.2,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 2,C,0,0.1,0,0.08,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 2,O,0,0.25,0,0.25,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 2,N,0,0.03,0,0.03,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 2,Fe,0,0.3,0,0.3,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 4,C,0,0.1,0,0.08,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 4,O,0,0.4,0,0.4,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 4,N,0,0.05,0,0.05,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti grade 4,Fe,0,0.5,0,0.5,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-6Al-4V,Al,5.5,6.75,5.5,6.75,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-6Al-4V,V,3.5,4.5,3.5,4.5,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-6Al-4V,Fe,0,0.3,0,0.4,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-6Al-4V,O,0,0.2,0,0.2,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-6Al-4V,N,0,0.05,0,0.05,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-6Al-4V,C,0,0.08,0,0.08,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-3Al-2.5V,Al,2.7,3.3,2.5,3.5,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-3Al-2.5V,V,2.25,2.75,2.0,3.0,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-3Al-2.5V,Fe,0,0.2,0,0.25,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-3Al-2.5V,O,0,0.15,0,0.15,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-3Al-2.5V,N,0,0.03,0,0.03,True,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Ti-3Al-2.5V,C,0,0.05,0,0.08,False,,https://www.nipponsteel.com/en/product/titan/feature/pdf/T001en_16-23.pdf
+Nickel 200,Cu,0,0.25,0,0.25,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Nickel 200,Fe,0,0.4,0,0.4,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Nickel 200,Mn,0,0.35,0,0.35,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Nickel 200,Si,0,0.35,0,0.35,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel 400,Cu,28,34,28.0,34.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel 400,Fe,0,2.5,0,2.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel 400,Mn,0,2,0,2.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel 400,C,0,0.3,0,0.3,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel 400,Si,0,0.5,0,0.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,Cu,27.0,33.0,27.0,33.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,Al,2.3,3.15,2.3,3.15,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,Ti,0.35,0.85,0.35,0.85,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,Fe,0,2.0,0,2.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,C,0,0.25,0,0.25,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,Mn,0,1.5,0,1.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Monel K-500,Si,0,0.5,0,0.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Inconel 690,Cr,27.0,31.0,27.0,31.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Inconel 690,Fe,7.0,11.0,7.0,11.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Inconel 690,C,0,0.05,0,0.05,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Inconel 690,Mn,0,0.5,0,0.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Inconel 690,Si,0,0.5,0,0.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Inconel 690,Cu,0,0.5,0,0.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Ni,30.0,35.0,30.0,35.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Cr,19.0,23.0,19.0,23.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,C,0,0.1,0,0.1,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Mn,0,1.5,0,1.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Si,0,1.0,0,1.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Cu,0,0.75,0,0.75,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Al,0.15,0.6,0.15,0.6,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 800,Ti,0.15,0.6,0.15,0.6,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 903,Ni,36.0,40.0,36.0,40.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 903,Co,13.0,17.0,13.0,17.0,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 903,Al,0.3,1.15,0.3,1.15,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 903,Ti,1.0,1.85,1.2,1.85,False,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Incoloy 903,Nb,2.4,3.5,2.4,3.5,True,,https://ncsx.pppl.gov/NCSX_Engineering/CloseOut_Documentation/Kalish/Job1354/Backup_Documentation/Materials/HuntingtonAlloys%20Part%201.pdf
+Waspaloy,Fe,0,2.0,0,2.0,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Cr,18.0,21.0,18.0,21.0,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Ti,2.75,3.25,2.75,3.25,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Co,12.0,15.0,12.0,15.0,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Mo,3.5,5.0,3.5,5.0,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,C,0.02,0.1,0.02,0.1,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Mn,0,1.0,0,1.0,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Si,0,0.75,0,0.75,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Al,1.2,1.6,1.2,1.6,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
+Waspaloy,Cu,0,0.5,0,0.5,True,,https://archive.tms.org/Communities/FTAttachments/superalloystable_wroughtcomp.pdf
 Zamak 2,Al,3.5,4.3,3.5,4.3,True,,https://en.wikipedia.org/wiki/Zamak
 Zamak 2,Cu,2.5,3.0,2.6,2.9,False,,https://en.wikipedia.org/wiki/Zamak
 Zamak 2,Mg,0.02,0.05,0.025,0.05,True,,https://en.wikipedia.org/wiki/Zamak
