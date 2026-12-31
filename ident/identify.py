@@ -16,7 +16,7 @@ import numpy as np
 
 from . import bands, crystal, fusion, grades, mix, nitrile, phase, readout, thermal, xrd
 from .advice import advise
-from .channels import softmax, thin
+from .channels import softmax, thin, together
 from .preprocess import absorption_index, process
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -79,9 +79,10 @@ class Identifier:
         m = fusion.METHOD[name]
         _, _, _, _, new = cal.decide(r, m, classes=f.classes)
         P, S = nitrile.reweigh(cal.proba(r, m), f.classes, name, line), nitrile.reweigh(cal.proba(r, "search"), f.classes, name, line)[0]
+        both = together(name, P[0], S)
         best, size = P.argmax(1), (1 - P <= cal.q[m]).sum(1)
         ans = (size == 1) & ~new & ~thin(f.classes, best)
-        o = np.argsort(-P[0])
+        o = np.argsort(-both)
         ev = fusion.evidence(name, f.classes, P, new, c["conflict_q"], cal.q[m])[0]
         second = str(f.classes[int(S.argmax())])
         differ = name in SECOND_OPINION and ans[0] and second != f.classes[best[0]]
@@ -94,7 +95,7 @@ class Identifier:
         more = {}
         if names and (elements or not ans[0]):
             more["on_file"] = names.find(X, M, elements, crystals=bool(elements))
-        return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(P[0][i]), 3)) for i in o[:5]],
+        return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(both[i]), 3)) for i in o[:5]],
                     library_search=[(str(f.classes[i]), round(float(r["search"][0][i]), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
                     nearest_correlation=round(float(r["top"][0]), 3)), ev
 
@@ -146,7 +147,7 @@ class Identifier:
         """Say what the nitrile line showed, when that matters."""
         if z is not None and nitrile.STYRENE & {c for c, p in out["ranked"][:2]}:
             seen = z > nitrile.RATE[name][0]
-            out["nitrile_line"] = "seen near 2237 cm-1: ABS or SAN rather than PS" if seen else "not seen near 2237 cm-1: PS rather than ABS" + (", though about a quarter of ABS infrared spectra don't show it" if name == "infrared" else "")
+            out["nitrile_line"] = "seen near 2237 cm-1: ABS, ASA or SAN rather than PS" if seen else "not seen near 2237 cm-1: PS rather than ABS" + (", though about a quarter of ABS infrared spectra don't show it" if name == "infrared" else "")
 
     def spectrum(self, name, x, y, elements=None):
         X, M = process(x, y, name)
@@ -477,7 +478,7 @@ def show(r):
     for k, a in r["per_channel"].items():
         L.append(f"\n{dict(xrd='powder diffraction').get(k, k)}: {a['answer']}" + (f" ({a['reason']})" if a.get("reason") else ""))
         if a.get("ranked"):
-            L.append("  model:  " + ", ".join(f"{c} {p:.0%}" for c, p in a["ranked"][:3]))
+            L.append("  likely: " + ", ".join(f"{c} {p:.0%}" for c, p in a["ranked"][:3]))
             L.append("  search: " + ", ".join(f"{c} r={p}" for c, p in a["library_search"]))
         if a.get("on_file"):
             L.append("  closest spectra on file that are not taught (minerals, pigments, rubbers, rarer plastics; a shortlist, never a name): " + ", ".join(f"{c['name']} r={c['likeness']}" for c in a["on_file"]))

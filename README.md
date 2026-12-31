@@ -32,6 +32,7 @@ python -m ident.xrd_benchmark results            # all seeds of the alloy runs a
 python -m ident.seeds results                    # several seeds of training, sweep and infrared mixtures as tables
 python -m ident.real_mixtures && python -m ident.mix_interval && python -m ident.mix_gate && python -m ident.xrd_measured
 for c in infrared raman reflectance; do python -m ident.agree $c; done; python -m ident.raman_background
+python -m ident.ranking                          # in which order the materials are listed
 python -m ident.versions                         # the tool on corpus version 6 against version 7, same held-out records
 python -m ident.label_check                      # training spectra whose own lines contradict a PS or PVC label
 python -m ident.relabel                         # new labels proposed for some of them
@@ -43,6 +44,7 @@ python -m ident.powder                           # powder diffraction beside the
 python -m ident.readout && python -m ident.crystal_measured && python -m ident.phase_measured
 python -m agents.eds_measured && python -m ident.eds_corpus
 python -m ident.miller miller_2022.parquet       # one look at a Raman library nothing was trained on
+python -m ident.substances                       # salts and tautomers that count as one molecule (needs rdkit)
 for f in EI MS/MS 13C 1H; do python -m ident.molecules $f; done
 for p in 13C+1H MS/MS+13C MS/MS+1H EI+13C EI+1H EI+MS/MS materials; do python -m ident.pairs $p; done     # one technique against two
 python -m ident.techniques; python -m ident.techniques build      # refractive index, EELS, DMA, evolved gas, WAXS

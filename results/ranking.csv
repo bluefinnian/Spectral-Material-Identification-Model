@@ -1,0 +1,25 @@
+channel,part,ranked_by,records,sources,first,first_average_source,five,five_average_source,ps_first,abs_first
+infrared,"dev, one left out in turn",search,12862,76,0.8224,0.7833,0.9228,0.9143,0.8624,0.2688
+infrared,"dev, one left out in turn",model,12862,76,0.8501,0.8157,0.9106,0.9015,0.8865,0.8087
+infrared,"dev, one left out in turn",both,12862,76,0.873,0.8113,0.9301,0.9283,0.8963,0.7942
+infrared,"dev, one left out in turn",search line,12862,76,0.8384,0.7865,0.9246,0.9154,0.9105,0.7312
+infrared,"dev, one left out in turn",model line,12862,76,0.8515,0.8157,0.911,0.8951,0.8941,0.8378
+infrared,"dev, one left out in turn",both line,12862,76,0.8744,0.8149,0.9305,0.9286,0.9028,0.8257
+infrared,held out,search,3684,66,0.8141,0.8398,0.9053,0.8941,0.9138,0.8333
+infrared,held out,model,3684,66,0.7744,0.8494,0.8754,0.8826,0.8858,0.9167
+infrared,held out,both,3684,66,0.8211,0.8721,0.8912,0.9027,0.9083,0.9167
+infrared,held out,search line,3684,66,0.8309,0.8398,0.9064,0.8944,0.972,0.8333
+infrared,held out,model line,3684,66,0.7891,0.8502,0.88,0.8827,0.927,0.9583
+infrared,held out,both line,3684,66,0.8436,0.8733,0.8925,0.9028,0.972,0.9583
+raman,"dev, one left out in turn",search,4101,27,0.9,0.8664,0.9646,0.9327,0.8852,0.7971
+raman,"dev, one left out in turn",model,4101,27,0.883,0.8343,0.96,0.9335,0.7678,0.6256
+raman,"dev, one left out in turn",both,4101,27,0.8969,0.8607,0.9703,0.9359,0.7951,0.6836
+raman,"dev, one left out in turn",search line,4101,27,0.9071,0.8719,0.9632,0.9282,0.9781,0.785
+raman,"dev, one left out in turn",model line,4101,27,0.901,0.8387,0.9564,0.9333,0.8798,0.7053
+raman,"dev, one left out in turn",both line,4101,27,0.92,0.864,0.9688,0.932,0.9699,0.7609
+raman,held out,search,1566,15,0.8557,0.7913,0.9566,0.954,0.8283,0.8462
+raman,held out,model,1566,15,0.8787,0.9276,0.9796,0.9826,0.9013,0.9231
+raman,held out,both,1566,15,0.9125,0.9351,0.9834,0.9836,0.9142,0.9231
+raman,held out,search line,1566,15,0.8582,0.7978,0.9559,0.9537,0.8326,1.0
+raman,held out,model line,1566,15,0.8793,0.9305,0.9789,0.9823,0.9013,1.0
+raman,held out,both line,1566,15,0.9125,0.9377,0.9834,0.9836,0.9142,1.0

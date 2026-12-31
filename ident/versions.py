@@ -8,7 +8,7 @@ import numpy as np, pandas as pd
 
 from agents.harvest import ROOT
 
-from .channels import cluster_ci
+from .channels import BOTH, cluster_ci
 
 
 def run(name, seed=0):
@@ -23,6 +23,11 @@ def run(name, seed=0):
         o, n = ((k[f"{m}_label{s}"] == k.y_new).to_numpy(float) for s in ("", "_new"))
         lo, hi = cluster_ci(lambda i: (n - o)[i].mean(), c)
         out.append(dict(channel=name, what=m, records=len(k), sources=k.source.nunique(), old=o.mean(), new=n.mean(), gain_lo=lo, gain_hi=hi))
+    if name in BOTH:        # the order the tool shows: the model's until 2026-12-31, since then model and search together (ident/ranking.py)
+        t = pd.read_csv(ROOT / f"results/ranking_{name}.csv").set_index("record_id").both.reindex(k.index)
+        o, n = (k.model_label == k.y_new).to_numpy(float), (t == k.y_new).to_numpy(float)
+        lo, hi = cluster_ci(lambda i: (n - o)[i].mean(), c)
+        out.append(dict(channel=name, what="list", records=len(k), sources=k.source.nunique(), old=o.mean(), new=n.mean(), gain_lo=lo, gain_hi=hi))
     r = {s: k[f"model_label{s}"] == k.y_new for s in ("", "_new")}
     out.append(dict(channel=name, what="answers", records=len(k), sources=k.source.nunique(), old=k.named.mean(), new=k.named_new.mean()))
     out.append(dict(channel=name, what="right when it answers", records=len(k), sources=k.source.nunique(), old=r[""][k.named].mean(), new=r["_new"][k.named_new].mean()))

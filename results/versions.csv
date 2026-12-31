@@ -1,12 +1,14 @@
 channel,what,records,sources,old,new,gain_lo,gain_hi
 infrared,search,3672,60,0.8312,0.8145,-0.0305,0.0025
 infrared,model,3672,60,0.8069,0.7745,-0.0592,0.0085
+infrared,list,3672,60,0.8069,0.8214,-0.0258,0.0897
 infrared,answers,3672,60,0.7663,0.756,,
 infrared,right when it answers,3672,60,0.9876,0.9881,,
 infrared,wrong names,3672,60,35.0,33.0,,
 infrared,materials it may not name: names one anyway,1042,55,0.1987,0.2351,,
 raman,search,1531,12,0.8609,0.8576,-0.0095,0.002
 raman,model,1531,12,0.8739,0.8759,-0.011,0.0145
+raman,list,1531,12,0.8739,0.9112,0.0238,0.0507
 raman,answers,1531,12,0.7263,0.7433,,
 raman,right when it answers,1531,12,0.9874,0.9842,,
 raman,wrong names,1531,12,14.0,18.0,,

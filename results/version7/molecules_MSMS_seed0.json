@@ -1,0 +1,184 @@
+{
+ "family": "MS/MS",
+ "rows": "all",
+ "library_spectra": 270116,
+ "library_molecules": 41704,
+ "search_score": "cosine",
+ "search_scores_on_dev": {
+  "cosine": 0.5118191161356629,
+  "weighted cosine": 0.5018842069201781,
+  "entropy similarity": 0.5080507022953066
+ },
+ "dev_queries": 6000,
+ "dev_queries_in_library": 2919,
+ "dev_groups": 57,
+ "limits": {
+  "search": Infinity,
+  "model": 0.920075473323345
+ },
+ "search": {
+  "records": 3694,
+  "molecules": 1519,
+  "groups": 24,
+  "accuracy": 0.6916621548456957,
+  "accuracy_ci": [
+   0.5478388344627463,
+   0.7577550591546087
+  ],
+  "mean_over_groups": 0.6140002512799285,
+  "answered": 0.0,
+  "right_when_answered": null,
+  "not_in_library": 2306,
+  "abstained_on_them": 1.0,
+  "all_answers": 0,
+  "all_answers_right": null,
+  "same_formula": 0.7655657823497564,
+  "in_first_five": 0.8088792636708175,
+  "dev_accuracy": 0.5118191161356629,
+  "by_group": {
+   "AAFC": [
+    0.541,
+    109
+   ],
+   "ACES_SU": [
+    0.848,
+    361
+   ],
+   "AGILENT": [
+    1.0,
+    23
+   ],
+   "Antwerp_Univ": [
+    0.65,
+    317
+   ],
+   "Athens_Univ": [
+    0.792,
+    1357
+   ],
+   "Chubu_Univ": [
+    0.127,
+    126
+   ],
+   "EAWAG": [
+    0.605,
+    43
+   ],
+   "HBM4EU": [
+    0.493,
+    215
+   ],
+   "IPB_Halle": [
+    0.638,
+    163
+   ],
+   "KWR": [
+    0.745,
+    51
+   ],
+   "MPI_for_Chemical_Ecology": [
+    0.583,
+    139
+   ],
+   "NAIST": [
+    0.281,
+    121
+   ],
+   "NaToxAq": [
+    0.718,
+    262
+   ],
+   "RECETOX": [
+    0.938,
+    48
+   ],
+   "Washington_State_Univ": [
+    0.721,
+    312
+   ]
+  }
+ },
+ "model": {
+  "records": 3694,
+  "molecules": 1519,
+  "groups": 24,
+  "accuracy": 0.7338927991337304,
+  "accuracy_ci": [
+   0.5962583746933013,
+   0.7999901651404928
+  ],
+  "mean_over_groups": 0.6408217721821573,
+  "answered": 0.14022739577693558,
+  "right_when_answered": 0.9884169884169884,
+  "not_in_library": 2306,
+  "abstained_on_them": 0.99479618386817,
+  "all_answers": 530,
+  "all_answers_right": 0.9660377358490566,
+  "same_formula": 0.8156469951272334,
+  "in_first_five": 0.8340552246886843,
+  "dev_accuracy": 0.552243919150394,
+  "by_group": {
+   "AAFC": [
+    0.624,
+    109
+   ],
+   "ACES_SU": [
+    0.856,
+    361
+   ],
+   "AGILENT": [
+    1.0,
+    23
+   ],
+   "Antwerp_Univ": [
+    0.678,
+    317
+   ],
+   "Athens_Univ": [
+    0.842,
+    1357
+   ],
+   "Chubu_Univ": [
+    0.151,
+    126
+   ],
+   "EAWAG": [
+    0.651,
+    43
+   ],
+   "HBM4EU": [
+    0.567,
+    215
+   ],
+   "IPB_Halle": [
+    0.699,
+    163
+   ],
+   "KWR": [
+    0.824,
+    51
+   ],
+   "MPI_for_Chemical_Ecology": [
+    0.662,
+    139
+   ],
+   "NAIST": [
+    0.314,
+    121
+   ],
+   "NaToxAq": [
+    0.752,
+    262
+   ],
+   "RECETOX": [
+    0.958,
+    48
+   ],
+   "Washington_State_Univ": [
+    0.744,
+    312
+   ]
+  }
+ },
+ "no_candidate": 0
+}

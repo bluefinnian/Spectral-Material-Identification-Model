@@ -95,10 +95,42 @@ def fusion_tables(f):
 
 def versions():
     t = pd.read_csv(ROOT / "results/versions.csv")
-    lab = {"search": "Library search, right if forced", "model": "Trained model, right if forced", "answers": "Answers", "right when it answers": "Right when it answers", "wrong names": "Wrong names", "materials it may not name: names one anyway": "Materials it may not name: names one anyway"}
+    lab = {"search": "Library search, right if forced", "model": "Trained model, right if forced", "list": "**The list the tool shows, right one first**", "answers": "Answers", "right when it answers": "Right when it answers", "wrong names": "Wrong names", "materials it may not name: names one anyway": "Materials it may not name: names one anyway"}
     f = lambda a, v: "n/a" if v != v else f"{int(v)}" if a.what == "wrong names" else P(v)
     return md([(NAMES[a.channel], lab[a.what], f"{a.records:,} / {a.sources}", f(a, a.old), f(a, a.new) + (f" ({100 * a.gain_lo:+.1f} to {100 * a.gain_hi:+.1f} points)" if a.gain_lo == a.gain_lo else "")) for a in t.itertuples()],
               ["Channel", "What", "Records / sources", "Version 6", "Version 7 (95 % interval of the change)"])
+
+
+def three_versions():
+    """MS/MS: the test spectra that three versions of the tool were all scored on, with the molecule in all three libraries."""
+    from .molecules import ROOT as R
+    same = pd.read_csv(R / "data/molecules/same_substance.csv").set_index("inchikey14").key
+    one = lambda v: v.map(same).fillna(v)
+    T, L = {}, {}
+    for n, p, j in (("Version 6", "version6/molecules_MSMS_pred.csv", "version6/molecules_MSMS_seed0.json"), ("Version 7 as first delivered", "version7/molecules_MSMS_pred.csv", "version7/molecules_MSMS_seed0.json"),
+                    ("Version 7 now", "molecules_MSMS_pred_seed0.csv", "molecules_MSMS_seed0.json")):
+        T[n] = pd.read_csv(ROOT / "results" / p).set_index("record_id")
+        r = json.loads((ROOT / "results" / j).read_text()); L[n] = r["limits"]["model"], r["library_molecules"]
+    ids = sorted(set.intersection(*(set(t.index[t.in_library]) for t in T.values())))
+    rows = []
+    for n, t in T.items():
+        t = t.loc[ids]
+        r, a = one(t.molecule_model) == one(t.true), t.score_model >= L[n][0]
+        rows.append((n, f"{L[n][1]:,}", P(r.mean()), P(a.mean()), P(r[a].mean()), int((a & ~r).sum())))
+    return dict(ms_three=md(rows, ["Tool", "Molecules in the library", "Right one first", "Names", "Right when it names", "Wrong names"]), ms_three_n=f"{len(ids):,}")
+
+
+def ranking():
+    t = pd.read_csv(ROOT / "results/ranking.csv")
+    lab = {"search": "library search", "model": "trained model", "both": "**both together**"}
+    out = dict(ranking=md([(NAMES[r.channel], "development, each left out in turn" if r.part.startswith("dev") else "held out", lab[r.ranked_by], f"{r.records:,} / {r.sources}", P(r["first"]), P(r.first_average_source), P(r.five)) for _, r in t[~t.ranked_by.str.endswith("line")].iterrows()],
+                          ["Channel", "Laboratories", "Ranked by", "Records / sources", "Right one first", "average laboratory", "In the first five"]))
+    h = t[t.part == "held out"].set_index(["channel", "ranked_by"])
+    for a, c in (("ir", "infrared"), ("ra", "raman")):
+        out |= {f"rk_{a}": P(h["first"][c, "both"]), f"rk_{a}_line": P(h["first"][c, "both line"]), f"rk_{a}_model": P(h["first"][c, "model"]), f"rk_{a}_five": P(h.five[c, "both"]), f"rk_{a}_ps": P(h.ps_first[c, "both line"])}
+    r = pd.read_csv(ROOT / "results/ranking_infrared.csv")
+    r = r[r.known & (r.source == "ps_lids")]
+    return out | dict(rk_lids=P((r["both line"] == r.y).mean()), rk_lids_was=P((r.model == r.y).mean()))
 
 
 def version4():
@@ -137,7 +169,7 @@ def version4():
     k = pd.read_csv(ROOT / "results/pred_tga_seed0.csv")
     k = k[k.known & ~k.y.str.contains("cement")]
     out |= dict(tga_p_n=len(k), tga_p_s=P((k.search_label == k.y).mean()), tga_p_m=P((k.model_label == k.y).mean()))
-    out |= dict(ir_old_m=P(w.old["infrared", "model"]), ir_new_m=P(w.new["infrared", "model"]), ds_old_m=P(w.old["dsc", "model"]), ds_new_m=P(w.new["dsc", "model"]), ir_gain=gain("infrared"), ds_gain=gain("dsc"), ra_old_m=P(w.old["raman", "model"]), ra_new_m=P(w.new["raman", "model"]), ir_wr_old=int(w.old["infrared", "wrong names"]), ir_wr_new=int(w.new["infrared", "wrong names"]), ir_un_old=P(w.old["infrared", untold]), ir_un_new=P(w.new["infrared", untold]), ra_wr_old=int(w.old["raman", "wrong names"]), ra_wr_new=int(w.new["raman", "wrong names"]), ra_un_old=P(w.old["raman", untold]), ra_un_new=P(w.new["raman", untold]))
+    out |= dict(ir_old_m=P(w.old["infrared", "model"]), ir_new_m=P(w.new["infrared", "model"]), ds_old_m=P(w.old["dsc", "model"]), ds_new_m=P(w.new["dsc", "model"]), ir_list=P(w.new["infrared", "list"]), ra_list=P(w.new["raman", "list"]), ir_gain=gain("infrared"), ds_gain=gain("dsc"), ra_old_m=P(w.old["raman", "model"]), ra_new_m=P(w.new["raman", "model"]), ir_wr_old=int(w.old["infrared", "wrong names"]), ir_wr_new=int(w.new["infrared", "wrong names"]), ir_un_old=P(w.old["infrared", untold]), ir_un_new=P(w.new["infrared", untold]), ra_wr_old=int(w.old["raman", "wrong names"]), ra_wr_new=int(w.new["raman", "wrong names"]), ra_un_old=P(w.old["raman", untold]), ra_un_new=P(w.new["raman", untold]))
     fu = lambda f: next(r["by_material"] for r in json.loads((ROOT / f).read_text())["table"] if r["channels"] == "infrared + raman")
     a, b = fu("results/version6/fusion_seed0.json"), fu("results/fusion_seed0.json")
     both = sorted(set(a) & set(b))      # the same materials in both, 200 cases each
@@ -354,7 +386,7 @@ def molecules(seed):
         for m, a in (("library search", r["search"]), ("trained model", r["model"])):
             rows.append((n, m, f"{a['records']:,} / {a['molecules']:,} / {a['groups']:,}", f"**{P(a['accuracy'])}**{CI(a['accuracy_ci'])}", P(a["in_first_five"]), P(a["same_formula"]) if f in ("EI", "MS/MS") else "", P(a["answered"]), one(a["right_when_answered"]), P(a["abstained_on_them"]) + f" of {a['not_in_library']:,}", one(a["all_answers_right"])))
         k = f.replace("/", "")
-        out |= {f"mo_first_{k}": P(r['model']['accuracy']), f"mo_dev_{k}": r["dev_queries_in_library"], f"mo_lib_{k}": f"{r['library_spectra']:,} spectra of {r['library_molecules']:,} molecules", f"mo_gain_{k}": f"{100 * d.mean():+.1f} points ({100 * lo:+.1f} to {100 * hi:+.1f})"}
+        out |= {f"mo_first_{k}": P(r['model']['accuracy']), f"mo_ans_{k}": P(r["model"]["answered"]), f"mo_right_{k}": P(r["model"]["right_when_answered"]) if r["model"]["right_when_answered"] else "n/a", f"mo_dev_{k}": r["dev_queries_in_library"], f"mo_lib_{k}": f"{r['library_spectra']:,} spectra of {r['library_molecules']:,} molecules", f"mo_gain_{k}": f"{100 * d.mean():+.1f} points ({100 * lo:+.1f} to {100 * hi:+.1f})"}
     who = pd.read_parquet(ROOT / "corpus/molecules/nmr.parquet", columns=["authors"]).authors
     out["mo_authors"] = f"{int(who.str.startswith('authors of the paper').sum()):,} of the {len(who):,} NMR spectra name the paper by its DOI, because no author list was found for it."
     t = pd.read_csv(ROOT / "results/pyrolysis.csv")
@@ -422,7 +454,7 @@ def main(seed=0):
     v = pd.read_csv(ROOT / "results/versions.csv")
     blocks["old_ir_wrong"] = int(v[(v.channel == "infrared") & (v.what == "wrong names")].old.iloc[0])
     blocks["new_ir_wrong"] = int(v[(v.channel == "infrared") & (v.what == "wrong names")].new.iloc[0])
-    blocks |= version4()
+    blocks |= version4() | ranking() | three_versions()
     blocks["readout"], u = readout_table(seed)
     H = {c: r["held_out"] for c, r in R.items()}
     fi, du = split_source("infrared", "ftir_filter", seed), split_source("raman", "raman_duv", seed)

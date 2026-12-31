@@ -2,47 +2,48 @@
  "family": "MS/MS",
  "rows": "all",
  "library_spectra": 270116,
- "library_molecules": 41704,
+ "library_molecules": 41538,
  "search_score": "cosine",
  "search_scores_on_dev": {
-  "cosine": 0.5118191161356629,
-  "weighted cosine": 0.5018842069201781,
-  "entropy similarity": 0.5080507022953066
+  "cosine": 0.5148110316649642,
+  "weighted cosine": 0.5045965270684372,
+  "entropy similarity": 0.5110657133129043
  },
  "dev_queries": 6000,
- "dev_queries_in_library": 2919,
+ "dev_queries_in_library": 2937,
+ "dev_queries_model": 20000,
  "dev_groups": 57,
  "limits": {
   "search": Infinity,
-  "model": 0.920075473323345
+  "model": 0.92685381520094
  },
  "search": {
-  "records": 3694,
-  "molecules": 1519,
+  "records": 3708,
+  "molecules": 1526,
   "groups": 24,
-  "accuracy": 0.6916621548456957,
+  "accuracy": 0.6928263214670982,
   "accuracy_ci": [
-   0.5478388344627463,
-   0.7577550591546087
+   0.5541022053259497,
+   0.7583190984289946
   ],
-  "mean_over_groups": 0.6140002512799285,
+  "mean_over_groups": 0.6147818260567484,
   "answered": 0.0,
   "right_when_answered": null,
-  "not_in_library": 2306,
+  "not_in_library": 2292,
   "abstained_on_them": 1.0,
   "all_answers": 0,
   "all_answers_right": null,
-  "same_formula": 0.7655657823497564,
-  "in_first_five": 0.8088792636708175,
-  "dev_accuracy": 0.5118191161356629,
+  "same_formula": 0.7634843581445523,
+  "in_first_five": 0.8087918015102481,
+  "dev_accuracy": 0.5148110316649642,
   "by_group": {
    "AAFC": [
-    0.541,
+    0.569,
     109
    ],
    "ACES_SU": [
-    0.848,
-    361
+    0.843,
+    364
    ],
    "AGILENT": [
     1.0,
@@ -53,19 +54,19 @@
     317
    ],
    "Athens_Univ": [
-    0.792,
-    1357
+    0.794,
+    1358
    ],
    "Chubu_Univ": [
-    0.127,
-    126
+    0.123,
+    130
    ],
    "EAWAG": [
     0.605,
     43
    ],
    "HBM4EU": [
-    0.493,
+    0.512,
     215
    ],
    "IPB_Halle": [
@@ -85,69 +86,69 @@
     121
    ],
    "NaToxAq": [
-    0.718,
-    262
+    0.709,
+    265
    ],
    "RECETOX": [
-    0.938,
-    48
+    0.922,
+    51
    ],
    "Washington_State_Univ": [
-    0.721,
+    0.724,
     312
    ]
   }
  },
  "model": {
-  "records": 3694,
-  "molecules": 1519,
+  "records": 3708,
+  "molecules": 1526,
   "groups": 24,
-  "accuracy": 0.7338927991337304,
+  "accuracy": 0.7599784250269687,
   "accuracy_ci": [
-   0.5962583746933013,
-   0.7999901651404928
+   0.638504082071114,
+   0.8187898756202875
   ],
-  "mean_over_groups": 0.6408217721821573,
-  "answered": 0.14022739577693558,
-  "right_when_answered": 0.9884169884169884,
-  "not_in_library": 2306,
-  "abstained_on_them": 0.99479618386817,
-  "all_answers": 530,
-  "all_answers_right": 0.9660377358490566,
-  "same_formula": 0.8156469951272334,
-  "in_first_five": 0.8340552246886843,
-  "dev_accuracy": 0.552243919150394,
+  "mean_over_groups": 0.6665014135877407,
+  "answered": 0.32308522114347354,
+  "right_when_answered": 0.989983305509182,
+  "not_in_library": 2292,
+  "abstained_on_them": 0.9899650959860384,
+  "all_answers": 1221,
+  "all_answers_right": 0.9713349713349714,
+  "same_formula": 0.8314455231930961,
+  "in_first_five": 0.8314455231930961,
+  "dev_accuracy": 0.5885496967828142,
   "by_group": {
    "AAFC": [
-    0.624,
+    0.716,
     109
    ],
    "ACES_SU": [
-    0.856,
-    361
+    0.871,
+    364
    ],
    "AGILENT": [
     1.0,
     23
    ],
    "Antwerp_Univ": [
-    0.678,
+    0.707,
     317
    ],
    "Athens_Univ": [
-    0.842,
-    1357
+    0.853,
+    1358
    ],
    "Chubu_Univ": [
-    0.151,
-    126
+    0.185,
+    130
    ],
    "EAWAG": [
     0.651,
     43
    ],
    "HBM4EU": [
-    0.567,
+    0.684,
     215
    ],
    "IPB_Halle": [
@@ -155,27 +156,27 @@
     163
    ],
    "KWR": [
-    0.824,
+    0.765,
     51
    ],
    "MPI_for_Chemical_Ecology": [
-    0.662,
+    0.655,
     139
    ],
    "NAIST": [
-    0.314,
+    0.355,
     121
    ],
    "NaToxAq": [
-    0.752,
-    262
+    0.811,
+    265
    ],
    "RECETOX": [
-    0.958,
-    48
+    0.922,
+    51
    ],
    "Washington_State_Univ": [
-    0.744,
+    0.782,
     312
    ]
   }

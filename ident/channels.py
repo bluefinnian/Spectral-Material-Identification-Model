@@ -176,6 +176,15 @@ def softmax(L, t):
     return P / P.sum(1, keepdims=True)
 
 
+BOTH = ("infrared", "raman")       # chosen on development laboratories, see ident/ranking.py
+
+
+def together(name, P, S):
+    """The order in which materials are listed: the mean of the model's and the search's probabilities. Giving a name still needs the model to be sure and both to agree;
+    when they agree the mean has the same material first."""
+    return (P + S) / 2 if name in BOTH else P
+
+
 def thin(classes, best):
     """Is the best class one that may be on the shortlist and is never named (data.THIN)?"""
     return np.isin(np.asarray(classes)[best], list(THIN))

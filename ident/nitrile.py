@@ -1,6 +1,6 @@
 """The nitrile line near 2237 cm-1, which preprocessing cuts out: python -m ident.nitrile
 
-ABS, SAN and PAN hold acrylonitrile, polystyrene does not, and their other lines are nearly the same. strength() reads the height of a narrow line there above a straight
+ABS, ASA, SAN and PAN hold acrylonitrile, polystyrene does not, and their other lines are nearly the same. strength() reads the height of a narrow line there above a straight
 background, in units of the noise beside it. The limit is set on development sources only, then checked once on the held-out ones.
 """
 import numpy as np, pandas as pd, pyarrow.parquet as pq
@@ -10,8 +10,8 @@ from agents.harvest import OUT, ROOT
 
 from .preprocess import to_absorbance
 
-HAS = {"ABS", "SAN", "PAN"}
-STYRENE = {"PS", "ABS", "SAN"}
+HAS = {"ABS", "SAN", "PAN", "ASA"}
+STYRENE = {"PS", "ABS", "SAN", "ASA"}
 # {channel: (limit, share of ABS, SAN and PAN spectra above it, share of PS above it)}: development sources, every source counting equally
 RATE = {"raman": (6., .96, .01), "infrared": (5., .72, .04)}
 WINDOW, LINE = (2180., 2290.), (2224., 2250.)
@@ -37,7 +37,7 @@ def strength(x, y, kind=""):
 
 
 def reweigh(P, classes, channel, z):
-    """P (classes on the last axis) with the line taken into account. Only the split between PS, ABS and SAN changes; what they hold together stays."""
+    """P (classes on the last axis) with the line taken into account. Only the split between PS, ABS, ASA and SAN changes; what they hold together stays."""
     classes = list(classes)
     i = [classes.index(c) for c in sorted(STYRENE) if c in classes]
     if channel not in RATE or z is None or not np.isfinite(z) or len(i) < 2:

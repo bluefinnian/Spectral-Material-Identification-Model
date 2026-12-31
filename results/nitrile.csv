@@ -3106,7 +3106,7 @@ infrared,held out,ps_lids,ps_lids:ea46c46e51c979bd549c,PS,1.295,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:e0ee1d741ba9c4bb95b4,PS,0.372,wood,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:fcba2086e49cc5552bf0,PS,0.168,wood,PS,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:96641e83e67ecec58a72,PS,0.474,ABS,PS,False,PS,PS,False
-infrared,held out,ps_lids,ps_lids:650803eacd245ac435c9,PS,0.054,ABS,PS,False,wood,PS,False
+infrared,held out,ps_lids,ps_lids:650803eacd245ac435c9,PS,0.054,ABS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:c22327a390b01130175c,PS,1.15,wood,PS,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:d20cb98d5892a2a3492b,PS,0.656,ABS,PS,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:b1768dbc9cb304a3deb6,PS,3.519,ABS,PS,False,PS,PS,True
@@ -3305,7 +3305,7 @@ infrared,held out,ps_lids,ps_lids:1c318f29bf5ab15f481b,PS,2.716,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:e2963ee6a836fe5beb11,PS,0.592,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:fc79eb62dd96ecc3bbdc,PS,0.0,wood,PS,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:47a39656672b50e077a9,PS,0.084,ABS,SAN,False,ABS,PS,False
-infrared,held out,ps_lids,ps_lids:c4a89338a964338aa931,PS,0.115,ABS,PS,False,PS,PS,False
+infrared,held out,ps_lids,ps_lids:c4a89338a964338aa931,PS,0.115,ABS,PS,False,PS,PS,True
 infrared,held out,ps_lids,ps_lids:14954872886bba3d5941,PS,1.138,ABS,PS,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:6a1a17b19d76fe3a1a12,PS,0.025,ABS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:ea2df004a4f9073c7cdf,PS,1.208,ABS,SAN,False,PS,PS,False
@@ -3392,7 +3392,7 @@ infrared,held out,ps_lids,ps_lids:ff81aafefe4e61525ed8,PS,1.401,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:add11b69a38d0cf10f2c,PS,1.236,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:72b7be55a8064ca5c6eb,PS,0.353,PS,PS,True,PS,PS,True
 infrared,held out,ps_lids,ps_lids:48025ff7e6ba600643dd,PS,1.759,PS,PS,True,PS,PS,True
-infrared,held out,ps_lids,ps_lids:0ae48a0ddb7feeb28c34,PS,-1.699,wood,SAN,False,wood,PS,False
+infrared,held out,ps_lids,ps_lids:0ae48a0ddb7feeb28c34,PS,-1.699,wood,SAN,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:3f5e7206c4c520d14e39,PS,2.83,PS,PS,False,PS,PS,False
 infrared,held out,ps_lids,ps_lids:e298f46b67649ff5268a,PS,-1.045,wood,PS,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:6a6e9a9ae75c7e1cfe5d,PS,1.35,wood,PS,False,PS,PS,False
@@ -3534,7 +3534,7 @@ infrared,held out,ps_lids,ps_lids:ef56b11d2381997c5ad9,PS,0.539,PS,PS,True,PS,PS
 infrared,held out,ps_lids,ps_lids:0077bb52e685c450909b,PS,2.365,lignin,SAN,False,lignin,PS,False
 infrared,held out,ps_lids,ps_lids:31af895e0a0066cd277d,PS,0.42,ABS,SAN,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:a2e9aa0a5b9e08aa0206,PS,1.384,ABS,SAN,False,EVA,PS,False
-infrared,held out,ps_lids,ps_lids:921254d3c33e3b988f9b,PS,1.665,ABS,SAN,False,ASA,PS,False
+infrared,held out,ps_lids,ps_lids:921254d3c33e3b988f9b,PS,1.665,ABS,SAN,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:3b2dcf80ef37ec39c044,PS,1.925,ABS,SAN,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:50ec27a6a23d1594103e,PS,1.072,ABS,SAN,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:3370eab4753f5b5dc2bd,PS,0.632,ABS,SAN,False,ABS,PS,False
@@ -3543,7 +3543,7 @@ infrared,held out,ps_lids,ps_lids:168137241c0a402b9596,PS,-2.418,ABS,SAN,False,A
 infrared,held out,ps_lids,ps_lids:3db37d983d1ed5601ffa,PS,1.525,ABS,SAN,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:4a6c2d26eb601cdf1f84,PS,-2.499,ABS,PS,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:baefa912b8dc5b4802b3,PS,1.754,ABS,SAN,False,ABS,PS,False
-infrared,held out,ps_lids,ps_lids:8738609305ac384f3a40,PS,-0.84,ABS,SAN,False,lignin,PS,False
+infrared,held out,ps_lids,ps_lids:8738609305ac384f3a40,PS,-0.84,ABS,SAN,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:7e823fd02cd067aebfb3,PS,1.444,ABS,SAN,False,ABS,PS,False
 infrared,held out,ps_lids,ps_lids:388225d8682d994a0386,PS,0.387,ABS,SAN,False,wood,PS,False
 infrared,held out,ps_lids,ps_lids:f5bae0a3fae5b79f3e9f,PS,2.983,ABS,SAN,False,ABS,PS,False

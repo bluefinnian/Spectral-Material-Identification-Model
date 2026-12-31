@@ -367,3 +367,39 @@ def test_a_pattern_of_no_simple_metal_goes_on_to_the_phase_search():
     files = dict(xrd=(x, 100 + sum(1000 * h * np.exp(-((x - t) / .1) ** 2) for t, h in zip(g.uniform(22, 98, 25), g.uniform(.2, 1, 25))) + g.normal(0, 5, len(x))))
     r = metals(files, metal=True)
     assert r["xrd"]["answer"] == "ABSTAIN" and "xrd" in files and "known phases" in r["xrd"]["reason"]
+
+
+def test_all_the_evidence_for_a_substance_counts():
+    from ident import molecules as M
+    d = pd.DataFrame(dict(inchikey14=["A", "A", "B", "C"], group=["x", "y", "x", "x"], precursor_mz=[150.05, 150.05, 150.05, 200.], instrument_type=["LC-ESI-QTOF"] * 4, ion_mode=["positive"] * 4,
+                          mz=[[50, 77, 150.05], [50, 77, 105, 150.05], [60, 91, 150.05], [50, 77]], intensity=[[20, 50, 100], [20, 100, 40, 1], [30, 100, 100], [20, 100]],
+                          **{"isomers": 3., "has NMR": True, "natural product": False}))
+    S = M.Spectra("MS/MS", d)
+    lib = np.arange(4)
+    x, y = M.clean_ms([50, 77, 105, 150.05], [20, 100, 40, 100])
+    t = M.weigh(S, (x, y, 150.05, False, False), lib)
+    assert list(t.molecule) == ["A", "B"]                       # C has another precursor mass
+    assert t["best cosine bare"][0] > .999 and t["query peaks bare"][0] == 3       # equal once the precursor peak is set aside
+    assert list(t.laboratories) == [2, 1] and list(t["laboratories of the rival"]) == [1, 2] and t["spectra"][0] == 2
+    import pickle
+    S.labs(lib); assert "_labs" not in pickle.loads(pickle.dumps(S)).__dict__ and "_bare" not in pickle.loads(pickle.dumps(S)).__dict__
+
+
+def test_salts_and_tautomers_count_as_one_substance():
+    t = pd.read_csv(ROOT / "data/molecules/same_substance.csv")
+    assert t.inchikey14.is_unique and not set(t.key) & set(t.inchikey14)       # one step leads to the name that stands for all
+
+
+def test_list_keeps_the_agreed_material_first():
+    from ident.channels import together
+    r = np.random.default_rng(0)
+    P, S = r.dirichlet(np.ones(6), 300), r.dirichlet(np.ones(6), 300)
+    k = P.argmax(1) == S.argmax(1)
+    assert k.any() and (together("infrared", P, S)[k].argmax(1) == P[k].argmax(1)).all()
+    assert (together("reflectance", P, S) == P).all()
+
+
+def test_nitrile_line_moves_weight_to_asa_too():
+    from ident import nitrile as N
+    P = N.reweigh(np.array([[.1, .1, .6, .2]]), ["ABS", "ASA", "PS", "PVC"], "infrared", 50.)[0]
+    assert P[1] > P[2] and P[3] == .2 and abs(P.sum() - 1) < 1e-9

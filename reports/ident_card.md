@@ -1,6 +1,6 @@
 # Identification card
 
-**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is often sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 73 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 97 % of the held-out cases, and in 97 % without EVA, which Raman takes for PE. Retraining on corpus version 7 did not make the plastics scores better: on the same held-out spectra the model went from 81 % to 77 % in infrared, from 87 % to 88 % in Raman and from 86 % to 89 % in DSC, all within what one laboratory can move. What version 7 adds is materials: acrylic coatings and silicon carbide can be named, bitumen and other new classes can be looked up, and the molecule library doubled. Powder diffraction is scored beside the other techniques now: on 201 patterns of minerals and compounds it had never seen, the pattern alone puts the right one in the first ten 69 % of the time, and with the elements the tool named 93 and was right on 89.**
+**Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is often sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 73 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 97 % of the held-out cases, and in 97 % without EVA, which Raman takes for PE. Retraining on corpus version 7 did not make the model better: on the same held-out spectra it went from 81 % to 77 % in infrared, from 87 % to 88 % in Raman and from 86 % to 89 % in DSC, all within what one laboratory can move. The tool now orders its list by model and search together, which puts the right one first in 82 % and 91 %. What version 7 adds is materials: acrylic coatings and silicon carbide can be named, bitumen and other new classes can be looked up, and the molecule library doubled. Powder diffraction is scored beside the other techniques now: on 201 patterns of minerals and compounds it had never seen, the pattern alone puts the right one in the first ten 69 % of the time, and with the elements the tool named 93 and was right on 89.**
 
 Corpus: version 7 of 2026-12-30 (42741 split records, ccb0bbbfeeb0). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster and used version 3.
 
@@ -12,12 +12,14 @@ The identifier as delivered on version 6 against this one, on the same held-out 
 |---|---|---|---|---|
 | Infrared | Library search, right if forced | 3,672 / 60 | 83 % | 81 % (-3.0 to +0.2 points) |
 | Infrared | Trained model, right if forced | 3,672 / 60 | 81 % | 77 % (-5.9 to +0.9 points) |
+| Infrared | **The list the tool shows, right one first** | 3,672 / 60 | 81 % | 82 % (-2.6 to +9.0 points) |
 | Infrared | Answers | 3,672 / 60 | 77 % | 76 % |
 | Infrared | Right when it answers | 3,672 / 60 | 99 % | 99 % |
 | Infrared | Wrong names | 3,672 / 60 | 35 | 33 |
 | Infrared | Materials it may not name: names one anyway | 1,042 / 55 | 20 % | 24 % |
 | Raman | Library search, right if forced | 1,531 / 12 | 86 % | 86 % (-0.9 to +0.2 points) |
 | Raman | Trained model, right if forced | 1,531 / 12 | 87 % | 88 % (-1.1 to +1.5 points) |
+| Raman | **The list the tool shows, right one first** | 1,531 / 12 | 87 % | 91 % (+2.4 to +5.1 points) |
 | Raman | Answers | 1,531 / 12 | 73 % | 74 % |
 | Raman | Right when it answers | 1,531 / 12 | 99 % | 98 % |
 | Raman | Wrong names | 1,531 / 12 | 14 | 18 |
@@ -35,7 +37,30 @@ The identifier as delivered on version 6 against this one, on the same held-out 
 | DSC | Wrong names | 144 / 22 | 0 | 0 |
 | DSC | Materials it may not name: names one anyway | 40 / 13 | 0 % | 0 % |
 
-**On the same held-out records version 7 is not a step forward for the plastics.** The infrared model goes from 81 % to 77 %, a change of -3.2 points (-5.9 to +0.9). Most of that is one laboratory, `ps_lids`, where 93 polystyrene spectra are now read as ABS first; the search does not confirm them, so only one of its 1,127 spectra gets a wrong name. This table leaves out the nitrile line, which the tool reads as a second step (see the grade section): with it the model is right on 91 % of the held-out polystyrene, 88 % without. Wrong names went from 35 to 33. DSC gains 2.8 points (-0.7 to +6.3). Raman stays where it was, with 18 wrong names instead of 14. **Materials the tool may not name get a name more often than before**, 24 % instead of 20 % in infrared and 20 % instead of 14 % in Raman, before the rule about untaught materials is applied. The random start alone moves the model by 2 to 5 points. Infrared with Raman puts the right one first in 97 % of the assembled cases of the 15 materials both versions were tested on, 98 % on version 6. Iron oxide joined that test in version 7, and only 29 % of its pairs put it first, so the average over all materials further down is lower. The cases are assembled again for each version, so part of that is chance. The scores further down hold more laboratories and materials than this table, so don't compare them with the version 6 card.
+**The infrared drop of version 7 is repaired in the list the tool shows.** The model alone goes from 81 % to 77 %, a change of -3.2 points (-5.9 to +0.9), and most of that is one laboratory, `ps_lids`, whose polystyrene is read as ABS. The search does not make that mistake, so the list is now ordered by the mean of the two probabilities. That puts the right material first in 82 % of these records, and 91 % in Raman. In the version 6 column the list is the model's own order, because that is what the tool showed then. The next section has the details.
+
+**The rule for giving a name did not change**, so neither do its figures: wrong names went from 35 to 33 in infrared and from 14 to 18 in Raman. DSC gains 2.8 points (-0.7 to +6.3). **Materials the tool may not name get a name more often than before**, 24 % instead of 20 % in infrared and 20 % instead of 14 % in Raman, before the rule about untaught materials is applied. The random start alone moves the model by 2 to 5 points. Infrared with Raman puts the right one first in 97 % of the assembled cases of the 15 materials both versions were tested on, 98 % on version 6. Iron oxide joined that test in version 7, and only 29 % of its pairs put it first, so the average over all materials further down is lower. The cases are assembled again for each version, so part of that is chance. The scores further down hold more laboratories and materials than this table, so don't compare them with the version 6 card.
+
+### The order of the list
+
+| Channel | Laboratories | Ranked by | Records / sources | Right one first | average laboratory | In the first five |
+|---|---|---|---|---|---|---|
+| Infrared | development, each left out in turn | library search | 12,862 / 76 | 82 % | 78 % | 92 % |
+| Infrared | development, each left out in turn | trained model | 12,862 / 76 | 85 % | 82 % | 91 % |
+| Infrared | development, each left out in turn | **both together** | 12,862 / 76 | 87 % | 81 % | 93 % |
+| Infrared | held out | library search | 3,684 / 66 | 81 % | 84 % | 91 % |
+| Infrared | held out | trained model | 3,684 / 66 | 77 % | 85 % | 88 % |
+| Infrared | held out | **both together** | 3,684 / 66 | 82 % | 87 % | 89 % |
+| Raman | development, each left out in turn | library search | 4,101 / 27 | 90 % | 87 % | 96 % |
+| Raman | development, each left out in turn | trained model | 4,101 / 27 | 88 % | 83 % | 96 % |
+| Raman | development, each left out in turn | **both together** | 4,101 / 27 | 90 % | 86 % | 97 % |
+| Raman | held out | library search | 1,566 / 15 | 86 % | 79 % | 96 % |
+| Raman | held out | trained model | 1,566 / 15 | 88 % | 93 % | 98 % |
+| Raman | held out | **both together** | 1,566 / 15 | 91 % | 94 % | 98 % |
+
+The model and the search make different mistakes. Ordering by the mean of their probabilities was chosen on the development laboratories, with equal weights and nothing tuned. Three random starts averaged, and a training 2.4 times as long, were tried there as well. They added little or nothing on top, so the model was not retrained. The held-out rows were looked at once, after that choice. It was a further look at laboratories this card had already scored, so read them as a check and not as a fresh test. Reflectance keeps the model's order, because the mean was worse there. A fusion of several techniques still uses the model's probabilities.
+
+The table leaves out the nitrile line, which the tool also reads. With it the right one comes first in 84 % of the held-out infrared records and 91 % of the Raman ones. For the polystyrene of `ps_lids` that is 99 %, where the model alone had 89 %.
 
 ### New laboratories, looked at once
 
@@ -406,7 +431,7 @@ Once a sample is named PE, nylon or PET, a second step looks for the grade. "Say
 
 #### The nitrile line
 
-ABS and SAN hold acrylonitrile, polystyrene does not, and the rest of their spectra is nearly the same. The line near 2237 cm-1 sits in the region that preprocessing removes, so it is read separately, from the raw file, and only shifts the weight between PS, ABS and SAN.
+ABS, ASA and SAN hold acrylonitrile, polystyrene does not, and the rest of their spectra is nearly the same. The line near 2237 cm-1 sits in the region that preprocessing removes, so it is read separately, from the raw file, and only shifts the weight between PS, ABS, ASA and SAN.
 
 | Channel | Sources | Material | Records / sources | Model right, without the line | with it | Named right / wrong, without the line | with it |
 |---|---|---|---|---|---|---|---|
@@ -416,7 +441,7 @@ ABS and SAN hold acrylonitrile, polystyrene does not, and the rest of their spec
 | Raman | held out | ABS | 13 / 2 | 92 % | **100 %** | 11 / 1 | **13 / 0** |
 | Infrared | dev, one left out in turn | ABS | 413 / 8 | 81 % | **84 %** | 77 / 18 | **265 / 16** |
 | Infrared | dev, one left out in turn | PS | 916 / 13 | 89 % | **89 %** | 733 / 35 | **780 / 20** |
-| Infrared | held out | PS | 1,287 / 6 | 88 % | **91 %** | 1101 / 2 | **1131 / 2** |
+| Infrared | held out | PS | 1,287 / 6 | 88 % | **91 %** | 1101 / 2 | **1132 / 2** |
 | Infrared | held out | ABS | 24 / 2 | 92 % | **96 %** | 13 / 0 | **16 / 0** |
 
 "Search and model agree" is counted before and after. A clear line rules polystyrene out. Its absence means little in infrared, where about a quarter of the development spectra of ABS and SAN do not show it, and much in Raman, where 4 % do not. The limits were set on development sources. **The development rows for infrared ABS flatter the line since version 5:** 257 of those spectra got the label ABS because they show it. The held-out rows are free of that. The line also appears in some PU and PVC infrared spectra, so it is not used outside these three. In Raman the check also has a cost: of the ABS spectra it now names more, but 52 of 247 wrongly instead of 28 of 166, nearly all from one laboratory whose nitrile line is weak or missing.
@@ -622,28 +647,40 @@ An alloy keeps the simple structure of its main metal, while its cell stretches 
 
 These two measurements name a molecule, not a plastic: a monomer, a solvent, an additive, a breakdown product. A solid plastic must be dissolved, extracted or heated until it breaks before either works. So the answers are listed beside the material answer and never combined with it.
 
-The library search compares the peak list with every library spectrum. The trained model takes the search's twenty best molecules and re-ranks them on how the peaks agree, how far ahead the best one is and how much there is to compare. It was trained on spectra from laboratories (mass spectra) or papers (NMR) left out in turn. The limit for answering was set there too, at 95 % right with molecules missing from the library counted as errors. The test below was used once per method, except for GC-MS type spectra, as noted below. MS/MS was run a second time after a speed fix, with the same method. Right means the right connectivity: mirror images count as the same molecule.
+The library search compares the peak list with every library spectrum. The trained model takes the search's twenty best molecules and re-ranks them on how the peaks agree, how far ahead the best one is and how much there is to compare. It was trained on spectra from laboratories (mass spectra) or papers (NMR) left out in turn. The limit for answering was set there too, at 95 % right with molecules missing from the library counted as errors. The test below was used once per method, except for GC-MS type spectra, as noted below. MS/MS was run again after a speed fix, and once more after the changes described below. Right means the right connectivity: mirror images count as the same molecule.
 
 | Spectrum | Method | Spectra / molecules / laboratories or papers | Right molecule (95 % interval) | In the first five | Right formula | Answers | Right when it answers | Abstains when the molecule is not in the library | Right, all answers |
 |---|---|---|---|---|---|---|---|---|---|
 | Mass spectrum, GC-MS type (EI) | library search | 237 / 203 / 5 | **73 %** (68 to 91) | 88 % | 84 % | 0 % | n/a | 100 % of 776 | n/a |
 | Mass spectrum, GC-MS type (EI) | trained model | 237 / 203 / 5 | **73 %** (68 to 91) | 88 % | 84 % | 0 % | n/a | 100 % of 776 | n/a |
-| Mass spectrum, MS/MS | library search | 3,694 / 1,519 / 24 | **69 %** (55 to 76) | 81 % | 77 % | 0 % | n/a | 100 % of 2,306 | n/a |
-| Mass spectrum, MS/MS | trained model | 3,694 / 1,519 / 24 | **73 %** (60 to 80) | 83 % | 82 % | 14 % | 99 % | 99 % of 2,306 | 97 % |
+| Mass spectrum, MS/MS | library search | 3,708 / 1,526 / 24 | **69 %** (55 to 76) | 81 % | 76 % | 0 % | n/a | 100 % of 2,292 | n/a |
+| Mass spectrum, MS/MS | trained model | 3,708 / 1,526 / 24 | **76 %** (64 to 82) | 83 % | 83 % | 32 % | 99 % | 99 % of 2,292 | 97 % |
 | 13C NMR | library search | 4,618 / 2,331 / 1,587 | **86 %** (82 to 90) | 90 % |  | 81 % | 96 % | 95 % of 1,382 | 94 % |
 | 13C NMR | trained model | 4,618 / 2,331 / 1,587 | **87 %** (83 to 91) | 91 % |  | 87 % | 96 % | 94 % of 1,382 | 94 % |
 | 1H NMR | library search | 4,890 / 2,254 / 1,904 | **72 %** (67 to 75) | 81 % |  | 0 % | n/a | 100 % of 1,110 | n/a |
 | 1H NMR | trained model | 4,890 / 2,254 / 1,904 | **74 %** (69 to 77) | 82 % |  | 60 % | 96 % | 96 % of 1,110 | 95 % |
 
-- **The fragment-spectra (MS/MS) model is more careful than before.** The library went from 7,230 to 41,704 molecules, so there are more look-alikes. The right molecule still comes first in 73 %, but the limit that keeps names 95 % right is stricter and the model names 14 % of the known molecules, 40 % before. The test holds other molecules than last time, so the two are not strictly comparable.
+- **The fragment-spectra (MS/MS) drop of version 7 is mostly repaired.** The library had grown from 7,230 to about 41,500 molecules, with many more look-alikes, and the tool named 14 % of the known molecules. It now names 32 %, and 99 % of those names are right. The right molecule comes first in 76 %. The table below has the same spectra in three versions.
+- **What changed for MS/MS:** the model now looks at all of a candidate's spectra and not only the best one, and once more without the precursor peak. It also counts how many laboratories measured the candidate and how many known molecules share its formula, because about four in five confident mistakes were isomers. Salts and tautomers of one substance count as one, since their spectra are the same (680 entries). It was trained on 20,000 development questions, where 6,000 were used before. All of this was chosen on development laboratories. The test laboratories were then looked at once more, so read that as a check and not as a fresh test.
+- **A name can still be an isomer.** Positional isomers such as 2,4- and 2,5-dichlorophenol give nearly the same fragments. A second technique, best NMR, settles that.
 - **Left out:** 2.56 million more NMR spectra of 1.43 million other molecules, read by software from papers. They would make the NMR search about eleven times as large and mostly add molecules far from materials.
-- **Library sizes:** GC-MS type 11,528 spectra of 8,448 molecules, MS/MS 270,116 spectra of 41,704 molecules, 13C 53,852 spectra of 34,285 molecules, 1H 45,234 spectra of 22,620 molecules.
-- **Gain of the model over the search:** GC-MS type +0.0 points (+0.0 to +0.0), MS/MS +4.2 points (+2.8 to +5.2), 13C +1.3 points (+0.9 to +1.8), 1H +2.1 points (+1.6 to +2.6), with 95 % intervals over laboratories or papers.
+- **Library sizes:** GC-MS type 11,528 spectra of 8,448 molecules, MS/MS 270,116 spectra of 41,538 molecules, 13C 53,852 spectra of 34,285 molecules, 1H 45,234 spectra of 22,620 molecules.
+- **Gain of the model over the search:** GC-MS type +0.0 points (+0.0 to +0.0), MS/MS +6.7 points (+5.2 to +9.2), 13C +1.3 points (+0.9 to +1.8), 1H +2.1 points (+1.6 to +2.6), with 95 % intervals over laboratories or papers.
 - **GC-MS type spectra never get a name, only a ranked list.** Too few development spectra had their molecule in the library (225) to set a limit that holds. Isomers and relatives also look alike: most phthalates share one main peak at m/z 149.
 - **I set aside GC-MS spectra that belong to another substance.** Metabolites are often measured as trimethylsilyl derivatives and filed under the free molecule, so the spectrum has ions heavier than the molecule. The rule is physical and applied to every part, but I found it on development spectra after an earlier run had scored the test, so this row is a second look. The scores are therefore not comparable with the plain search in the corpus census.
 - NMR input is a list of shifts. Raw NMR curves are not read, because the corpus has none to test on. About 1 in 50 of the spectra that software read out of papers sits on the wrong molecule, which caps the score.
 - **Every match names its source, authors and licence**, as the spectrum's record gives them. 20,350 of the 164,167 NMR spectra name the paper by its DOI, because no author list was found for it.
 - MS/MS needs the precursor mass (`--precursor`).
+
+MS/MS, the 2,196 test spectra that all three versions were scored on and whose molecule all three libraries hold:
+
+| Tool | Molecules in the library | Right one first | Names | Right when it names | Wrong names |
+|---|---|---|---|---|---|
+| Version 6 | 7,230 | 78 % | 43 % | 99 % | 5 |
+| Version 7 as first delivered | 41,704 | 79 % | 18 % | 99 % | 1 |
+| Version 7 now | 41,538 | 81 % | 39 % | 99 % | 4 |
+
+The combinations of MS/MS with NMR or GC-MS further down were not part of this change.
 
 **From molecule back to plastic, tried on real heated samples.** The Py-GC-MS runs of two laboratories were looked up product by product, and each recognised product gave a point to the plastics it is known to come from:
 

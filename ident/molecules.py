@@ -7,8 +7,11 @@ A molecule is counted as right when the connectivity is right (first InChIKey bl
 compares the query with each library spectrum and takes the best one. The model is a second look at the search's twenty best molecules: it learns, on spectra from
 laboratories (mass spectra) or papers (NMR) left out in turn, which of them deserve belief. Both name a molecule only above a limit that keeps names 95 % right on
 development groups, molecules missing from the library included. Test groups are used once, at the end.
+
+MS/MS has a wider second look (weigh): each candidate's best score over all its spectra, the same scores without the precursor peak, how many laboratories measured the candidate, and how many known
+molecules share its formula, because most confident mistakes were isomers. Salts and tautomers of one substance count as one there (ident.substances).
 """
-import json, os, pickle, re, sys
+import hashlib, inspect, json, os, pickle, re, sys
 import numpy as np, pandas as pd
 from numba import njit, prange
 
@@ -17,6 +20,7 @@ from agents.harvest import ROOT
 DATA = ROOT / "corpus/molecules"        # built by agents.molecules; the spectra are not in git
 FAMILIES = ("EI", "MS/MS", "13C", "1H")
 TOP, TARGET = 20, .95
+WIDE = 20000                    # development questions for the MS/MS re-ranker
 LOW = r"QQ|QQQ|-IT$|QIT|[Ii]on [Tt]rap|EI-B|EI-Q$|EBEB"  # instruments that resolve about one mass unit
 MS_FEATURES = ["cosine", "weighted cosine", "entropy similarity", "query explained", "library explained", "peaks matched", "precursor error"]
 NMR_FEATURES = ["overlap", "matched close", "matched wide", "mean error", "shift offset", "peaks in library", "multiplicity agreement"]
@@ -180,6 +184,33 @@ class Spectra:
             self.P = self.d.precursor_mz.astype(float).fillna(-1).to_numpy() if family == "MS/MS" else np.full(len(self.d), -1.)
             self.low = self.d.instrument_type.fillna("").str.contains(LOW).to_numpy() | (family == "EI")
             self.mode = (self.d.ion_mode == "negative").to_numpy()
+        self.who = self.key
+        if family == "MS/MS":
+            one = pd.read_csv(ROOT / "data/molecules/same_substance.csv").set_index("inchikey14").key
+            self.who = self.d.inchikey14.map(one).fillna(self.d.inchikey14).to_numpy(object)
+            self.who_code = pd.factorize(self.who)[0]
+            self.lab = pd.factorize(self.d.group)[0]
+
+    def bare(self):
+        """The spectra without the precursor peak and anything above it, intensities summing to 1 again."""
+        if "_bare" not in self.__dict__:
+            owner = np.repeat(np.arange(len(self.d)), np.diff(self.start))
+            keep = ~((self.P[owner] > 0) & (self.X > self.P[owner] - 1.5))
+            o, y = owner[keep], self.Y[keep]
+            left = np.bincount(o, y, minlength=len(self.d))
+            self._bare = np.r_[0, np.cumsum(np.bincount(o, minlength=len(self.d)))].astype(np.int64), self.X[keep], y / np.maximum(left[o], 1e-12), left
+        return self._bare
+
+    def labs(self, lib):
+        """How many laboratories in `lib` measured each substance."""
+        kept = self.__dict__.setdefault("_labs", {})
+        if id(lib) not in kept:
+            u = np.unique(np.stack([self.who_code[lib], self.lab[lib]], 1), axis=0)
+            kept[id(lib)] = lib, np.bincount(u[:, 0], minlength=self.who_code.max() + 1)     # lib is kept too, so its id stays its own
+        return kept[id(lib)][1]
+
+    def __getstate__(self):
+        return {k: v for k, v in self.__dict__.items() if k not in ("_bare", "_labs")}
 
     def query(self, i):
         s, e = self.start[i], self.start[i + 1]
@@ -229,6 +260,67 @@ def shortlist(S, q, lib, by):
     return t
 
 
+EVIDENCE = {"best cosine": 0, "best entropy": 1, "best cosine bare": 2, "best entropy bare": 3, "best peaks bare": 4}
+
+
+def weigh(S, q, lib):
+    """MS/MS: the twenty best substances with all the evidence for each, one row each."""
+    c = S.candidates(q, lib)
+    if not len(c):
+        return None
+    f = ms_scores(*q[:4], S.start, S.X, S.Y, S.P, S.low, c, .5, .5)
+    start, X, Y, left = S.bare()
+    x, y = q[0], q[1]
+    if q[2] > 0:
+        x, y = x[x <= q[2] - 1.5], y[x <= q[2] - 1.5]
+    share = y.sum()
+    g = np.nan_to_num(ms_scores(x, y / share, q[2], q[3], start, X, Y, S.P, S.low, c, .5, .5)) if len(x) else np.zeros_like(f)
+    u, inv = np.unique(S.who_code[c], return_inverse=True)
+    best = np.full((len(u), 5), -1.)
+    for h, v in enumerate((f[:, 0], f[:, 2], g[:, 0], g[:, 2], g[:, 5])):
+        np.maximum.at(best[:, h], inv, v)
+    o = np.argsort(-best[:, :4].sum(1), kind="stable")[:TOP]
+    each = f[:, 0] + f[:, 2] + g[:, 0] + g[:, 2]
+    row, three = [], []
+    for j in o:
+        r = np.flatnonzero(inv == j)
+        r = r[np.argsort(-each[r], kind="stable")]
+        row.append(r[0]); three.append(each[r[:3]].mean())
+    row = np.array(row)
+    t = pd.DataFrame(f[row], columns=MS_FEATURES)
+    for k, h in (("cosine bare", 0), ("entropy similarity bare", 2), ("query explained bare", 3), ("library explained bare", 4), ("peaks matched bare", 5)):
+        t[k] = g[row, h]
+    for k, h in EVIDENCE.items():
+        v, w = best[o, h], np.sort(best[:, h])[::-1]
+        t[k], t[k + " lead"] = v, np.where(v >= w[0], v - (w[1] if len(w) > 1 else 0), v - w[0])
+    s = each[row]
+    t["three best spectra"], t["spectra"], t["rank"], t["sum"] = three, np.bincount(inv)[o], np.arange(len(o)), s
+    t["sum lead"] = s - np.array([np.delete(s, a).max() if len(s) > 1 else 0 for a in range(len(s))])
+    total = best[:, :4].sum(1)
+    t["candidates"], t["near the best"] = len(u), (total > total.max() - .3).sum()
+    t["query peaks"], t["query peaks bare"], t["query share bare"] = len(q[0]), len(x), share
+    t["query entropy"], t["precursor"], t["unit resolution"] = -(q[1] * np.log(q[1])).sum(), q[2], float(q[3])
+    labs = S.labs(lib)[S.who_code[c[row]]]
+    first = int(np.argmax(s))
+    second = int(np.argsort(-s, kind="stable")[1]) if len(s) > 1 else first
+    t["laboratories"], t["laboratories of the rival"] = labs, np.where(np.arange(len(s)) == first, labs[second], labs[first])
+    for k in ("isomers", "has NMR", "natural product"):
+        t[k] = S.d[k].to_numpy(float)[c[row]]
+    t["molecule"], t["row"] = S.who[c[row]], c[row]
+    return t
+
+
+def common(d):
+    """What other tables say of each molecule: how many known molecules share its formula, whether it has an NMR spectrum, whether it is a natural product. Test spectra are not counted."""
+    ms = pd.read_parquet(DATA / "ms.parquet", columns=["record_id", "inchikey14", "formula"]).merge(pd.read_csv(ROOT / "splits/molecules_ms.csv", usecols=["record_id", "part"]), on="record_id")
+    nmr, plants, own = pd.read_parquet(DATA / "nmr.parquet"), pd.read_parquet(DATA / "natural_products.parquet", columns=["inchikey14", "formula"]), pd.read_parquet(DATA / "molecules.parquet", columns=["inchikey14", "formula"])
+    t = pd.concat([v[["inchikey14", "formula"]] for v in (ms[ms.part != "test"], nmr, plants, own) if "formula" in v]).dropna()
+    clean = lambda v: v.astype(str).str.replace(r"[\[\]\d]*[+-]+$", "", regex=True)
+    t = t.assign(formula=clean(t.formula))[lambda v: v.formula != ""].drop_duplicates("inchikey14")
+    n = t.formula.value_counts()
+    return d.assign(**{"isomers": clean(d.formula.fillna("")).map(n).fillna(1), "has NMR": d.inchikey14.isin(set(nmr.inchikey14)), "natural product": d.inchikey14.isin(set(plants.inchikey14))})
+
+
 PRIVATE = r"NC-ND|HMDB"       # licences that allow private use only: in the local tool, never in a published score or file
 
 
@@ -248,7 +340,7 @@ def load(family, nmrexp_only=False, shipped=False):
             d = d[d.source_id == "nmrexp"]
     if family == "EI":
         d = d[~too_heavy(d)]
-    return Spectra(family, d)
+    return Spectra(family, common(d) if family == "MS/MS" else d)
 
 
 def sample(S, idx, n, per=3, seed=0):
@@ -260,15 +352,19 @@ def sample(S, idx, n, per=3, seed=0):
 
 
 def table(S, queries, lib, by):
-    """Shortlists of many queries. `lib(i)` gives the library rows that query i may see."""
+    """Shortlists of many queries. `lib(i)` gives the library rows that query i may see. by None: all the evidence (weigh)."""
     out = []
     for i in queries:
-        t = shortlist(S, S.query(i), lib(i), by)
+        t = weigh(S, S.query(i), lib(i)) if by is None else shortlist(S, S.query(i), lib(i), by)
         if t is not None:
             out.append(t.assign(query=i))
     t = pd.concat(out, ignore_index=True)
-    t["right"] = t.molecule.to_numpy() == S.key[t["query"].to_numpy()]
+    t["right"] = substance(S, t.row) == S.who[t["query"].to_numpy()]
     return t
+
+
+def substance(S, rows):
+    return S.who[np.asarray(rows, int)]
 
 
 def folds(S, dev, seed=0):
@@ -283,9 +379,14 @@ def features(t):
     return t.drop(columns=["molecule", "row", "query", "right", "score", "row a", "row b"], errors="ignore")
 
 
-def fit(t, seed=0):
+def fit(t, seed=0, group=None):
+    """group: laboratory of every query. A laboratory's weight then grows with the root of its queries, so that the few that ask thousands do not decide alone."""
     import lightgbm as lgb
     w = 1 / t.groupby("query")["query"].transform("size")
+    if group is not None:
+        g = group[t["query"].to_numpy()]
+        w = w / np.sqrt(np.maximum(pd.Series(g, t.index).map(t.groupby(g)["query"].nunique()), 30))
+        w = w / w.mean()
     return lgb.LGBMClassifier(n_estimators=250, learning_rate=.04, num_leaves=15, min_child_samples=40, subsample=.8, subsample_freq=1, colsample_bytree=.8, reg_lambda=5, random_state=seed, n_jobs=int(os.environ.get("OMP_NUM_THREADS", 4)), verbose=-1).fit(features(t), t.right, sample_weight=w)
 
 
@@ -319,7 +420,7 @@ def interval(hit, cluster, seed=0, n=1000):
 
 
 def summary(S, b, known, lim, five=None):
-    y, g = S.key[b["query"]], S.d.group.to_numpy()[b["query"]]
+    y, g = S.who[b["query"]], S.d.group.to_numpy()[b["query"]]
     k, a = known[b["query"]], b.score.to_numpy() >= lim
     f = S.d.formula.fillna("?").to_numpy() if "formula" in S.d else None
     out = dict(records=int(k.sum()), molecules=int(len(set(y[k]))), groups=int(len(set(g[k]))), accuracy=float(b.right[k].mean()), accuracy_ci=interval(b.right[k].to_numpy(), g[k] if len(set(g[k])) > 1 else y[k]),
@@ -332,7 +433,8 @@ def summary(S, b, known, lim, five=None):
     return out
 
 
-def main(family, nmrexp_only=False, seed=0, n_dev=6000, n_test=6000):
+def main(family, nmrexp_only=False, seed=0, n_dev=6000, n_test=6000, dev_only=False):
+    """dev_only: stop before the test groups are looked at."""
     S = load(family, nmrexp_only)
     part, dev = S.d.part.to_numpy(), None
     train, val, test = (np.flatnonzero(part == p) for p in ("train", "validation", "test"))
@@ -345,46 +447,64 @@ def main(family, nmrexp_only=False, seed=0, n_dev=6000, n_test=6000):
     # 1. which plain score searches best, on development queries only
     tries = range(1) if S.nmr else range(3)
     dv = {j: table(S, q, lambda i: libs[fold[i]], j) for j in tries}
-    inlib = {f: set(S.key[r]) for f, r in libs.items()}
-    askable = {i for i in q if S.key[i] in inlib[fold[i]]}
+    inlib = {f: set(S.who[r]) for f, r in libs.items()}
+    askable = {i for i in q if S.who[i] in inlib[fold[i]]}
     hit = {}
     for j, t in dv.items():
         b = top(t, t[S.names[j]])
         hit[S.names[j]] = float(b.right[b["query"].isin(askable)].mean())
     by = max(tries, key=lambda j: hit[S.names[j]])
     d = dv[by]
-    # 2. the re-ranker, cross-fitted by group
-    fq, p = fold[d["query"].to_numpy()], np.zeros(len(d))
+    # 2. the re-ranker, cross-fitted by group. MS/MS: all the evidence, more questions, and ten blocks of laboratories, because it has many
+    G, wide = S.d.group.to_numpy(), family == "MS/MS"
+    r = d
+    if wide:
+        qw = sample(S, dev[~S.d.group.iloc[dev].isin(big).to_numpy()], WIDE, seed=seed)
+        libs |= {f: dev[fold[dev] != f] for f in np.unique(fold[qw]) if f not in libs}
+        inlib |= {f: set(S.who[k]) for f, k in libs.items() if f not in inlib}
+        kept = ROOT / "cache" / ("wide_" + hashlib.sha256("|".join([inspect.getsource(weigh), inspect.getsource(common), *S.d.record_id.iloc[dev], *S.who[dev], ">", *S.d.record_id.iloc[qw]]).encode()).hexdigest()[:12] + ".pkl")
+        if not kept.exists():        # a quarter of an hour
+            table(S, qw, lambda i: libs[fold[i]], None).to_pickle(kept)
+        r = pd.read_pickle(kept)
+    weight = G if wide else None
+    fq, p = fold[r["query"].to_numpy()], np.zeros(len(r))
+    if wide:
+        u = np.random.default_rng(seed).permutation(np.unique(fq))
+        fq = pd.Series(fq).map(dict(zip(u, np.arange(len(u)) % 10))).to_numpy()
     for v in np.unique(fq):
-        p[fq == v] = fit(d[fq != v], seed).predict_proba(features(d[fq == v]))[:, 1]
-    B = dict(search=top(d, d[S.names[by]]), model=top(d, p))
-    G = S.d.group.to_numpy()
+        p[fq == v] = fit(r[fq != v], seed, weight).predict_proba(features(r[fq == v]))[:, 1]
+    B = dict(search=top(d, d[S.names[by]]), model=top(r, p))
     lim = {m: limit(b, G[b["query"]]) for m, b in B.items()}
+    a = B["model"].assign(known=[S.who[i] in inlib[fold[i]] for i in B["model"]["query"]], named=B["model"].score >= lim["model"])
+    print("development:", dict(limit=lim["model"], right_first=round(a.right[a.known].mean(), 3), named_of_known=round(a.named[a.known].mean(), 3), right_when_named=round(a.right[a.named].mean(), 3) if a.named.any() else None), flush=True)
+    if dev_only:
+        return a
     # 3. the test groups, once; the library is the training part only, as in the corpus's own baseline
-    model, tq = fit(d, seed), sample(S, test, n_test, seed=seed)
+    model, tq = fit(r, seed, weight), sample(S, test, n_test, seed=seed)
     t = table(S, tq, lambda i: train, by)
-    have = set(S.key[train])
-    known = np.array([k in have for k in S.key])
-    P = model.predict_proba(features(t))[:, 1]
-    T = dict(search=top(t, t[S.names[by]]), model=top(t, P))
-    out = dict(family=family, rows="nmrexp only" if nmrexp_only else "all", library_spectra=len(train), library_molecules=len(have), search_score=S.names[by], search_scores_on_dev=hit, dev_queries=len(q), dev_queries_in_library=len(askable), dev_groups=int(len(set(G[q]))), limits=lim)
-    for m, sc in (("search", t[S.names[by]].to_numpy()), ("model", P)):
-        o = t.assign(s=sc)
+    w = table(S, tq, lambda i: train, None) if wide else t
+    have = set(S.who[train])
+    known = np.array([k in have for k in S.who])
+    P = model.predict_proba(features(w))[:, 1]
+    T = dict(search=top(t, t[S.names[by]]), model=top(w, P))
+    out = dict(family=family, rows="nmrexp only" if nmrexp_only else "all", library_spectra=len(train), library_molecules=len(have), search_score=S.names[by], search_scores_on_dev=hit, dev_queries=len(q), dev_queries_in_library=len(askable), dev_queries_model=int(r["query"].nunique()), dev_groups=int(len(set(G[q]))), limits=lim)
+    for m, tab, sc in (("search", t, t[S.names[by]].to_numpy()), ("model", w, P)):
+        o = tab.assign(s=sc)
         five = o[o.groupby("query").s.rank(ascending=False, method="first") <= 5].groupby("query").right.any()
         out[m] = summary(S, T[m], known, lim[m], float(five[known[five.index]].mean()))
-        out[m]["dev_accuracy"] = float(B[m].right[B[m]["query"].isin(askable)].mean())
+        out[m]["dev_accuracy"] = float((a.right[a.known] if m == "model" else B[m].right[B[m]["query"].isin(askable)]).mean())
         b = T[m]
         kk = known[b["query"]]
         out[m]["by_group"] = {g: [round(float(v.mean()), 3), int(len(v))] for g, v in b.right[kk].groupby(G[b["query"][kk]]) if len(v) >= (20 if not S.nmr else 60)}
     (ROOT / "cache").mkdir(exist_ok=True)
     tag = family.replace("/", "") + ("_nmrexp" if nmrexp_only else "")
     with open(ROOT / f"cache/molecules_{tag}.pkl", "wb") as h:
-        pickle.dump(dict(model=model, limits=lim, by=by), h)
+        pickle.dump(dict(model=model, limits=lim, by=by, wide=wide), h)
     out["no_candidate"] = int(len(tq) - t["query"].nunique())
     (ROOT / f"results/molecules_{tag}_seed{seed}.json").write_text(json.dumps(out, indent=1))
     rec = T["search"].merge(T["model"], on="query", suffixes=("_search", "_model"))
     rec.insert(0, "record_id", S.d.record_id.to_numpy()[rec["query"]])
-    rec["true"], rec["in_library"], rec["group"] = S.key[rec["query"]], known[rec["query"]], G[rec["query"]]
+    rec["true"], rec["in_library"], rec["group"] = S.who[rec["query"]], known[rec["query"]], G[rec["query"]]
     rec.drop(columns=["query", "row_search", "row_model"]).round(4).to_csv(ROOT / f"results/molecules_{tag}_pred_seed{seed}.csv", index=False)
     print(json.dumps({k: v for k, v in out.items()}, indent=1))
     return out
@@ -411,7 +531,7 @@ def build():
         S = load(f, shipped=True)
         S.d["name"] = S.d.inchikey14.map(called).fillna(S.d.inchikey14.map(known)).fillna(S.d.smiles)
         S.d["formula"] = S.d.inchikey14.map(m.formula).fillna(S.d.formula if "formula" in S.d else "").fillna("")
-        S.d = S.d[["record_id", "name", "formula", "inchikey14", "authors", "publication", "url", "licence_id", "notes"]]
+        S.d = S.d[["record_id", "name", "formula", "inchikey14", "authors", "publication", "url", "licence_id", "notes"] + [c for c in ("isomers", "has NMR", "natural product") if c in S.d]]
         with open(ROOT / f"cache/molecules_{f.replace('/', '')}.pkl", "rb") as h:
             out["families"][f] = dict(spectra=S, **pickle.load(h))
         print(f, len(S.d), "spectra", len(set(S.key)), "molecules", out["families"][f]["limits"], flush=True)
@@ -446,6 +566,7 @@ class Finder:
     def __init__(self, path=MODEL):
         with open(path, "rb") as h:     # written by this file on this machine; do not load one from a stranger
             self.b = pickle.load(h)
+        self.rows = {f: np.arange(len(o["spectra"].d)) for f, o in self.b["families"].items()}
 
     def query(self, family, x, y=None, precursor=None, negative=False, solvent=None):
         """A peak list in the form the library search wants, and the search score of this technique."""
@@ -472,7 +593,7 @@ class Finder:
         S, q = o["spectra"], self.query(family, x, y, precursor, negative, solvent)
         if len(q[0]) < 1:
             return dict(answer="ABSTAIN", reason="no peaks left", ranked=[], note="")
-        t = shortlist(S, q, np.arange(len(S.d)), o["by"])
+        t = weigh(S, q, self.rows[family]) if o.get("wide") else shortlist(S, q, self.rows[family], o["by"])
         if t is None:
             return dict(answer="ABSTAIN", reason="no library spectrum has this precursor mass", ranked=[], note="")
         t["p"] = o["model"].predict_proba(features(t))[:, 1]
@@ -509,4 +630,4 @@ class Finder:
 
 if __name__ == "__main__":
     from ident import molecules as M      # saved objects must belong to ident.molecules, not to __main__, or the tool cannot open them
-    M.build() if sys.argv[1] == "build" else M.main(sys.argv[1], "nmrexp" in sys.argv[2:])
+    M.build() if sys.argv[1] == "build" else M.main(sys.argv[1], "nmrexp" in sys.argv[2:], dev_only="dev" in sys.argv[2:])
