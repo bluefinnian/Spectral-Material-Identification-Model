@@ -10,6 +10,11 @@ WHAT = {"zenodo 19407211": "treated and new LDPE, PET, PP pieces", "zenodo 40047
         "zenodo 18306167": "polystyrene", "mendeley kpygrf9fg6 sta": "standard plastics", "mendeley kpygrf9fg6 wea": "weathered debris", "mendeley s4g2y7c7c7": "shop floorings"}
 
 
+def share(v):
+    """A counted share, which can really be all or none, unlike a probability."""
+    return f"{100 * v:.0f} %" if v in (0, 1) else pct(v)
+
+
 def read(name="new_labs.csv"):
     d = pd.read_csv(RES / name, keep_default_na=False)
     d["named"], d["right"] = ~d.answer.isin(["ABSTAIN", "CONFLICT"]), d.answer == d.truth
@@ -26,7 +31,7 @@ def interval(d, num, den=None, n=4000):
 
 def rates(d):
     k, nm = len(d), int(d.named.sum()); ri = int((d.named & d.right).sum())
-    return dict(spectra=k, groups=d.group.nunique(), named=nm, right=ri, forced=int(d.forced.sum()), five=int(d.five.sum()), named_share=pct(nm / k), right_share=pct(ri / nm) if nm else "", forced_share=pct(d.forced.mean()), five_share=pct(d.five.mean()),
+    return dict(spectra=k, groups=d.group.nunique(), named=nm, right=ri, forced=int(d.forced.sum()), five=int(d.five.sum()), named_share=share(nm / k), right_share=share(ri / nm) if nm else "", forced_share=share(d.forced.mean()), five_share=share(d.five.mean()),
                 named_ci=interval(d, "named"), right_ci=interval(d, "right", "named") if nm else "", forced_ci=interval(d, "forced"), five_ci=interval(d, "five"))
 
 
