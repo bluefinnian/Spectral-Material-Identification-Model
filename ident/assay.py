@@ -24,8 +24,11 @@ ERRORS = {"handheld XRF": (.15, .06, 1., .45, .25), "laboratory XRF": (.2, .05, 
 BLIND = {"handheld XRF": XRAY_BLIND | {"Na"}, "laboratory XRF": XRAY_BLIND, "LIBS": {"H", "N", "O", "S", "P", "B"}, "spark emission": {"H", "O", "N"}, "ICP": {"H", "C", "N", "O"}, "EDS": XRAY_BLIND | {"P", "S"}, "unknown": {"P", "S", "N", "C", "B", "O", "H"}}
 
 
-def tolerance(instrument):
+def tolerance(instrument, other=()):
+    """The error of a value as a function of element and value. other: elements that came from a better test, such as carbon by spark emission typed beside a handheld XRF table."""
     r, f, cap, rl, fl = ERRORS[instrument]
+    if other:
+        own, fine = tolerance(instrument), tolerance("spark emission"); return lambda e, v: fine(e, v) if e in other else own(e, v)
     return lambda e, v: min(rl * v, max(cap, 2. if rl > .3 else cap)) + fl if e in LIGHT else min(r * v, cap) + f
 
 
