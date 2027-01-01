@@ -52,7 +52,7 @@ def test_every_spectrum_on_the_page_comes_from_an_open_credited_source():
 
 def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
-    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition", "form"]
+    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "nmr", "composition", "form"]
     for c in ("infrared", "raman", "dsc", "tga"):
         m = json.loads((WEB / f"data/{c}.json").read_text())
         assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in m["sources"]} | set(m.get("untaught", {}).get("sources", []))
@@ -200,3 +200,28 @@ def test_mirror_image_forms_match_the_tool(tmp_path):
     assert page.check(WEB / "data") == []
     d = json.loads((WEB / "data/chiral.json").read_text())
     assert len(d["rotations"]) == len(chiral.table()) and all(c["licence"] == "CC BY 4.0" and c["authors"] for c in d["curves"])
+
+
+def test_the_page_reads_shifts_as_papers_print_them():
+    js = "require('./share/web/nmr.js');const R=Shifts.read;console.log(JSON.stringify([R('13C NMR (101 MHz, CDCl3) δ 171.1, 60.4, 14.1 ppm'),R('1H NMR (400 MHz, DMSO-d6) δ 7.26 (d, J = 8.5 Hz, 2H), 1.30–1.25 (m, 3H), 9.98 (br s, 1H)'),R('7.26;1000\\n3.1;20\\n1.2;5'),R('7,26; 3,1; 1,2'),R('no numbers'),Shifts.split('1H NMR (CDCl3) δ 2.1 (s, 3H) 13C NMR (CDCl3) δ 170.2, 20.1')]))"
+    a, b, c, d, e, f = json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True, cwd=WEB.parents[1]).stdout)
+    assert a["x"] == [171.1, 60.4, 14.1] and a["solvent"] == "CDCl3"
+    assert [round(v, 3) for v in b["x"]] == [7.26, 1.275, 9.98] and b["m"] == ["d", "m", ""] and b["solvent"] == "DMSO"
+    assert c["x"] == d["x"] == [7.26, 3.1, 1.2] and e["x"] == [] and "170.2" in f["c"] and "2.1" in f["h"] and "170" not in f["h"]
+
+
+def test_the_page_names_a_molecule_by_its_shifts_and_credits_only_open_papers():
+    m, pages = json.loads((WEB / "data/nmr.json").read_text()), json.loads((WEB / "data/sources.json").read_text())["nmr"]
+    assert m["licence"] == "CC-BY-4.0" and [p["id"] for p in pages if p["use"] == "Model"] == ["nmrexp"]
+    papers = [p for i in range(-(-m["papers"] // m["each"])) for p in json.loads((WEB / f"data/nmr/papers_{i}.json").read_text())]
+    assert len(papers) == m["papers"] and all(p[0] for p in papers) and sum(p[0].startswith("10.") for p in papers) > .99 * len(papers)
+    js = """const fs=require('fs');require('./share/web/nmr.js');const J=f=>JSON.parse(fs.readFileSync('share/web/data/'+f)),b=fs.readFileSync('share/web/data/nmr.bin'),L=new Shifts(J('nmr.json'),J('nmr_names.json'),b.buffer.slice(b.byteOffset,b.byteOffset+b.length));
+const s=Shifts.split(fs.readFileSync('share/web/examples/painkiller_nmr.txt','utf8')),c=Shifts.read(s.c),h=Shifts.read(s.h),go=q=>L.identify({...q,solvent:s.solvent}).answer;console.log(JSON.stringify([go({c,h}),go({c}),go({c:{x:[11.1,55.5,99.9],m:[]}})]))"""
+    assert json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True, cwd=WEB.parents[1]).stdout) == ["Ibuprofen", "Ibuprofen", None]
+
+
+def test_the_suggestion_helps_most_where_it_is_made():
+    s = json.loads((WEB.parent / "advice_scores.json").read_text())
+    for k in ("infrared", "raman"):
+        made, not_made = s[k], s[k + ", not suggested"]
+        assert made["then"] - made["now"] > .3 > not_made["then"] - not_made["now"] and made["expected"] < made["then"]

@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 from agents.harvest import ROOT
-from share import alloys, chiral
+from share import alloys, chiral, nmr
 from share.export import credits
 from share.licences import EXAMPLES
 
@@ -74,7 +74,7 @@ def main(out):
     p = pd.read_csv(ROOT / "results/powder_crystals.csv").source_id.value_counts()
     L = s[s.technique == "xrd"].set_index("source_id").licence
     pages["xrd"] = lib + [row(i, L[i], n, "Testing and example" if i in EXAMPLES else "Testing") for i, n in p.items()]
-    pages |= thermal(out) | dict(mass=mass(out), composition=alloys.sources(), form=chiral.sources())
+    pages |= thermal(out) | dict(mass=mass(out), nmr=nmr.sources(), composition=alloys.sources(), form=chiral.sources())
     for k, v in pages.items():
         v.sort(key=lambda r: (["Model", "Example", "Testing and example", "Testing", "Not used"].index(r["use"]), (r["authors"] or r["title"]).lower()))
         print(k, pd.Series([r["use"] for r in v]).value_counts().to_dict(), "without authors:", [r["id"] for r in v if not r["authors"]], "without address:", [r["id"] for r in v if not r["url"]])

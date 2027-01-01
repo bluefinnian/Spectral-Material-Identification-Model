@@ -65,7 +65,7 @@ Add `--biological` when the sample is a protein, sugar, fat, nucleic acid, or a 
 
 ## The drop-a-file page
 
-`share/web/` is the page at https://bluefinnian.github.io/Spectral-Material-Identification-Model/ that does this in a browser: drop in an infrared, Raman, powder diffraction, DSC, TGA or mass spectrum file, type the composition, add a second measurement, see the shortlist, the closest measured spectrum and how well the tool does. The file never leaves the computer. Its model is trained only on spectra whose licence lets anyone share them with credit (`share/sources.csv` lists every source and the reason it is in or out), so it can be given away. The model and its library are in `share/web/data/`; the spectra in it keep their own licences and are credited on the page. To use it offline, serve the folder: `python -m http.server -d share/web`. To build the model again from the corpus:
+`share/web/` is the page at https://bluefinnian.github.io/Spectral-Material-Identification-Model/ that does this in a browser: drop in an infrared, Raman, powder diffraction, DSC, TGA or mass spectrum file, type NMR shifts or the composition, add a second measurement, see the shortlist, the closest measured spectrum and how well the tool does. The file never leaves the computer. Its model is trained only on spectra whose licence lets anyone share them with credit (`share/sources.csv` lists every source and the reason it is in or out), so it can be given away. The model and its library are in `share/web/data/`; the spectra in it keep their own licences and are credited on the page. To use it offline, serve the folder: `python -m http.server -d share/web`. To build the model again from the corpus:
 
 ```
 python -m share.licences                              # which sources are open
@@ -77,6 +77,8 @@ for c in infrared raman; do python -m share.minerals $c; done; python -m share.t
 python -m share.biological share/web/data             # the names that count as biological
 python -m share.alloys share/web/data; python -m share.alloys score RODARE_957 ZENODO_24231683     # the alloy grades and their scores
 python -m share.chiral share/web/data                 # mirror-image forms: table, example, scores, and the page's reader against ident/chiral.py
+python -m share.nmr fit; python -m share.nmr export share/web/data; python -m share.nmr check share/web/data     # NMR shifts, ten minutes; needs rdkit
+python -m share.advice share/web/data                 # what the other spectrum is worth, for the next-test suggestion
 python -m share.laboratories                          # every laboratory left out in turn
 python -m share.scorecard share/web/data              # the figures the page shows
 python -m share.page share/web/data                   # the list of sources
@@ -84,6 +86,10 @@ python -m share.check share/web/data                  # the page's engine agains
 ```
 
 The page also tells L from D (`share/web/chiral.js`, a port of `ident/chiral.py` that gives the same answer on 4,235 of 4,235 test questions): an optical rotation, a circular dichroism curve or the peaks of a chiral column. Raman optical activity, a structure as SMILES and your own reference curve are read by the command line only.
+
+NMR shifts name a molecule (`share/web/nmr.js`, a port of `ident/molecules.py` and `ident/pairs.py`; same answer on 1,200 of 1,200 test questions). The library is NMRexp alone, 91,241 shift lists of 14,106 molecules under CC BY 4.0; nmrshiftdb2, NP-MRD and HMDB stay out for their licences. On papers it had not seen, for molecules on file, the right one is first for 90 % of 13C lists, 77 % of 1H lists and 92 % with both, and a name is right in 96, 96 and 98 %. Of molecules not on file, 10, 6 and 7 % get the name of another. Software read the lists from papers, and about 1 in 50 belongs to another molecule.
+
+After one undecided infrared or Raman spectrum the page says what the other would be worth (`ident/advice.py`, worked out again for the shareable model). Where it suggests the other spectrum, the right material was first for 48 % (infrared) and 53 % (Raman) of held-out cases before, and for 94 and 98 % after. The estimate it shows was about 60 %, so it is too careful. CHNS, density and refractive index are not on the page: a density made the answers worse, and CHNS was tested on two or three plastics only.
 
 On the same held-out laboratories the shareable model puts the right material first for 87 % of infrared spectra (full model 86 %) and 88 % of Raman spectra (full model 92 %). It names fewer Raman spectra: 35 % against 66 %. With every data set left out in turn (`python -m share.laboratories`) the right material is first for 91 % of infrared and 90 % of Raman spectra, but a few large data sets carry those figures: counting each data set equally it is 79 % and 85 %, and 68 % for DSC. The diffraction lines are SIMULATED.
 
