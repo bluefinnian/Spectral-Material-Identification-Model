@@ -676,10 +676,12 @@ class Alloys {
     }
   }
   misfit(c, g, tol, hidden) { let s = 0; for (const q of this.off(c, g, tol, hidden)) s += q[4] ** 2; return Math.sqrt(s); }
-  /** grade.py's rank(). given: {Fe: 70, Ni: null}; null is there, amount unknown. complete: what isn't given is absent, unless the instrument can't see it; otherwise it is unknown. listed: the elements whose values the instrument's own file gave. */
-  rank(given, instrument = 'unknown', complete = true, listed = []) {
+  /** grade.py's rank(). given: {Fe: 70, Ni: null}; null is there, amount unknown. complete: what isn't given is absent, unless the instrument can't see it; otherwise it is unknown. listed: the elements whose values the instrument's own file gave; null without a file. Carbon, oxygen and the like in an EDS table are mostly surface dirt: taken as not measured, and the rest scaled up. */
+  rank(given, instrument = 'unknown', complete = true, listed = null) {
+    const light = new Set(instrument === 'EDS' ? this.m.blind['laboratory XRF'].filter(e => e in given && (!listed || listed.includes(e))) : []), sure = Object.entries(given).filter(q => q[1] !== null), metal = sum(sure.filter(q => !light.has(q[0])).map(q => q[1])), dirt = metal > 0 ? [...light].sort() : [], up = dirt.length ? sum(sure.map(q => q[1])) / metal : 1;
+    if (dirt.length) given = Object.fromEntries(Object.entries(given).filter(q => !light.has(q[0])).map(([e, v]) => [e, v === null ? null : v * up]));
     const c = Object.fromEntries(Object.entries(given).filter(([, v]) => v !== null)), left = 100 - sum(Object.values(c)), missing = left > 5 && Math.max(...Object.values(c)) > 50 ? left : 0, some = Object.keys(given).filter(e => given[e] === null && !this.minor.has(e)), blind = new Set(this.m.blind[instrument]);
-    const tol = this.tolerance(instrument, listed), see = e => e in c || (complete && !blind.has(e) && given[e] !== null), hidden = new Set([...this.every].filter(e => !see(e)));
+    const tol = this.tolerance(instrument, listed || []), see = e => e in c || (complete && !blind.has(e) && given[e] !== null), hidden = new Set([...this.every].filter(e => !see(e)));
     const all = this.m.grades.filter(g => some.every(e => e === g.balance || this.limit(g, e)[1] > .15)).map(g => ({ g, m: this.misfit(c, g, tol, hidden) })), fit = all.filter(q => q.m <= 1).map(q => q.g);
     const meet = (a, b) => [...a].some(n => b.has(n));
     if (!fit.length) {
@@ -688,7 +690,7 @@ class Alloys {
         const home = out.find(q => meet(q.ids, g.ids)); if (home) { home.also.push(g.name); continue; }
         out.push({ name: g.name, also: [], grade: g, ids: g.ids, off: [...this.off(c, g, tol, hidden)].filter(q => q[4] > .5).sort((a, b) => b[4] - a[4]).map(([e, v, lo, hi]) => ({ e, v, lo, hi, listed: e in g.limits })) });
       }
-      return { answer: out.length ? 'close to' : 'none', grades: out.slice(0, 3), next: null, total: 0, missing };
+      return { answer: out.length ? 'close to' : 'none', grades: out.slice(0, 3), next: null, total: 0, missing, dirt, used: given };
     }
     const use = new Set([...Object.keys(c), ...fit.flatMap(g => Object.keys(g.limits))].filter(see));
     const L = fit.map(g => {
@@ -702,7 +704,7 @@ class Alloys {
     }
     groups.sort((a, b) => b.share - a.share);
     const iron = (c.Fe > 50 && c.C > 2.5 && (c.Cr || 0) < 10) || fit.some(g => g.family.endsWith(' iron'));
-    return { answer: 'fits', grades: groups, next: this.next(groups, c, tol, see), total: groups.length, iron, missing };
+    return { answer: 'fits', grades: groups, next: this.next(groups, c, tol, see), total: groups.length, iron, missing, dirt, used: given };
   }
   /** The element whose better measurement would tell the listed grades apart most often. */
   next(groups, c, tol, see) {

@@ -172,7 +172,7 @@ def alloys(folder, n=1, seed=2):
             if t["balance"]:
                 c[t["balance"]] = max(100 - sum(c.values()), 0)
             i = str(rng.choice(list(ERRORS))); whole = bool(rng.random() < .5); c = {e: round(float(v), 3) for e, v in c.items() if i == "unknown" or e not in BLIND[i] or rng.random() < .5}
-            Q.append(dict(c=c, i=i, all=whole, own=[] if whole else [e for e in c if e not in BLIND[i] or rng.random() < .5]))      # what it can't see is left out, typed, or in its own file
+            Q.append(dict(c=c, i=i, all=whole, own=None if whole else [e for e in c if e not in BLIND[i] or rng.random() < .5]))      # what it can't see is left out, typed, or in its own file
     J = node(folder, "alloys", Q); same = place = steps = 0; far = 0.
     for q, (answer, total, step, grades) in zip(Q, J):
         v = rank(q["c"], q["i"], None if q["all"] else set(q["own"]), more="public"); a = {g["name"]: g for g in v["grades"]}

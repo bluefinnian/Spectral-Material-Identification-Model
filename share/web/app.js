@@ -103,7 +103,7 @@ async function work() {
 /** The composition box, read: amounts in weight %, and what the other techniques may take from it. */
 function contents() {
   const { amounts: a, unknown, wrong } = E.readComposition(made.text), A = meta.alloyTable?.m, none = made.text.trim() && !made.file && !Object.keys(a).length; for (const e of made.none) if (!(e in a)) a[e] = 0;
-  const own = made.samples?.[made.pick].composition || {}, listed = Object.keys(own).filter(e => +own[e].toPrecision(4) === a[e]);      // values still as the file gave them
+  const own = made.samples?.[made.pick].composition || {}, listed = made.samples && Object.keys(own).filter(e => +own[e].toPrecision(4) === a[e]);      // values still as the file gave them
   const v = Object.values(a).filter(q => q !== null), total = v.reduce((x, y) => x + y, 0);
   const error = unknown.length ? `Not an element: ${unknown.slice(0, 3).join(', ')}` : wrong.length ? wrong.slice(0, 3).join(', ') : none ? 'No element symbol was found' : E.fault(a), amounts = made.unit === 'at' ? E.byWeight(a) : a;
   return { amounts, listed, total, error, numbers: v.some(q => q > 0), known: E.known(amounts, made.whole, made.instrument === 'unknown' ? [] : A?.blind[made.instrument]) };
@@ -145,6 +145,7 @@ function alloy(d, v, lists) {
   if (v.answer === 'fits') say(n === 1 ? 'Fits one grade' : 'Shortlist', n === 1 ? one.name : `${n} grades fit`, n === 1 ? 'Or a near twin that is not in the table.' : 'Likeliest first. The sample may also be a near twin that is not in the table.');
   else if (v.answer === 'close to') say('No grade fits', `Closest: ${one.name}`, 'Outside the limits of every grade in the table.');
   else say('No match', 'No grade is near', `The table holds ${meta.grades} alloy grades. The sample may be another.`);
+  if (v.dirt.length) d.why += ` Left out as surface dirt or oxide: ${v.dirt.map(e => N[e] || e).join(', ')}.`;
   if (v.missing) d.why += ` ${v.missing.toFixed(0)} % of the sample is not accounted for.`;
   if (v.iron) d.why += ' The shape of the graphite decides between grey, ductile and compacted iron.';
   if (q?.element) d.next = `Next: measure ${N[q.element] || q.element} ${q.how}. ${q.two.map(t => `${t.name}: ${t.limits[0] ? `${t.limits[0]} to` : 'up to'} ${t.limits[1]} %`).join('. ')}.`;
@@ -233,7 +234,7 @@ function reference(i) {
 function draw() { slots(); plot(); }
 /** Each element of the sample against the limits of the picked grade. */
 function limits() {
-  const c = contents().amounts, g = picked?.kind === 'grade' ? picked.grade : null, A = meta.alloyTable; $('plotname').textContent = 'Composition'; $('refname').textContent = g ? `${g.name} limits` : ''; if (!g) { $('caption').textContent = ''; $('bands').innerHTML = ''; return; }
+  const c = out.r.composition.used, g = picked?.kind === 'grade' ? picked.grade : null, A = meta.alloyTable; $('plotname').textContent = 'Composition'; $('refname').textContent = g ? `${g.name} limits` : ''; if (!g) { $('caption').textContent = ''; $('bands').innerHTML = ''; return; }
   const all = [...new Set([...Object.keys(c).filter(e => c[e] !== 0), ...Object.keys(g.limits), ...(g.balance ? [g.balance] : [])])].sort((a, b) => (c[b] ?? -1) - (c[a] ?? -1)), f = v => String(+v.toFixed(v < 1 ? 3 : 2));
   $('bands').innerHTML = `<table class="limits"><thead><tr><th>Element</th><th class="n">Sample</th><th></th><th class="n">Limits, %</th></tr></thead><tbody>${all.map(e => {
     const v = c[e], rest = e === g.balance, [lo, hi] = rest ? [0, 0] : A.limit(g, e), listed = g.limits[e], top = Math.max(hi, v || 0) * 1.25 || 1, out = !rest && v != null && (v < lo || v > hi), x = q => (100 * q / top).toFixed(1);

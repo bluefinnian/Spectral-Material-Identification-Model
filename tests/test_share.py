@@ -122,6 +122,12 @@ def test_carbon_typed_beside_an_xrf_table_counts_as_a_good_value():
     assert typed[0][0] == "4130" and "4150" not in typed[0] and typed[1] != "C" and len(typed[0]) < len(own[0])
 
 
+def test_surface_dirt_in_an_eds_table_is_left_out():
+    clean = dict(Fe=70.6, Cr=18.3, Ni=8.4, Mn=1.6, Si=.6); dirty = {e: v * .958 for e, v in clean.items()} | dict(C=3.1, O=1.1)
+    a, b, c = _node(f"const A = new E.Alloys(require({json.dumps(str(WEB / 'data/alloys.json'))})); return {json.dumps([[dirty, list(dirty)], [clean, list(clean)], [clean | dict(C=.9), list(clean)]])}.map(([c, l]) => {{ const v = A.rank(c, 'EDS', false, l); return [v.grades.map(g => g.name), v.dirt]; }});")
+    assert a[0] == b[0] and "304" in " ".join(a[0]) and a[1] == ["C", "O"] and c[1] == []          # carbon from another test stays
+
+
 def test_the_page_holds_only_grades_that_may_be_published():
     from ident.grade import table
     m = json.loads((WEB / "data/alloys.json").read_text())
