@@ -67,13 +67,14 @@ def infrared_kind(y, kind="auto"):
 
 
 class Identifier:
+    full, biological = {}, False      # every taught material with its probability; the sample is known to be biological (ident/biological.py). case() sets both
+
     def __init__(self, path=MODEL):
         if not Path(path).exists():
             raise FileNotFoundError(f"{path} is missing. Build it with: python -m ident.build")
         with open(path, "rb") as h:         # written by ident.build on this machine; do not load one from a stranger
             self.b = pickle.load(h)
         self.listed = {}        # the full shortlists of untaught materials of the sample at hand
-        self.full, self.biological = {}, False      # every taught material with its probability; the sample is known to be biological (ident/biological.py)
 
     def channel(self, name, X, M, Z=None, line=None, elements=None, curve=None):
         """predict(x) of one channel: ranked labels with calibrated probabilities, or ABSTAIN. line: strength of the nitrile line, see ident/nitrile.py. curve: the spectrum as ident/minerals.py prepares it, for the shortlist."""
