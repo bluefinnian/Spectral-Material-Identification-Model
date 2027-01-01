@@ -44,5 +44,15 @@ def test_the_page_tells_the_techniques_apart():
     assert r == ["xrd", "infrared", "raman"]
 
 
-def test_the_page_carries_no_data():
-    assert sorted(p.name for p in WEB.iterdir() if p.is_file()) == ["app.js", "engine.js", "index.html", "style.css"]
+def test_every_spectrum_on_the_page_comes_from_an_open_credited_source():
+    for c in ("infrared", "raman"):
+        for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]:
+            assert is_open(s["licence"]) and s["authors"] and s["title"] and s["url"].startswith("http"), s["id"]
+
+
+def test_the_page_lists_what_the_model_holds_under_each_technique():
+    pages = json.loads((WEB / "data/sources.json").read_text())
+    assert list(pages) == ["infrared", "raman", "xrd"]
+    for c in ("infrared", "raman"):
+        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]}
+    assert sum(r["n"] for r in pages["xrd"] if r["use"] == "Model") == json.loads((WEB / "data/xrd.json").read_text())["structures"]

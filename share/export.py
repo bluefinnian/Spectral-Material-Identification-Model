@@ -4,7 +4,7 @@ Everything here is made from records share/licences.py lets in. For infrared and
 point), the limits from the development laboratories, and who measured each spectrum. For powder diffraction: SIMULATED line lists of crystal structures.
 Like ident.build, the shipped model learns from every open laboratory, the held-out ones too; the scores to quote come from share/score.py, which leaves them out.
 """
-import hashlib, json, pickle, re, sys
+import html, hashlib, json, pickle, re, sys
 from pathlib import Path
 
 import numpy as np, pandas as pd
@@ -54,13 +54,14 @@ def credits(ids):
     c, h = (json.loads((ROOT / "data" / f).read_text()) for f in ("credits.json", "handover_sources.json"))
     rows = [[v.strip() for v in l.strip().strip("|").split(" | ")] for l in (ROOT / "data/SOURCES.md").read_text().splitlines() if l.startswith("| ")]
     links = {r[0]: next((v for v in r if v.startswith("http")), "") for r in reversed(rows)}
+    named = {r[0]: dict(authors=r[1], title=r[2]) for r in rows if len(r) == 5 and r[3].startswith("http")}
     out = {}
     for s in ids:
-        a, b = c.get(s, {}), h.get(s, {})
+        a, b = c.get(s) or named.get(s, {}), h.get(s, {})
         q = a.get("authors") or b.get("authors") or []
         out[s] = dict(authors=q if isinstance(q, str) else "; ".join(q), title=a.get("title") or b.get("title") or s, url=f"https://doi.org/{a['doi']}" if a.get("doi") else b.get("url") or links.get(s, ""))
     out |= {s: dict(authors="contributors of the Raman Open Database", title="Raman Open Database (ROD)", url="https://solsa.crystallography.net/rod/") for s in ids if s == "rod"}
-    return out
+    return {s: {k: html.unescape(re.sub(r"\s+", " ", v)).strip() for k, v in d.items()} for s, d in out.items()}
 
 
 def fitted(ch, idx, seed=0):

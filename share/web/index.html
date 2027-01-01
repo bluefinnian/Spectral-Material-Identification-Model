@@ -3,67 +3,95 @@
 <head>
 <meta charset="utf-8">
 <title>Material identifier</title>
-<meta name="claude:search" content="A tool page that names a material from a measurement. Drop in an infrared, Raman or powder X-ray diffraction file and it lists the most likely materials beside a mirror plot of the sample and the closest library spectrum. A second measurement narrows the list. Bars show how well it does on laboratories it has never seen. Also called a spectral library search or spectrum matcher.">
+<meta name="claude:search" content="A tool that identifies a material from infrared, Raman or powder X-ray diffraction files. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
 <meta name="viewport" content="width=device-width">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="band">
+<header>
   <h1>Material identifier</h1>
-  <p>Drop in an infrared, Raman or powder X-ray diffraction file and get the most likely materials. It gives a name only when the match is clear. Your file is read in this browser and is never sent anywhere.</p>
+  <nav aria-label="Sections"><a href="#identify">Identify</a><a href="#method">Method</a><a href="#sources">Sources</a><a href="#performance">Performance</a></nav>
 </header>
 
-<main class="band tool">
-  <section id="left" aria-label="Your measurements">
-    <label id="drop" for="file"><b>Drop files here</b><span>or choose them. Two columns as text or CSV, or JCAMP-DX. Up to one infrared, one Raman and one powder pattern of the same sample.</span></label>
-    <input id="file" type="file" multiple>
-    <div id="items"></div>
-    <p id="error" role="alert" hidden></p>
-    <div id="plotbox"><svg id="plot" role="img" aria-label="The sample above, the closest reference below"></svg><p id="caption"></p></div>
-    <div id="bands"></div>
-  </section>
-  <section id="answer" aria-live="polite">
-    <p id="loading">Loading the library…</p>
-  </section>
+<main id="identify" class="page" aria-label="Identify">
+  <div class="bar"><div id="examples" role="group" aria-label="Examples"></div><button id="clear">Clear all</button></div>
+  <div id="slots"></div>
+  <input id="file" type="file" multiple hidden>
+  <p id="error" role="alert" hidden></p>
+  <div class="work">
+    <section aria-label="Spectrum">
+      <div class="head"><h2 id="plotname">Spectrum</h2><p class="key"><span class="you">Sample</span><span class="ref" id="refname"></span></p></div>
+      <svg id="plot" role="img" aria-label="The sample above, the closest reference below"></svg>
+      <p id="caption"></p>
+      <div id="bands"></div>
+    </section>
+    <section id="answer" aria-live="polite"></section>
+  </div>
 </main>
 
-<div class="band examples"><span>Worked examples, from laboratories left out of the model:</span><span id="examples"></span></div>
+<main id="method" class="page" aria-label="Method" hidden>
+  <h2 class="title">Method</h2>
+  <ol class="steps">
+    <li><h3>Clean</h3><p>The background and cosmic-ray spikes are removed, and the curve is put on a common axis. Regions the instrument did not cover stay blank.</p></li>
+    <li><h3>Compare</h3><p>A neural network gives each material it was taught a probability. Separately, a library search finds the closest measured spectrum. Candidates are ordered by the mean of the two.</p></li>
+    <li><h3>Combine</h3><p>Infrared and Raman probabilities are combined. For minerals and salts, the powder pattern reorders the candidates by the sum of both ranks.</p></li>
+    <li><h3>Decide</h3><p>A name is given only when one material is left, both methods agree and nothing else on file is closer. Otherwise the result is a shortlist.</p></li>
+  </ol>
+  <div class="split"><h3>Results</h3><dl>
+    <dt>Identified</dt><dd>One material meets every condition for a name.</dd>
+    <dt>Shortlist</dt><dd>Several candidates remain, in order. Add a measurement or known elements to narrow them.</dd>
+    <dt>Conflict</dt><dd>Infrared and Raman point to different materials. Check that both are the same sample.</dd>
+    <dt>Probability</dt><dd>For the materials the network was taught, mostly plastics. It includes the library search.</dd>
+    <dt>Likeness</dt><dd>For everything else on file, mostly minerals. 1.00 is an identical curve. Likeness alone never gives a name.</dd>
+    <dt>Fit</dt><dd>How well the pattern matches the lines of a crystal structure. Higher is better.</dd>
+  </dl></div>
+  <div class="split"><h3>Input</h3><dl>
+    <dt>Files</dt><dd>Two columns, axis then signal, as text or CSV, or uncompressed JCAMP-DX. Decimal commas are read.</dd>
+    <dt>Infrared</dt><dd>Absorbance or transmittance, in cm⁻¹.</dd>
+    <dt>Raman</dt><dd>Raman shift in cm⁻¹.</dd>
+    <dt>Powder XRD</dt><dd>Degrees 2θ, with a Cu, Co, Mo, Cr or Fe tube. Single-crystal files are not accepted.</dd>
+    <dt>Privacy</dt><dd>Files are processed in this browser and are never uploaded.</dd>
+  </dl></div>
+  <div class="split"><h3>Model</h3><dl id="model"></dl></div>
+  <div class="split"><h3>Limits</h3><dl>
+    <dt>Blends</dt><dd>Mixtures and filled plastics were not taught. At best the main part is found.</dd>
+    <dt>Dark samples</dt><dd>Carbon black and fluorescent dyes can hide the Raman signal.</dd>
+    <dt>Close relatives</dt><dd>HDPE and LDPE are not separated, nor are nylon 6 and nylon 66. ASA is often read as ABS.</dd>
+    <dt>Plastics by XRD</dt><dd>Polyethylene is the only plastic in the pattern library.</dd>
+    <dt>Out of scope</dt><dd>Food, tissue and drugs. This is not a certified test method.</dd>
+  </dl></div>
+</main>
 
-<section class="band how">
-  <h2>How it reaches an answer</h2>
-  <div class="cols">
-    <div><h3>It cleans the curve</h3><p>The background comes off, cosmic-ray spikes go, and the curve is put on one common axis. Parts your instrument did not cover are left blank, never filled in.</p></div>
-    <div><h3>Two methods look at it</h3><p>A small neural network, trained on many laboratories, gives each material it was taught a probability. A plain library search finds the closest measured spectrum. The list is ordered by the mean of the two.</p></div>
-    <div><h3>It decides whether to name</h3><p>It gives a name only if one material is left, both methods agree, the sample resembles something known, and nothing else on file is closer. Otherwise you get a shortlist.</p></div>
-    <div><h3>A second measurement narrows it</h3><p>Infrared and Raman are combined as probabilities. If they contradict each other, it says so. For minerals, a powder pattern reorders the shortlist against <strong>simulated</strong> lines of known crystal structures.</p></div>
-  </div>
-</section>
+<main id="sources" class="page" aria-label="Sources" hidden>
+  <h2 class="title">Sources</h2>
+  <div class="tools"><div id="tech" class="seg" role="group" aria-label="Technique"></div>
+    <label>Search<input id="find" type="search" placeholder="Author, title or licence"></label>
+    <label>Use<select id="use"></select></label></div>
+  <p id="about"></p>
+  <table class="stack" id="list"><thead><tr><th>Title</th><th>Authors</th><th>Licence</th><th class="n">Records</th><th>Use</th></tr></thead><tbody></tbody></table>
+</main>
 
-<section class="band score">
-  <h2>What it does well, and where it is weak</h2>
-  <p class="lead">Every figure comes from laboratories whose spectra the scored model had never seen. The page's own model also learned from those laboratories, apart from the worked examples.</p>
-  <div id="scores"></div>
-  <h3>Material by material</h3>
-  <p>How often the right material came first. A result from one or two laboratories can change a lot with the next one.</p>
-  <div class="two" id="materials"></div>
-  <h3>What it can't do</h3>
-  <ul class="cannot">
-    <li><b>Blends and filled plastics.</b> It was not taught mixtures. At best it finds the main part.</li>
-    <li><b>Dark or fluorescent samples in Raman.</b> Carbon black and dyes can bury the signal. It then usually says that nothing matches.</li>
-    <li><b>Minerals by infrared.</b> The open library holds few of them, and band shapes change with how the sample was measured.</li>
-    <li><b>Close relatives.</b> It does not tell HDPE from LDPE, or nylon 6 from nylon 66, and it often takes ASA for ABS.</li>
-    <li><b>Plastics by diffraction.</b> The pattern library holds crystal structures of minerals, metals and compounds. The only plastic in it is polyethylene.</li>
-    <li><b>Single-crystal diffraction, food, tissue and drugs.</b> It was not made for these.</li>
-  </ul>
-</section>
+<main id="performance" class="page" aria-label="Performance" hidden>
+  <h2 class="title">Performance</h2>
+  <p class="basis">All figures come from laboratories whose spectra the scored model had never seen.</p>
+  <div id="figures"></div>
+  <h3 class="sub">One measurement</h3>
+  <table class="stack" id="one"></table>
+  <h3 class="sub">Two measurements of one material</h3>
+  <table class="stack" id="two"></table>
+  <p class="note">Pairs were assembled from different specimens of the same material, scored with one measurement and then with both.</p>
+  <h3 class="sub">Materials not in the model</h3>
+  <table class="stack" id="strange"></table>
+  <h3 class="sub">By material, right one first</h3>
+  <div class="pair" id="materials"></div>
+  <p class="note">Results from one or two data sets can change a lot with the next one.</p>
+  <h3 class="sub">This model and the full model</h3>
+  <table class="stack" id="full"></table>
+  <p class="note">This model learned only from data that anyone may share. The full model also learned from data that may be used but not passed on. Both were scored on the same spectra.</p>
+</main>
 
-<section class="band data">
-  <h2>What this model learned from</h2>
-  <div id="data"></div>
-  <details id="credits"><summary>Who measured the spectra</summary><input id="find" type="search" placeholder="Search by author, title or licence" aria-label="Search the sources"><div id="sources"></div></details>
-</section>
-<footer class="band"><p>By Finn Kelly. A non-commercial student project, not a certified test method. <a href="https://github.com/bluefinnian/spectral-material-identification-model">Code and full report on GitHub</a></p></footer>
+<footer><p>Finn Kelly</p><p>Non-commercial student project</p><p><a href="https://github.com/bluefinnian/Spectral-Material-Identification-Model">Code and full report</a></p></footer>
 <script src="engine.js"></script>
 <script src="app.js"></script>
 </body>

@@ -11,6 +11,3 @@ results/*.parquet
 results/logs/
 corpus_v*/
 results_v*/
-# the page data holds spectra: python -m share.export share/web/data
-share/web/data/
-share/web/examples/

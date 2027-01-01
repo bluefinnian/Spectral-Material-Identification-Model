@@ -401,6 +401,13 @@
 "doi": "10.5281/zenodo.15191336",
 "title": "Mo-substitution in V2O5 tunes the structure towards three-dimensional connectivity and improves Li-ion battery cycling"
 },
+"bed_minerals": {
+"authors": [
+"Maturilli, Alessandro"
+],
+"doi": "10.6084/m9.figshare.1536469",
+"title": "BED Emissivity Spectral Library"
+},
 "blade_gfrp_tga": {
 "authors": [
 "Modestou, Maria"
@@ -2184,6 +2191,13 @@
 "doi": "10.57760/sciencedb.j00125.00036",
 "title": "A dataset of Cardo poly (ether sulfone) toughened E51/DETDA epoxy resin and its carbon fiber composites"
 },
+"fdm_aged": {
+"authors": [
+"Tomáštík, Jan"
+],
+"doi": "10.5281/zenodo.20392350",
+"title": "Data for submission of article \"Depth-resolved photo-oxidation of 3D printed polymers PLA, ABS, PETG, HIPS and PC after 322 days of continuous UV exposure\""
+},
 "fdm_space": {
 "authors": [
 "Nosseir, Ahmed E.S.",
@@ -2359,6 +2373,17 @@
 "doi": "10.5281/zenodo.18175778",
 "title": "Data Available for: Melt-Spun HDPE/PLA Core–Shell Fibers"
 },
+"hdpe_raman_surrey": {
+"authors": [
+"Franklin, Sian",
+"Herman, Henryk",
+"Bance-Soualhi, Rachida",
+"Crean, Carol",
+"Varcoe, John"
+],
+"doi": "10.6084/m9.figshare.28816238",
+"title": "DATASET: Raman microscopy of high-density polyethylene: rapid mapping of crystallinity domains at the μm spatial resolution"
+},
 "hdpe_tire_carbon": {
 "authors": [
 "Czajka-Warowna, Anna",
@@ -2475,6 +2500,20 @@
 ],
 "doi": "10.5281/zenodo.10210991",
 "title": "Raman Spectroscopy of the Ilmentite – Geikielite Solid Solution"
+},
+"implanted_films": {
+"authors": [
+"Štěpanovská, Eva",
+"Novák, Josef",
+"Malinsky, Petr",
+"Miksova, Romana",
+"Ceccio, Giovanni",
+"Kormunda, Martin",
+"Vrtoch, Ľuboš",
+"Mackova, Anna"
+],
+"doi": "10.5281/zenodo.14627133",
+"title": "Tailoring electrochemical properties of polymers via multi-energy ion implantation"
 },
 "jarvis": {
 "authors": [
@@ -2599,6 +2638,18 @@
 ],
 "doi": "10.5281/zenodo.8005836",
 "title": "Pyrolysis Model Data Set Contribution for the MaCFP-3 Workshop October 2023"
+},
+"mars_salts": {
+"authors": [
+"Hopkins, Reed J.",
+"Sklute, Elizabeth C.",
+"Dyar, M. Darby",
+"Rogers, A. Deanne",
+"Clark, Roger N.",
+"McKeegan, Rilla"
+],
+"doi": "10.5281/zenodo.7671724",
+"title": "A Spectroscopic Study of Mars-Analog Materials with Amorphous Sulfate and Chloride Phases: Implications for Detecting Amorphous Materials on the Martian Surface"
 },
 "metal_aa2024_chips": {
 "authors": [
@@ -2769,6 +2820,13 @@
 "doi": "10.5281/zenodo.24510895",
 "title": "Dataset: Cathodic-cylinder plasma processing of CA-60 steel in Ar–N2 with a multi-oxide precursor – XRD, Rietveld, EDS, Raman, hardness, electrochemistry and SEM data"
 },
+"metal_co_ept": {
+"authors": [
+"Pan, Long"
+],
+"doi": "10.17632/9ydzkrht8v.1",
+"title": "Data for: Effects of electropulsing treatment on residual stresses of high elastic cobalt-base alloy ISO 5832-7"
+},
 "metal_cocrfemnni_coating": {
 "authors": [
 "Jarząbek, Dariusz",
@@ -2828,6 +2886,13 @@
 "doi": "10.5281/zenodo.17303597",
 "title": "Experimental data related to the publication: \"High-throughput microstructure characterization of compositionally graded Cr-Nb-Ti-Zr complex concentrated alloys (CCA) prepared by laser directed energy deposition\""
 },
+"metal_cu_al_be_gd": {
+"authors": [
+"SM, Murigendrappa"
+],
+"doi": "10.17632/nn57h27km4.1",
+"title": "Data for: Influence of Gd on the Microstructure, Mechanical and Shape Memory properties of Cu-Al-Be Polycrystalline shape memory alloy"
+},
 "metal_cu_al_ni": {
 "authors": [
 "Shtablavyi, Ihor",
@@ -2881,6 +2946,15 @@
 ],
 "doi": "10.5281/zenodo.24750547",
 "title": "Neutron diffraction and texture dataset for \"Surface-to-bulk phase partitioning in PBF-LB/M super duplex stainless steel for biomedical applications: an integrated XRD and neutron study\""
+},
+"metal_fe_3si": {
+"authors": [
+"MOURA, CAIO",
+"Galvis, Andres",
+"Sollero, Paulo"
+],
+"doi": "10.17632/d24fmr56db.1",
+"title": "Fe-3%Si cold-rolled silicon steel data: EBSD, tensile test, and X-ray diffraction."
 },
 "metal_fe_la_b": {
 "authors": [
@@ -3051,6 +3125,13 @@
 "doi": "10.5281/zenodo.5070929",
 "title": "Flow behaviour of magnetic steel powder"
 },
+"metal_mg_1ca": {
+"authors": [
+"Parfenov, Evgeny"
+],
+"doi": "10.17632/ccrp8sc3sj.1",
+"title": "Microstructure effects on corrosion behaviour of Mg-1Ca alloy in Ringer’s solution"
+},
 "metal_mg_pd_pt": {
 "authors": [
 "Pęska, Magda",
@@ -3074,6 +3155,19 @@
 ],
 "doi": "10.6084/m9.figshare.33439234",
 "title": "Dataset for: Comparative Effects of Shallow and Deep Cryogenic Treatments on the Microstructural, Thermal, Mechanical and Corrosion Response of Mg-1.8Y-0.3Zr Alloy"
+},
+"metal_nab_coating": {
+"authors": [
+"Guo, Chun",
+"lin, qingcheng",
+"hu, ruizhang",
+"huang, guangcan",
+"ying, meng",
+"zhang, xinyu",
+"ding, fengjuan"
+],
+"doi": "10.17632/k3kxy2sh3y.2",
+"title": "Microstructures and Properties of Nickel-Aluminum-Bronze Coating by Laser Wire Additive Manufacturing"
 },
 "metal_ni_foam": {
 "authors": [
@@ -3119,6 +3213,13 @@
 "doi": "10.18150/WZO3HE",
 "title": "The experimental data on composition-dependent effects of Os alloying on hydrogen electrosorption and α→β phase transition in Pd thin films"
 },
+"metal_sn_ag_ht": {
+"authors": [
+"Shanthi Bhavan, Jayesh"
+],
+"doi": "10.17632/c9p5wttk22.1",
+"title": "High Temperature XRD results for Sn-Ag solder alloy"
+},
 "metal_ss304l_h2": {
 "authors": [
 "Tappe, Torben",
@@ -3141,6 +3242,16 @@
 ],
 "doi": "10.5281/zenodo.17579440",
 "title": "Impact of surface roughness and additive manufacturing-induced structural defects on oxidation of 316L stainless steel (data)"
+},
+"metal_ss316l_worked": {
+"authors": [
+"Siqueira, Guilherme",
+"Renzetti, Reny",
+"Teixeira, Ricardo",
+"Henriques, Andréia "
+],
+"doi": "10.17632/trn635ktjv.2",
+"title": "Detailed Structural and Microstructural Characterization by X-ray Powder Diffraction of AISI 316L Austenitic Stainless Steel under Different Cold-Working Conditions"
 },
 "metal_steel_40kh": {
 "authors": [
@@ -3442,6 +3553,19 @@
 ],
 "doi": "10.17632/t8j4fnmwww.1",
 "title": "The Effect of a Hydrophobic Coating on the Photodegradation of Dyed Nylon 6 Yarns"
+},
+"olivine_pressure": {
+"authors": [
+"Sien, Cheng",
+"Jingui, Xu",
+"Zhilin, Ye",
+"Shijie, Huang",
+"Bin, Yang",
+"Wenge, Zhou",
+"Dawei, Fan"
+],
+"doi": "10.5281/zenodo.24313035",
+"title": "High-pressure Raman spectra of the forsterite–fayalite solid solution"
 },
 "opxrd": {
 "authors": [
@@ -3794,6 +3918,18 @@
 "doi": "10.5281/zenodo.7867096",
 "title": "BIOHARV project INTERREG V - Piezoelectric biobased polymers - Data set n°2"
 },
+"pigments_granada": {
+"authors": [
+"Reichert, Anna Sofia",
+"López-Baldomero, Ana Belén",
+"Moronta-Montero, Francisco",
+"López-Montes, Ana",
+"Valero, Eva María",
+"Cardell, Carolina"
+],
+"doi": "10.6084/m9.figshare.28639103",
+"title": "Supplementary Information - Database of diffuse reflectance infrared Fourier transform spectroscopy (DRIFTS) and hyperspectral imaging (HSI) spectra of pigments and dyes for historical document analysis. <i>Anal Bioanal Chem</i> (2025). https://doi.org/10.1007/s00216-025-05948-3<i>Preprint: Database of pigments and dyes in historical manuscripts </i><i>using Diffuse Reflectance Infrared Fourier Transform Spectroscopy (DRIFTS) and Hyperspectral Imaging (HSI)</i>"
+},
 "pigments_qcl": {
 "authors": [
 "Tobergte, Lea",
@@ -3832,6 +3968,15 @@
 ],
 "doi": "10.5281/zenodo.20645239",
 "title": "PLA/Cu composites"
+},
+"pla_drawn": {
+"authors": [
+"Shen, Hui",
+"Charlon, Sébastien",
+"Samuel, Cédric"
+],
+"doi": "10.5281/zenodo.15237061",
+"title": "GENEPI project ANR JCJC - Piezoelectric biobased polymers - Data set n°1 - Role the oriented amorphous phase on piezoelectric properties of PLA"
 },
 "pla_dsc_rates": {
 "authors": [
@@ -5474,9 +5619,16 @@
 "title": "When Flow Creates Order: Nematic Alignment and Form Birefringence in Shear for High-Density Polyethylene Melts"
 },
 "pmc_13488340": {
-"authors": [],
+"authors": [
+"Sandholm, Ronja Marlonsdotter",
+"Rojas Calderón, Dave",
+"Hansen, Marcus Torres",
+"Chowreddy, Ravindra R.",
+"Vaaje-Kolstad, Gustav",
+"La Rosa, Sabina Leanti"
+],
 "doi": "10.1128/aem.00174-26",
-"title": "Biodegradation of components from an oxidized polyethylene by a Rhodococcus strain isolated from the gut of Atlantic salmon"
+"title": "Biodegradation of components from an oxidized polyethylene by a\n                    <i>Rhodococcus</i>\n                    strain isolated from the gut of Atlantic salmon"
 },
 "pmc_13503716": {
 "authors": [
@@ -6833,6 +6985,16 @@
 "doi": "10.5281/zenodo.20180898",
 "title": "VIS–NIR–SWIR microplastics spectral library"
 },
+"regolith_midir": {
+"authors": [
+"Martin, Audrey",
+"Emery, Joshua",
+"Loeffler, Mark",
+"Donaldson Hanna, Kerri"
+],
+"doi": "10.5281/zenodo.13308246",
+"title": "Mid-Infrared Reflectance and Emissivity Spectra of High Porosity Regoliths"
+},
 "rpp_compatibilised": {
 "authors": [
 "Nzeh, Sixtus",
@@ -7696,6 +7858,16 @@
 ],
 "doi": "10.17632/m72tyjb8nr.2",
 "title": "Dataset for waste tire and constituent polymers pyrolysis on Me/NT-Ti (Me = Pd, Au, Pt)."
+},
+"uftir_tamu": {
+"authors": [
+"Smolen, Justin",
+"Moore, Gavin",
+"Perez, Nicholas D.",
+"Wooley, Karen L."
+],
+"doi": "10.6084/m9.figshare.29911817",
+"title": "Microplastic Micro-FTIR Spectra"
 },
 "umn_hdpe_ipp": {
 "authors": [
