@@ -364,6 +364,16 @@ def seeds():
     return dict(seed_table=md(rows, ["Channel", "Answer from", "Right if forced", "Answers", "Right when it answers"]), sweep_table=md(s, ["Channel", "Settings tried", "Setting in use, dev sources", "Best setting, dev sources", "Best setting"]))
 
 
+def draws():
+    """Scores with other laboratories held out: search for infrared and Raman, both for DSC."""
+    d = pd.read_csv(ROOT / "results/laboratory_draws.csv"); rows, num = [], {}
+    for c, m in (("infrared", "search"), ("raman", "search"), ("dsc", "search"), ("dsc", "model")):
+        g = d[(d.channel == c) & (d.draw >= 0)]; fixed = d[(d.channel == c) & (d.draw < 0)][m].iloc[0]
+        r = g.groupby(g.draw // 5).apply(lambda q: np.average(q[m], weights=q.held)); num[c, m] = r.mean(), fixed
+        rows.append((NAMES.get(c, c), {"search": "library search", "model": "trained model"}[m], P(fixed), f"**{P(r.mean())}**", f"{P(r.min())} to {P(r.max())}", f"{P(g[m].min())} to {P(g[m].max())}"))
+    return dict(draw_table=md(rows, ["Channel", "Method", "Fixed held-out set", "All laboratories, average of 4 rounds", "Lowest and highest round", "Lowest and highest single run"]), draw_dsc=P(num["dsc", "model"][0]), draw_dsc_fixed=P(num["dsc", "model"][1]))
+
+
 def metals():
     """Counts of the free-cell route on alloys not seen before, from ident/metal_report.py."""
     m = json.loads((ROOT / "results/metals_summary.json").read_text())["held out, alloys and metals"]
@@ -490,7 +500,7 @@ def main(seed=0):
     ra, rr, _ = answers("raman", seed)
     _, irr, iwr = answers("infrared", seed, "ftir_filter")
     n_src = len(H["infrared"]["model"]["by_source"])
-    blocks |= untaught(seed) | powder() | techniques() | more_numbers() | metals() | seeds() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
+    blocks |= untaught(seed) | powder() | techniques() | more_numbers() | metals() | seeds() | draws() | pairs(seed) | molecules(seed) | miller() | dict(ir_ans=ia, ir_right=ir, ir_wrong=iw, ir_wrong_f=iw - iwr, ir_right_rest=irr, ra_ans=ra, ra_right=rr, rest_src=n_src - 1, n_refl=H["reflectance"]["model"]["records"],
                               few_src=f"{few(R['raman'])} Raman and {few(R['infrared'])} infrared test sources", tga_c=len(R["tga"]["classes"]), tga_src=H["tga"]["model"]["sources"])
     text = T.CARD
     for k, v in blocks.items():

@@ -55,7 +55,7 @@ def listed():
 
 def tga_mix():
     """The weight-loss score hangs on one easy class when that class is most of the curves: say so, with the score without it."""
-    d = pd.read_csv(ROOT / "results/pred_tga_seed0.csv"); top, n = d.y.value_counts().index[0], d.y.value_counts().iloc[0]
+    d = pd.read_csv(ROOT / "results/pred_tga_seed0.csv"); d = d[d.known]; top, n = d.y.value_counts().index[0], d.y.value_counts().iloc[0]
     if n <= len(d) / 2:
         return ""
     r = d[d.y != top]; right = lambda c: f"{100 * (r[c] == r.y).mean():.0f} %"

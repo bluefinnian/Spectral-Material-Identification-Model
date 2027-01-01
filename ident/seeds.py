@@ -1,7 +1,8 @@
-"""How much of a score is only the random start: python -m ident.seeds FOLDER
+"""How much of a score is only the random start, and how much the choice of laboratories: python -m ident.seeds FOLDER [FOLDER_OF_LABORATORY_RUNS]
 
 FOLDER holds the results of the evaluate, sweep and mixtures jobs for several seeds (jobs/configs). Writes results/seeds.csv (held-out scores per seed), results/sweep/sweep_full.csv and
-results/ir_lod_SYNTHETIC.csv (all series of all seeds together). Nothing is chosen here: the settings stay those of ident/channels.py.
+results/ir_lod_SYNTHETIC.csv (all series of all seeds together). The second folder holds runs of jobs/configs/laboratories.yaml, each with other laboratories held out;
+from those come results/laboratories.csv (one row per laboratory and method, averaged over the runs that held it out) and results/laboratories_runs.csv (one row per run). Nothing is chosen here: the settings stay those of ident/channels.py.
 """
 import json, sys
 from pathlib import Path
@@ -39,8 +40,23 @@ def lod(folder):
     return t.assign(seeds=pd.concat([s.groupby(level=key).size() > 0 for s in (summary(d).set_index(key).series for d in D)], axis=1).sum(axis=1), low=each.min(axis=1), high=each.max(axis=1)).reset_index()
 
 
+def laboratories(folder):
+    """(per laboratory, per run). Five runs in a row hold out every laboratory once, so the average over a laboratory's own rows is over the repeats."""
+    from .data import laboratories as names
+    lab, rows = names(), []
+    for f in sorted(folder.glob("pred_*_seed*.csv")):
+        c, s = f.stem.removeprefix("pred_").split("_seed")
+        p = pd.read_csv(f); p = p[p.known]; p["laboratory"] = p.source.map(lab); agree = (p.model_answered & p.search_answered.notna() & (p.model_label == p.search_label)).astype(bool)
+        for how, hit, ans in (("search", p.search_label == p.y, p.search_answered.astype(bool)), ("model", p.model_label == p.y, p.model_answered.astype(bool)), ("both agree", p.model_label == p.y, agree)):
+            rows.append(pd.DataFrame(dict(channel=c, run=int(s), method=how, laboratory=p.laboratory, hit=hit, answered=ans, wrong=ans & ~hit)))
+    d = pd.concat(rows); g = lambda by: d.groupby(by, sort=False).agg(records=("hit", "size"), accuracy=("hit", "mean"), answered=("answered", "mean"), wrong_answers=("wrong", "sum")).reset_index()
+    return g(["channel", "method", "laboratory"]).round(4), g(["channel", "method", "run"]).assign(repeat=lambda t: t.run // 5).round(4)
+
+
 if __name__ == "__main__":
     F = Path(sys.argv[1])
     scores(F).to_csv(ROOT / "results/seeds.csv", index=False)
     pd.concat([pd.read_csv(f) for f in sorted(F.glob("sweep-*/sweep_seed0.csv"))]).to_csv(ROOT / "results/sweep/sweep_full.csv", index=False)
+    if len(sys.argv) > 2:
+        L = Path(sys.argv[2]); a, b = laboratories(L); a.to_csv(ROOT / "results/laboratories.csv", index=False); b.to_csv(ROOT / "results/laboratories_runs.csv", index=False)
     lod(F).to_csv(ROOT / "results/ir_lod_SYNTHETIC.csv", index=False)

@@ -91,3 +91,28 @@ def test_typing_errors_and_missing_files_end_in_one_line(tmp_path, capsys):
     short.write_text("20 1\n21 2\n")
     for args, says in ((["--ir", str(tmp_path / "none.csv")], "No such file"), (["--powder", str(short)], "at least 25"), (["--composition", "Fe=abc"], "weight per cent")):
         assert main(args) == 2 and says in capsys.readouterr().err
+
+
+def test_grades_are_ranked_and_cast_irons_get_no_shares(capsys):
+    from ident.identify import main
+    main(["--composition", "18Cr 8Ni, Fe bal"]); out = capsys.readouterr().out
+    assert "304" in out and "%" in out and "to narrow it down" in out
+    main(["--composition", "Fe=92,C=3.6,Si=2.5"]); out = capsys.readouterr().out
+    assert "shape of the graphite" in out and "100%" not in out
+
+
+def test_every_laboratory_is_held_out_once_per_repeat():
+    from agents.splits import NOT_A_TEST
+    from ident import data
+    if not (data.ROOT / "splits/grouped_infrared.csv").exists():
+        import pytest
+        pytest.skip("needs the split files")
+    try:
+        lab = data.laboratories(); held = {}
+        for data.DRAW in range(5):
+            for c in data.DRAWN:
+                for s in set(data.split(c).query("part == 'test'").source_id):
+                    held.setdefault(lab[s], set()).add(data.DRAW)
+        assert all(len(v) == 1 for v in held.values()) and set(held) >= set(lab[s] for c in data.DRAWN for s in data.split(c).source_id if s not in NOT_A_TEST)
+    finally:
+        data.DRAW = None

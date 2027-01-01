@@ -10,9 +10,9 @@
 | Raman | 86 % (83 to 88) | 88 % (86 to 90) | 1,566 / 1,421 / 15 |
 | Reflectance | 63 % (53 to 73) | 55 % (46 to 66) | 101 / 79 / 3 |
 | DSC | 47 % (40 to 54) | 76 % (71 to 80) | 238 / 174 / 29 |
-| TGA | 74 % (70 to 78) | 75 % (71 to 79) | 580 / 502 / 68 |
+| TGA | 79 % (75 to 83) | 76 % (72 to 80) | 580 / 502 / 68 |
 
-Accuracy if forced to answer, on laboratories the tool never saw, with 95 % intervals. For TGA each source was left out in turn. 313 of the 580 TGA curves are cement, which is easy to tell: without them the search is right on 43 % and the model on 46 %. The model is clearly better than the search in DSC. In the other channels their intervals overlap. The list the tool shows orders infrared and Raman by both together, and puts the right material first in 82 % and 91 %. For spectra the tool answers only where both agree and no material it wasn't taught lies closer: it then answers 73 % of held-out infrared and 64 % of Raman cases, right on 99 % and 99 % of those. That rule was set after a first look at these laboratories, and one odd laboratory can move the figure by ten points. DSC and TGA never name a material without a spectrum. Materials it was never taught are its weak spot: it stays silent on 84 % of them in infrared and 90 % in Raman, and gives the rest another name, often a close relative's. **A one-time check of the version 3 identifier on 6 new published sets** gave 156 spectra of known plastics: it named 87 %, 133 of 135 right, but on shop products sold as bioplastics only 52 %, 13 of 15 right ([details](new_labs.md)). Most of these sets have since joined the training data. Corpus version 7 (2026-12-30, 42,741 split records, ccb0bbbfeeb0).
+Accuracy if forced to answer, on laboratories the tool never saw, with 95 % intervals. For TGA each source was left out in turn. 313 of the 580 TGA curves are cement, which is easy to tell: without them the search is right on 54 % and the model on 48 %. The model is clearly better than the search in DSC. In the other channels their intervals overlap. The list the tool shows orders infrared and Raman by both together, and puts the right material first in 82 % and 91 %. For spectra the tool answers only where both agree and no material it wasn't taught lies closer: it then answers 73 % of held-out infrared and 64 % of Raman cases, right on 99 % and 99 % of those. That rule was set after a first look at these laboratories, and one odd laboratory can move the figure by ten points. Without a spectrum, DSC never names a material and TGA names only hydrated cement. Materials it was never taught are its weak spot: it stays silent on 84 % of them in infrared and 90 % in Raman, and gives the rest another name, often a close relative's. **A one-time check of the version 3 identifier on 6 new published sets** gave 156 spectra of known plastics: it named 87 %, 133 of 135 right, but on shop products sold as bioplastics only 52 %, 13 of 15 right ([details](new_labs.md)). Most of these sets have since joined the training data. Corpus version 7 (2026-12-30, 42,741 split records, ccb0bbbfeeb0).
 
 ## Fracture mode
 
@@ -34,15 +34,15 @@ Classes and sources overlap: most intergranular, fatigue and brittle-plastic cro
 
 | main \ second | PE | PP | PS | PET | PVC | PA | PLA | PC | PU | calcite | talc | quartz |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| PE |  | > 50 | > 50 | > 50 | > 50 | 40 | 50 | 40 | 50 | 30 | 40 | > 50 |
-| PP | > 50 |  | > 50 | > 50 | > 50 | 40 | 50 | 30 | > 50 |  |  |  |
-| PS | > 50 | > 50 |  | 50 | > 50 | > 50 | > 50 | 40 | > 50 | 30 | 30 | > 50 |
-| PET | > 50 | 40 | > 50 |  | > 50 | 40 | > 50 | 40 | > 50 | 50 | 40 | > 50 |
-| PVC | > 50 | > 50 | > 50 | > 50 |  | 40 | 50 | > 50 | > 50 | 40 | > 50 | > 50 |
-| PA | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 40 | > 50 |  |  |  |
-| PLA | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 30 | > 50 |  |  |  |
-| PC | > 50 | > 50 | > 50 | 30 | > 50 | 50 | 30 |  | > 50 |  |  |  |
-| PU | 40 | > 50 | 50 | 50 | > 50 | 40 | 50 | 30 |  |  |  |  |
+| PE |  | > 50 | 50 | > 50 | > 50 | 40 | 50 | > 50 | > 50 | 30 | 40 | > 50 |
+| PP | > 50 |  | 40 | > 50 | > 50 | > 50 | 50 | > 50 | > 50 |  |  |  |
+| PS | > 50 | > 50 |  | 40 | > 50 | > 50 | 50 | > 50 | > 50 | 20 | 40 | > 50 |
+| PET | > 50 | 40 | > 50 |  | > 50 | 30 | > 50 | 40 | > 50 | 50 | 40 | > 50 |
+| PVC | > 50 | > 50 | 30 | > 50 |  | 40 | 50 | > 50 | > 50 | 40 | > 50 | > 50 |
+| PA | > 50 | 50 | 40 | > 50 | > 50 |  | > 50 | > 50 | > 50 |  |  |  |
+| PLA | > 50 | 40 | 30 | > 50 | > 50 | 40 |  | > 50 | > 50 |  |  |  |
+| PC | > 50 | > 50 | 30 | 40 | 40 | 50 | 30 |  | > 50 |  |  |  |
+| PU | 40 | 50 | 30 | 50 | > 50 | 40 | 40 | 40 |  |  |  |  |
 
 Smallest share of the column material found in the row material in 95 % of mixtures, in per cent of the infrared signal, one spectrum, components unknown. **All of it is SYNTHETIC**: mixed on a computer from pure spectra of corpus version 3, 1,500 mixtures for each share and pair on each instrument (500 for PC on one). The filler spectra were taken in reflection, so the last three columns say nothing about ATR. A single spectrum of a real blend will usually name only the main component.
 

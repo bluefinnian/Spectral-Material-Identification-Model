@@ -335,27 +335,18 @@ def is_metal(elements, composition=None):
 
 
 def read_composition(text):
-    """Fe=66,Cr=17 in weight per cent -> {symbol: value}."""
-    parts = [re.fullmatch(r"\s*([A-Za-z]+)\s*[=:]\s*(\d+\.?\d*|\.\d+)\s*%?\s*", q) for q in re.split(r"[,;]", text) if q.strip()]
-    if not parts or None in parts:
-        raise ValueError(f"{text}: give weight per cent, for example Fe=66,Cr=17,Ni=12")
-    v = dict(zip(symbols([m[1] for m in parts]), (float(m[2]) for m in parts)))
-    if not 0 < sum(v.values()) <= 105:
-        raise ValueError(f"{text}: the weight per cents add up to {sum(v.values()):g}, and they have to come to more than 0 and not more than 100")
-    return {e: x for e, x in v.items() if x > 0}
+    """Typed weight per cent, such as Fe=66,Cr=17 or "18Cr 8Ni" -> {symbol: value}, see assay.typed."""
+    from .assay import typed
+    return {e: x for e, x in typed(text).items() if x > 0}
 
 
 def symbols(words):
     """Element symbols as typed, cu or CU for Cu. Raises on what is no element, so that a typing error does not pass for a measurement."""
-    from .assay import SYMBOLS
-    out = [w.strip().capitalize() for w in words if w.strip()]
-    bad = [w for w in out if w not in SYMBOLS | {"He", "Ne", "Ar", "Kr", "Xe", "Tc", "Lu"}]
-    if bad:
-        raise ValueError(f"{', '.join(bad)}: not an element symbol")
-    return out
+    from .assay import symbols as read
+    return read(words) or []
 
 
-def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None):
+def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None, instrument="unknown", partial=False):
     """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey, graphite shape of a cast iron from an image (ident/graphite.py).
     Takes the pattern out of `files` unless no simple metal structure explains it; then the search over fixed cells goes on with it."""
     out = {}; elements = elements or (sorted(composition) if composition else None)
@@ -372,6 +363,7 @@ def metals(files, elements=None, composition=None, metal=False, wavelength=None,
     if composition and metal:
         from . import grade
         out["grade"] = grade.verdict(composition)
+        out["ranked"] = grade.rank(composition, instrument, set(composition) if partial else None) | dict(composition=composition)
     if xps:
         from . import xps_elements
         out["xps"] = xps_elements.identify(*read_file(xps), xps_source) | dict(note="XPS sees the outer few nanometres and sometimes lists a small element that is not there. It supports the other measurements and never names a grade; its elements are not passed on to them.")
@@ -392,6 +384,8 @@ def show_metals(r):
         for f in a["phases"] if a["answer"] != "ABSTAIN" else []:
             L.append(f"  {f['structure']}, a = {f['a']:.3f}" + (f", c = {f['c']:.3f}" if f["c"] else "") + f" angstrom, {f['lines']} lines, {f['share']:.0%} of the peak height (not weight)")
             L.append("    could be: " + ("; ".join(f["families"][:10]) or "no alloy family in the table has this cell"))
+        L += [f"  {q['structure']}: {q['percent']} % by volume ({q['low']} to {q['high']})" for q in a.get("amounts") or []]
+        L += [f"  the cell fits about {q['at_pct']:g} at % {q['second']} in {q['base']} ({q['low']:g} to {q['high']:g}), if nothing else is dissolved and the sample isn't strained" for q in a.get("dissolved") or []]
         if a.get("ebsd"):
             L.append(f"  EBSD {a['ebsd']}")
         c = a.get("extras", {}).get("compounds", [])
@@ -402,10 +396,14 @@ def show_metals(r):
         if a["wavelength_assumed"]:
             L.append("  Cu radiation was assumed. With another X-ray tube this is wrong: give --tube.")
     if "grade" in r:
-        g = r["grade"]
-        L.append("grade: " + {"fits": "the composition fits ", "close to": "no grade fits; the nearest is ", "none": "no answer"}[g["answer"]] + ", ".join(q for q, _ in g["grades"]) + (f" ({g['note']})" if g["note"] else ""))
-        if g["answer"] == "fits":
-            L.append("  It is one of these or a near twin that is not in the table.")
+        from . import assay, grade
+        g, k = r["grade"], r["ranked"]
+        if "graphite" in r or k["answer"] == "none" or grade.IRON in g["note"]:        # the shape of the graphite decides between the irons, so no shares there
+            L.append("grade: " + {"fits": "the composition fits ", "close to": "no grade fits; the nearest is ", "none": "no answer"}[g["answer"]] + ", ".join(q for q, _ in g["grades"]) + (f" ({g['note']})" if g["note"] else ""))
+            if g["answer"] == "fits":
+                L.append("  It is one of these or a near twin that is not in the table.")
+        else:
+            L.append("grade: " + assay.show(dict(name="composition", composition=k["composition"], readings=1), k))
     if "xps" in r:
         x = r["xps"]
         L.append("xps, surface: " + (", ".join(e for e, *_ in x["elements"]) or "no element found") + (f"; doubtful: {', '.join(x['doubtful'])}" if x["doubtful"] else ""))
@@ -618,6 +616,7 @@ def main(argv=None):
 
 
 def run(argv=None):
+    from .assay import ERRORS
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for f in ("ir", "raman", "reflectance", "dsc", "tga"):
         p.add_argument("--" + f, metavar="FILE")
@@ -642,7 +641,9 @@ def run(argv=None):
     p.add_argument("--proposed", metavar="SMILES", help="a structure to check against --c13, --h1 (with hydrogens, \"3.91 (s, 3H)\"), --msms with --precursor, and --ir; see ident/structure.py")
     p.add_argument("--biological", action="store_true", help="you know that the sample is a biological molecule or material (protein, sugar, fat, wood, silk, bone ...): the lists then hold only those, and a spectrum that reads as something else gets no name")
     p.add_argument("--metal", action="store_true", help="the sample is a metal or alloy: --powder then fits the cell freely. Assumed when all --elements are metals")
-    p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --powder")
+    p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12 or \"18Cr 8Ni, Fe bal\"; gives the alloy grades it fits and the elements for --powder")
+    p.add_argument("--instrument", default="unknown", choices=list(ERRORS), help="what measured the --composition; sets how far its numbers are trusted")
+    p.add_argument("--partial", action="store_true", help="--composition lists only what you know; without this, an element you leave out counts as zero")
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
     p.add_argument("--xps", metavar="FILE", help="XPS survey: binding energy in eV and counts"); p.add_argument("--xps-source", choices=("Al", "Mg"), help="its anode; both are tried if left out")
     p.add_argument("--graphite-image", metavar="IMAGE", help="cast iron only: optical micrograph, polished and not etched, without scale bar or labels; tells ductile iron from grey or compacted iron. Best with --composition, carbon included")
@@ -668,7 +669,7 @@ def run(argv=None):
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
     more = techniques(a)
     # EDS does not judge oxygen, so iron alone may be rust: its elements do not make the sample a metal unless --metal says so
-    met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
+    met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image, a.instrument, a.partial)
     main = met.get("xrd", {}).get("phases") if met.get("xrd", {}).get("answer") != "ABSTAIN" else None
     if main and ebsd_systems(scope):
         s = dict(hcp="hexagonal", bct="tetragonal").get(main[0]["structure"], "cubic")
