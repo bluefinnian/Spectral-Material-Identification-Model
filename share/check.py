@@ -109,7 +109,7 @@ def heat(folder, name, n=150, seed=1):
             odd += 1; print("page only:", j["error"]); continue
         S = pd.DataFrame([r["scalars"]])
         X = thermal.blur(r["X"][None]) if name == "dsc" else r["X"][None]
-        Z = thermal.model_inputs(X, S) if name == "dsc" else S.to_numpy(float)
+        Z = thermal.model_inputs(X, S) if name == "dsc" else thermal.tga_inputs(X, S)
         if name == "dsc":
             Z[:, UNREAD] = np.nan; h = X.shape[1] // 2; shown = X[0, h:] if j["cool"] else X[0, :h]
         else:

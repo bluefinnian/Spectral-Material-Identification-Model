@@ -31,7 +31,7 @@ def main(out):
                     materials=[dict(name=n, **r) for n, r in m.sort_values("records", ascending=False).to_dict("index").items()])
         if c == "tga":          # half the curves are cement and all of them are right, so the two are told apart
             for n, q in (("cement", k[k.y.str.contains("cement")]), ("others", k[~k.y.str.contains("cement")])):
-                s[c][n] = dict(records=len(q), laboratories=int(q.source.nunique()), first=(q.place == 1).mean(), five=q.place.between(1, 5).mean(), named=q.named.mean(), right_when_named=(q.name == q.y)[q.named].mean())
+                s[c][n] = dict(records=len(q), laboratories=int(q.source.nunique()), first=(q.place == 1).mean(), five=q.place.between(1, 5).mean(), named=q.named.mean(), right_when_named=(q.name == q.y)[q.named].mean() if q.named.any() else None)
     a = pd.read_csv(S / "held_out_msms_open.csv"); k = a[a.known]
     f = pd.read_csv(ROOT / "results/molecules_MSMS_pred_seed0.csv"); f["named"] = f.score_model >= json.loads((ROOT / "results/molecules_MSMS_seed0.json").read_text())["limits"]["model"]
     both = k.merge(f[f.in_library], on="record_id", suffixes=("", "_full"))
@@ -47,7 +47,7 @@ def main(out):
     k = g[g.grade != ""]; sim = json.loads((S / "alloy_simulated.json").read_text())
     s["composition"] = dict(grades=len(json.loads((Path(out) / "alloys.json").read_text())["grades"]), instruments=part(k[k.set == "instruments"]) | dict(alloys=int(k[k.set == "instruments"]["sample"].nunique())), papers=part(k[k.set == "papers"]), xray=sim["laboratory XRF"], spark=sim["spark emission"])
     r = lambda v: {k: r(x) for k, x in v.items()} if isinstance(v, dict) else [r(x) for x in v] if isinstance(v, list) else round(float(v), 4) if isinstance(v, float) or type(v).__module__ == "numpy" else v
-    (Path(out) / "scores.json").write_text(json.dumps(r(s))); (S / "scores.json").write_text(json.dumps(r(s), indent=1))
+    (Path(out) / "scores.json").write_text(json.dumps(r(s), allow_nan=False)); (S / "scores.json").write_text(json.dumps(r(s), indent=1, allow_nan=False))
     print(json.dumps({k: {a: b for a, b in r(v).items() if a != "materials"} for k, v in s.items()}, indent=0))
     for c in ("infrared", "raman", "dsc", "tga"):
         print(c, [(m["name"], m["records"], m["laboratories"], round(m["first"], 2)) for m in s[c]["materials"]])
