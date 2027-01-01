@@ -142,6 +142,8 @@ The operating point is set on development sources only: a 90 % conformal set, an
 - For reflectance, DSC and TGA the ECE rests on {{n_small}} records. Read those reliability plots as sketches.
 - When the model does answer on a material it knows, it is right on {{ir_right}} of the infrared records and {{ra_right}} of the Raman ones. It answers on {{ir_ans}} of the infrared records and {{ra_ans}} of the Raman ones.
 
+**Don't trust a name for a biological sample yet.** 614 spectra of biological materials, collected for version 8, were shown to this version 7 tool before any training on them. Infrared gave 54 of 282 a name and 17 were right. Raman gave 37 of 332 a name and none was right. Among the infrared errors, collagen was called keratin and pollen cellulose. The 99 % quoted for named spectra holds for the materials the tool was taught, not for these.
+
 **Unfamiliar materials are not reliably rejected.** This is the weakest part of the infrared and Raman identifiers. When a class is removed from training and then shown to them, the trained model often names a relative with confidence: polystyrene becomes ABS, for example.
 
 {{removed}}
