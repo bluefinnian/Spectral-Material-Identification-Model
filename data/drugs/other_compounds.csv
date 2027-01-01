@@ -1,0 +1,55 @@
+name,kind,key,smiles,cid
+phenacetin,excipient or cutting agent,CPJSUEIXXCENMM,CCOC1=CC=C(C=C1)NC(=O)C,4754
+boric acid,excipient or cutting agent,KGBXLFKZBHKPEV,B(O)(O)O,7628
+sucrose,excipient or cutting agent,CZMRCDWAGMRECN,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O,5988
+tryptophan,excipient or cutting agent,QIVBCDIJIAJPQS,C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N,6305
+cysteine,excipient or cutting agent,XUJNEKJLAYXESH,C([C@@H](C(=O)O)N)S,5862
+glutamic acid,excipient or cutting agent,WHUUTDBJXJRKMK,C(CC(=O)O)[C@@H](C(=O)O)N,33032
+glutamine,excipient or cutting agent,ZDXPYRJPNDTMRX,C(CC(=O)N)[C@@H](C(=O)O)N,5961
+glycine,excipient or cutting agent,DHMQDGOQFOQNFH,C(C(=O)O)N,750
+trehalose,excipient or cutting agent,HDTRYLNUVZCQOY,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O)O)O)O)O,7427
+propylene glycol,excipient or cutting agent,DNIAPMSPPWPWGF,CC(CO)O,1030
+sorbitol,excipient or cutting agent,FBPFZTCFMRRESA,C([C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O)O,5780
+dibutyl sebacate,excipient or cutting agent,PYGXAGIECVVIOZ,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,7986
+triacetin,excipient or cutting agent,URAYPUMNDPQOKB,CC(=O)OCC(COC(=O)C)OC(=O)C,5541
+citric acid,excipient or cutting agent,KRKNYBCHXYNGOX,C(C(=O)O)C(CC(=O)O)(C(=O)O)O,311
+benzoic acid,excipient or cutting agent,WPYMKLBDIGXBTP,C1=CC=C(C=C1)C(=O)O,243
+stearic acid,excipient or cutting agent,QIQXTHQIDYTFRH,CCCCCCCCCCCCCCCCCC(=O)O,5281
+acetic acid,excipient or cutting agent,QTBSBXVTEAMEQO,CC(=O)O,176
+sodium dodecyl sulfate,excipient or cutting agent,MOTZDAYCYVMXPC,CCCCCCCCCCCCOS(=O)(=O)O,8778
+"1,3-dimethyl-2-imidazolidinone",solvent or reagent,CYSGHNMQYZDMIA,CN1CCN(C1=O)C,6661
+2-propanol,solvent or reagent,KFZMGEQAYNKOFK,CC(C)O,3776
+"2,2-dimethoxypropane",solvent or reagent,HEWZVZIVELJPQZ,CC(C)(OC)OC,6495
+4-methyl-2-pentanone,solvent or reagent,NTIZESTWPVYFNL,CC(C)CC(=O)C,7909
+acetone,solvent or reagent,CSCPPACGZOOCGX,CC(=O)C,180
+acetonitrile,solvent or reagent,WEVYAHXRMPXWCK,CC#N,6342
+benzaldehyde,solvent or reagent,HUMNYLRZRPPJDN,C1=CC=C(C=C1)C=O,240
+benzyl bromide,solvent or reagent,AGEZXYOZHKGVCM,C1=CC=C(C=C1)CBr,7498
+butyl acetate,solvent or reagent,DKPFZGUDAPQIHT,CCCCOC(=O)C,31272
+chloroform,solvent or reagent,HEDRZPFGACZZDS,C(Cl)(Cl)Cl,6212
+cyclohexane,solvent or reagent,XDTMQSROBMDMFD,C1CCCCC1,8078
+dichloromethane,solvent or reagent,YMWUJEATGCHHMB,C(Cl)Cl,6344
+diethyl malonate,solvent or reagent,IYXGSMUGOJNHAZ,CCOC(=O)CC(=O)OCC,7761
+diethylamine,solvent or reagent,HPNMFZURTQLUMO,CCNCC,8021
+diethylene glycol,solvent or reagent,MTHSVFCYNBDYFN,C(COCCO)O,8117
+dimethyl sulfoxide,solvent or reagent,IAZDPXIOMUYVGZ,CS(=O)C,679
+ethanol,solvent or reagent,LFQSCWFLJHTTHZ,CCO,702
+ethyl acetate,solvent or reagent,XEKOWRVHYACXOJ,CCOC(=O)C,8857
+ethylene glycol,solvent or reagent,LYCAIKOWRPUZTN,C(CO)O,174
+formic acid,solvent or reagent,BDAGIHXWWSANSR,C(=O)O,284
+isobutylamine,solvent or reagent,KDSNLYIMUZNERS,CC(C)CN,6558
+methanol,solvent or reagent,OKKJLVBELUTLKV,CO,887
+"n,n-dimethylformamide",solvent or reagent,ZMXDDKWLCZADIW,CN(C)C=O,6228
+n-heptane,solvent or reagent,IMNFDUFMRHMDMM,CCCCCCC,8900
+n-hexane,solvent or reagent,VLKZOEOYAKHREP,CCCCCC,8058
+propyl acetate,solvent or reagent,YKYONYBAUNKHLG,CCCOC(=O)C,7997
+tert-butanol,solvent or reagent,DKGAVHZHDRPRBM,CC(C)(C)O,6386
+tert-butyl methyl ether,solvent or reagent,BZLVMXJERCGZMT,CC(C)(C)OC,15413
+tetrahydrofuran,solvent or reagent,WYURNTSHIVDZCO,C1CCOC1,8028
+toluene,solvent or reagent,YXFVVABEGXRONW,CC1=CC=CC=C1,1140
+mannitol,excipient or cutting agent,FBPFZTCFMRRESA,OCC(O)C(O)C(O)C(O)CO,
+glucose,excipient or cutting agent,WQZGKKKJIJFFOK,OCC1OC(O)C(O)C(O)C1O,
+lactose,excipient or cutting agent,GUBGYTABKSRVRQ,OCC1OC(OC2C(O)C(O)C(O)OC2CO)C(O)C(O)C1O,
+xylitol,excipient or cutting agent,HEBKCHPVOIAQTA,OCC(O)C(O)C(O)CO,
+inositol,excipient or cutting agent,CDAISMWEOUEBRE,OC1C(O)C(O)C(O)C(O)C1O,
+ascorbic acid,excipient or cutting agent,CIWBSHSKHKDKBQ,OCC(O)C1OC(=O)C(O)=C1O,
