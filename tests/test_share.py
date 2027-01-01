@@ -54,7 +54,8 @@ def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
     assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition"]
     for c in ("infrared", "raman", "dsc", "tga"):
-        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in (m := json.loads((WEB / f"data/{c}.json").read_text()))["sources"]} | set(m.get("untaught", {}).get("sources", []))
+        m = json.loads((WEB / f"data/{c}.json").read_text())
+        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in m["sources"]} | set(m.get("untaught", {}).get("sources", []))
     assert sum(r["n"] for r in pages["xrd"] if r["use"] == "Model") == json.loads((WEB / "data/xrd.json").read_text())["structures"]
 
 
