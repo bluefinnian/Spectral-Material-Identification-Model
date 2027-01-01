@@ -409,17 +409,17 @@
  "tga": {
   "records": 530,
   "laboratories": 64,
-  "first": 0.7264,
-  "five": 0.9189,
-  "named": 0.4736,
+  "first": 0.766,
+  "five": 0.9868,
+  "named": 0.3321,
   "right_when_named": 1.0,
   "unknown": 276,
-  "unknown_named": 0.1522,
+  "unknown_named": 0.0,
   "same_records": 530,
-  "first_same": 0.7264,
-  "first_full": 0.7245,
-  "named_same": 0.4736,
-  "named_full": 0.4717,
+  "first_same": 0.766,
+  "first_full": 0.7642,
+  "named_same": 0.3321,
+  "named_full": 0.3434,
   "materials": [
    {
     "name": "hydrated cement paste, mortar or concrete",
@@ -431,19 +431,19 @@
     "name": "PMMA",
     "records": 84,
     "laboratories": 3,
-    "first": 0.1667
+    "first": 0.2738
    },
    {
     "name": "PE",
     "records": 40,
     "laboratories": 12,
-    "first": 0.8
+    "first": 0.775
    },
    {
     "name": "PP",
     "records": 31,
     "laboratories": 7,
-    "first": 0.1935
+    "first": 0.3226
    },
    {
     "name": "cellulose",
@@ -455,31 +455,31 @@
     "name": "PLA",
     "records": 19,
     "laboratories": 12,
-    "first": 0.7368
+    "first": 0.7895
    },
    {
     "name": "PVC",
     "records": 17,
     "laboratories": 3,
-    "first": 0.5882
+    "first": 1.0
    },
    {
     "name": "PS",
     "records": 17,
     "laboratories": 4,
-    "first": 0.5294
+    "first": 0.3529
    },
    {
     "name": "PET",
     "records": 10,
     "laboratories": 4,
-    "first": 0.6
+    "first": 0.8
    },
    {
     "name": "PU",
     "records": 9,
     "laboratories": 5,
-    "first": 0.3333
+    "first": 0.6667
    },
    {
     "name": "PA",
@@ -491,7 +491,7 @@
     "name": "ABS",
     "records": 2,
     "laboratories": 2,
-    "first": 0.5
+    "first": 0.0
    }
   ],
   "cement": {
@@ -499,16 +499,16 @@
    "laboratories": 18,
    "first": 1.0,
    "five": 1.0,
-   "named": 0.8989,
+   "named": 0.6592,
    "right_when_named": 1.0
   },
   "others": {
    "records": 263,
    "laboratories": 46,
-   "first": 0.4487,
-   "five": 0.8365,
-   "named": 0.0418,
-   "right_when_named": 1.0
+   "first": 0.5285,
+   "five": 0.9734,
+   "named": 0.0,
+   "right_when_named": null
   }
  },
  "msms": {
