@@ -172,8 +172,8 @@ def test_biological_names_are_current():
 def test_biological_choice_narrows_and_never_names():
     r = _node("""const a = (answer, ranked, onFile) => ({ answer, why: '', ranked: ranked.map(([name, p]) => ({ name, p })), onFile: onFile.map(name => ({ name })) }), t = { names: false, biological: ['silk', 'wood', 'chitin'] };
     const q = a('PET', [['PET', .9], ['silk', .08], ['wood', .001]], ['calcite', 'chitin']), one = E.biological({ infrared: q }, null, t), s = a('silk', [['silk', .99]], []), two = E.biological({ infrared: s }, null, t), u = a('silk', [['silk', .99]], []); E.biological({ infrared: u }, null, { ...t, names: true });
-    return [one, q.answer, q.ranked.map(c => c.name), q.onFile.map(c => c.name), two, s.answer, u.answer, E.biological({}, null, t)];""")
-    assert r == [["PET"], None, ["silk"], ["chitin"], [], None, "silk", []]
+    return [one, q.answer, q.ranked.map(c => c.name), q.onFile.map(c => c.name), two, s.answer, u.answer, E.biological({}, null, t), E.biological({ raman: a(null, [], ['gypsum']) }, null, t).near];""")
+    assert r == [["PET"], None, ["silk"], ["chitin"], [], None, "silk", [], "gypsum"]
 
 
 def test_tga_names_cement_only_with_its_lime_step():
