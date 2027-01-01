@@ -565,5 +565,17 @@
    "named": 93,
    "right": 89
   }
+ },
+ "composition": {
+  "grades": 218,
+  "measured": 37,
+  "alloys": 10,
+  "listed": 0.7838,
+  "alone": 0.2703,
+  "alone_right": 1.0,
+  "simulated": 8360,
+  "simulated_listed": 0.9778,
+  "simulated_alone": 0.5926,
+  "missing_fits": 0.3917
  }
 }
