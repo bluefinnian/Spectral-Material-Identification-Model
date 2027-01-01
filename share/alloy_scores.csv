@@ -1,0 +1,77 @@
+set,sample,grade,method,laboratory,place,fit,first
+instruments,"Al99,5",1050,handheld XRF,,3,8,1350
+instruments,"Al99,5",1050,laboratory XRF,,3,4,1350
+instruments,"Al99,5",1050,LIBS,,2,4,1060
+instruments,"Al99,5",1050,spark emission,,3,3,1350
+instruments,"AlMg4,5Mn0,7",5083,handheld XRF,,3,4,5182
+instruments,"AlMg4,5Mn0,7",5083,laboratory XRF,,3,4,5182
+instruments,"AlMg4,5Mn0,7",5083,LIBS,,3,5,5182
+instruments,"AlMg4,5Mn0,7",5083,spark emission,,3,3,5182
+instruments,AlSi1MgMn,6082,handheld XRF,,1,3,6082
+instruments,AlSi1MgMn,6082,laboratory XRF,,1,2,6082
+instruments,AlSi1MgMn,6082,LIBS,,1,2,6082
+instruments,AlSi1MgMn,6082,spark emission,,1,2,6082
+instruments,CuNi10Fe1Mn,C70600,handheld XRF,,1,1,C70600
+instruments,CuNi10Fe1Mn,C70600,laboratory XRF,,1,1,C70600
+instruments,CuNi10Fe1Mn,C70600,spark emission,LTB,1,1,C70600
+instruments,CuNi10Fe1Mn,C70600,spark emission,Aur-Lab,1,1,C70600
+instruments,CuNi10Fe1Mn,C70600,spark emission,Aur-Prob,1,1,C70600
+instruments,CuZn39Pb3,C38500,handheld XRF,,1,2,C38500
+instruments,CuZn39Pb3,C38500,laboratory XRF,,1,3,C38500
+instruments,CuZn39Pb3,C38500,spark emission,LTB,1,1,C38500
+instruments,CuZn39Pb3,C38500,spark emission,Aur-Lab,1,1,C38500
+instruments,CuZn39Pb3,C38500,spark emission,Aur-Prob,1,1,C38500
+instruments,CuSn8,C52100,handheld XRF,,1,2,C52100
+instruments,CuSn8,C52100,laboratory XRF,,1,2,C52100
+instruments,CuSn8,C52100,spark emission,LTB,1,1,C52100
+instruments,CuSn8,C52100,spark emission,Aur-Lab,1,1,C52100
+instruments,CuSn8,C52100,spark emission,Aur-Prob,1,1,C52100
+instruments,45NiCrMo,,handheld XRF,,0,1,EN 39 B
+instruments,45NiCrMo,,laboratory XRF,,0,2,14Kh2N3MA
+instruments,45NiCrMo,,LIBS,,0,6,EN 39 B
+instruments,45NiCrMo,,spark emission,,0,1,EN 39 B
+instruments,42CrMo4,4140,handheld XRF,,2,12,4130
+instruments,42CrMo4,4140,laboratory XRF,,2,13,4130
+instruments,42CrMo4,4140,LIBS,,2,27,4130
+instruments,42CrMo4,4140,spark emission,,3,7,SAE 4135 H
+instruments,X5CrNi18,304,handheld XRF,,1,16,304
+instruments,X5CrNi18,304,laboratory XRF,,2,10,303
+instruments,X5CrNi18,304,LIBS,,2,17,303
+instruments,X5CrNi18,304,spark emission,,1,9,304
+instruments,ZnAl4Cu1,Zamak 5,handheld XRF,,1,1,Zamak 5
+instruments,ZnAl4Cu3,Zamak 2,handheld XRF,,1,1,Zamak 2
+papers,42CrMo4 bolt A,4140; 42Cr Mo4; EN 19; SAE 4142,optical emission spectroscopy,W2460054504,1,10,4140
+papers,AISI M42,M 42,spectrograph,W2572671036,0,0,
+papers,UNS S32750 as-forged,2507,optical emission spectrometry (OES),W2621473481,0,0,
+papers,301LN 800/1,AISI 301 LN,OES (ARL 4460) and XRF (ARL 9800 XP) at the producer,W2753724874,1,1,AISI 301 LN
+papers,AISI H13 bulk,H13,EDX (AMETEK),W2770242633,1,1,H13
+papers,DIN 34CrNiMo6 Q&T,4340; EN 24,certified composition furnished with material (Thyssen-Krupp),W2790156040,0,0,
+papers,301LN 32CR,AISI 301 LN,"OES (ARL 4460) and XRF (ARL 9800 XP), determined at supplier (Outokumpu)",W2793952225,1,1,AISI 301 LN
+papers,AISI D2 as-supplied,D2,XRF (Bruker S8 TIGER ECO),W2799868845,1,2,D2
+papers,F55 UNS S32760 STT only,S32760 / F55,OES,W2911917175,0,0,
+papers,H13,H13,ICP-MS (PE ELAN9000),W3041763725,1,1,H13
+papers,AISI 316 as-received,316; DIN 1.4401,OES (Thermo Scientific ARL 3460),W3046936560,1,5,316
+papers,AISI 441 ICP,AISI 441,Metal Lab 75/80 spectrometer (used to measure/adjust melt composition),W3137607808,2,5,347
+papers,AISI/SAE 4320 shaft,4320; EN 354,optical emission spectrometry (SPECTROMAXx),W3164711152,1,2,4320
+papers,H11 pre-hardened,H11,"OES (SPECTROLAB, SPECTRO Analytical Instruments)",W3187364532,1,2,H11
+papers,4340,4340; EN 24,manufacturer-reported (Table 1); C additionally measured by LECO combustion,W3197941078,1,3,4340
+papers,"X37CrMoV5-1 (AISI H11) wire, HIP/dilatometer quenched (all parameter sets)",H11,spark OES; C by combustion gas analysis,W4224312942,1,2,H11
+papers,AISI 316L hot-rolled plate (P),AISI 316 L; DIN 1.4404; SUS 316L,"XRF (ARL ADVANT'X); C,S,N by LECO CS 230 / TCH 600; O by OES ICP (PerkinElmer Optima 8000)",W4289176748,2,3,316
+papers,15CrNi6,15CrNi6,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",W4291891334,1,1,15CrNi6
+papers,16MnCr5,16MnCr5,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",W4291891334,1,1,16MnCr5
+papers,20MnCr5,20MnCr5,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",W4291891334,0,2,16MnCr5
+papers,C22,C 22,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",W4291891334,0,9,1020
+papers,C45,C 45,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",W4291891334,7,14,1045
+papers,301 SS as-received,301,XRF (Rigaku ZSX Primus IV),W4304136079,1,3,301
+papers,C45 soft annealed,C 45,"optical emission spectrometry (Bruker Q4 Tasman), 5 measurements",W4308440153,7,17,1045
+papers,20MnCr5 18 bar Direct,20MnCr5,supplier data confirmed by X-ray fluorescence,W4308723841,1,1,20MnCr5
+papers,T15 HSS as-VHP,T 15,ICP-AES (metallic elements); spectrophotometry GB/T 7729 (Si); combustion IR GB/T 20123 (C); inert gas fusion IR GB/T 11261 (O); thermal conductimetric GB/T 20124 (N) - measured on prealloyed powder,W4377292371,0,0,
+papers,AISI 4140 as-received,4140; 42Cr Mo4,spark emission spectroscopy (Foundry Master Smart-Hitachi),W4378619413,1,9,4140
+papers,347H base metal,AISI 347 H,manufacturer/supplier material test reports (MTR),W4395073270,1,2,347
+papers,17-4 PH BJ D0°,17-4 PH; DIN 1.4542,"spark OES (Spectrolab spark analyzer), after sintering",W4403843245,1,1,17-4 PH
+papers,AISI 304L substrate,AISI 304 L; DIN 1.4307,supplier data ('according to the furnishers'),W4410866662,0,12,321
+papers,42CrMo4 A-R,4140; 42Cr Mo4; EN 19; SAE 4142,"optical emission spectrometry (Foundry-Master Optimum, Hitachi)",W4412087858,2,6,4150
+papers,M4 AC,M 4,atomic absorption spectroscopy (Avanta),W4412530893,0,0,
+papers,42CrMo4 N+QT bearing ring batch 63813,4140; 42Cr Mo4; EN 19; SAE 4142,OES (SPECTRO),W4413175490,1,6,4140
+papers,42CrMo4 as-received bar,4140; 42Cr Mo4; EN 19; SAE 4142,manufacturer-provided,W4415991271,1,10,4140
+papers,442 FSS cold-rolled (unannealed),AISI 442,optical emission spectroscopy (SPECTRO spark spectrometer),W7126276550,0,2,AISI 444

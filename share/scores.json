@@ -567,15 +567,39 @@
   }
  },
  "composition": {
-  "grades": 218,
-  "measured": 37,
-  "alloys": 10,
-  "listed": 0.7838,
-  "alone": 0.2703,
-  "alone_right": 1.0,
-  "simulated": 8360,
-  "simulated_listed": 0.9778,
-  "simulated_alone": 0.5926,
-  "missing_fits": 0.3917
+  "grades": 693,
+  "instruments": {
+   "samples": 37,
+   "first": 0.6216,
+   "three": 1.0,
+   "listed": 1.0,
+   "nothing": 0.0,
+   "alloys": 10
+  },
+  "papers": {
+   "samples": 35,
+   "first": 0.5714,
+   "three": 0.6571,
+   "listed": 0.7143,
+   "nothing": 0.1714
+  },
+  "xray": {
+   "compositions": 1386,
+   "first": 0.5801,
+   "three": 0.7374,
+   "listed": 0.974,
+   "alone": 0.3672,
+   "alone_right": 0.9921,
+   "missing_fits": 0.6169
+  },
+  "spark": {
+   "compositions": 1386,
+   "first": 0.7583,
+   "three": 0.9286,
+   "listed": 0.987,
+   "alone": 0.5411,
+   "alone_right": 0.9987,
+   "missing_fits": 0.4473
+  }
  }
 }
