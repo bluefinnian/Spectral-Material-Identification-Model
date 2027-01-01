@@ -1,6 +1,6 @@
 """Biological molecules and materials for corpus version 8: proteins, amino acids, sugars, starch, plant gums, chitin, lipids, nucleic acids, waxes, silk, bone, pollen.
 
-Twenty-five open deposits. Each keeps the exact substance in material_raw; the class is the biochemical group, because few substances have two laboratories.
+Twenty-five sources and a set of metabolite mass spectra. Each keeps the exact substance in material_raw; the class is the biochemical group, because few substances have two laboratories.
 Left out on purpose: bands traced by hand, spectra of mixtures with live cells, patients' samples, spectra shorter than one band, an ellagic acid file without ellagic acid's bands, curves whose columns the deposit does not explain.
 ramanbiolib's spectra were read off published figures by its authors (its own word: "digitized"); the file is ODbL, so it may train but is never shared.
 usage: python -m agents.biology build | handover <work folder with lic/ and raw/> <folder of the full last corpus> <target folder>
@@ -84,6 +84,7 @@ SETS = {
     "bio_oils_raman": doi("10.5281/zenodo.15279321"),
     "bio_olive": doi("10.5281/zenodo.14651816"),
     "bio_quercetin": doi("10.5281/zenodo.8146510", paper="10.1021/acs.cgd.3c00584"),
+    "bio_nairdb": doi("10.1093/nar/gkae885", lic="other-research-only", public_ok=False) | dict(url="https://nairdb.genesilico.pl/"),
 }
 LAB = {
     "bio_ramanbiolib": "17 published papers, one laboratory each; the paper of a record is in its conditions", "bio_chiral_raman": "not stated in the record", "bio_collagen_gdansk": "Gdansk University of Technology",
@@ -91,7 +92,7 @@ LAB = {
     "bio_beet_protein": "Ege University", "bio_spidroin": "not stated in the record", "bio_silk_hydrogel": "not stated in the record", "bio_wax": "Technische Universität Berlin", "bio_plant_exudates": "MNHN, CNRS and Flinders University",
     "bio_enamel": "CNRS and CENIEH", "bio_bone_antler": "not stated in the record", "bio_bone_raman": "CNR-IRGB, Milan", "bio_pollen_spores": "Norwegian University of Life Sciences", "bio_pollen_multi": "Norwegian University of Life Sciences",
     "bio_chitin_laccase": "not stated in the record", "bio_lipid_standards": "QIMR Berghofer", "bio_pha_lemon": "CETEC, Murcia", "bio_feather": "University College Cork",
-    "bio_oils_raman": "not stated in the record", "bio_olive": "University of Granada", "bio_quercetin": "Politecnico di Torino, Leeds and GSK"}
+    "bio_oils_raman": "not stated in the record", "bio_olive": "University of Granada", "bio_quercetin": "Politecnico di Torino, Leeds and GSK", "bio_nairdb": "SOLEIL synchrotron"}
 SAME_LAB = [("bio_pollen_spores", "bio_pollen_multi")]
 SOFT.update(SETS)
 SOURCES.update(SETS)
@@ -167,6 +168,24 @@ def _(s):
     for f in found(s.sid, r"/[DL]-(Ala|Glu|Tyr|Glc)-\d+mW/[^/]*csv$"):  # the other folders hold soil mixtures and irradiated samples
         hand, code, mw = f.parent.name.split("-")
         put(s, full[code][1], f"{hand}-{full[code][0]}", "raman", *two(f.read_text()), instrument="not stated", sample=f"{hand}-{code}", raw_file=f.name, form="powder", cond=dict(laser_power=mw))
+
+
+def nairdb(t):
+    """(name, x, absorbance, conditions) of one experiment page of NAIRDB. The curve stands in the page's script."""
+    word = re.sub(r"\s+", " ", re.sub(r"&[a-z]+;?|<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", "", t)))
+    word = word[word.index(" Experiment Name "):]
+    part = lambda a, b: (re.search(rf" {a} (.*?) {b} ", word) or ["", ""])[1].strip()
+    x, y = (json.loads(re.search(rf"(?s)var {v} = (\[.*?\])", t)[1]) for v in ("wl", "abs"))
+    cond = dict(kind=part("Type", "Subtype"), strands=part("Subtype", "Low Wavenumber"), solvent=part("Solvent", "Solvent Comment"), state=part("Solvent Comment", "Added Salt"), salt=part("Added Salt", "Mol. Weight"),
+                structure=part("Expected Structure", "Reference"), reference=" ".join(re.findall(r"10\.\d{4,}/\S+", part("Reference", "Machine"))))
+    return part("Experiment Name", "Type"), np.array(x, float), np.array(y, float), {k: v for k, v in cond.items() if v}
+
+
+@adapter("bio_nairdb")
+def _(s):
+    for f in found(s.sid, r"^p_[^/]*html$"):
+        name, x, y, cond = nairdb(f.read_text(errors="replace"))
+        put(s, NUCLEIC, f"{cond['kind']} {name}", "infrared", x, y, instrument="infrared spectrometer, SOLEIL", sample=name, raw_file=f.name, form="film at a set humidity" if cond.get("state", "").startswith("RH") else "solution", cond=cond)
 
 
 # ---------------------------------------------------------------- proteins
@@ -462,7 +481,8 @@ def spectra(f):
     return pd.DataFrame(out)
 
 
-QUOTE = {"bio_ramanbiolib": 'its README: "The database files in this repository ... are licensed under the **Open Database License (ODbL)**"',
+QUOTE = {"bio_nairdb": 'its FAQ: "The data is freely accessible for research and academic purposes. Industry users interested in commercial use of NAIRDB data are encouraged to contact us." and its experiment pages: "Pictures and data taken from NAIRDB must be cited in your work"',
+         "bio_ramanbiolib": 'its README: "The database files in this repository ... are licensed under the **Open Database License (ODbL)**"',
          "bio_collagen_gdansk": 'the deposit\'s page: "https://creativecommons.org/licenses/zero/1.0", CC0 1.0 (second deposit by the same authors: 10.34808/ckd4-3p13)'}
 
 

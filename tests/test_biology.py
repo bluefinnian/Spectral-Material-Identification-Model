@@ -61,8 +61,9 @@ def test_spc(exponent):
 
 def test_every_source_says_who_and_whether_it_may_be_shared():
     assert set(b.SETS) == set(b.LAB)
-    assert not b.SETS["bio_ramanbiolib"]["public_ok"]      # share-alike database licence
-    assert all(s["licence_id"] in ("CC-BY-4.0", "CC0-1.0") for k, s in b.SETS.items() if k != "bio_ramanbiolib")
+    closed = {"bio_ramanbiolib", "bio_nairdb"}      # a share-alike database licence; for research only
+    assert not any(b.SETS[k]["public_ok"] for k in closed)
+    assert all(s["licence_id"] in ("CC-BY-4.0", "CC0-1.0") for k, s in b.SETS.items() if k not in closed)
 
 
 # ---------------------------------------------------------------- the "biological material" option
@@ -104,3 +105,10 @@ def test_option_names_only_when_the_model_was_scored_for_it():
     r = narrow(result("silk"), FULL, LISTED)
     assert r["answer"] == "ABSTAIN" and r["ranked"][0][0] == "silk" and r["biological"]["reads_as"] is None
     assert narrow(result("ABSTAIN", "ABSTAIN"), FULL, LISTED, may_name=True)["answer"] == "ABSTAIN"     # it never adds a name
+
+
+def test_nairdb_page():
+    page = "<style>x</style><p>Experiment Name dA4_D2O Type DNA Subtype ssDNA Low Wavenumber 700 High</p> Solvent D2O Solvent Comment solution Added Salt no Mol. Weight 9 Expected Structure single strand Reference <a>DOI:10.1093/nar/1</a>&nbsp; Machine SOLEIL <script>var wl = [700.0, 701.0];\nvar abs = [0.1, 0.2];</script>"
+    name, x, y, c = b.nairdb(page)
+    assert name == "dA4_D2O" and list(x) == [700, 701] and list(y) == [.1, .2]
+    assert c == dict(kind="DNA", strands="ssDNA", solvent="D2O", state="solution", salt="no", structure="single strand", reference="10.1093/nar/1")
