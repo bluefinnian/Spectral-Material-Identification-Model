@@ -160,3 +160,61 @@ def test_tin_and_solder():
     r = alloy.identify(*pattern([("bct", 5.832, 3.181, 4000), ("hcp", 2.985, 4.785, 1200)]), elements=["Sn", "Ag"])
     assert r["answer"] == "bct+hcp" and r["phases"][1]["families"] == ["silver-tin compound of solder (Ag3Sn)"]
     assert "bct" not in alloy.identify(*pattern([("bct", 5.832, 3.181, 4000)]), elements=["Fe", "Cr"])["answer"]
+
+
+def test_reader_takes_handheld_tables_with_errors_and_lod(tmp_path):
+    from ident import assay
+    f = tmp_path / "a.csv"; f.write_text("File #,Field2,Alloy 1,Cr,Cr Err,Ni,Ni Err,Mo,Mo Err,Fe,Fe Err,C\n1,bar,304SS,18.2,.1,8.3,.1,< LOD,.02,71.9,.2,\n2,bar,304SS,18.4,.1,8.1,.1,0.02,.01,71.7,.2,\n")
+    q, = assay.read(f)
+    assert q["name"] == "bar" and q["readings"] == 2 and abs(q["composition"]["Cr"] - 18.3) < 1e-9 and abs(q["composition"]["Mo"] - .01) < 1e-9
+    assert "C" not in q["measured"] and q["match"] == "304SS"
+
+
+def test_reader_takes_ppm_decimal_commas_eds_tables_and_mean_lines(tmp_path):
+    from ident import assay
+    f = tmp_path / "b.csv"; f.write_text("Sample;Cr (ppm);Ni %;Fe %;Mn %\nx;2500;1,5;97;0,7\n"); assert abs(assay.read(f)[0]["composition"]["Cr"] - .25) < 1e-9 and assay.read(f)[0]["composition"]["Ni"] == 1.5
+    f = tmp_path / "c.txt"; f.write_text("Element\tAt%\tWt%\tWt% Error\nAl K\t97\t95.1\t.3\nMg K\t2\t2.1\t.1\nCu K\t1\t2.8\t.2\n"); assert assay.read(f)[0]["composition"] == {"Al": 95.1, "Mg": 2.1, "Cu": 2.8}
+    f = tmp_path / "d.txt"; f.write_text("Sample: plate\nRun Si Fe Cu Mn\n1 0.5 0.3 0.1 0.2\n2 0.7 0.3 0.1 0.2\nMW 0.6 0.3 0.1 0.2\nSA 0.1 0.0 0.0 0.0\n\nRun Mg Zn Ti Al\n1 1 0.1 0 97.7\nMW 1 0.1 0 97.7\n")
+    q, = assay.read(f); assert q["name"] == "plate" and q["composition"]["Si"] == .6 and q["composition"]["Al"] == 97.7
+
+
+def test_reader_refuses_what_is_not_a_composition(tmp_path):
+    import pytest
+    from ident import assay
+    f = tmp_path / "x.csv"; f.write_text("a,b\n1,2\n")
+    with pytest.raises(ValueError):
+        assay.read(f)
+    f.write_text("Sample,Cr,Ni,Fe\nx,1000,2000,3000\n")
+    with pytest.raises(ValueError):
+        assay.read(f)
+
+
+def test_rank_suggests_carbon_for_4130_and_4140_and_names_what_is_out():
+    c = dict(Fe=97.4, Cr=1., Mn=.72, Mo=.2, Si=.25); r = grade.rank(c, "laboratory XRF", set(c), more="public"); names = {n for g in r["grades"] for n in [g["name"], *g["also"]]}
+    assert r["answer"] == "fits" and "4140" in names and r["next"]["element"] == "C"
+    c = dict(Fe=97.4, Cr=1., Mn=.85, Mo=.2, Si=.25, C=.405); assert grade.rank(c, "spark emission", set(c), more="public")["grades"][0]["name"] == "4140"
+    c = dict(Fe=67, Cr=17, Ni=11, Mo=2.2, Mn=1, Zn=1.5); r = grade.rank(c, "spark emission", set(c), more="public"); assert r["answer"] != "fits" and (not r["grades"] or "Zn" in r["grades"][0]["off"][0])
+
+
+def test_phase_amounts_of_a_simulated_mixture():
+    from ident import amounts
+    x = np.arange(40, 100, .02); y = np.full(len(x), 20.); lam = 1.5418; at = {"Fe": 1.}
+    for kind, a, share in (("bcc", 2.866, .7), ("fcc", 3.59, .3)):
+        for t, r in amounts.strength(kind, a, None, lam, at):
+            y += share * r * 40 / .3 * np.exp(-np.log(2) * ((x - t) / .15) ** 2)
+    o = alloy.identify(x, y, lam, ["Fe"]); q = {p["structure"]: p for p in o["amounts"]}
+    assert abs(q["fcc"]["percent"] - 30) <= 5 and q["fcc"]["low"] <= 30 <= q["fcc"]["high"]
+
+
+def test_cell_gives_the_second_metal_only_where_alloys_were_measured():
+    from ident import solute
+    r = solute.estimate(3.6805, "fcc", "Cu", "Zn"); assert r["low"] <= 30 <= r["high"]
+    assert solute.estimate(2.868, "bcc", "Fe", "Cr", ) is None or solute.curve("bcc", "Fe", "Cr")[3] > 0
+
+
+def test_example_exports_name_their_steel():
+    from ident import assay
+    for name in ("304", "4140"):
+        for r in assay.read(f"data/examples/handheld_xrf_{name}.csv"):
+            g = grade.rank(r["composition"], "handheld XRF", r["measured"])["grades"][:3]
+            assert any(name in [q["name"], *q.get("also", [])] for q in g), (name, r["name"], g)
