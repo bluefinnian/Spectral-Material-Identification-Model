@@ -109,9 +109,9 @@ def verdict(comp, **kw):
     return dict(answer="none", grades=[], note=say(f"none of the {len(table())} grades in the table is near; elements you didn't give count as zero"))
 
 
-def aliases(g):
+def aliases(g, more=True):
     """The names of one alloy under different standards, as far as the sheets give them: 304 is also 1.4301 and S30400."""
-    t = table(True)[g]; return {plain(n) for n in g.split(" / ")} | {plain(n.strip()) for n in t["same"].split("·") if n.strip() and n != "inactive"}
+    t = table(more)[g]; return {plain(n) for n in g.split(" / ")} | {plain(n.strip()) for n in t["same"].split("·") if n.strip() and n != "inactive"}
 
 
 def rank(comp, instrument="unknown", measured=None, top=10, more=True):
@@ -127,10 +127,10 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
     if not fit:
         near = [g for g, m in sorted(ranked, key=lambda q: q[1]) if m < 3]; out = []
         for g in near:
-            home = next((q for q in out if q["ids"] & aliases(g)), None)
+            home = next((q for q in out if q["ids"] & aliases(g, more)), None)
             if home:
                 home["also"].append(g); continue
-            out.append(dict(name=g, also=[], family=T[g]["family"], share=None, ids=aliases(g), off=outside(comp, T[g], tol, hidden)))
+            out.append(dict(name=g, also=[], family=T[g]["family"], share=None, ids=aliases(g, more), off=outside(comp, T[g], tol, hidden)))
         return dict(answer="close to" if out else "none", grades=[{k: v for k, v in q.items() if k != "ids"} for q in out[:3]], next=None, total=0)
     use = {e for e in {*comp, *(e for g in fit for e in T[g]["limits"])} if see(e)}; logp = {}
     for g in fit:
@@ -142,19 +142,19 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
         logp[g] = s
     m = max(logp.values()); p = {g: exp(s - m) for g, s in logp.items()}; z = sum(p.values()); p = {g: v / z for g, v in p.items()}; groups = []
     for g in sorted(p, key=p.get, reverse=True):
-        a = aliases(g); home = next((q for q in groups if q["ids"] & a), None)
+        a = aliases(g, more); home = next((q for q in groups if q["ids"] & a), None)
         if home:
             home["also"].append(g); home["ids"] |= a; home["share"] += p[g]
         else:
             groups.append(dict(name=g, also=[], family=T[g]["family"], share=p[g], ids=a))
     groups.sort(key=lambda q: -q["share"])
-    return dict(answer="fits", grades=[dict(name=q["name"], also=q["also"], family=q["family"], share=round(q["share"], 3)) for q in groups[:top]], next=next_test(groups, comp, tol, see), total=len(groups))
+    return dict(answer="fits", grades=[dict(name=q["name"], also=q["also"], family=q["family"], share=round(q["share"], 3)) for q in groups[:top]], next=next_test(groups, comp, tol, see, T), total=len(groups))
 
 
-def next_test(groups, comp, tol, see):
+def next_test(groups, comp, tol, see, T):
     """The element whose better measurement would tell the listed grades apart most often, with the grades in question. None when their limits overlap too much for any element to help."""
     from . import assay
-    T = table(True); g = groups[:12]; best = {}; fine = assay.tolerance("spark emission")
+    g = groups[:12]; best = {}; fine = assay.tolerance("spark emission")
     if len(g) < 2:
         return None
     for e in {e for q in g for e in T[q["name"]]["limits"]}:

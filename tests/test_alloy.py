@@ -218,3 +218,9 @@ def test_example_exports_name_their_steel():
         for r in assay.read(f"data/examples/handheld_xrf_{name}.csv"):
             g = grade.rank(r["composition"], "handheld XRF", r["measured"])["grades"][:3]
             assert any(name in [q["name"], *q.get("also", [])] for q in g), (name, r["name"], g)
+
+
+def test_public_ranking_reads_only_the_public_table(monkeypatch):
+    real = grade.table; monkeypatch.setattr(grade, "table", lambda more=False: real(more) if more == "public" else pytest.fail("read another table"))
+    for c in (dict(Fe=97.4, Cr=1., Mn=.72, Mo=.2, Si=.25), dict(Fe=90., Cr=7., Ni=3.)):
+        grade.rank(c, "handheld XRF", more="public")
