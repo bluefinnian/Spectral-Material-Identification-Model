@@ -859,15 +859,15 @@ function withPattern(r, q, D) {
   return L.sort((a, b) => a.spectrum + a.place - b.spectrum - b.place || a.spectrum - b.spectrum);
 }
 
-/** ident/biological.py's narrow(): the person says the sample is biological. r: {technique: result}, f: infrared and Raman together, table: {biological: [names], names: may one be named}. Lists are narrowed and no name is added. Returns what the sample reads as, if that is not biological. */
+/** ident/biological.py's narrow(): the person says the sample is biological. r: {technique: result}, f: infrared and Raman together, table: {biological: [names], names: may one be named}. Lists are narrowed and no name is added. Returns what the sample reads as, if that is not biological; near: the closest material on file, if that is not. */
 function biological(r, f, table) {
-  const yes = new Set(table.biological), reads = [];
+  const yes = new Set(table.biological), reads = [], first = [r.infrared, r.raman].filter(Boolean).flatMap(q => q.onFile || []).sort((a, b) => b.likeness - a.likeness)[0];
   for (const q of [f, r.infrared, r.raman, r.dsc, r.tga]) if (q) {
     const a = q.answer; if (a && !yes.has(a)) reads.push(a);
     if (a && !(yes.has(a) && table.names)) { q.answer = null; q.why = 'the model knows too few biological materials to name one'; }
     q.ranked = q.ranked.filter(c => yes.has(c.name) && c.p >= .01); if (q.onFile) q.onFile = q.onFile.filter(c => yes.has(c.name));
   }
-  return [...new Set(reads)];
+  const out = [...new Set(reads)]; if (first && !yes.has(first.name)) out.near = first.name; return out;
 }
 
 root.Engine = { biological, Alloys, assayed, readAssay, workbook, readComposition, fault, thin, byWeight, known, agrees, together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };

@@ -32,11 +32,17 @@ def main(out):
         if c == "tga":          # half the curves are cement and all of them are right, so the two are told apart
             for n, q in (("cement", k[k.y.str.contains("cement")]), ("others", k[~k.y.str.contains("cement")])):
                 s[c][n] = dict(records=len(q), laboratories=int(q.source.nunique()), first=(q.place == 1).mean(), five=q.place.between(1, 5).mean(), named=q.named.mean(), right_when_named=(q.name == q.y)[q.named].mean() if q.named.any() else None)
+    first = lambda q, by="source": (q.place == 1).groupby(q[by]).mean().mean()
+    for c in ("infrared", "raman", "dsc"):          # every laboratory left out in turn: the fixed held-out ones can be lucky (share/laboratories.py)
+        q = pd.read_csv(S / f"all_laboratories_{c}.csv")
+        s[c]["everywhere"] = dict(records=len(q), laboratories=int(q.source.nunique()), first=(q.place == 1).mean(), five=q.place.between(1, 5).mean(), average_laboratory=first(q))
+    m = q.groupby("y").agg(records=("place", "size"), laboratories=("source", "nunique"), first=("place", lambda v: (v == 1).mean()))          # q is DSC here
+    s["dsc"]["materials"] = [dict(name=n, **r) for n, r in m.sort_values("records", ascending=False).to_dict("index").items()]
     a = pd.read_csv(S / "held_out_msms_open.csv"); k = a[a.known]
     f = pd.read_csv(ROOT / "results/molecules_MSMS_pred_seed0.csv"); f["named"] = f.score_model >= json.loads((ROOT / "results/molecules_MSMS_seed0.json").read_text())["limits"]["model"]
     both = k.merge(f[f.in_library], on="record_id", suffixes=("", "_full"))
     lib = json.loads((Path(out) / "mass.json").read_text())
-    s["msms"] = dict(library=lib["spectra"], library_molecules=lib["molecules"], records=len(k), molecules=int(k.molecule.nunique()), laboratories=int(k.laboratory.nunique()), first=(k.place == 1).mean(), five=k.place.between(1, 5).mean(), named=k.named.mean(), right_when_named=(k.place == 1)[k.named].mean(), unknown=int((~a.known).sum()), unknown_named=a[~a.known].named.mean(),
+    s["msms"] = dict(library=lib["spectra"], library_molecules=lib["molecules"], records=len(k), molecules=int(k.molecule.nunique()), laboratories=int(k.laboratory.nunique()), first=(k.place == 1).mean(), five=k.place.between(1, 5).mean(), named=k.named.mean(), right_when_named=(k.place == 1)[k.named].mean(), unknown=int((~a.known).sum()), unknown_named=a[~a.known].named.mean(), average_laboratory=first(k, "laboratory"),
                      same_records=len(both), first_same=(both.place == 1).mean(), first_full=both.right_model.mean(), named_same=both.named.mean(), named_full=both.named_full.mean())
     a = pd.read_csv(S / "held_out_ei_open.csv"); k = a[a.known]
     s["ei"] = dict(library=lib["ei"]["spectra"], library_molecules=lib["ei"]["molecules"], asked=len(a), records=len(k), molecules=int(k.molecule.nunique()), laboratories=int(k.laboratory.nunique()), first=(k.place == 1).mean(), five=k.place.between(1, 5).mean())

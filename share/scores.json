@@ -163,6 +163,13 @@
     "first": 0.3052,
     "five": 0.3848
    }
+  },
+  "everywhere": {
+   "records": 10266,
+   "laboratories": 120,
+   "first": 0.9144,
+   "five": 0.9478,
+   "average_laboratory": 0.7941
   }
  },
  "raman": {
@@ -315,6 +322,13 @@
     "first": 0.6966,
     "five": 0.8643
    }
+  },
+  "everywhere": {
+   "records": 2373,
+   "laboratories": 35,
+   "first": 0.8993,
+   "five": 0.9718,
+   "average_laboratory": 0.8506
   }
  },
  "dsc": {
@@ -333,34 +347,64 @@
   "named_full": 0.004,
   "materials": [
    {
-    "name": "PP",
-    "records": 53,
-    "laboratories": 6,
-    "first": 0.9245
+    "name": "PE",
+    "records": 294,
+    "laboratories": 16,
+    "first": 0.9286
    },
    {
     "name": "PLA",
-    "records": 46,
-    "laboratories": 8,
-    "first": 0.8043
+    "records": 205,
+    "laboratories": 24,
+    "first": 0.6341
    },
    {
-    "name": "PA",
-    "records": 43,
-    "laboratories": 4,
-    "first": 0.4419
+    "name": "PP",
+    "records": 127,
+    "laboratories": 13,
+    "first": 0.7087
    },
    {
-    "name": "PE",
-    "records": 39,
-    "laboratories": 6,
-    "first": 0.8205
+    "name": "epoxy",
+    "records": 114,
+    "laboratories": 5,
+    "first": 0.2895
+   },
+   {
+    "name": "PMMA",
+    "records": 109,
+    "laboratories": 3,
+    "first": 0.2752
    },
    {
     "name": "PET",
-    "records": 26,
-    "laboratories": 5,
-    "first": 0.9615
+    "records": 95,
+    "laboratories": 9,
+    "first": 0.8316
+   },
+   {
+    "name": "PA",
+    "records": 85,
+    "laboratories": 6,
+    "first": 0.6
+   },
+   {
+    "name": "PS",
+    "records": 48,
+    "laboratories": 2,
+    "first": 0.1667
+   },
+   {
+    "name": "PC",
+    "records": 38,
+    "laboratories": 3,
+    "first": 0.3947
+   },
+   {
+    "name": "silicone",
+    "records": 36,
+    "laboratories": 2,
+    "first": 0.0
    },
    {
     "name": "PVC",
@@ -375,36 +419,25 @@
     "first": 1.0
    },
    {
-    "name": "epoxy",
-    "records": 8,
-    "laboratories": 1,
-    "first": 1.0
-   },
-   {
     "name": "PU",
     "records": 6,
     "laboratories": 1,
     "first": 0.0
    },
    {
-    "name": "PC",
-    "records": 2,
-    "laboratories": 1,
-    "first": 0.5
-   },
-   {
     "name": "ABS",
     "records": 1,
     "laboratories": 1,
     "first": 0.0
-   },
-   {
-    "name": "PMMA",
-    "records": 1,
-    "laboratories": 1,
-    "first": 1.0
    }
-  ]
+  ],
+  "everywhere": {
+   "records": 1182,
+   "laboratories": 72,
+   "first": 0.6091,
+   "five": 0.8384,
+   "average_laboratory": 0.6765
+  }
  },
  "tga": {
   "records": 530,
@@ -523,6 +556,7 @@
   "right_when_named": 0.9904,
   "unknown": 2407,
   "unknown_named": 0.015,
+  "average_laboratory": 0.6977,
   "same_records": 1183,
   "first_same": 0.8014,
   "first_full": 0.7963,
