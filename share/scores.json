@@ -1,0 +1,347 @@
+{
+ "infrared": {
+  "records": 3597,
+  "laboratories": 64,
+  "first": 0.8668,
+  "five": 0.9155,
+  "named": 0.7676,
+  "right_when_named": 0.9924,
+  "average_laboratory": 0.8438,
+  "unknown": 1258,
+  "unknown_named": 0.1256,
+  "same_records": 3597,
+  "first_same": 0.8668,
+  "first_full": 0.8577,
+  "named_same": 0.7676,
+  "named_full": 0.7592,
+  "materials": [
+   {
+    "name": "PS",
+    "records": 1287,
+    "laboratories": 6,
+    "first": 0.9627,
+    "five": 0.9953
+   },
+   {
+    "name": "PE",
+    "records": 909,
+    "laboratories": 18,
+    "first": 0.9571,
+    "five": 0.9824
+   },
+   {
+    "name": "PP",
+    "records": 252,
+    "laboratories": 11,
+    "first": 0.9603,
+    "five": 0.9881
+   },
+   {
+    "name": "PVC",
+    "records": 171,
+    "laboratories": 6,
+    "first": 0.7251,
+    "five": 0.9357
+   },
+   {
+    "name": "PA",
+    "records": 167,
+    "laboratories": 6,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "PMMA",
+    "records": 133,
+    "laboratories": 2,
+    "first": 0.9248,
+    "five": 1.0
+   },
+   {
+    "name": "PLA",
+    "records": 130,
+    "laboratories": 11,
+    "first": 0.8846,
+    "five": 0.8846
+   },
+   {
+    "name": "cellulose",
+    "records": 126,
+    "laboratories": 15,
+    "first": 0.5635,
+    "five": 0.8016
+   },
+   {
+    "name": "PET",
+    "records": 103,
+    "laboratories": 8,
+    "first": 0.4272,
+    "five": 0.5243
+   },
+   {
+    "name": "PU",
+    "records": 86,
+    "laboratories": 8,
+    "first": 0.2442,
+    "five": 0.2907
+   },
+   {
+    "name": "PC",
+    "records": 76,
+    "laboratories": 3,
+    "first": 0.2237,
+    "five": 0.2763
+   },
+   {
+    "name": "POM",
+    "records": 60,
+    "laboratories": 1,
+    "first": 0.0,
+    "five": 0.0
+   },
+   {
+    "name": "keratin (wool, hair, feather)",
+    "records": 28,
+    "laboratories": 2,
+    "first": 0.8571,
+    "five": 0.9286
+   },
+   {
+    "name": "ABS",
+    "records": 24,
+    "laboratories": 2,
+    "first": 0.9583,
+    "five": 1.0
+   },
+   {
+    "name": "EVA",
+    "records": 16,
+    "laboratories": 3,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "wood",
+    "records": 14,
+    "laboratories": 3,
+    "first": 0.6429,
+    "five": 1.0
+   },
+   {
+    "name": "silicone",
+    "records": 8,
+    "laboratories": 5,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "lignin",
+    "records": 6,
+    "laboratories": 5,
+    "first": 0.6667,
+    "five": 0.8333
+   },
+   {
+    "name": "epoxy",
+    "records": 1,
+    "laboratories": 1,
+    "first": 1.0,
+    "five": 1.0
+   }
+  ],
+  "minerals": {
+   "spectra": 511,
+   "minerals": 39,
+   "among": 93,
+   "first": 0.2295,
+   "five": 0.434,
+   "pattern": {
+    "cases": 71,
+    "minerals": 11,
+    "first_alone": 0.2224,
+    "five_alone": 0.3507,
+    "first": 0.3052,
+    "five": 0.3848
+   }
+  }
+ },
+ "raman": {
+  "records": 1523,
+  "laboratories": 14,
+  "first": 0.8831,
+  "five": 0.9698,
+  "named": 0.3487,
+  "right_when_named": 0.9774,
+  "average_laboratory": 0.927,
+  "unknown": 1234,
+  "unknown_named": 0.0883,
+  "same_records": 1523,
+  "first_same": 0.8831,
+  "first_full": 0.9153,
+  "named_same": 0.3487,
+  "named_full": 0.6559,
+  "materials": [
+   {
+    "name": "PE",
+    "records": 325,
+    "laboratories": 6,
+    "first": 0.8585,
+    "five": 0.9877
+   },
+   {
+    "name": "PS",
+    "records": 233,
+    "laboratories": 7,
+    "first": 0.927,
+    "five": 1.0
+   },
+   {
+    "name": "PVC",
+    "records": 221,
+    "laboratories": 4,
+    "first": 0.9412,
+    "five": 0.9864
+   },
+   {
+    "name": "PMMA",
+    "records": 206,
+    "laboratories": 4,
+    "first": 0.9612,
+    "five": 1.0
+   },
+   {
+    "name": "PTFE",
+    "records": 202,
+    "laboratories": 2,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "PP",
+    "records": 135,
+    "laboratories": 6,
+    "first": 0.5704,
+    "five": 0.7926
+   },
+   {
+    "name": "PET",
+    "records": 91,
+    "laboratories": 5,
+    "first": 0.7033,
+    "five": 0.8901
+   },
+   {
+    "name": "silicon carbide",
+    "records": 19,
+    "laboratories": 2,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "PLA",
+    "records": 19,
+    "laboratories": 1,
+    "first": 0.8947,
+    "five": 0.9474
+   },
+   {
+    "name": "PA",
+    "records": 17,
+    "laboratories": 2,
+    "first": 0.9412,
+    "five": 1.0
+   },
+   {
+    "name": "ABS",
+    "records": 13,
+    "laboratories": 2,
+    "first": 0.9231,
+    "five": 1.0
+   },
+   {
+    "name": "diamond",
+    "records": 13,
+    "laboratories": 1,
+    "first": 0.9231,
+    "five": 1.0
+   },
+   {
+    "name": "PU",
+    "records": 12,
+    "laboratories": 1,
+    "first": 0.6667,
+    "five": 1.0
+   },
+   {
+    "name": "PC",
+    "records": 11,
+    "laboratories": 2,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "silicate glass",
+    "records": 3,
+    "laboratories": 1,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "quartz",
+    "records": 2,
+    "laboratories": 1,
+    "first": 1.0,
+    "five": 1.0
+   },
+   {
+    "name": "hard carbon",
+    "records": 1,
+    "laboratories": 1,
+    "first": 1.0,
+    "five": 1.0
+   }
+  ],
+  "minerals": {
+   "spectra": 455,
+   "minerals": 86,
+   "among": 496,
+   "first": 0.6789,
+   "five": 0.8264,
+   "pattern": {
+    "cases": 94,
+    "minerals": 21,
+    "first_alone": 0.6192,
+    "five_alone": 0.8241,
+    "first": 0.6966,
+    "five": 0.8643
+   }
+  }
+ },
+ "together": {
+  "materials": 11.0,
+  "cases": 2200.0,
+  "infrared": 0.9605,
+  "raman": 0.8091,
+  "together": 0.985,
+  "five": 0.9918,
+  "named": 0.9527,
+  "right_when_named": 0.9909,
+  "conflict": 0.0241
+ },
+ "xrd": {
+  "lines": {
+   "patterns": 201,
+   "first": 0.5224,
+   "five": 0.6468,
+   "named": 0,
+   "right": 0
+  },
+  "elements": {
+   "patterns": 201,
+   "first": 0.6866,
+   "five": 0.806,
+   "named": 93,
+   "right": 89
+  }
+ }
+}
