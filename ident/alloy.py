@@ -495,7 +495,7 @@ def identify(x, y, lam=1.5418, elements=None, probe="X-ray", composition=None, l
     out["special"] = [] if out["shape_memory"] else special.find(x, y, lam, probe, P, out, L, elements, library)
     main = next((q for q in out["special"] if q["kind"] != "omega"), None)
     if main and not (main["kind"] == "compound" and not main.get("beside") and main["share"] < fit[0]["share"]):      # simple structures that stand in for it are withdrawn
-        out.update(answer="ABSTAIN", reason=f"it is mostly {main['name']}" + (f", with {' and '.join(main['beside'])}" if main.get("beside") else "") + ", which is none of the simple metal structures")
+        out.update(answer="ABSTAIN", reason=f"it is mostly {main['name']}" + (f", with {' and '.join(main['beside'])}" if main.get("beside") else "") + ", which is not a simple fcc, bcc or hcp metal")
     return out
 
 
