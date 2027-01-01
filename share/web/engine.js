@@ -253,7 +253,7 @@ function reweigh(P, classes, n, z) {
 // ---------------------------------------------------------------- one spectral channel: channels.py, names.py and Identifier.channel
 const elementsOf = f => new Set((String(f).match(/[A-Z][a-z]?/g) || []));
 function unpack(meta, buffer) {
-  const T = { float32: Float32Array, uint8: Uint8Array, uint16: Uint16Array }, out = {};
+  const T = { float32: Float32Array, uint8: Uint8Array, uint16: Uint16Array, int16: Int16Array, int32: Int32Array }, out = {};
   for (const [k, v] of Object.entries(meta.pack.arrays)) out[k] = { shape: v.shape, data: new T[v.type](buffer, v.at, v.shape.reduce((a, b) => a * b, 1)) };
   return out;
 }
@@ -399,6 +399,216 @@ class Diffraction {
   lines(k, e = 0) { const out = []; for (let j = this.start[k]; j < this.start[k + 1]; j++) out.push([2 * Math.asin(Math.min(1, Math.sin(this.t[j] * rad / 2) / (1 + e))) / rad, this.i[j]]); return out; }
 }
 
+// ---------------------------------------------------------------- DSC and TGA: thermal.py and share/thermal.py
+const GRID = Array.from({ length: 361 }, (_, i) => i - 60), TG = Array.from({ length: 121 }, (_, i) => 60 + 4 * i), trapezoid = (y, x, a, b) => { let s = 0; for (let i = a; i < b; i++) s += (y[i] + y[i + 1]) / 2 * (x[i + 1] - x[i]); return s; };
+/** scipy's find_peaks with prominences and widths at half prominence. */
+function tops(y) {
+  return findPeaks(y, { prominence: -Infinity }).map(k => {
+    let a = y[k], b = y[k], l = k, r = k;
+    for (let j = k; j >= 0 && y[j] <= y[k]; j--) if (y[j] < a) { a = y[j]; l = j; }
+    for (let j = k; j < y.length && y[j] <= y[k]; j++) if (y[j] < b) { b = y[j]; r = j; }
+    const p = y[k] - Math.max(a, b), h = y[k] - p / 2; let i = k, j = k;
+    while (l < i && h < y[i]) i--; while (j < r && h < y[j]) j++;
+    return { k, p, w: j - (y[j] < h ? (h - y[j]) / (y[j - 1] - y[j]) : 0) - i - (y[i] < h ? (h - y[i]) / (y[i + 1] - y[i]) : 0) };
+  });
+}
+function rampBaseline(y) {
+  const n = y.length; let w = new Float64Array(n).fill(1), z = y, lo = Infinity, hi = -Infinity; for (const v of y) { lo = Math.min(lo, v); hi = Math.max(hi, v); }
+  for (let it = 0; it < 30; it++) { z = penta(3e5, w, y.map((v, i) => v * w[i])); const r = y.map((v, i) => v - z[i]), s = Math.max(1.4826 * median(r.map(Math.abs)), 1e-4 * (hi - lo), 1e-12); w = r.map(v => 1 / (1 + (v / (2 * s)) ** 2) ** 2 + 1e-6); }
+  return z;
+}
+function largest(s, floor) {
+  const q = tops(s).filter(t => s[t.k] >= floor && t.p >= floor && t.w >= 1.5); if (!q.length) return null;
+  const b = q.reduce((a, t) => t.p > a.p ? t : a), k = b.k, low = .02 * s[k]; let lo = k, hi = k;
+  while (lo > 0 && s[lo] > low) lo--; while (hi < s.length - 1 && s[hi] > low) hi++;
+  return { k, w: b.w, lo, hi, n: q.filter(t => t.p > .15 * b.p).length };
+}
+/** One ramp: the last heating of a heat, cool, heat file, or the whole of a file with a single ramp. */
+function ramp(x, y) {
+  const n = x.length, s = gaussian(x, Math.max(1, Math.min(20, n / 300))), part = []; let a = 0, up = 0;
+  for (let i = 1; i < n; i++) { const d = s[i] - s[a]; if (!up && Math.abs(d) > 2) up = Math.sign(d); if (!up) continue; let far = part.far ?? a; if (up * (s[i] - s[far]) > 0) far = i; part.far = far; if (up * (s[far] - s[i]) > 5) { part.push([a, far, up]); a = far; up = -up; part.far = i; } }
+  part.push([a, n - 1, up || 1]);
+  const long = part.filter(([a, b]) => Math.abs(x[b] - x[a]) >= 60), hot = long.filter(p => p[2] > 0), one = part.length === 1 || !long.length ? null : hot[hot.length - 1] || long[long.length - 1];
+  return one ? { x: x.slice(one[0], one[1] + 1), y: y.slice(one[0], one[1] + 1), parts: long.length } : { x, y, parts: 1 };
+}
+function processDSC(x, y, exo = 'auto') {
+  const cooling = median(steps(x)) < 0, o = argsort(x).filter(i => isFinite(x[i]) && isFinite(y[i]));
+  if (o.length < 30) throw Error('Fewer than 30 points.');
+  x = Float64Array.from(o, i => x[i]); y = Float64Array.from(o, i => y[i]);
+  const native = Math.max(median(steps(x)), 1e-3), all = interp(GRID, x, native < .7 ? gaussian(y, .5 / native) : y), a = x[0] + (cooling ? 0 : 4), b = x[x.length - 1] - (cooling ? 4 : 0), k = GRID.map((_, i) => i).filter(i => GRID[i] >= a && GRID[i] <= b);
+  if (k.length < 25) throw Error('The curve covers under 25 degrees between −60 and 300 °C.');
+  const t = k.map(i => GRID[i]), v = Float64Array.from(k, i => all[i]), z = rampBaseline(v); let r = v.map((q, i) => q - z[i]), sign;
+  if (exo === 'up' || exo === 'down') sign = exo === 'up' ? -1 : 1;
+  else {
+    const g = gaussian(r, 1), m = g.map(Math.abs), top = Math.max(...m), at = m.indexOf(top);
+    if (cooling) sign = g[at] > 0 ? -1 : 1; else { const p = tops(m).filter(q => q.p >= .35 * top && q.w >= 2); sign = g[p.length ? p[p.length - 1].k : at] > 0 ? 1 : -1; }
+  }
+  if (cooling) sign = -sign;
+  r = r.map(q => q * sign);
+  const s = gaussian(r, 1), high = Math.max(...s.map(Math.abs)), floor = Math.max(8 * (1.4826 * median(steps(r).map(Math.abs)) + 1e-12), .05 * high), up = largest(s, floor), q = [NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN], read = [];
+  const area = (s, p) => trapezoid(s, t, p.lo, p.hi);
+  if (up) { q[0] = t[up.k]; q[1] = up.w; q[7] = up.n; read.push({ name: cooling ? 'Crystallisation peak' : 'Melting peak', value: t[up.k], unit: '°C' }); }
+  if (!cooling) { const neg = s.map(v => -v), dn = largest(neg, floor); if (dn && up && dn.k < up.k) { q[2] = t[dn.k]; q[3] = area(neg, dn) / Math.max(area(s, up), 1e-9); read.push({ name: 'Cold crystallisation', value: t[dn.k], unit: '°C' }); } }
+  const full = new Float64Array(361), most = Math.max(...r.map(Math.abs), 1e-12), M = new Uint8Array(361); k.forEach((i, j) => { full[i] = s[j] / most; M[i] = 1; });
+  const X = Float32Array.from(gaussian(full, 6)), z6 = Array.from({ length: 60 }, (_, i) => sum(X.subarray(6 * i, 6 * i + 6)) / 6), none = new Array(60).fill(0);
+  return { X, M, cool: cooling, Z: [...q, +cooling, ...(cooling ? none : z6), ...(cooling ? z6 : none)], read, curve: full, melting: cooling || !up ? null : t[up.k] };
+}
+function processTGA(x, y) {
+  let o = [...x.keys()].filter(i => isFinite(x[i]) && isFinite(y[i])); for (let j = 1; j < o.length; j++) if (x[o[j]] - x[o[j - 1]] < -50) { o = o.slice(0, j); break; }
+  o.sort((i, j) => x[i] - x[j] || i - j); x = Float64Array.from(o, i => x[i]); y = Float64Array.from(o, i => y[i]); const n = x.length;
+  if (n < 50 || x[0] > 100 || x[n - 1] < 500) throw Error('The curve has to run from below 100 to above 500 °C.');
+  const native = Math.max(median(steps(x)), 1e-3); let w = interp(TG, x, native < 4 ? gaussian(y, 2 / native) : y); w = w.map(v => v / w[0]);
+  const G = TG.length, rate = w.map((_, i) => Math.max(0, -(i === 0 ? w[1] - w[0] : i === G - 1 ? w[i] - w[i - 1] : (w[i + 1] - w[i - 1]) / 2) / 4)), low = w.slice(); for (let i = 1; i < G; i++) low[i] = Math.min(low[i], low[i - 1]);
+  const at = q => Math.min(...w) < q ? interp([-q], low.map(v => -v), TG)[0] : NaN, last = Math.min(x[n - 1], 600), end = interp([last], x, y)[0] / interp([TG[0]], x, y)[0], fast = TG[rate.indexOf(Math.max(...rate))], t95 = at(.95), t50 = at(.5), r = gaussian(rate, 3), top = Math.max(...r), m = sum(w) / G;
+  return { X: Float32Array.from([...w.map(v => v - m), ...r.map(v => v / top)]), M: new Uint8Array(2 * G).fill(1), Z: [t95, t50, fast, end], curve: w, rate: r.map(v => v / top),
+    read: [['5 % lost', t95, '°C'], ['50 % lost', t50, '°C'], ['Fastest loss', fast, '°C'], [`Left at ${Math.round(last)} °C`, 100 * end, '%']].filter(v => isFinite(v[1])).map(([name, value, unit]) => ({ name, value, unit })) };
+}
+/** Which grade the melting peak is consistent with: thermal.grade. */
+function gradeOf(name, tm) {
+  if (tm === null || tm === undefined) return '';
+  return name === 'PE' ? tm < 126 ? 'LDPE or LLDPE' : tm > 129 ? 'HDPE' : '' : name === 'PA' ? tm >= 192 && tm <= 230 ? 'nylon 6' : tm >= 248 && tm <= 270 ? 'nylon 66' : '' : name === 'PET' ? tm >= 218 && tm <= 230 ? 'PBT' : tm >= 238 && tm <= 262 ? 'PET' : '' : '';
+}
+class Thermal {
+  constructor(meta, buffer) {
+    this.m = meta; const p = this.p = unpack(meta, buffer), [n, L] = p.X.shape; this.n = n; this.L = L; this.cuts = meta.channel === 'dsc' ? [0, L] : [0, L / 2, L];
+    const F = Float32Array.from(p.X.data, (v, i) => v * p.scale.data[i / L | 0]), E = new Uint8Array(n * L).fill(1);
+    if (p.M) { const w = p.M.shape[1]; for (let r = 0; r < n; r++) for (let i = 0; i < L; i++) E[r * L + i] = p.M.data[r * w + (i >> 3)] >> (7 - (i & 7)) & 1; }
+    this.lib = { F, E };
+  }
+  prepare(x, y, o = {}) { if (this.m.channel === 'tga') return processTGA(x, y); const r = ramp(x, y); return { ...processDSC(r.x, r.y, o.exo), parts: r.parts }; }
+  model(Z) {
+    const { feature, threshold, right, share, tree } = this.p, K = share.shape[1], out = new Float64Array(K), q = Float32Array.from(Z, v => isNaN(v) ? -100 : v), T = tree.data.length - 1;
+    for (let t = 0; t < T; t++) { const a = tree.data[t]; let i = 0; while (feature.data[a + i] >= 0) i = q[feature.data[a + i]] <= threshold.data[a + i] ? i + 1 : right.data[a + i]; for (let c = 0; c < K; c++) out[c] += share.data[right.data[a + i] * K + c] / 65535; }
+    return Array.from(out, v => LN(Math.min(1, Math.max(v / T, 1e-3))));
+  }
+  identify(q) {
+    const { m, p } = this, cl = m.classes, A = features(q.X, q.M, this.L, this.cuts, false), { C, O } = correlate(A.F, A.E, this.lib, this.L), S = new Array(cl.length).fill(-1), at = new Array(cl.length);
+    for (let r = 0; r < this.n; r++) { const c = O[r] < m.overlap - 1e-6 ? -1 : p.cool && p.cool.data[r] !== +q.cool ? m.overlap ? -1 : 0 : C[r], k = p.taught.data[r]; if (c > S[k] || at[k] === undefined) { S[k] = c; at[k] = r; } }
+    const Pm = softmax(this.model(q.Z), m.t_model), Ps = softmax(S, m.t_search), both = Pm.map((v, i) => (v + Ps[i]) / 2), best = Pm.indexOf(Math.max(...Pm)), second = Ps.indexOf(Math.max(...Ps)), left = Pm.filter(v => 1 - v <= m.q).length, top = Math.max(...S), novel = top < m.novel, thin = m.never_named.includes(cl[best]), ok = left === 1 && !novel && !thin && best === second;
+    const why = ok ? '' : novel ? 'nothing in the library is close enough' : thin ? `it looks most like ${cl[best]}, which too few laboratories measured for it to be named` : left !== 1 ? `${left || 'several'} materials stay possible` : `the trained model says ${cl[best]} and the library search says ${cl[second]}`;
+    return { channel: m.channel, answer: ok ? cl[best] : null, why, best: cl[best], novel, top, model: Pm, search: Ps, onFile: [], read: q.read, melting: q.melting, ranked: argsort(both, true).map(i => ({ name: cl[i], p: both[i], likeness: S[i], record: at[i] })) };
+  }
+  curve(r) {
+    const X = this.lib.F.subarray(r * this.L, (r + 1) * this.L), source = this.m.sources[this.p.source.data[r]];
+    if (this.m.channel === 'tga') { const k = this.p.size.data[r]; return { curve: Array.from(X.subarray(0, this.L / 2), v => 1 + (v - X[0]) * k), source }; }
+    return { curve: Array.from(X), M: this.lib.E.subarray(r * this.L, (r + 1) * this.L), source };
+  }
+}
+
+// ---------------------------------------------------------------- telling a file's technique, and the right columns of a DSC or TGA export
+const TEMPERATURE = /temp|°\s*c|\bdeg|\bt[srp]?\b\s*[\/(\[]|\bt[srp]\b/i, SIGNAL = { dsc: /heat ?flow|\bdsc\b|m?w\s*[\/·]\s*m?g|\bm?w\b|µv|uv\/mg|\bhf\b/i, tga: /weight|\bmass\b|\btga?\b|\bwt\b/i };
+/** Temperature and signal of a DSC or TGA export. Instruments write time, temperature and several signals: the header says which is which; without one the first two columns count. */
+function readThermal(text, kind, name = '') {
+  if (SINGLE.test(name) || /^PK\x03\x04|^%PDF|^\x89PNG|^\xd0\xcf/.test(text) || (text.slice(0, 4000).match(/[\x00-\x08\x0e-\x1f\ufffd]/g) || []).length > 20) throw Error('This is not a text file. Export the curve as .txt or .csv, with temperature and signal in columns.');
+  const comma = /\d,\d+\s*[;\t]|^\s*[-+\d]\d*(,\d+)?[;\t ]\s*[-+]?\d+,\d+\s*$/m.test(text), lines = text.split(/\r\n|\r|\n/), rows = [], head = [];
+  for (const l of lines) { const q = comma ? l.replace(/,/g, '.') : l, v = q.match(NUMBER); if (v && v.length >= 2 && !/[A-DF-Za-df-z°%]/.test(q)) rows.push(v.map(Number)); else if (!rows.length && l.trim()) head.push(l); }
+  const wide = median(rows.slice(0, 200).map(r => r.length)); let a = 0, b = 1, kelvin = false;
+  const cells = l => { const c = [/\t/, /;/, /,/, /\s{2,}/].map(d => l.trim().split(d).map(v => v.trim())).find(c => c.length === wide); return c || (l.trim().split(/\s+/).length === wide ? l.trim().split(/\s+/) : null); };
+  const named = head.map(cells).filter(Boolean).slice(-3), c = Array.from({ length: wide }, (_, i) => named.map(v => v[i]).join(' ')), t = c.findIndex(v => TEMPERATURE.test(v) && !/time|flow|weight|mass/i.test(v));       // names and units can stand in two lines
+  if (t >= 0) { const s = c.findIndex((v, i) => i !== t && SIGNAL[kind].test(v) && !/deriv|dtg|\/\s*(°c|min|k)\b|integr/i.test(v)); a = t; kelvin = /[\[(\/]\s*K\s*[\])]?\s*$|\sK$/.test(c[t]); b = s >= 0 ? s : t === 0 ? 1 : 0; }
+  const x = [], y = []; for (const r of rows) if (r.length > Math.max(a, b)) { x.push(r[a] - (kelvin ? 273.15 : 0)); y.push(r[b]); }
+  if (x.length < 30) throw Error(`Only ${x.length} rows with a temperature and a signal were found, and at least 30 are needed.`);
+  return { x, y, header: head.join('\n') };
+}
+/** How much one step differs from the next: peaks stand at random places, an instrument's axis does not. */
+const rough = d => { const g = d.filter(v => v > 0), r = []; for (let i = 1; i < g.length; i++) r.push(Math.abs(LN(g[i] / g[i - 1]))); return r.length ? median(r) : 0; };
+/** The technique of a file that was dropped without saying: what the header and the name state, then the shape of the numbers. */
+function sniff(text, name) {
+  if (SINGLE.test(name) || /^\s*##TITLE=/i.test(text)) return null;
+  if (/BEGIN IONS|^\s*num ?peaks\s*[:=]|^PK\$PEAK/im.test(text)) return 'mass';
+  let t; try { t = readText(text, name); } catch (e) { try { if (/^[\s\d.,;eE+-]*$/.test(text.replace(/^.*[A-Za-z].*$/gm, '')) && readPeaks(text, name).x.length >= 3) return 'mass'; } catch { /* not a list of peaks either */ } return null; }
+  const top = text.slice(0, 6000).split(/\r\n|\r|\n/).filter(l => /[A-Za-z]{2}|°/.test(l)).join(' '), s = ' ' + top + ' ' + name.replace(/[_.-]/g, ' ') + ' ', n = t.x.length;
+  if (/\bm\/z\b|\bms ?ms\b|\bms2\b|mass spec/i.test(s)) return 'mass';
+  if (/\braman\b|cm-1|cm\^-1|cm⁻¹|wavenumber|2 ?theta|2θ/i.test(s)) return null;
+  const dsc = /heat ?flow|\bdsc\b|m?W\s*\/\s*m?g/i.test(s), tga = /\btga?\b|\bweight\b|\bmass\b.{0,12}%/i.test(s); if (dsc || tga) return dsc ? 'dsc' : 'tga';
+  const g = steps(Float64Array.from(t.x)), lo = Math.min(...[t.x[0], t.x[n - 1]]), hi = Math.max(t.x[0], t.x[n - 1]), d = g.map(Math.abs);
+  if (n < 2000 && g.every(v => v >= 0) && rough(d) > .35 && hi < 3000) return 'mass';
+  const down = steps(Float64Array.from(t.y)), fall = down.filter(v => v <= 1e-3 * Math.abs(t.y[0])).length / down.length;
+  if (lo < 110 && hi > 450 && hi < 1300 && g[0] > 0 && fall > .97 && t.y[n - 1] < .99 * t.y[0]) return 'tga';
+  return (lo < -5 && hi < 500) || (lo < 80 && hi > 180 && hi <= 420) ? 'dsc' : null;
+}
+
+// ---------------------------------------------------------------- mass spectra: molecules.py
+/** The peak list of a mass spectrum: two columns, or the first spectrum of an MGF, MSP or MassBank file, with the precursor and polarity the file states. */
+function readPeaks(text, name = '') {
+  if (/^PK\x03\x04|^%PDF|^\x89PNG|^\xd0\xcf/.test(text) || (text.slice(0, 4000).match(/[\x00-\x08\x0e-\x1f\ufffd]/g) || []).length > 20 || /<(mzML|mzXML|indexedmzML)/i.test(text.slice(0, 2000))) throw Error('Export the one spectrum as a list of m/z and intensity, or as MGF or MSP.');
+  const mgf = /BEGIN IONS/i.test(text); let t = mgf ? text.split(/BEGIN IONS/i)[1].split(/END IONS/i)[0] : text;
+  const msp = /^\s*num ?peaks\s*[:=]/im.test(t), bank = /^PK\$PEAK/m.test(t), many = mgf ? text.split(/BEGIN IONS/i).length - 1 : msp ? t.match(/^\s*num ?peaks\s*[:=]/gim).length : 1;
+  const find = r => (t.match(r) || [])[1], head = msp && !mgf ? t.split(/^\s*num ?peaks\s*[:=].*$/im)[0] : t;
+  const precursor = +(head.match(/^\s*(?:PEPMASS|PRECURSOR_?MZ|PRECURSORMZ|MS\$FOCUSED_ION:\s*PRECURSOR_M\/Z|PARENT_?MASS|PRECURSOR M\/Z)\s*[:=]?\s*([\d.]+)/im) || [])[1] || null;
+  const mode = head.match(/^\s*(?:ION_?MODE|IONMODE|POLARITY|CHARGE|AC\$MASS_SPECTROMETRY:\s*ION_MODE)\s*[:=]?\s*(\S+)/im)?.[1] || '', negative = /^n|-$|^-/i.test(mode) ? true : /^p|\+|^\d/i.test(mode) ? false : null;
+  if (bank) t = t.split(/^PK\$PEAK.*$/m)[1].split('//')[0]; else if (msp) { t = t.split(/^\s*num ?peaks\s*[:=].*$/im)[1]; t = t.split(/\n\s*\n/)[0]; }
+  const comma = !msp && !mgf && !bank && /\d,\d+\s*[;\t]/.test(t), x = [], y = [];
+  for (let l of t.split(/\r\n|\r|\n/)) { if (comma) l = l.replace(/,/g, '.'); for (const c of msp ? l.replace(/"[^"]*"/g, '').split(';') : [l]) { const v = c.match(NUMBER); if (!v || v.length < 2 || /[A-DF-Za-df-z]{2}|=/.test(c)) continue; if (+v[0] > 0 && +v[1] > 0) { x.push(+v[0]); y.push(+v[1]); } } }
+  if (x.length < 2) throw Error('No peak list was found. The m/z goes in the first column and the intensity in the second.');
+  if (x.length > 20000) throw Error('This looks like a profile spectrum. Export it as centroids: one m/z and one intensity per peak.');
+  return { x, y, precursor, negative, many, rough: x.every(v => Math.abs(v * 10 - Math.round(v * 10)) < 1e-6), ei: /electron|^\s*(?:MS_LEVEL|IONIZATION).*\bEI\b|\bEI-|GC-MS/im.test(head + name) };
+}
+function cleanPeaks(x, y, keep) {
+  let top = 0; for (const v of y) top = Math.max(top, v); let o = [...x.keys()].filter(i => y[i] >= .002 * top);
+  if (o.length > keep) { const least = Float64Array.from(y).sort()[y.length - keep]; o = o.filter(i => y[i] >= least); }
+  o.sort((a, b) => x[a] - x[b] || a - b); const t = sum(o.map(i => y[i])); return { x: Float64Array.from(o, i => x[i]), y: Float64Array.from(o, i => y[i] / t) };
+}
+const H = v => v > 0 ? -v * LN(v) : 0;
+/** cosine, weighted cosine, entropy similarity, share of the sample explained, share of the reference explained, peaks matched */
+function alike(qx, qy, X, Y, s, e, rough, a, b) {
+  let ent = 0, wq = 0, wl = 0, en = 0, dot = 0, wd = 0, eq = 0, el = 0, n = 0, both = 0, i = 0, j = s; const N = qx.length;
+  for (let k = 0; k < N; k++) { ent += H(qy[k]); wq += qx[k] ** (2 * a) * qy[k] ** (2 * b); } for (let k = s; k < e; k++) { en += H(Y[k]); wl += X[k] ** (2 * a) * Y[k] ** (2 * b); }
+  while (i < N && j < e) {
+    const tol = rough ? .4 : Math.max(.01, 2e-5 * qx[i]), d = X[j] - qx[i];
+    if (d < -tol) j++; else if (d > tol) i++;
+    else { if (j + 1 < e && Math.abs(X[j + 1] - qx[i]) < Math.abs(d)) { j++; continue; } dot += Math.sqrt(qy[i] * Y[j]); wd += (qx[i] * X[j]) ** a * (qy[i] * Y[j]) ** b; eq += qy[i]; el += Y[j]; n++; both += H((qy[i] + Y[j]) / 2) - H(qy[i] / 2) - H(Y[j] / 2); i++; j++; }
+  }
+  const mix = .5 * (ent + en) + LN(2) + both; return [dot, wd / Math.sqrt(wq * wl) || 0, 1 - (2 * mix - ent - en) / LN(4), eq, el, n];
+}
+class Shard {
+  constructor(buffer, peaks = true) {
+    const n = Number(new DataView(buffer).getBigUint64(0, true)), m = JSON.parse(new TextDecoder().decode(new Uint8Array(buffer, 8, n))), T = { uint32: Uint32Array, float64: Float64Array, uint16: Uint16Array, uint8: Uint8Array }, p = {}; this.molecules = m.molecules;
+    for (const [k, v] of Object.entries(m.arrays)) p[k] = new T[v.type](buffer, 8 + n + v.at, v.shape[0]);
+    this.p = p; this.n = p.n.length; this.start = new Uint32Array(this.n + 1); for (let i = 0; i < this.n; i++) this.start[i + 1] = this.start[i] + p.n[i];
+    this.X = Float64Array.from(p.peaks, v => (v >>> 10) / 1000); this.Y = Float64Array.from(p.peaks, v => ((v & 1023) / 1023) ** 2);
+    for (let i = 0; i < this.n; i++) { let t = 0; for (let j = this.start[i]; j < this.start[i + 1]; j++) t += this.Y[j]; for (let j = this.start[i]; j < this.start[i + 1]; j++) this.Y[j] /= t; }
+  }
+  peaks(i) { return { x: this.X.subarray(this.start[i], this.start[i + 1]), y: this.Y.subarray(this.start[i], this.start[i + 1]) }; }
+}
+/** The library is in files of neighbouring precursor masses. load(name) brings one: only those that can match are asked for. */
+class Mass {
+  constructor(meta, load) { this.m = meta; this.load = load; this.kept = {}; }
+  file(name) { return this.kept[name] ||= Promise.resolve(this.load(name)).then(b => new Shard(b)).catch(e => { delete this.kept[name]; throw e; }); }
+  need(q) { return q.ei ? [this.m.ei] : this.m.files.filter(f => f.negative === !!q.negative && f.hi >= q.precursor - .5 && f.lo <= q.precursor + .5); }
+  prepare(x, y) { return cleanPeaks(x, y, this.m.peaks); }
+  async identify(p, q) {
+    if (!q.ei && !(q.precursor > 0)) return { channel: 'mass', answer: null, why: 'enter the precursor m/z', ranked: [], missing: true };
+    const S = await Promise.all(this.need(q).map(f => this.file(f.file)));
+    return q.ei ? this.electron(p, S[0]) : this.tandem(p, q, S);
+  }
+  electron(p, S) {
+    const best = new Map(); for (let i = 0; i < S.n; i++) { const s = alike(p.x, p.y, S.X, S.Y, S.start[i], S.start[i + 1], true, 1.3, .53)[1], k = S.p.molecule[i]; if (!best.has(k) || s > best.get(k).s) best.set(k, { s, i }); }
+    return { channel: 'mass', ei: true, answer: null, why: 'GC-MS gives a shortlist only', ranked: [...best].sort((a, b) => b[1].s - a[1].s).slice(0, 20).map(([k, b]) => ({ name: S.molecules[k][0], formula: S.molecules[k][1], score: b.s, S, row: b.i, credit: this.m.ei.credits[S.p.credit[b.i]] })) };
+  }
+  tandem(p, q, S) {
+    const P = q.precursor, by = new Map(), mine = [...p.x.keys()].filter(i => p.x[i] <= P - 1.5), share = sum(mine.map(i => p.y[i])), bx = mine.map(i => p.x[i]), yb = mine.map(i => p.y[i] / share), none = [0, 0, 0, 0, 0, 0];
+    for (const s of S) for (let i = 0; i < s.n; i++) {
+      const low = s.p.flag[i] & 1, off = Math.abs(s.p.precursor[i] - P); if (!(off <= (q.rough || low ? .5 : Math.max(.01, 1e-5 * P)))) continue;
+      const a = s.start[i], e = s.start[i + 1], rough = !!(q.rough || low), f = alike(p.x, p.y, s.X, s.Y, a, e, rough, .5, .5); let end = a, t = 0; while (end < e && s.X[end] <= s.p.precursor[i] - 1.5) t += s.Y[end++];
+      const g = bx.length && end > a ? alike(bx, yb, s.X.subarray(a, end), s.Y.subarray(a, end).map(v => v / t), 0, end - a, rough, .5, .5) : bx.length ? alike(bx, yb, s.X, s.Y, a, a, rough, .5, .5) : none, m = s.molecules[s.p.molecule[i]], r = { s, i, m, f, g, off, each: f[0] + f[2] + g[0] + g[2] };
+      by.has(m[3]) ? by.get(m[3]).push(r) : by.set(m[3], [r]);
+    }
+    const all = [...by.keys()].sort().map(k => { const r = by.get(k), b = [r => r.f[0], r => r.f[2], r => r.g[0], r => r.g[2], r => r.g[5]].map(v => r.reduce((a, c) => Math.max(a, v(c)), -1)); return { r, b, total: b[0] + b[1] + b[2] + b[3] }; });
+    if (!all.length) return { channel: 'mass', answer: null, why: 'no molecule on file has this precursor mass', ranked: [], none: true };
+    const o = argsort(all.map(a => a.total), true).slice(0, 20).map(i => all[i]), most = Math.max(...all.map(a => a.total)), col = [0, 1, 2, 3, 4].map(h => all.map(a => a.b[h]).sort((a, b) => b - a)); o.forEach(c => { c.r.sort((a, b) => b.each - a.each); });
+    const each = o.map(c => c.r[0].each), rank = argsort(each, true), labs = o.map(c => c.r[0].m[4]), first = rank[0], second = rank.length > 1 ? rank[1] : first, entropy = sum(p.y.map(H)), C = this.m.rerank.columns;
+    const ranked = o.map((c, j) => {
+      const { f, g, off, m, s, i } = c.r[0], three = c.r.slice(0, 3), rest = each.filter((_, k) => k !== j), v = [f[0], f[1], f[2], f[3], f[4], f[5], off, g[0], g[2], g[3], g[4], g[5]];
+      c.b.forEach((b, h) => v.push(b, b >= col[h][0] ? b - (all.length > 1 ? col[h][1] : 0) : b - col[h][0]));
+      v.push(sum(three.map(r => r.each)) / three.length, c.r.length, j, each[j], each[j] - (rest.length ? Math.max(...rest) : 0), all.length, all.filter(a => a.total > most - .3).length, p.x.length, bx.length, share, entropy, P, +!!q.rough, labs[j], j === first ? labs[second] : labs[first], m[5], m[6], m[7]);
+      return { name: m[0], formula: m[1], score: this.belief(v), S: s, row: i, credit: this.m.credits[s.p.credit[i]], features: v };
+    }).sort((a, b) => b.score - a.score);
+    const ok = ranked[0].score >= this.m.limit; return { channel: 'mass', answer: ok ? ranked[0].name : null, why: ok ? '' : 'no molecule is certain enough to be named', ranked, compared: all.length, columns: C };
+  }
+  belief(v) { let t = 0; for (const { s, v: leaf } of this.m.rerank.trees) { let i = s.length ? 0 : -1; while (i >= 0) i = v[s[i][0]] <= s[i][1] ? s[i][2] : s[i][3]; t += leaf[-1 - i]; } return 1 / (1 + Math.exp(-t)); }
+}
+
 // ---------------------------------------------------------------- two measurements of one sample
 /** Infrared and Raman: fusion.py for two channels. A channel that does not recognise the sample has no vote; two that rule each other out are a conflict, never an average. */
 function together(a, b, A, B, f) {
@@ -426,5 +636,5 @@ function withPattern(r, q, D) {
   return L.sort((a, b) => a.spectrum + a.place - b.spectrum - b.place || a.spectrum - b.spectrum);
 }
 
-root.Engine = { together, withPattern,  readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
+root.Engine = { together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
 })(typeof globalThis !== 'undefined' ? globalThis : window);

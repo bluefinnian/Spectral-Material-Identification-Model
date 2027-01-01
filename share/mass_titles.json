@@ -1,0 +1,52 @@
+{
+ "massbank": {
+  "title": "MassBank Europe",
+  "url": "https://massbank.eu/MassBank/"
+ },
+ "gnps": {
+  "title": "GNPS and MoNA spectral libraries",
+  "url": "https://gnps.ucsd.edu/ProteoSAFe/libraries.jsp"
+ },
+ "mona": {
+  "title": "MassBank of North America (MoNA)",
+  "url": "https://mona.fiehnlab.ucdavis.edu/",
+  "whole": true
+ },
+ "msnlib": {
+  "title": "MSnLib",
+  "url": "https://doi.org/10.1038/s41592-025-02813-0"
+ },
+ "eliquid_ms": {
+  "title": "Database for accurate EI-MS spectra for volatile compounds identified in e-liquids for e-cigarettes",
+  "url": "https://doi.org/10.5281/zenodo.7738079",
+  "whole": true
+ },
+ "etplib_np": {
+  "title": "ETPlib Mass spectral libraries",
+  "url": "https://doi.org/10.5281/zenodo.22960106",
+  "whole": true
+ },
+ "flavonoids_ms": {
+  "title": "An In-House MS/MS Spectral Library of Flavonoids and Prenylated Flavonoids",
+  "url": "https://doi.org/10.5281/zenodo.16762591",
+  "whole": true
+ },
+ "recetox_esi": {
+  "title": "RECETOX Exposome HR-[ESI]-MS library",
+  "url": "https://doi.org/10.5281/zenodo.6325572",
+  "whole": true,
+  "authors": "Biomarker Analytical Laboratories, RECETOX"
+ },
+ "recetox_exposome": {
+  "title": "RECETOX Exposome HR-[EI+]-MS library",
+  "url": "https://doi.org/10.5281/zenodo.14285896",
+  "whole": true,
+  "authors": "Biomarker Analytical Laboratories, RECETOX"
+ },
+ "recetox_metabolome": {
+  "title": "RECETOX Metabolome HR-[EI+]-MS library",
+  "url": "https://doi.org/10.5281/zenodo.14291323",
+  "whole": true,
+  "authors": "Biomarker Analytical Laboratories, RECETOX"
+ }
+}
