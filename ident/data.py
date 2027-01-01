@@ -86,14 +86,56 @@ def _one(a):
         return str(e)
 
 
+DRAW = None     # None for the fixed split. A number holds out other laboratories instead, see split().
+
+
+def split(channel):
+    """The grouped split of a channel. With DRAW = 5 * repeat + fold, all laboratories are dealt into five parts at random and part `fold` is held out, so every laboratory is held out once per repeat.
+    A laboratory is held out of every method together. For seeing how much a score depends on which laboratories it was measured on, never for choosing settings: the draws hold out laboratories that the settings were chosen on, and train on the ones the card is scored on."""
+    g = pd.read_csv(ROOT / "splits" / f"grouped_{channel}.csv", low_memory=False)
+    if DRAW is None:
+        return g
+    from agents.splits import NOT_A_TEST
+    lab = laboratories()
+    n = np.array(sorted(set(lab.values())))
+    part = dict(zip(np.random.default_rng([77, DRAW // 5]).permutation(n), np.arange(len(n)) % 5))
+    out = g.source_id.map(lab).map(part).eq(DRAW % 5) & ~g.source_id.isin(NOT_A_TEST)
+    return g.assign(part=np.where(out, "test", "train"))
+
+
+@functools.cache
+def laboratories():
+    """Source: name of its laboratory. Two sources are one laboratory when any of the splits puts them in one group."""
+    parent = {}
+
+    def find(a):
+        parent.setdefault(a, a)
+        while parent[a] != a:
+            a = parent[a]
+        return a
+    for c in DRAWN:
+        for s, g in pd.read_csv(ROOT / "splits" / f"grouped_{c}.csv", usecols=["source_id", "group"]).drop_duplicates().itertuples(index=False):
+            a, b = sorted((find(s), find(g)))
+            parent[b] = a
+    return {s: find(s) for s in list(parent)}
+
+
+DRAWN = ("infrared", "raman", "reflectance", "dsc_tga_polymer")
+
+
+def cache_file(channel, spec=None, g=None):
+    g = split(channel) if g is None else g
+    ids = hashlib.md5("".join(g.record_id).encode()).hexdigest()  # record ids are digests of the curves, so a new corpus version gets a new cache file
+    key = hashlib.md5(repr((channel, dataclasses.astuple(spec or SPECS[channel]), 3, ids)).encode()).hexdigest()[:10]
+    return CACHE / f"{channel}_{key}.npz"
+
+
 def load(channel, spec=None, doubts=True):
     """DataFrame (record_id, part, source, specimen, y, known) with arrays X, M. y uses the merged classes: PE grades are one class, nylons are one.
     doubts: leave out the training labels that the spectrum itself contradicts."""
     spec = spec or SPECS[channel]
-    g = pd.read_csv(ROOT / "splits" / f"grouped_{channel}.csv")
-    ids = hashlib.md5("".join(g.record_id).encode()).hexdigest()  # record ids are digests of the curves, so a new corpus version gets a new cache file
-    key = hashlib.md5(repr((channel, dataclasses.astuple(spec), 3, ids)).encode()).hexdigest()[:10]
-    f = CACHE / f"{channel}_{key}.npz"
+    g = split(channel)
+    f = cache_file(channel, spec, g)
     r = pd.read_csv(ROOT / "splits" / f"random_{channel}.csv").set_index("record_id").part
     g["random_part"] = g.record_id.map(r)
     if f.exists():

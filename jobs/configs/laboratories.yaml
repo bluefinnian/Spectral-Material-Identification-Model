@@ -1,0 +1,8 @@
+# The same training with other laboratories held out in every run: seeds 0 to 4 hold out every laboratory once, 5 to 9 once more, and so on. Shows how far a score depends on the laboratories it was measured on.
+# TGA is not here: it already leaves every source out in turn.
+task: evaluate
+tag: [laboratories]
+channels: [infrared, raman, reflectance, dsc]
+draws: true
+withheld: false
+fusion: true

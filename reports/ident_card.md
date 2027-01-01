@@ -398,6 +398,21 @@ The same training repeated with five seeds on the held-out sources, lowest to hi
 - **The rule that both must agree is what holds.** Alone, the infrared model is right on 92 to 94 % of its answers. With the search as a second opinion it is right on 99 % with every random start, in Raman too.
 - Differences of about 2 points between infrared or Raman models are the random start, not progress. DSC and TGA move by less than 1 point.
 
+### Other laboratories held out
+
+The scores in this card come from one fixed set of held-out laboratories. To see what that choice does, all laboratories were dealt into five parts at random, each part was held out once, and this was repeated four times, 20 runs in all (`results/laboratory_draws.csv`, corpus version 7). For infrared and Raman only the library search was run, because it needs no training. The trained models follow on the cluster with version 8.
+
+| Channel | Method | Fixed held-out set | All laboratories, average of 4 rounds | Lowest and highest round | Lowest and highest single run |
+|---|---|---|---|---|---|
+| Infrared | library search | 78 % | **80 %** | 77 % to 81 % | 44 % to 92 % |
+| Raman | library search | 86 % | **88 %** | 87 % to 89 % | 78 % to 96 % |
+| DSC | library search | 49 % | **51 %** | 48 % to 56 % | 28 % to 70 % |
+| DSC | trained model | 75 % | **62 %** | 55 % to 65 % | 24 % to 92 % |
+
+- **Which laboratories are held out matters far more than the random start.** One run can land anywhere in the range shown. A single large laboratory can decide it.
+- **The DSC score further down is on the lucky side.** Averaged over all laboratories, the model is right about 62 % of the time, and not 75 % as on the fixed set. Infrared and Raman search come out close to their fixed set.
+- These runs also hold out laboratories that the settings were chosen on, so they show the spread and are not a fresh test.
+
 The full sweep, scored on development sources only:
 
 | Channel | Settings tried | Setting in use, dev sources | Best setting, dev sources | Best setting |

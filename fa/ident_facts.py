@@ -55,7 +55,7 @@ def listed():
 
 def tga_mix():
     """The weight-loss score hangs on one easy class when that class is most of the curves: say so, with the score without it."""
-    d = pd.read_csv(ROOT / "results/pred_tga_seed0.csv"); top, n = d.y.value_counts().index[0], d.y.value_counts().iloc[0]
+    d = pd.read_csv(ROOT / "results/pred_tga_seed0.csv"); d = d[d.known]; top, n = d.y.value_counts().index[0], d.y.value_counts().iloc[0]
     if n <= len(d) / 2:
         return ""
     r = d[d.y != top]; right = lambda c: f"{100 * (r[c] == r.y).mean():.0f} %"
@@ -77,6 +77,13 @@ def limits():
     d = pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC.csv")
     d = d[d.method == "least squares, identity unknown"]
     return [(k, a, b, None if g.limit_of_detection.isna().any() else round(100 * g.limit_of_detection.max(), 1)) for (k, a, b), g in d.groupby(["kind", "major", "minor"])]
+
+
+def limits_from():
+    """How the mixtures behind limits() were made: corpus version from the card, number of series from the table."""
+    v = re.search(r"SYNTHETIC infrared limits[^.]*?used version (\d+)", (ROOT / "reports/ident_card.md").read_text())[1]
+    n = sorted(set(pd.read_csv(ROOT / "results/ir_lod_SYNTHETIC.csv").series))
+    return f"pure spectra of corpus version {v}, {' or '.join(f'{x:,}' for x in n)} mixtures for each share and pair on each instrument"
 
 
 if __name__ == "__main__":

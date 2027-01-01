@@ -7,6 +7,7 @@ import json
 import numpy as np, pandas as pd
 
 from .channels import ALPHA_NOVEL, ALPHA_SET, Calibration, Channel, Fitted, balanced_weights, cluster_ci, cross, dev_predictions, ece, named, softmax, weighted_quantile
+from . import data
 from .data import THIN, UNSEEN
 
 METHODS = ("search", "model")
@@ -175,7 +176,9 @@ def untaught(ch, cal, seed=0):
 
 
 def run(cfg, seed, out):
+    """draws: true holds out other laboratories in every run, see data.split. The seed then sets the laboratories and the random start together."""
     keep = {}
+    data.DRAW = seed if cfg.get("draws") else None
     for c in cfg["channels"]:
         ch = Channel(c)
         res, pred, (f, cal, o) = (evaluate_small if c == "tga" else evaluate)(ch, seed)
@@ -188,9 +191,9 @@ def run(cfg, seed, out):
             withheld(ch, seed, cal=cal).to_csv(out / f"withheld_{c}_seed{seed}.csv", index=False)
     if cfg.get("fusion"):
         from . import fusion
-        e = fusion.experiment(keep, seed)
-        r = fusion.real_cases(keep, e["reliability"], e["weight"], e["limit"], e["universe"], seed)
-        r.to_csv(out / f"fusion_real_seed{seed}.csv", index=False)
+        e = fusion.experiment(keep, seed, channels=[c for c in cfg["channels"] if c != "tga"], out=out)
+        if "tga" in keep:
+            fusion.real_cases(keep, e["reliability"], e["weight"], e["limit"], e["universe"], seed).to_csv(out / f"fusion_real_seed{seed}.csv", index=False)
         e["corpus"] = corpus_version()
         (out / f"fusion_seed{seed}.json").write_text(json.dumps(clean(e), indent=1))
 
@@ -204,4 +207,4 @@ def corpus_version():
     for f in sorted((ROOT / "splits").glob("grouped_*.csv")):
         t = pd.read_csv(f, usecols=["record_id", "part"]).sort_values("record_id")
         h.update(t.to_csv(index=False).encode()); n += len(t)
-    return f"{n} split records, {h.hexdigest()[:12]}"
+    return f"{n} split records, {h.hexdigest()[:12]}" + (f", laboratories drawn again, draw {data.DRAW}" if data.DRAW is not None else "")

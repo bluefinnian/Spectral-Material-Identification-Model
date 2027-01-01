@@ -173,7 +173,7 @@ def fit_limits(cases, channels, universe, rel, weight):
     return out
 
 
-def experiment(results, seed=0, channels=("infrared", "raman", "reflectance", "dsc")):
+def experiment(results, seed=0, channels=("infrared", "raman", "reflectance", "dsc"), out=ROOT / "results"):
     """results: {channel: (Channel, Fitted, Calibration, Out, prediction table)} as evaluate() leaves them."""
     rng = np.random.default_rng(seed)
     dev, test, rel = {}, {}, {}
@@ -230,7 +230,7 @@ def experiment(results, seed=0, channels=("infrared", "raman", "reflectance", "d
         d = lambda X, Y: (lambda q: (X.hit[q].astype(float) - Y.hit[q]).mean())(Y.status != "NONE")
         versus[k] = dict(difference=d(R[full], R[(k,)]), ci=ci([d(x, y) for x, y in zip(B[full], B[(k,)])]))
     odd = pd.concat([odd_table(odd_cases(p, np.random.default_rng(seed + 3)), universe, limits, rel, weight, w) for w, p in (("development", dev), ("held out", test))])
-    odd.round(4).to_csv(ROOT / f"results/fusion_odd_seed{seed}.csv", index=False)
+    odd.round(4).to_csv(out / f"fusion_odd_seed{seed}.csv", index=False)
     return dict(universe=universe, weight=weight, limit=limits, reliability=rel, best_single_on_dev=single, fusion_minus_single=versus, table=rows, gains=gains,
                 note="Cases are assembled from different specimens of the same material, one record per channel, all from held-out sources.")
 

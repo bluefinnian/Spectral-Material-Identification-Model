@@ -19,7 +19,7 @@ from scipy.signal import find_peaks, peak_widths
 from agents.harvest import OUT, ROOT
 from agents.splits import MERGE
 
-from .data import few, label
+from .data import few, label, split
 
 T = np.arange(-60., 301.)
 AXIS = np.r_[T, T + 1000]  # second half: cooling. The offset only keeps the two apart.
@@ -224,7 +224,7 @@ def table(include_mixtures=False):
     """All polymer DSC ramps with a known class (and, on request, the filled and blended ones), preprocessed."""
     import glob
     out = []
-    g = pd.read_csv(ROOT / "splits/grouped_dsc_tga_polymer.csv").set_index("record_id")
+    g = split("dsc_tga_polymer").set_index("record_id")
     r = pd.read_csv(ROOT / "splits/random_dsc_tga_polymer.csv").set_index("record_id").part
     for f in sorted(glob.glob(str(OUT / "*.parquet"))):
         if "measurement_type" not in pq.read_schema(f).names:

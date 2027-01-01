@@ -171,6 +171,16 @@ The same training repeated with five seeds on the held-out sources, lowest to hi
 - **The rule that both must agree is what holds.** Alone, the infrared model is right on 92 to 94 % of its answers. With the search as a second opinion it is right on 99 % with every random start, in Raman too.
 - Differences of about 2 points between infrared or Raman models are the random start, not progress. DSC and TGA move by less than 1 point.
 
+### Other laboratories held out
+
+The scores in this card come from one fixed set of held-out laboratories. To see what that choice does, all laboratories were dealt into five parts at random, each part was held out once, and this was repeated four times, 20 runs in all (`results/laboratory_draws.csv`, corpus version 7). For infrared and Raman only the library search was run, because it needs no training. The trained models follow on the cluster with version 8.
+
+{{draw_table}}
+
+- **Which laboratories are held out matters far more than the random start.** One run can land anywhere in the range shown. A single large laboratory can decide it.
+- **The DSC score further down is on the lucky side.** Averaged over all laboratories, the model is right about {{draw_dsc}} of the time, and not {{draw_dsc_fixed}} as on the fixed set. Infrared and Raman search come out close to their fixed set.
+- These runs also hold out laboratories that the settings were chosen on, so they show the spread and are not a fresh test.
+
 The full sweep, scored on development sources only:
 
 {{sweep_table}}
