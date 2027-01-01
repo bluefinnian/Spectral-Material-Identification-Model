@@ -1,0 +1,313 @@
+record_id,source,y,known,first,place,named,name
+adh_ep5089_dsc:8fe683fb16b23b1a2152,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:ef03c447c4cc93fba255,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:179317fcb3502e790f24,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:fad8b204750602f6ed68,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:0ed721af0c39302a40f9,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:697919d5df4dfef2306f,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:420725bf00f79a2ce4db,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+adh_ep5089_dsc:0415b02011c39386f52a,adh_ep5089_dsc,epoxy,True,epoxy,1,False,epoxy
+cellulose_ma:3f08ad311da91a8bdc3c,cellulose_ma,cellulose,False,PE,0,False,PE
+cellulose_ma:d4a9e4ca4a54453195f3,cellulose_ma,cellulose,False,PP,0,False,PE
+dsc_microwpc:732e6f5d854d9d5f81eb,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:8f3a8e2c876cdfc07459,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:0d2148af8447ea8a14e3,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:36f2633ece22f248193f,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:023c1b59e28d872ac401,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:dd156ffc9b108d4c6c68,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:015aa6151e0d536d8446,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:c51e0d9290c5d54a6abf,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:ed1a43efd5f12edba635,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:6b5732a73806aecdeff2,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:9cdfe3e0db0b3472ff31,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:7de20e74acc7dda39c74,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:a8eeb3728c20d086b7eb,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:c4a82da763d923f0d0d0,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:b922c78ce6c1f276dbe3,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:3d256362db8103cb0c12,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:cbd9a7682611671e7965,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:fedd88b2125843357b4d,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:ebd133ba6f447c0522a7,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:1d0889f9a02beccc3414,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:25d2194d3e233937a5d0,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:5bb119a47d1730eda59b,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:7c739057a105a0450778,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:57488d935c3f5bb50a3d,dsc_microwpc,PE,True,PLA,2,False,PLA
+dsc_microwpc:d19278f66eafc7170e1e,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:7bb63741677756e0471e,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:b0b4a1b650bbd810eefe,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:f94438a5e83c00196024,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:da17e6146f9d9054ae39,dsc_microwpc,PE,True,PE,1,False,PE
+dsc_microwpc:2b66caab5fb0d1f47b66,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:7ba48e3f000703d5eb8e,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:6731914e865b2d0cdf40,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:e2c34d67721497dc3bab,dsc_microwpc,PE,True,PP,2,False,PP
+dsc_microwpc:6f83db482d912c110074,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:fe556e024fa0925307b5,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:20302acf20d35ca1f58f,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:07141e6d007d8fc075c3,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:e36945a8dd1c8f447858,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:d65a2fff7a4a2a02aad9,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_microwpc:b64b07b7aa3d0425568b,dsc_microwpc,PP,True,PP,1,False,PP
+dsc_papado3:2407fcb35c79be226f41,dsc_papado3,other polymer,False,PS,0,False,PS
+dsc_papado3:2cdc53229697e3f494ed,dsc_papado3,other polymer,False,PS,0,False,PS
+dsc_papado3:a66db605cdc0cecc40b1,dsc_papado3,other polymer,False,PS,0,False,PS
+dsc_papado3:3b7e701cae92e247006f,dsc_papado3,other polymer,False,PLA,0,False,PLA
+dsc_pet_enz:7e48b660af9da72330d2,dsc_pet_enz,PET,True,PET,1,False,PET
+dsc_pet_enz:704e7b62efae664010e9,dsc_pet_enz,PET,True,PET,1,False,PET
+dsc_pet_enz:ac7a1866d6379e7a8d9b,dsc_pet_enz,PET,True,PET,1,False,PET
+dsc_pet_enz:610b58d6956a61ddfad9,dsc_pet_enz,PET,True,PET,1,False,PET
+dsc_petpc:9bc4255bb4e5d311d214,dsc_petpc,PC,True,PLA,2,False,PLA
+dsc_petpc:87799a5f8f53ac2bf499,dsc_petpc,PC,True,PC,1,False,PC
+dsc_petpc:c762ccbd0e315843f772,dsc_petpc,PET,True,PET,1,False,PET
+dsc_petpc:989eccbaa41edbd60555,dsc_petpc,PET,True,PET,1,False,PET
+dsc_petpc:85311613014ee3e03031,dsc_petpc,other polymer,False,PA,0,False,PA
+dsc_petpc:fadb2d27463fdeed6bd9,dsc_petpc,other polymer,False,PA,0,False,PA
+dsc_pine:0f13fd76ccd2512193f7,dsc_pine,PLA,True,PLA,1,False,PLA
+dsc_pine:37ea682aeb525448b45a,dsc_pine,PLA,True,PLA,1,False,PLA
+dsc_pine:b2053ce918c461081f5d,dsc_pine,PLA,True,PLA,1,False,PLA
+dsc_pine:bffc6020acba3f90a097,dsc_pine,PLA,True,PLA,1,False,PLA
+dsc_pine:1ec06772d32bc6762010,dsc_pine,PLA,True,PLA,1,False,PLA
+dsc_pine:4946fdcb76d56bb4dd90,dsc_pine,PLA,True,PLA,1,False,PLA
+dsc_plaphsq:acf756c20ceb1a8e2a19,dsc_plaphsq,PLA,True,PLA,1,False,PLA
+dsc_plaphsq:20d55ac01c52005446e5,dsc_plaphsq,PLA,True,PLA,1,False,PLA
+dsc_plaphsq:f17ef0907ab0b8df5e4a,dsc_plaphsq,PLA,True,PLA,1,False,PLA
+dsc_rpp:880ad95c76ce1f229c8b,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:28b740a986eeab83dbdb,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:8067c016cdc83449f1e7,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:18db96dc3a7ab6d670e2,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:57be673243571a07608b,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:55a2c0e2b0ed6a9c18cf,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:a6d11d80388217cdfb6e,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:a30fc9ba4623d35d2dda,dsc_rpp,PP,True,PLA,3,False,PLA
+dsc_rpp:5eff0ae60c9f3f1a8e75,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:725822326c0d0af46d95,dsc_rpp,PP,True,PLA,3,False,PLA
+dsc_rpp:ae5f6581cefdc47e9b0c,dsc_rpp,PP,True,PLA,3,False,PLA
+dsc_rpp:9b9ce3a548e028aee8e3,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:2b90213bd64d0d5fb5ac,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:33e6dcf4bf19c52653cd,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:9c445ebcc705a523b557,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:7daf902178eefd48560d,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:1d32e75d88f91cb22c2f,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:65601a1dc83db9f358f2,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:c0adb4b190807c143f8a,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:23a8f1cf6cea5e434f78,dsc_rpp,PP,True,PP,1,False,PP
+dsc_rpp:d0241aa1e63e0434727a,dsc_rpp,PP,True,PP,1,False,PP
+dsc_sodis_pp:580eaffab4d6daee4d70,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:912a0448f560edbda838,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:8aeafe081a152f35e1eb,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:bcc70bcdfddd9a03f6a7,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:94ea9ba9b27aeb2d89e2,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:3781e4f7a4892a08bcc9,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:5cbecf762b281531f6ab,dsc_sodis_pp,PP,True,PP,1,False,PP
+dsc_sodis_pp:a50571662bbcc42ae050,dsc_sodis_pp,PP,True,PP,1,False,PP
+eva_can:b42b38d7a7bae2630178,eva_can,other polymer,False,PCL,0,False,PCL
+eva_can:f15675e1eeecccd11292,eva_can,other polymer,False,PCL,0,False,PCL
+eva_can:47c05d2e00c46bf79090,eva_can,other polymer,False,PCL,0,False,PCL
+eva_can:67079da9c8ec82901899,eva_can,other polymer,False,PCL,0,False,PCL
+eva_can:f8b029a57cb902daa98d,eva_can,other polymer,False,PLA,0,False,PLA
+eva_can:b508bfed8bb3374b6b35,eva_can,other polymer,False,PLA,0,False,PLA
+eva_can:b1364e10505a800988e8,eva_can,other polymer,False,PP,0,False,PE
+eva_can:0da4ec39379fe6e051aa,eva_can,other polymer,False,PE,0,False,PE
+eva_can:e9bfcc1da7d36d4a8574,eva_can,other polymer,False,PE,0,False,PE
+eva_can:19ccbb9c4e586296b205,eva_can,other polymer,False,PE,0,False,PE
+eva_can:21d47f04583021cbab1d,eva_can,other polymer,False,PLA,0,False,PCL
+eva_can:3cf4cbae29077fc0e358,eva_can,other polymer,False,PCL,0,False,PCL
+eva_can:b6332d50dc5b888c636e,eva_can,other polymer,False,PLA,0,False,PCL
+eva_can:71835ff8096104bac100,eva_can,other polymer,False,PCL,0,False,PCL
+eva_can:f5083d2629bd98c7986f,eva_can,other polymer,False,PLA,0,False,PLA
+eva_can:60b543408c10a66e7a13,eva_can,other polymer,False,PLA,0,False,PLA
+eva_can:5abbf4175712509947b8,eva_can,other polymer,False,PE,0,False,PE
+eva_can:d4c3a82cfa0dc61bf4c1,eva_can,other polymer,False,PE,0,False,PE
+eva_can:12c941571eca3f4996fc,eva_can,other polymer,False,PE,0,False,PE
+eva_can:6370ddf8c391c8409920,eva_can,other polymer,False,PE,0,False,PE
+exeter_filaments:022f601a80f2e13b9d8d,exeter_filaments,ABS,True,PS,12,False,PS
+exeter_filaments:b0c7a8f25615e306c59f,exeter_filaments,PA,True,PP,3,False,PP
+exeter_filaments:59e02c81edb950d37eb5,exeter_filaments,other polymer,False,PMMA,0,False,PMMA
+exeter_paek:d66b5955adeec949699d,exeter_paek,other polymer,False,epoxy,0,False,epoxy
+exeter_paek:a6c534706d3fb6da0d34,exeter_paek,other polymer,False,epoxy,0,False,epoxy
+exeter_paek:f7db3e3ad07fb885c58f,exeter_paek,other polymer,False,PMMA,0,False,PMMA
+exeter_paek:006eb37cc5775c608458,exeter_paek,other polymer,False,PA,0,False,PA
+fdm_space:d53170474bfdf541312d,fdm_space,PA,True,PET,2,False,PET
+ldpe_modifiers:1251bbaf2c5c8cbf21af,ldpe_modifiers,PE,True,PE,1,False,PE
+ldpe_modifiers:3c108b8dd911c910ce3c,ldpe_modifiers,PE,True,PE,1,False,PE
+ldpe_modifiers:0e2e7adcccc8df76a161,ldpe_modifiers,PE,True,PE,1,False,PE
+ldpe_modifiers:4ad11bc8142080256ed5,ldpe_modifiers,PE,True,PE,1,False,PE
+ldpe_modifiers:4910fecf098130b0575f,ldpe_modifiers,PE,True,PE,1,False,PE
+lignin_carbon_precursor:47c6cd57ef4931002690,lignin_carbon_precursor,other polymer,False,PMMA,0,False,PLA
+lignin_carbon_precursor:4ebeec3fe5df7cb31f80,lignin_carbon_precursor,other polymer,False,epoxy,0,False,epoxy
+pa6_pet_edmond:691dede2e94bac754d92,pa6_pet_edmond,PA,True,epoxy,5,False,epoxy
+pa6_pet_edmond:3892f6ec0f57222910b0,pa6_pet_edmond,PA,True,PLA,3,False,PA
+pa6_pet_edmond:5d1997c02aad4c95d7ad,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:3681c7e18ce847cf390c,pa6_pet_edmond,PA,True,PET,4,False,PET
+pa6_pet_edmond:0a2aad39a9e14a9dd44d,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:dbb96ee8e7d376120d45,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:075d4c4d7f904e1ce310,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:ef2f299552bae9e75efe,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:acff359a5cfb92752ef9,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:18b5fdf7751e81159794,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:f09c0a748bf82d7b16ec,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:7b5570a4f4d25da2d7ff,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:2c219b0cd30c1d3306ab,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:ca6721bd98c77a73c292,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:329829a6800dc5788002,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:763f45a2d5b225db8246,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:6ccf579f01f587fb76d2,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:f5c6ec1464720d9da12c,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:2d8b012db77ad3d0c16f,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:526e3fc4c047bd9b049a,pa6_pet_edmond,PA,True,PET,3,False,PET
+pa6_pet_edmond:51401ed2d16918ccdfc6,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:fe06f9a2210f13f9cc95,pa6_pet_edmond,PA,True,PET,4,False,PET
+pa6_pet_edmond:a3eb1eccbf8a0de2d380,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:c0c1b6db2dffa0c76b91,pa6_pet_edmond,PA,True,PET,5,False,PET
+pa6_pet_edmond:357c6da64ea2a231d7cf,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:47dd83b3e698ee8d8624,pa6_pet_edmond,PA,True,PET,6,False,PET
+pa6_pet_edmond:002e4118287805553169,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:8d46fe59d1aa0f07b0e2,pa6_pet_edmond,PA,True,PET,4,False,PET
+pa6_pet_edmond:a9b1667fffb8473a52c0,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:30b862b970c8da938785,pa6_pet_edmond,PA,True,PET,9,False,PLA
+pa6_pet_edmond:d30fb32b3502d8b5bb64,pa6_pet_edmond,PA,True,PMMA,2,False,PA
+pa6_pet_edmond:013ca4ffe33874a75889,pa6_pet_edmond,PA,True,PLA,9,False,PLA
+pa6_pet_edmond:fe75dad92c0dcdb20b74,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:04e4872a8325c1267444,pa6_pet_edmond,PA,True,PLA,8,False,PLA
+pa6_pet_edmond:0a7ff342175ff42f17f7,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:b385317b988481893e91,pa6_pet_edmond,PA,True,PET,4,False,PLA
+pa6_pet_edmond:3cc996b38a58899a9e60,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:5ae31a44c2cbe204e70e,pa6_pet_edmond,PA,True,PET,7,False,PLA
+pa6_pet_edmond:7056d4279990b397a135,pa6_pet_edmond,PA,True,PA,1,False,PA
+pa6_pet_edmond:945796950079b5eef0f8,pa6_pet_edmond,PA,True,PET,4,False,PLA
+pa6_pet_edmond:90dcb29e7a4e9d87a8f2,pa6_pet_edmond,PET,True,PA,2,False,PA
+pa6_pet_edmond:9cfec51a1abe694fb8a1,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:0f3da859ea690ad582f9,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:abfd8d2c2ffb9f754813,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:442e5031d256d807a870,pa6_pet_edmond,PET,True,PA,2,False,PET
+pa6_pet_edmond:d70a42010917784653a5,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:614ca298288802c09b45,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:b3ec039fc364ed2d7263,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:a052ae728e827ab0b2a1,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:d4103daae18c3ca187b2,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:5d688480bc4e0aa90d2e,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:555eac077a81d939a115,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:ec4105ca10a1a2d52188,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:30e37246192852f31571,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:7e5a033fbdacb96faff7,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:7a8d70acfb76303680fd,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:e9482a8fd2f52e814760,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_pet_edmond:9c8037c53f6e2719a27d,pa6_pet_edmond,PET,True,PET,1,False,PET
+pa6_tio2:c9cdaead7d18c0bf1bbe,pa6_tio2,PA,True,PA,1,False,PA
+pbt_annealed:fc3ac6d36e871076710f,pbt_annealed,other polymer,False,PA,0,False,PA
+pbt_annealed:a72b7ea78c132c2d1ce3,pbt_annealed,other polymer,False,PET,0,False,PET
+pbt_annealed:267e055e8f05978f7254,pbt_annealed,other polymer,False,PA,0,False,PA
+pbt_annealed:7cf1ea601cb938681bfd,pbt_annealed,other polymer,False,PET,0,False,PET
+pcl_clay:28a5917345f934c359e1,pcl_clay,PCL,True,PCL,1,False,PCL
+pcl_clay:948290da1a66066da44c,pcl_clay,PCL,True,PCL,1,False,PCL
+pcl_clay:1f67dcdf705906e082a5,pcl_clay,PCL,True,PCL,1,False,PCL
+pcl_clay:c164d7b28310e7976214,pcl_clay,PCL,True,PCL,1,False,PCL
+pcl_clay:9b8d0733e88eb44703a5,pcl_clay,PCL,True,PCL,1,False,PCL
+pcl_peo_peg:e9f52a4f282f25d9f1b1,pcl_peo_peg,PCL,True,PCL,1,False,PCL
+pcl_peo_peg:bb4c37a2829ef9734952,pcl_peo_peg,other polymer,False,PCL,0,False,PCL
+pcl_peo_peg:936dbce225d3467bdd40,pcl_peo_peg,other polymer,False,PCL,0,False,epoxy
+pcl_peo_peg:639387a004f2ff6b8634,pcl_peo_peg,PCL,True,PCL,1,False,PCL
+pcl_peo_peg:c59f6b7bb6030aad34c0,pcl_peo_peg,PCL,True,PCL,1,False,PCL
+pcl_peo_peg:e3261b2728621680e543,pcl_peo_peg,other polymer,False,PCL,0,False,PCL
+pcl_peo_peg:4556bd81761dd544ded3,pcl_peo_peg,other polymer,False,PCL,0,False,PCL
+pcl_peo_peg:a97a85cb541f4274eb7b,pcl_peo_peg,PCL,True,PCL,1,False,PCL
+peo_pvdfhfp:49379eab9904b9809831,peo_pvdfhfp,other polymer,False,PP,0,False,PP
+pet_textile_dsc:9c9b6ad03b294a7b8b5b,pet_textile_dsc,PET,True,PET,1,False,PET
+phbv_eva:50337c9e90030202b811,phbv_eva,other polymer,False,PMMA,0,False,PE
+phbv_eva:aedc26acefdc5dfaf23c,phbv_eva,other polymer,False,epoxy,0,False,PLA
+phbv_eva:52b6d5d5763c090a5215,phbv_eva,other polymer,False,PMMA,0,False,PE
+phbv_eva:a8164fcf73932514e2d4,phbv_eva,other polymer,False,PP,0,False,PP
+phbv_eva:32828eaf768317197810,phbv_eva,other polymer,False,PMMA,0,False,PE
+phbv_eva:1325c8741f99e643ea2c,phbv_eva,other polymer,False,PP,0,False,PP
+phbv_eva:cf66ec29c1eb47e82215,phbv_eva,other polymer,False,PET,0,False,epoxy
+phbv_eva:83d5375859a7111e1459,phbv_eva,other polymer,False,PLA,0,False,PLA
+phbv_eva:313182db067414c2679e,phbv_eva,other polymer,False,PU,0,False,PLA
+phbv_eva:89df0c99721c3808926e,phbv_eva,other polymer,False,PP,0,False,PLA
+pla_biopa:7ece47b2bad492dd3379,pla_biopa,PLA,True,PLA,1,False,PLA
+pla_biopa:dae3a9348b03bd487e93,pla_biopa,PLA,True,PLA,1,False,PLA
+pla_biopa:56851df22a91f2093d46,pla_biopa,PLA,True,PLA,1,False,PLA
+pla_biopa:c26b4cc5c9ffaabafa1a,pla_biopa,PLA,True,PLA,1,False,PLA
+pla_biopa:311b174f71d2c62927b0,pla_biopa,PLA,True,PLA,1,False,PLA
+pla_drawn:30f8913b7ca353ef8957,pla_drawn,PLA,True,PP,2,False,PLA
+pla_drawn:55dea2f4ccc1adc18227,pla_drawn,PLA,True,epoxy,2,False,epoxy
+pla_drawn:07bb4bf8e1339e0eb587,pla_drawn,PLA,True,epoxy,2,False,PLA
+pla_drawn:67d955f9cc3acf65d06f,pla_drawn,PLA,True,epoxy,2,False,epoxy
+pla_drawn:41da5eed696825ab6f56,pla_drawn,PLA,True,PLA,1,False,PLA
+pla_drawn:b3dd139ffb62820df736,pla_drawn,PLA,True,epoxy,2,False,PCL
+pla_drawn:474f964350f64c9df136,pla_drawn,PLA,True,epoxy,2,False,PCL
+pla_dsc_rates:9db3137a56238bb50468,pla_dsc_rates,PLA,True,PLA,1,False,PLA
+pla_dsc_rates:39b81469943e11041227,pla_dsc_rates,PLA,True,PLA,1,False,silicone
+pla_dsc_rates:6b77e71fc1cf012bf022,pla_dsc_rates,PLA,True,PLA,1,False,PLA
+pla_dsc_rates:fbc778387c725d8eea37,pla_dsc_rates,PLA,True,PLA,1,False,silicone
+pla_dsc_rates:edc85d97533a276c9f53,pla_dsc_rates,PLA,True,PLA,1,False,PLA
+pla_dsc_rates:4a692f92014d32002067,pla_dsc_rates,PLA,True,PP,2,False,PP
+pla_dsc_rates:031b28edcd9b5ffc18af,pla_dsc_rates,PLA,True,PP,2,False,PP
+pla_dsc_rates:6e5aaea4e0254248e88f,pla_dsc_rates,PLA,True,PP,2,False,PP
+pla_peg_smp:3975b96d70fc6c7d38da,pla_peg_smp,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:2d0d8f7b2dfaf65eb9d8,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:f2d567217a593978511c,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:ae0705d04ee4b41cafb6,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:0d5a04a6ea47344e655f,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:39f6f1c7e0e1d337f312,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:bd31e60a7af22f112b0b,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:60a5d012838926dcfa91,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:b73f2cd0bf911c6ecef5,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:d17e245a3da61ad0c132,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:65b24ff61bf991ba549d,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:b64229cae04bb60a4146,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pla_printed_waxs:27e2b39f874058e19733,pla_printed_waxs,PLA,True,PLA,1,False,PLA
+pmc_10881973:6194c15e27ae1d8e0ad6,pmc_10881973,PU,True,PLA,5,False,silicone
+pmc_10881973:3452021ff481b4dabb43,pmc_10881973,PU,True,PLA,2,False,PLA
+pmc_10881973:4d2aced49bf99b99601c,pmc_10881973,PU,True,epoxy,5,False,epoxy
+pmc_10881973:688983a4c376d02eb3c9,pmc_10881973,PU,True,PLA,4,False,PC
+pmc_10881973:899eb2d7604d68d622b2,pmc_10881973,PU,True,silicone,9,False,silicone
+pmc_10881973:b1ac8d90e8cd094bcf06,pmc_10881973,PU,True,PU,1,False,PLA
+pmc_11004134:85d3fee68d9ac929d3d4,pmc_11004134,PE,True,PE,1,False,PE
+pmc_11045766:27b0231e49a219fabd9d,pmc_11045766,other polymer,False,PP,0,False,PP
+pmc_11045824:5fe5ae10779380be7d1c,pmc_11045824,other polymer,False,PMMA,0,False,PMMA
+pmc_11099186:560810995523d31495fe,pmc_11099186,other polymer,False,PLA,0,False,PLA
+pmc_11099186:cf8a1971a226b11c7c9b,pmc_11099186,PMMA,True,PMMA,1,False,PMMA
+pmc_11269573:5d087eb914a4408ceddc,pmc_11269573,PET,True,PET,1,True,PET
+pmc_12658212:5e51fc37e8b4b58a6fc2,pmc_12658212,PE,True,PE,1,False,PE
+pmc_12658212:a3b2f80aa19bea176684,pmc_12658212,PP,True,PP,1,False,PP
+pmc_12658212:d67e2084a789bc6c220b,pmc_12658212,PE,True,PE,1,False,PE
+pmc_12658212:c29f4c342dca0f2753de,pmc_12658212,PP,True,PP,1,False,PP
+pmc_12658212:ea4e747c1c54d3072a20,pmc_12658212,PE,True,PP,2,False,PP
+pmc_13740254:a1cbb31b705bd914c7c3,pmc_13740254,other polymer,False,PMMA,0,False,PMMA
+pmc_13740254:5158e362cefaefd7d19d,pmc_13740254,other polymer,False,PMMA,0,False,PMMA
+pmc_13740254:24542f0f8e53ebaa2cee,pmc_13740254,other polymer,False,epoxy,0,False,PLA
+pmc_13740254:5bf5e1cbba339e66b65d,pmc_13740254,other polymer,False,PS,0,False,PMMA
+pmc_13740254:71d5591a025ccae72946,pmc_13740254,other polymer,False,PMMA,0,False,PMMA
+pmc_5367279:5b5fbc65330fbcf081ad,pmc_5367279,PCL,True,PCL,1,False,PCL
+pmc_5367279:be99c9a101c2ccdc2d71,pmc_5367279,PCL,True,PCL,1,False,PCL
+pmc_6689608:2c529142dc6239885289,pmc_6689608,other polymer,False,epoxy,0,False,epoxy
+pmma_ldpe_dsc:e148871454e7f8ca3cde,pmma_ldpe_dsc,PE,True,PE,1,False,PE
+pmma_ldpe_dsc:0aafab4db8effcc03ceb,pmma_ldpe_dsc,PE,True,PE,1,False,PE
+polyolefin_bitumen_dsc:be1b38517e123418dbce,polyolefin_bitumen_dsc,PE,True,PE,1,False,PE
+polyolefin_bitumen_dsc:3ae2ea1555dd9c82c41c,polyolefin_bitumen_dsc,PE,True,PE,1,False,PE
+polyolefin_bitumen_dsc:9bf8ddee26c8fffe0c58,polyolefin_bitumen_dsc,PE,True,PP,2,False,PP
+polyolefin_bitumen_dsc:0818846e041ae7134172,polyolefin_bitumen_dsc,PE,True,PE,1,False,PE
+polyolefin_bitumen_dsc:6fcfe9c59ece22377ecb,polyolefin_bitumen_dsc,PP,True,PP,1,False,PP
+polyolefin_bitumen_dsc:74c8f0aa718d7118e9e6,polyolefin_bitumen_dsc,PP,True,PP,1,False,PP
+pp_labware:a939796e1a4201ce4abb,pp_labware,PP,True,PP,1,False,PP
+pp_labware:dba3995b7b3e29bdddc7,pp_labware,PP,True,PP,1,False,PP
+pp_labware:cf461808cbfe4cbe1525,pp_labware,PP,True,PP,1,False,PP
+pp_labware:19c7470382a71a11e302,pp_labware,PP,True,PP,1,False,PP
+pvc_waste:28d97fa8bb687481ddc2,pvc_waste,PVC,True,PS,3,False,PS
+pvc_waste:9835a0ca23595e5f8a77,pvc_waste,PVC,True,PS,3,False,PS
+pvc_waste:33c0f8c925ecc3eca119,pvc_waste,PVC,True,PS,3,False,PS
+pvc_waste:cf4b2a28635e8087f8bb,pvc_waste,PVC,True,PS,3,False,PS
+pvc_waste:2355d904d2f8f2ad5fa0,pvc_waste,PVC,True,PS,3,False,PS
+pvc_waste:dc0773e9a4634ca26bc0,pvc_waste,PVC,True,PS,4,False,PS
+pvc_waste:e60c724749a08d2df806,pvc_waste,PVC,True,PS,5,False,PS
+pvc_waste:0c91a71e47343ceac2aa,pvc_waste,PVC,True,PS,6,False,PS
+pvc_waste:5ce6c90d17c3ff36558b,pvc_waste,PVC,True,PS,2,False,PS
+pvc_waste:dc51aafa0e329739dbfe,pvc_waste,PVC,True,PS,5,False,PLA
+pvc_waste:4389d7086183b5def295,pvc_waste,PVC,True,PS,12,False,PS
+pvc_waste:11eb01f836d3cd6564fb,pvc_waste,PVC,True,PS,4,False,PS
+pvc_waste:bb81bf373d31d9b912ec,pvc_waste,PVC,True,PS,2,False,PS
+thermal_plastarch:0351e495190e2e2de0ac,thermal_plastarch,PLA,True,epoxy,2,False,epoxy
+thermal_plastarch:ec42919ab546d4c24bce,thermal_plastarch,PLA,True,PLA,1,False,PLA
+thermal_plastarch:1417375e27755f126417,thermal_plastarch,PLA,True,PLA,1,False,PLA
+thermal_plastarch:d0346100bb50847a82ea,thermal_plastarch,PLA,True,PLA,1,False,PLA

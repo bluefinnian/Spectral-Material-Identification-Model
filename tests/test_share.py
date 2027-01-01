@@ -45,14 +45,48 @@ def test_the_page_tells_the_techniques_apart():
 
 
 def test_every_spectrum_on_the_page_comes_from_an_open_credited_source():
-    for c in ("infrared", "raman"):
+    for c in ("infrared", "raman", "dsc", "tga"):
         for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]:
             assert is_open(s["licence"]) and s["authors"] and s["title"] and s["url"].startswith("http"), s["id"]
 
 
 def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
-    assert list(pages) == ["infrared", "raman", "xrd"]
-    for c in ("infrared", "raman"):
+    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass"]
+    for c in ("infrared", "raman", "dsc", "tga"):
         assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]}
     assert sum(r["n"] for r in pages["xrd"] if r["use"] == "Model") == json.loads((WEB / "data/xrd.json").read_text())["structures"]
+
+
+def test_every_mass_spectrum_on_the_page_has_an_open_licence():
+    m = json.loads((WEB / "data/mass.json").read_text())
+    import struct
+    opened = lambda l: l.replace(" ", "-") in ("CC-BY", "CC0") or is_open(l)
+    for f in m["files"] + [m["ei"]]:
+        b = (WEB / "data/mass" / f["file"]).read_bytes(); n = struct.unpack("<Q", b[:8])[0]; a = json.loads(b[8:8 + n])["arrays"]["credit"]
+        used = set(struct.unpack(f"<{a['shape'][0]}H", b[8 + n + a["at"]:8 + n + a["at"] + 2 * a["shape"][0]]))
+        people = m["ei"]["credits"] if f is m["ei"] else m["credits"]
+        assert all(opened(people[k]["licence"]) and people[k]["source"] in m["collections"] for k in used), f["file"]
+        assert not any(people[k]["group"] == "AGILENT" for k in used)     # the example's laboratory
+
+
+def test_the_page_reads_mass_spectra_in_the_usual_formats():
+    r = _node("""const pk = '50.1 10\\n77.04 100\\n105.03 40', f = t => { const p = E.readPeaks(t, 'a.txt'); return [p.x.length, p.precursor, p.negative, p.many, E.sniff(t, 'a.txt')]; };
+      return { mgf: f('BEGIN IONS\\nPEPMASS=123.044 5000\\nCHARGE=1-\\n' + pk + '\\nEND IONS\\nBEGIN IONS\\nPEPMASS=9\\n1 1\\n2 2\\nEND IONS'), msp: f('Name: Benzoic acid\\nPrecursorMZ: 123.044\\nIon_mode: N\\nNum Peaks: 3\\n50.1 10; 77.04 100; 105.03 40;'),
+        bank: f('ACCESSION: X\\nAC$MASS_SPECTROMETRY: ION_MODE NEGATIVE\\nMS$FOCUSED_ION: PRECURSOR_M/Z 123.044\\nPK$NUM_PEAK: 3\\nPK$PEAK: m/z int. rel.int.\\n  50.1 10 99\\n  77.04 100 999\\n  105.03 40 400\\n//'), plain: f(pk) };""")
+    assert r["mgf"] == [3, 123.044, True, 2, "mass"] and r["msp"] == r["bank"] == [3, 123.044, True, 1, "mass"] and r["plain"] == [3, None, None, 1, "mass"]
+
+
+def test_the_page_finds_the_columns_of_a_thermal_export():
+    r = _node("""const n = [...Array(80).keys()], ta = 'Time\\tTemperature\\tHeat Flow\\tWeight\\nmin\\t°C\\tW/g\\t%\\n' + n.map(i => [i / 10, 30 + 8 * i, i / 100, 100 - i].join('\\t')).join('\\n'),
+        ne = '#SAMPLE:;x\\n##Temp./°C;Time/min;DSC/(mW/mg);Mass/%\\n' + n.map(i => [30 + 8 * i, i / 10, i / 100, 100 - i].map(v => String(v).replace('.', ',')).join(';')).join('\\n'),
+        kelvin = 'T (K),mass (%)\\n' + n.map(i => `${303.15 + 8 * i},${100 - i}`).join('\\n'), f = (t, k) => { const q = E.readThermal(t, k, 'a.txt'); return [q.x.length, +q.x[1].toFixed(3), q.y[3]]; };
+      const up = n.map(i => 20 + 3 * i), x = [...up, ...up.slice().reverse(), ...up], q = E.ramp(x, x.map((_, i) => i));
+      return [f(ta, 'dsc'), f(ta, 'tga'), f(ne, 'dsc'), f(ne, 'tga'), f(kelvin, 'tga'), [q.parts, q.y[0] >= 158, E.sniff(ta, 'a.txt'), E.sniff(kelvin, 'a.txt')], E.gradeOf('PE', 131), E.gradeOf('PA', 221)];""")
+    assert r == [[80, 38, .03], [80, 38, 97], [80, 38, .03], [80, 38, 97], [80, 38, 97], [3, True, "dsc", "tga"], "HDPE", "nylon 6"]
+
+
+def test_no_function_of_the_engine_replaces_another():
+    import re
+    names = re.findall(r"^(?:function|class) (\w+)", (WEB / "engine.js").read_text(), re.M)
+    assert len(names) == len(set(names))

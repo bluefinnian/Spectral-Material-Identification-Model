@@ -1,0 +1,117 @@
+family,source_id,group,licence,shared,records,authors,more
+EI,eliquid_ms,University group of Ramil,CC-BY-4.0,True,191,Rodriguez Isaac; Cobo Golpe; Ramil María,0
+EI,massbank,Empa_Air_Pollution,CC BY,True,107,"Begley Alina, Constantin Lionel, Myriam Guillevic, Schlauri Paul, Schneider Livia, Reimann Stefan; Begley Alina, Constantin Lionel, Myriam Guillevic, Schlauri Paul, Reimann Stefan",0
+EI,massbank,Fac_Eng_Univ_Tokyo,CC BY-NC-SA,False,10868,"MASS SPECTROSCOPY SOC. OF JAPAN (MSSJ); YAMAMOTO M, DEP. CHEMISTRY, FAC. SCIENCE, NARA WOMEN'S UNIV.; SASAKI S, TOYOHASHI UNIV. OF TECH.; SODA AROMATIC CO., LTD.; TAJIMA S, GUNMA COLLEGE OF TECHNOLOGY; KOGA M, UNIV. OF OCCUPATIONAL AND ENVIRONMENTAL HEALTH",43
+EI,massbank,GL_Sciences_Inc,CC BY-SA,False,6,"Miyagawa H, Akimoto S, Yamasaki K, GL Sciences Inc.",0
+EI,massbank,Kazusa,CC BY-SA,False,30,"Ara T, Morishita Y, Shibata D, Kazusa DNA Research Institute",0
+EI,massbank,Kyoto_Univ,CC BY-SA,False,11,"Akimoto N, Graduate School of Pharmaceutical Sciences, Kyoto University and Maoka T, Research Institute for Production Development",0
+EI,massbank,MSSJ,CC BY,True,397,"Eiyu Imai and Takemichi Nakamura, Molecular Structure Characterization Unit, RIKEN, Japan; Eiyu Imai, Takemichi Nakamura, Molecular Structure Characterization Unit, RIKEN; Eiyu Imai, Molecular Structure Characterization Unit, RIKEN, Japan; Shimadzu Corporation., Kyoto, Japan; Masayo Sekimoto, Takemichi Nakamura, Molecular Structure Characterization Unit, RIKEN; Eiyu Imai, Takemichi Nakamura, Molecular Structure Characterization Unit, RIKEN.",2
+EI,massbank,NILU,CC BY,True,241,"MILK, NILU; MILK, NILU ",0
+EI,massbank,Nihon_Univ,CC BY-NC-SA,False,75,"Takashi Iida, Department of Chemistry, College of Humanities and Sciences, Nihon University. Koichi Metori, Chemical Analytical Center, College of Pharmacy, Nihon Univercity.; Takashi Iida, Department of Chemistry, College of Humanities and Sciences, Nihon University",0
+EI,massbank,Osaka_Univ,CC BY-SA,False,55,"Tsujimoto Y, Tsugawa H, Bamba T, Fukusaki E, engineering department, Osaka Univ.",0
+EI,massbank,RIKEN,CC BY-SA,False,69,"Kusano M, Fukushima A, Plant Science Center, RIKEN.",0
+EI,massbank,Tottori_Univ,CC BY-SA,False,11,"Kimura Y, Kuramata M, Faculty of Agriculture, Tottori University; Kimura Y, Kusano M, Faculty of Agriculture, Tottori University; Kimura Y, Inokuchi T, Faculty of Agriculture, Tottori University; Kimura Y, Sawada A, Faculty of Agriculture, Tottori University",0
+EI,massbank,UOEH,CC BY-SA,False,4,"Hiroyuki Morii, Department of Chemistry, University of Occupational and Environmental Health; Hiroyuki Morii, Department of Environmental Management, and Chemistry, University of Occupational and Environmental Health",0
+EI,mona,MoNA,CC-BY-4.0,True,7,"David Wishart, University of Alberta (HMDB); Oliver Fiehn, University of California, Davis; Tim Åström, Stockholm University",0
+EI,recetox_exposome,RECETOX,CC-BY-NC-4.0,False,430,"Price et al., RECETOX, Masaryk University (CZ)",0
+EI,recetox_metabolome,RECETOX,CC-BY-NC-4.0,False,332,"Biomarker Analytical Lab, RECETOX, Masaryk University (CZ); Biomarker Analytical_Lab, RECETOX, Masaryk University (CZ)",0
+MS/MS,etplib_np,ETPlib,CC-BY-4.0,True,8,Valentin Göldner,0
+MS/MS,flavonoids_ms,BOKU iBAM,CC-BY-4.0,True,1821,"Tomas Rypar, BOKU University; Maria Doppler, BOKU University; Bernhard Seidl, BOKU University",0
+MS/MS,gnps,GNPS/BERKELEY-LAB,CC0-1.0,True,16868,Trent Northen; JGI,0
+MS/MS,gnps,GNPS/BILELIB19,CC0-1.0,True,1972,Dorrestein; Emily Gentry; Dorrestein; Ipsita; Dorrestein; A. Jarmusch; Dorrestein; Ipsita Mohanty; Dorrestein; E. Gentry; Dorrestein; Morgan Panitchpakdi,0
+MS/MS,gnps,GNPS/BIRMINGHAM-UHPLC-MS-NEG,CC0-1.0,True,1438,"GNPS contributors, BIRMINGHAM-UHPLC-MS-NEG",0
+MS/MS,gnps,GNPS/BIRMINGHAM-UHPLC-MS-POS,CC0-1.0,True,1348,"GNPS contributors, BIRMINGHAM-UHPLC-MS-POS",0
+MS/MS,gnps,GNPS/BMDMS-NP,CC0-1.0,True,19227,BMDMS-NP,0
+MS/MS,gnps,GNPS/ECG-ACYL-AMIDES-C4-C24-LIBRARY,CC0-1.0,True,3074,Dorrestein; Ipsita; Dorrestein; Emily Gentry,0
+MS/MS,gnps,GNPS/ECG-ACYL-ESTERS-C4-C24-LIBRARY,CC0-1.0,True,495,Dorrestein; Emily Gentry,0
+MS/MS,gnps,GNPS/GNPS-COLLECTIONS-MISC,CC0-1.0,True,22,"Dorrestein/Wu, lfnothias, mwang87; Dorrestein/Wu, lfnothias; rgregor, Dorrestein/Wu, lfnothias",0
+MS/MS,gnps,GNPS/GNPS-COLLECTIONS-PESTICIDES-NEGATIVE,CC0-1.0,True,56,"Dorrestein/Touboul; lfnothias; mwang87, Dorrestein/Touboul, lfnothias",0
+MS/MS,gnps,GNPS/GNPS-COLLECTIONS-PESTICIDES-POSITIVE,CC0-1.0,True,411,"Dorrestein/Touboul; lfnothias; mwang87, Dorrestein/Touboul, lfnothias",0
+MS/MS,gnps,GNPS/GNPS-EMBL-MCF,CC0-1.0,True,240,"Alexandrov Theodore, pphapale, Prasad; Alexandrov Theodore; Prasad",0
+MS/MS,gnps,GNPS/GNPS-FAULKNERLEGACY,CC0-1.0,True,2,"negarg, Sirenas Marine Discovery; Sirenas Marine Discovery",0
+MS/MS,gnps,GNPS/GNPS-LIBRARY,CC0-1.0,True,7457,"Wolfender; Luis Quiros-Guerrero; Madeleine Ernst; Anna Abrahamsson; Aron; David Hattan; Mehdi Beniddir; Anis Elloumi; Luzzatto, Cichewicz, tal_lk; Stephane GREFF",639
+MS/MS,gnps,GNPS/GNPS-MSMLS,CC0-1.0,True,489,Dorrestein; Kelly Weldon,0
+MS/MS,gnps,GNPS/GNPS-NIH-NATURALPRODUCTSLIBRARY,CC0-1.0,True,1236,"vphelan, Dorrestein, VVP/LMS; Dorrestein; VVP/LMS; Dorrestein, pdorrestein",0
+MS/MS,gnps,GNPS/GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_NEGATIVE,CC0-1.0,True,1788,"mwang87, Jadhav/Dorrestein, lfnothias",0
+MS/MS,gnps,GNPS/GNPS-NIH-NATURALPRODUCTSLIBRARY_ROUND2_POSITIVE,CC0-1.0,True,6923,"mwang87, Jadhav/Dorrestein, lfnothias; Pieter Dorrestein, mpanitchpakdi, lfnothias/robinschmid; Pieter Dorrestein; lfnothias/robinschmid; daniel, Jadhav/Dorrestein, lfnothias; Jadhav/Dorrestein, lfnothias, quinnr; Jadhav/Dorrestein, lfnothias",5
+MS/MS,gnps,GNPS/GNPS-NUTRI-METAB-FEM-NEG,CC0-1.0,True,1176,Ulaszewska; Marynka Ulaszewska,0
+MS/MS,gnps,GNPS/GNPS-NUTRI-METAB-FEM-POS,CC0-1.0,True,1568,Ulaszewska; Marynka Ulaszewska,0
+MS/MS,gnps,GNPS/GNPS-SAM-SIK-KANG-LEGACY-LIBRARY,CC0-1.0,True,286,Sang Hee SHIM Kyo Bin Kang; Eunah JEONG Seungju SON,0
+MS/MS,gnps,GNPS/GNPS-SCIEX-LIBRARY,CC0-1.0,True,206,Michael Witting,0
+MS/MS,gnps,GNPS/IQAMDB,CC0-1.0,True,212,Beniddir/Le Pogam; Le Pogam,0
+MS/MS,gnps,GNPS/LDB_NEGATIVE,CC0-1.0,True,538,"Damien OLIVIER, mpanitchpakdi, Jean-Luc WOLFENDER Pierre-Marie ALLARD; Joel BOUSTIE Pierre LE POGAM, Damien OLIVIER, dolivierj; Jean-Luc WOLFENDER Pierre-Marie ALLARD; Damien OLIVIER; Joel BOUSTIE Pierre LE POGAM, Damien OLIVIER, mpanitchpakdi; Joel BOUSTIE Pierre LE POGAM; Damien OLIVIER",0
+MS/MS,gnps,GNPS/LDB_POSITIVE,CC0-1.0,True,635,"Damien OLIVIER, mpanitchpakdi, Jean-Luc WOLFENDER Pierre-Marie ALLARD; Damien OLIVIER, David RONDEAU Thomas DELHAYE, mpanitchpakdi; Joel BOUSTIE Pierre LE POGAM, Damien OLIVIER, dolivierj; Jean-Luc WOLFENDER Pierre-Marie ALLARD; Damien OLIVIER; David RONDEAU Thomas DELHAYE; Damien OLIVIER; Joel BOUSTIE Pierre LE POGAM, Damien OLIVIER, mpanitchpakdi",1
+MS/MS,gnps,GNPS/MIADB,CC0-1.0,True,336,"Alexander Fox Ramos, Mehdi Beniddir, mwang87; Beniddir/Le Pogam; Sarah Szwarc; Beniddir/Le Pogam; Le Pogam; Alexander Fox Ramos, Mehdi Beniddir, mbeniddir; Mehdi Beniddir; Alexander Fox Ramos; Mehdi Beniddir; Sarah Szwarc",0
+MS/MS,gnps,GNPS/PSU-MSMLS,CC0-1.0,True,508,Andrew D. Patterson; Philip Smith,0
+MS/MS,gnps,GNPS/SUMNER,CC0-1.0,True,34,Sumner,0
+MS/MS,gnps,GNPS/UM-NPDC,CC0-1.0,True,44,Ashootosh Tripathi (UM-NPDC); Osama G. Mohamed,0
+MS/MS,gnps,MoNA/EMBL-MCF_spec,CC-BY-4.0,True,712,Prasad Phapale,0
+MS/MS,gnps,MoNA/MoNA,CC-BY-4.0,True,3405,"Isabel Meister, Romanas Chaleckis; GNPS contributors, IROA_DB_for_mona_filtered_exported_addedInfo.msp; GNPS contributors, qtof_library_rp_pos_proton_sept_2018_dinesh_barupal.msp; Ipputa Tada, Hiroshi Tsugawa, Isabel Meister, Pei Zhang, Rie Shu, Riho Katsumi, Craig E. Wheelock, Masanori Arita, Romanas Chaleckis; GNPS contributors, pathogen_box_qe_rp_pos_proton_sept_2018_dinesh_barupal.msp; Uri Keshet, Raquel Cumeras, Tong Shen, Oliver Fiehn",35
+MS/MS,gnps,MoNA/MoNA,CC-BY-NC-SA-4.0,False,49,"Dejan Nikolic; Dejan NIkolic; Dejan Nikolic: Andrew Riley; Dejan Nikolic, Andrew Riley; Dejan Nikolic, UIC/NIH Center for Botanical Dietary Supplements Research",0
+MS/MS,gnps,MoNA/VF-NPL-LTQ,CC-BY-4.0,True,866,Arpana Vaniya,0
+MS/MS,gnps,MoNA/VF-NPL-QEHF,CC-BY-4.0,True,25401,Arpana Vaniya,0
+MS/MS,massbank,AAFC,CC BY-SA,False,916,"Justin B. Renaud, Mark W. Sumarah, Agriculture and Agri-Food Canada; Megan J. Kelman, Justin B. Renaud, Mark W. Sumarah, Agriculture and Agri-Food Canada; Justin B. Renaud, J. David Miller, Mark W. Sumarah, Agriculture and Agri-Food Canada; Derek Holzscherer, Justin B. Renaud, Mark W. Sumarah, Agriculture and Agri-Food Canada; Tim McDowell, Brian Weselowski, Ze-Chun Yuan, Justin B. Renaud, Mark W. Sumarah, Agriculture and Agri-Food Canada; Trinda Crippin, Derek Holzscherer, Justin B. Renaud, J. David Miller, Mark W. Sumarah, Agriculture and Agri-Food Canada",2
+MS/MS,massbank,ACES_SU,CC BY,True,1778,"ACESx, National Facility for Exposomics; ACESx, Jonathan W. Martin Group; ACESx, Martin Group",0
+MS/MS,massbank,AGILENT,CC BY,True,63,"Rennie E, McEachran A, Agilent Technologies",0
+MS/MS,massbank,Antwerp_Univ,CC BY,True,1760,"Belova L, Covaci A, University of Antwerp, Belgium; Caballero-Casero N, University of Cordoba, Spain.; da Silva KM, Iturrospe E, van de Lavoir M, Robeyns R, University of Antwerp, Belgium",0
+MS/MS,massbank,Athens_Univ,CC BY,True,4626,"Nikiforos Alygizakis, Katerina Galani, Nikolaos Thomaidis, University of Athens; Nikiforos Alygizakis, Nikolaos Thomaidis, University of Athens; Nikiforos Alygizakis, Reza Aalizadeh, Nikolaos Thomaidis, University of Athens; Chrysoula Kanakaki, Nikiforos Alygizakis, Nikolaos Thomaidis, University of Athens; Georgios Gkotsis, Maria-Christina Nika, Reza Aalizadeh, Nikolaos Thomaidis; Dimitrios E. Damalas, Stefanos Kokolakis, Reza Aalizadeh, Nikolaos Thomaidis, University of Athens",3
+MS/MS,massbank,Athens_Univ,CC BY-SA,False,945,"Nikiforos Alygizakis, Nikolaos Thomaidis, University of Athens; Nikiforos Alygizakis, Anna Bletsou, Nikolaos Thomaidis, University of Athens",0
+MS/MS,massbank,BAFG,CC BY,True,21679,Björn Ehlig; Ole Lessmann; Kevin S. Jewell; Arne Wick; Michael P. Schlüsener; Björn Ehlig; Arne Wick,0
+MS/MS,massbank,BGC_Munich,CC BY,True,902,"BGC, Helmholtz Zentrum Muenchen",0
+MS/MS,massbank,BS,CC BY-NC-SA,False,848,"Plant Biology, The Noble Foundation, Ardmore, OK, US/Dennis Fine, Daniel Wherritt, and Lloyd Sumner",0
+MS/MS,massbank,Boise_State_Univ,CC BY-SA,False,4,"Chandler, C. and Habig, J. Boise State University",0
+MS/MS,massbank,CPU,CC BY,True,7,"Yiran Zhang, Qinwen Xiao, Xinyao Zhou, Yan Li, Shilin Wang, Xinyi Zhou, Ruoxun Chen, Ying Zhang, Meiyu Gao, Fengguo Xu, Pei Zhang.",0
+MS/MS,massbank,Chubu_Univ,CC BY-NC-SA,False,2548,"Taguchi R, Graduate School of Medicine, The University of Tokyo; Nakanishi H, Taguchi R, Graduate School of Medicine, The University of Tokyo",0
+MS/MS,massbank,EAWAG,CC BY-SA,False,2473,"E. Janssen [dtc], H. Mazur-Marzec [dtc], R. Konkel [dtc], A. Dax [com]; E. Janssen [dtc], M. Torres [dtc], F. Jacinavicius [dtc], E. Pinto [dtc], A. Dax [com]; E. Janssen [dtc], P. Leao [dtc], M. Preto [dtc], A. Dax [com]; E. Janssen [dtc], A. Dax [com]; E. Janssen [dtc], C. O. Miles [dtc], D. G. Beach [dtc], K. Thomas [dtc], A. Dax [com]; E. Janssen [dtc], D. Fewer [dtc], J. Jokela [dtc], M. Wahlsten [dtc], T. Shishido [dtc], A. Dax [com]",10
+MS/MS,massbank,EPA,CC BY,True,2491,EPA CCTE and Agilent Technologies,0
+MS/MS,massbank,Eawag,CC BY,True,11652,"Stravs M, Schymanski E, Singer H, Department of Environmental Chemistry, Eawag; Beck B, Stravs M, Schymanski E, Singer H, Department of Environmental Chemistry, Eawag; Stravs M, Schymanski E, Singer H, Department of Environmental Chemistry, Eawag and Thomaidis N, University of Athens; Krauss M, Schymanski EL, Weidauer C, Schupke H, UFZ and Eawag; R. Gulde, E. Schymanski, K. Fenner, Department of Environmental Chemistry, Eawag; Otto J, Stravs M, Schymanski E, Singer H, Department of Environmental Chemistry, Eawag",7
+MS/MS,massbank,Eawag,CC BY-SA,False,9622,"B. Beck [dtc,com], J. Hollender [dtc]; Giulia Martella[dtc], Lena Aisch[dtc,com], Birgit Beck[dtc]; F. Jud [dtc], K. Arturi [dtc], J. Hollender [dtc], A. Dax [com]; C. Meyer [dtc], B. Beck [dtc,com], J. Hollender [dtc]; G. Martella [dtc], B. Beck [dtc,com], L. Aisch [dtc]; C. Meyer [dtc, com], B. Beck [dtc, com], J. Hollender [dtc]",14
+MS/MS,massbank,Env_Anal_Chem_U_Tuebingen,CC BY,True,126,"Lege S, Zwiener C, Environmental Analytical Chemistry (EAC), University of Tuebingen",0
+MS/MS,massbank,Fiocruz,CC BY,True,307,"Markus Kohlhoff, Natural Product Chemistry Lab (FIOCRUZ Minas, Brazil)",0
+MS/MS,massbank,Fiocruz,CC BY-NC,False,800,"Markus Kohlhoff, Natural Product Chemistry Lab (CPqRR/FIOCRUZ, Brazil)",0
+MS/MS,massbank,Fukuyama_Univ,CC BY-SA,False,340,"Matsuura F, Ohta M, Kittaka M, Faculty of Life Science and Biotechnology, Fukuyama University",0
+MS/MS,massbank,HBM4EU,CC0,True,3049,"Laurent Debrauwer, Emilien L. Jamin, Research Centre in Food Toxicology (TOXALIM), INRAE, MetaboHUB-Metatoul platform, Toulouse, France; Tobias Schulze, Carolin Huber, Martin Krauss, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany; Jean-Philippe Antignac, Yann Guitoon, LABERCA, Oniris, INRAE, UMR 1329, 44307, Nantes, France; Noelia Caballero-Casero, Adrian Covaci, Toxicological Center, University of Antwerp, Wilrijk, Belgium; Herbert Oberacher, Institute of Legal Medicine and Core Facility Metabolomics, Medical University of Innsbruck, Innsbruck, Austria; Annelaure Damont, Kathleen Rousseau, Laboratoire d Etude du Metabolisme des Medicaments, CEA, Universite Paris Saclay, Paris, France",2
+MS/MS,massbank,IPB_Halle,CC BY,True,21,"Stefanie Doell, Kristian Peters, Hendrik Treutler, Dept. Biochemistry of Plant Interactions, Leibniz Institute of Plant Biochemistry, Germany",0
+MS/MS,massbank,IPB_Halle,CC BY-SA,False,583,"Boettcher C, Institute of Plant Biochemistry, Halle, Germany; Heinz T, Institute of Plant Biochemistry, Halle, Germany; Schmidt J, Institute of Plant Biochemistry, Halle, Germany; Institute of Bioorganic Chemistry, Polish Academy of Sciences,Poland/Anna Staszków",0
+MS/MS,massbank,ISAS_Dortmund,CC BY-SA,False,339,"Nils Hoffmann, Dominik Kopczynski, Bing Peng",0
+MS/MS,massbank,KWR,CC BY,True,206,"Erik Emke, Andrea Brunner, KWR",0
+MS/MS,massbank,Keio_Univ,CC BY-NC-SA,False,4778,"Kakazu Y, Horai H, Institute for Advanced Biosciences, Keio Univ.; Ojima Y, Kakazu Y, Horai H, Soga T, Institute for Advanced Biosciences, Keio Univ.",0
+MS/MS,massbank,Kyoto_Univ,CC BY-SA,False,172,"Akimoto N, Graduate School of Pharmaceutical Sciences, Kyoto University and Maoka T, Research Institute for Production Development",0
+MS/MS,massbank,LCSB,CC BY,True,5542,"Elapavalore, A.; Kondić, T.; Singh, R.; Schymanski, E.",0
+MS/MS,massbank,Literature_Specs,CC0,True,27,E. Schymanski; retrieved from A. Di Corcia et al. 1998; E. Schymanski; retrieved from A. Di Corcia et al. 1999; E. Schymanski; retrieved from M. Gonsior et al. 2011; E. Schymanski; retrieved from P.A. Lara-Martin et al. 2010; E. Schymanski; retrieved from P.A. Lara-Martin et al. 2011,0
+MS/MS,massbank,MLU,CC BY-SA,False,574,"E. Janssen [dtc], F. Schanbacher [dtc], T. Niedermeyer [dtc], D. Enke [dtc], H. Enke [dtc], A. Dax [com]; E. Janssen [dtc], F. Schanbacher [dtc], T. Niedermeyer [dtc], W. H. Gerwick [dtc], R. Reher [dtc], A. Dax [com]; E. Janssen [dtc], F. Schanbacher [dtc], T. Niedermeyer [dtc], C. Mehner [dtc], G. M. Koenig  [dtc], A. Dax [com]; E. Janssen [dtc], F. Schanbacher [dtc], T. Niedermeyer [dtc], E. N. Zainuddin [dtc], S. Mundt [dtc], A. Dax [com]; E. Janssen [dtc], F. Schanbacher [dtc], T. Niedermeyer [dtc], M. Preisitsch [dtc], S. Mundt [dtc], A. Dax [com]; E. Janssen [dtc], F. Schanbacher [dtc], T. Niedermeyer [dtc], D. Mueller [dtc], G. M. Koenig  [dtc], A. Dax [com]",8
+MS/MS,massbank,MPI_for_Chemical_Ecology,CC BY-NC-SA,False,648,"Ales Svatos, Marco Kai, Ravi Kumar Maddula, MPI for Chemical Ecology, Jena, Germany; Ales Svatos, Ravi Kumar Maddula, MPI for Chemical Ecology, Jena, Germany",0
+MS/MS,massbank,MSSJ,CC BY,True,2592,"Atsushi Yamamoto, Faculty of Environmental Studies, Tottori University of Environmental Studies, 1-1, Wakabadai-kita, Tottori City, Tottori 689-1111, Japan.; Koji Yamaguchi, Department of Legal Medicine, Nippon Medical School, 1715 Kamagari, Inzai-shi, Chiba 270-1694, Japan.; Takashi Maoka, Research Institute for Production Development, Kyoto 606-0805, Japan.; Daiki Asakawa, National Institute of Advanced Industrial Science and Technology, 1-1-1 Umezono, Tsukuba, Ibaraki 305-8568, Japan.; Yoshinao Wada, Osaka Women's and Children's Hospital, Osaka Prefectural Hospital Organization, 840 Murodou, Izumi City, Osaka 594-1101, Japan.; Kie Kasuga, Takahiro Suga, Nariyasu Mano (Tohoku University, Tohoku University Hospital)",9
+MS/MS,massbank,MSSJ,CC BY-SA,False,17,CASMI2013 organizers,0
+MS/MS,massbank,MUI,CC BY,True,1097,"Serafini D. (La Sapienza University of Rome), Oberacher H.(Medical University of Innsbruck, Institute of Legal Medicine and Core Facility Metabolomics)",0
+MS/MS,massbank,MetaboLights,CC BY-SA,False,58,"Mark Earll, Stephan Beisken, EMBL-EBI",0
+MS/MS,massbank,Metabolon,CC BY-NC-ND,False,149,"Evans A M, Mitchell M, DeHaven C D, Barrett T, Milgram E, Metabolon Inc.",0
+MS/MS,massbank,NAIST,CC BY-SA,False,438,"Takahashi H, Kanaya S, Ogasawara N, Graduate School of Information Science, NAIST",0
+MS/MS,massbank,NILU,CC BY,True,355,"MILK, NILU; Environmental Chemistry section, NIVA; MILK. NILU",0
+MS/MS,massbank,NaToxAq,CC BY,True,1755,"Tobias Schulze, Vaidotas Kisielius, Xiaomeng Liang, Mulatu Yohannes Nanusha, Martin Krauss, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany and University of Copenhagen (UCPH), Denmark; Tobias Schulze, Jawameer Hama, Hubert Schupke, Martin Krauss, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany and University of Copenhagen (UCPH), Denmark; Tobias Schulze, Hubert Schupke, Martin Krauss, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany",0
+MS/MS,massbank,NaToxAq,CC0,True,1425,"Tobias Schulze, Martin Krauss, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany",0
+MS/MS,massbank,Osaka_MCHRI,CC BY-SA,False,2,"Yoshikuni K, Tajiri M, Wada Y, Osaka Medical Center for Maternal and Child Health",0
+MS/MS,massbank,PFOS_research_group,CC BY-SA,False,372,"Atsushi Yamamoto, PFOS.jp; Atsushi Yamamoto",0
+MS/MS,massbank,Qingdao_University,CC BY,True,14,"Cuili Zhang, Hongna Zhang, Pengfei Wu, Bing Wang, Yating Xiao, Xinxin Gu, Yongbiao Wan, Ming Li, Yongfeng Lin, Wei Gao, Xiaoran Wei, Juntong Wei, Yuxin Zheng",0
+MS/MS,massbank,RIKEN,CC BY,True,2387,"Nogawa T, Okano A, CSRS, RIKEN; Ryohei Aoyagi, Kazutaka Ikeda, Yosuke Isobe, Makoto Arita; RIKEN Center for Integrative Medical Sciences, Japan; Kazutaka Ikeda, Hiroshi Tsugawa, Makoto Arita, RIKEN Center for Integrative Medical Sciences, Japan",0
+MS/MS,massbank,RIKEN,CC BY-NC,False,3726,"Sawada Y, Matsuda F, and Hirai MY. Plant Science Center, RIKEN; Parejo I, et al.; Sanchez-Rabaneda F, et al.; F. Matsuda and M. Suzuki.; Matsuda F, Suzuki M, Sawada Y, Plant Science Center, RIKEN.; Piraud M, et al.",7
+MS/MS,massbank,RIKEN,CC BY-NC-SA,False,10101,"Tetsuya Mori, Center for Sustainable Resource Science, RIKEN",0
+MS/MS,massbank,RIKEN,CC BY-SA,False,1365,"Matsuda F, Suzuki M, Sawada Y, Plant Science Center, RIKEN.; Matsuda F, Plant Science Center, RIKEN.; Kojima M, Sakakibara H, Plant Science Center, RIKEN.",0
+MS/MS,massbank,SMB_Measured,CC BY-NC-SA,False,1150,"Ryosuke Hayasaka, Akiyoshi Hirayama (Keio Univ.), and Fumio Matsuda (Univ. Osaka); Shin-MassBank project",0
+MS/MS,massbank,Tolmar,CC BY,True,7,"Gessmann D, Tolmar, Inc. [dtc]; Brown P, Paul Brown Consulting Services [dtc]; Josephitis CM, Tolmar, Inc. [dtc]; Bertrand M, Tolmar, Inc. [dtc]; Ryan N, Tolmar, Inc. [com]",0
+MS/MS,massbank,UFZ,CC BY,True,925,"Schulze T, Krauss M, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ GmbH, Leipzig, Germany; C. Gallampois (Umea), E. Schymanski (Eawag), W. Brack (UFZ); Muz M, Kutsarova S, Krauss M, Schulze T, Brack W, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ GmbH, Leipzig, Germany; Krauss, M [dtc], Gunold, R [dtc], Masch, D [com], Helmholtz Centre for Enviromental Research - UFZ; Muz M (1), Dann J (1), Jaeger F (2), Brack W (1), Krauss M (1), (1) Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ GmbH, Leipzig, Germany, (2) Synchem UG & Co. KG, Felsberg-Altenburg, Germany; Muschket M, Brack W, Krauss M, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ GmbH, Leipzig, Germany",0
+MS/MS,massbank,UFZ,CC0,True,2189,"Tobias Schulze, Martin Krauss, Department of Effect-Directed Analysis, Helmholtz Centre for Environmental Research - UFZ, Leipzig, Germany; Liza-Marie Beckers, Werner Brack, Janek-Paul Dann, Martin Krauss, Erik Mueller, Tobias Schulze, Helmholtz Centre for Environmental Research GmbH - UFZ, Leipzig, Germany",0
+MS/MS,massbank,UPAO,CC BY,True,12,"K.A. Wilkinson & S.N. Miranda; K. Wilkinson, S. Miranda; K. A. Wilkinson, S. N. Miranda",0
+MS/MS,massbank,Univ_Connecticut,CC BY-SA,False,507,"Dennis W. Hill, Tzipporah M. Kertesz, Robert Friedman, David F. Grant",0
+MS/MS,massbank,Univ_Toyama,CC BY-SA,False,50,"Ken TANAKA; Toshimitsu HAYASHI, Ken TANAKA",0
+MS/MS,massbank,UoB,CC BY,True,37,"Tara J. Bowen, University of Birmingham; Tara J. Bowen, University of Birmingham, UK",0
+MS/MS,massbank,UvA_IBED,CC BY,True,9,"Rick Helmus, Ingrida Bagdonaite",0
+MS/MS,massbank,Washington_State_Univ,CC BY-SA,False,1180,"Cuthbertson DJ, Johnson SR, Lange BM, Institute of Biological Chemistry, Washington State University",0
+MS/MS,massbank,Waters,CC BY-NC,False,273,Nihon Waters K.K.,0
+MS/MS,massbank,mFam,CC BY,True,7841,"Stacey N Reinke, Mary C Boyce, David I Broadhurst, Centre for Integrative Metabolomics & Computational Biology, School of Science, Edith Cowan University, Perth, Australia; C. Broeckling, Colorado State University Proteomics and Metabolomics Facility; MCF @ MPI-IE; Katyeny Manuela da Silva, Elias Iturrospe, Maria van de Lavoir, Rani Robeyns; Stefanie Döll, Hendrik Treutler; Stephanie Herman, Sandy Abujrais, Kim Kultima",22
+MS/MS,msnlib,MSnLib/ENAMDISC,CC-BY-4.0,True,43979,"Corinna Brungs, Tomas Pluskal",0
+MS/MS,msnlib,MSnLib/ENAMMOL,CC-BY-4.0,True,11868,"Corinna Brungs, Tomas Pluskal",0
+MS/MS,msnlib,MSnLib/MCESCAF,CC-BY-4.0,True,16552,"Corinna Brungs, Tomas Pluskal",0
+MS/MS,msnlib,MSnLib/NIHNP,CC-BY-4.0,True,13311,"Corinna Brungs, Tomas Pluskal",0
+MS/MS,msnlib,MSnLib/OTAVAPEP,CC-BY-4.0,True,5304,"Corinna Brungs, Tomas Pluskal",0
+MS/MS,recetox_esi,RECETOX,CC-BY-NC-4.0,False,153,"Biomarker Analytical Laboratories, RECETOX, Masaryk University (CZ)",0
