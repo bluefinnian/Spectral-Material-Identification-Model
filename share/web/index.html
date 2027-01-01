@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Material identifier</title>
-<meta name="claude:search" content="A tool that identifies a material from infrared, Raman, powder X-ray diffraction, DSC, TGA or mass spectrometry files. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
+<meta name="claude:search" content="A tool that identifies a material from infrared, Raman, powder X-ray diffraction, DSC, TGA or mass spectrometry files, or an alloy grade from its composition. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
 <meta name="viewport" content="width=device-width">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -35,12 +35,13 @@
   <ol class="steps">
     <li><h3>Clean</h3><p>The background and cosmic-ray spikes are removed, and the curve is put on a common axis. Regions the instrument did not cover stay blank.</p></li>
     <li><h3>Compare</h3><p>A neural network gives each material it was taught a probability. Separately, a library search finds the closest measured spectrum. Candidates are ordered by the mean of the two. DSC and TGA use decision trees in place of the network. Mass spectra are searched by precursor mass and ranked by their shared peaks.</p></li>
-    <li><h3>Combine</h3><p>Infrared and Raman probabilities are combined. For minerals and salts, the powder pattern reorders the candidates by the sum of both ranks. DSC, TGA and mass spectra are listed separately.</p></li>
+    <li><h3>Combine</h3><p>Infrared and Raman probabilities are combined. For minerals and salts, the powder pattern reorders the candidates by the sum of both ranks. DSC, TGA, mass spectra and alloy grades are listed separately.</p></li>
     <li><h3>Decide</h3><p>A name is given only when one material is left, both methods agree and nothing else on file is closer. Otherwise the result is a shortlist.</p></li>
   </ol>
   <div class="split"><h3>Results</h3><dl>
     <dt>Identified</dt><dd>One material meets every condition for a name.</dd>
-    <dt>Shortlist</dt><dd>Several candidates remain, in order. Add a measurement or known elements to narrow them.</dd>
+    <dt>Shortlist</dt><dd>Several candidates remain, in order. Add a measurement or the composition to narrow them.</dd>
+    <dt>Fits</dt><dd>The composition lies within a grade's published limits, allowing for measuring error. It may also be a near twin. σ counts measuring errors outside the limits.</dd>
     <dt>Conflict</dt><dd>Infrared and Raman point to different materials. Check that both are the same sample.</dd>
     <dt>Probability</dt><dd>For the materials the network was taught, mostly plastics. It includes the library search.</dd>
     <dt>Likeness</dt><dd>For everything else on file, mostly minerals. 1.00 is an identical curve. Likeness alone never gives a name.</dd>
@@ -56,6 +57,8 @@
     <dt>DSC</dt><dd>Temperature and heat flow, heating or cooling. From a heat, cool, heat file the last heating is used.</dd>
     <dt>TGA</dt><dd>Temperature and mass, from below 100 to above 500 °C.</dd>
     <dt>Mass spectrum</dt><dd>A peak list of m/z and intensity, or an MGF, MSP or MassBank file. MS/MS needs the precursor m/z.</dd>
+    <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
+    <dt>Nothing else</dt><dd>Choose it when the list is complete. Any element not listed then counts as absent.</dd>
     <dt>Privacy</dt><dd>Files are processed in this browser and are never uploaded.</dd>
   </dl></div>
   <div class="split"><h3>Model</h3><dl id="model"></dl></div>
@@ -67,6 +70,7 @@
     <dt>TGA alone</dt><dd>Reliable for hydrated cement. Ceramics and carbons that lose little mass can be named cement.</dd>
     <dt>Molecules</dt><dd>Only molecules on file can be found. Isomers are the most common mistake. The GC-MS library is small.</dd>
     <dt>Plastics by XRD</dt><dd>Polyethylene is the only plastic in the pattern library.</dd>
+    <dt>Alloy grades</dt><dd>218 grades. The sample may be one that is not in the table. Composition does not show heat treatment.</dd>
     <dt>Out of scope</dt><dd>Food, tissue and finished drug products. This is not a certified test method.</dd>
   </dl></div>
 </main>
@@ -82,13 +86,16 @@
 
 <main id="performance" class="page" aria-label="Performance" hidden>
   <h2 class="title">Performance</h2>
-  <p class="basis">All figures come from laboratories whose spectra the scored model had never seen.</p>
+  <p class="basis">All figures come from laboratories whose spectra the scored model had never seen, except alloy grades.</p>
   <div id="figures"></div>
   <h3 class="sub">One measurement</h3>
   <table class="stack" id="one"></table>
   <h3 class="sub">Two measurements of one material</h3>
   <table class="stack" id="two"></table>
   <p class="note">Pairs were assembled from different specimens of the same material, scored with one measurement and then with both.</p>
+  <h3 class="sub">Alloy grades by composition</h3>
+  <table class="stack" id="grades"></table>
+  <p class="note" id="alone"></p>
   <h3 class="sub">Materials not in the model</h3>
   <table class="stack" id="strange"></table>
   <h3 class="sub">By material, right one first</h3>
