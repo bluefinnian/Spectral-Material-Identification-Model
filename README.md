@@ -76,11 +76,14 @@ python -m share.molecules fit; python -m share.molecules export share/web/data  
 for c in infrared raman; do python -m share.minerals $c; done; python -m share.together share/web/data     # minerals by name, and two measurements
 python -m share.biological share/web/data             # the names that count as biological
 python -m share.alloys share/web/data; python -m share.alloys score RODARE_957 ZENODO_24231683     # the alloy grades and their scores
+python -m share.chiral share/web/data                 # mirror-image forms: table, example, scores, and the page's reader against ident/chiral.py
 python -m share.laboratories                          # every laboratory left out in turn
 python -m share.scorecard share/web/data              # the figures the page shows
 python -m share.page share/web/data                   # the list of sources
 python -m share.check share/web/data                  # the page's engine against the Python tool
 ```
+
+The page also tells L from D (`share/web/chiral.js`, a port of `ident/chiral.py` that gives the same answer on 4,235 of 4,235 test questions): an optical rotation, a circular dichroism curve or the peaks of a chiral column. Raman optical activity, a structure as SMILES and your own reference curve are read by the command line only.
 
 On the same held-out laboratories the shareable model puts the right material first for 87 % of infrared spectra (full model 86 %) and 88 % of Raman spectra (full model 92 %). It names fewer Raman spectra: 35 % against 66 %. With every data set left out in turn (`python -m share.laboratories`) the right material is first for 91 % of infrared and 90 % of Raman spectra, but a few large data sets carry those figures: counting each data set equally it is 79 % and 85 %, and 68 % for DSC. The diffraction lines are SIMULATED.
 
