@@ -17,7 +17,8 @@ import numpy as np
 from . import bands, crystal, fusion, grades, minerals, mix, nitrile, phase, readout, thermal, xrd
 from .advice import advise
 from . import names as untaught
-from .channels import softmax, thin, together
+from .channels import LEAST_LOSS, LIME, NAMES_ONLY, softmax, sure, thin, together
+from .data import UNSEEN
 from .preprocess import absorption_index, process
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -83,7 +84,9 @@ class Identifier:
         P, S = nitrile.reweigh(cal.proba(r, m), f.classes, name, line), nitrile.reweigh(cal.proba(r, "search"), f.classes, name, line)[0]
         both = together(name, P[0], S)
         best, size = P.argmax(1), (1 - P <= cal.q[m]).sum(1)
-        ans = (size == 1) & ~new & ~thin(f.classes, best)
+        ans = sure(name, r, f.classes, P) if name in NAMES_ONLY else (size == 1) & ~new & ~thin(f.classes, best)
+        if name in NAMES_ONLY:      # what is left for the taught materials
+            both = both * (1 - float(r["other"][0]))
         o = np.argsort(-both)
         ev = fusion.evidence(name, f.classes, P, new, c["conflict_q"], cal.q[m])[0]
         second = str(f.classes[int(S.argmax())])
@@ -95,12 +98,26 @@ class Identifier:
         ev.alone = bool(ans[0])     # what this channel would have said by itself, second opinion included
         why = "" if ans[0] else f"it looks most like {f.classes[best[0]]} among the taught materials, but {nearer}, which is on file and not taught, is closer still" if nearer else f"it looks most like {f.classes[best[0]]}, which the tool knows from too few laboratories to name" if thin(f.classes, best)[0] and size[0] == 1 and not new[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
         more = {}
+        if name in NAMES_ONLY:
+            far = f.untaught.correlate(X[None])[0] if hasattr(f, "untaught") else np.zeros(0)
+            other, only = float(r["other"][0]), " or ".join(NAMES_ONLY[name])
+            if not ans[0]:
+                why = (f"the sample loses less than {100 * LEAST_LOSS:.0f} % of its mass below 540 degC: a ceramic, a glass, a metal, unhydrated cement or the like, which TGA can't tell apart" if r["loss"][0] <= LEAST_LOSS
+                       else "it looks more like the materials on file that are not taught than like anything taught" if other > .5
+                       else f"TGA alone names only {only}; the list shows what fits best" if f.classes[best[0]] not in NAMES_ONLY[name] else f"it looks most like {only}, but lacks the sharp loss of calcium hydroxide near 450 degC that would settle it; treated clays, activated carbon and biochar look the same otherwise" if r["lime"][0] <= LIME
+                       else f"it looks most like {only}, and the evidence is not strong enough to name it")
+                if r["loss"][0] > LEAST_LOSS:
+                    near = {}
+                    for i in np.argsort(-far):
+                        near.setdefault(str(f.untaught.y[i]), round(float(-far[i]), 1))
+                    more["on_file_by_mass"] = [dict(name=k, difference=v) for k, v in near.items() if k not in UNSEEN][:5]
+            more |= dict(untaught_share=round(other, 2), flat=bool(r["loss"][0] <= LEAST_LOSS))
         if names and (elements or not ans[0]):
             self.listed[name] = names.find(X, M, elements, None, bool(elements), curve)
             more["on_file"] = self.listed[name][:10]
         return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(both[i]), 3)) for i in o[:5]],
-                    library_search=[(str(f.classes[i]), round(float(r["search"][0][i]), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
-                    nearest_correlation=round(float(r["top"][0]), 3)), ev
+                    library_search=[(str(f.classes[i]), round(float(r["search"][0][i]) * (-1 if name in NAMES_ONLY else 1), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
+                    **{"nearest_difference_percent" if name in NAMES_ONLY else "nearest_correlation": round(abs(float(r["top"][0])) if name in NAMES_ONLY else float(r["top"][0]), 3)}), ev
 
     def infrared(self, x, y, kind="auto", components=None, elements=None):
         if kind == "reflectance":
@@ -187,7 +204,7 @@ class Identifier:
     def tga(self, x, y):
         import pandas as pd
         r = thermal.process_tga(x, y)
-        out, ev = self.channel("tga", r["X"], r["M"], pd.DataFrame([r["scalars"]]).to_numpy(float))
+        out, ev = self.channel("tga", r["X"], r["M"], thermal.tga_inputs(r["X"][None], pd.DataFrame([r["scalars"]])))
         out["read"] = [dict(name=t.name, value=round(t.value, 1), u=t.u, unit=t.unit, convention=t.convention) for t in r["transitions"]]
         out["notes"] = "Thin method: see the record count in the card."
         return out, ev
@@ -313,10 +330,23 @@ def is_metal(elements, composition=None):
 
 def read_composition(text):
     """Fe=66,Cr=17 in weight per cent -> {symbol: value}."""
-    v = {e: float(x) for e, x in re.findall(r"([A-Z][a-z]?)\s*[=:]\s*(\d+\.?\d*)", text)}
-    if not v or sum(v.values()) > 105:
+    parts = [re.fullmatch(r"\s*([A-Za-z]+)\s*[=:]\s*(\d+\.?\d*|\.\d+)\s*%?\s*", q) for q in re.split(r"[,;]", text) if q.strip()]
+    if not parts or None in parts:
         raise ValueError(f"{text}: give weight per cent, for example Fe=66,Cr=17,Ni=12")
+    v = dict(zip(symbols([m[1] for m in parts]), (float(m[2]) for m in parts)))
+    if not 0 < sum(v.values()) <= 105:
+        raise ValueError(f"{text}: the weight per cents add up to {sum(v.values()):g}, and they have to come to more than 0 and not more than 100")
     return {e: x for e, x in v.items() if x > 0}
+
+
+def symbols(words):
+    """Element symbols as typed, cu or CU for Cu. Raises on what is no element, so that a typing error does not pass for a measurement."""
+    from .assay import SYMBOLS
+    out = [w.strip().capitalize() for w in words if w.strip()]
+    bad = [w for w in out if w not in SYMBOLS | {"He", "Ne", "Ar", "Kr", "Xe", "Tc", "Lu"}]
+    if bad:
+        raise ValueError(f"{', '.join(bad)}: not an element symbol")
+    return out
 
 
 def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None):
@@ -473,7 +503,8 @@ def show(r):
     if "conflict" in r:
         c = r["conflict"]
         L.append("  " + "; ".join(f"{k} says {' or '.join(v)}" for k, v in c["say"].items()) + f". Repeat the {c['repeat']} measurement.")
-    if r["ranked"]:
+    flat = len(r["per_channel"]) == 1 and r["per_channel"].get("tga", {}).get("flat")
+    if r["ranked"] and not flat:
         L.append(("  most likely: " if r["status"] == "ABSTAIN" else "  ranked: ") + ", ".join(f"{a} {p:.0%}" for a, p in r["ranked"]))
     if "with_numbers" in r:
         L.append("  with the " + " and ".join(r["numbers"]) + ": " + ", ".join(f"{a} {p:.0%}" for a, p in r["with_numbers"]) + " (order only, it does not make an answer)")
@@ -485,9 +516,11 @@ def show(r):
         L.append(f"  measure next: {q['measure']}. {q['why'][0].upper()}{q['why'][1:]}.")
     for k, a in r["per_channel"].items():
         L.append(f"\n{dict(xrd='powder diffraction').get(k, k)}: {a['answer']}" + (f" ({a['reason']})" if a.get("reason") else ""))
-        if a.get("ranked"):
+        if a.get("ranked") and not a.get("flat"):
             L.append("  likely: " + ", ".join(f"{c} {p:.0%}" for c, p in a["ranked"][:3]))
-            L.append("  search: " + ", ".join(f"{c} r={p}" for c, p in a["library_search"]))
+            L.append("  search: " + ", ".join(f"{c} {p:.1f} % apart" if k == "tga" else f"{c} r={p}" for c, p in a["library_search"]))
+        if a.get("on_file_by_mass"):
+            L.append("  closest curves on file of materials that are not taught (a shortlist, never a name): " + ", ".join(f"{c['name']} {c['difference']} % apart" for c in a["on_file_by_mass"]))
         if a.get("on_file"):
             L.append("  closest spectra on file that are not taught (minerals, pigments, rubbers, rarer plastics; a shortlist, never a name): " + ", ".join(f"{c['name']} r={c['likeness']}" for c in a["on_file"]))
         for b in a.get("bands", [])[:5]:
@@ -568,6 +601,15 @@ def show_shape(r):
 
 
 def main(argv=None):
+    """The command line: what can't be read ends in one line that says why."""
+    try:
+        return run(argv)
+    except (ValueError, OSError) as e:
+        print("could not go on: " + (f"{e.filename}: {e.strerror}" if isinstance(e, OSError) and e.filename else str(e)), file=sys.stderr)
+        return 2
+
+
+def run(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for f in ("ir", "raman", "reflectance", "dsc", "tga"):
         p.add_argument("--" + f, metavar="FILE")
@@ -607,7 +649,7 @@ def main(argv=None):
         from .alloy import TUBES
         a.wavelength = TUBES[a.tube]
     composition = read_composition(a.composition) if a.composition else None
-    a.elements = a.elements or (",".join(sorted(composition)) if composition else None)
+    a.elements = ",".join(symbols(a.elements.split(",")) if a.elements else sorted(composition or ())) or None
     scope, need, maybe = microscope(a, a.elements.split(",") if a.elements else None)
     a.elements = ",".join(need) if need else None
     lists = {k: getattr(a, k) for k in MOLECULES if getattr(a, k)}

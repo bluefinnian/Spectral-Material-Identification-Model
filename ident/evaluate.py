@@ -136,13 +136,13 @@ def evaluate_small(ch, seed=0):
     d = ch.d
     y, spec = d.y.to_numpy(), (d.source + "|" + d.specimen).to_numpy()
     kind, g = ch.folds()
-    o = cross(ch, ch.dev, g, kind, seed)
+    o = dev_predictions(ch, seed)
     cal = Calibration.fit(o)
     res = dict(channel=ch.name, dev_records=len(ch.dev), test_records=0, classes=o.classes.tolist(), thin=True, held_out={}, confusions=[],
                calibration=dict(basis="each source predicted without itself", records=cal.n, groups=len(set(o.group)), t_search=cal.t_search, t_model=cal.t_model, novel=cal.novel, q=cal.q))
     pred = pd.DataFrame(dict(record_id=d.record_id.to_numpy()[o.idx], y=o.y, known=True, source=d.source.to_numpy()[o.idx], specimen=spec[o.idx], top=o.top, novel=o.top < cal.novel))
     for m in METHODS:
-        P, best, ans, _, _ = cal.decide(dict(search=o.search, model=o.model, top=o.top), m)
+        P, best, ans, _, _ = cal.decide(dict(search=o.search, model=o.model, top=o.top, **o.more), m)
         lab, p = o.classes[best], P.max(1)
         q = score(o.y, lab, spec[o.idx], pred.source.to_numpy())
         q["ece"], q["reliability"] = ece(p, lab == o.y)
@@ -150,7 +150,28 @@ def evaluate_small(ch, seed=0):
         pred[f"{m}_label"], pred[f"{m}_p"], pred[f"{m}_answered"] = lab, p, ans
         res["held_out"][m] = q
     res["model_minus_search"] = compare(o.y, pred.model_label.to_numpy(), pred.search_label.to_numpy(), spec[o.idx])
-    return res, pred, (Fitted(ch, ch.dev, seed), cal, o)
+    B = np.stack([cal.proba(dict(search=o.search, model=o.model), m) for m in METHODS]).mean(0)      # the order the tool lists them in
+    true = np.searchsorted(o.classes, o.y)
+    pred["place"] = (np.nan_to_num(B) > B[np.arange(len(B)), true][:, None]).sum(1) + 1
+    u = untaught(ch, cal, seed)
+    for m in METHODS:
+        res["held_out"][m]["abstain"]["unseen"] = {k: dict(records=len(v), specimens=v.specimen.nunique(), abstained=1 - v[f"{m}_answered"].mean(), ci=[np.nan, np.nan]) for k, v in u.groupby("y")}
+    return res, pd.concat([pred, u], ignore_index=True), (Fitted(ch, ch.dev, seed), cal, o)
+
+
+def untaught(ch, cal, seed=0):
+    """What a small method does with materials it is not taught: each source is shown to a tool built without it."""
+    d, rows = ch.d, []
+    for s, i in d[ch.pure & d.y.isin(UNSEEN)].groupby("source").indices.items():
+        i = np.flatnonzero(ch.pure & d.y.isin(UNSEEN))[i]
+        f = Fitted(ch, ch.dev[(d.source.iloc[ch.dev] != s).to_numpy()], seed)
+        r = f.raw(ch.X[i], ch.M[i], ch.z(i))
+        t = pd.DataFrame(dict(record_id=d.record_id.to_numpy()[i], y=d.y.to_numpy()[i], known=False, source=s, specimen=(d.source + "|" + d.specimen).to_numpy()[i], top=r["top"], material=d.material_label.to_numpy()[i]))
+        for m in METHODS:
+            P, best, ans, _, new = cal.decide(r, m, classes=f.classes)
+            t[f"{m}_label"], t[f"{m}_p"], t[f"{m}_answered"], t["novel"] = f.classes[best], P.max(1), ans, new
+        rows.append(t)
+    return pd.concat(rows, ignore_index=True)
 
 
 def run(cfg, seed, out):

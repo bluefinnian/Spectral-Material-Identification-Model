@@ -290,6 +290,35 @@ def process_tga(x, y, kind="", cond=None):
                 scalars=dict(T95=t95, T50=t50, Tmax=float(TG[rate.argmax()]), residue=end), notes=dict(rate_K_min=(cond or {}).get("heating_rate_K_min"), atmosphere=(cond or {}).get("atmosphere")))
 
 
+def mass_rate(X):
+    """(mass left, loss per degree) on TG, from the processed curve, which holds the mass minus its mean and a rate scaled to 1."""
+    n = len(TG)
+    W = X[:, :n] - X[:, :1] + 1
+    return W, np.clip(-np.gradient(W, TG, axis=1), 0, None)
+
+
+def tga_inputs(X, S):
+    """What the TGA model sees: the four readings, then the mass left and the loss per degree, each averaged over steps of 20 degrees. The true rate separates a slow loss
+    of water from a polymer that falls apart; until version 8 the model had the four readings alone."""
+    step = lambda A: A[:, :len(TG) // 5 * 5].reshape(len(A), -1, 5).mean(2)
+    W, R = mass_rate(X)
+    return np.c_[S.to_numpy(float), step(W), 100 * step(R)]
+
+
+def lime_step(X):
+    """How far the fastest loss between 390 and 490 degC stands above the loss just before and just after. Hydrated Portland cement holds calcium hydroxide, which gives off its water there in one
+    sharp step. Carbons, clays and most other things that keep their mass lose it slowly across the whole range and come out near 1."""
+    r = gaussian_filter1d(mass_rate(X)[1], 1, axis=1)
+    at = lambda lo, hi: r[:, (TG >= lo) & (TG <= hi)]
+    return at(390, 490).max(1) / np.maximum(np.maximum(at(330, 370).mean(1), at(505, 535).mean(1)), 1e-8)
+
+
+def tga_shape(X):
+    """What the TGA search compares: the mass left and the square root of the smoothed rate, scaled so that both count about equally."""
+    W, R = mass_rate(X)
+    return np.c_[W, 6 * np.sqrt(gaussian_filter1d(R, 2, axis=1))]
+
+
 FILLER_ONLY = ("tga_biochar/SWP550", "tga_biochar/SWP700")   # biochar without polymer, labelled PLA in corpus version 2
 
 
@@ -302,6 +331,7 @@ def tga_table():
             out.append(pq.read_table(f, filters=[("measurement_type", "=", "tga")]).to_pandas())
     d = pd.concat([o for o in out if len(o)], ignore_index=True)
     d = d[(d.material_label != "unmapped") & ~d.sample_id.isin(FILLER_ONLY)].reset_index(drop=True)
+    d.loc[d.material_raw.astype(str).str.startswith("alkali-activated"), "material_label"] = "alkali-activated binder / geopolymer"      # glass wool dissolved into a binder, filed as glass fibre
     res, keep = [], []
     for i, a in d.iterrows():
         try:

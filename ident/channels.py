@@ -11,18 +11,24 @@ import numpy as np, pandas as pd
 from scipy.optimize import minimize_scalar
 
 from . import thermal
-from .data import THIN, UNSEEN, load
+from .data import CEMENT, THIN, UNSEEN, load
 from .models import MODELS, THREADS, Boosting, weights
 from .preprocess import SPECS
-from .search import Library
+from .search import Library, Nearest
 
 CHANNELS = ("infrared", "raman", "reflectance", "dsc", "tga")
 # chosen on dev sources only, see reports/sweep.csv. min_overlap: without it one flat epoxy curve that ends at 21 degC was the best match for 41 of 97 test
 # curves. Dev sources, each left out in turn: 21 % right without the limit, 41, 47, 50, 51 and 49 % with 0.3, 0.5, 0.7, 0.8 and 0.9.
 MODEL = {"infrared": ("cnn", {}), "raman": ("cnn", {}), "reflectance": ("cnn", {}), "dsc": ("trees", dict(leaf=3, cols=.3)), "tga": ("trees", dict(leaf=2, cols=.5))}
-SEARCH = {"infrared": {}, "raman": {}, "reflectance": {}, "dsc": dict(deriv=False, min_overlap=.8), "tga": dict(deriv=False)}
+SEARCH = {"infrared": {}, "raman": {}, "reflectance": {}, "dsc": dict(deriv=False, min_overlap=.8), "tga": "distance"}
 ALPHA_SET, ALPHA_NOVEL = .10, .05   # fixed before the test part was scored
 MIN_RECORDS = 3
+# TGA. Chosen on half of the laboratories (each left out in turn) and checked once on the other half; python -m ident.evaluate repeats the scores. The records of untaught materials
+# are trained as one class of their own, and only cement may be named: a few plastics from a few laboratories each were named wrongly 8 to 30 times, whatever the rule.
+OTHER = "~other"
+NAMES_ONLY = {"tga": (CEMENT,)}
+LIME = 2.               # cement is named only with the calcium hydroxide step, twice the loss around it (thermal.lime_step)
+LEAST_LOSS = .02        # below this loss at 540 degC a curve is flat: a ceramic, a glass, a metal or unhydrated cement look the same
 
 
 class Trees:
@@ -49,9 +55,16 @@ class Fitted:
         k = idx[d.y.isin(self.classes).to_numpy()]
         d, y = ch.d.iloc[k], ch.d.y.to_numpy()[k]
         self.ch, self.axis = ch.name, ch.axis
-        self.lib = Library(ch.X[k], ch.M[k], y, ch.axis, ids=d.record_id.to_numpy(), **(SEARCH[ch.name] if search is None else search))
+        ids = d.record_id.to_numpy()
+        self.lib = Nearest(ch.X[k], y, thermal.tga_shape, ids) if ch.name == "tga" else Library(ch.X[k], ch.M[k], y, ch.axis, ids=ids, **(SEARCH[ch.name] if search is None else search))
         kind, base = MODEL[ch.name]
         kind, opts = model or kind, {**(base if model in (None, kind) else {}), **(opts or {})}
+        if ch.name in NAMES_ONLY:
+            u = idx[ch.d.y.iloc[idx].isin(UNSEEN).to_numpy()]
+            if len(u):
+                self.untaught = Nearest(ch.X[u], ch.d.material_label.iloc[u].to_numpy(str), thermal.tga_shape, ch.d.record_id.iloc[u].to_numpy())
+                k = np.r_[k, u]
+                d, y = ch.d.iloc[k].assign(y=[*y, *[OTHER] * len(u)]), np.r_[y, [OTHER] * len(u)].astype(object)
         w = weights(d.reset_index(drop=True))
         self.kind = kind
         if ch.Z is not None:
@@ -59,12 +72,16 @@ class Fitted:
         else:
             self.model = MODELS[kind](seed=seed, **opts).fit(ch.X[k], ch.M[k], y, w, ch.axis)
         self.model_only = model_only  # the sweep skips the search, which its rows do not use
-        assert list(self.model.classes) == list(self.classes) == list(self.lib.classes)
+        assert [c for c in self.model.classes if c != OTHER] == list(self.classes) == list(self.lib.classes)
 
     def raw(self, X, M, Z=None):
         S, hit, top = self.lib.best(X, M, return_hit=True) if not self.model_only else (np.zeros((len(X), len(self.classes))), None, np.zeros(len(X)))
         L = self.model.logits(Z) if Z is not None else self.model.logits(X, M)
-        return dict(search=S, model=L, hit=hit, top=top)
+        r = dict(search=S, model=L, hit=hit, top=top)
+        if self.ch in NAMES_ONLY:
+            o = np.asarray(self.model.classes) == OTHER
+            r |= dict(model=L[:, ~o], other=np.exp(L[:, o]).sum(1), loss=1 - thermal.mass_rate(X)[0][:, -1], lime=thermal.lime_step(X))
+        return r
 
 
 class _Flat(Boosting):
@@ -92,7 +109,7 @@ class Channel:
             self.pure = self.d.mixture_kind.isna().to_numpy()
         elif name == "tga":
             self.d, self.X, self.M, self.S, self.read = thermal.tga_table()
-            self.Z, self.axis = self.S.to_numpy(float), thermal.TG_AXIS
+            self.Z, self.axis = thermal.tga_inputs(self.X, self.S), thermal.TG_AXIS
             self.pure = self.d.mixture_kind.isna().to_numpy()
         else:
             self.d, self.X, self.M = load(name)
@@ -134,6 +151,7 @@ class Out:
     top: np.ndarray
     idx: np.ndarray
     kind: str = "source"
+    more: dict = field(default_factory=dict)     # TGA: how much each curve looks like the untaught records, its loss and its calcium hydroxide step
 
 
 def cross(ch, idx, group, kind="source", seed=0, **kw):
@@ -141,6 +159,7 @@ def cross(ch, idx, group, kind="source", seed=0, **kw):
     y = ch.d.y.to_numpy()[idx]
     classes = np.array(sorted(set(y) - UNSEEN))
     S, L, top, ok = np.full((len(idx), len(classes)), np.nan), np.full((len(idx), len(classes)), np.nan), np.full(len(idx), np.nan), np.zeros(len(idx), bool)
+    more = {}
     for g in pd.unique(group):
         te = group == g
         f = Fitted(ch, idx[~te], seed=seed, **kw)
@@ -150,7 +169,10 @@ def cross(ch, idx, group, kind="source", seed=0, **kw):
         r = f.raw(ch.X[idx[q]], ch.M[idx[q]], ch.z(idx[q]))
         c = np.searchsorted(classes, f.classes)
         S[np.ix_(q, c)], L[np.ix_(q, c)], top[q], ok[q] = r["search"], r["model"], r["top"], True
-    return Out(classes, y[ok], np.asarray(group)[ok], S[ok], L[ok], top[ok], idx[ok], kind)
+        for m in ("other", "loss", "lime"):
+            if m in r:
+                more.setdefault(m, np.full(len(idx), np.nan))[q] = r[m]
+    return Out(classes, y[ok], np.asarray(group)[ok], S[ok], L[ok], top[ok], idx[ok], kind, {m: v[ok] for m, v in more.items()})
 
 
 def dev_predictions(ch, seed=0):
@@ -159,7 +181,7 @@ def dev_predictions(ch, seed=0):
 
     from agents.harvest import ROOT
     kind, g = ch.folds()
-    tag = hashlib.sha256("|".join([str(len(ch.d)), *ch.d.record_id.iloc[ch.dev], *ch.d.y.iloc[ch.dev], *sorted(THIN), *map(str, g), str(MODEL[ch.name]), str(SEARCH[ch.name])]).encode()).hexdigest()[:10]
+    tag = hashlib.sha256("|".join([str(len(ch.d)), *ch.d.record_id.iloc[ch.dev], *ch.d.y.iloc[ch.dev], *sorted(THIN), *map(str, g), str(MODEL[ch.name]), str(SEARCH[ch.name]), *(["other, 20 degree means, lime"] if ch.name == "tga" else [])]).encode()).hexdigest()[:10]
     f = ROOT / f"cache/dev_{ch.name}_{seed}_{tag}.pkl"
     if f.exists():
         return pickle.loads(f.read_bytes())
@@ -176,13 +198,25 @@ def softmax(L, t):
     return P / P.sum(1, keepdims=True)
 
 
-BOTH = ("infrared", "raman")       # chosen on development laboratories, see ident/ranking.py
+BOTH = ("infrared", "raman", "tga")       # chosen on development laboratories, see ident/ranking.py
 
 
 def together(name, P, S):
     """The order in which materials are listed: the mean of the model's and the search's probabilities. Giving a name still needs the model to be sure and both to agree;
     when they agree the mean has the same material first."""
     return (P + S) / 2 if name in BOTH else P
+
+
+def unlike(r):
+    """TGA: a flat curve, or one that looks more like the untaught records than like anything taught."""
+    return (r["loss"] <= LEAST_LOSS) | (r["other"] > .5)
+
+
+def sure(channel, r, classes, P):
+    """TGA's rule for giving a name: a material in NAMES_ONLY, more likely than not once the untaught class has taken its share, the search puts it first as well, and the
+    curve shows the calcium hydroxide step of hydrated cement."""
+    best = P.argmax(1)
+    return np.isin(np.asarray(classes)[best], NAMES_ONLY[channel]) & (P.max(1) * (1 - r["other"]) > .5) & (np.nanargmax(r["search"], 1) == best) & (r["lime"] > LIME) & ~unlike(r)
 
 
 def thin(classes, best):
@@ -216,7 +250,7 @@ class Calibration:
         w, true = balanced_weights(o.group), np.searchsorted(o.classes, o.y)
         r = np.arange(len(o.y))
         c = cls(o.classes, basis=o.kind, n=len(o.y))
-        for m, lo, hi in (("search", 1, 300), ("model", .02, 5)):
+        for m, lo, hi in (("search", .05 if getattr(o, "more", None) else 1, 300), ("model", .02, 5)):     # a distance in per cent needs a smaller factor than a correlation
             nll = lambda lt: -(w * np.log(np.clip(softmax(getattr(o, m), np.exp(lt))[r, true], 1e-9, 1))).sum()
             t = float(np.exp(minimize_scalar(nll, bounds=(np.log(lo), np.log(hi)), method="bounded").x))
             setattr(c, "t_" + m, t)
@@ -229,6 +263,11 @@ class Calibration:
         c.novel = float(weighted_quantile(o.top, w, alpha_novel))
         return c
 
+    def unknown(self, r, novel=None):
+        """Is the sample too unlike everything taught to have a say?"""
+        new = r["top"] < (self.novel if novel is None else novel)
+        return new | unlike(r) if "other" in r else new
+
     def proba(self, r, method="model"):
         return softmax(r[method], getattr(self, "t_" + method))
 
@@ -237,8 +276,10 @@ class Calibration:
         classes = self.classes if classes is None else classes
         P = self.proba(r, method)
         size = (1 - P <= (self.q[method] if q is None else q)).sum(1)
-        new = r["top"] < (self.novel if novel is None else novel)
+        new = self.unknown(r, novel)
         best = P.argmax(1)
+        if "other" in r and method == "model":
+            return P, best, sure("tga", r, classes, P), size, new
         return P, best, (size == 1) & ~new & ~thin(classes, best), size, new
 
 
