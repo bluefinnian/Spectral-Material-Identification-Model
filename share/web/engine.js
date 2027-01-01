@@ -845,6 +845,27 @@ function together(a, b, A, B, f) {
   const thin = E.some(([, m]) => m.never_named.includes(best)), ok = Math.max(...p) >= f.limit && !thin && !(a.novel && b.novel) && (a.alone || b.alone);
   return { answer: ok ? best : null, ranked, why: ok ? '' : a.novel && b.novel ? 'neither spectrum resembles a taught material' : 'neither measurement is sure enough by itself' };
 }
+/** ident/advice.py's chance(): how often the right material would come first once the other spectrum is there too, from what that spectrum said of each candidate in laboratories it had not seen. */
+class Advice {
+  constructor(m, f) { this.m = m; this.f = f; this.kept = {}; }
+  rows(k, c) { const t = this.m.channels[k].by[c]; return t === undefined ? null : this.kept[k + c] ||= Float64Array.from(atob(t), v => Math.exp(-v.charCodeAt(0) / this.m.step)); }
+  /** The probabilities over every material of the two techniques, from one result. */
+  spread(r, classes) { const U = this.f.universe, n = U.length, w = this.f.weight[r.channel], rest = Math.max(1 - Math.max(...r.model), 1e-3) / n; return softmax(U.map(c => { const j = classes.indexOf(c); return w * LN(Math.max(j < 0 ? rest : r.model[j], 1e-6) * n); }), 1); }
+  chance(p, k) {
+    const U = this.f.universe, n = U.length, cl = this.m.channels[k].classes, N = cl.length, at = U.map(c => cl.indexOf(c)), now = p.map(v => LN(Math.max(v, 1e-9))), best = p.indexOf(Math.max(...p)), w = this.f.weight[k]; let total = 0;
+    for (let i = 0; i < n; i++) {
+      if (!(p[i] > .01)) continue; const V = this.rows(k, U[i]); if (!V) { total += i === best ? p[i] : 0; continue; } const R = V.length / N; let hit = 0;
+      for (let r = 0; r < R; r++) { let top = 0; for (let j = 0; j < N; j++) top = Math.max(top, V[r * N + j]); const rest = Math.max(1 - top, 1e-3) / n; let b = 0, most = -Infinity; for (let j = 0; j < n; j++) { const v = now[j] + w * LN(Math.max(at[j] < 0 ? rest : V[r * N + at[j]], 1e-6) * n); if (v > most) { most = v; b = j; } } hit += b === i; }
+      total += p[i] * hit / R;
+    }
+    return total;
+  }
+}
+/** Elements that some of the formulas hold and others do not, most telling first. No X-ray method sees hydrogen. */
+function splitting(formulas) {
+  const S = formulas.map(f => new Set([...elementsOf(f)].filter(e => e !== 'H' && e !== 'D'))), n = {}; for (const s of S) for (const e of s) n[e] = (n[e] || 0) + 1;
+  return Object.keys(n).filter(e => n[e] < S.length).sort((a, b) => Math.abs(n[a] - S.length / 2) - Math.abs(n[b] - S.length / 2) || (a < b ? -1 : 1));
+}
 /** A spectrum and a powder pattern: the 30 closest crystalline names of the spectrum, each scored against the pattern, ordered by the sum of the two ranks (share/minerals.py). */
 function withPattern(r, q, D) {
   const key = c => Object.keys(c).sort().join('-');
@@ -870,5 +891,5 @@ function biological(r, f, table) {
   const out = [...new Set(reads)]; if (first && !yes.has(first.name)) out.near = first.name; return out;
 }
 
-root.Engine = { biological, Alloys, assayed, readAssay, workbook, readComposition, fault, thin, byWeight, known, agrees, together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
+root.Engine = { Advice, splitting, biological, Alloys, assayed, readAssay, workbook, readComposition, fault, thin, byWeight, known, agrees, together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
 })(typeof globalThis !== 'undefined' ? globalThis : window);

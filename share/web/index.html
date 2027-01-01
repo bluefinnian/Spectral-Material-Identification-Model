@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Material identifier</title>
-<meta name="claude:search" content="A tool that identifies a material from infrared, Raman, powder X-ray diffraction, DSC, TGA or mass spectrometry files, an alloy grade from its composition or an XRF result table, or the L or D form of a molecule from its optical rotation, circular dichroism or a chiral column. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
+<meta name="claude:search" content="A tool that identifies a material from infrared, Raman, powder X-ray diffraction, DSC, TGA or mass spectrometry files, a molecule from its NMR shifts, an alloy grade from its composition or an XRF result table, or the L or D form of a molecule from its optical rotation, circular dichroism or a chiral column. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
 <meta name="viewport" content="width=device-width">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -34,9 +34,9 @@
   <h2 class="title">Method</h2>
   <ol class="steps">
     <li><h3>Clean</h3><p>The background and cosmic-ray spikes are removed, and the curve is put on a common axis. Regions the instrument did not cover stay blank.</p></li>
-    <li><h3>Compare</h3><p>A neural network gives each material it was taught a probability. Separately, a library search finds the closest measured spectrum. Candidates are ordered by the mean of the two. DSC and TGA use decision trees in place of the network. Mass spectra are searched by precursor mass and ranked by their shared peaks.</p></li>
-    <li><h3>Combine</h3><p>Infrared and Raman probabilities are combined. For minerals and salts, the powder pattern reorders the candidates by the sum of both ranks. DSC, TGA, mass spectra, alloy grades and mirror-image forms are listed separately.</p></li>
-    <li><h3>Decide</h3><p>A name is given only when one material is left, both methods agree and nothing else on file is closer. Otherwise the result is a shortlist.</p></li>
+    <li><h3>Compare</h3><p>A neural network gives each material it was taught a probability. Separately, a library search finds the closest measured spectrum. Candidates are ordered by the mean of the two. DSC and TGA use decision trees in place of the network. Mass spectra are searched by precursor mass and ranked by their shared peaks. NMR shifts are compared with every list on file, and decision trees weigh the closest twenty.</p></li>
+    <li><h3>Combine</h3><p>Infrared and Raman probabilities are combined. For minerals and salts, the powder pattern reorders the candidates by the sum of both ranks. 13C and 1H shifts are weighed together. DSC, TGA, mass spectra, NMR, alloy grades and mirror-image forms are listed separately.</p></li>
+    <li><h3>Decide</h3><p>A name is given only when one material is left, both methods agree and nothing else on file is closer. Otherwise the result is a shortlist, with the measurement that would help most.</p></li>
   </ol>
   <div class="split"><h3>Results</h3><dl>
     <dt>Identified</dt><dd>One material meets every condition for a name.</dd>
@@ -47,7 +47,7 @@
     <dt>Conflict</dt><dd>Infrared and Raman point to different materials. Check that both are the same sample.</dd>
     <dt>Probability</dt><dd>For the materials the network was taught, mostly plastics. It includes the library search.</dd>
     <dt>Likeness</dt><dd>For everything else on file, mostly minerals. 1.00 is an identical curve. Likeness alone never gives a name.</dd>
-    <dt>Score</dt><dd>For molecules by MS/MS. A name needs at least 0.87, the level at which names were 95 % right in development.</dd>
+    <dt>Score</dt><dd>For molecules. A name needs at least 0.87 by MS/MS, 0.40 by 13C, 0.79 by 1H and 0.65 by both, the levels at which names were 95 % right in development.</dd>
     <dt>Similarity</dt><dd>For molecules by GC-MS. 1.00 is an identical peak list.</dd>
     <dt>Fit</dt><dd>How well the pattern matches the lines of a crystal structure. Higher is better.</dd>
   </dl></div>
@@ -59,6 +59,7 @@
     <dt>DSC</dt><dd>Temperature and heat flow, heating or cooling. From a heat, cool, heat file the last heating is used.</dd>
     <dt>TGA</dt><dd>Temperature and mass, from below 100 to above 500 °C.</dd>
     <dt>Mass spectrum</dt><dd>A peak list of m/z and intensity, or an MGF, MSP or MassBank file. MS/MS needs the precursor m/z.</dd>
+    <dt>NMR</dt><dd>13C or 1H shifts in ppm: typed, as a peak list, or pasted as the line from a paper. Letters for the splitting, such as d or q, help with 1H. A raw spectrum is not read.</dd>
     <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Or a result table from XRF, LIBS, spark emission or EDS, as CSV, text or Excel. Raw spectra of these are not read. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
     <dt>Biological material</dt><dd>Choose it if the sample is a protein, sugar, fat, nucleic acid, or a material such as wood, silk, leather or bone. The infrared, Raman, DSC and TGA lists then hold only biological materials, and a sample that reads as something else is reported as such. Crystal structures, molecules and alloys are not narrowed.</dd>
     <dt>Mirror-image form</dt><dd>The molecule, by name or InChIKey, and one of these: an optical rotation at the sodium line (589 nm) with its solvent, a circular dichroism curve in nm, a vibrational circular dichroism curve in cm⁻¹, or the peak areas of a chiral column with the time of a pure standard.</dd>
@@ -73,7 +74,7 @@
     <dt>Close relatives</dt><dd>HDPE and LDPE are separated only when a DSC melting point is added, as are nylon 6 and nylon 66. ASA is often read as ABS.</dd>
     <dt>DSC alone</dt><dd>A shortlist only. PVC and polyurethane, which hardly melt, are missed.</dd>
     <dt>TGA alone</dt><dd>Names hydrated cement only, when its calcium hydroxide step shows. Plastics and cellulose get a shortlist.</dd>
-    <dt>Molecules</dt><dd>Only molecules on file can be found. Isomers are the most common mistake. The GC-MS library is small.</dd>
+    <dt>Molecules</dt><dd>Only molecules on file can be found. Isomers are the most common mistake. The GC-MS library is small. NMR is for pure molecules in solution. Its lists were read from papers by software, and about 1 in 50 belongs to another molecule.</dd>
     <dt>Mirror images</dt><dd>Infrared, Raman, mass spectra and ordinary NMR are the same for both forms. Most amino acid curves come from one laboratory. Vibrational curves are on file for terpenes only, each in one form, so those answers are untested. Raman optical activity and your own reference curves are read by the command line only.</dd>
     <dt>Plastics by XRD</dt><dd>Polyethylene is the only plastic in the pattern library.</dd>
     <dt>Alloy grades</dt><dd>693 grades, mostly steels. The sample may be one that is not in the table. Composition does not show heat treatment.</dd>
@@ -103,6 +104,9 @@
   <h3 class="sub">Two measurements of one material</h3>
   <table class="stack" id="two"></table>
   <p class="note">Pairs were assembled from different specimens of the same material, scored with one measurement and then with both.</p>
+  <h3 class="sub">What to measure next</h3>
+  <table class="stack" id="advice"></table>
+  <p class="note">The estimate is the one shown with the suggestion. On these held-out cases it was too low.</p>
   <h3 class="sub">Alloy grades by composition</h3>
   <table class="stack" id="grades"></table>
   <p class="note">The measured alloys are not an unseen test: they helped to set the error ranges and the allowance for small residuals. The simulated compositions are drawn within the limits of each grade.</p>
@@ -122,6 +126,7 @@
 <footer><p>Finn Kelly</p><p>Non-commercial student project</p><p><a href="https://github.com/bluefinnian/Spectral-Material-Identification-Model">Code and full report</a></p></footer>
 <script src="engine.js"></script>
 <script src="chiral.js"></script>
+<script src="nmr.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
