@@ -1,0 +1,27 @@
+{
+ "rotation": {
+  "cases": 49,
+  "right": 43,
+  "wrong": 0
+ },
+ "samples": {
+  "cases": 23,
+  "right": 23,
+  "wrong": 0
+ },
+ "mixtures": {
+  "cases": 24,
+  "right": 24,
+  "wrong": 0
+ },
+ "unnamed": {
+  "cases": 38,
+  "right": 34,
+  "wrong": 0
+ },
+ "impostors": {
+  "cases": 750,
+  "wrong": 0
+ },
+ "molecules": 255
+}

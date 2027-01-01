@@ -52,7 +52,7 @@ def test_every_spectrum_on_the_page_comes_from_an_open_credited_source():
 
 def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
-    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition"]
+    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition", "form"]
     for c in ("infrared", "raman", "dsc", "tga"):
         m = json.loads((WEB / f"data/{c}.json").read_text())
         assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in m["sources"]} | set(m.get("untaught", {}).get("sources", []))
@@ -190,3 +190,13 @@ def test_scores_cover_every_laboratory():
         t, q = pd.read_csv(WEB.parent / f"all_laboratories_{c}.csv"), s[c]["everywhere"]
         assert q["laboratories"] == t.source.nunique() > s[c]["laboratories"] and abs(q["first"] - (t.place == 1).mean()) < 1e-3
         assert not set(t[t.part == "development"].source) & set(t[t.part == "held out"].source)
+
+
+def test_mirror_image_forms_match_the_tool(tmp_path):
+    from ident import chiral
+    from share import chiral as page
+    if not shutil.which("node"):
+        pytest.skip("needs node")
+    assert page.check(WEB / "data") == []
+    d = json.loads((WEB / "data/chiral.json").read_text())
+    assert len(d["rotations"]) == len(chiral.table()) and all(c["licence"] == "CC BY 4.0" and c["authors"] for c in d["curves"])

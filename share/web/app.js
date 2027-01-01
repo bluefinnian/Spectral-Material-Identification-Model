@@ -1,7 +1,7 @@
 {
 const $ = id => document.getElementById(id), E = Engine;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const LABEL = { infrared: 'Infrared', raman: 'Raman', xrd: 'Powder XRD', dsc: 'DSC', tga: 'TGA', mass: 'Mass spectrum' }, KINDS = Object.keys(LABEL), LISTS = [...KINDS, 'composition'], SPECTRA = ['infrared', 'raman'], HEAT = ['dsc', 'tga'];
+const LABEL = { infrared: 'Infrared', raman: 'Raman', xrd: 'Powder XRD', dsc: 'DSC', tga: 'TGA', mass: 'Mass spectrum' }, KINDS = Object.keys(LABEL), LISTS = [...KINDS, 'composition', 'form'], SPECTRA = ['infrared', 'raman'], HEAT = ['dsc', 'tga'];
 const FULL = { EVA: 'EVA (ethylene-vinyl acetate)', PA: 'Nylon (PA)', PAN: 'Polyacrylonitrile (PAN)', PC: 'Polycarbonate (PC)', PE: 'Polyethylene (PE)', PET: 'Polyester (PET)', PMMA: 'Acrylic (PMMA)', POM: 'Acetal (POM)', PP: 'Polypropylene (PP)', PS: 'Polystyrene (PS)', PU: 'Polyurethane (PU)', PVA: 'Polyvinyl alcohol (PVA)' };
 const nice = n => FULL[n] || String(n)[0].toUpperCase() + String(n).slice(1);
 const tokens = f => String(f).split(' ').sort().join(' ');
@@ -13,10 +13,11 @@ const EXAMPLES = [
   { say: 'Polyester fabric', files: [['examples/polyester_fabric_dsc.txt', 'dsc']] },
   { say: 'PVC filament', files: [['examples/pvc_filament_tga.txt', 'tga']] },
   { say: 'Fungicide', files: [['examples/fungicide_msms.txt', 'mass']] },
+  { say: 'Amino acid', files: [['examples/amino_acid_cd.csv', 'form']], molecule: 'methionine' },
   { say: 'Stainless steel', files: [['examples/stainless_steel_xrf.csv', 'composition']] }];
 const INSTRUMENTS = [['unknown', 'Any instrument'], ['handheld XRF', 'Handheld XRF'], ['laboratory XRF', 'Laboratory XRF'], ['LIBS', 'LIBS'], ['spark emission', 'Spark emission'], ['ICP', 'ICP'], ['EDS', 'EDS']];
 const FAMILY = { Al: 'aluminium', copper: 'copper alloy', steel: 'steel', nickel: 'nickel alloy', stainless: 'stainless steel', 'tool steel': 'tool steel', 'ductile iron': 'ductile iron', magnesium: 'magnesium', titanium: 'titanium', zinc: 'zinc alloy', cobalt: 'cobalt alloy', 'grey iron': 'grey iron' };
-let items = [], shown = null, picked = null, example = null, made = null, out = null, want = null, living = false;      // living: the person says that the sample is biological
+let form = null, items = [], shown = null, picked = null, example = null, made = null, out = null, want = null, living = false;      // living: the person says that the sample is biological
 const loaded = {}, meta = {};
 
 // ------------------------------------------------ data
@@ -37,6 +38,7 @@ function library(k) {
   })().catch(e => { delete loaded[k]; delete meta[k]; throw e; });
 }
 const alloys = () => loaded.alloys ||= describe('alloys').then(m => { meta.grades = m.grades.length; return meta.alloyTable = new E.Alloys(m); }).catch(e => { delete loaded.alloys; delete meta.alloys; throw e; });
+const mirror = () => loaded.form ||= fetch('data/chiral.json').then(r => { if (!r.ok) throw Error('The library file for mirror-image forms did not load.'); return r.json(); }).then(m => (meta.form = new Chiral(m))).catch(e => { delete loaded.form; throw e; });
 const fused = () => loaded.together ||= fetch('data/together.json').then(r => r.json());
 
 // ------------------------------------------------ files in
@@ -49,34 +51,50 @@ function add(text, name, technique) {
 let load = 0, reset = 0, loading = false;
 const decode = b => { try { return new TextDecoder('utf-8', { fatal: true }).decode(b); } catch { const t = new TextDecoder().decode(b), w = new TextDecoder('windows-1252').decode(b); return /[\x00-\x08\x0e-\x1f]/.test(w.slice(0, 4000)) ? t : w; } };
 async function take(files, k) {
-  const was = { items, example, made, shown }, bad = [], half = loading, from = reset; load++; loading = false;
-  if (example !== null) { items = []; example = null; made = blank(); }
+  const was = { items, example, made, shown, form }, bad = [], half = loading, from = reset; load++; loading = false;
+  if (example !== null) { items = []; example = null; made = blank(); form = bare(); }
   for (const f of files) try {
     const b = new Uint8Array(await f.arrayBuffer()), le = b[0] === 255 && b[1] === 254, be = b[0] === 254 && b[1] === 255;
     if (from !== reset) return;
     const book = E.workbook(b), t = book ? '' : le || be ? new TextDecoder(le ? 'utf-16le' : 'utf-16be').decode(b) : decode(b), to = files.length === 1 ? k : null;
     if ((book && to && to !== 'composition') || (b[0] === 208 && b[1] === 207)) throw Error(book ? 'Excel files are read only as compositions. Save the curve as CSV.' : 'This is an old Excel file. Save it as .xlsx or CSV.');
-    if (to === 'composition' || book || (!to && E.assayed(t))) await table(t, book ? b : null, f.name); else add(t, f.name, to);
+    if (to === 'form' || (!to && /\bmdeg\b|circular dichroism/i.test(t.slice(0, 4000)))) signal(t, f.name); else if (to === 'composition' || book || (!to && E.assayed(t))) await table(t, book ? b : null, f.name); else add(t, f.name, to);
   } catch (e) { bad.push(`${f.name}: ${e.message}`); }
   if (from !== reset) return;
-  if (files.length === bad.length) { ({ items, example, made, shown } = was); if (half) await show(example); } else await run();
+  if (files.length === bad.length) { ({ items, example, made, shown, form } = was); if (half) await show(example); } else await run();
   if (bad.length) fail(bad.join(' '));
 }
 async function show(i) {
-  const me = ++load; reset++; turn++; loading = true; items = []; example = i; made = blank(); living = false;
+  const me = ++load; reset++; turn++; loading = true; items = []; example = i; made = blank(); form = { ...bare(), molecule: EXAMPLES[i].molecule || '' }; living = false;
   const got = await Promise.all(EXAMPLES[i].files.map(([f]) => fetch(f).then(r => { if (!r.ok) throw Error('The example did not load.'); return r.text(); }))); if (me !== load) return; loading = false;
-  for (const [n, [f, k]] of EXAMPLES[i].files.entries()) if (k === 'composition') await table(got[n], null, f.split('/').pop()); else add(got[n], f.split('/').pop(), k);
-  if (me !== load) return; shown = items[0]?.k || 'composition'; await run();
+  for (const [n, [f, k]] of EXAMPLES[i].files.entries()) if (k === 'form') signal(got[n], f.split('/').pop()); else if (k === 'composition') await table(got[n], null, f.split('/').pop()); else add(got[n], f.split('/').pop(), k);
+  if (me !== load) return; shown = items[0]?.k || (handed() ? 'form' : 'composition'); await run();
 }
 const blank = () => ({ text: '', unit: 'wt', whole: false, auto: false, instrument: 'unknown', none: [], file: '', samples: null, pick: 0 });
+/** The mirror-image box: the molecule, and what was measured with polarised light or on a chiral column. */
+const bare = () => ({ molecule: '', by: 'rotation', value: '', angle: false, c: '', path: '1', solvent: '', reference: '', peaks: '', standards: '', cd: null, vcd: null });
+const real = s => { const t = String(s).trim().replace(/−/g, '-').replace(',', '.'); return /^[-+]?(\d+\.?\d*|\.\d+)°?$/.test(t) ? parseFloat(t) : null; };
+const handed = () => !!(form.value.trim() || form.cd || form.vcd || form.peaks.trim()), any = () => items.length || made.text.trim() || handed();
+function signal(text, name) {
+  if (/^PK\x03\x04|^%PDF|^\x89PNG/.test(text) || (text.slice(0, 4000).match(/[\x00-\x08\x0e-\x1f\ufffd]/g) || []).length > 20) throw Error('This is not a text file. Save the curve as .txt or .csv.');
+  const c = Chiral.readCurve(text), k = c.x[c.x.length - 1] > 900 ? 'vcd' : 'cd'; form[k] = { name, ...c }; form.by = k; shown = 'form'; picked = null;
+}
+/** Every mirror-image measurement that was filled in, read one by one. */
+function forms(A) {
+  const q = form, m = q.molecule.trim(), all = [], put = (k, title, f) => { let v; try { v = f(); } catch (e) { v = { answer: null, reason: e.message.replace(/\.$/, '') }; } all.push({ k, title, ...v }); };
+  if (q.value.trim()) put('rotation', 'Optical rotation', () => { const n = real(q.value); if (n === null) throw Error('The rotation is not a number'); if (!m) throw Error('Enter the molecule. Many substances share one rotation'); return A.rotation(m, { [q.angle ? 'angle' : 'value']: n, c: real(q.c), path: real(q.path), solvent: q.solvent, reference: real(q.reference) }); });
+  for (const [k, t] of [['cd', 'Circular dichroism'], ['vcd', 'Vibrational circular dichroism']]) if (q[k]) put(k, t, () => A.curve(k, q[k].x, q[k].y, m || null));
+  if (q.peaks.trim()) put('column', 'Chiral column', () => A.column(q.peaks, q.standards, m || null));
+  return { all, ...A.agree(all) };
+}
 /** A sample of a result table, put into the box. What the instrument looked for and did not find is kept beside it. */
 function sample(n) { const q = made.samples[n], a = Object.entries(q.composition).sort((x, y) => y[1] - x[1]); Object.assign(made, { pick: n, unit: 'wt', whole: false, auto: false, text: a.filter(v => v[1] > 0).map(([e, v]) => `${e} ${+v.toPrecision(4)}`).join(', '), none: a.filter(v => !(v[1] > 0)).map(v => v[0]) }); }
 async function table(text, book, name) { const t = await E.readAssay(text, book); made = { ...blank(), file: name, samples: t.samples, instrument: t.instrument }; sample(0); shown = 'composition'; picked = null; }
 function fail(m) { $('error').textContent = m; $('error').hidden = !m; }
-function empty() { turn++; load++; reset++; loading = false; out = picked = example = shown = null; items = []; made = blank(); fail(''); draw(); $('answer').innerHTML = '<p class="state">Ready</p><h2>Add a measurement</h2>'; }
+function empty() { turn++; load++; reset++; loading = false; out = picked = example = shown = null; items = []; made = blank(); form = bare(); fail(''); draw(); $('answer').innerHTML = '<p class="state">Ready</p><h2>Add a measurement</h2>'; }
 
 // ------------------------------------------------ the answer
-let turn = 0; made = blank();
+let turn = 0; made = blank(); form = bare();
 async function run() {
   const mine = turn + 1;
   try { await work(); } catch (e) { console.warn(e); if (mine !== turn) return; out = picked = null; draw(); $('answer').innerHTML = '<p class="state">Not read</p><h2>No result</h2>'; fail('This could not be compared.'); }
@@ -94,12 +112,15 @@ async function work() {
   } catch (e) { i.q = null; fail(`${LABEL[i.k]}: ${e.message}`); }
   if (me !== turn) return;
   if (c.numbers && !c.error) try { r.composition = (await alloys()).rank(c.amounts, made.instrument, made.whole, c.listed); if (me !== turn) return; } catch (e) { fail(e.message); }
+  if (handed()) try { const A = await mirror(); if (me !== turn) return; r.form = forms(A); } catch (e) { if (me !== turn) return; fail(e.message); }
+  if (!items.length && !r.composition && r.form) { shown = 'form'; out = alone(r); picked = null; draw(); panel(); return; }
   if (!items.length && !r.composition) { out = picked = null; draw(); $('answer').innerHTML = '<p class="state">Ready</p><h2>Add a measurement or amounts</h2>'; return; }
-  if (!items.some(i => i.k === shown) && !(shown === 'composition' && r.composition)) shown = items[0]?.k || 'composition';
+  if (!items.some(i => i.k === shown) && !(shown === 'composition' && r.composition) && !(shown === 'form' && r.form)) shown = items[0]?.k || 'composition';
   const a = r.infrared, b = r.raman; let f = null;
   if (a && b) { const t = await fused(), L = k => items.find(i => i.k === k).lib; if (me !== turn) return; f = E.together(a, b, L('infrared'), L('raman'), t); }
   let reads = null; if (living) { const t = await describe('biological'); if (me !== turn) return; reads = E.biological(r, f, t); }
-  out = decide(r, f, c); if (reads) natural(out, reads); picked = (shown === 'composition' && out.rows.find(q => q.kind === 'grade')) || out.rows[0] || null; draw(); panel();
+  if (r.mass?.answer && !r.form) await mirror().catch(() => null); if (me !== turn) return;
+  out = decide(r, f, c); if (r.mass?.answer && !r.form && meta.form?.blocks.has(blockOf(r.mass.ranked[0]))) out.next = `${out.next ? out.next + ' ' : ''}Both mirror-image forms have this mass spectrum. An optical rotation or a chiral column tells them apart.`; if (reads) natural(out, reads); picked = (shown === 'composition' && out.rows.find(q => q.kind === 'grade')) || out.rows[0] || null; draw(); panel();
 }
 /** The composition box, read: amounts in weight %, and what the other techniques may take from it. */
 function contents() {
@@ -111,6 +132,21 @@ function contents() {
 }
 const tidy = n => { const t = String(n).replace(/\s*\[IIN-based.*$/i, '').trim() || n; return /^[A-Z][A-Z -]{5,}$/.test(t) ? t[0] + t.slice(1).toLowerCase() : t; };
 const cap = s => s[0].toUpperCase() + s.slice(1);
+const blockOf = c => c ? c.S.molecules[c.S.p.molecule[c.row]][2] : '';
+/** Mirror-image forms and nothing else. */
+function alone(r) {
+  const all = r.form.all, sure = all.filter(v => v.answer), one = sure[0] || all[0], d = { r, lists: [], rows: [], next: '' };
+  if (r.form.conflict) return Object.assign(d, { state: 'Conflict', head: 'Measurements disagree', why: `One says ${r.form.conflict[0]}, another ${r.form.conflict[1]}.`, next: 'Repeat one of them before you trust either.' });
+  const head = sure.length ? cap(one.answer) : one.racemate ? 'Racemate, or close to one' : 'The form stays open', why = all.length === 1 ? `${cap(one.reason)}.` : r.form.agreement ? 'The measurements agree.' : sure.length ? `By ${one.title.toLowerCase()}.` : '';
+  return Object.assign(d, { state: sure.length ? 'Form read' : 'No form', head, why });
+}
+/** One block for each mirror-image measurement, below everything else. */
+function shares(d) {
+  const F = d.r.form; if (!F) return ''; const single = F.all.length === 1 && !d.rows.length && !F.conflict, say = t => `<p class="why">${esc(t)}</p>`, bar = (n, w, t) => `<div class="row"><span>${esc(cap(String(n)))}</span><i class="m" style="--w:${w}%"></i><span>${esc(t)}</span></div>`;
+  return F.all.map(v => `<div class="cap"><h3>${v.title}</h3><span>${v.span || v.shares ? 'Share' : v.ranked ? 'Agreement' : ''}</span></div>` + (single ? '' : `<p><b>${esc(v.answer ? cap(v.answer) : 'No form')}</b></p>${say(cap(v.reason) + '.')}`)
+    + (v.span ? bar(v.form, v.share, v.span[0] === v.span[1] ? `${v.share} %` : `${v.span[0]}–${v.span[1]} %`) : '') + (v.shares || []).map(([n, p]) => bar(n, p, `${p} %`)).join('') + (v.ranked || []).slice(0, 4).map(h => bar(h.name, 100 * h.cosine, h.cosine.toFixed(2))).join('')
+    + [v.left?.length && `Not assigned: ${v.left.join(', ')}.`, v.same?.length && `Pure ${v.same.join(' or ')} would give this value too. Those are different molecules, not mirror images.`, v.excess && 'The curve gives the form in excess, not how much of it.', ...(v.warnings || []).map(w => w + '.')].filter(Boolean).map(say).join('')).join('');
+}
 /** The result of every measurement. Spectra and pattern decide as before; DSC, TGA and mass spectra are listed beside them and never averaged in. */
 function decide(r, f, c) {
   const heat = HEAT.filter(k => r[k] && !r[k].flat).map(k => ({ title: `${LABEL[k]}, taught materials`, unit: 'Probability', rows: r[k].ranked.slice(0, 5).map(c => ({ kind: 'taught', name: c.name, w: c.p, say: pc(c.p), only: k })) }));
@@ -197,16 +233,16 @@ function spectra(r, f, c) {
 }
 function panel() {
   let n = 0;
-  $('answer').innerHTML = `<p class="state">${esc(out.state)}</p><h2>${esc(out.head)}</h2><p class="why">${esc(out.why)}</p>` + out.lists.map(l => `<div class="cap"><h3>${esc(l.title)}</h3><span>${esc(l.unit)}</span></div>` + l.rows.map(r => `<button class="row" data-n="${n++}"><span>${esc(r.kind === 'taught' ? nice(r.name) : cap(r.name))}${r.formula && tokens(r.formula) !== tokens(r.name) ? ` <small>${esc(r.formula)}</small>` : ''}</span><i class="m" style="--w:${Math.min(100, 100 * r.w)}%"></i><span>${esc(r.say)}</span></button>`).join('')).join('')
-    + (out.rows.length ? `<div class="next"><p>${esc(out.next)}</p><button id="save">Export CSV</button></div>` : '');
-  $('answer').querySelectorAll('.row').forEach(b => { b.onclick = () => { picked = out.rows[+b.dataset.n]; if (picked.only) shown = picked.only; else if (picked.kind === 'xrd') shown = 'xrd'; else if (!SPECTRA.includes(shown) && !(shown === 'xrd' && picked.k !== undefined)) shown = items.find(i => SPECTRA.includes(i.k)).k; mark(); draw(); }; });
+  $('answer').innerHTML = `<p class="state">${esc(out.state)}</p><h2>${esc(out.head)}</h2><p class="why">${esc(out.why)}</p>` + out.lists.map(l => `<div class="cap"><h3>${esc(l.title)}</h3><span>${esc(l.unit)}</span></div>` + l.rows.map(r => `<button class="row" data-n="${n++}"><span>${esc(r.kind === 'taught' ? nice(r.name) : cap(r.name))}${r.formula && tokens(r.formula) !== tokens(r.name) ? ` <small>${esc(r.formula)}</small>` : ''}</span><i class="m" style="--w:${Math.min(100, 100 * r.w)}%"></i><span>${esc(r.say)}</span></button>`).join('')).join('') + shares(out)
+    + (out.rows.length || out.r.form ? `<div class="next"><p>${esc(out.next)}</p><button id="save">Export CSV</button></div>` : '');
+  $('answer').querySelectorAll('button.row').forEach(b => { b.onclick = () => { picked = out.rows[+b.dataset.n]; if (picked.only) shown = picked.only; else if (picked.kind === 'xrd') shown = 'xrd'; else if (!SPECTRA.includes(shown) && !(shown === 'xrd' && picked.k !== undefined)) shown = items.find(i => SPECTRA.includes(i.k)).k; mark(); draw(); }; });
   if ($('save')) $('save').onclick = () => {
-    const q = v => `"${String(v ?? '').replace(/^(?=[=+@-])/, "'").replace(/"/g, '""')}"`, rows = [['Result', out.state, out.head], ['Files', ...items.map(i => `${LABEL[i.k]}: ${i.name}`)], ...(made.text.trim() ? [['Composition', made.text, made.unit === 'at' ? 'Atomic %' : 'Weight %', made.whole ? 'Nothing else' : 'Others possible']] : []), ...(living ? [['Sample', 'Biological material']] : []), ['List', 'Material', 'Formula', 'Measure', 'Value'], ...out.lists.flatMap(l => l.rows.map(r => [l.title, r.name, r.formula, l.unit, r.say]))];
+    const q = v => `"${String(v ?? '').replace(/^(?=[=+@-])/, "'").replace(/"/g, '""')}"`, rows = [['Result', out.state, out.head], ['Files', ...items.map(i => `${LABEL[i.k]}: ${i.name}`)], ...(made.text.trim() ? [['Composition', made.text, made.unit === 'at' ? 'Atomic %' : 'Weight %', made.whole ? 'Nothing else' : 'Others possible']] : []), ...(living ? [['Sample', 'Biological material']] : []), ['List', 'Material', 'Formula', 'Measure', 'Value'], ...out.lists.flatMap(l => l.rows.map(r => [l.title, r.name, r.formula, l.unit, r.say])), ...(out.r.form?.all || []).map(v => [v.title, v.answer || 'No form', form.molecule, 'Share', v.span ? `${v.span[0]} to ${v.span[1]} %` : v.share ? `${v.share} %` : '', v.reason])];
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + rows.map(r => r.map(q).join(',')).join('\r\n')], { type: 'text/csv' })); a.download = 'material-identification.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
   mark();
 }
-const mark = () => $('answer').querySelectorAll('.row').forEach(b => b.setAttribute('aria-pressed', out.rows[+b.dataset.n] === picked));
+const mark = () => $('answer').querySelectorAll('button.row').forEach(b => b.setAttribute('aria-pressed', out.rows[+b.dataset.n] === picked));
 
 // ------------------------------------------------ slots
 function slots() {
@@ -216,25 +252,43 @@ function slots() {
     const i = items.find(q => q.k === k);
     if (!i) return `<div class="slot${k === 'mass' ? ' two' : ''} empty" data-k="${k}"><h3>${LABEL[k]}</h3><p>Drop a file here</p><div><button class="choose" id="choose-${k}">Choose file</button></div></div>`;
     const set = k === 'mass' ? `<select class="ei" id="ei" aria-label="Type">${opt([[false, 'MS/MS'], [true, 'GC-MS (EI)']], i.ei)}</select>${i.ei ? '' : `<input class="precursor" id="precursor" inputmode="decimal" placeholder="Precursor m/z" aria-label="Precursor m/z" value="${i.precursor ? +i.precursor.toFixed(4) : ''}"><select class="negative" id="negative" aria-label="Polarity">${opt([[false, 'Positive'], [true, 'Negative']], i.negative)}</select>`}` : k === 'dsc' ? `<select class="exo" id="exo" aria-label="Exotherm direction">${opt([['auto', 'Detect direction'], ['up', 'Exotherm up'], ['down', 'Exotherm down']], i.exo)}</select>` : k === 'infrared' ? `<select class="kind" id="kind" aria-label="Signal">${opt([['auto', 'Detect signal'], ['absorbance', 'Absorbance'], ['transmittance', 'Transmittance']], i.kind)}</select>` : k === 'xrd' ? `<select class="wave" id="wave" aria-label="X-ray tube">${opt([[1.54184, 'Cu tube'], [1.79026, 'Co tube'], [.71073, 'Mo tube'], [2.291, 'Cr tube'], [1.93735, 'Fe tube']], i.wave)}</select>` : '';
-    return `<div class="slot${k === 'mass' ? ' two' : ''}${k === shown ? ' on' : ''}" data-k="${k}"><h3>${LABEL[k]}</h3><button class="drop" id="drop-${k}" aria-label="Remove ${LABEL[k]} file">×</button><p>${esc(i.name)}</p><div>${set}${items.length > 1 || graded ? `<button class="view" id="view-${k}" aria-pressed="${k === shown}">View</button>` : ''}</div></div>`;
+    return `<div class="slot${k === 'mass' ? ' two' : ''}${k === shown ? ' on' : ''}" data-k="${k}"><h3>${LABEL[k]}</h3><button class="drop" id="drop-${k}" aria-label="Remove ${LABEL[k]} file">×</button><p>${esc(i.name)}</p><div>${set}${items.length > 1 || graded || out?.r.form ? `<button class="view" id="view-${k}" aria-pressed="${k === shown}">View</button>` : ''}</div></div>`;
   };
   const c = contents(), given = Object.entries(c.amounts).filter(([, v]) => v !== 0);
-  $('slots').innerHTML = KINDS.map(box).join('') + `<div class="slot wide${shown === 'composition' && graded ? ' on' : ''}" data-k="composition"><label for="elements">Composition</label><input id="elements" placeholder="Fe 70, Cr 18, Ni 8   or   Fe, O, S" autocomplete="off" spellcheck="false" value="${esc(made.text)}"><div><select id="living" aria-label="Kind of sample">${opt([[false, 'Any material'], [true, 'Biological material']], living)}</select>${made.samples?.length > 1 ? `<select id="sample" aria-label="Sample">${opt(made.samples.slice(0, 500).map((q, n) => [n, esc(q.name || `Sample ${n + 1}`)]), made.pick)}</select>` : ''}<select id="instrument" aria-label="Instrument">${opt(INSTRUMENTS, made.instrument)}</select><select id="unit" aria-label="Unit">${opt([['wt', 'Weight %'], ['at', 'Atomic %']], made.unit)}</select><select id="whole" aria-label="Other elements">${opt([[false, 'Others possible'], [true, 'Nothing else']], made.whole)}</select>${made.file ? '<button class="off" id="drop-composition">Remove file</button>' : '<button class="choose" id="choose-composition">Choose file</button>'}${graded && items.length ? `<button class="view" id="view-composition" aria-pressed="${shown === 'composition'}">View</button>` : ''}</div><p id="given">${esc(made.file ? `${made.file}${made.samples[made.pick].readings > 1 ? `, mean of ${made.samples[made.pick].readings} readings` : ''}. ${made.none.length ? `Not found: ${made.none.join(', ')}.` : ''}` : given.length ? given.map(([e, v]) => v === null ? e : `${e} ${v < .001 ? v.toPrecision(1) : +v.toFixed(3)} %`).join(', ') + (made.unit === 'at' && c.numbers ? ' by weight' : '') : 'Optional. Elements you are sure of, with amounts if known.')}</p></div>`;
+  $('slots').innerHTML = KINDS.map(box).join('') + `<div class="slot wide${shown === 'composition' && graded ? ' on' : ''}" data-k="composition"><label for="elements">Composition</label><input id="elements" placeholder="Fe 70, Cr 18, Ni 8   or   Fe, O, S" autocomplete="off" spellcheck="false" value="${esc(made.text)}"><div><select id="living" aria-label="Kind of sample">${opt([[false, 'Any material'], [true, 'Biological material']], living)}</select>${made.samples?.length > 1 ? `<select id="sample" aria-label="Sample">${opt(made.samples.slice(0, 500).map((q, n) => [n, esc(q.name || `Sample ${n + 1}`)]), made.pick)}</select>` : ''}<select id="instrument" aria-label="Instrument">${opt(INSTRUMENTS, made.instrument)}</select><select id="unit" aria-label="Unit">${opt([['wt', 'Weight %'], ['at', 'Atomic %']], made.unit)}</select><select id="whole" aria-label="Other elements">${opt([[false, 'Others possible'], [true, 'Nothing else']], made.whole)}</select>${made.file ? '<button class="off" id="drop-composition">Remove file</button>' : '<button class="choose" id="choose-composition">Choose file</button>'}${graded && items.length ? `<button class="view" id="view-composition" aria-pressed="${shown === 'composition'}">View</button>` : ''}</div><p id="given">${esc(made.file ? `${made.file}${made.samples[made.pick].readings > 1 ? `, mean of ${made.samples[made.pick].readings} readings` : ''}. ${made.none.length ? `Not found: ${made.none.join(', ')}.` : ''}` : given.length ? given.map(([e, v]) => v === null ? e : `${e} ${v < .001 ? v.toPrecision(1) : +v.toFixed(3)} %`).join(', ') + (made.unit === 'at' && c.numbers ? ' by weight' : '') : 'Optional. Elements you are sure of, with amounts if known.')}</p></div>` + polar(opt);
   $('slots').querySelectorAll('.slot[data-k]').forEach(b => {
     const k = b.dataset.k, i = items.find(q => q.k === k), on = (c, e, f) => { const q = b.querySelector('.' + c); if (q) q[e] = f; };
     on('choose', 'onclick', () => { want = k; $('file').click(); }); on('kind', 'onchange', e => { i.kind = e.target.value; run(); }); on('wave', 'onchange', e => { i.wave = +e.target.value; run(); });
     on('exo', 'onchange', e => { i.exo = e.target.value; run(); }); on('ei', 'onchange', e => { i.ei = e.target.value === 'true'; run(); }); on('negative', 'onchange', e => { i.negative = e.target.value === 'true'; run(); }); on('precursor', 'onchange', e => { i.precursor = parseFloat(e.target.value.replace(',', '.')) || null; run(); });
-    on('view', 'onclick', () => { shown = k; picked = out?.rows.find(r => r.only ? r.only === k : k === 'xrd' ? r.kind === 'xrd' || r.k !== undefined : SPECTRA.includes(k)) || picked; if (out) mark(); draw(); }); on('drop', 'onclick', () => { items = items.filter(q => q !== i); example = null; shown = items[0]?.k; items.length || made.text.trim() ? run() : empty(); });
+    on('view', 'onclick', () => { shown = k; picked = out?.rows.find(r => r.only ? r.only === k : k === 'xrd' ? r.kind === 'xrd' || r.k !== undefined : SPECTRA.includes(k)) || picked; if (out) mark(); draw(); }); on('drop', 'onclick', () => { items = items.filter(q => q !== i); example = null; shown = items[0]?.k; any() ? run() : empty(); });
   });
-  $('living').onchange = e => { living = e.target.value === 'true'; if (items.length || made.text.trim()) run(); };
+  polarised();
+  $('living').onchange = e => { living = e.target.value === 'true'; if (any()) run(); };
   if ($('sample')) $('sample').onchange = e => { sample(+e.target.value); again(); };
   $('instrument').onchange = e => { made.instrument = e.target.value; again(); }; if ($('drop-composition')) $('drop-composition').onclick = () => { made = blank(); again(); };
-  const again = () => { example = null; if (items.length || made.text.trim()) { if (!items.length) shown = 'composition'; run(); } else empty(); };
+  const again = () => { example = null; if (any()) { if (!items.length) shown = made.text.trim() ? 'composition' : 'form'; run(); } else empty(); };
   $('elements').onchange = e => { made.text = e.target.value; if (!made.text.trim()) made = blank(); const full = !made.file && contents().total >= 98; if (full && !made.whole) { made.whole = made.auto = true; } else if (!full && made.auto) { made.whole = made.auto = false; } again(); }; $('elements').onkeydown = e => { if (e.key === 'Enter') e.target.blur(); };
   $('unit').onchange = e => { made.unit = e.target.value; again(); }; $('whole').onchange = e => { made.whole = e.target.value === 'true'; made.auto = false; again(); };
   if ($('view-composition')) $('view-composition').onclick = () => { shown = 'composition'; picked = out.rows.find(q => q.kind === 'grade'); mark(); draw(); };
   $('examples').querySelectorAll('button').forEach((b, i) => b.setAttribute('aria-pressed', i === example));
 }
+
+/** The mirror-image slot. Its fields follow from what was measured. */
+function polar(opt) {
+  const q = form, field = (id, hint, name, mode) => `<input id="form-${id}" ${mode || 'inputmode="text"'} placeholder="${hint}" aria-label="${name}" autocomplete="off" value="${esc(q[id])}">`, c = q[q.by], r = out?.r.form?.all.find(v => v.k === 'rotation'), num = 'inputmode="text"';
+  const set = q.by === 'rotation' ? `<select id="form-angle" aria-label="Kind of reading">${opt([[false, 'Specific rotation'], [true, 'Angle read']], q.angle)}</select>${field('value', q.angle ? 'Angle, °' : 'For example +13.9', 'Rotation in degrees')}${q.angle ? field('c', 'g/100 mL', 'Concentration in g/100 mL', num) + field('path', 'Path, dm', 'Path length in dm', num) : ''}<select id="form-solvent" aria-label="Solvent">${opt([['', 'Solvent'], ...SOLVENTS.map(s => [s, cap(s)])], q.solvent)}</select>${r?.unknown || q.reference ? field('reference', 'Pure form, °', 'Rotation of the pure form in degrees') : ''}`
+    : q.by === 'column' ? field('peaks', 'Peaks: 10.2=95.1, 12.4=4.9', 'Peaks as minutes=area') + field('standards', 'Standards: L=10.2, D=12.5', 'Times of pure standards') : c ? '<button class="off" id="drop-form">Remove file</button>' : '<button class="choose" id="choose-form">Choose file</button>';
+  const hint = c ? c.name : handed() && !(q.by === 'cd' || q.by === 'vcd') ? '' : { rotation: 'Optional. L or D, from an optical rotation at 589 nm.', cd: 'Optional. L or D, from a curve in nm and signal with its sign.', vcd: 'Optional. L or D, from a curve in cm⁻¹ and signal with its sign.', column: 'Optional. L or D, from peak areas and the time of a pure standard.' }[q.by];
+  return `<div class="slot wide polar${shown === 'form' && out?.r.form ? ' on' : ''}" data-k="form"><label for="form-molecule">Mirror-image form</label><input id="form-molecule" list="molecules" placeholder="Molecule, for example alanine" autocomplete="off" spellcheck="false" value="${esc(q.molecule)}"><datalist id="molecules">${(meta.form?.names || []).map(n => `<option value="${esc(n)}">`).join('')}</datalist><div><select id="form-by" aria-label="Measurement">${opt([['rotation', 'Optical rotation'], ['cd', 'CD curve'], ['vcd', 'VCD curve'], ['column', 'Chiral column']], q.by)}</select>${set}${out?.r.form && (items.length || out.r.composition) ? `<button class="view" id="view-form" aria-pressed="${shown === 'form'}">View</button>` : ''}</div>${hint ? `<p>${esc(hint)}</p>` : ''}</div>`;
+}
+function polarised() {
+  const go = () => { example = null; if (handed()) { shown = 'form'; picked = null; run(); } else if (any()) run(); else if (out) empty(); else draw(); };
+  $('form-molecule').onfocus = () => { mirror().then(A => { if (!$('molecules').children.length) $('molecules').innerHTML = A.names.map(n => `<option value="${esc(n)}">`).join(''); }).catch(() => {}); };
+  for (const k of ['molecule', 'value', 'c', 'path', 'reference', 'peaks', 'standards', 'solvent']) { const e = $('form-' + k); if (!e) continue; e.onchange = () => { form[k] = e.value; handed() ? go() : k === 'molecule' || k === 'solvent' ? 0 : go(); }; if (e.tagName === 'INPUT') e.onkeydown = v => { if (v.key === 'Enter') e.blur(); }; }
+  $('form-by').onchange = e => { form.by = e.target.value; draw(); $('form-by').focus(); }; if ($('form-angle')) $('form-angle').onchange = e => { form.angle = e.target.value === 'true'; handed() ? go() : draw(); };
+  if ($('drop-form')) $('drop-form').onclick = () => { form[form.by] = null; go(); }; if ($('view-form')) $('view-form').onclick = () => { shown = 'form'; picked = null; mark(); draw(); };
+}
+const SOLVENTS = ['water', 'acid', 'base', 'chloroform', 'ethanol', 'methanol', 'acetic acid', 'acetone', 'acetonitrile', 'benzene', 'DMF', 'dioxane', 'ether', 'ethyl acetate', 'hexane', 'isooctane', 'neat', 'pyridine'];
 
 // ------------------------------------------------ the plot: the sample above, the reference mirrored below
 function reference(i) {
@@ -255,8 +309,27 @@ function limits() {
     return `<tr${out ? ' class="out"' : ''}><td>${e}</td><td class="n">${v == null ? (e in c ? 'Yes' : '–') : f(v)}</td><td>${rest ? '' : `<i class="range" style="--a:${x(lo)}%;--b:${x(hi - lo)}%">${v == null ? '' : `<b style="--x:${x(v)}%"></b>`}</i>`}</td><td class="n">${rest ? 'Balance' : listed ? (lo ? `${f(lo)} to ${f(hi)}` : `up to ${f(hi)}`) : 'Not listed'}</td></tr>`; }).join('')}</tbody></table>`;
   $('caption').innerHTML = `Weight %. Limits: ${g.cited.slice(0, 2).map(i => A.m.cited[i]).map(q => `<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.by)}</a>`).join(', ')}`;
 }
+/** The mirror-image measurement: a curve against the closest one on file, or the published rotations beside the sample. */
+function turned(svg) {
+  const all = out.r.form.all, v = all.find(q => q.k === form.by) || all[0], c = form[v.k]; $('plotname').textContent = v.title; $('refname').textContent = ''; $('caption').textContent = ''; $('bands').innerHTML = '';
+  if (v.k === 'cd' || v.k === 'vcd') {
+    const W = svg.clientWidth, H = svg.clientHeight; if (!W) return; const A = meta.form, h = v.match || v.ranked?.[0], ax = A.axis(v.k), [lo, hi] = v.k === 'cd' ? [190, 260] : [1000, 1800], X = t => (t - lo) / (hi - lo) * W, seen = [];
+    const end = h?.m.name.includes('benzoin') ? 400 : hi, x = t => (v.k === 'vcd' ? hi - t : t - lo) / (end - lo) * W, add = (xs, ys, k) => { const p = xs.map((t, i) => [t, ys[i]]).filter(([t, y]) => t >= lo && t <= end && y !== null); if (p.length) seen.push([k, p, Math.max(...p.map(q => Math.abs(q[1]))) || 1]); };
+    if (h) add(ax, h.m.y.map(y => y === null ? null : h.sign * y), 'ref'); add(c.x, c.y, 'you'); const Y = t => (H - 24) / 2 - t * ((H - 24) / 2 - 12);
+    svg.innerHTML = `<line x1="0" x2="${W}" y1="${Y(0)}" y2="${Y(0)}"/>` + seen.map(([k, p, t]) => `<path class="${k}" d="${p.map(([a, b], i) => `${i ? 'L' : 'M'}${x(a).toFixed(1)} ${Y(b / t).toFixed(1)}`).join('')}"/>`).join('') + Array.from({ length: 9 }, (_, i) => lo + i * (v.k === 'vcd' ? 200 : end > 300 ? 50 : 20)).filter(t => t <= end).map(t => `<text x="${Math.min(W - 16, Math.max(14, x(t)))}" y="${H - 3}" text-anchor="middle">${t}</text>`).join('');
+    if (h) { $('refname').textContent = h.sign > 0 ? h.m.name : `${h.name}, ${h.m.name} turned over`; } $('caption').innerHTML = `${v.k === 'cd' ? 'nm' : 'cm⁻¹'}, each curve scaled to its largest signal${h ? `. Reference: ${credit(h.m)}` : ''}`; return;
+  }
+  if (v.k === 'column') {
+    const W = svg.clientWidth, H = svg.clientHeight, get = t => t.split(/[,;]/).map(q => q.split('=').map(s => s.trim())), P = get(form.peaks).map(q => q.map(Number)).filter(q => q.every(Number.isFinite) && q.length === 2), S = get(form.standards).map(([k, t]) => [k, +t]).filter(q => q[1] > 0); svg.innerHTML = ''; if (!W || !P.length) return;
+    const ts = [...P.map(q => q[0]), ...S.map(q => q[1])], a = Math.min(...ts), b = Math.max(...ts), pad = (b - a) * .25 || 1, X = t => (t - a + pad) / (b - a + 2 * pad) * W, top = Math.max(...P.map(q => q[1])) || 1, base = H - 24;
+    svg.innerHTML = S.map(([k, t]) => `<line class="mark" x1="${X(t)}" x2="${X(t)}" y1="22" y2="${base}"/><text x="${X(t)}" y="14" text-anchor="middle">${esc(k)}</text>`).join('') + `<path class="you" d="${P.map(([t, y]) => `M${X(t).toFixed(1)} ${base}v${(-y / top * (base - 40)).toFixed(1)}`).join('')}"/><line x1="0" x2="${W}" y1="${base}" y2="${base}"/>` + P.map(([t]) => `<text x="${X(t)}" y="${H - 6}" text-anchor="middle">${t}</text>`).join(''); $('caption').textContent = `Minutes, peak area${S.length ? '. Dotted: pure standards' : ''}`; return;
+  }
+  const row = (a, b, c, d, k) => `<tr${k ? ` class="${k}"` : ''}><td>${a}</td><td>${b}</td><td class="n">${c}</td><td>${d}</td></tr>`, deg = t => `${t < 0 ? '−' : '+'}${Math.abs(t).toFixed(1)}°`;
+  if (v.k === 'rotation' && v.value !== undefined) { const p = (v.published || []).filter(r => r.src >= 0), C = meta.form.m.cited, by = q => { const t = (q.reference || q.source).replace(/\s+/g, ' '), s = t.length > 90 ? t.slice(0, 88) + '…' : t; return `<a href="${esc(q.url)}" target="_blank" rel="noopener">${esc(s)}</a>`; };
+    $('bands').innerHTML = `<table class="turns"><thead><tr><th>Form</th><th>Solvent</th><th class="n">Rotation</th><th>Source</th></tr></thead><tbody>${row('Sample', esc(cap(form.solvent || '–')), deg(v.value), '', 'mine')}${p.slice(0, 12).map(r => row(esc(r.name), esc(cap(r.sol)), deg(r.v), by(C[r.src]))).join('')}</tbody></table>`; $('caption').textContent = p.length ? 'Published rotations of pure forms at 589 nm. The mirror image has the opposite sign.' : ''; }
+}
 function plot() {
-  const own = shown === 'composition' && !!out?.r.composition, svg = $('plot'); svg.style.display = own ? 'none' : ''; if (own) return limits();
+  const own = shown === 'composition' && !!out?.r.composition, hand = shown === 'form' && !!out?.r.form, flat = hand && !['cd', 'vcd', 'column'].includes((out.r.form.all.find(q => q.k === form.by) || out.r.form.all[0]).k), svg = $('plot'); svg.style.display = own || flat ? 'none' : ''; if (own) return limits(); if (hand) return turned(svg);
   const i = items.find(q => q.k === shown) || items[0]; $('bands').innerHTML = ''; $('caption').textContent = ''; $('refname').textContent = ''; $('plotname').textContent = i ? LABEL[i.k] : 'Spectrum';
   if (!i || !i.q) { svg.innerHTML = ''; return; }
   const W = svg.clientWidth, H = svg.clientHeight; if (!W) return;
@@ -328,6 +401,8 @@ function performance_(S) {
   table('two', ['Input', 'One alone, first', 'Both, first', 'Both, in first five', 'Gives a name', 'Name is right'], [
     two('Infrared, then Raman', `${T.materials} plastics, ${num(T.cases)} cases`, T.infrared, T.together, T.five, T.named, T.right_when_named), two('Raman, then infrared', 'The same cases', T.raman, T.together, T.five, T.named, T.right_when_named),
     two('Raman, then powder XRD', g(R), R.minerals.pattern.first_alone, R.minerals.pattern.first, R.minerals.pattern.five, null, '–'), two('Infrared, then powder XRD', g(I), I.minerals.pattern.first_alone, I.minerals.pattern.first, I.minerals.pattern.five, null, '–')]);
+  const F = S.form, turn = (n, t, q) => [[n, t], `<b>${q.right}</b> of ${q.cases}`, String(q.cases - q.right - q.wrong), `<b>${q.wrong}</b>`];
+  table('forms', ['Input', 'Right form', 'No answer', 'Wrong form'], [turn('Optical rotation', 'One published value read against the others of that molecule', F.rotation), turn('Optical rotation, other samples', 'Commercial products, and opposite forms with values of their own', F.samples), turn('Circular dichroism, mixtures', 'Methionine and proline, 20 to 80 % L', F.mixtures), turn('Circular dichroism, molecule not given', 'Amino acids with their own curve taken out. Half are measured curves turned over', F.unnamed)]);
   table('strange', ['Input', 'Wrongly given a name', 'Tested'], [[['Infrared', 'Should give a shortlist'], `<b>${whole(I.unknown_named)}</b>`, num(I.unknown)], [['Raman', 'Should give a shortlist'], `<b>${whole(R.unknown_named)}</b>`, num(R.unknown)], [['DSC', 'Never gives a name'], `<b>${whole(D.unknown_named)}</b>`, num(D.unknown)], [['TGA', 'Ceramics, clinker and carbons named cement. The rule was chosen on these curves'], `<b>${whole(G.unknown_named)}</b>`, num(G.unknown)], [['MS/MS', 'Molecule not on file'], `<b>${whole(Q.unknown_named)}</b>`, num(Q.unknown)], ...[['laboratory XRF', C.xray], ['spark emission', C.spark]].map(([n, q]) => [[`Composition by ${n}, simulated`, 'Another grade in the table fits'], `<b>${whole(q.missing_fits)}</b>`, num(q.compositions)])]);
   table('full', ['Input', 'First, this model', 'First, full model', 'Named, this model', 'Named, full model'], [[['Infrared', `${num(I.same_records)} spectra`], I.first_same, I.first_full, soft(I.named_same), soft(I.named_full)], [['Raman', `${num(R.same_records)} spectra`], R.first_same, R.first_full, soft(R.named_same), soft(R.named_full)], ...[['DSC', D, 'curves'], ['TGA', G, 'curves'], ['MS/MS', Q, 'spectra']].map(([n, q, u]) => [[n, `${num(q.same_records)} ${u}`], q.first_same, q.first_full, q.named_full < .01 ? null : soft(q.named_same), q.named_full < .01 ? null : soft(q.named_full)])]);
   $('materials').innerHTML = [['Infrared', I], ['Raman', R], ['DSC', D], ['TGA', G]].map(([h, q]) => `<div><h4>${h}</h4>${q.materials.map(m => `<div class="line"><span>${esc(nice(m.name))}<small>${num(m.records)} ${m.records === 1 ? (q === D || q === G ? 'curve' : 'spectrum') : q === D || q === G ? 'curves' : 'spectra'}, ${m.laboratories} data ${m.laboratories === 1 ? 'set' : 'sets'}</small></span><i class="m${m.first < .6 ? ' low' : ''}" style="--w:${100 * m.first}%"></i><b>${whole(m.first)}</b></div>`).join('')}</div>`).join('');
@@ -337,15 +412,15 @@ function performance_(S) {
 function sources(D, count) {
   let k = 'infrared';
   const inModel = k => D[k].filter(s => s.use === 'Model'), all = new Set([...inModel('infrared'), ...inModel('raman')].map(s => s.id));
-  $('model').innerHTML = [['Infrared', `${num(count.infrared)} spectra from ${inModel('infrared').length} data sets`], ['Raman', `${num(count.raman)} spectra from ${inModel('raman').length} data sets`], ['Powder XRD', `${num(count.xrd)} crystal structures. Their lines are simulated.`], ['DSC', `${num(count.dsc)} curves from ${inModel('dsc').length} data sets`], ['TGA', `${num(count.tga)} curves from ${inModel('tga').length} data sets`], ['MS/MS', `${num(count.msms.library)} spectra of ${num(count.msms.library_molecules)} molecules`], ['GC-MS', `${num(count.ei.library)} spectra of ${num(count.ei.library_molecules)} molecules`], ['Alloy grades', `${count.grades} grades, by their published composition limits`], ['Licences', 'Only data that anyone may share with credit: CC0, CC BY, ODC-By and Apache.'], ['Examples', 'The examples come from laboratories that are not in the model.']].map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
-  const ABOUT = { infrared: () => `${all.size} data sets in all supply infrared or Raman spectra to the model. Records are the spectra each source holds; the model may use fewer.`, raman: () => ABOUT.infrared(), xrd: () => 'The library holds lines simulated from the crystal structures in three databases and one published polyethylene cell. The measured patterns were used only to test it.', dsc: () => `${inModel('dsc').length} data sets supply heating and cooling curves to the model.`, tga: () => `${inModel('tga').length} data sets supply mass-loss curves to the model. Each was left out in turn to test it, because there are too few to set some aside.`, mass: () => 'One line for each laboratory or library of a collection. The authors of a single reference spectrum are shown beside it.', composition: () => 'Composition limits of each alloy grade, as their publishers state them. Records are grades. A grade may have more than one source.' };
+  $('model').innerHTML = [['Infrared', `${num(count.infrared)} spectra from ${inModel('infrared').length} data sets`], ['Raman', `${num(count.raman)} spectra from ${inModel('raman').length} data sets`], ['Powder XRD', `${num(count.xrd)} crystal structures. Their lines are simulated.`], ['DSC', `${num(count.dsc)} curves from ${inModel('dsc').length} data sets`], ['TGA', `${num(count.tga)} curves from ${inModel('tga').length} data sets`], ['MS/MS', `${num(count.msms.library)} spectra of ${num(count.msms.library_molecules)} molecules`], ['GC-MS', `${num(count.ei.library)} spectra of ${num(count.ei.library_molecules)} molecules`], ['Alloy grades', `${count.grades} grades, by their published composition limits`], ['Mirror-image forms', `Published rotations of ${count.form.molecules} pure forms, and 48 measured curves`], ['Licences', 'Only data that anyone may share with credit: CC0, CC BY, ODC-By and Apache.'], ['Examples', 'The examples come from laboratories that are not in the model.']].map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
+  const ABOUT = { infrared: () => `${all.size} data sets in all supply infrared or Raman spectra to the model. Records are the spectra each source holds; the model may use fewer.`, raman: () => ABOUT.infrared(), xrd: () => 'The library holds lines simulated from the crystal structures in three databases and one published polyethylene cell. The measured patterns were used only to test it.', dsc: () => `${inModel('dsc').length} data sets supply heating and cooling curves to the model.`, tga: () => `${inModel('tga').length} data sets supply mass-loss curves to the model. Each was left out in turn to test it, because there are too few to set some aside.`, mass: () => 'One line for each laboratory or library of a collection. The authors of a single reference spectrum are shown beside it.', form: () => 'Published rotations and measured curves of pure forms. Records are values or curves. The handbook behind each rotation is shown beside the result.', composition: () => 'Composition limits of each alloy grade, as their publishers state them. Records are grades. A grade may have more than one source.' };
   const put = () => {
     const q = $('find').value.trim().toLowerCase(), u = $('use').value, rows = D[k].filter(s => (!u || s.use === u) && (!q || `${s.authors} ${s.title} ${s.licence} ${plain(s.licence)}`.toLowerCase().includes(q)));
     $('tech').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k)); $('about').textContent = ABOUT[k]();
     $('list').tBodies[0].innerHTML = rows.map(s => `<tr><td>${link(s, s.title)}</td><td>${esc(String(s.authors).split(';').map(a => a.trim()).join('; '))}</td><td>${esc(cap(plain(s.licence)))}</td><td class="n">${num(s.n)}</td><td>${esc(s.use)}${s.why ? `<small>${esc(cap(s.why))}</small>` : ''}</td></tr>`).join('') || '<tr><td colspan="5">No source matches</td></tr>'; label($('list'));
   };
   const uses = () => { $('use').innerHTML = '<option value="">All</option>' + [...new Set(D[k].map(s => s.use))].map(u => `<option>${esc(u)}</option>`).join(''); };
-  $('tech').innerHTML = LISTS.map(t => `<button data-k="${t}" id="tech-${t}">${LABEL[t] || 'Composition'} (${D[t].length})</button>`).join('');
+  $('tech').innerHTML = LISTS.map(t => `<button data-k="${t}" id="tech-${t}">${LABEL[t] || (t === 'form' ? 'L or D' : 'Composition')} (${D[t].length})</button>`).join('');
   $('tech').querySelectorAll('button').forEach(b => { b.onclick = () => { k = b.dataset.k; uses(); put(); }; }); $('find').oninput = put; $('use').onchange = put; uses(); put();
 }
 
@@ -368,7 +443,7 @@ const json = f => fetch(f).then(r => { if (!r.ok) throw Error(f); return r.json(
 const hot = window.claude?.hot, start = async d => {
   page(); draw();
   const S = json('data/scores.json'), scores = S.then(performance_).catch(() => { $('figures').textContent = 'The figures did not load. Reload the page.'; });
-  const list = json('data/sources.json').then(async D => { const [a, b, c, e, s] = await Promise.all([...['infrared', 'raman', 'dsc', 'tga'].map(describe), S]); sources(D, { infrared: a.spectra, raman: b.spectra, dsc: c.spectra, tga: e.spectra + e.untaught.spectra, msms: s.msms, ei: s.ei, grades: s.composition.grades, xrd: D.xrd.filter(s => s.use === 'Model').reduce((n, s) => n + s.n, 0) }); }).catch(() => { $('about').textContent = 'The list did not load. Reload the page.'; });
+  const list = json('data/sources.json').then(async D => { const [a, b, c, e, s] = await Promise.all([...['infrared', 'raman', 'dsc', 'tga'].map(describe), S]); sources(D, { infrared: a.spectra, raman: b.spectra, dsc: c.spectra, tga: e.spectra + e.untaught.spectra, msms: s.msms, ei: s.ei, form: s.form, grades: s.composition.grades, xrd: D.xrd.filter(s => s.use === 'Model').reduce((n, s) => n + s.n, 0) }); }).catch(() => { $('about').textContent = 'The list did not load. Reload the page.'; });
   try { if (d?.items?.length || d?.made?.text) { made = { ...blank(), ...(d.made || { text: d.elements || '' }) }; example = d.example ?? null; living = !!d.living; for (const i of d.items) { add(i.text, i.name, i.k); for (const q of ['kind', 'wave', 'exo', 'ei', 'precursor', 'negative']) if (i[q] !== undefined) items[items.length - 1][q] = i[q]; } await run(); } else await show(0); } catch (e) { $('answer').innerHTML = '<p class="state">Not loaded</p><h2>Reload the page</h2>'; fail(e.message); }
   await Promise.all([scores, list]);
 };

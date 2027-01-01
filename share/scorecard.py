@@ -52,6 +52,7 @@ def main(out):
     g = pd.read_csv(S / "alloy_scores.csv").fillna(""); part = lambda q: dict(samples=len(q), first=(q.place == 1).mean(), three=q.place.between(1, 3).mean(), listed=(q.place > 0).mean(), nothing=(q.fit == 0).mean())
     k = g[g.grade != ""]; sim = json.loads((S / "alloy_simulated.json").read_text())
     s["composition"] = dict(grades=len(json.loads((Path(out) / "alloys.json").read_text())["grades"]), instruments=part(k[k.set == "instruments"]) | dict(alloys=int(k[k.set == "instruments"]["sample"].nunique())), papers=part(k[k.set == "papers"]), xray=sim["laboratory XRF"], spark=sim["spark emission"])
+    s["form"] = json.loads((S / "chiral_scores.json").read_text())
     r = lambda v: {k: r(x) for k, x in v.items()} if isinstance(v, dict) else [r(x) for x in v] if isinstance(v, list) else round(float(v), 4) if isinstance(v, float) or type(v).__module__ == "numpy" else v
     (Path(out) / "scores.json").write_text(json.dumps(r(s), allow_nan=False)); (S / "scores.json").write_text(json.dumps(r(s), indent=1, allow_nan=False))
     print(json.dumps({k: {a: b for a, b in r(v).items() if a != "materials"} for k, v in s.items()}, indent=0))
