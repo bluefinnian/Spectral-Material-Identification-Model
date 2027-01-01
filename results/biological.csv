@@ -1,0 +1,61 @@
+channel,option,material,spectra,named,right,names
+infrared,False,"bone, tooth or antler",72,2,0,"iron oxide 1; keratin (wool, hair, feather) 1"
+infrared,False,cellulose,1,1,1,cellulose 1
+infrared,False,chitin or chitosan,1,0,0,
+infrared,False,collagen or gelatin,17,16,0,"keratin (wool, hair, feather) 16"
+infrared,False,"fat, oil or fatty acid",41,0,0,
+infrared,False,hemicellulose,1,0,0,
+infrared,False,"keratin (wool, hair, feather)",40,16,16,"keratin (wool, hair, feather) 16"
+infrared,False,other biomolecule,1,0,0,
+infrared,False,"plant gum, pectin or alginate",9,0,0,
+infrared,False,pollen or spores,54,15,0,cellulose 15
+infrared,False,protein,7,3,0,"keratin (wool, hair, feather) 2; PA 1"
+infrared,False,silk,3,0,0,
+infrared,False,starch or glycogen,2,0,0,
+infrared,False,unmapped,4,1,0,wood 1
+infrared,False,wax or natural resin,29,0,0,
+infrared,True,"bone, tooth or antler",72,0,0,
+infrared,True,cellulose,1,0,0,
+infrared,True,chitin or chitosan,1,0,0,
+infrared,True,collagen or gelatin,17,0,0,
+infrared,True,"fat, oil or fatty acid",41,0,0,
+infrared,True,hemicellulose,1,0,0,
+infrared,True,"keratin (wool, hair, feather)",40,0,0,
+infrared,True,other biomolecule,1,0,0,
+infrared,True,"plant gum, pectin or alginate",9,0,0,
+infrared,True,pollen or spores,54,0,0,
+infrared,True,protein,7,0,0,
+infrared,True,silk,3,0,0,
+infrared,True,starch or glycogen,2,0,0,
+infrared,True,unmapped,4,0,0,
+infrared,True,wax or natural resin,29,0,0,
+raman,False,"DNA, RNA or nucleobase",8,0,0,
+raman,False,amino acid or peptide,32,0,0,
+raman,False,"bone, tooth or antler",40,0,0,
+raman,False,chitin or chitosan,1,0,0,
+raman,False,collagen or gelatin,3,0,0,
+raman,False,"fat, oil or fatty acid",120,22,0,PE 22
+raman,False,"keratin (wool, hair, feather)",1,0,0,
+raman,False,other biomolecule,25,2,0,silicon carbide 2
+raman,False,other polymer,2,0,0,
+raman,False,pollen or spores,16,12,0,PU 12
+raman,False,protein,40,0,0,
+raman,False,silk,6,0,0,
+raman,False,starch or glycogen,5,0,0,
+raman,False,sugar,29,0,0,
+raman,False,unmapped,4,1,0,cellulose 1
+raman,True,"DNA, RNA or nucleobase",8,0,0,
+raman,True,amino acid or peptide,32,0,0,
+raman,True,"bone, tooth or antler",40,0,0,
+raman,True,chitin or chitosan,1,0,0,
+raman,True,collagen or gelatin,3,0,0,
+raman,True,"fat, oil or fatty acid",120,0,0,
+raman,True,"keratin (wool, hair, feather)",1,0,0,
+raman,True,other biomolecule,25,0,0,
+raman,True,other polymer,2,0,0,
+raman,True,pollen or spores,16,0,0,
+raman,True,protein,40,0,0,
+raman,True,silk,6,0,0,
+raman,True,starch or glycogen,5,0,0,
+raman,True,sugar,29,0,0,
+raman,True,unmapped,4,0,0,

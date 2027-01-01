@@ -16,7 +16,7 @@ const EXAMPLES = [
   { say: 'Stainless steel', files: [['examples/stainless_steel_xrf.csv', 'composition']] }];
 const INSTRUMENTS = [['unknown', 'Any instrument'], ['handheld XRF', 'Handheld XRF'], ['laboratory XRF', 'Laboratory XRF'], ['LIBS', 'LIBS'], ['spark emission', 'Spark emission'], ['ICP', 'ICP'], ['EDS', 'EDS']];
 const FAMILY = { Al: 'aluminium', copper: 'copper alloy', steel: 'steel', nickel: 'nickel alloy', stainless: 'stainless steel', 'tool steel': 'tool steel', 'ductile iron': 'ductile iron', magnesium: 'magnesium', titanium: 'titanium', zinc: 'zinc alloy', cobalt: 'cobalt alloy', 'grey iron': 'grey iron' };
-let items = [], shown = null, picked = null, example = null, made = null, out = null, want = null;
+let items = [], shown = null, picked = null, example = null, made = null, out = null, want = null, living = false;      // living: the person says that the sample is biological
 const loaded = {}, meta = {};
 
 // ------------------------------------------------ data
@@ -63,7 +63,7 @@ async function take(files, k) {
   if (bad.length) fail(bad.join(' '));
 }
 async function show(i) {
-  const me = ++load; reset++; turn++; loading = true; items = []; example = i; made = blank();
+  const me = ++load; reset++; turn++; loading = true; items = []; example = i; made = blank(); living = false;
   const got = await Promise.all(EXAMPLES[i].files.map(([f]) => fetch(f).then(r => { if (!r.ok) throw Error('The example did not load.'); return r.text(); }))); if (me !== load) return; loading = false;
   for (const [n, [f, k]] of EXAMPLES[i].files.entries()) if (k === 'composition') await table(got[n], null, f.split('/').pop()); else add(got[n], f.split('/').pop(), k);
   if (me !== load) return; shown = items[0]?.k || 'composition'; await run();
@@ -98,7 +98,8 @@ async function work() {
   if (!items.some(i => i.k === shown) && !(shown === 'composition' && r.composition)) shown = items[0]?.k || 'composition';
   const a = r.infrared, b = r.raman; let f = null;
   if (a && b) { const t = await fused(), L = k => items.find(i => i.k === k).lib; if (me !== turn) return; f = E.together(a, b, L('infrared'), L('raman'), t); }
-  out = decide(r, f, c); picked = (shown === 'composition' && out.rows.find(q => q.kind === 'grade')) || out.rows[0] || null; draw(); panel();
+  let reads = null; if (living) { const t = await describe('biological'); if (me !== turn) return; reads = E.biological(r, f, t); }
+  out = decide(r, f, c); if (reads) natural(out, reads); picked = (shown === 'composition' && out.rows.find(q => q.kind === 'grade')) || out.rows[0] || null; draw(); panel();
 }
 /** The composition box, read: amounts in weight %, and what the other techniques may take from it. */
 function contents() {
@@ -138,6 +139,15 @@ function decide(r, f, c) {
     d.lists = [...list, ...heat, ...grade];
   }
   d.rows = d.lists.flatMap(l => l.rows); return d;
+}
+/** The answer's words when the sample is said to be biological. */
+function natural(d, reads) {
+  const { infrared, raman, dsc, tga } = d.r, any = infrared || raman || dsc || tga; if (!any) return;
+  d.lists = d.lists.filter(l => l.rows.length); d.rows = d.lists.flatMap(l => l.rows);
+  if (d.state === 'Conflict' || d.state === 'Identified') return;
+  if (!d.rows.length && d.state !== 'No match') Object.assign(d, { state: 'No match', head: 'Nothing biological is close', why: '' });
+  if (reads.length) d.why = `${d.rows.length ? d.why + ' ' : ''}Reads as ${reads.map(nice).join(' or ')}, which is not biological.`;
+  if (infrared && raman) d.next = '';
 }
 const amount = v => String(+v.toPrecision(3)), outside = q => `${q.e} ${amount(q.v)}, ${!q.listed ? 'not in its sheet' : q.v < q.lo ? `at least ${q.lo}` : `limit ${q.hi}`}`;
 /** Composition alone. A fit is never a confirmed name: near twins exist, and the table does not hold every grade. */
@@ -189,7 +199,7 @@ function panel() {
     + (out.rows.length ? `<div class="next"><p>${esc(out.next)}</p><button id="save">Export CSV</button></div>` : '');
   $('answer').querySelectorAll('.row').forEach(b => { b.onclick = () => { picked = out.rows[+b.dataset.n]; if (picked.only) shown = picked.only; else if (picked.kind === 'xrd') shown = 'xrd'; else if (!SPECTRA.includes(shown) && !(shown === 'xrd' && picked.k !== undefined)) shown = items.find(i => SPECTRA.includes(i.k)).k; mark(); draw(); }; });
   if ($('save')) $('save').onclick = () => {
-    const q = v => `"${String(v ?? '').replace(/^(?=[=+@-])/, "'").replace(/"/g, '""')}"`, rows = [['Result', out.state, out.head], ['Files', ...items.map(i => `${LABEL[i.k]}: ${i.name}`)], ...(made.text.trim() ? [['Composition', made.text, made.unit === 'at' ? 'Atomic %' : 'Weight %', made.whole ? 'Nothing else' : 'Others possible']] : []), ['List', 'Material', 'Formula', 'Measure', 'Value'], ...out.lists.flatMap(l => l.rows.map(r => [l.title, r.name, r.formula, l.unit, r.say]))];
+    const q = v => `"${String(v ?? '').replace(/^(?=[=+@-])/, "'").replace(/"/g, '""')}"`, rows = [['Result', out.state, out.head], ['Files', ...items.map(i => `${LABEL[i.k]}: ${i.name}`)], ...(made.text.trim() ? [['Composition', made.text, made.unit === 'at' ? 'Atomic %' : 'Weight %', made.whole ? 'Nothing else' : 'Others possible']] : []), ...(living ? [['Sample', 'Biological material']] : []), ['List', 'Material', 'Formula', 'Measure', 'Value'], ...out.lists.flatMap(l => l.rows.map(r => [l.title, r.name, r.formula, l.unit, r.say]))];
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + rows.map(r => r.map(q).join(',')).join('\r\n')], { type: 'text/csv' })); a.download = 'material-identification.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
   mark();
@@ -207,13 +217,14 @@ function slots() {
     return `<div class="slot${k === 'mass' ? ' two' : ''}${k === shown ? ' on' : ''}" data-k="${k}"><h3>${LABEL[k]}</h3><button class="drop" id="drop-${k}" aria-label="Remove ${LABEL[k]} file">×</button><p>${esc(i.name)}</p><div>${set}${items.length > 1 || graded ? `<button class="view" id="view-${k}" aria-pressed="${k === shown}">View</button>` : ''}</div></div>`;
   };
   const c = contents(), given = Object.entries(c.amounts).filter(([, v]) => v !== 0);
-  $('slots').innerHTML = KINDS.map(box).join('') + `<div class="slot wide${shown === 'composition' && graded ? ' on' : ''}" data-k="composition"><label for="elements">Composition</label><input id="elements" placeholder="Fe 70, Cr 18, Ni 8   or   Fe, O, S" autocomplete="off" spellcheck="false" value="${esc(made.text)}"><div>${made.samples?.length > 1 ? `<select id="sample" aria-label="Sample">${opt(made.samples.slice(0, 500).map((q, n) => [n, esc(q.name || `Sample ${n + 1}`)]), made.pick)}</select>` : ''}<select id="instrument" aria-label="Instrument">${opt(INSTRUMENTS, made.instrument)}</select><select id="unit" aria-label="Unit">${opt([['wt', 'Weight %'], ['at', 'Atomic %']], made.unit)}</select><select id="whole" aria-label="Other elements">${opt([[false, 'Others possible'], [true, 'Nothing else']], made.whole)}</select>${made.file ? '<button class="off" id="drop-composition">Remove file</button>' : '<button class="choose" id="choose-composition">Choose file</button>'}${graded && items.length ? `<button class="view" id="view-composition" aria-pressed="${shown === 'composition'}">View</button>` : ''}</div><p id="given">${esc(made.file ? `${made.file}${made.samples[made.pick].readings > 1 ? `, mean of ${made.samples[made.pick].readings} readings` : ''}. ${made.none.length ? `Not found: ${made.none.join(', ')}.` : ''}` : given.length ? given.map(([e, v]) => v === null ? e : `${e} ${v < .001 ? v.toPrecision(1) : +v.toFixed(3)} %`).join(', ') + (made.unit === 'at' && c.numbers ? ' by weight' : '') : 'Optional. Elements you are sure of, with amounts if known.')}</p></div>`;
+  $('slots').innerHTML = KINDS.map(box).join('') + `<div class="slot wide${shown === 'composition' && graded ? ' on' : ''}" data-k="composition"><label for="elements">Composition</label><input id="elements" placeholder="Fe 70, Cr 18, Ni 8   or   Fe, O, S" autocomplete="off" spellcheck="false" value="${esc(made.text)}"><div><select id="living" aria-label="Kind of sample">${opt([[false, 'Any material'], [true, 'Biological material']], living)}</select>${made.samples?.length > 1 ? `<select id="sample" aria-label="Sample">${opt(made.samples.slice(0, 500).map((q, n) => [n, esc(q.name || `Sample ${n + 1}`)]), made.pick)}</select>` : ''}<select id="instrument" aria-label="Instrument">${opt(INSTRUMENTS, made.instrument)}</select><select id="unit" aria-label="Unit">${opt([['wt', 'Weight %'], ['at', 'Atomic %']], made.unit)}</select><select id="whole" aria-label="Other elements">${opt([[false, 'Others possible'], [true, 'Nothing else']], made.whole)}</select>${made.file ? '<button class="off" id="drop-composition">Remove file</button>' : '<button class="choose" id="choose-composition">Choose file</button>'}${graded && items.length ? `<button class="view" id="view-composition" aria-pressed="${shown === 'composition'}">View</button>` : ''}</div><p id="given">${esc(made.file ? `${made.file}${made.samples[made.pick].readings > 1 ? `, mean of ${made.samples[made.pick].readings} readings` : ''}. ${made.none.length ? `Not found: ${made.none.join(', ')}.` : ''}` : given.length ? given.map(([e, v]) => v === null ? e : `${e} ${v < .001 ? v.toPrecision(1) : +v.toFixed(3)} %`).join(', ') + (made.unit === 'at' && c.numbers ? ' by weight' : '') : 'Optional. Elements you are sure of, with amounts if known.')}</p></div>`;
   $('slots').querySelectorAll('.slot[data-k]').forEach(b => {
     const k = b.dataset.k, i = items.find(q => q.k === k), on = (c, e, f) => { const q = b.querySelector('.' + c); if (q) q[e] = f; };
     on('choose', 'onclick', () => { want = k; $('file').click(); }); on('kind', 'onchange', e => { i.kind = e.target.value; run(); }); on('wave', 'onchange', e => { i.wave = +e.target.value; run(); });
     on('exo', 'onchange', e => { i.exo = e.target.value; run(); }); on('ei', 'onchange', e => { i.ei = e.target.value === 'true'; run(); }); on('negative', 'onchange', e => { i.negative = e.target.value === 'true'; run(); }); on('precursor', 'onchange', e => { i.precursor = parseFloat(e.target.value.replace(',', '.')) || null; run(); });
     on('view', 'onclick', () => { shown = k; picked = out?.rows.find(r => r.only ? r.only === k : k === 'xrd' ? r.kind === 'xrd' || r.k !== undefined : SPECTRA.includes(k)) || picked; if (out) mark(); draw(); }); on('drop', 'onclick', () => { items = items.filter(q => q !== i); example = null; shown = items[0]?.k; items.length || made.text.trim() ? run() : empty(); });
   });
+  $('living').onchange = e => { living = e.target.value === 'true'; if (items.length || made.text.trim()) run(); };
   if ($('sample')) $('sample').onchange = e => { sample(+e.target.value); again(); };
   $('instrument').onchange = e => { made.instrument = e.target.value; again(); }; if ($('drop-composition')) $('drop-composition').onclick = () => { made = blank(); again(); };
   const again = () => { example = null; if (items.length || made.text.trim()) { if (!items.length) shown = 'composition'; run(); } else empty(); };
@@ -343,7 +354,7 @@ function page() {
 document.querySelectorAll('nav a').forEach(a => { a.onclick = e => { e.preventDefault(); try { history.pushState(null, '', a.hash); } catch { location.hash = a.hash; } page(a.hash); }; });
 addEventListener('hashchange', page); addEventListener('popstate', page);
 $('file').onchange = e => { const f = [...e.target.files]; e.target.value = ''; if (f.length) take(f, want); };
-$('clear').onclick = empty;
+$('clear').onclick = () => { living = false; empty(); };
 const over = t => document.querySelectorAll('.slot').forEach(s => s.classList.toggle('over', !!t && s === t)), at = e => e.target.closest?.('.slot[data-k]');
 addEventListener('dragover', e => { e.preventDefault(); over(at(e)); }); addEventListener('dragleave', e => { if (!e.relatedTarget) over(null); });
 addEventListener('drop', e => { e.preventDefault(); const k = at(e)?.dataset.k; over(null); if (e.dataTransfer.files.length) { if ($('identify').hidden) { location.hash = '#identify'; } take([...e.dataTransfer.files], k); } });
@@ -354,9 +365,9 @@ const hot = window.claude?.hot, start = async d => {
   page(); draw();
   const S = json('data/scores.json'), scores = S.then(performance_).catch(() => { $('figures').textContent = 'The figures did not load. Reload the page.'; });
   const list = json('data/sources.json').then(async D => { const [a, b, c, e, s] = await Promise.all([...['infrared', 'raman', 'dsc', 'tga'].map(describe), S]); sources(D, { infrared: a.spectra, raman: b.spectra, dsc: c.spectra, tga: e.spectra + e.untaught.spectra, msms: s.msms, ei: s.ei, grades: s.composition.grades, xrd: D.xrd.filter(s => s.use === 'Model').reduce((n, s) => n + s.n, 0) }); }).catch(() => { $('about').textContent = 'The list did not load. Reload the page.'; });
-  try { if (d?.items?.length || d?.made?.text) { made = { ...blank(), ...(d.made || { text: d.elements || '' }) }; example = d.example ?? null; for (const i of d.items) { add(i.text, i.name, i.k); for (const q of ['kind', 'wave', 'exo', 'ei', 'precursor', 'negative']) if (i[q] !== undefined) items[items.length - 1][q] = i[q]; } await run(); } else await show(0); } catch (e) { $('answer').innerHTML = '<p class="state">Not loaded</p><h2>Reload the page</h2>'; fail(e.message); }
+  try { if (d?.items?.length || d?.made?.text) { made = { ...blank(), ...(d.made || { text: d.elements || '' }) }; example = d.example ?? null; living = !!d.living; for (const i of d.items) { add(i.text, i.name, i.k); for (const q of ['kind', 'wave', 'exo', 'ei', 'precursor', 'negative']) if (i[q] !== undefined) items[items.length - 1][q] = i[q]; } await run(); } else await show(0); } catch (e) { $('answer').innerHTML = '<p class="state">Not loaded</p><h2>Reload the page</h2>'; fail(e.message); }
   await Promise.all([scores, list]);
 };
-hot?.snapshot?.(() => ({ items: items.map(({ name, text, k, kind, wave, exo, ei, precursor, negative }) => ({ name, text, k, kind, wave, exo, ei, precursor, negative })), made, example }));
+hot?.snapshot?.(() => ({ items: items.map(({ name, text, k, kind, wave, exo, ei, precursor, negative }) => ({ name, text, k, kind, wave, exo, ei, precursor, negative })), made, example, living }));
 hot?.ready ? hot.ready(start) : start(hot?.data);
 }

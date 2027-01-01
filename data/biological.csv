@@ -1,0 +1,24 @@
+class,kind,pattern
+wood,biological material,^(?!.*(lignin|xylan|cellulose|\btar\b|\bresin\b|apples|copper|yellow|bamboo|filled|composite|coating))(?=.*(\bwood\b|\b(spruce|beech|oak|pine|birch|larch|fir|eucalyptus|poplar)\b))
+plant husk or coir,biological material,\bcoir\b|coconut (fib|husk)|\bhusks?\b
+bamboo,biological material,\bbamboo\b
+lignin,biological molecule,^(?!.*arboform)(?=.*\blignin\b)
+hemicellulose,biological molecule,\bxylan\b|hemicellulose
+cellulose,biological molecule,^(?!.*(acet|nitrate|nitro|oate\b|ethyl|propion|butyr|ester|composite|blend))(?=.*(cellulose|\bcotton\b|\blinen\b|\bflax\b|\bjute\b|\bhemp\b))
+leather,biological material,\bleather\b|\bparchment\b|\brawhide\b
+collagen or gelatin,biological molecule,\bcollagen\b|\bgelatin|\b(hide|bone|animal) glue\b
+"keratin (wool, hair, feather)",biological material,^(?!.*(polyester|polyurethane|\d+ \w+ \d+))(?=.*(\bwool|\bkeratin\b|\bhair\b|\bfeather|mohair|cashmere|alpaca|angora))
+silk,biological material,\bsilk\b
+wax or natural resin,biological material,beeswax|\brosin\b|birch (bark )?tar|(pine|natural) resin|\bcopal\b|\bshellac\b
+chitin or chitosan,biological material,\bchitin|\bchitosan
+"bone, tooth or antler",biological material,"^(?!.*(fibre|composite|blend|\bink\b|paint|plastic|film with|burnt|coated))(?=.*(\bbones?\b|\bantlers?\b|\bteeth\b|\btooth\b|\benamel, tooth|\bdentine?\b|\bivory\b))(?!.*(glue|black|char|vitreous|synthetic|imitation|burnt|calcite))"
+seaweed or algae,biological material,\balgae\b|\bseaweed\b|\bkelp\b
+pollen or spores,biological material,\bpollen\b|\bspores?\b
+starch or glycogen,biological molecule,^(?!.*(fibre|composite|blend|\bink\b|paint|plastic|film with|burnt|coated))(?=.*(\bstarch\b|cornstarch|\bamylose\b|\bamylopectin\b|\bglycogen\b))(?!.*(thermoplastic|acetate|\bPLA\b|\bPBAT\b))
+"plant gum, pectin or alginate",biological molecule,\balginate\b|\balgin(ic acid)?\b|\bpectin\b|\b(gum arabic|arabic gum|acacia gum|gum tragacanth|tragacanth|guar gum|xanthan|locust bean gum|cherry gum|carrageenan|\bagar(ose)?\b)\b|\bmucilage\b
+sugar,biological molecule,\b(D-|L-|α-|β-|alpha-|beta-)?(glucose|dextrose|galactose|mannose|xylose|arabinose|ribose|fructose|fucose|rhamnose|sucrose|saccharose|lactose|maltose|trehalose|raffinose|glucosamine|galactosamine|cellobiose|glucuronic acid|sorbitol|mannitol|xylitol)\b(?!.*(phosphate|acetate|stearate))
+amino acid or peptide,biological molecule,\b(L-|D-|DL-)?(alanine|arginine|asparagine|aspartic acid|cysteine|cystine|glutamic acid|glutamine|glycine|histidine|isoleucine|leucine|lysine|methionine|phenylalanine|proline|serine|threonine|tryptophan|tyrosine|valine|glutathione|taurine)\b
+"DNA, RNA or nucleobase",biological molecule,\b(DNA|RNA|adenine|cytosine|guanine|thymine|uracil|adenosine|guanosine|cytidine|uridine|thymidine|xanthine|hypoxanthine|dihydrouracil)\b
+protein,biological molecule,^(?!.*tempera)(?=.*\bprotein (soy|veg) powder)|\b(albumin|casein|caseinate|zein|gluten|lysozyme|h(a)?emoglobin|myoglobin|insulin|whey protein|soy protein|egg (white|glair)|myofibrillar protein|sericin|ferritin|trypsin)\b
+"fat, oil or fatty acid",biological molecule,\b(linoleic|oleic|stearic|palmitic|lauric|myristic|arachidic|linolenic) acid\b|\b(olive|linseed|sunflower|rapeseed|canola|soybean|palm|coconut|walnut|poppy(seed)?|safflower|hemp(seed)?|peanut|corn|sesame|castor|tung|fish) oil\b(?!.*(paint|after|\bin\b|pigment|varnish|lead|epoxid|alkyd|polym))|\btri(stearin|olein|palmitin|laurin)\b|\bcholesterol\b
+other biomolecule,biological molecule,\b(citric acid|malic acid|ascorbic acid|riboflavin|quercetin|ellagic acid|theobromine|urea|uric acid|melanin|beta-carotene|β-carotene|orotic acid|naringenin|tannic acid|purine)\b

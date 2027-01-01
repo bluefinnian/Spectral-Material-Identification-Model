@@ -14,7 +14,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import bands, crystal, fusion, grades, minerals, mix, nitrile, phase, readout, thermal, xrd
+from . import bands, biological, crystal, fusion, grades, minerals, mix, nitrile, phase, readout, thermal, xrd
 from .advice import advise
 from . import names as untaught
 from .channels import LEAST_LOSS, LIME, NAMES_ONLY, softmax, sure, thin, together
@@ -67,6 +67,8 @@ def infrared_kind(y, kind="auto"):
 
 
 class Identifier:
+    full, biological = {}, False      # every taught material with its probability; the sample is known to be biological (ident/biological.py). case() sets both
+
     def __init__(self, path=MODEL):
         if not Path(path).exists():
             raise FileNotFoundError(f"{path} is missing. Build it with: python -m ident.build")
@@ -94,10 +96,13 @@ class Identifier:
         ans[0] &= not differ
         names = self.b.get("names", {}).get(name)
         nearer = str(names.closer(X[None], M[None], [str(f.classes[best[0]])], r["top"])[0]) if names and ans[0] else ""
+        if names and ans[0] and self.biological and not nearer:      # collagen counts as a variety of keratin elsewhere; here the difference is the question
+            nearer = biological.closer(names, X, M, str(f.classes[best[0]]), float(r["top"][0]))
         ans[0] &= not nearer
         ev.alone = bool(ans[0])     # what this channel would have said by itself, second opinion included
         why = "" if ans[0] else f"it looks most like {f.classes[best[0]]} among the taught materials, but {nearer}, which is on file and not taught, is closer still" if nearer else f"it looks most like {f.classes[best[0]]}, which the tool knows from too few laboratories to name" if thin(f.classes, best)[0] and size[0] == 1 and not new[0] else f"the model says {f.classes[best[0]]} and the library search says {second}" if differ else ("resembles nothing in the library closely enough" if new[0] else f"{size[0]} materials stay possible" if size[0] != 1 else "")
         more = {}
+        self.full[name] = [(str(f.classes[i]), round(float(both[i]), 3)) for i in o]
         if name in NAMES_ONLY:
             far = f.untaught.correlate(X[None])[0] if hasattr(f, "untaught") else np.zeros(0)
             other, only = float(r["other"][0]), " or ".join(NAMES_ONLY[name])
@@ -112,10 +117,10 @@ class Identifier:
                         near.setdefault(str(f.untaught.y[i]), round(float(-far[i]), 1))
                     more["on_file_by_mass"] = [dict(name=k, difference=v) for k, v in near.items() if k not in UNSEEN][:5]
             more |= dict(untaught_share=round(other, 2), flat=bool(r["loss"][0] <= LEAST_LOSS))
-        if names and (elements or not ans[0]):
-            self.listed[name] = names.find(X, M, elements, None, bool(elements), curve)
+        if names and (elements or not ans[0] or self.biological):
+            self.listed[name] = names.find(X, M, elements, None, bool(elements) and not self.biological, curve)
             more["on_file"] = self.listed[name][:10]
-        return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=[(str(f.classes[i]), round(float(both[i]), 3)) for i in o[:5]],
+        return more | dict(answer=str(f.classes[best[0]]) if ans[0] else "ABSTAIN", reason=why, ranked=self.full[name][:5],
                     library_search=[(str(f.classes[i]), round(float(r["search"][0][i]) * (-1 if name in NAMES_ONLY else 1), 3)) for i in np.argsort(-S)[:3]], nearest_record=str(f.lib.ids[r["hit"][0]]),
                     **{"nearest_difference_percent" if name in NAMES_ONLY else "nearest_correlation": round(abs(float(r["top"][0])) if name in NAMES_ONLY else float(r["top"][0]), 3)}), ev
 
@@ -238,7 +243,7 @@ class Identifier:
     def case(self, files, **o):
         """files: {channel: (axis, values)}. Returns the per-channel answers and the combined one."""
         res, ev, seen = {}, [], [*(o.get("xrd", {}).get("elements") or ()), *o.get("xrd", {}).get("maybe", ())] or None
-        self.listed = {}
+        self.listed, self.full, self.biological = {}, {}, bool(o.get("biological"))
         for k, (x, y) in files.items():
             try:
                 if k == "xrd":
@@ -258,7 +263,8 @@ class Identifier:
             u = fu["universe"]
             d = fusion.decide(ev, u, fu["limit"], fu["reliability"], fu["weight"])
             out["status"], out["answer"] = d["status"], d["answer"] or d["status"]
-            out["ranked"] = [(u[i], round(float(d["p"][i]), 3)) for i in np.argsort(-d["p"])[:5]]
+            self.full["together"] = [(u[i], round(float(d["p"][i]), 3)) for i in np.argsort(-d["p"])]
+            out["ranked"] = self.full["together"][:5]
             if d["status"] == "ABSTAIN" and not any(e.alone for e in ev):
                 out["reason"] = "no single measurement names a material, so the combination does not either"
             if d.get("set_aside"):
@@ -283,7 +289,7 @@ class Identifier:
         if ev and "advice" in self.b:
             fu = self.b["fusion"]
             out["next"] = advise(out, fu["universe"], fusion.combine(ev, fu["universe"], fu["weight"]), self.b["advice"], fu["weight"], [e.channel for e in ev if e.novel])
-        return out
+        return biological.narrow(out, self.full, self.listed, bool(self.b.get("biological", {}).get("names"))) if self.biological else out
 
 
 MOLECULES = dict(gcms="EI", msms="MS/MS", c13="13C", h1="1H")      # option: family of spectra
@@ -495,6 +501,8 @@ def show(r):
         L.append(f"  grade: {g['grade']}, from the {g['read_from']}" + ("" if g["read_from"] != "infrared" else " (a lean, right about 5 times in 6)") + (f"; {g['note']}: " + ", ".join(f"{k} says {v}" for k, v in g["others"].items()) if g["note"] else ""))
     if "reason" in r:
         L.append("  " + r["reason"])
+    if "biological" in r and not r["biological"]["reads_as"]:
+        L.append("  the lists hold only biological materials, as you asked")
     if "set_aside" in r:
         L.append(f"  set aside: the {r['set_aside']['channel']}, which says {' or '.join(r['set_aside']['says'])} while the others agree. Repeat it, or check that it was the same sample.")
     if len(r.get("agreement", [])) > 1 and r["status"] != "CONFLICT":
@@ -632,6 +640,7 @@ def run(argv=None):
     p.add_argument("--density", type=float, help="g/cm3; weighs the shortlist of a plastic again"); p.add_argument("--chns", metavar="LIST", help="elemental analysis in weight per cent, for example C=85.6,H=14.4,N=0; also weighs the shortlist again")
     p.add_argument("--solvent", help="NMR solvent whose own line is left out: CDCl3, DMSO, D2O, CD3OD, acetone or C6D6")
     p.add_argument("--proposed", metavar="SMILES", help="a structure to check against --c13, --h1 (with hydrogens, \"3.91 (s, 3H)\"), --msms with --precursor, and --ir; see ident/structure.py")
+    p.add_argument("--biological", action="store_true", help="you know that the sample is a biological molecule or material (protein, sugar, fat, wood, silk, bone ...): the lists then hold only those, and a spectrum that reads as something else gets no name")
     p.add_argument("--metal", action="store_true", help="the sample is a metal or alloy: --powder then fits the cell freely. Assumed when all --elements are metals")
     p.add_argument("--composition", metavar="LIST", help="weight per cent, for example Fe=66,Cr=17,Ni=12; gives the alloy grades it fits and the elements for --powder")
     p.add_argument("--tube", choices=("Cu", "Co", "Mo", "Cr", "Fe", "Ag"), help="X-ray tube of the diffraction pattern, instead of --wavelength")
@@ -673,7 +682,7 @@ def run(argv=None):
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
-                                 xrd=dict(wavelength=a.wavelength, elements=need, maybe=maybe, systems=sorted(ebsd_systems(scope)) or None), density=a.density)
+                                 xrd=dict(wavelength=a.wavelength, elements=need, maybe=maybe, systems=sorted(ebsd_systems(scope)) or None), density=a.density, biological=a.biological)
     if scope:
         r["microscope"] = scope
     if met:
