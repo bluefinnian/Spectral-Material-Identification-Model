@@ -225,3 +225,19 @@ def test_the_suggestion_helps_most_where_it_is_made():
     for k in ("infrared", "raman"):
         made, not_made = s[k], s[k + ", not suggested"]
         assert made["then"] - made["now"] > .3 > not_made["then"] - not_made["now"] and made["expected"] < made["then"]
+
+
+def test_the_page_reads_elements_from_a_raw_eds_spectrum(tmp_path):
+    from agents import eds
+    from ident import eds_file
+    import numpy as np
+    x = np.arange(2048) * .01; y = 400 * np.exp(-x / 4)
+    for el, w in (("Fe", .5), ("S", .5)):
+        for e, i, _ in eds.lines(el, 20.):
+            s = eds.fwhm(e) / 2.3548 / 1000; y += 2e6 * w * i / sum(v[1] for v in eds.lines(el, 20.)) * np.exp(-.5 * ((x - e) / s) ** 2) * .01 / s
+    f = tmp_path / "a.msa"; f.write_text("#FORMAT : EMSA/MAS Spectral Data File\n#SIGNALTYPE : EDS\n#XUNITS : keV\n#DATATYPE : XY\n#BEAMKV : 20\n" + "".join(f"{a:.3f}, {b:.2f}\n" for a, b in zip(x, y)))
+    js = "const fs=require('fs'),[,,w,f]=process.argv;require(w+'/eds.js');const t=fs.readFileSync(f,'utf8'),A=new Eds(JSON.parse(fs.readFileSync(w+'/data/eds.json')));console.log(JSON.stringify([Eds.is(t),Eds.is(t.replace(': EDS',': ELS')),Eds.looks('400 1\\n'.repeat(300)),A.identify(Eds.read(t))]))"
+    is_eds, loss, other, got = json.loads(subprocess.run(["node", "-e", js.replace("[,,w,f]", "[,w,f]"), str(WEB), str(f)], capture_output=True, text=True, check=True).stdout)
+    want = eds_file.identify(f)
+    assert is_eds and not loss and not other and got["kv"] == 20 and not got["assumed"]
+    assert got["sure"] == want["sure"] and {"Fe", "S"} <= set(got["sure"]) and sorted(got["maybe"]) == sorted(want["maybe"])

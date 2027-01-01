@@ -60,7 +60,7 @@
     <dt>TGA</dt><dd>Temperature and mass, from below 100 to above 500 °C.</dd>
     <dt>Mass spectrum</dt><dd>A peak list of m/z and intensity, or an MGF, MSP or MassBank file. MS/MS needs the precursor m/z.</dd>
     <dt>NMR</dt><dd>13C or 1H shifts in ppm: typed, as a peak list, or pasted as the line from a paper. Letters for the splitting, such as d or q, help with 1H. A raw spectrum is not read.</dd>
-    <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Or a result table from XRF, LIBS, spark emission or EDS, as CSV, text or Excel. Raw spectra of these are not read. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
+    <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Or a result table from XRF, LIBS, spark emission or EDS, as CSV, text or Excel. Of raw spectra only EDS is read, as an .msa file: it gives the elements, without amounts. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
     <dt>Biological material</dt><dd>Choose it if the sample is a protein, sugar, fat, nucleic acid, or a material such as wood, silk, leather or bone. The infrared, Raman, DSC and TGA lists then hold only biological materials, and a sample that reads as something else is reported as such. Crystal structures, molecules and alloys are not narrowed.</dd>
     <dt>Mirror-image form</dt><dd>The molecule, by name or InChIKey, and one of these: an optical rotation at the sodium line (589 nm) with its solvent, a circular dichroism curve in nm, a vibrational circular dichroism curve in cm⁻¹, or the peak areas of a chiral column with the time of a pure standard.</dd>
     <dt>Instrument</dt><dd>Sets the measuring error and the elements that cannot be seen, such as carbon by XRF. The errors for EDS and ICP are assumptions.</dd>
@@ -110,6 +110,9 @@
   <h3 class="sub">Alloy grades by composition</h3>
   <table class="stack" id="grades"></table>
   <p class="note">The measured alloys are not an unseen test: they helped to set the error ranges and the allowance for small residuals. The simulated compositions are drawn within the limits of each grade.</p>
+  <h3 class="sub">Elements from raw EDS spectra</h3>
+  <table class="stack" id="elements-read"></table>
+  <p class="note">Nearly all at 5 kV. The limits were chosen on these spectra, so they flatter the tool a little. Counted for elements above 5 % by weight with a usable line. Rare earths, Hf, Re, Ru, Ir, Rb, Cs, I, Tl, Th and U are not looked for.</p>
   <h3 class="sub">Mirror-image forms</h3>
   <table class="stack" id="forms"></table>
   <p class="note">The limits for optical rotation were set with the published values in view, so the first row is not an unseen test. Nearly all amino acid curves come from one laboratory.</p>
@@ -127,6 +130,7 @@
 <script src="engine.js"></script>
 <script src="chiral.js"></script>
 <script src="nmr.js"></script>
+<script src="eds.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

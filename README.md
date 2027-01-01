@@ -79,6 +79,7 @@ python -m share.alloys share/web/data; python -m share.alloys score RODARE_957 Z
 python -m share.chiral share/web/data                 # mirror-image forms: table, example, scores, and the page's reader against ident/chiral.py
 python -m share.nmr fit; python -m share.nmr export share/web/data; python -m share.nmr check share/web/data     # NMR shifts, ten minutes; needs rdkit
 python -m share.advice share/web/data                 # what the other spectrum is worth, for the next-test suggestion
+python -m share.eds share/web/data                    # X-ray lines for raw EDS spectra, and the page's reader against agents/eds.py; needs xraylib
 python -m share.laboratories                          # every laboratory left out in turn
 python -m share.scorecard share/web/data              # the figures the page shows
 python -m share.page share/web/data                   # the list of sources
@@ -86,6 +87,8 @@ python -m share.check share/web/data                  # the page's engine agains
 ```
 
 The page also tells L from D (`share/web/chiral.js`, a port of `ident/chiral.py` that gives the same answer on 4,235 of 4,235 test questions): an optical rotation, a circular dichroism curve or the peaks of a chiral column. Raman optical activity, a structure as SMILES and your own reference curve are read by the command line only.
+
+A raw EDS spectrum (.msa) gives elements (`share/web/eds.js`, a port of `agents/eds.py` and `ident/eds_file.py`). On 235 measured NIST spectra the page and the Python tool gave the same elements for 228; the others differ in a weak element, and in one case in a strong one. Only the names are used, not the amounts.
 
 NMR shifts name a molecule (`share/web/nmr.js`, a port of `ident/molecules.py` and `ident/pairs.py`; same answer on 1,200 of 1,200 test questions). The library is NMRexp alone, 91,241 shift lists of 14,106 molecules under CC BY 4.0; nmrshiftdb2, NP-MRD and HMDB stay out for their licences. On papers it had not seen, for molecules on file, the right one is first for 90 % of 13C lists, 77 % of 1H lists and 92 % with both, and a name is right in 96, 96 and 98 %. Of molecules not on file, 10, 6 and 7 % get the name of another. Software read the lists from papers, and about 1 in 50 belongs to another molecule.
 
