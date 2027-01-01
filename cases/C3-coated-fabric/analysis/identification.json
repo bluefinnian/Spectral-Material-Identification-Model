@@ -11,24 +11,12 @@
     {
      "name": "hornblende",
      "formula": "",
-     "likeness": 0.605,
+     "likeness": 0.584,
      "laboratory": "os_moore"
     },
     {
      "name": "barite",
      "formula": "BaSO4",
-     "likeness": 0.594,
-     "laboratory": "os_moore"
-    },
-    {
-     "name": "augite",
-     "formula": "(CaxMgyFez)(Mgy1Fez1)Si2O6",
-     "likeness": 0.58,
-     "laboratory": "os_moore"
-    },
-    {
-     "name": "cristobalite",
-     "formula": "SiO2",
      "likeness": 0.566,
      "laboratory": "os_moore"
     },
@@ -39,9 +27,9 @@
      "laboratory": "os_moore"
     },
     {
-     "name": "malachite",
-     "formula": "Cu2(CO3)(OH)2",
-     "likeness": 0.539,
+     "name": "cristobalite",
+     "formula": "SiO2",
+     "likeness": 0.541,
      "laboratory": "os_moore"
     },
     {
@@ -51,15 +39,27 @@
      "laboratory": "os_davidson"
     },
     {
-     "name": "corundum",
-     "formula": "Al2O3",
-     "likeness": 0.538,
+     "name": "augite",
+     "formula": "(CaxMgyFez)(Mgy1Fez1)Si2O6",
+     "likeness": 0.53,
      "laboratory": "os_moore"
     },
     {
-     "name": "cacl solid loudwolf",
+     "name": "wax or natural resin",
      "formula": "",
-     "likeness": 0.533,
+     "likeness": 0.526,
+     "laboratory": "tartu_atr"
+    },
+    {
+     "name": "CPVC (CPVC)",
+     "formula": "",
+     "likeness": 0.523,
+     "laboratory": "uftir_tamu"
+    },
+    {
+     "name": "corundum",
+     "formula": "Al2O3",
+     "likeness": 0.507,
      "laboratory": "os_moore"
     }
    ],
@@ -231,46 +231,70 @@
    }
   },
   "tga": {
+   "on_file_by_mass": [
+    {
+     "name": "photocured acrylate",
+     "difference": 6.4
+    },
+    {
+     "name": "biochar",
+     "difference": 11.6
+    },
+    {
+     "name": "natural rubber or polyisoprene",
+     "difference": 12.3
+    },
+    {
+     "name": "polymer electrolyte (PEO with salt)",
+     "difference": 12.9
+    },
+    {
+     "name": "tyre rubber",
+     "difference": 13.0
+    }
+   ],
+   "untaught_share": 0.76,
+   "flat": false,
    "answer": "ABSTAIN",
-   "reason": "8 materials stay possible",
+   "reason": "it looks more like the materials on file that are not taught than like anything taught",
    "ranked": [
     [
      "PA",
-     0.309
+     0.094
     ],
     [
      "PP",
-     0.176
+     0.026
     ],
     [
-     "PS",
-     0.103
+     "PE",
+     0.025
+    ],
+    [
+     "silicone",
+     0.022
     ],
     [
      "PU",
-     0.075
-    ],
-    [
-     "cellulose",
-     0.075
+     0.017
     ]
    ],
    "library_search": [
     [
      "PA",
-     0.992
+     9.378
     ],
     [
      "PP",
-     0.986
+     13.362
     ],
     [
-     "PS",
-     0.981
+     "PE",
+     14.28
     ]
    ],
    "nearest_record": "thermal_rcf_tape:ef7ec4532772cfd889fa",
-   "nearest_correlation": 0.992,
+   "nearest_difference_percent": 9.378,
    "read": [
     {
      "name": "T5%",
@@ -309,42 +333,42 @@
  "answer": "ABSTAIN",
  "ranked": [
   [
-   "PP",
-   0.142
-  ],
-  [
-   "PU",
-   0.119
+   "wood",
+   0.16
   ],
   [
    "ABS",
-   0.101
+   0.138
   ],
   [
-   "PS",
-   0.096
+   "PU",
+   0.048
   ],
   [
-   "wood",
-   0.086
+   "PBAT",
+   0.042
+  ],
+  [
+   "PMMA",
+   0.04
   ]
  ],
  "reason": "no single measurement names a material, so the combination does not either",
- "leading": "PP",
+ "leading": "wood",
  "stance": {
   "infrared": [
-   "contradicts",
+   "supports",
    "wood"
   ],
   "tga": [
-   "leans elsewhere",
+   "does not recognise the sample",
    "PA"
   ]
  },
  "next": [
   {
    "measure": "Raman",
-   "why": "estimated chance that the right material then comes first: 59%"
+   "why": "estimated chance that the right material then comes first: 55%"
   },
   {
    "measure": "DSC, heating run",

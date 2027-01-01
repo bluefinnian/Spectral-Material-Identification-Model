@@ -301,12 +301,12 @@ def build(folder):
         out.append(para(t("The measurements contradict each other, so no combined ranking is given: " + "; ".join(f"{k} allows {' or '.join(v)}" for k, v in idn["conflict"]["say"].items()) + ".", A("identification"), "conflict")))
     else:
         out.append(para("No infrared, Raman, reflectance, DSC or TGA curve was measured, so there is no ranking with probabilities." if not metal else "The material is the submitter's statement. Check it by chemical analysis."))
-    rows = [["Measurement", "Most likely, best three", "Library search, best three (similarity, not probability)"]]
+    rows = [["Measurement", "Most likely, best three", "Library search, best three (similarity, for TGA the distance; not probability)"]]
     for ch in meas:
         q = idn["per_channel"].get(ch, {})
         if q.get("ranked"):
             rows.append([CHANNELS[ch][0], t(", ".join(f"{a} {pct(p)}" for a, p in q["ranked"][:3]), A("identification"), f"per_channel.{ch}.ranked"),
-                         t(", ".join(f"{a} {p:.2f}" for a, p in q["library_search"]), A("identification"), f"per_channel.{ch}.library_search") if ch != "dsc" else "not shown for DSC, where the search is unreliable"])
+                         t(", ".join(f"{a} {p:.1f} % apart" if ch == "tga" else f"{a} {p:.2f}" for a, p in q["library_search"]), A("identification"), f"per_channel.{ch}.library_search") if ch != "dsc" else "not shown for DSC, where the search is unreliable"])
     if len(rows) > 1:
         out.append(table(rows, [.2, .4, .4]))
 
