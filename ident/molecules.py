@@ -582,7 +582,7 @@ class Finder:
 
     def entry(self, S, row, score, similarity):
         a = S.d.iloc[int(row)]
-        return dict(name=str(a["name"]), formula=a.formula, score=round(float(score), 3), similarity=round(float(similarity), 3), record=a.record_id, source=a.url, authors=a.authors,
+        return dict(name=str(a["name"]), inchikey14=a.inchikey14, formula=a.formula, score=round(float(score), 3), similarity=round(float(similarity), 3), record=a.record_id, source=a.url, authors=a.authors,
                     licence=a.licence_id, notes=re.sub(r"\s+nan$", "", a.notes or ""), evidence_for=self.b["links"].get(a.inchikey14, []))
 
     def result(self, ranked, ok):

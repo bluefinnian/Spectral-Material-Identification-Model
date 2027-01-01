@@ -650,6 +650,8 @@ def run(argv=None):
     p.add_argument("--natural-fibre", action="store_true", help="you know that the sample is a natural plant fibre and not viscose, which --sem cannot tell")
     p.add_argument("--eds", metavar="FILE", help="EDS spectrum, .msa or energy and counts; its elements go to --powder, --ebsd and --sem unless you give --elements"); p.add_argument("--eds-kv", type=float, help="beam voltage in kV, if the file doesn't say")
     p.add_argument("--ebsd", metavar="MAP", help="EBSD map (.ctf), or the crystal system or space group your EBSD software gives, such as cubic or 225; chooses between phases that fit --powder equally well, or lists phases with the right --elements")
+    from . import chiral
+    chiral.add_arguments(p)
     a = p.parse_args(argv)
     if a.proposed:
         from . import structure     # needs RDKit, which the rest of the tool does not
@@ -666,6 +668,10 @@ def run(argv=None):
     if a.xrd:
         files["xrd"] = read_powder(a.xrd)
     mol = molecules(lists, a.precursor, a.negative, a.solvent) if lists else {}
+    likely = chiral.from_spectra(mol)
+    forms = chiral.read(a, likely[1] if likely and likely[2] else None)
+    if likely and not forms:
+        forms = dict(note=f"{likely[0]} has two mirror-image forms. {chiral.NEEDS}")
     more = techniques(a)
     # EDS does not judge oxygen, so iron alone may be rust: its elements do not make the sample a metal unless --metal says so
     met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image)
@@ -674,9 +680,9 @@ def run(argv=None):
         s = dict(hcp="hexagonal", bct="tetragonal").get(main[0]["structure"], "cubic")
         met["xrd"]["ebsd"] = f"agrees: {s}" if s in ebsd_systems(scope) else f"disagrees: the pattern's main structure is {s}, the map says {' and '.join(sorted(ebsd_systems(scope)))}. Repeat one of them"
     known = dict(raman=files.get("raman"), natural=a.natural_fibre, elements=need); weights = composition or scope.get("eds", {}).get("weight_percent")
-    if (mol or more or met or a.sem or scope) and not files:
+    if (mol or more or met or a.sem or scope or forms) and not files:
         sem = shape(a.sem, None, weights, **known)
-        print(json.dumps(dict(metals=met, molecules=mol, techniques=more, **({"microscope": scope} if scope else {}), **({"lookalike": sem} if sem else {})), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
+        print(json.dumps(dict(metals=met, molecules=mol, techniques=more, **({"microscope": scope} if scope else {}), **({"lookalike": sem} if sem else {}), **({"mirror_forms": forms} if forms else {})), indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show_techniques(more), show_molecules(mol), chiral.show(forms), show_shape(sem)) if v))
         return 0
     if not files:
         p.error("give at least one measurement")
@@ -689,6 +695,8 @@ def run(argv=None):
         r["metals"] = met
     if mol:
         r["molecules"] = mol
+    if forms:
+        r["mirror_forms"] = forms
     if more:
         r["techniques"] = more
     n = numbers(a)
@@ -705,7 +713,7 @@ def run(argv=None):
     sem = shape(a.sem, r, weights, **known)
     if sem:
         r["lookalike"] = sem
-    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), show_techniques(more), show_molecules(mol), show_shape(sem)) if v))
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), show_techniques(more), show_molecules(mol), chiral.show(forms), show_shape(sem)) if v))
     return 0
 
 
