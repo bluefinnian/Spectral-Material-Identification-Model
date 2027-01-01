@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 from . import bands, biological, crystal, fusion, grades, minerals, mix, nitrile, phase, readout, thermal, xrd
-from .advice import advise
+from .advice import advise, molecule, pattern
 from . import names as untaught
 from .channels import LEAST_LOSS, LIME, NAMES_ONLY, softmax, sure, thin, together
 from .data import UNSEEN
@@ -288,7 +288,9 @@ class Identifier:
             out["mixture"] = m
         if ev and "advice" in self.b:
             fu = self.b["fusion"]
-            out["next"] = advise(out, fu["universe"], fusion.combine(ev, fu["universe"], fu["weight"]), self.b["advice"], fu["weight"], [e.channel for e in ev if e.novel])
+            out["next"] = advise(out, fu["universe"], fusion.combine(ev, fu["universe"], fu["weight"]), self.b["advice"], fu["weight"], [e.channel for e in ev if e.novel], self.b.get("advice_numbers"), [k for k, v in dict(density=o.get("density"), CHNS=o.get("chns"), elements=seen).items() if v])
+        if "xrd" in res:
+            out["next"] = out.get("next", []) + pattern(res["xrd"], o.get("xrd", {}).get("elements"))
         return biological.narrow(out, self.full, self.listed, bool(self.b.get("biological", {}).get("names"))) if self.biological else out
 
 
@@ -320,6 +322,8 @@ def show_molecules(r):
                     who = str(v["authors"] or "").split("; ")
                     L.append(f"    {f + ': ' if f else ''}{who[0] or 'authors not given'}{' and others' if len(who) > 1 else ''}, {v['source']} ({v['licence']})" + (f"; {v['notes']}" if v["notes"] else ""))
         L.append("  " + a["note"])
+    for q in molecule({k: v for k, v in r.items() if k in MOLECULES}):
+        L.append(f"  measure next: {q['measure']}. {q['why'][0].upper()}{q['why'][1:]}.")
     return "\n".join(L)
 
 
@@ -393,6 +397,8 @@ def show_metals(r):
             L.append("  hint, small amounts of: " + ", ".join(f"{q['formula']} ({q['reference']})" for q in c))
         for form, reference in a.get("shape_memory") or []:
             L.append(f"  nickel-titanium shape-memory alloy, {form} ({reference}); this check has seen few measured patterns")
+        if a["answer"] != "ABSTAIN" and "grade" not in r:
+            L.append("  measure next: the composition, by XRF, spark emission or EDS (--composition). A pattern gives the structure and a family, the composition gives the grade.")
         if a["wavelength_assumed"]:
             L.append("  Cu radiation was assumed. With another X-ray tube this is wrong: give --tube.")
     if "grade" in r:
@@ -689,7 +695,7 @@ def run(argv=None):
         p.error("give at least one measurement")
     unit = {"W/g": "heat flow W/g", "mW": "heat flow mW", None: None}[a.dsc_unit]
     r = Identifier(a.model).case(files, ir_kind=a.ir_kind, components=a.components.split(",") if a.components else None, dsc=dict(mass=a.mass, rate=a.rate, exo=a.exo, segment=a.segment, unit=unit),
-                                 xrd=dict(wavelength=a.wavelength, elements=need, maybe=maybe, systems=sorted(ebsd_systems(scope)) or None), density=a.density, biological=a.biological)
+                                 xrd=dict(wavelength=a.wavelength, elements=need, maybe=maybe, systems=sorted(ebsd_systems(scope)) or None), density=a.density, chns=a.chns, biological=a.biological)
     if scope:
         r["microscope"] = scope
     if met:

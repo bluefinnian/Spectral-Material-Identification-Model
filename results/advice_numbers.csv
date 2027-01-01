@@ -1,0 +1,9 @@
+first,number,cases,materials,right_now,right_after
+dsc,density,1249,9,0.428,0.407
+infrared,density,98,8,0.551,0.418
+raman,density,194,6,0.423,0.799
+reflectance,density,477,4,0.493,0.635
+dsc,CHNS,204,2,0.824,0.858
+infrared,CHNS,14,3,0.929,1.0
+raman,CHNS,82,3,0.488,0.659
+reflectance,CHNS,189,2,0.524,0.64

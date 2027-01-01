@@ -67,6 +67,7 @@ def main(seed=0, without=(), path=ROOT / "models/identify.pkl"):
     # On the 24 samples really measured by both, DSC with TGA alone answered every time and was right 15 times. Without a limit the pair abstains.
     out["fusion"]["limit"] = {k: v for k, v in out["fusion"]["limit"].items() if k != "dsc+tga"}
     out["advice"] = advice.examples(seed)
+    out["advice_numbers"] = advice.number_examples(out["fusion"]["universe"])
     out["interval"] = json.loads((ROOT / f"results/ir_interval_SYNTHETIC_seed{seed}.json").read_text())
     out["second_share_above"] = json.loads((ROOT / f"results/ir_mixture_gate_seed{seed}.json").read_text())["second_share_above"]
     Path(path).parent.mkdir(exist_ok=True)

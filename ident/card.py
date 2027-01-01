@@ -199,6 +199,8 @@ def version4():
     one = lambda v: f"{100 * v:.1f} %"
     out |= dict(rl_new=len(new), rl_out=len(q) - len(new), rl_text=", ".join(f"{n} from {a} to {b}" for (a, b), n in new.groupby(["source_label", "new_label"]).size().sort_values(ascending=False).items()),
                 rl_a=one(ab.model_right["left out"]), rl_b=one(ab.model_right["new labels"]), rl_an=one(ab.names["left out"]), rl_bn=one(ab.names["new labels"]))
+    v = pd.read_csv(ROOT / "results/advice_numbers.csv")
+    out["advice_numbers"] = md([(NAMES[r["first"]], r.number, f"{r.cases:,} / {r.materials}", P(r.right_now), f"**{P(r.right_after)}**") for _, r in v.iterrows()], ["Measured first", "Then", "Cases / materials", "Right one first now", "With the number"])
     v = pd.read_csv(ROOT / "results/advice_summary.csv")
     out["advice"] = md([(NAMES[a["first"]], f"{int(a.cases):,} / {int(a.materials)}", P(a.right_now), f"**{P(a.advised)}**", P(a.average), P(a.expected)) for _, a in v.sort_values("first").iterrows()],
                        ["Measured first", "Cases / materials", "Right one first now", "After the advised measurement", "After one picked at random", "The tool's own estimate"])

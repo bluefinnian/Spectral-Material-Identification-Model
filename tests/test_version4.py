@@ -86,6 +86,29 @@ def test_advice():
     assert "pyrolysis" in ask(case(), unfamiliar=["infrared"])[0]
 
 
+def test_advice_beyond_spectra():
+    U, p = ["PVC", "PP", "PS"], np.array([.48, .47, .05])
+    assert np.isclose(advice.chance_elements(p, U), .95)            # chlorine or none settles PVC against PP
+    L = {"density": {"PVC": np.array([[9, 1, 1.]]), "PP": np.array([[1, 9, 1.]])}}
+    r = dict(advice.rank(p, U, {}, {}, numbers=L, elements=True)); assert np.isclose(r["density"], .95) and np.isclose(r["elements"], .95)
+    assert "density" not in dict(advice.rank(p, U, {}, {}, have=("density",), numbers=L))
+    assert advice.splitting(["CaCO3", "MgCO3", "CaMg(CO3)2"])[:2] == ["Ca", "Mg"] and advice.splitting(["TiO2", "TiO2"]) == []
+    x = dict(answer="ABSTAIN", candidates=[dict(formula="CaCO3"), dict(formula="NaNO3")], possible=["CaCO3", "NaNO3"])
+    assert "Ca" in advice.pattern(x)[0]["why"] and advice.pattern(x, ["Ca"]) == [] and advice.pattern(x | dict(answer="calcite")) == []
+    assert advice.pattern(dict(answer="ABSTAIN", candidates=[dict(formula="TiO2")] * 2, possible=["TiO2"]), ["Ti"])[0]["measure"] == "Raman"
+    assert "13C" in advice.molecule(dict(msms=dict(answer="ABSTAIN")))[0]["measure"] and advice.molecule(dict(msms=dict(answer="toluene"))) == []
+
+
+def test_the_advice_quotes_the_scores_on_file():
+    import json
+    for k, (_, pair, one) in advice.PARTNER.items():
+        d = json.loads((ROOT / f"results/pairs_{pair}_seed0.json").read_text()); s = d["scores"]
+        both = max(s[m]["first"] for m in ("search", "model") if m in s); alone = s["a" if d["pair"].split("+")[0] == one else "b"]["first"]
+        assert (round(alone, 2), round(both, 2)) == advice.GAIN[k], k
+    t = pd.read_csv(ROOT / "results/powder_summary.csv"); t = t[(t.question == "mineral or compound") & (t.group == "all")].set_index("route")
+    assert (t["first"]["elements"], t["first"]["lines"], t.patterns["lines"]) == (138, 105, 201)
+
+
 def test_a_class_a_channel_lacks_does_not_break_the_answer():
     """The version 4 tool stopped on DSC curves whose best class it could only list."""
     c = np.array(["PE", "silicone"])

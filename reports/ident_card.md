@@ -1225,6 +1225,22 @@ When the tool can't name a sample, it now says which measurement would help most
 - **The advice is worth following after an infrared or a Raman spectrum.** After DSC or near-infrared any spectrum helps about as much, and the advice was no better than taking either.
 - The tool's own estimate is cautious: the right material came first more often than it said, in every row.
 - These cases are assembled from different specimens, like those under "Fusion", and there are only 6 to 8 materials in each row.
+- **Spectra beat simple numbers.** A density and a CHNS analysis of the same plastic, measured in other laboratories, were tried as the next step as well, where the tool expected them to help:
+
+| Measured first | Then | Cases / materials | Right one first now | With the number |
+|---|---|---|---|---|
+| DSC | density | 1,249 / 9 | 43 % | **41 %** |
+| Infrared | density | 98 / 8 | 55 % | **42 %** |
+| Raman | density | 194 / 6 | 42 % | **80 %** |
+| Reflectance | density | 477 / 4 | 49 % | **64 %** |
+| DSC | CHNS | 204 / 2 | 82 % | **86 %** |
+| Infrared | CHNS | 14 / 3 | 93 % | **100 %** |
+| Raman | CHNS | 82 / 3 | 49 % | **66 %** |
+| Reflectance | CHNS | 189 / 2 | 52 % | **64 %** |
+
+  A density after infrared or DSC made the list worse, because most plastics have a density from only one or two laboratories here. So the tool doesn't suggest one, except for the grade of PE. It suggests CHNS after the best spectrum, which helped in every row, on 2 or 3 materials each. This choice was made after seeing the table, so it needs a fresh test.
+- **Elements** (EDS or XRF) are suggested when a candidate must hold one that the others don't need, such as chlorine in PVC. That part follows from the formulas and was not tested on spectra.
+- **Powder patterns, molecules and metals get a suggestion as well.** A powder pattern that names nothing asks for the elements and says which ones split the first five candidates. A mass spectrum or a proton NMR asks for carbon NMR, and carbon NMR for proton NMR, with the scores of measured pairs from above. A metal pattern asks for the composition.
 - A few fixed rules cover what a ranking can't show, and they were not tested: DSC for the grade of PE, nylon or PET, infrared when Raman says PE (EVA looks the same there), DSC when the infrared reads as a mixture, Raman to settle ABS against polystyrene, and pyrolysis GC-MS or EDS with diffraction for a sample unlike anything known.
 
 ## Using it
