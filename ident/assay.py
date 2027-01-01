@@ -11,7 +11,7 @@ It reads results, not raw spectra. Numbers with a decimal comma, ppm columns, an
 ERRORS: wt % error = relative x value, at most `cap`, plus floor. The first three were set on 9 to 11 commercial alloys by comparing with spark emission from independent laboratories
 (Seidel et al. 2021, CC BY 4.0), wide enough to hold about nine readings in ten. Spark emission comes from how far those laboratories were apart. EDS and ICP are our assumptions.
 """
-import csv, html, io, re, sys, zipfile
+import csv, html, re, sys, zipfile
 from collections import defaultdict
 from pathlib import Path
 
@@ -54,14 +54,14 @@ def xlsx(path):
 
 
 def delimited(text):
-    """Rows of a text table, by whichever of tab, semicolon, comma or spaces gives the widest regular table."""
-    lines = text.splitlines(); best = []
+    """Rows of a text table, by whichever of tab, semicolon, comma or spaces gives the widest regular table; then once more split at wide gaps only, for headings such as "Weight %"."""
+    lines = text.replace("\0", "").splitlines(); best = []; size = lambda rows: (sum(len(r) > 2 for r in rows), sum(len(r) > 1 for r in rows))
     for d in "\t;,":
-        rows = list(csv.reader(io.StringIO(text), delimiter=d))
-        if sum(len(r) > 2 for r in rows) > sum(len(r) > 2 for r in best) or not best:
+        rows = list(csv.reader(lines, delimiter=d))
+        if not best or size(rows) > size(best):
             best = rows
     wide = [re.split(r"\s{1,}", l.strip()) for l in lines]
-    return wide if sum(bool(heads(r)) for r in wide) > sum(bool(heads(r)) for r in best) else best
+    return [wide if sum(bool(heads(r)) for r in wide) > sum(bool(heads(r)) for r in best) else best, [re.split(r"\s{2,}", l.strip()) for l in lines]]
 
 
 def symbol(cell):
@@ -73,7 +73,11 @@ def symbol(cell):
 
 def heads(row):
     h = {i: s for i, c in enumerate(row) if (s := symbol(c))}
-    return h if len({s[0] for s in h.values() if not s[2]}) >= 3 else None
+    n = len({s[0] for s in h.values() if not s[2]})
+    return h if n >= 3 or n == 2 and sum(bool(str(c).strip()) for c in row) - len(h) <= 1 else None          # two elements only if the row names little else
+
+
+FULL = {n: (e, "%", False) for e, n in (NAMES | dict(Al="aluminum", S="sulphur")).items()} | {n: (e, "%", False) for e, n in NAMES.items()}
 
 
 def number(c):
@@ -81,8 +85,9 @@ def number(c):
     s = str(c).strip().replace(" ", "")
     if re.match(r"<|n\.?d\.?$|lod$|bdl$", s, flags=re.I):
         return 0.
-    if re.fullmatch(r"[-+]?\d+,\d+(e[-+]?\d+)?", s, flags=re.I):
+    if re.fullmatch(r"[-+]?\d+,\d+(e[-+]?\d+)?(%|(±|\+/-).*)?", s, flags=re.I):
         s = s.replace(",", ".")
+    s = re.sub(r"(?<=\d)(%|(±|\+/-).*)$", "", s)
     try:
         v = float(s); return v if v == v and abs(v) < 1e7 else None
     except ValueError:
@@ -147,7 +152,7 @@ def tall(rows):
             continue
         comp = {}
         for q in rows[k + 1:]:
-            s = next((symbol(c) for c in q[:w] if symbol(c)), None); v = number(q[w]) if w < len(q) else None
+            s = next((symbol(c) or FULL.get(str(c).strip().lower()) for c in q[:w] if symbol(c) or str(c).strip().lower() in FULL), None); v = number(q[w]) if w < len(q) else None
             if s and v is not None:
                 comp[s[0]] = comp.get(s[0], 0) + max(v, 0) * (1e-4 if "ppm" in low[w] else 1)
             elif comp:
@@ -157,6 +162,13 @@ def tall(rows):
     return []
 
 
+def plain(b):
+    try:
+        return b.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return b.decode("cp1252", "replace")
+
+
 def read(path):
     p = Path(path)
     if p.stat().st_size > 50e6:
@@ -164,19 +176,61 @@ def read(path):
     if p.read_bytes()[:2] == b"PK":
         sheets = list(xlsx(p))
     else:
-        b = p.read_bytes(); text = b.decode("utf16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else b.decode("utf-8-sig", "replace"); sheets = [delimited(text)]
+        b = p.read_bytes(); text = b.decode("utf16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else plain(b); sheets = delimited(text)
     for rows in sheets:
         if out := wide(rows) or tall(rows):
             break
     else:
+        if any(sum(bool(re.match(r"[A-Z][a-z]?\d?O\d?\b", str(c).strip())) for c in row) >= 2 for rows in sheets for row in rows):
+            raise ValueError("this table lists oxides; metals need the elements themselves, in weight per cent")
         raise ValueError("no table of elements found: it needs a column per element, or a row per element with a weight column")
-    good = [q for q in out if sum(q["composition"].values()) <= 105]
-    if not good:
-        raise ValueError("every sample adds up to more than 105 %, so these aren't weight per cent")
-    for q in out:
-        if q not in good:
-            print(f"{q['name'] or 'a sample'} left out: it adds up to {sum(q['composition'].values()):.0f} %", file=sys.stderr)
-    return good
+    why = [fault(q["composition"]) for q in out]
+    if all(why):
+        raise ValueError(why[0] if len(why) == 1 else "no sample can be used: " + "; ".join(dict.fromkeys(why)))
+    for q, w in zip(out, why):
+        if w:
+            print(f"{q['name'] or 'a sample'} left out: {w}", file=sys.stderr)
+    return [q for q, w in zip(out, why) if not w]
+
+
+def fault(comp):
+    """Why these numbers can't be a composition in weight per cent, or None."""
+    total = sum(comp.values())
+    if not total > 0:
+        return "no element was found in it"
+    if total > 105:
+        return f"it adds up to {total:.0f} %, so it isn't weight per cent"
+    if .95 <= total <= 1.05 and max(comp.values()) > .5 and max(comp, key=comp.get) in BASE:
+        return "it adds up to 1, so these are fractions; give weight per cent"
+
+
+BASE = {"Fe", "Al", "Cu", "Ni", "Ti", "Mg", "Zn", "Co", "Sn", "Pb", "Zr"}
+
+
+def typed(text):
+    """{element: wt %} from typed text: "Fe=97.4 Cr=1", commas or spaces between, decimal commas, lower case, % and ppm allowed. Says what is wrong instead of guessing."""
+    t = re.sub(r"\s*[=:]\s*", "=", " ".join([text] if isinstance(text, str) else text).strip()); t = re.sub(r"(?<=\d)\s+(?=(%|ppm))", "", t); out = {}
+    for w in filter(None, re.split(r"[\s;]+|,(?=\s*[A-Za-z]|\s*$)", t)):
+        m = re.fullmatch(r"([A-Za-z]{1,2})=(\d+(?:[.,]\d*)?|[.,]\d+)(%|ppm)?", w)
+        if not m:
+            raise ValueError(f"can't read {w!r}; write weight per cent like Fe=97.4 Cr=1 Mo=0.2")
+        e = m[1].capitalize()
+        if e not in SYMBOLS:
+            raise ValueError(f"{m[1]!r} isn't an element this tool knows")
+        if e in out:
+            raise ValueError(f"{e} is given twice")
+        out[e] = float(m[2].replace(",", ".")) * (1e-4 if m[3] == "ppm" else 1)
+    if w := fault(out):
+        raise ValueError(w)
+    return out
+
+
+def symbols(words):
+    """Element symbols from a list typed with spaces or commas, in any case."""
+    out = [w.capitalize() for w in re.split(r"[\s,;]+", " ".join(words or [])) if w]
+    if bad := [w for w in out if w not in SYMBOLS]:
+        raise ValueError(f"{', '.join(bad)}: not an element this tool knows")
+    return out or None
 
 
 def show(q, r):
@@ -186,12 +240,16 @@ def show(q, r):
         L += ["  to narrow it down: " + r["next"]["text"]] if r["next"] else []; L.append("  It is one of these or a near twin that is not in the table.")
     else:
         L.append("  fits no grade in the table" + ("; the nearest:" if r["grades"] else "")); L += [f"  {g['name']}, but {'; '.join(g['off'])}" for g in r["grades"]]
-    return "\n".join(L)
+    return "\n".join(L + (["  " + r["note"]] if r.get("note") else []))
 
 
 if __name__ == "__main__":
     import argparse
     from . import grade
     a = argparse.ArgumentParser(); a.add_argument("file"); a.add_argument("--instrument", default="unknown", choices=list(ERRORS)); a = a.parse_args()
-    for q in read(a.file):
+    try:
+        found = read(a.file)
+    except (ValueError, OSError, csv.Error, KeyError, zipfile.BadZipFile) as e:
+        sys.exit(f"{a.file}: {e.strerror if isinstance(e, OSError) else e if isinstance(e, ValueError) else 'the file is damaged or is not a table'}")
+    for q in found:
         print(show(q, grade.rank(q["composition"], a.instrument, q["measured"])))

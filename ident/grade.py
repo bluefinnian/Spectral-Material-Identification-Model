@@ -120,7 +120,9 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
     Each grade is taken to be evenly spread over its limits and blurred by the instrument's error, so a narrow grade that holds the sample beats a wide one. Hand-checked grades, the ones in everyday use, count ten
     times, withdrawn ones a tenth. The shares compare the listed grades with each other and say nothing about grades outside the table."""
     from . import assay
-    blind = assay.BLIND[instrument]; T = table(more)
+    if not sum(comp.values()) > 0:
+        return dict(answer="none", grades=[], next=None, total=0, note="no element was found, so there is nothing to compare")
+    blind = assay.BLIND[instrument]; T = table(more); left = 100 - sum(comp.values()); note = f"{left:.0f} % of the sample isn't accounted for; what it is could change the answer" if left > 5 and max(comp.values()) > 50 else ""
     tol = assay.tolerance(instrument, {e for e in comp if e in blind and e not in (measured or ())} if instrument != "unknown" else ())       # what the instrument can't see was measured another way, unless its own file lists it
     see = lambda e: e in comp or (e in measured if measured is not None else e not in blind)
     every = {e for t in T.values() for e in t["limits"]}; hidden = {e for e in every if not see(e)}
@@ -132,7 +134,7 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
             if home:
                 home["also"].append(g); continue
             out.append(dict(name=g, also=[], family=T[g]["family"], share=None, ids=aliases(g, more), off=outside(comp, T[g], tol, hidden)))
-        return dict(answer="close to" if out else "none", grades=[{k: v for k, v in q.items() if k != "ids"} for q in out[:3]], next=None, total=0)
+        return dict(answer="close to" if out else "none", grades=[{k: v for k, v in q.items() if k != "ids"} for q in out[:3]], next=None, total=0, note=note)
     use = {e for e in {*comp, *(e for g in fit for e in T[g]["limits"])} if see(e)}; logp = {}
     for g in fit:
         t = T[g]; s = log(10) if t["common"] else -log(10) if t["inactive"] else 0.
@@ -149,7 +151,7 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
         else:
             groups.append(dict(name=g, also=[], family=T[g]["family"], share=p[g], ids=a))
     groups.sort(key=lambda q: -q["share"])
-    return dict(answer="fits", grades=[dict(name=q["name"], also=q["also"], family=q["family"], share=round(q["share"], 3)) for q in groups[:top]], next=next_test(groups, comp, tol, see, T), total=len(groups))
+    return dict(answer="fits", grades=[dict(name=q["name"], also=q["also"], family=q["family"], share=round(q["share"], 3)) for q in groups[:top]], next=next_test(groups, comp, tol, see, T), total=len(groups), note=note)
 
 
 def next_test(groups, comp, tol, see, T):

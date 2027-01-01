@@ -231,3 +231,36 @@ def test_carbon_typed_beside_an_xrf_reading_counts_as_a_good_value():
     typed = grade.rank(c, "handheld XRF", seen); own = grade.rank(c, "handheld XRF", set(c))
     assert typed["grades"][0]["name"] == "4130" and "4150" not in {g["name"] for g in typed["grades"]}
     assert (typed["next"] or {}).get("element") != "C" and typed["total"] < own["total"]
+
+
+def test_typed_composition_is_read_or_refused_with_a_reason():
+    from ident import assay
+    for t in ("Fe=97.4 Cr=1", ["Fe=97.4,Cr=1"], "fe = 97,4, cr=1%", "Fe=97.4 Cr=10000ppm"):
+        assert assay.typed(t) == {"Fe": 97.4, "Cr": 1}, t
+    for t, why in (("Fe", "can't read"), ("Xx=5", "isn't an element"), ("Fe=-5", "can't read"), ("Fe=0", "no element"), ("Fe=300", "adds up"), ("Fe=1 Fe=2", "twice"), ("Fe=.71 Cr=.18 Ni=.11", "fractions")):
+        with pytest.raises(ValueError, match=why):
+            assay.typed(t)
+
+
+def test_odd_instrument_files(tmp_path):
+    from ident import assay
+    f = tmp_path / "a.csv"; same = {"Fe": 71., "Cr": 18.2, "Ni": 8.3}
+    for t in ("S,Fe,Cr,Ni\nx,71%,18.2%,8.3%\n", "S;Fe;Cr;Ni\nx;71,0±0,2;18,2±0,1;8,3\n", "Element  Weight %  Atomic %\nFe  71.0  70\nCr  18.2  19\nNi  8.3  8\nTotal  100  100\n", "Element,Wt%\niron,71\nchromium,18.2\nnickel,8.3\n"):
+        f.write_text(t); assert assay.read(f)[0]["composition"] == same, t
+    f.write_text("S,Fe,C\nx,99.5,.4\n"); assert assay.read(f)[0]["composition"] == {"Fe": 99.5, "C": .4}
+    for t, why in (("S,Fe,Cr,Ni\nx,<LOD,0,0\n", "no element"), ("S,Fe,Cr,Ni\nx,.71,.18,.11\n", "fractions"), ("S,SiO2,Al2O3,MgO\nx,50,20,10\n", "oxides"), ("", "no table"), ("S,Fe,Cr,Ni\n", "no table")):
+        f.write_text(t)
+        with pytest.raises(ValueError, match=why):
+            assay.read(f)
+
+
+def test_empty_or_partial_reading_names_no_grade_without_saying_so():
+    assert grade.rank({"Fe": 0., "Cr": 0.})["answer"] == "none" and "30 %" in grade.rank({"Fe": 70.})["note"]
+
+
+def test_reversed_scan_reads_the_same_and_a_short_one_says_why():
+    x = np.arange(30, 100, .02); y = 5 + sum(h * np.exp(-((x - t) / .1) ** 2) for t, h in ((43.3, 100), (50.43, 45), (74.13, 22), (89.93, 24)))
+    a, b = alloy.identify(x, y), alloy.identify(x[::-1], y[::-1]); assert a["answer"] == b["answer"] == "fcc" and a["peaks"] == b["peaks"]
+    for k in (slice(0, 100), slice(0, 0)):
+        with pytest.raises(ValueError, match="cover at least"):
+            alloy.identify(x[k], y[k])
