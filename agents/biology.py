@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from . import handover as _         # first: it checks the registry before the soft materials and this module add to it
 from .harvest import OUT, RAW, ROOT, adapter, build
 from .registry import SOURCES
 from .soft_materials import CLASSES, SOFT, doi, percent, put, sp
