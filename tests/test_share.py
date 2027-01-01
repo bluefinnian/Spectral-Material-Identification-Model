@@ -181,3 +181,12 @@ def test_tga_names_cement_only_with_its_lime_step():
       const x = Array.from({ length: 771 }, (_, i) => 30 + i), ask = (...s) => { const a = T.identify(T.prepare(x, x.map(t => 100 * (1 - s.reduce((q, [d, c, w]) => q + d / (1 + Math.exp(-(t - c) / w)), 0))))); return [a.answer, a.flat, a.ranked[0].name]; };
       return [ask([.1, 100, 25], [.05, 250, 60], [.04, 445, 7], [.08, 690, 20]), ask([.1, 100, 25], [.09, 250, 60], [.08, 690, 20]), ask([.005, 120, 20]), ask([.98, 470, 8])];""")
     assert "cement" in r[0][0] and [q[0] for q in r[1:]] == [None] * 3 and [q[1] for q in r] == [False, False, True, False]
+
+
+def test_scores_cover_every_laboratory():
+    import pandas as pd
+    s = json.loads((WEB.parent / "scores.json").read_text())
+    for c in ("infrared", "raman", "dsc"):
+        t, q = pd.read_csv(WEB.parent / f"all_laboratories_{c}.csv"), s[c]["everywhere"]
+        assert q["laboratories"] == t.source.nunique() > s[c]["laboratories"] and abs(q["first"] - (t.place == 1).mean()) < 1e-3
+        assert not set(t[t.part == "development"].source) & set(t[t.part == "held out"].source)
