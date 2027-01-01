@@ -636,6 +636,86 @@
    "missing_fits": 0.4473
   }
  },
+ "nmr": {
+  "13C": {
+   "records": 5039,
+   "molecules": 2103,
+   "papers": 1703,
+   "first": 0.9041,
+   "five": 0.9395,
+   "named": 0.9163,
+   "right_when_named": 0.9627,
+   "average_paper": 0.89,
+   "unknown": 961,
+   "unknown_named": 0.0999,
+   "first_full": 0.8746,
+   "named_full": 0.8727,
+   "records_full": 4618
+  },
+  "1H": {
+   "records": 5203,
+   "molecules": 2240,
+   "papers": 1990,
+   "first": 0.7707,
+   "five": 0.8507,
+   "named": 0.6421,
+   "right_when_named": 0.9608,
+   "average_paper": 0.7474,
+   "unknown": 797,
+   "unknown_named": 0.0577,
+   "first_full": 0.7391,
+   "named_full": 0.6018,
+   "records_full": 4890
+  },
+  "both": {
+   "records": 1926,
+   "molecules": 1488,
+   "c13": 0.8785,
+   "h1": 0.7612,
+   "first": 0.9216,
+   "five": 0.9543,
+   "named": 0.8614,
+   "right_when_named": 0.9771,
+   "unknown": 443,
+   "unknown_named": 0.07
+  },
+  "library": {
+   "c": 40937,
+   "h": 50304,
+   "molecules": 14106,
+   "papers": 18595
+  }
+ },
+ "advice": {
+  "infrared, not suggested": {
+   "cases": 19,
+   "materials": 3,
+   "now": 1.0,
+   "expected": 0.8768,
+   "then": 1.0
+  },
+  "infrared": {
+   "cases": 100,
+   "materials": 8,
+   "now": 0.48,
+   "expected": 0.6017,
+   "then": 0.94
+  },
+  "raman, not suggested": {
+   "cases": 48,
+   "materials": 4,
+   "now": 1.0,
+   "expected": 0.9266,
+   "then": 0.9792
+  },
+  "raman": {
+   "cases": 767,
+   "materials": 10,
+   "now": 0.5293,
+   "expected": 0.6126,
+   "then": 0.9844
+  }
+ },
  "form": {
   "rotation": {
    "cases": 49,

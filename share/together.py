@@ -20,7 +20,8 @@ from .licences import restrict
 PAIR = ("infrared", "raman")
 
 
-def main(out, seed=0):
+def pools(seed=0):
+    """(materials, development cases by technique, held-out cases, how reliable each technique is, the predictions behind them)"""
     dev, test, rel, classes = {}, {}, {}, {}
     keep = {}
     for k in PAIR:
@@ -39,6 +40,11 @@ def main(out, seed=0):
         for e, p, s in zip(ev, P, S):
             e.alone = e.alone and p.argmax() == s.argmax()
         test[k] = fusion._pool(y[ch.test][i], spec[ch.test][i], [e for e, j in zip(ev, i) if j], U)
+    return U, dev, test, rel, keep
+
+
+def main(out, seed=0):
+    U, dev, test, rel, _ = pools(seed)
     dc = fusion.build_cases(dev, np.random.default_rng(seed), 150)
     weight = {k: 1. for k in PAIR}
     loss = lambda w: -np.mean([np.log(max(fusion.combine(list(c.values()), U, w)[U.index(y)], 1e-9)) for y, c in dc])

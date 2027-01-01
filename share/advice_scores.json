@@ -1,0 +1,30 @@
+{
+ "infrared, not suggested": {
+  "cases": 19,
+  "materials": 3,
+  "now": 1.0,
+  "expected": 0.8767962852712234,
+  "then": 1.0
+ },
+ "infrared": {
+  "cases": 100,
+  "materials": 8,
+  "now": 0.48,
+  "expected": 0.6017224113484085,
+  "then": 0.94
+ },
+ "raman, not suggested": {
+  "cases": 48,
+  "materials": 4,
+  "now": 1.0,
+  "expected": 0.9265822232813874,
+  "then": 0.9791666666666666
+ },
+ "raman": {
+  "cases": 767,
+  "materials": 10,
+  "now": 0.529335071707953,
+  "expected": 0.612573353472542,
+  "then": 0.984354628422425
+ }
+}

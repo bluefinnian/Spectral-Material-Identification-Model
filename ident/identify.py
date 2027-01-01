@@ -392,6 +392,9 @@ def show_metals(r):
         L += [f"  the cell fits about {q['at_pct']:g} at % {q['second']} in {q['base']} ({q['low']:g} to {q['high']:g}), if nothing else is dissolved and the sample isn't strained" for q in a.get("dissolved") or []]
         if a.get("ebsd"):
             L.append(f"  EBSD {a['ebsd']}")
+        if a.get("special"):        # martensite, omega or a compound, when the elements are given
+            from . import special
+            L += ["  " + special.text(q) for q in a["special"]]
         c = a.get("extras", {}).get("compounds", [])
         if c:
             L.append("  hint, small amounts of: " + ", ".join(f"{q['formula']} ({q['reference']})" for q in c))
