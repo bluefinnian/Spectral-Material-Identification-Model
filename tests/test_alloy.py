@@ -224,3 +224,10 @@ def test_public_ranking_reads_only_the_public_table(monkeypatch):
     real = grade.table; monkeypatch.setattr(grade, "table", lambda more=False: real(more) if more == "public" else pytest.fail("read another table"))
     for c in (dict(Fe=97.4, Cr=1., Mn=.72, Mo=.2, Si=.25), dict(Fe=90., Cr=7., Ni=3.)):
         grade.rank(c, "handheld XRF", more="public")
+
+
+def test_carbon_typed_beside_an_xrf_reading_counts_as_a_good_value():
+    c = dict(Fe=97.4, Cr=1., Mn=.72, Mo=.2, Si=.25, C=.3); seen = set(c) - {"C"}
+    typed = grade.rank(c, "handheld XRF", seen); own = grade.rank(c, "handheld XRF", set(c))
+    assert typed["grades"][0]["name"] == "4130" and "4150" not in {g["name"] for g in typed["grades"]}
+    assert (typed["next"] or {}).get("element") != "C" and typed["total"] < own["total"]

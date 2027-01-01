@@ -43,9 +43,9 @@ def main(out):
     s["together"] = json.loads((S / "together.json").read_text())
     p = pd.read_csv(ROOT / "results/powder_summary.csv").query("question == 'mineral or compound' and group == 'all'").set_index("route")
     s["xrd"] = {r: dict(patterns=int(q.patterns), first=q["first"] / q.patterns, five=q.in_5 / q.patterns, named=int(q.named), right=int(q.named_right)) for r, q in p.iterrows()}
-    g = pd.read_csv(ROOT / "results/metals_grades.csv").fillna(""); k = g[g.in_table != ""]; fits = k[k.answer == "fits"]; alone = fits[~fits.grades.str.contains(";")]; q = json.loads((ROOT / "results/metals_grades.json").read_text())["simulated"]
-    s["composition"] = dict(grades=len(json.loads((Path(out) / "alloys.json").read_text())["grades"]), measured=len(k), alloys=int(k.alloy.nunique()), listed=fits.right.sum() / len(k), alone=len(alone) / len(k), alone_right=alone.right.mean(),
-                            simulated=q["compositions"], simulated_listed=q["grade_in_table"]["right grade among those that fit"] / q["compositions"], simulated_alone=q["only_the_right_grade_fits"] / q["compositions"], missing_fits=q["grade_taken_out"]["fits"] / q["compositions"])
+    g = pd.read_csv(S / "alloy_scores.csv").fillna(""); part = lambda q: dict(samples=len(q), first=(q.place == 1).mean(), three=q.place.between(1, 3).mean(), listed=(q.place > 0).mean(), nothing=(q.fit == 0).mean())
+    k = g[g.grade != ""]; sim = json.loads((S / "alloy_simulated.json").read_text())
+    s["composition"] = dict(grades=len(json.loads((Path(out) / "alloys.json").read_text())["grades"]), instruments=part(k[k.set == "instruments"]) | dict(alloys=int(k[k.set == "instruments"]["sample"].nunique())), papers=part(k[k.set == "papers"]), xray=sim["laboratory XRF"], spark=sim["spark emission"])
     r = lambda v: {k: r(x) for k, x in v.items()} if isinstance(v, dict) else [r(x) for x in v] if isinstance(v, list) else round(float(v), 4) if isinstance(v, float) or type(v).__module__ == "numpy" else v
     (Path(out) / "scores.json").write_text(json.dumps(r(s))); (S / "scores.json").write_text(json.dumps(r(s), indent=1))
     print(json.dumps({k: {a: b for a, b in r(v).items() if a != "materials"} for k, v in s.items()}, indent=0))
