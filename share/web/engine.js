@@ -466,7 +466,9 @@ function processTGA(x, y) {
   const native = Math.max(median(steps(x)), 1e-3); let w = interp(TG, x, native < 4 ? gaussian(y, 2 / native) : y); w = w.map(v => v / w[0]);
   const G = TG.length, rate = w.map((_, i) => Math.max(0, -(i === 0 ? w[1] - w[0] : i === G - 1 ? w[i] - w[i - 1] : (w[i + 1] - w[i - 1]) / 2) / 4)), low = w.slice(); for (let i = 1; i < G; i++) low[i] = Math.min(low[i], low[i - 1]);
   const at = q => Math.min(...w) < q ? interp([-q], low.map(v => -v), TG)[0] : NaN, last = Math.min(x[n - 1], 600), end = interp([last], x, y)[0] / interp([TG[0]], x, y)[0], fast = TG[rate.indexOf(Math.max(...rate))], t95 = at(.95), t50 = at(.5), r = gaussian(rate, 3), top = Math.max(...r), m = sum(w) / G;
-  return { X: Float32Array.from([...w.map(v => v - m), ...r.map(v => v / top)]), M: new Uint8Array(2 * G).fill(1), Z: [t95, t50, fast, end], curve: w, rate: r.map(v => v / top),
+  // thermal.py: tga_shape, tga_inputs and lime_step
+  const f1 = gaussian(rate, 1), mean = a => a.reduce((s, v) => s + v, 0) / a.length, at2 = (lo, hi) => f1.filter((_, i) => TG[i] >= lo && TG[i] <= hi), step = a => Array.from({ length: Math.floor(G / 5) }, (_, i) => mean(a.slice(5 * i, 5 * i + 5)));
+  return { X: Float32Array.from([...w.map(v => v - m), ...r.map(v => v / top)]), shape: Float32Array.from([...w, ...gaussian(rate, 2).map(v => 6 * Math.sqrt(v))]), loss: 1 - w[G - 1], lime: Math.max(...at2(390, 490)) / Math.max(mean(at2(330, 370)), mean(at2(505, 535)), 1e-8), Z: [t95, t50, fast, end, ...step(w), ...step(rate).map(v => 100 * v)], curve: w, rate: r.map(v => v / top),
     read: [['5 % lost', t95, '°C'], ['50 % lost', t50, '°C'], ['Fastest loss', fast, '°C'], [`Left at ${Math.round(last)} °C`, 100 * end, '%']].filter(v => isFinite(v[1])).map(([name, value, unit]) => ({ name, value, unit })) };
 }
 /** Which grade the melting peak is consistent with: thermal.grade. */
@@ -487,7 +489,17 @@ class Thermal {
     for (let t = 0; t < T; t++) { const a = tree.data[t]; let i = 0; while (feature.data[a + i] >= 0) i = q[feature.data[a + i]] <= threshold.data[a + i] ? i + 1 : right.data[a + i]; for (let c = 0; c < K; c++) out[c] += share.data[right.data[a + i] * K + c] / 65535; }
     return Array.from(out, v => LN(Math.min(1, Math.max(v / T, 1e-3))));
   }
+  /** channels.py's rule for TGA: the library search is by distance, untaught materials are a class of their own, and only hydrated cement with its calcium hydroxide step is named. */
+  mass(q) {
+    const { m, p, L } = this, cl = m.classes, F = this.lib.F, S = new Array(cl.length).fill(-Infinity), at = new Array(cl.length);
+    for (let r = 0; r < this.n; r++) { let d = 0; for (let i = 0; i < L; i++) d += Math.abs(q.shape[i] - F[r * L + i]); d *= -200 / L; const k = p.taught.data[r]; if (d > S[k]) { S[k] = d; at[k] = r; } }
+    const all = this.model(q.Z), other = sum(all.filter((_, i) => !m.model_classes[i]).map(Math.exp)), Pm = softmax(all.filter((_, i) => m.model_classes[i]), m.t_model), Ps = softmax(S, m.t_search), both = Pm.map((v, i) => (v + Ps[i]) / 2);
+    const best = Pm.indexOf(Math.max(...Pm)), top = Math.max(...S), flat = q.loss <= m.least_loss, unlike = flat || other > .5, cement = /cement/.test(cl[best]), ok = cement && Pm[best] * (1 - other) > .5 && S.indexOf(top) === best && q.lime > m.lime && !unlike;
+    const why = ok ? '' : flat ? `under ${100 * m.least_loss} % of the mass is lost below 540 °C, as with a ceramic, a glass, a metal or unhydrated cement` : unlike ? 'closer to materials that were not taught than to the taught ones' : !cement ? 'TGA alone gives a shortlist only' : q.lime <= m.lime ? 'looks most like cement, but without the calcium hydroxide step near 450 °C that would settle it' : 'looks most like cement, but not clearly enough';
+    return { channel: m.channel, answer: ok ? cl[best] : null, why, best: cl[best], novel: unlike || top < m.novel, flat, other, top, model: Pm, search: Ps, onFile: [], read: q.read, ranked: argsort(both, true).map(i => ({ name: cl[i], p: both[i] * (1 - other), likeness: S[i], record: at[i] })) };
+  }
   identify(q) {
+    if (this.m.channel === 'tga') return this.mass(q);
     const { m, p } = this, cl = m.classes, A = features(q.X, q.M, this.L, this.cuts, false), { C, O } = correlate(A.F, A.E, this.lib, this.L), S = new Array(cl.length).fill(-1), at = new Array(cl.length);
     for (let r = 0; r < this.n; r++) { const c = O[r] < m.overlap - 1e-6 ? -1 : p.cool && p.cool.data[r] !== +q.cool ? m.overlap ? -1 : 0 : C[r], k = p.taught.data[r]; if (c > S[k] || at[k] === undefined) { S[k] = c; at[k] = r; } }
     const Pm = softmax(this.model(q.Z), m.t_model), Ps = softmax(S, m.t_search), both = Pm.map((v, i) => (v + Ps[i]) / 2), best = Pm.indexOf(Math.max(...Pm)), second = Ps.indexOf(Math.max(...Ps)), left = Pm.filter(v => 1 - v <= m.q).length, top = Math.max(...S), novel = top < m.novel, thin = m.never_named.includes(cl[best]), ok = left === 1 && !novel && !thin && best === second;
@@ -496,7 +508,7 @@ class Thermal {
   }
   curve(r) {
     const X = this.lib.F.subarray(r * this.L, (r + 1) * this.L), source = this.m.sources[this.p.source.data[r]];
-    if (this.m.channel === 'tga') { const k = this.p.size.data[r]; return { curve: Array.from(X.subarray(0, this.L / 2), v => 1 + (v - X[0]) * k), source }; }
+    if (this.m.channel === 'tga') return { curve: Array.from(X.subarray(0, this.L / 2)), source };
     return { curve: Array.from(X), M: this.lib.E.subarray(r * this.L, (r + 1) * this.L), source };
   }
 }

@@ -54,7 +54,8 @@ def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
     assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition"]
     for c in ("infrared", "raman", "dsc", "tga"):
-        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]}
+        m = json.loads((WEB / f"data/{c}.json").read_text())
+        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in m["sources"]} | set(m.get("untaught", {}).get("sources", []))
     assert sum(r["n"] for r in pages["xrd"] if r["use"] == "Model") == json.loads((WEB / "data/xrd.json").read_text())["structures"]
 
 
@@ -173,3 +174,10 @@ def test_biological_choice_narrows_and_never_names():
     const q = a('PET', [['PET', .9], ['silk', .08], ['wood', .001]], ['calcite', 'chitin']), one = E.biological({ infrared: q }, null, t), s = a('silk', [['silk', .99]], []), two = E.biological({ infrared: s }, null, t), u = a('silk', [['silk', .99]], []); E.biological({ infrared: u }, null, { ...t, names: true });
     return [one, q.answer, q.ranked.map(c => c.name), q.onFile.map(c => c.name), two, s.answer, u.answer, E.biological({}, null, t)];""")
     assert r == [["PET"], None, ["silk"], ["chitin"], [], None, "silk", []]
+
+
+def test_tga_names_cement_only_with_its_lime_step():
+    r = _node("""const fs = require('fs'), D = '""" + str(WEB / "data") + """/', m = JSON.parse(fs.readFileSync(D + 'tga.json')), b = fs.readFileSync(D + 'tga.bin'), T = new E.Thermal(m, b.buffer.slice(b.byteOffset, b.byteOffset + b.length));
+      const x = Array.from({ length: 771 }, (_, i) => 30 + i), ask = (...s) => { const a = T.identify(T.prepare(x, x.map(t => 100 * (1 - s.reduce((q, [d, c, w]) => q + d / (1 + Math.exp(-(t - c) / w)), 0))))); return [a.answer, a.flat, a.ranked[0].name]; };
+      return [ask([.1, 100, 25], [.05, 250, 60], [.04, 445, 7], [.08, 690, 20]), ask([.1, 100, 25], [.09, 250, 60], [.08, 690, 20]), ask([.005, 120, 20]), ask([.98, 470, 8])];""")
+    assert "cement" in r[0][0] and [q[0] for q in r[1:]] == [None] * 3 and [q[1] for q in r] == [False, False, True, False]
