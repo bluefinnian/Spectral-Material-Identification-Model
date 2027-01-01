@@ -81,7 +81,7 @@ def look(path, version):
         cl = [str(c) for c in e.classes]
         taught = not mixed and y in cl and y not in THIN
         o = [cl[i] for i in np.argsort(-e.p)]
-        rows.append(info | dict(channel=k, y=y, taught=taught, answer=a["answer"], best=o[0], search=a["library_search"][0][0], rank=o.index(y) + 1 if taught else np.nan, top5=" ".join(o[:5]), nearest=a["nearest_correlation"],
+        rows.append(info | dict(channel=k, y=y, taught=taught, answer=a["answer"], best=o[0], search=a["library_search"][0][0], rank=o.index(y) + 1 if taught else np.nan, top5=" ".join(o[:5]), nearest=a.get("nearest_correlation"),
                                 **{q: a.get("read", {}).get(q) if k == "dsc" else None for q in ("Tm", "Tg", "Tc")}, nitrile=a.get("nitrile_line"), grade_hint=json.dumps(a.get("grade_hint") or a.get("grade_lean")), segment=a.get("segment"), direction=a.get("direction")))
         ev[r.record_id] = (k, e, y, taught, info)
     t = pd.DataFrame(rows)

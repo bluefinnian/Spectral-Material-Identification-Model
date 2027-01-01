@@ -44,3 +44,14 @@ class Library:
         C = self.correlate(X, M)
         S = np.stack([C[:, self.y == c].max(1) for c in self.classes], 1)
         return (S, C.argmax(1), C.max(1)) if return_hit else S
+
+
+class Nearest(Library):
+    """The same search by distance instead of correlation, for curves whose height matters: a correlation can't tell a loss of 5 % from a loss of 95 %. shape: curves to what is compared."""
+    def __init__(self, X, y, shape, ids=None):
+        self.shape, self.y, self.ids, self.F, self.classes = shape, np.asarray(y), ids, shape(X), np.unique(y)
+
+    def correlate(self, X, M=None):
+        """Minus the mean difference in per cent, so that larger is closer, as for Library."""
+        from scipy.spatial.distance import cdist
+        return -200 * cdist(self.shape(X), self.F, "cityblock") / self.F.shape[1]

@@ -55,6 +55,8 @@ def narrow(out, full, listed, may_name=False):
         elif a["answer"] != "ABSTAIN" and not may_name:
             a |= dict(reason=LISTS_ONLY, answer="ABSTAIN")
         a["ranked"], a["library_search"] = bio(full[k], 5), [q for q in a["library_search"] if kind(q[0])]
+        if "on_file_by_mass" in a:
+            a["on_file_by_mass"] = [c for c in a["on_file_by_mass"] if kind(c["name"])]
         a["on_file"] = [c for c in listed.get(k, []) if kind(c["name"])][:10]
     if "on_file_together" in out:
         from . import names

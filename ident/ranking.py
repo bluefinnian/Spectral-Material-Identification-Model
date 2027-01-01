@@ -49,7 +49,7 @@ def summary(t, channel, part):
 
 if __name__ == "__main__":
     rows = []
-    for c in BOTH:
+    for c in ("infrared", "raman"):
         ch = Channel(c)
         o = dev_predictions(ch, 0)
         f, cal = Fitted(ch, ch.dev, 0), Calibration.fit(o)
