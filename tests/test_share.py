@@ -161,3 +161,15 @@ def test_odd_instrument_files_are_read_or_refused_with_a_reason():
     assert a == [dict(Fe=71, Cr=18.2, Ni=8.3)] * 4 and c == [dict(Fe=99.5, C=.4)]
     for (t, why), got in zip(bad.items(), b):
         assert why in got, (t, got)
+
+
+def test_biological_names_are_current():
+    from share.biological import build
+    assert json.loads((WEB / "data/biological.json").read_text()) == build(WEB / "data")
+
+
+def test_biological_choice_narrows_and_never_names():
+    r = _node("""const a = (answer, ranked, onFile) => ({ answer, why: '', ranked: ranked.map(([name, p]) => ({ name, p })), onFile: onFile.map(name => ({ name })) }), t = { names: false, biological: ['silk', 'wood', 'chitin'] };
+    const q = a('PET', [['PET', .9], ['silk', .08], ['wood', .001]], ['calcite', 'chitin']), one = E.biological({ infrared: q }, null, t), s = a('silk', [['silk', .99]], []), two = E.biological({ infrared: s }, null, t), u = a('silk', [['silk', .99]], []); E.biological({ infrared: u }, null, { ...t, names: true });
+    return [one, q.answer, q.ranked.map(c => c.name), q.onFile.map(c => c.name), two, s.answer, u.answer, E.biological({}, null, t)];""")
+    assert r == [["PET"], None, ["silk"], ["chitin"], [], None, "silk", []]

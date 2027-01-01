@@ -58,6 +58,10 @@ python -m ident.build && python -m ident.near_infrared && python -m ident.figure
 
 Each job takes a config file and a seed and writes plain files to `results/`. On a cluster, set `MMI_SCHEDULER=slurm` (or `pbs`), `MMI_CPUS`, `MMI_HOURS` and `MMI_SETUP`, and give several seeds: `jobs/submit.sh jobs/configs/mixtures.yaml "0 1 2 3" --set series=500`. The scheduler lines are all in `jobs/submit.sh`.
 
+### Biological samples
+
+Add `--biological` when the sample is a protein, sugar, fat, nucleic acid, or a material such as wood, silk, leather or bone. The infrared, Raman, DSC and TGA lists then hold only the materials that `data/biological.csv` counts as biological, and a sample that reads as a plastic or a mineral is reported as such. The page has the same choice beside the composition. It never gives a name for now: the present model met 614 infrared and Raman spectra of biological samples for the first time, named 91 and was right on 17 ([results/biological.csv](results/biological.csv), made by `python -m ident.biological`; most errors were fats read as polyethylene, and pollen and collagen read as cellulose, polyurethane or keratin). The next corpus version takes in those spectra (`agents/biology.py`, 924 records from 24 open sources) and twelve new classes, and the same list marks them for training.
+
 ## The drop-a-file page
 
 `share/web/` is the page at https://bluefinnian.github.io/Spectral-Material-Identification-Model/ that does this in a browser: drop in an infrared, Raman, powder diffraction, DSC, TGA or mass spectrum file, type the composition, add a second measurement, see the shortlist, the closest measured spectrum and how well the tool does. The file never leaves the computer. Its model is trained only on spectra whose licence lets anyone share them with credit (`share/sources.csv` lists every source and the reason it is in or out), so it can be given away. The model and its library are in `share/web/data/`; the spectra in it keep their own licences and are credited on the page. To use it offline, serve the folder: `python -m http.server -d share/web`. To build the model again from the corpus:
@@ -69,6 +73,7 @@ python -m share.export share/web/data                 # the shareable model and 
 python -m share.thermal fit; python -m share.thermal export share/web/data         # DSC and TGA
 python -m share.molecules fit; python -m share.molecules export share/web/data     # mass spectra, a quarter of an hour
 for c in infrared raman; do python -m share.minerals $c; done; python -m share.together share/web/data     # minerals by name, and two measurements
+python -m share.biological share/web/data             # the names that count as biological
 python -m share.alloys share/web/data; python -m share.alloys score RODARE_957 ZENODO_24231683     # the alloy grades and their scores
 python -m share.scorecard share/web/data              # the figures the page shows
 python -m share.page share/web/data                   # the list of sources
