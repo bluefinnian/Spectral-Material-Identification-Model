@@ -15,6 +15,7 @@ python -m ident.identify --proposed "COC(=O)c1ccccc1" --c13 "167.1, 132.9, 130.2
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
 python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
+python -m ident.assay results.xlsx --instrument "handheld XRF"     # composition files: the grades that fit, and what to measure next
 python -m ident.identify --graphite-image polished.png --composition Fe=93.6,C=3.5,Si=2.5     # cast iron only: ductile, or grey/compacted
 python -m ident.identify --ir fibre.txt --natural-fibre --sem fibre.png     # only once the spectrum says cellulose: cotton, or flax/hemp/jute
 python -m ident.identify --raman powder.txt --sem powder.png     # only once the spectrum shows carbon: nanotubes, graphite or carbon black
@@ -59,7 +60,7 @@ Each job takes a config file and a seed and writes plain files to `results/`. On
 
 ## The drop-a-file page
 
-`share/web/` is the page at https://bluefinnian.github.io/Spectral-Material-Identification-Model/ that does this in a browser: drop in an infrared, Raman, powder diffraction, DSC, TGA or mass spectrum file, add a second measurement, see the shortlist, the closest measured spectrum and how well the tool does. The file never leaves the computer. Its model is trained only on spectra whose licence lets anyone share them with credit (`share/sources.csv` lists every source and the reason it is in or out), so it can be given away. The model and its library are in `share/web/data/`; the spectra in it keep their own licences and are credited on the page. To use it offline, serve the folder: `python -m http.server -d share/web`. To build the model again from the corpus:
+`share/web/` is the page at https://bluefinnian.github.io/Spectral-Material-Identification-Model/ that does this in a browser: drop in an infrared, Raman, powder diffraction, DSC, TGA or mass spectrum file, type the composition, add a second measurement, see the shortlist, the closest measured spectrum and how well the tool does. The file never leaves the computer. Its model is trained only on spectra whose licence lets anyone share them with credit (`share/sources.csv` lists every source and the reason it is in or out), so it can be given away. The model and its library are in `share/web/data/`; the spectra in it keep their own licences and are credited on the page. To use it offline, serve the folder: `python -m http.server -d share/web`. To build the model again from the corpus:
 
 ```
 python -m share.licences                              # which sources are open
@@ -68,6 +69,7 @@ python -m share.export share/web/data                 # the shareable model and 
 python -m share.thermal fit; python -m share.thermal export share/web/data         # DSC and TGA
 python -m share.molecules fit; python -m share.molecules export share/web/data     # mass spectra, a quarter of an hour
 for c in infrared raman; do python -m share.minerals $c; done; python -m share.together share/web/data     # minerals by name, and two measurements
+python -m share.alloys share/web/data                 # the alloy grades
 python -m share.scorecard share/web/data              # the figures the page shows
 python -m share.page share/web/data                   # the list of sources
 python -m share.check share/web/data                  # the page's engine against the Python tool
@@ -75,7 +77,7 @@ python -m share.check share/web/data                  # the page's engine agains
 
 On the same held-out laboratories the shareable model puts the right material first for 87 % of infrared spectra (full model 86 %) and 88 % of Raman spectra (full model 92 %). It names fewer Raman spectra: 35 % against 66 %. The diffraction lines are SIMULATED.
 
-DSC puts the right plastic first for 73 % of 249 held-out curves (full data 71 %) and never gives a name. TGA is right for all 267 cement curves and 45 % of 263 curves of plastics and cellulose, each source left out in turn; 15 % of curves of materials it wasn't taught, mostly clinker, ceramics and carbons, are wrongly named cement. MS/MS puts the right molecule first for 78 % of 3,593 held-out spectra of molecules on file, names 41 % of them and is right in 99 % of those names. GC-MS has 940 openly licensed spectra of 747 molecules, so most samples won't be on file. The mass library is 32 MB in 33 files by precursor mass, of which the page loads the one or two that can match.
+DSC puts the right plastic first for 73 % of 249 held-out curves (full data 71 %) and never gives a name. TGA is right for all 267 cement curves and 45 % of 263 curves of plastics and cellulose, each source left out in turn; 15 % of curves of materials it wasn't taught, mostly clinker, ceramics and carbons, are wrongly named cement. MS/MS puts the right molecule first for 78 % of 3,593 held-out spectra of molecules on file, names 41 % of them and is right in 99 % of those names. GC-MS has 940 openly licensed spectra of 747 molecules, so most samples won't be on file. The composition box takes elements you are sure of, with or without amounts. Without amounts they narrow crystal structures, minerals and molecules. With amounts the page looks up the alloy grade with the rules of `ident/grade.py`. A fit means that grade or a near twin: with the sample's own grade taken out of the table, another one fits 39 % of SIMULATED compositions. The mass library is 32 MB in 33 files by precursor mass, of which the page loads the one or two that can match.
 
 ## Check a structure you made
 
@@ -115,6 +117,7 @@ python -m agents.fetch          # downloads about 8 GB once, then uses the cache
 tools/rebuild.sh                # data/raw -> corpus/*.parquet, about four minutes
 python -m agents.properties     # property tables, measured and computed kept apart
 python -m agents.alloys         # composition ranges, one citation per grade
+python -m agents.more_grades FOLDER     # more grade lists; the aluminium and copper ones are copyrighted and stay on your computer
 python -m agents.cod_snapshot   # measured crystal structures, about 2.5 GB over the network
 python -m agents.xrd_library    # SIMULATED diffraction library, about 35 minutes on four cores
 python -m agents.known_values   # published values, one row each
@@ -141,6 +144,7 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 | `data/known_values.csv` | published melting points, glass transitions, enthalpies, decomposition temperatures, band positions and lattice constants, one row per value with its source and how it was read |
 | `corpus/tables/xrd_library_SIMULATED.parquet` | calculated diffraction lines of measured and computed crystal structures; not in git |
 | `data/alloys.csv` | composition limits of 218 alloy grades, one citation each, and 3 cast irons listed without limits because none are published |
+| `data/alloys_steel.csv` | limits of 547 more steels, nickel alloys and titanium grades: Laxcon Steels Limited, Steel grade reference, https://www.laxconsteels.com/grades/data/, CC BY 4.0, reshaped by us |
 | `data/alloys_check.csv` | 618 of those limits beside a second published source |
 | `data/srm_anchors.csv` | certified NIST values to check instruments against, never training data |
 | `reports/unmapped_labels.csv` | every source label that fits no class |

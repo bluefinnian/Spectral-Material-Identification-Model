@@ -293,7 +293,7 @@ class Channel {
     }
     return out;
   }
-  /** o.elements: a Set of symbols known to be in the sample, or null. */
+  /** o.elements: what known() made of the composition, or null. */
   identify(q, o = {}) {
     const { m, p, L } = this, cl = m.classes, el = o.elements;
     const A = features(q.X, q.M, L, this.cuts, false), B = features(q.X, q.M, L, this.cuts, true), k = Math.sqrt(L) / 2;
@@ -313,7 +313,7 @@ class Channel {
     const kept = cl.filter((_, i) => 1 - Pm[i] <= m.conflict_q);
     return { channel: m.channel, answer: ok && !nearer ? cl[best] : null, why, best: cl[best], second: cl[second], novel, top, nearer, model: Pm, search: Ps, kept: kept.length ? kept : [cl[best]], alone: ok && !nearer, z: q.z,
       ranked: argsort(both, true).map(i => ({ name: cl[i], p: both[i], likeness: S[i], record: at[i] })),
-      onFile: argsort(nameS, true).filter(i => nameS[i] >= .3 && (!el || !m.names[i].formula || [...elementsOf(m.names[i].formula)].every(e => 'CO'.includes(e) || e === 'H' || e === 'D' || el.has(e)))).map(i => ({ ...m.names[i], likeness: nameS[i], record: nameAt[i] })) };
+      onFile: argsort(nameS, true).filter(i => nameS[i] >= .3 && agrees(m.names[i].formula, el, 'CO')).map(i => ({ ...m.names[i], likeness: nameS[i], record: nameAt[i] })) };
   }
   curve(r) { return { X: this.X.subarray(r * this.L, (r + 1) * this.L), M: this.M.subarray(r * this.L, (r + 1) * this.L), source: this.m.sources[this.p.source.data[r]] }; }
   /** bands.read: rows of the table this spectrum shows, strongest first */
@@ -385,15 +385,15 @@ class Diffraction {
     }
     return ok ? { odds: best, k, stretch: at } : null;
   }
-  /** o.elements: Set of symbols known to be in the sample, or null. */
+  /** o.elements: what known() made of the composition, or null. A phase gets a name only when the list of elements is complete. */
   identify(q, o = {}) {
     const { elements: el } = o;
     if (!q.T.length) return { channel: 'xrd', answer: null, why: 'no usable peak was found', ranked: [], peaks: q };
-    const keep = el ? k => this.el[k].every(e => el.has(e)) : null; let tried = this.n; if (keep) { tried = 0; for (let k = 0; k < this.n; k++) tried += keep(k); }
+    const keep = el ? k => [...el.need].every(e => this.el[k].includes(e)) && (!el.only || this.el[k].every(e => el.only.has(e))) : null, whole = el?.only; let tried = this.n; if (keep) { tried = 0; for (let k = 0; k < this.n; k++) tried += keep(k); }
     const r = this.shortlist(q, keep).map(k => this.score(q, k)).filter(Boolean).sort((a, b) => b.odds - a.odds), top = [];
     for (const c of r.slice(0, 200)) { if (!top.some(t => this.sg[t.k] === this.sg[c.k] && apart(this.composition(t.k), this.composition(c.k)) < .1)) top.push(c); if (top.length === 10) break; }
-    const need = LN(1000) + LN(Math.max(tried, 1)), first = top[0], enough = first && first.odds >= need, clear = enough && first.odds - Math.max(top[1]?.odds || 0, 0) >= LN(20), absent = first && el ? [...el].filter(e => e !== 'H' && e !== 'D' && !(e in this.composition(first.k))) : [];
-    const why = !enough ? 'too few lines agree with any structure' : !clear ? 'another phase fits almost as well' : !el ? 'the structure type fits, but compounds of one type look alike: add the elements, from EDS or XRF' : absent.length ? `the best phase holds no ${absent.join(', ')}, so it is not the whole sample` : '';
+    const need = LN(1000) + LN(Math.max(tried, 1)), first = top[0], enough = first && first.odds >= need, clear = enough && first.odds - Math.max(top[1]?.odds || 0, 0) >= LN(20), absent = first && el ? [...el.need].filter(e => !(e in this.composition(first.k))) : [];
+    const why = !enough ? 'too few lines agree with any structure' : !clear ? 'another phase fits almost as well' : !el ? 'the structure type fits, but compounds of one type look alike: add the elements, from EDS or XRF' : !whole ? 'other elements may be in the sample, and compounds of one type look alike' : absent.length ? `the best phase holds no ${absent.join(', ')}, so it is not the whole sample` : '';
     return { channel: 'xrd', answer: why ? null : this.phase[first.k] || this.formula[first.k], why, tried, need, peaks: q, ranked: top.map(c => ({ name: this.phase[c.k] || this.formula[c.k], formula: this.formula[c.k], space_group: this.sg[c.k], odds: c.odds, stretch: c.stretch, k: c.k, ref: this.ref[c.k], fits: c.odds >= need })) };
   }
   lines(k, e = 0) { const out = []; for (let j = this.start[k]; j < this.start[k + 1]; j++) out.push([2 * Math.asin(Math.min(1, Math.sin(this.t[j] * rad / 2) / (1 + e))) / rad, this.i[j]]); return out; }
@@ -609,6 +609,59 @@ class Mass {
   belief(v) { let t = 0; for (const { s, v: leaf } of this.m.rerank.trees) { let i = s.length ? 0 : -1; while (i >= 0) i = v[s[i][0]] <= s[i][1] ? s[i][2] : s[i][3]; t += leaf[-1 - i]; } return 1 / (1 + Math.exp(-t)); }
 }
 
+// ---------------------------------------------------------------- composition: ident/grade.py
+const SYMBOLS = 'H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U D'.split(' ');
+const WEIGHT = [1.008, 4.0026, 6.94, 9.0122, 10.81, 12.011, 14.007, 15.999, 18.998, 20.18, 22.99, 24.305, 26.982, 28.085, 30.974, 32.06, 35.45, 39.95, 39.098, 40.078, 44.956, 47.867, 50.942, 51.996, 54.938, 55.845, 58.933, 58.693, 63.546, 65.38, 69.723, 72.63, 74.922, 78.971, 79.904, 83.798, 85.468, 87.62, 88.906, 91.224, 92.906, 95.95, 98, 101.07, 102.91, 106.42, 107.87, 112.41, 114.82, 118.71, 121.76, 127.6, 126.9, 131.29, 132.91, 137.33, 138.91, 140.12, 140.91, 144.24, 145, 150.36, 151.96, 157.25, 158.93, 162.5, 164.93, 167.26, 168.93, 173.05, 174.97, 178.49, 180.95, 183.84, 186.21, 190.23, 192.22, 195.08, 196.97, 200.59, 204.38, 207.2, 208.98, 209, 210, 222, 223, 226, 227, 232.04, 231.04, 238.03, 2.014];
+/** "Fe 70, Cr 18.5, Ni", "Fe2O3" or a pasted table of symbol and amount. {amounts: {Fe: 70, Ni: null}, unknown: ['Xx']}; null means present, amount not given; "<0.01" counts as 0. */
+function readComposition(text) {
+  const amounts = {}, unknown = [];
+  for (const [, w, less, v] of String(text).replace(/<\s*(?:LLD|LOD|LOQ)|\bn\.?d\.?(?![a-z])/g, '<0').replace(/(\d),(?=\d)/g, '$1.').matchAll(/([A-Za-z][A-Za-z\d.()]*)(?:\s*[:=]?\s*(<?)\s*(\d+(?:\.\d+)?))?/g)) {
+    if (/^(wt|at|weight|atomic|mass|lld)$/i.test(w)) continue;
+    const one = w[0].toUpperCase() + w.slice(1).toLowerCase(), many = /^(?:\(?[A-Z][a-z]?[\d.]*\)?[\d.]*)+$/.test(w) ? [...w.matchAll(/[A-Z][a-z]?/g)].map(m => m[0]) : [];
+    const stuck = w.match(/^([A-Za-z]{1,2})(\d+(?:\.\d+)?)$/), alone = stuck && stuck[1][0].toUpperCase() + stuck[1].slice(1).toLowerCase();
+    if (SYMBOLS.includes(one) && !(w === 'CO' && v === undefined)) amounts[one] = v === undefined ? null : less ? 0 : +v;
+    else if (stuck && SYMBOLS.includes(alone)) amounts[alone] = +stuck[2];
+    else if (many.length && many.every(e => SYMBOLS.includes(e))) many.forEach(e => { if (!(e in amounts)) amounts[e] = null; });
+    else unknown.push(w);
+  }
+  return { amounts, unknown };
+}
+/** Atomic to weight %. The total stays what it was. */
+function byWeight(a) {
+  const k = Object.keys(a).filter(e => a[e] !== null), total = sum(k.map(e => a[e])), w = k.map(e => a[e] * WEIGHT[SYMBOLS.indexOf(e)]), n = sum(w), o = { ...a }; k.forEach((e, i) => { o[e] = n ? w[i] / n * total : 0; }); return o;
+}
+/** What the other techniques may use. need: surely there, so a phase or molecule must hold it (no amount given, or at least 5 %). only: everything there, when the list is complete. */
+function known(amounts, complete) {
+  const there = Object.keys(amounts).filter(e => amounts[e] !== 0 && e !== 'H' && e !== 'D'), need = new Set(there.filter(e => amounts[e] === null || amounts[e] >= 5));
+  return there.length ? { need, only: complete ? new Set(there) : null } : null;
+}
+/** Can a substance of this formula be in the sample? Hydrogen is never asked for, and carbon and oxygen are never ruled out where `free` says so: many methods don't see them. */
+function agrees(formula, c, free = '') { if (!c || !formula) return true; const f = elementsOf(formula); return [...c.need].every(e => f.has(e)) && (!c.only || [...f].every(e => e === 'H' || e === 'D' || free.includes(e) || c.only.has(e))); }
+class Alloys {
+  constructor(m) { this.m = m; this.minor = new Set(m.minor); }
+  /** The limits of one grade for element e, with the allowance for what its sheet doesn't list. */
+  limit(g, e) { return g.limits[e] || [0, this.m.residual[g.family]?.[e] ?? (this.minor.has(e) ? .05 : .15)]; }
+  /** grade.py's grades(): misfit is the root sum square of the distance outside the limits, in units of the measuring error. complete: an element not given counts as zero. */
+  grades(c, complete = true, most = 3) {
+    const { rel, floor } = this.m, r = [];
+    for (const g of this.m.grades) {
+      let s = 0, bar = false;
+      for (const e of new Set([...Object.keys(c), ...Object.keys(g.limits)])) {
+        if (e === g.balance) continue;
+        if (c[e] === null) { bar ||= !this.minor.has(e) && this.limit(g, e)[1] <= .15; continue; }
+        if (c[e] === undefined && (!complete || this.minor.has(e))) continue;
+        const v = c[e] || 0, [lo, hi] = this.limit(g, e); s += (Math.max(lo - v, v - hi, 0) / (rel * Math.max(v, lo) + floor)) ** 2;
+      }
+      const misfit = Math.round(Math.sqrt(s) * 100) / 100; if (!bar && misfit < most) r.push({ grade: g, misfit });
+    }
+    return r.sort((a, b) => a.misfit - b.misfit);
+  }
+  verdict(c, complete = true) {
+    const r = this.grades(c, complete), fit = r.filter(q => q.misfit <= 1), steel = fit.some(q => /steel$|^stainless$/.test(q.grade.family)), iron = (c.Fe > 50 && c.C > 2.5 && (c.Cr || 0) < 10) || fit.some(q => q.grade.family.endsWith(' iron'));
+    return { answer: fit.length ? 'fits' : r.length ? 'close to' : 'none', grades: fit.length ? fit : r.slice(0, 1), carbon: steel && (c.C === undefined || c.C === null), iron };
+  }
+}
+
 // ---------------------------------------------------------------- two measurements of one sample
 /** Infrared and Raman: fusion.py for two channels. A channel that does not recognise the sample has no vote; two that rule each other out are a conflict, never an average. */
 function together(a, b, A, B, f) {
@@ -636,5 +689,5 @@ function withPattern(r, q, D) {
   return L.sort((a, b) => a.spectrum + a.place - b.spectrum - b.place || a.spectrum - b.spectrum);
 }
 
-root.Engine = { together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
+root.Engine = { Alloys, readComposition, byWeight, known, agrees, together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
 })(typeof globalThis !== 'undefined' ? globalThis : window);

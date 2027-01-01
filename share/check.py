@@ -18,10 +18,11 @@ const meta=JSON.parse(fs.readFileSync(`${dir}/${ch}.json`));
 if(ch==='mass'){(async()=>{const M=new Engine.Mass(meta,f=>{const b=fs.readFileSync(`${dir}/mass/${f}`);return b.buffer.slice(b.byteOffset,b.byteOffset+b.length)}),r=[];let t=Date.now();
  for(const q of JSON.parse(fs.readFileSync(inn))){const a=await M.identify(M.prepare(q.x,q.y),q);r.push({answer:a.answer,ranked:a.ranked.map(c=>[c.S.molecules[c.S.p.molecule[c.row]][3],c.score,c.features])})}
  fs.writeFileSync(out,JSON.stringify(r));console.error((Date.now()-t)/r.length+' ms each')})();return}
+if(ch==='alloys'){const A=new Engine.Alloys(meta);fs.writeFileSync(out,JSON.stringify(JSON.parse(fs.readFileSync(inn)).map(c=>{const v=A.verdict(c);return [v.answer,v.grades.map(g=>[g.grade.name,g.misfit])]})));return}
 const b=fs.readFileSync(`${dir}/${ch}.bin`),buf=b.buffer.slice(b.byteOffset,b.byteOffset+b.length);
 const E=ch==='xrd'?new Engine.Diffraction(meta,buf):ch==='dsc'||ch==='tga'?new Engine.Thermal(meta,buf):new Engine.Channel(meta,buf),r=[];let t=Date.now();
 for(const q of JSON.parse(fs.readFileSync(inn))){try{
- if(ch==='xrd'){const o=Engine.observed(q.x,q.y,q.wavelength),a=E.identify(o,{elements:q.elements&&new Set(q.elements)});r.push({n:o.T.length,answer:a.answer,ranked:a.ranked.map(c=>[c.formula,c.odds])})}
+ if(ch==='xrd'){const o=Engine.observed(q.x,q.y,q.wavelength),a=E.identify(o,{elements:q.elements&&Engine.known(Object.fromEntries(q.elements.map(e=>[e,null])),true)});r.push({n:o.T.length,answer:a.answer,ranked:a.ranked.map(c=>[c.formula,c.odds])})}
  else if(ch==='dsc'||ch==='tga'){const p=E.prepare(q.x,q.y,q),a=E.identify(p);r.push({X:Array.from(p.X),Z:p.Z.map(v=>isNaN(v)?null:v),cool:!!p.cool,read:p.read,model:a.model,search:a.search,top:a.top,answer:a.answer})}
  else{const p=E.prepare(q.x,q.y,q.kind),a=E.identify(p);r.push({X:Array.from(p.X),z:p.z,model:a.model,search:a.search,top:a.top,answer:a.answer,best:a.best,nearer:a.nearer,files:a.onFile.slice(0,5).map(c=>[c.name,c.likeness])})}
 }catch(e){r.push({error:e.message})}}
@@ -160,6 +161,22 @@ def mass(folder, n=150, seed=1):
     return first, same, count
 
 
+def alloys(folder, n=3, seed=2):
+    """Compositions drawn around every grade's limits (SIMULATED), some with elements left out."""
+    from ident.grade import table, verdict
+    rng = np.random.default_rng(seed); Q = []
+    for t in table().values():
+        for k in range(n):
+            c = {e: max(rng.uniform(lo, hi) * (1 + .1 * rng.normal()), 0) for e, (lo, hi) in t["limits"].items() if rng.random() > .1 * k}
+            c[t["balance"]] = max(100 - sum(c.values()), 0); Q.append({e: round(float(v), 3) for e, v in c.items() if e == e and e})
+    J = node(folder, "alloys", Q); same = 0
+    for c, (answer, grades) in zip(Q, J):
+        v = verdict(c); a, b = dict(v["grades"]), dict(grades)
+        same += v["answer"] == answer and a.keys() == b.keys() and all(abs(a[g] - b[g]) < .011 for g in a)
+    print("alloys", len(Q), "compositions;", same, "same answer, grades and misfit")
+    return same, len(Q)
+
+
 if __name__ == "__main__":
-    for c in sys.argv[2:] or ("infrared", "raman", "xrd", "dsc", "tga", "mass"):
-        {"xrd": diffraction, "mass": mass}.get(c, lambda f: heat(f, c) if c in ("dsc", "tga") else spectra(f, c))(sys.argv[1])
+    for c in sys.argv[2:] or ("infrared", "raman", "xrd", "dsc", "tga", "mass", "alloys"):
+        {"xrd": diffraction, "mass": mass, "alloys": alloys}.get(c, lambda f: heat(f, c) if c in ("dsc", "tga") else spectra(f, c))(sys.argv[1])
