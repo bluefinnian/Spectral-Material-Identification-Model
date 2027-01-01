@@ -145,8 +145,10 @@ function natural(d, reads) {
   const { infrared, raman, dsc, tga } = d.r, any = infrared || raman || dsc || tga; if (!any) return;
   d.lists = d.lists.filter(l => l.rows.length); d.rows = d.lists.flatMap(l => l.rows);
   if (d.state === 'Conflict' || d.state === 'Identified') return;
-  if (!d.rows.length && d.state !== 'No match') Object.assign(d, { state: 'No match', head: 'Nothing biological is close', why: '' });
+  const none = d.head === 'Nothing on file is close' || (!d.rows.length && d.state !== 'No match');
+  if (none) Object.assign(d, { state: 'No match', head: 'Nothing biological is close', why: '' });
   if (reads.length) d.why = `${d.rows.length ? d.why + ' ' : ''}Reads as ${reads.map(nice).join(' or ')}, which is not biological.`;
+  else if (none && reads.near) d.why = `The closest on file is ${nice(reads.near)}, which is not biological.`;
   if (infrared && raman) d.next = '';
 }
 const amount = v => String(+v.toPrecision(3)), outside = q => `${q.e} ${amount(q.v)}, ${!q.listed ? 'not in its sheet' : q.v < q.lo ? `at least ${q.lo}` : `limit ${q.hi}`}`;
