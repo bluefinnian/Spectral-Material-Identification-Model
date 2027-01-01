@@ -1,6 +1,6 @@
 import numpy as np, pytest
 
-from ident import alloy, grade, xps_elements
+from ident import alloy, grade, special, xps_elements
 
 
 def pattern(phases, lam=1.5418, shift=0., lo=20, hi=100, noise=8, seed=0):
@@ -280,3 +280,54 @@ def test_surface_dirt_in_an_eds_table_is_left_out():
     r = grade.rank(dirty, "EDS", set(dirty)); q = grade.rank(clean, "EDS", set(clean))
     assert r["answer"] == "fits" and [g["name"] for g in r["grades"]] == [g["name"] for g in q["grades"]] and "304" in [g["name"] for g in r["grades"]] and "dirt" in r["note"]
     assert grade.rank(clean | dict(C=.9), "EDS", set(clean))["note"] == ""          # carbon from another test stays
+
+
+def draw(lines, noise=8, seed=0):
+    """SIMULATED copper-tube pattern from (angle, height up to 1)."""
+    x = np.arange(20, 100, .02); y = 200 - x
+    for t, i in lines:
+        y = y + 3000 * i * np.exp(-((x - t) / .14) ** 2)
+    return x, y + np.random.default_rng(seed).normal(0, noise, len(x))
+
+
+def cell(kind, a, c, high=1.):
+    return [(t, high * i) for t, i in zip(alloy.angle(alloy.spacing(kind, a, c), 1.5418, 0.), alloy.LINES[kind][1]) if np.isfinite(t)]
+
+
+@pytest.mark.parametrize("ratio", [1.02, 1.045])
+def test_simulated_hardened_steel_gives_its_carbon(ratio):
+    r = alloy.identify(*draw(cell("tetra", 2.862, 2.862 * ratio)), 1.5418, ["Fe", "C"]); q = r["special"][0]
+    assert r["answer"] == "ABSTAIN" and "martensite" in r["reason"] and q["kind"] == "martensite" and abs(q["carbon"] - (ratio - 1) / .045) < .1
+    assert alloy.identify(*draw(cell("bcc", 2.866, np.nan)), 1.5418, ["Fe", "C"])["special"] == []
+
+
+def test_simulated_orthorhombic_titanium_and_omega():
+    r = alloy.identify(*draw(cell("orth", 3.10, 4.90)), 1.5418, ["Ti", "Nb"])
+    assert r["special"][0]["kind"] == "martensite" and abs(r["special"][0]["a"] - 3.10) < .01 and abs(r["special"][0]["b"] - 4.90) < .02
+    beta = cell("bcc", 3.285, np.nan)
+    own = [(t, .06 * h) for d, h in special.OMEGA if np.isfinite(t := alloy.angle(np.array([d * 3.285]), 1.5418, 0.)[0]) and t > 20]
+    r = alloy.identify(*draw(beta + own), 1.5418, ["Ti", "Nb"])
+    assert r["answer"] == "bcc" and [q["kind"] for q in r["special"]] == ["omega"]
+    assert alloy.identify(*draw(beta), 1.5418, ["Ti", "Nb"])["special"] == []
+    assert alloy.identify(*draw(cell("hcp", 2.95, 4.685)), 1.5418, ["Ti", "Al"])["special"] == []
+
+
+@pytest.fixture(scope="module")
+def library():
+    from ident import phase
+    try:
+        return phase.library()
+    except FileNotFoundError:
+        pytest.skip("the library of calculated patterns isn't built here")
+
+
+@pytest.mark.parametrize("formula,group,elements", [("TiAl", 123, ["Ti", "Al", "Nb"]), ("Mg17Al12", 217, ["Mg", "Al", "Zn"]), ("Al2Cu", 140, ["Al", "Cu"]), ("CrFe", 136, ["Fe", "Cr"])])
+def test_simulated_compounds_are_named(library, formula, group, elements):
+    j = next(j for j, q in enumerate(library.info) if q["formula"] == formula and int(q["space_group"]) == group)
+    r = alloy.identify(*draw([(t, i / library.i[j].max()) for t, i in zip(library.t[j], library.i[j]) if 20 < t < 100]), 1.5418, elements, library=library)
+    assert r["answer"] == "ABSTAIN" and r["special"][0]["name"] == formula and "SIMULATED" in special.text(r["special"][0])
+
+
+def test_ordered_cubic_alloys_do_not_stand_in_for_a_second_phase(library):
+    r = alloy.identify(*pattern([("bcc", 2.873, np.nan, 4000), ("fcc", 3.595, np.nan, 1200)]), elements=["Fe", "Cr", "Ni"], library=library)
+    assert r["answer"] == "bcc+fcc" and r["special"] == []                # iron-nickel (tetrataenite) has the lines of fcc

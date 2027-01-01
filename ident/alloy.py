@@ -29,7 +29,7 @@ SEEN, OWN = .85, .8          # share of expected lines that are seen, share of p
 NEW_PHASE = 4.               # log odds a further phase must bring
 TEXTURE = 1.                 # log odds lost per factor e by which a phase's highest peak exceeds ten times what its strongest line, seen or missing, allows. Grains lined up do that, but rarely that far
 MARGIN = 1.5                 # log odds over the best answer with another main structure. Chosen on measured patterns once rivals were kept in the comparison (see solve)
-TWO = {"hcp", "bct"}         # structures with two free lengths. bct is white tin and nothing else: 4 atoms, space group 141
+TWO = {"hcp", "bct", "orth", "tetra"}      # structures with two free lengths; orth and tetra are the martensites of titanium and of steel (ident/special.py). bct is white tin and nothing else: 4 atoms, space group 141
 TIN = 3.                     # log odds against tin, which is rare beside the other metals and has many lines to fit by chance
 Z = np.round(np.r_[np.arange(-1.2, -.5, .2), np.arange(-.4, .41, .1), np.arange(.6, 1.21, .2)], 1)   # zero shifts tried, in degrees at low angle
 Z_SD = .15
@@ -38,7 +38,7 @@ Z_SD = .15
 def _lines():
     """{structure: (hkl, relative height in a powder)}. Heights: multiplicity x structure factor x Lorentz-polarisation x a falling scattering factor, for a typical metal and Cu K-alpha."""
     out = {}
-    for kind, a, ratio in (("fcc", 3.6, 1), ("bcc", 2.9, 1), ("B2", 2.9, 1), ("hcp", 2.7, 1.6), ("bct", 5.831, .5456)):
+    for kind, a, ratio in (("fcc", 3.6, 1), ("bcc", 2.9, 1), ("B2", 2.9, 1), ("hcp", 2.7, 1.6), ("bct", 5.831, .5456), ("tetra", 2.86, 1.03), ("orth", 3.05, 1)):
         acc = {}
         for h, k, l in itertools.product(range(-6, 7), repeat=3):
             if kind == "hcp":
@@ -47,6 +47,12 @@ def _lines():
             elif kind == "bct":              # atoms at 0 0 0 and 0 1/2 1/4, and both again half a cell diagonal away
                 q, F = (h * h + k * k + (l / ratio) ** 2) / a ** 2, 16 * ((h + k + l) % 2 == 0) * np.cos(np.pi * (k / 2 + l / 4)) ** 2
                 key = tuple(sorted((abs(h), abs(k)), reverse=True)) + (abs(l),)
+            elif kind == "tetra":            # bcc iron stretched along one axis by carbon
+                q, F = (h * h + k * k + (l / ratio) ** 2) / a ** 2, 4. * ((h + k + l) % 2 == 0)
+                key = tuple(sorted((abs(h), abs(k)), reverse=True)) + (abs(l),)
+            elif kind == "orth":             # space group 63, atoms at 0 y 1/4 with y = 0.2
+                q, F = h * h / a ** 2 + k * k / 4.99 ** 2 + l * l / 4.67 ** 2, 16 * ((h + k) % 2 == 0) * np.cos(2 * np.pi * (.2 * k + l / 4)) ** 2
+                key = (abs(h), abs(k), abs(l))
             else:
                 q = (h * h + k * k + l * l) / a ** 2
                 F = {"fcc": 16. * (h % 2 == k % 2 == l % 2), "bcc": 4. * ((h + k + l) % 2 == 0), "B2": 4. if (h + k + l) % 2 == 0 else .12}[kind]
@@ -71,7 +77,9 @@ def spacing(kind, a, c=None):
     a = np.asarray(a, float)[..., None]
     if kind == "hcp":
         return 1 / np.sqrt(4 / 3 * (h * h + h * k + k * k) / a ** 2 + (l / np.asarray(c, float)[..., None]) ** 2)
-    if kind == "bct":
+    if kind == "orth":               # c stands for the second axis here; the third hardly moves with composition and follows the first (Ti-Nb, doi 10.1107/S1600576726007739)
+        return 1 / np.sqrt((h / a) ** 2 + (k / np.asarray(c, float)[..., None]) ** 2 + (l / (4.687 - .19 * (a - 2.964))) ** 2)
+    if kind in ("bct", "tetra"):
         return 1 / np.sqrt((h * h + k * k) / a ** 2 + (l / np.asarray(c, float)[..., None]) ** 2)
     return a / np.sqrt(h * h + k * k + l * l)
 
@@ -148,8 +156,8 @@ GRID = .0008
 
 
 @lru_cache(None)
-def _grid(elements=None):
-    """[(structure, a, c, log prior)]: all cells to try. The prior is the share of known metals near that cell, over a flat floor."""
+def _grid(elements=None, extra=""):
+    """[(structure, a, c, log prior)]: all cells to try; extra: orth or tetra as well. The prior is the share of known metals near that cell, over a flat floor."""
     out = []
     t = _allowed(elements)
     for kind in ("fcc", "bcc", "hcp", "B2"):
@@ -168,17 +176,23 @@ def _grid(elements=None):
     if not elements or "Sn" in elements:      # from room temperature to melting; c grows about twice as fast as a
         a, c = (v.ravel() for v in np.meshgrid(np.arange(5.80, 5.885, .008), np.arange(3.165, 3.225, .005)))
         out.append(("bct", a, c, np.full(len(a), -TIN)))
+    if extra == "orth":                       # a and b of Ti-Nb martensites run along one line, from nearly hexagonal (8 % niobium) to nearly cubic
+        a, d = (v.ravel() for v in np.meshgrid(np.arange(2.95, 3.24, .0045), np.arange(-.018, .0181, .003)))
+        out.append(("orth", a, (5.068 - 1.09 * (a - 2.964)) * (1 + d), -.5 * (d / .01) ** 2))
+    if extra == "tetra":
+        a, r = (v.ravel() for v in np.meshgrid(np.arange(2.835, 2.875, .0025), np.arange(1.012, 1.0821, .0025)))
+        out.append(("tetra", a, a * r, np.zeros(len(a))))
     return out
 
 
-def tables(P, lam, elements=None):
+def tables(P, lam, elements=None, extra=""):
     """For every zero shift and structure: which peak each line of each cell hits, and what a hit or a miss is worth."""
     T, h, w = P["T"], P["h"], P["w"]; lo, hi = P["lo"] + .3, P["hi"] - .3
     tol = np.clip(.35 * w, .13, .6)
     dens = np.clip(2 * tol.mean() * len(T) / (hi - lo), .01, .6)
     out = []
     for z in Z:
-        for kind, a, c, prior in _grid(elements):
+        for kind, a, c, prior in _grid(elements, extra):
             I = LINES[kind][1]
             t = angle(spacing(kind, a, c), lam, z)                    # cells x lines
             inside = (t > lo) & (t < hi)
@@ -200,12 +214,12 @@ def tables(P, lam, elements=None):
     return out, dens
 
 
-def solve(P, lam, most=3, elements=None):
+def solve(P, lam, most=3, elements=None, extra=""):
     """The best sets of up to `most` phases: [(log odds, z, [(structure, a, c)])], best first, one per set of structures."""
     T, h = P["T"], P["h"]
     if len(T) < 1:
         return []
-    tab, dens = tables(P, lam, elements)
+    tab, dens = tables(P, lam, elements, extra)
     u = np.sqrt(h); own = np.log(OWN / .3); other = np.log((1 - OWN) / .7)
     done = {}
     for z in Z:
@@ -307,7 +321,7 @@ def relatives(structure, a, c=None, elements=None, sd=.004, top=6):
     return [(b, round(float(r.share), 3), r.formula, float(r.a)) for b, r in g.head(top).iterrows() if r.share > .01]
 
 
-NEED = {"fcc": 2, "bcc": 2, "B2": 2, "hcp": 5, "bct": 5}      # lines a phase must show: hcp and bct have one more free length
+NEED = {"fcc": 2, "bcc": 2, "B2": 2, "hcp": 5, "bct": 5, "orth": 6, "tetra": 5}      # lines a phase must show: hcp and bct have one more free length
 FAMILY = {"B2": "bcc"}        # ordered B2 has every line of bcc and a few weak ones more: the two never compete
 
 
@@ -477,6 +491,11 @@ def identify(x, y, lam=1.5418, elements=None, probe="X-ray", composition=None, l
         from . import amounts
         out["amounts"] = amounts.amounts(x, y, lam, use, move, composition, probe)
     out["shape_memory"] = shape_memory(P, out, lam, elements, library)
+    from . import special
+    out["special"] = [] if out["shape_memory"] else special.find(x, y, lam, probe, P, out, L, elements, library)
+    main = next((q for q in out["special"] if q["kind"] != "omega"), None)
+    if main and not (main["kind"] == "compound" and not main.get("beside") and main["share"] < fit[0]["share"]):      # simple structures that stand in for it are withdrawn
+        out.update(answer="ABSTAIN", reason=f"it is mostly {main['name']}" + (f", with {' and '.join(main['beside'])}" if main.get("beside") else "") + ", which is none of the simple metal structures")
     return out
 
 
@@ -516,6 +535,8 @@ def main(argv=None):
             print(f"  {f['structure']}  a = {f['a']:.4f} A" + (f", c = {f['c']:.4f} A" if f["c"] else "") + f", {f['lines']} lines, {100 * f['share']:.0f} % of the peak height\n    could be: " + ("; ".join(f["families"]) or "no family in the table has this cell"))
         for form, ref in r.get("shape_memory", []):
             print(f"  nickel-titanium shape-memory alloy: {form}, against {ref}" if ref.startswith("SIM") else f"  nickel-titanium shape-memory alloy: {form}, {ref}")
+        for q in r["special"]:
+            print("  " + special.text(q))
         for c in r.get("extras", {}).get("compounds", []):
             print(f"  small amounts, against {c['reference']}: {c['formula']}")
     for q in r.get("amounts") or []:

@@ -17,8 +17,11 @@ import csv, io, json, re, struct, sys, time, urllib.request, zipfile
 from xml.etree import ElementTree
 import numpy as np, pandas as pd
 
+from . import metals_phases as phases
 from . import metals_third as third
 from .harvest import RAW, ROOT
+
+third.THIRD |= phases.PHASES          # fetched and read in the same way
 
 DEST = ROOT / "corpus/metals"
 CU, CO, MO = 1.5418, 1.7902, .7107   # weighted mean of K-alpha 1 and 2; both lines are in every unfiltered pattern
@@ -260,7 +263,7 @@ def rows(name):
     F = lambda rx: sorted(p for p in d.rglob("*") if p.is_file() and re.search(rx, str(p.relative_to(d))))
     r = lambda x, y, lam, sample, alloy, comp, matrix="", basis="alloy", **k: dict(x=x, y=y, wavelength_A=lam, sample=sample, alloy=alloy, composition=comp, matrix=matrix, matrix_basis=basis if matrix else "", **k)
     if name in third.THIRD:
-        yield from third.rows(name, d, F, r, sys.modules[__name__])
+        yield from (phases if name in phases.PHASES else third).rows(name, d, F, r, sys.modules[__name__])
     elif name == "in718_powder":
         lat = {q["scan"].replace(" ", "_"): float(q["lattice_parameter_A"]) for q in csv.DictReader(open(F(r"xrd_displacement_fit\.csv$")[0])) if float(q["rms_residual_deg"]) < .02}
         for p in F(r"05_xrd/raw/.*job_\d+\.csv$"):
