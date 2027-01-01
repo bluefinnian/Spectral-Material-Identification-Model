@@ -25,7 +25,7 @@ def test_every_source_marked_open_has_an_open_licence():
 def _node(code):
     if not shutil.which("node"):
         pytest.skip("node is not installed")
-    out = subprocess.run(["node", "-e", f"require({json.dumps(str(WEB / 'engine.js'))}); const E = globalThis.Engine; const says = f => {{ try {{ f(); return ''; }} catch (e) {{ return e.message; }} }}; console.log(JSON.stringify((() => {{ {code} }})()));"], capture_output=True, text=True)
+    out = subprocess.run(["node", "-e", f"require({json.dumps(str(WEB / 'engine.js'))}); const E = globalThis.Engine; const says = f => {{ try {{ f(); return ''; }} catch (e) {{ return e.message; }} }}; Promise.resolve((() => {{ {code} }})()).then(v => console.log(JSON.stringify(v)));"], capture_output=True, text=True)
     assert out.returncode == 0, out.stderr
     return json.loads(out.stdout)
 
@@ -54,7 +54,8 @@ def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
     assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition"]
     for c in ("infrared", "raman", "dsc", "tga"):
-        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]}
+        m = json.loads((WEB / f"data/{c}.json").read_text())
+        assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in m["sources"]} | set(m.get("untaught", {}).get("sources", []))
     assert sum(r["n"] for r in pages["xrd"] if r["use"] == "Model") == json.loads((WEB / "data/xrd.json").read_text())["structures"]
 
 
@@ -116,6 +117,18 @@ def test_the_page_ranks_alloy_grades_as_the_tool_does():
     assert f"{len(T)} grades" in (WEB / "index.html").read_text()      # the number the page states
 
 
+def test_carbon_typed_beside_an_xrf_table_counts_as_a_good_value():
+    c = dict(Fe=97.4, Cr=1., Mn=.72, Mo=.2, Si=.25, C=.3)
+    typed, own = _node(f"const A = new E.Alloys(require({json.dumps(str(WEB / 'data/alloys.json'))})), c = {json.dumps(c)}; return [['Fe', 'Cr', 'Mn', 'Mo', 'Si'], Object.keys(c)].map(l => {{ const v = A.rank(c, 'handheld XRF', false, l); return [v.grades.map(g => g.name), v.next && v.next.element]; }});")
+    assert typed[0][0] == "4130" and "4150" not in typed[0] and typed[1] != "C" and len(typed[0]) < len(own[0])
+
+
+def test_surface_dirt_in_an_eds_table_is_left_out():
+    clean = dict(Fe=70.6, Cr=18.3, Ni=8.4, Mn=1.6, Si=.6); dirty = {e: v * .958 for e, v in clean.items()} | dict(C=3.1, O=1.1)
+    a, b, c = _node(f"const A = new E.Alloys(require({json.dumps(str(WEB / 'data/alloys.json'))})); return {json.dumps([[dirty, list(dirty)], [clean, list(clean)], [clean | dict(C=.9), list(clean)]])}.map(([c, l]) => {{ const v = A.rank(c, 'EDS', false, l); return [v.grades.map(g => g.name), v.dirt]; }});")
+    assert a[0] == b[0] and "304" in " ".join(a[0]) and a[1] == ["C", "O"] and c[1] == []          # carbon from another test stays
+
+
 def test_the_page_holds_only_grades_that_may_be_published():
     from ident.grade import table
     m = json.loads((WEB / "data/alloys.json").read_text())
@@ -129,3 +142,42 @@ def test_the_page_reads_instrument_tables_as_the_tool_does(tmp_path):
         out = subprocess.run(["node", "-e", f"require({json.dumps(str(WEB / 'engine.js'))}); Engine.readAssay({json.dumps(f.read_text())}).then(t => console.log(JSON.stringify(t.samples)))"], capture_output=True, text=True, check=True).stdout
         for a, b in zip(assay.read(f), json.loads(out), strict=True):
             assert a["name"] == b["name"] and a["composition"].keys() == b["composition"].keys() and all(abs(a["composition"][e] - v) < 1e-9 for e, v in b["composition"].items())
+
+
+def test_typed_amounts_are_read_in_the_usual_notations_or_refused():
+    read = {"Ti-6Al-4V": dict(Ti=90, Al=6, V=4), "18Cr 8Ni": dict(Cr=18, Ni=8), "70Fe-30Ni": dict(Fe=70, Ni=30), "Fe70Ni30": dict(Fe=70, Ni=30), "Cr 18, Ni 8, Fe bal": dict(Cr=18, Ni=8, Fe=74), "Fe .5": dict(Fe=.5),
+            "Fe ~70, Cr 18±0.5": dict(Fe=70, Cr=18), "C 300 ppm, Fe 99": dict(C=.03, Fe=99), "18 % Cr": dict(Cr=18), "Al2O3, Fe": dict(Al=None, O=None, Fe=None)}
+    wrong = ["Fe -5", "Fe 60-70", "Fe 70.5.2", "Fe 70 Fe 10", "Fe " + "9" * 400]
+    a, b = _node(f"return [{json.dumps(list(read))}.map(t => {{ const c = E.readComposition(t); return [c.amounts, c.unknown.length + c.wrong.length]; }}), {json.dumps(wrong)}.map(t => E.readComposition(t).wrong.length)];")
+    for (t, c), (got, bad) in zip(read.items(), a):
+        assert got == pytest.approx(c) if None not in c.values() else got == c, t
+        assert not bad, t
+    assert b == [1] * len(wrong)
+
+
+def test_odd_instrument_files_are_read_or_refused_with_a_reason():
+    same = ["S,Fe,Cr,Ni\nx,71%,18.2%,8.3%\n", "S;Fe;Cr;Ni\nx;71,0±0,2;18,2±0,1;8,3\n", "Element  Weight %  Atomic %\nFe  71.0  70\nCr  18.2  19\nNi  8.3  8\nTotal  100  100\n", "Element,Wt%\niron,71\nchromium,18.2\nnickel,8.3\n"]
+    bad = {"S,Fe,Cr,Ni\nx,<LOD,0,0\n": "No element", "S,Fe,Cr,Ni\nx,.71,.18,.11\n": "fractions", "S,SiO2,Al2O3,MgO\nx,50,20,10\n": "oxides", "": "No table", "S,Fe,Cr,Ni\n": "No table", "S,Fe,Cr,Ni\nx,700,180,80\n": "960 %"}
+    a, b, c = _node(f"const r = t => E.readAssay(t).then(v => v.samples[0].composition, e => e.message); return Promise.all([{json.dumps(same)}, {json.dumps(list(bad))}, ['S,Fe,C\\nx,99.5,.4\\n']].map(l => Promise.all(l.map(r))));")
+    assert a == [dict(Fe=71, Cr=18.2, Ni=8.3)] * 4 and c == [dict(Fe=99.5, C=.4)]
+    for (t, why), got in zip(bad.items(), b):
+        assert why in got, (t, got)
+
+
+def test_biological_names_are_current():
+    from share.biological import build
+    assert json.loads((WEB / "data/biological.json").read_text()) == build(WEB / "data")
+
+
+def test_biological_choice_narrows_and_never_names():
+    r = _node("""const a = (answer, ranked, onFile) => ({ answer, why: '', ranked: ranked.map(([name, p]) => ({ name, p })), onFile: onFile.map(name => ({ name })) }), t = { names: false, biological: ['silk', 'wood', 'chitin'] };
+    const q = a('PET', [['PET', .9], ['silk', .08], ['wood', .001]], ['calcite', 'chitin']), one = E.biological({ infrared: q }, null, t), s = a('silk', [['silk', .99]], []), two = E.biological({ infrared: s }, null, t), u = a('silk', [['silk', .99]], []); E.biological({ infrared: u }, null, { ...t, names: true });
+    return [one, q.answer, q.ranked.map(c => c.name), q.onFile.map(c => c.name), two, s.answer, u.answer, E.biological({}, null, t)];""")
+    assert r == [["PET"], None, ["silk"], ["chitin"], [], None, "silk", []]
+
+
+def test_tga_names_cement_only_with_its_lime_step():
+    r = _node("""const fs = require('fs'), D = '""" + str(WEB / "data") + """/', m = JSON.parse(fs.readFileSync(D + 'tga.json')), b = fs.readFileSync(D + 'tga.bin'), T = new E.Thermal(m, b.buffer.slice(b.byteOffset, b.byteOffset + b.length));
+      const x = Array.from({ length: 771 }, (_, i) => 30 + i), ask = (...s) => { const a = T.identify(T.prepare(x, x.map(t => 100 * (1 - s.reduce((q, [d, c, w]) => q + d / (1 + Math.exp(-(t - c) / w)), 0))))); return [a.answer, a.flat, a.ranked[0].name]; };
+      return [ask([.1, 100, 25], [.05, 250, 60], [.04, 445, 7], [.08, 690, 20]), ask([.1, 100, 25], [.09, 250, 60], [.08, 690, 20]), ask([.005, 120, 20]), ask([.98, 470, 8])];""")
+    assert "cement" in r[0][0] and [q[0] for q in r[1:]] == [None] * 3 and [q[1] for q in r] == [False, False, True, False]

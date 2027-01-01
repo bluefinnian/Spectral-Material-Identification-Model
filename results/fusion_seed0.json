@@ -55,47 +55,47 @@
   "infrared": 0.19545,
   "raman": 0.41491,
   "reflectance": 0.22666,
-  "tga": 0.85446,
+  "tga": 0.90667,
   "dsc+infrared": 0.21572,
   "dsc+raman": 0.4284,
   "dsc+reflectance": 0.33213,
-  "dsc+tga": 0.75244,
+  "dsc+tga": 0.90454,
   "infrared+raman": 0.02381,
   "infrared+reflectance": 0.13499,
-  "infrared+tga": 0.46719,
+  "infrared+tga": 0.42355,
   "raman+reflectance": 0.17481,
-  "raman+tga": 0.17428,
-  "reflectance+tga": 0.74826,
+  "raman+tga": 0.02381,
+  "reflectance+tga": 0.92559,
   "dsc+infrared+raman": 0.06208,
   "dsc+infrared+reflectance": 0.1836,
-  "dsc+infrared+tga": 0.39243,
+  "dsc+infrared+tga": 0.39676,
   "dsc+raman+reflectance": 0.18195,
-  "dsc+raman+tga": 0.21327,
-  "dsc+reflectance+tga": 0.64529,
+  "dsc+raman+tga": 0.06192,
+  "dsc+reflectance+tga": 0.84442,
   "infrared+raman+reflectance": 0.13501,
-  "infrared+raman+tga": 0.22513,
-  "infrared+reflectance+tga": 0.24942,
-  "raman+reflectance+tga": 0.30787,
+  "infrared+raman+tga": 0.02381,
+  "infrared+reflectance+tga": 0.18195,
+  "raman+reflectance+tga": 0.18195,
   "dsc+infrared+raman+reflectance": 0.23077,
-  "dsc+infrared+raman+tga": 0.34161,
-  "dsc+infrared+reflectance+tga": 0.31273,
-  "dsc+raman+reflectance+tga": 0.31223,
-  "infrared+raman+reflectance+tga": 0.53829,
-  "dsc+infrared+raman+reflectance+tga": 0.59269
+  "dsc+infrared+raman+tga": 0.08457,
+  "dsc+infrared+reflectance+tga": 0.20993,
+  "dsc+raman+reflectance+tga": 0.27229,
+  "infrared+raman+reflectance+tga": 0.18195,
+  "dsc+infrared+raman+reflectance+tga": 0.28929
  },
  "reliability": {
   "infrared": 0.87701,
   "raman": 0.89693,
   "reflectance": 0.43394,
   "dsc": 0.55999,
-  "tga": 0.66476
+  "tga": 0.66021
  },
  "best_single_on_dev": "raman",
  "fusion_minus_single": {
   "infrared": {
    "difference": 0.09824,
    "ci": [
-    0.067,
+    0.06588,
     0.12471
    ]
   },
@@ -103,7 +103,7 @@
    "difference": 0.07767,
    "ci": [
     0.05067,
-    0.11213
+    0.11073
    ]
   },
   "reflectance": {
@@ -572,7 +572,7 @@
   {
    "channels": "infrared + raman",
    "cases": 3400,
-   "accuracy": 0.935,
+   "accuracy": 0.93529,
    "accuracy_ci": [
     0.91171,
     0.95529
@@ -664,7 +664,7 @@
     },
     "PU": {
      "cases": 200,
-     "accuracy": 0.89,
+     "accuracy": 0.895,
      "answered": 0.875,
      "wrong_answers": 3,
      "said_wrongly": {
@@ -1430,9 +1430,9 @@
   {
    "channels": "infrared + raman + reflectance",
    "cases": 3400,
-   "accuracy": 0.95676,
+   "accuracy": 0.95706,
    "accuracy_ci": [
-    0.92818,
+    0.93053,
     0.97647
    ],
    "answered": 0.92529,
@@ -1516,7 +1516,7 @@
     },
     "PU": {
      "cases": 200,
-     "accuracy": 0.89,
+     "accuracy": 0.895,
      "answered": 0.875,
      "wrong_answers": 3,
      "said_wrongly": {
@@ -2189,7 +2189,7 @@
    "gain_over_the_others": 0.03382,
    "ci": [
     0.01165,
-    0.05412
+    0.05535
    ],
    "cases": 3400
   },
@@ -2197,7 +2197,7 @@
    "channel": "raman",
    "gain_over_the_others": 0.09933,
    "ci": [
-    0.06793,
+    0.06933,
     0.12673
    ],
    "cases": 3000
@@ -2213,7 +2213,7 @@
   },
   {
    "channel": "dsc",
-   "gain_over_the_others": 0.00773,
+   "gain_over_the_others": 0.00727,
    "ci": [
     -0.00364,
     0.02545

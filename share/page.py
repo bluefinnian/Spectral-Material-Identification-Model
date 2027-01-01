@@ -30,7 +30,7 @@ def thermal(out):
     s, pages = pd.read_csv(ROOT / "share/thermal_sources.csv"), {}
     c = credits(sorted(s.source_id.unique()))
     for k, q in s.groupby("technique"):
-        used = {x["id"] for x in json.loads((out / f"{k}.json").read_text())["sources"]}
+        m = json.loads((out / f"{k}.json").read_text()); used = {x["id"] for x in m["sources"]} | set(m.get("untaught", {}).get("sources", []))
         scored = set(pd.read_csv(ROOT / f"share/held_out_{k}_open.csv").source)
         pages[k] = [dict(id=r.source_id, **c[r.source_id], licence=r.licence, n=int(r.records), use=(u := "Model" if r.source_id in used else "Example" if r.source_id in SHOWN[k] else "Testing" if r.source_id in scored else "Not used"),
                          why="" if u != "Not used" else "no curve suited to the model" if r.shared else r.reason) for r in q.itertuples()]

@@ -9,7 +9,7 @@ metals, so heights only weigh the evidence; they are never matched. The specimen
 
 The comparison table, data/metal_cells.csv, holds measured cells from the Crystallography Open Database. With elements given (from EDS, XRF, emission or XPS) the table is cut to them.
 """
-import itertools, json
+import itertools, json, sys
 from functools import lru_cache
 
 import numpy as np, pandas as pd
@@ -93,9 +93,14 @@ def baseline(y, w):
 def peaks(x, y, lam=1.5418, probe="X-ray", least=FLOOR):
     """dict(T position, h height, w width, lo, hi, floor). Positions belong to the mean wavelength: a resolved K-alpha doublet counts as one peak."""
     x, y = np.asarray(x, float), np.asarray(y, float)
-    k = np.isfinite(x) & np.isfinite(y); x, y = x[k], y[k]
+    k = np.isfinite(x) & np.isfinite(y); x, y = x[k], y[k]; k = np.argsort(x, kind="stable"); x, y = x[k], y[k]
+    if not len(x):
+        raise ValueError("the pattern has no usable points; the scan has to cover at least 6 degrees 2theta")
     scale = lam / 1.5418                                    # keep the same d-range and resolution for every tube
     lo, hi = max(x[0], 18 * scale if scale < 1 else 18), x[-1]
+    need = 5.5 * min(scale, 1) * (3 if probe == "neutron" else 1)
+    if len(x) < 25 or hi - lo < need:
+        raise ValueError(f"the scan has to cover at least {need:.0f} degrees 2theta above {18 * min(scale, 1):.0f}; this one runs from {x[0] if len(x) else 0:g} to {x[-1] if len(x) else 0:g}")
     step = max(.02 * min(scale, 1), np.median(np.diff(x)))
     g = np.arange(lo, hi, step); y = np.interp(g, x, y)
     y = y - min(y.min(), 0); y = y * (1e4 / max(y.max(), 1e-9))
@@ -483,16 +488,31 @@ def main(argv=None):
     p.add_argument("pattern", nargs="?", help="two columns: 2theta in degrees, intensity"); p.add_argument("--tube", default="Cu", choices=list(TUBES)); p.add_argument("--wavelength", type=float, help="angstrom, instead of --tube"); p.add_argument("--neutron", action="store_true")
     p.add_argument("--elements", nargs="*", help="symbols found by EDS, XRF, emission or XPS"); p.add_argument("--composition", nargs="*", help="wt %%, like Fe=66 Cr=17"); p.add_argument("--json", action="store_true")
     p.add_argument("--instrument", default="unknown", choices=list(assay.ERRORS), help="what measured the composition; sets its error")
-    a = p.parse_args(argv); comp = {k: float(v) for k, v in (q.split("=") for q in a.composition or [])} or None; r = {}
+    p.add_argument("--partial", action="store_true", help="the composition lists only what you know; without this, an element you leave out counts as zero")
+    a = p.parse_args(argv); r = {}
+    if not a.pattern and not a.composition:
+        p.error("give a diffraction pattern, a --composition, or both")
+    if a.wavelength is not None and not .1 < a.wavelength < 5:
+        p.error("the wavelength is in angstrom, 1.5418 for a copper tube")
+    try:
+        comp = assay.typed(a.composition) if a.composition else None; a.elements = assay.symbols(a.elements); curve = read_file(a.pattern) if a.pattern else None
+        if a.pattern:
+            peaks(*curve, a.wavelength or TUBES[a.tube], "neutron" if a.neutron else "X-ray")
+    except OSError as e:
+        sys.exit(f"{a.pattern}: {e.strerror}")
+    except ValueError as e:
+        sys.exit(str(e))
     if a.pattern:
-        r = identify(*read_file(a.pattern), a.wavelength or TUBES[a.tube], a.elements, "neutron" if a.neutron else "X-ray", comp, phase.library() if a.elements or comp else None)
+        r = identify(*curve, a.wavelength or TUBES[a.tube], a.elements, "neutron" if a.neutron else "X-ray", comp, phase.library() if a.elements or comp else None)
     if comp:
-        r["grades"] = grade.rank(comp, a.instrument)
+        r["grades"] = grade.rank(comp, a.instrument, set(comp) if a.partial else None)
+        if r["grades"]["answer"] != "fits" and not a.partial:
+            r["grades"]["note"] = "; ".join(filter(None, [r["grades"]["note"], "elements you left out count as zero; add --partial if you only listed the ones you know"]))
     if a.json:
         print(json.dumps(r, indent=1, default=float)); return r
     if a.pattern:
         print(f"Structure: {r['answer']}" + (f" ({r['reason']})" if r["reason"] else ""))
-        for f in r["phases"]:
+        for f in [f for f in r["phases"] if f["lines"]]:
             print(f"  {f['structure']}  a = {f['a']:.4f} A" + (f", c = {f['c']:.4f} A" if f["c"] else "") + f", {f['lines']} lines, {100 * f['share']:.0f} % of the peak height\n    could be: " + ("; ".join(f["families"]) or "no family in the table has this cell"))
         for form, ref in r.get("shape_memory", []):
             print(f"  nickel-titanium shape-memory alloy: {form}, against {ref}" if ref.startswith("SIM") else f"  nickel-titanium shape-memory alloy: {form}, {ref}")

@@ -2,7 +2,7 @@
 
 **Infrared and visible-laser Raman are usable on laboratories the tool has never seen, and combining them helps. The trained model does not clearly beat a plain library search in either. DSC now has a fair search baseline and the model still beats it, but neither is often sure enough to name a material. The tool answers only when model and search agree. On held-out infrared that is 73 % of the records, and 99 % of those answers are right. One spectrum is best read as a shortlist: infrared and Raman of the same plastic together put the right one first in 97 % of the held-out cases, and in 97 % without EVA, which Raman takes for PE. Retraining on corpus version 7 did not make the model better: on the same held-out spectra it went from 81 % to 77 % in infrared, from 87 % to 88 % in Raman and from 86 % to 89 % in DSC, all within what one laboratory can move. The tool now orders its list by model and search together, which puts the right one first in 82 % and 91 %. What version 7 adds is materials: acrylic coatings and silicon carbide can be named, bitumen and other new classes can be looked up, and the molecule library doubled. Powder diffraction is scored beside the other techniques now: on 201 patterns of minerals and compounds it had never seen, the pattern alone puts the right one in the first ten 69 % of the time, and with the elements the tool named 93 and was right on 89.**
 
-Corpus: version 7 of 2026-12-30 (42741 split records, ccb0bbbfeeb0). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SIMULATED alloy limits, the SYNTHETIC infrared limits (three seeds each) and the five-seed table come from a computing cluster and used version 3.
+Corpus: version 7 of 2026-12-30 (42741 split records, ccb0bbbfeeb0). All tables below are written by `ident/card.py` from the files in `results/`. Most numbers are one run with seed 0 on one 4-core machine. The SYNTHETIC infrared limits (three seeds each), the five-seed table and the full sweep come from a computing cluster and used version 6. The SIMULATED alloy limits come from there too and used version 3.
 
 ## Old corpus against new
 
@@ -39,7 +39,7 @@ The identifier as delivered on version 6 against this one, on the same held-out 
 
 **The infrared drop of version 7 is repaired in the list the tool shows.** The model alone goes from 81 % to 77 %, a change of -3.2 points (-5.9 to +0.9), and most of that is one laboratory, `ps_lids`, whose polystyrene is read as ABS. The search does not make that mistake, so the list is now ordered by the mean of the two probabilities. That puts the right material first in 82 % of these records, and 91 % in Raman. In the version 6 column the list is the model's own order, because that is what the tool showed then. The next section has the details.
 
-**The rule for giving a name did not change**, so neither do its figures: wrong names went from 35 to 33 in infrared and from 14 to 18 in Raman. DSC gains 2.8 points (-0.7 to +6.3). **Materials the tool may not name get a name more often than before**, 24 % instead of 20 % in infrared and 20 % instead of 14 % in Raman, before the rule about untaught materials is applied. The random start alone moves the model by 2 to 5 points. Infrared with Raman puts the right one first in 97 % of the assembled cases of the 15 materials both versions were tested on, 98 % on version 6. Iron oxide joined that test in version 7, and only 29 % of its pairs put it first, so the average over all materials further down is lower. The cases are assembled again for each version, so part of that is chance. The scores further down hold more laboratories and materials than this table, so don't compare them with the version 6 card.
+**The rule for giving a name did not change**, so neither do its figures: wrong names went from 35 to 33 in infrared and from 14 to 18 in Raman. DSC gains 2.8 points (-0.7 to +6.3). **Materials the tool may not name get a name more often than before**, 24 % instead of 20 % in infrared and 20 % instead of 14 % in Raman, before the rule about untaught materials is applied. The random start alone moves the infrared and Raman models by about 2 points. Infrared with Raman puts the right one first in 97 % of the assembled cases of the 15 materials both versions were tested on, 98 % on version 6. Iron oxide joined that test in version 7, and only 29 % of its pairs put it first, so the average over all materials further down is lower. The cases are assembled again for each version, so part of that is chance. The scores further down hold more laboratories and materials than this table, so don't compare them with the version 6 card.
 
 ### The order of the list
 
@@ -186,8 +186,8 @@ Three ways of scoring the same identifier. Quote the bold column.
 | Reflectance | trained model | 99 % | **55 %** (46 to 66) | 98 % | 63 % | 101 / 79 / 3 |
 | DSC | library search | 77 % | **47 %** (40 to 54) | 79 % | 36 % | 238 / 174 / 29 |
 | DSC | trained model | 86 % | **76 %** (71 to 80) | 88 % | 64 % | 238 / 174 / 29 |
-| TGA | library search | not possible | **74 %** (70 to 78) | not possible | 44 % | 580 / 502 / 68 |
-| TGA | trained model | not possible | **75 %** (71 to 79) | not possible | 51 % | 580 / 502 / 68 |
+| TGA | library search | not possible | **79 %** (75 to 83) | not possible | 54 % | 580 / 502 / 68 |
+| TGA | trained model | not possible | **76 %** (72 to 80) | not possible | 50 % | 580 / 502 / 68 |
 
 Powder diffraction can't be scored this way for most solids, because nearly every one comes from a single source. Its three tests are under "Powder diffraction".
 
@@ -247,8 +247,8 @@ The operating point is set on development sources only: a 90 % conformal set, an
 | Reflectance | trained model | 55 % | 100 % (100 to 100) | 87 % | 0.30 | 99 % of 1,299 | 101 |
 | DSC | library search | 47 % | n/a | 100 % | 0.32 | 100 % of 74 | 238 |
 | DSC | trained model | 76 % | n/a | 100 % | 0.29 | 100 % of 74 | 238 |
-| TGA | library search | 74 % | 100 % (100 to 100) | 51 % | 0.11 | none in the test | 580 |
-| TGA | trained model | 75 % | 100 % (100 to 100) | 52 % | 0.05 | none in the test | 580 |
+| TGA | library search | 79 % | 99 % (99 to 100) | 49 % | 0.06 | 85 % of 280 | 580 |
+| TGA | trained model | 76 % | 100 % (100 to 100) | 61 % | 0.08 | 100 % of 280 | 580 |
 
 ![Reliability](figures/reliability.png)
 
@@ -257,6 +257,8 @@ The operating point is set on development sources only: a 90 % conformal set, an
 - The model's probabilities are well calibrated for infrared and Raman (ECE below 0.1).
 - For reflectance, DSC and TGA the ECE rests on 101, 238 and 580 records. Read those reliability plots as sketches.
 - When the model does answer on a material it knows, it is right on 90 % of the infrared records and 96 % of the Raman ones. It answers on 84 % of the infrared records and 80 % of the Raman ones.
+
+**Don't trust a name for a biological sample yet.** 614 spectra of biological materials, collected for version 8, were shown to this version 7 tool before any training on them. Infrared gave 54 of 282 a name and 17 were right. Raman gave 37 of 332 a name and none was right. Among the infrared errors, collagen was called keratin and pollen cellulose. The 99 % quoted for named spectra holds for the materials the tool was taught, not for these.
 
 **Unfamiliar materials are not reliably rejected.** This is the weakest part of the infrared and Raman identifiers. When a class is removed from training and then shown to them, the trained model often names a relative with confidence: polystyrene becomes ABS, for example.
 
@@ -378,32 +380,33 @@ I chose the comparison on half of the mineral names and then scored the other ha
 
 ### Five random starts
 
-The same training repeated with five seeds on the held-out sources, lowest to highest. This was run on corpus version 3 and not repeated, so compare it with itself and not with the tables above. The library search has no random part.
+The same training repeated with five seeds on the held-out sources, lowest to highest. This was run on corpus version 6, so compare it with itself and not with the tables above, which are version 7. The library search has no random part.
 
 | Channel | Answer from | Right if forced | Answers | Right when it answers |
 |---|---|---|---|---|
-| DSC | trained model alone | 74 % to 79 % | never answers | n/a |
-| Infrared | trained model alone | 75 % to 77 % | 70 % to 79 % | 91 % to 99 % |
-| Infrared | model and search agree | n/a | 69 % to 72 % | 99 % |
-| Raman | trained model alone | 72 % to 76 % | 49 % to 50 % | 99 % |
-| Raman | model and search agree | n/a | 48 % to 49 % | 99 % |
-| Reflectance | trained model alone | 66 % to 71 % | 29 % to 32 % | 100 % |
-| Reflectance | model and search agree | n/a | 29 % to 32 % | 100 % |
-| TGA | trained model alone | 52 % to 56 % | never answers | n/a |
-| infrared + raman + reflectance + dsc | all four spectra together | 95 % to 97 % | 84 % to 90 % | 99 % |
+| DSC | trained model alone | 85 % to 86 % | 0 % to 1 % | 100 % |
+| Infrared | trained model alone | 79 % to 81 % | 80 % to 84 % | 92 % to 94 % |
+| Infrared | model and search agree | n/a | 75 % to 78 % | 99 % |
+| Raman | trained model alone | 88 % to 90 % | 75 % to 80 % | 95 % to 98 % |
+| Raman | model and search agree | n/a | 72 % to 75 % | 99 % |
+| Reflectance | trained model alone | 62 % to 69 % | 2 % to 55 % | 100 % |
+| Reflectance | model and search agree | n/a | 2 % to 55 % | 100 % |
+| TGA | trained model alone | 91 % | 73 % to 75 % | 99 % to 100 % |
+| TGA | model and search agree | n/a | 73 % to 75 % | 99 % to 100 % |
+| infrared + raman + reflectance + dsc | all four spectra together | 98 % to 99 % | 94 % to 97 % | 99 % |
 
-- **The rule that both must agree is what holds.** Alone, the infrared model is right on 91 to 99 % of its answers, depending only on the random start. With the search as a second opinion it stays at 99 % every time.
-- Differences of 2 to 4 points between models are the random start, not progress.
+- **The rule that both must agree is what holds.** Alone, the infrared model is right on 92 to 94 % of its answers. With the search as a second opinion it is right on 99 % with every random start, in Raman too.
+- Differences of about 2 points between infrared or Raman models are the random start, not progress. DSC and TGA move by less than 1 point.
 
 The full sweep, scored on development sources only:
 
 | Channel | Settings tried | Setting in use, dev sources | Best setting, dev sources | Best setting |
 |---|---|---|---|---|
-| Infrared | 12 | 89 % | 89 % | cnn {'width': 40, 'epochs': 18} |
-| Raman | 12 | 86 % | 86 % | cnn |
-| DSC | 5 | 48 % | 51 % | boosting |
+| Infrared | 12 | 87 % | 88 % | cnn {'width': 64, 'epochs': 30} |
+| Raman | 12 | 88 % | 89 % | cnn {'dropout': 0.5, 'smoothing': 0.1} |
+| DSC | 5 | 57 % | 60 % | boosting |
 
-The settings stay as they are. For infrared and Raman the setting in use is the best or within half a point of it. For DSC, boosting looks 3 points better, about what the random start alone moves it (4 points on the held-out set), and it is slightly worse on the mean over classes.
+The settings stay as they are. For infrared and Raman the best setting is 1 to 2 points above the one in use, which is what the random start alone moves them. For DSC, boosting looks 2 points better on the development sources. Averaged with the trees, it did not hold on the held-out ones, see the DSC section.
 
 ## Channel by channel
 
@@ -532,6 +535,8 @@ Classes: ABS, PA, PC, PCL, PE, PET, PLA, PMMA, PP, PS, PU, PVC, epoxy, silicone.
 - **Run heating ramps.** Forced to guess, the model is right on 63 of 91 cooling ramps, 110 of 139 heating ramps, 8 of 8 ramps without a stated direction.
 - **Where it does reach a grade:** a melting point separates HDPE from LDPE (about 130 against 110 degC) and PA6 from PA66 (about 220 against 260 degC). The scores are in the section on grades above.
 - Tg is always read as the midpoint at half step height (ISO 11357-2), and Tm and Tc as peak temperatures (ISO 11357-3). The code refuses to subtract two values read by different conventions. How few published values that leaves is said below.
+- **PVC and polyurethane are its weak spot.** In the held-out set it puts PVC first on 6 of 13 curves, and polyurethane on none of 6, though both are in the first five on nearly all. Neither shows a clear melting peak, so all there is to read is a small glass-transition step. PVC has 25 development and test curves and polyurethane 12, each from two laboratories, so the tool learns from one and is tested on the other.
+- **A better reading of that step did not help.** I added the temperatures and strengths of the steepest rises and falls, and averaged the trees with boosting. On the development laboratories the average laboratory went from 57 to 62 %. On the held-out records (one more look, three random starts) the overall score did not rise, 74 to 73 %, and PVC fell to none. So the tool keeps the old reading. On the new laboratories in the table under TGA it again missed both PVC curves and 15 of 16 of polyurethane. Most of those polyurethanes melt near 40 degC, which is their polyethylene glycol, and the tool takes them for polycaprolactone. What it needs is heating runs of PVC, polyurethane, ABS, PC, PMMA and silicone from more laboratories.
 - Per cent crystallinity uses literature melting enthalpies: [TA Instruments TN048](https://www.tainstruments.com/pdf/literature/TN048.pdf), and 93 J/g for PLA (Fischer 1973). The 5 % standard uncertainty on them is my allowance for the spread in the literature.
 
 **What this does that NETZSCH Identify does not, and what it does not.** The idea that Identify handles only single polymers is out of date, so please don't use it in the write-up. Its KIMW library covers [1,250 measurements on 174 polymer types](https://analyzing-testing.netzsch.com/en/products/software/identify) and [includes blends](https://analyzing-testing.netzsch.com/en/application-literature/polymer-identification-by-means-of-kimw-database-and-identify). NETZSCH has [quantified HDPE and PP in recyclate](https://analyzing-testing.netzsch.com/en/application-literature/netzsch-tools-to-identify-and-quantify-different-plastic-compositions-in-the-recycling-stream), and sells [Proteus Now Quantify](https://analyzing-testing.netzsch.com/en/application-literature/using-dsc-to-quantify-polymer-mixtures-possiblities-and-challenges) for mixtures, PA6 with PA66 included. Curve search is not new here either. What can be claimed: open data and code, spectra and thermal curves in one tool, accuracy on instruments never seen, published detection limits, and an answer that can be ABSTAIN or CONFLICT.
@@ -542,13 +547,49 @@ Classes: ABS, PA, PC, PE, PET, PLA, PMMA, PP, PS, PU, PVC, cellulose, epoxy, hyd
 
 | True | Called | Records | Specimens | Source | Physical cause |
 |---|---|---|---|---|---|
-| PMMA | PLA | 43 | 43 | `macfp_pmma`, `pmc_11099186` | Not looked into |
-| PMMA | cellulose | 19 | 19 | `macfp_pmma` | Not looked into |
-| PP | PE | 17 | 10 | `nrel_tga`, `pp_grid`, `pp_recycled_nzeh` | Not looked into |
-| PE | PP | 7 | 7 | `dsc_agriplast`, `hdpe_pla_fibre`, `pe_rotomould`, `plastics_tga_gdansk`, `tga_ldpe_pvoh` | Too few specimens to say |
-| PMMA | PS | 5 | 4 | `nrel_tga` | Too few specimens to say |
+| PMMA | PLA | 57 | 57 | `macfp_pmma`, `pmc_11099186` | Not looked into |
+| PP | PE | 16 | 9 | `nrel_tga`, `pp_grid`, `pp_recycled_nzeh` | Too few specimens to say |
+| PS | PP | 11 | 7 | `hips_yogurt`, `nrel_tga` | Too few specimens to say |
+| PE | PP | 8 | 8 | `dsc_agriplast`, `ldpe_modifiers`, `pe_rotomould`, `plastics_tga_gdansk`, `pmc_11004134`, `tga_ldpe_pvoh` | Too few specimens to say |
+| PMMA | PP | 5 | 5 | `macfp_pmma`, `nrel_tga` | Too few specimens to say |
 
-Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With 16 classes and 68 sources the score is 74 % for the search and 75 % for the model, but more than half of the curves are now hydrated cement, which is easy: every one was found in a laboratory left out. **On the other 267 curves the search is right on 43 % and the model on 46 %.** For plastics it almost never answers, because its limit has to hold with any one source left out. Its real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
+Version 1 had three plastics and 20 curves, and both methods were right on 90 % or more. With 16 classes and 68 sources the score is 79 % for the search and 76 % for the model, but more than half of the curves are now hydrated cement, which is easy: every one was found in a laboratory left out. **On the other 267 curves the search is right on 54 % and the model on 48 %. The list that the tool prints, the mean of the two, has the right plastic first on 53 % and in the first five on 96 %.**
+
+**Cement is the only material TGA may name.** Until 2027-01-01 the tool also gave that name to ceramics, fibres and carbons, because anything that keeps most of its mass looked like cement to it. It now reads the whole mass curve and its rate of loss instead of four numbers, learns the materials it isn't taught as one class of their own, and compares curves by distance. It names cement only if that is more likely than not, the search agrees, the sample loses more than 2 % of its mass by 540 degC, and the curve shows the sharp loss of calcium hydroxide near 450 degC. A flatter curve is reported as a ceramic, a glass, a metal, unhydrated cement or the like.
+
+| What | Curves | Before | Now |
+|---|---|---|---|
+| plastics: right material first | 267 | 123 | 141 |
+| plastics: named | 267 | 0 | 0 |
+| hydrated cement: named | 313 | 276 | 227 |
+| other cements and alkali-activated binders: named hydrated cement | 39 | 31 | 0 |
+| other untaught materials: named hydrated cement | 241 | 25 | 0 |
+
+Every source was left out in turn. The features and the other conditions were chosen on half of the sources and checked on the other half.
+
+**The calcium hydroxide step was added after a test on new laboratories.** 176 TGA and DSC curves that had just been collected for version 8 were shown to the tool before any training on them. Three TGA curves were too short to read. Of the 114 readable TGA curves of materials it isn't taught, the old tool called 61 cement, and the new one without the calcium hydroxide condition still called 46 cement: activated carbon, biochar, clays and clays cured with sodium hydroxide. With the condition it is none. The limit, twice the loss just before and after the step, was set with both sets in view, so that none is not a fresh test. In the sources left out in turn no other material named cement came above 1.0, and in the new ones none came above 1.9. The price is that pastes without the step, such as some with much fly ash, calcined clay or gypsum, are no longer named. They are listed first instead.
+
+| Measurement | Material | Curves | Sources | First before | First now | In the first five now | Named before | Named now |
+|---|---|---|---|---|---|---|---|---|
+| TGA | PE | 6 | 1 | 3 | 4 | 6 | 0 | 0 |
+| TGA | PET | 2 | 1 | 1 | 0 | 2 | 0 | 0 |
+| TGA | PU | 8 | 3 | 0 | 1 | 4 | 0 | 0 |
+| TGA | PVC | 4 | 1 | 4 | 4 | 4 | 0 | 0 |
+| TGA | cellulose | 1 | 1 | 0 | 1 | 1 | 0 | 0 |
+| TGA | untaught | 114 | 8 |  |  |  | 61 | 0 |
+| DSC | PE | 4 | 1 | 4 | 4 | 4 | 0 | 0 |
+| DSC | PET | 2 | 1 | 2 | 2 | 2 | 0 | 0 |
+| DSC | PP | 2 | 1 | 2 | 2 | 2 | 0 | 0 |
+| DSC | PS | 2 | 1 | 0 | 0 | 1 | 0 | 0 |
+| DSC | PU | 16 | 3 | 1 | 1 | 8 | 0 | 0 |
+| DSC | PVC | 2 | 1 | 0 | 0 | 0 | 0 | 0 |
+| DSC | untaught | 10 | 3 |  |  |  | 0 | 0 |
+
+The curves are by Dittmann and others (Zenodo 3716316), Shuzhuang Wu (Zenodo 20739985), Alastair Marsh (University of Bath 00565, 00590, 00591), Raghav and others (figshare 34696410), Aleksandra Lawniczak (10.34808/xmfc-b438), Ritzen and others (10.4121/13603775), Gotti and others (10.6092/unibo/amsacta/6358), Hejna and others (Zenodo 18978654), Jiang and others (figshare 6797828), Divan Coetzee (Zenodo 20298865), the Ithaka Institute (Zenodo 12076799) and Ren and others (Zenodo 5012837).
+
+Naming plastics from TGA alone was tried and gave 8 to 30 wrong names whatever the rule. What would help: curves to 800 degC or more, of plastics and of unhydrated clinker, from more laboratories.
+
+Its other real use is the residue, which weighs a mineral or carbon filler directly: PP with 20 % carbon fibre leaves 17.5 to 18 %.
 
 ## Powder diffraction
 
@@ -926,35 +967,35 @@ Percentages for spectra are shares of the *signal*, not weight. Turning one into
 
 ### Limit of detection: two polymers by infrared, SYNTHETIC
 
-Smallest share of the minor component found in 95 % of 1500 series (three seeds together), with 5 % false alarms, for the worse of two instruments. One seed alone had PC on the second instrument, so those cells rest on 500 series there. Mixtures bend: part of each sample is patchy, strong bands saturate, bands shift, baselines drift, and the unmixing references come from other laboratories.
+Smallest share of the minor component found in 95 % of 1500 series (three seeds together), with 5 % false alarms, for the worse of two instruments. Mixtures bend: part of each sample is patchy, strong bands saturate, bands shift, baselines drift, and the unmixing references come from other laboratories.
 
 One spectrum, components not known:
 
 | major \ minor | PE | PP | PS | PET | PVC | PA | PLA | PC | PU |
 |---|---|---|---|---|---|---|---|---|---|
-| **PE** |  | > 50 | > 50 | > 50 | > 50 | 40 | 50 | 40 | 50 |
-| **PP** | > 50 |  | > 50 | > 50 | > 50 | 40 | 50 | 30 | > 50 |
-| **PS** | > 50 | > 50 |  | 50 | > 50 | > 50 | > 50 | 40 | > 50 |
-| **PET** | > 50 | 40 | > 50 |  | > 50 | 40 | > 50 | 40 | > 50 |
-| **PVC** | > 50 | > 50 | > 50 | > 50 |  | 40 | 50 | > 50 | > 50 |
-| **PA** | > 50 | > 50 | > 50 | > 50 | > 50 |  | > 50 | 40 | > 50 |
-| **PLA** | > 50 | 40 | > 50 | > 50 | > 50 | 40 |  | 30 | > 50 |
-| **PC** | > 50 | > 50 | > 50 | 30 | > 50 | 50 | 30 |  | > 50 |
-| **PU** | 40 | > 50 | 50 | 50 | > 50 | 40 | 50 | 30 |  |
+| **PE** |  | > 50 | 50 | > 50 | > 50 | 40 | 50 | > 50 | > 50 |
+| **PP** | > 50 |  | 40 | > 50 | > 50 | > 50 | 50 | > 50 | > 50 |
+| **PS** | > 50 | > 50 |  | 40 | > 50 | > 50 | 50 | > 50 | > 50 |
+| **PET** | > 50 | 40 | > 50 |  | > 50 | 30 | > 50 | 40 | > 50 |
+| **PVC** | > 50 | > 50 | 30 | > 50 |  | 40 | 50 | > 50 | > 50 |
+| **PA** | > 50 | 50 | 40 | > 50 | > 50 |  | > 50 | > 50 | > 50 |
+| **PLA** | > 50 | 40 | 30 | > 50 | > 50 | 40 |  | > 50 | > 50 |
+| **PC** | > 50 | > 50 | 30 | 40 | 40 | 50 | 30 |  | > 50 |
+| **PU** | 40 | 50 | 30 | 50 | > 50 | 40 | 40 | 40 |  |
 
 A series of nine blends of the same two materials, both known:
 
 | major \ minor | PE | PP | PS | PET | PVC | PA | PLA | PC | PU |
 |---|---|---|---|---|---|---|---|---|---|
-| **PE** |  | > 50 | 20 | 15 | 15 | 15 | 15 | 20 | 15 |
-| **PP** | > 50 |  | 30 | 15 | 30 | 15 | 20 | 30 | 15 |
-| **PS** | 50 | > 50 |  | 15 | 15 | 20 | 20 | 30 | 20 |
-| **PET** | 20 | 30 | 30 |  | 15 | 20 | 30 | 10 | 20 |
-| **PVC** | 20 | 20 | 15 | > 50 |  | 15 | > 50 | 30 | 30 |
-| **PA** | 20 | 15 | 40 | > 50 | 30 |  | 30 | 15 | 15 |
-| **PLA** | 20 | 30 | 30 | > 50 | 30 | 30 |  | > 50 | 15 |
-| **PC** | 20 | 20 | 30 | 50 | 30 | 30 | > 50 |  | 15 |
-| **PU** | 10 | 15 | 15 | > 50 | 20 | 15 | 20 | 15 |  |
+| **PE** |  | > 50 | 15 | 15 | 15 | 15 | 15 | 30 | 15 |
+| **PP** | > 50 |  | 20 | 20 | 20 | 20 | 20 | 50 | 15 |
+| **PS** | 30 | 30 |  | 15 | 15 | > 50 | 15 | > 50 | 15 |
+| **PET** | 20 | 30 | 30 |  | 15 | 15 | 30 | 10 | 20 |
+| **PVC** | 15 | 15 | 15 | > 50 |  | 10 | > 50 | 30 | 15 |
+| **PA** | 20 | 20 | 50 | 30 | 30 |  | 30 | 15 | 15 |
+| **PLA** | 30 | 30 | 30 | > 50 | 40 | 30 |  | > 50 | 20 |
+| **PC** | 15 | 15 | 15 | 10 | 20 | 30 | 15 |  | 20 |
+| **PU** | 10 | 10 | 10 | > 50 | 20 | 15 | > 50 | 50 |  |
 
 ### Polymer with mineral filler by infrared, SYNTHETIC
 
@@ -965,7 +1006,7 @@ One spectrum, components not known:
 | major \ minor | calcite | talc | quartz |
 |---|---|---|---|
 | **PE** | 30 | 40 | > 50 |
-| **PS** | 30 | 30 | > 50 |
+| **PS** | 20 | 40 | > 50 |
 | **PET** | 50 | 40 | > 50 |
 | **PVC** | 40 | > 50 | > 50 |
 
@@ -973,9 +1014,9 @@ A series, both known:
 
 | major \ minor | calcite | talc | quartz |
 |---|---|---|---|
-| **PE** | 10 | 30 | 50 |
-| **PS** | 10 | 10 | > 50 |
-| **PET** | 15 | 20 | > 50 |
+| **PE** | 10 | 20 | 50 |
+| **PS** | 10 | 15 | > 50 |
+| **PET** | 20 | 15 | > 50 |
 | **PVC** | > 50 | > 50 | > 50 |
 
 ### Two-phase alloys by diffraction, SIMULATED
@@ -1001,14 +1042,14 @@ The limits can only fall on the tested steps (0.5, 1, 2, 5, 10, 20, 30, 40 and 5
 
 | Mixture | Method | Pairs found at 50 % or below | Median limit, where found | Median rms error at 5 % | at 20 % | at 50 % |
 |---|---|---|---|---|---|---|
-| polymer pair | least squares, identity unknown | 74 of 128 | 40 % | 5 | 12 | 20 |
-| polymer pair | least squares, pair known | 81 of 128 | 40 % | 12 | 12 | 12 |
-| polymer pair | curve resolution (MCR-ALS), pair known | 115 of 128 | 15 % | 6 | 10 | 21 |
-| polymer pair | matrix factorisation (NMF), pair known | 116 of 128 | 20 % | 8 | 10 | 22 |
-| mineral filler | least squares, identity unknown | 7 of 12 | 40 % | 4 | 12 | 18 |
-| mineral filler | least squares, pair known | 6 of 12 | 40 % | 9 | 13 | 13 |
-| mineral filler | curve resolution (MCR-ALS), pair known | 7 of 12 | 15 % | 7 | 12 | 30 |
-| mineral filler | matrix factorisation (NMF), pair known | 6 of 12 | 17.5 % | 8 | 11 | 27 |
+| polymer pair | least squares, identity unknown | 80 of 128 | 30 % | 5 | 11 | 18 |
+| polymer pair | least squares, pair known | 85 of 128 | 40 % | 11 | 11 | 13 |
+| polymer pair | curve resolution (MCR-ALS), pair known | 116 of 128 | 15 % | 5 | 10 | 19 |
+| polymer pair | matrix factorisation (NMF), pair known | 122 of 128 | 20 % | 7 | 9 | 19 |
+| mineral filler | least squares, identity unknown | 7 of 12 | 40 % | 4 | 12 | 19 |
+| mineral filler | least squares, pair known | 7 of 12 | 40 % | 10 | 11 | 12 |
+| mineral filler | curve resolution (MCR-ALS), pair known | 7 of 12 | 15 % | 7 | 13 | 29 |
+| mineral filler | matrix factorisation (NMF), pair known | 7 of 12 | 15 % | 7 | 11 | 29 |
 
 - **Curve resolution (MCR-ALS) wins below about 20 %**, with matrix factorisation (NMF) close behind. Both need a series of blends and the names of the two materials.
 - **Least squares with the pair known is better near 50:50**, where the other two let the components drift into each other. It is also the only one of the three that works on a single spectrum.
@@ -1110,14 +1151,14 @@ One measurement that contradicts the others used to turn the whole answer into C
 
 | Sources | Measurements | Cases | Number | Named right / wrong, before | Named right / wrong, now | CONFLICT | No name | Odd one named, when the answer is right |
 |---|---|---|---|---|---|---|---|---|
-| development | 2 | all of one material | 5,040 | 61 % / 2 % | **61 %** / 2 % | 5 % | 32 % |  |
-| development | 3 | all of one material | 3,720 | 76 % / 1 % | **82 %** / 1 % | 4 % | 13 % |  |
-| development | 4 | all of one material | 1,440 | 85 % / 0 % | **94 %** / 0 % | 3 % | 3 % |  |
-| development | 5 | all of one material | 240 | 91 % / 0 % | **98 %** / 0 % | 2 % | 0 % |  |
-| development | 2 | one swapped (SIMULATED) | 5,040 | 20 % / 20 % | **20 %** / 20 % | 24 % | 36 % | 78 % |
-| development | 3 | one swapped (SIMULATED) | 3,720 | 35 % / 11 % | **49 %** / 11 % | 24 % | 16 % | 83 % |
-| development | 4 | one swapped (SIMULATED) | 1,440 | 47 % / 5 % | **72 %** / 6 % | 17 % | 5 % | 86 % |
-| development | 5 | one swapped (SIMULATED) | 240 | 51 % / 1 % | **85 %** / 1 % | 12 % | 1 % | 87 % |
+| development | 2 | all of one material | 5,040 | 64 % / 2 % | **64 %** / 2 % | 5 % | 29 % |  |
+| development | 3 | all of one material | 3,720 | 76 % / 1 % | **82 %** / 1 % | 5 % | 12 % |  |
+| development | 4 | all of one material | 1,440 | 82 % / 0 % | **94 %** / 0 % | 4 % | 2 % |  |
+| development | 5 | all of one material | 240 | 85 % / 0 % | **98 %** / 0 % | 2 % | 0 % |  |
+| development | 2 | one swapped (SIMULATED) | 5,040 | 21 % / 21 % | **21 %** / 21 % | 26 % | 32 % | 66 % |
+| development | 3 | one swapped (SIMULATED) | 3,720 | 35 % / 11 % | **49 %** / 12 % | 25 % | 14 % | 75 % |
+| development | 4 | one swapped (SIMULATED) | 1,440 | 45 % / 6 % | **71 %** / 7 % | 18 % | 3 % | 80 % |
+| development | 5 | one swapped (SIMULATED) | 240 | 49 % / 1 % | **85 %** / 1 % | 14 % | 0 % | 82 % |
 | held out | 2 | all of one material | 3,240 | 83 % / 1 % | **83 %** / 1 % | 0 % | 16 % |  |
 | held out | 3 | all of one material | 1,560 | 94 % / 1 % | **94 %** / 1 % | 0 % | 5 % |  |
 | held out | 4 | all of one material | 300 | 98 % / 1 % | **98 %** / 1 % | 0 % | 1 % |  |
@@ -1134,10 +1175,10 @@ What each channel adds to the other three:
 
 | Channel added last | Gain, points (95 % interval) | Cases that have it |
 |---|---|---|
-| Infrared | +3.4 (+1.2 to +5.4) | 3400 |
-| Raman | +9.9 (+6.8 to +12.7) | 3000 |
+| Infrared | +3.4 (+1.2 to +5.5) | 3400 |
+| Raman | +9.9 (+6.9 to +12.7) | 3000 |
 | Reflectance | +5.0 (+0.0 to +8.6) | 1400 |
-| DSC | +0.8 (-0.4 to +2.5) | 2200 |
+| DSC | +0.7 (-0.4 to +2.5) | 2200 |
 
 **Infrared with Raman is the pair that pays. Reflectance and DSC add almost nothing, so leave them out of the fusion when you have both spectra.** They stay in the tool for cases with nothing else. Its most common wrong names, all four together: ABS called PS (14 cases) and iron oxide called PE (12 cases). The nitrile check was not part of this table, and the ABS cases called PS are the ones it is meant for. Fusion was not tested on unfamiliar materials, so the warning above applies to it too.
 
@@ -1145,15 +1186,15 @@ Samples that really were measured by two or more methods, each predicted without
 
 | Channels | Material | Samples | Fused best guess right | Each channel alone right | Answered | Answered and right | Conflict |
 |---|---|---|---|---|---|---|---|
-| dsc + tga | PE | 13 | 12 | dsc 12; tga 9 | 0 | 0 | 0 |
-| dsc + tga | PLA | 7 | 7 | dsc 7; tga 6 | 0 | 0 | 0 |
+| dsc + tga | PE | 13 | 12 | dsc 12; tga 6 | 1 | 1 | 0 |
+| dsc + tga | PLA | 7 | 7 | dsc 7; tga 6 | 4 | 4 | 0 |
 | dsc + tga | PP | 4 | 1 | dsc 2; tga 1 | 0 | 0 | 0 |
 | infrared + dsc | PE | 66 | 66 | infrared 66; dsc 60 | 66 | 66 | 0 |
 | infrared + dsc + tga | PE | 1 | 1 | infrared 1; dsc 0; tga 1 | 1 | 1 | 0 |
-| infrared + dsc + tga | PP | 4 | 4 | infrared 4; dsc 1; tga 2 | 4 | 4 | 0 |
+| infrared + dsc + tga | PP | 4 | 4 | infrared 4; dsc 1; tga 3 | 4 | 4 | 0 |
 | raman + dsc | PP | 9 | 9 | raman 9; dsc 9 | 9 | 9 | 0 |
 
-This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum is still not safe to answer from**: its best guess was right on 21 of 24, with DSC alone right on 21 and TGA alone on 19. On version 5 it was 23, and on version 3 it was 19. In version 1 the same pair answered all 24 and was wrong on 9. Until a larger test shows it is safe, the tool abstains on that pair and prints both opinions, unless DSC names the material by itself, which it did three times, rightly. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
+This is the harder test, because real channels share a sample and so share its problems. With a spectrum present, all 80 samples are right, but 65 of those are one polyethylene study. **DSC with TGA and no spectrum is still not safe to answer from**: its best guess was right on 20 of 24, with DSC alone right on 21 and TGA alone on 13. Before the change to TGA on 2027-01-01 those were 20, 21 and 16: the new model reads the whole mass curve, and the polyethylene with fillers in this set now often looks like PET to it. With a limit of its own the pair would answer five of the 24, all rightly. That is too few to trust, so the tool gives no name on that pair and prints both opinions. In version 1 it answered all 24 and was wrong on 9. No real sample triggered CONFLICT, so that path is tested on assembled cases and in the unit tests only.
 
 ## What to measure next
 

@@ -188,7 +188,7 @@ def experiment(results, seed=0, channels=("infrared", "raman", "reflectance", "d
         w = balanced_weights(o.group)
         rel[k] = float((w * (o.classes[P.argmax(1)] == o.y)).sum())
         spec = (ch.d.source + "|" + ch.d.specimen).to_numpy()
-        dev[k] = _pool(o.y, spec[o.idx], evidence(k, o.classes, P, o.top < cal.novel, q, cal.q[m]), universe)
+        dev[k] = _pool(o.y, spec[o.idx], evidence(k, o.classes, P, cal.unknown(dict(top=o.top, **getattr(o, "more", {}))), q, cal.q[m]), universe)
         if k not in channels:
             continue        # TGA has no source to set aside, so it helps to set limits and is not scored here
         t = pred[pred.known]
@@ -284,7 +284,7 @@ def real_cases(results, rel, weight, limits, universe, seed=0):
             f = Fitted(ch, ch.dev[~seen], seed) if seen.any() else whole
             r = f.raw(ch.X[i], ch.M[i], ch.z(i))
             P = cal.proba(r, m)
-            for j, e in zip(i, evidence(k, f.classes, P, r["top"] < cal.novel, q, cal.q[m])):
+            for j, e in zip(i, evidence(k, f.classes, P, cal.unknown(r), q, cal.q[m])):
                 ev.setdefault((s, ch.d.specimen.iloc[j], y[j]), {}).setdefault(k, []).append(e)
     rows = []
     for (s, spec, y), by in ev.items():

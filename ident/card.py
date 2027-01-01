@@ -168,7 +168,13 @@ def version4():
     untold = "materials it may not name: names one anyway"
     k = pd.read_csv(ROOT / "results/pred_tga_seed0.csv")
     k = k[k.known & ~k.y.str.contains("cement")]
-    out |= dict(tga_p_n=len(k), tga_p_s=P((k.search_label == k.y).mean()), tga_p_m=P((k.model_label == k.y).mean()))
+    out |= dict(tga_p_n=len(k), tga_p_s=P((k.search_label == k.y).mean()), tga_p_m=P((k.model_label == k.y).mean()), tga_l_1=P((k.place == 1).mean()), tga_l_5=P((k.place <= 5).mean()))
+    before = pd.read_csv(ROOT / "results/tga_before_after.csv")
+    new = pd.read_csv(ROOT / "results/thermal_new_laboratories.csv").fillna("")
+    whole = lambda v: "" if v == "" else int(v)
+    out |= dict(tga_change=md([(r.what, r.records, r.before, r.after) for r in before.itertuples()], ["What", "Curves", "Before", "Now"]),
+                thermal_new=md([(r.measurement, r.material, r.curves, r.sources, whole(r.first_before), whole(r.first_now), whole(r.five_now), r.named_before, r.named_now) for r in new.itertuples()],
+                               ["Measurement", "Material", "Curves", "Sources", "First before", "First now", "In the first five now", "Named before", "Named now"]))
     out |= dict(ir_old_m=P(w.old["infrared", "model"]), ir_new_m=P(w.new["infrared", "model"]), ds_old_m=P(w.old["dsc", "model"]), ds_new_m=P(w.new["dsc", "model"]), ir_list=P(w.new["infrared", "list"]), ra_list=P(w.new["raman", "list"]), ir_gain=gain("infrared"), ds_gain=gain("dsc"), ra_old_m=P(w.old["raman", "model"]), ra_new_m=P(w.new["raman", "model"]), ir_wr_old=int(w.old["infrared", "wrong names"]), ir_wr_new=int(w.new["infrared", "wrong names"]), ir_un_old=P(w.old["infrared", untold]), ir_un_new=P(w.new["infrared", untold]), ra_wr_old=int(w.old["raman", "wrong names"]), ra_wr_new=int(w.new["raman", "wrong names"]), ra_un_old=P(w.old["raman", untold]), ra_un_new=P(w.new["raman", untold]))
     fu = lambda f: next(r["by_material"] for r in json.loads((ROOT / f).read_text())["table"] if r["channels"] == "infrared + raman")
     a, b = fu("results/version6/fusion_seed0.json"), fu("results/fusion_seed0.json")

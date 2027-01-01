@@ -24,7 +24,7 @@ def examples(seed=0, channels=fusion.FUSABLE):
         o = dev_predictions(Channel(k), seed)
         cal, m = Calibration.fit(o), fusion.METHOD[k]
         P, by = softmax(getattr(o, m), getattr(cal, "t_" + m)), {}
-        P = np.where((o.top < cal.novel)[:, None], 1 / len(o.classes), P)       # a sample the channel does not recognise gives no vote
+        P = np.where(cal.unknown(dict(top=o.top, **getattr(o, "more", {})))[:, None], 1 / len(o.classes), P)       # a sample the channel does not recognise gives no vote
         for y in np.unique(o.y):
             i = np.flatnonzero(o.y == y)
             n = pd.Series(o.group[i]).value_counts()
