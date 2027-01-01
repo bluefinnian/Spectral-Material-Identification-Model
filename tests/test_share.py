@@ -52,7 +52,7 @@ def test_every_spectrum_on_the_page_comes_from_an_open_credited_source():
 
 def test_the_page_lists_what_the_model_holds_under_each_technique():
     pages = json.loads((WEB / "data/sources.json").read_text())
-    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass"]
+    assert list(pages) == ["infrared", "raman", "xrd", "dsc", "tga", "mass", "composition"]
     for c in ("infrared", "raman", "dsc", "tga"):
         assert {r["id"] for r in pages[c] if r["use"] == "Model"} == {s["id"] for s in json.loads((WEB / f"data/{c}.json").read_text())["sources"]}
     assert sum(r["n"] for r in pages["xrd"] if r["use"] == "Model") == json.loads((WEB / "data/xrd.json").read_text())["structures"]
@@ -90,3 +90,25 @@ def test_no_function_of_the_engine_replaces_another():
     import re
     names = re.findall(r"^(?:function|class) (\w+)", (WEB / "engine.js").read_text(), re.M)
     assert len(names) == len(set(names))
+
+
+def test_the_page_reads_a_composition():
+    r = _node("""const f = t => { const c = E.readComposition(t); return [c.amounts, c.unknown]; };
+      return [f('Fe 70,5, cr 18.2; Mo <0.01'), f('Fe2O3'), f('CO'), f('CU 90, iron 2'), E.byWeight({ Al: 40, O: 60 }).Al,
+        ['Fe2 O3', 'Si O2', 'Fe S2'].map(s => E.agrees(s, E.known({ Fe: null, Mn: 1 }, false))), E.agrees('Fe S2', E.known({ Fe: null }, true)), E.agrees('Fe S2', null)];""")
+    assert r[0] == [dict(Fe=70.5, Cr=18.2, Mo=0), []] and r[1] == [dict(Fe=None, O=None), []] and r[2] == [dict(C=None, O=None), []] and r[3] == [dict(Cu=90), ["iron"]]
+    assert abs(r[4] - 52.93) < .01 and r[5:] == [[True, False, True], False, True]
+
+
+def test_the_page_finds_the_same_alloy_grades_as_the_tool():
+    import random
+    from ident.grade import table, verdict
+    rng = random.Random(1); Q = []
+    for t in table().values():
+        c = {e: round(rng.uniform(lo, hi) * rng.uniform(.9, 1.1), 3) for e, (lo, hi) in t["limits"].items()}
+        Q.append(c | {t["balance"]: round(max(100 - sum(c.values()), 0), 3)} if t["balance"] else c)
+    J = _node(f"const A = new E.Alloys({(WEB / 'data/alloys.json').read_text()}); return {json.dumps(Q)}.map(c => {{ const v = A.verdict(c); return [v.answer, v.grades.map(g => [g.grade.name, g.misfit])]; }});")
+    for c, (answer, grades) in zip(Q, J):
+        v = verdict(c)
+        assert answer == v["answer"] and {g for g, _ in grades} == {g for g, _ in v["grades"]}, c
+    assert f"{len(table())} grades" in (WEB / "index.html").read_text()      # the number the page states
