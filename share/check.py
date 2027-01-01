@@ -18,7 +18,7 @@ const meta=JSON.parse(fs.readFileSync(`${dir}/${ch}.json`));
 if(ch==='mass'){(async()=>{const M=new Engine.Mass(meta,f=>{const b=fs.readFileSync(`${dir}/mass/${f}`);return b.buffer.slice(b.byteOffset,b.byteOffset+b.length)}),r=[];let t=Date.now();
  for(const q of JSON.parse(fs.readFileSync(inn))){const a=await M.identify(M.prepare(q.x,q.y),q);r.push({answer:a.answer,ranked:a.ranked.map(c=>[c.S.molecules[c.S.p.molecule[c.row]][3],c.score,c.features])})}
  fs.writeFileSync(out,JSON.stringify(r));console.error((Date.now()-t)/r.length+' ms each')})();return}
-if(ch==='alloys'){const A=new Engine.Alloys(meta);fs.writeFileSync(out,JSON.stringify(JSON.parse(fs.readFileSync(inn)).map(c=>{const v=A.verdict(c);return [v.answer,v.grades.map(g=>[g.grade.name,g.misfit])]})));return}
+if(ch==='alloys'){const A=new Engine.Alloys(meta);fs.writeFileSync(out,JSON.stringify(JSON.parse(fs.readFileSync(inn)).map(c=>{const v=A.rank(c.c,c.i,c.all);return [v.answer,v.total,v.next&&v.next.element,v.grades.slice(0,10).map(g=>[g.name,g.share??null,g.also])]})));return}
 const b=fs.readFileSync(`${dir}/${ch}.bin`),buf=b.buffer.slice(b.byteOffset,b.byteOffset+b.length);
 const E=ch==='xrd'?new Engine.Diffraction(meta,buf):ch==='dsc'||ch==='tga'?new Engine.Thermal(meta,buf):new Engine.Channel(meta,buf),r=[];let t=Date.now();
 for(const q of JSON.parse(fs.readFileSync(inn))){try{
@@ -161,19 +161,25 @@ def mass(folder, n=150, seed=1):
     return first, same, count
 
 
-def alloys(folder, n=3, seed=2):
-    """Compositions drawn around every grade's limits (SIMULATED), some with elements left out."""
-    from ident.grade import table, verdict
+def alloys(folder, n=1, seed=2):
+    """Compositions drawn around every grade's limits (SIMULATED), some with elements left out, on every kind of instrument."""
+    from ident.assay import BLIND, ERRORS
+    from ident.grade import rank, table
     rng = np.random.default_rng(seed); Q = []
-    for t in table().values():
+    for t in table("public").values():
         for k in range(n):
-            c = {e: max(rng.uniform(lo, hi) * (1 + .1 * rng.normal()), 0) for e, (lo, hi) in t["limits"].items() if rng.random() > .1 * k}
-            c[t["balance"]] = max(100 - sum(c.values()), 0); Q.append({e: round(float(v), 3) for e, v in c.items() if e == e and e})
-    J = node(folder, "alloys", Q); same = 0
-    for c, (answer, grades) in zip(Q, J):
-        v = verdict(c); a, b = dict(v["grades"]), dict(grades)
-        same += v["answer"] == answer and a.keys() == b.keys() and all(abs(a[g] - b[g]) < .011 for g in a)
-    print("alloys", len(Q), "compositions;", same, "same answer, grades and misfit")
+            c = {e: max(rng.uniform(lo, hi) * (1 + .05 * rng.normal()), 0) for e, (lo, hi) in t["limits"].items() if rng.random() > .1}
+            if t["balance"]:
+                c[t["balance"]] = max(100 - sum(c.values()), 0)
+            i = str(rng.choice(list(ERRORS)))       # what it can't see is left out: the page takes such a value as measured another way
+            Q.append(dict(c={e: round(float(v), 3) for e, v in c.items() if i == "unknown" or e not in BLIND[i]}, i=i, all=bool(rng.random() < .5)))
+    J = node(folder, "alloys", Q); same = place = steps = 0; far = 0.
+    for q, (answer, total, step, grades) in zip(Q, J):
+        v = rank(q["c"], q["i"], None if q["all"] else set(q["c"]), more="public"); a = {g["name"]: g for g in v["grades"]}
+        same += v["answer"] == answer and v["total"] == total
+        place += [g[0] for g in grades][:1] == [g["name"] for g in v["grades"]][:1]; steps += (v["next"] or {}).get("element") == step
+        far = max([far] + [abs(a[g]["share"] - s) for g, s, _ in grades if g in a and s is not None])
+    print("alloys", len(Q), "compositions;", same, "same answer and count;", place, "same first grade;", steps, "same next test; largest difference in share", round(far, 4))
     return same, len(Q)
 
 

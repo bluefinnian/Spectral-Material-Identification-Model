@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Material identifier</title>
-<meta name="claude:search" content="A tool that identifies a material from infrared, Raman, powder X-ray diffraction, DSC, TGA or mass spectrometry files, or an alloy grade from its composition. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
+<meta name="claude:search" content="A tool that identifies a material from infrared, Raman, powder X-ray diffraction, DSC, TGA or mass spectrometry files, or an alloy grade from its composition or an XRF result table. Slots for each measurement sit above a mirror plot of the sample and its closest reference, with ranked candidates beside it. Separate sections hold the method, every data source by technique and a performance report. Also called a spectral library search or spectrum matcher.">
 <meta name="viewport" content="width=device-width">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -41,7 +41,8 @@
   <div class="split"><h3>Results</h3><dl>
     <dt>Identified</dt><dd>One material meets every condition for a name.</dd>
     <dt>Shortlist</dt><dd>Several candidates remain, in order. Add a measurement or the composition to narrow them.</dd>
-    <dt>Fits</dt><dd>The composition lies within a grade's published limits, allowing for measuring error. It may also be a near twin. σ counts measuring errors outside the limits.</dd>
+    <dt>Fits</dt><dd>The composition lies within a grade's published limits, allowing for the instrument's error. It may also be a near twin.</dd>
+    <dt>Share</dt><dd>How the listed grades compare with each other. Common grades count more. It says nothing about grades outside the table.</dd>
     <dt>Conflict</dt><dd>Infrared and Raman point to different materials. Check that both are the same sample.</dd>
     <dt>Probability</dt><dd>For the materials the network was taught, mostly plastics. It includes the library search.</dd>
     <dt>Likeness</dt><dd>For everything else on file, mostly minerals. 1.00 is an identical curve. Likeness alone never gives a name.</dd>
@@ -57,7 +58,8 @@
     <dt>DSC</dt><dd>Temperature and heat flow, heating or cooling. From a heat, cool, heat file the last heating is used.</dd>
     <dt>TGA</dt><dd>Temperature and mass, from below 100 to above 500 °C.</dd>
     <dt>Mass spectrum</dt><dd>A peak list of m/z and intensity, or an MGF, MSP or MassBank file. MS/MS needs the precursor m/z.</dd>
-    <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
+    <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Or a result table from XRF, LIBS, spark emission or EDS, as CSV, text or Excel. Raw spectra of these are not read. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
+    <dt>Instrument</dt><dd>Sets the measuring error and the elements that cannot be seen, such as carbon by XRF. The errors for EDS and ICP are assumptions.</dd>
     <dt>Nothing else</dt><dd>Choose it when the list is complete. Any element not listed then counts as absent.</dd>
     <dt>Privacy</dt><dd>Files are processed in this browser and are never uploaded.</dd>
   </dl></div>
@@ -70,7 +72,7 @@
     <dt>TGA alone</dt><dd>Reliable for hydrated cement. Ceramics and carbons that lose little mass can be named cement.</dd>
     <dt>Molecules</dt><dd>Only molecules on file can be found. Isomers are the most common mistake. The GC-MS library is small.</dd>
     <dt>Plastics by XRD</dt><dd>Polyethylene is the only plastic in the pattern library.</dd>
-    <dt>Alloy grades</dt><dd>218 grades. The sample may be one that is not in the table. Composition does not show heat treatment.</dd>
+    <dt>Alloy grades</dt><dd>693 grades, mostly steels. The sample may be one that is not in the table. Composition does not show heat treatment.</dd>
     <dt>Out of scope</dt><dd>Food, tissue and finished drug products. This is not a certified test method.</dd>
   </dl></div>
 </main>
@@ -95,7 +97,7 @@
   <p class="note">Pairs were assembled from different specimens of the same material, scored with one measurement and then with both.</p>
   <h3 class="sub">Alloy grades by composition</h3>
   <table class="stack" id="grades"></table>
-  <p class="note" id="alone"></p>
+  <p class="note">The measured alloys are not an unseen test: they helped to set the error ranges and the allowance for small residuals. The simulated compositions are drawn within the limits of each grade.</p>
   <h3 class="sub">Materials not in the model</h3>
   <table class="stack" id="strange"></table>
   <h3 class="sub">By material, right one first</h3>
