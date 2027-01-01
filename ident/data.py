@@ -67,7 +67,7 @@ def pool(name):
 @functools.lru_cache
 def _soft():
     c = pd.read_csv(ROOT / "data/classes.csv")
-    return set(c["class"][c.group == "soft materials"]) | {"SBR", "NBR", "EPDM"}
+    return set(c["class"][c.group.isin(["soft materials", "biology"])]) | {"SBR", "NBR", "EPDM"}
 
 
 def grades():
