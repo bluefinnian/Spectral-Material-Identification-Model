@@ -32,6 +32,9 @@ PUBLISHER = {
 TESTED = dict(id="rodare_957", authors="Seidel, Peter", title="Data for: Comparison of Elemental Analysis Techniques for the Characterization of Commercial Alloys", url="https://doi.org/10.14278/rodare.957", licence="CC-BY-4.0", n=41, use="Testing and example", why="")
 PAPERS = dict(id="zenodo_24231683", authors="Taniushkina, Daria; Kozhukhov, Alexander; Savelyeva, Sofya; Kovalchuk, Maria; Veretennikov, Dmitrii; Zazulin, Konstantin; Kuzin, Mikhail; Sultimov, Roman; Volkov, Aleksandr; Maximov, Yury", title="Steel process–property dataset: composition, heat treatment and mechanical properties of steel material states", url="https://doi.org/10.5281/zenodo.24231683", licence="CC-BY-4.0", n=35, use="Testing", why="")
 
+EDS = [dict(id="xraylib", authors="Golosio, Bruno; Brunetti, Antonio; Sanchez del Rio, Manuel; Schoonjans, Tom; Ikonen, Teemu", title="xraylib: X-ray line energies, yields and absorption, for raw EDS spectra", url="https://github.com/tschoonj/xraylib", licence="BSD-3-Clause", n=44, use="Model", why=""),
+       dict(id="eds_nist", authors="National Institute of Standards and Technology", title="Measured EDS spectra of reference materials", url="https://data.nist.gov/od/id/mds2-3244", licence="US public domain", n=224, use="Testing", why="")]
+
 
 def publisher(url):
     return PUBLISHER[max((k for k in PUBLISHER if url.split("//")[1].startswith(k)), key=len)]
@@ -57,7 +60,7 @@ def sources():
     for u, g in rows.items():
         who, what = publisher(u)
         out.append(dict(id=u, authors=who, title=what + (f": {', '.join(g)}" if len(g) <= 2 else ""), url=u, licence="CC-BY-4.0" if "laxcon" in u else "Published limits, cited", n=len(g), use="Model", why=""))
-    return out + [TESTED, PAPERS]
+    return out + [TESTED, PAPERS, *EDS]
 
 
 def main(out):

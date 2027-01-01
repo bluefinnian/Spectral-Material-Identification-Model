@@ -716,6 +716,16 @@
    "then": 0.9844
   }
  },
+ "eds": {
+  "spectra": 224,
+  "materials": 156,
+  "elements": 259,
+  "sure": 0.8378,
+  "sure_or_maybe": 0.9421,
+  "false_sure": 0.0357,
+  "same": 228,
+  "compared": 235
+ },
  "form": {
   "rotation": {
    "cases": 49,
