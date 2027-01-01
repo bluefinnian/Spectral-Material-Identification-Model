@@ -42,39 +42,49 @@ const fused = () => loaded.together ||= fetch('data/together.json').then(r => r.
 // ------------------------------------------------ files in
 function add(text, name, technique) {
   let k = technique || E.sniff(text, name);
-  const t = k === 'mass' ? E.readPeaks(text, name) : HEAT.includes(k) ? E.readThermal(text, k, name) : E.readText(text, name); k ||= E.guess(t.x, t.header, name);
+  const t = k === 'mass' ? E.readPeaks(text, name) : E.thin(HEAT.includes(k) ? E.readThermal(text, k, name) : E.readText(text, name)); k ||= E.guess(t.x, t.header, name);
   items = items.filter(i => i.k !== k); items.push({ name, text, k, x: t.x, y: t.y, kind: 'auto', wave: 1.54184, exo: 'auto', ei: !!t.ei && !t.precursor, precursor: t.precursor || null, negative: !!t.negative, rough: !!t.rough, many: t.many || 1 }); shown = k; picked = null;
 }
+/** Counts what makes unfinished loading pointless: an example gives way to anything newer, dropped files only to an example or Clear all. */
+let load = 0, reset = 0, loading = false;
+const decode = b => { try { return new TextDecoder('utf-8', { fatal: true }).decode(b); } catch { const t = new TextDecoder().decode(b), w = new TextDecoder('windows-1252').decode(b); return /[\x00-\x08\x0e-\x1f]/.test(w.slice(0, 4000)) ? t : w; } };
 async function take(files, k) {
-  const was = { items, example, made, shown }, bad = [];
+  const was = { items, example, made, shown }, bad = [], half = loading, from = reset; load++; loading = false;
   if (example !== null) { items = []; example = null; made = blank(); }
   for (const f of files) try {
     const b = new Uint8Array(await f.arrayBuffer()), le = b[0] === 255 && b[1] === 254, be = b[0] === 254 && b[1] === 255;
-    const book = E.workbook(b), t = book ? '' : new TextDecoder(le ? 'utf-16le' : be ? 'utf-16be' : 'utf-8').decode(b), to = files.length === 1 ? k : null;
+    if (from !== reset) return;
+    const book = E.workbook(b), t = book ? '' : le || be ? new TextDecoder(le ? 'utf-16le' : 'utf-16be').decode(b) : decode(b), to = files.length === 1 ? k : null;
     if ((book && to && to !== 'composition') || (b[0] === 208 && b[1] === 207)) throw Error(book ? 'Excel files are read only as compositions. Save the curve as CSV.' : 'This is an old Excel file. Save it as .xlsx or CSV.');
     if (to === 'composition' || book || (!to && E.assayed(t))) await table(t, book ? b : null, f.name); else add(t, f.name, to);
   } catch (e) { bad.push(`${f.name}: ${e.message}`); }
-  if (files.length === bad.length) ({ items, example, made, shown } = was); else await run();
+  if (from !== reset) return;
+  if (files.length === bad.length) { ({ items, example, made, shown } = was); if (half) await show(example); } else await run();
   if (bad.length) fail(bad.join(' '));
 }
 async function show(i) {
-  items = []; example = i; made = blank();
-  for (const [f, k] of EXAMPLES[i].files) if (k === 'composition') await table(await fetch(f).then(r => r.text()), null, f.split('/').pop()); else add(await fetch(f).then(r => r.text()), f.split('/').pop(), k);
-  shown = items[0]?.k || 'composition'; await run();
+  const me = ++load; reset++; turn++; loading = true; items = []; example = i; made = blank();
+  const got = await Promise.all(EXAMPLES[i].files.map(([f]) => fetch(f).then(r => { if (!r.ok) throw Error('The example did not load.'); return r.text(); }))); if (me !== load) return; loading = false;
+  for (const [n, [f, k]] of EXAMPLES[i].files.entries()) if (k === 'composition') await table(got[n], null, f.split('/').pop()); else add(got[n], f.split('/').pop(), k);
+  if (me !== load) return; shown = items[0]?.k || 'composition'; await run();
 }
 const blank = () => ({ text: '', unit: 'wt', whole: false, auto: false, instrument: 'unknown', none: [], file: '', samples: null, pick: 0 });
 /** A sample of a result table, put into the box. What the instrument looked for and did not find is kept beside it. */
 function sample(n) { const q = made.samples[n], a = Object.entries(q.composition).sort((x, y) => y[1] - x[1]); Object.assign(made, { pick: n, unit: 'wt', whole: false, auto: false, text: a.filter(v => v[1] > 0).map(([e, v]) => `${e} ${+v.toPrecision(4)}`).join(', '), none: a.filter(v => !(v[1] > 0)).map(v => v[0]) }); }
 async function table(text, book, name) { const t = await E.readAssay(text, book); made = { ...blank(), file: name, samples: t.samples, instrument: t.instrument }; sample(0); shown = 'composition'; picked = null; }
 function fail(m) { $('error').textContent = m; $('error').hidden = !m; }
-function empty() { turn++; out = picked = example = shown = null; items = []; made = blank(); fail(''); draw(); $('answer').innerHTML = '<p class="state">Ready</p><h2>Add a measurement</h2>'; }
+function empty() { turn++; load++; reset++; loading = false; out = picked = example = shown = null; items = []; made = blank(); fail(''); draw(); $('answer').innerHTML = '<p class="state">Ready</p><h2>Add a measurement</h2>'; }
 
 // ------------------------------------------------ the answer
 let turn = 0; made = blank();
 async function run() {
+  const mine = turn + 1;
+  try { await work(); } catch (e) { console.warn(e); if (mine !== turn) return; out = picked = null; draw(); $('answer').innerHTML = '<p class="state">Not read</p><h2>No result</h2>'; fail('This could not be compared.'); }
+}
+async function work() {
   const me = ++turn; fail(''); draw();
   $('answer').innerHTML = '<p class="state" id="got">Comparing</p><i class="m" id="prog"></i>';
-  if (made.text.trim()) try { await alloys(); if (me !== turn) return; } catch (e) { fail(e.message); return; }
+  if (made.text.trim()) try { await alloys(); if (me !== turn) return; } catch (e) { if (me !== turn) return; out = picked = null; draw(); $('answer').innerHTML = '<p class="state">Not read</p><h2>No result</h2>'; fail(e.message); return; }
   const r = {}, c = contents(), o = { elements: c.known };
   if (c.error) fail(c.error);
   for (const i of items) try {
@@ -83,7 +93,7 @@ async function run() {
     i.lib = L;
   } catch (e) { i.q = null; fail(`${LABEL[i.k]}: ${e.message}`); }
   if (me !== turn) return;
-  if (c.numbers && !c.error) try { r.composition = (await alloys()).rank(c.amounts, made.instrument, made.whole); if (me !== turn) return; } catch (e) { fail(e.message); }
+  if (c.numbers && !c.error) try { r.composition = (await alloys()).rank(c.amounts, made.instrument, made.whole, c.listed); if (me !== turn) return; } catch (e) { fail(e.message); }
   if (!items.length && !r.composition) { out = picked = null; draw(); $('answer').innerHTML = '<p class="state">Ready</p><h2>Add a measurement or amounts</h2>'; return; }
   if (!items.some(i => i.k === shown) && !(shown === 'composition' && r.composition)) shown = items[0]?.k || 'composition';
   const a = r.infrared, b = r.raman; let f = null;
@@ -92,10 +102,11 @@ async function run() {
 }
 /** The composition box, read: amounts in weight %, and what the other techniques may take from it. */
 function contents() {
-  const { amounts: a, unknown } = E.readComposition(made.text), A = meta.alloyTable?.m; for (const e of made.none) if (!(e in a)) a[e] = 0;
+  const { amounts: a, unknown, wrong } = E.readComposition(made.text), A = meta.alloyTable?.m, none = made.text.trim() && !made.file && !Object.keys(a).length; for (const e of made.none) if (!(e in a)) a[e] = 0;
+  const own = made.samples?.[made.pick].composition || {}, listed = Object.keys(own).filter(e => +own[e].toPrecision(4) === a[e]);      // values still as the file gave them
   const v = Object.values(a).filter(q => q !== null), total = v.reduce((x, y) => x + y, 0);
-  const error = unknown.length ? `Not an element: ${unknown.slice(0, 3).join(', ')}` : total > 105 ? `The amounts add up to ${total.toFixed(0)} %` : '', amounts = made.unit === 'at' ? E.byWeight(a) : a;
-  return { amounts, total, error, numbers: v.some(q => q > 0), known: E.known(amounts, made.whole, made.instrument === 'unknown' ? [] : A?.blind[made.instrument]) };
+  const error = unknown.length ? `Not an element: ${unknown.slice(0, 3).join(', ')}` : wrong.length ? wrong.slice(0, 3).join(', ') : none ? 'No element symbol was found' : E.fault(a), amounts = made.unit === 'at' ? E.byWeight(a) : a;
+  return { amounts, listed, total, error, numbers: v.some(q => q > 0), known: E.known(amounts, made.whole, made.instrument === 'unknown' ? [] : A?.blind[made.instrument]) };
 }
 const tidy = n => { const t = String(n).replace(/\s*\[IIN-based.*$/i, '').trim() || n; return /^[A-Z][A-Z -]{5,}$/.test(t) ? t[0] + t.slice(1).toLowerCase() : t; };
 const cap = s => s[0].toUpperCase() + s.slice(1);
@@ -114,7 +125,7 @@ function decide(r, f, c) {
     if (other) d.why += ` Thermal analysis says ${nice(other)}.`;
   } else {
     d = { r, next: '' }; const h = HEAT.map(k => r[k]).filter(Boolean), sure = h.find(q => q.answer), say = (state, head, why) => Object.assign(d, { state, head, why });
-    if (!m && !h.length) return alloy(d, g0, grade);
+    if (!m && !h.length && g0) return alloy(d, g0, grade);
     if (m?.missing) { say('Precursor needed', 'Enter the precursor m/z', ''); d.next = ''; }
     else if (m?.answer) say('Identified', cap(tidy(m.answer)), `Best of ${m.compared} ${m.compared === 1 ? 'molecule' : 'molecules'} with this precursor mass.`);
     else if (sure) say('Identified', nice(sure.answer), 'Trained model and library search agree.');
@@ -134,6 +145,7 @@ function alloy(d, v, lists) {
   if (v.answer === 'fits') say(n === 1 ? 'Fits one grade' : 'Shortlist', n === 1 ? one.name : `${n} grades fit`, n === 1 ? 'Or a near twin that is not in the table.' : 'Likeliest first. The sample may also be a near twin that is not in the table.');
   else if (v.answer === 'close to') say('No grade fits', `Closest: ${one.name}`, 'Outside the limits of every grade in the table.');
   else say('No match', 'No grade is near', `The table holds ${meta.grades} alloy grades. The sample may be another.`);
+  if (v.missing) d.why += ` ${v.missing.toFixed(0)} % of the sample is not accounted for.`;
   if (v.iron) d.why += ' The shape of the graphite decides between grey, ductile and compacted iron.';
   if (q?.element) d.next = `Next: measure ${N[q.element] || q.element} ${q.how}. ${q.two.map(t => `${t.name}: ${t.limits[0] ? `${t.limits[0]} to` : 'up to'} ${t.limits[1]} %`).join('. ')}.`;
   else if (q) d.next = 'Next: the certificate or a hardness test. Composition cannot separate these grades.';
@@ -193,7 +205,7 @@ function slots() {
     return `<div class="slot${k === 'mass' ? ' two' : ''}${k === shown ? ' on' : ''}" data-k="${k}"><h3>${LABEL[k]}</h3><button class="drop" id="drop-${k}" aria-label="Remove ${LABEL[k]} file">×</button><p>${esc(i.name)}</p><div>${set}${items.length > 1 || graded ? `<button class="view" id="view-${k}" aria-pressed="${k === shown}">View</button>` : ''}</div></div>`;
   };
   const c = contents(), given = Object.entries(c.amounts).filter(([, v]) => v !== 0);
-  $('slots').innerHTML = KINDS.map(box).join('') + `<div class="slot wide${shown === 'composition' && graded ? ' on' : ''}" data-k="composition"><label for="elements">Composition</label><input id="elements" placeholder="Fe 70, Cr 18, Ni 8   or   Fe, O, S" autocomplete="off" spellcheck="false" value="${esc(made.text)}"><div>${made.samples?.length > 1 ? `<select id="sample" aria-label="Sample">${opt(made.samples.slice(0, 500).map((q, n) => [n, esc(q.name || `Sample ${n + 1}`)]), made.pick)}</select>` : ''}<select id="instrument" aria-label="Instrument">${opt(INSTRUMENTS, made.instrument)}</select><select id="unit" aria-label="Unit">${opt([['wt', 'Weight %'], ['at', 'Atomic %']], made.unit)}</select><select id="whole" aria-label="Other elements">${opt([[false, 'Others possible'], [true, 'Nothing else']], made.whole)}</select>${made.file ? '<button class="off" id="drop-composition">Remove file</button>' : '<button class="choose" id="choose-composition">Choose file</button>'}${graded && items.length ? `<button class="view" id="view-composition" aria-pressed="${shown === 'composition'}">View</button>` : ''}</div><p id="given">${esc(made.file ? `${made.file}${made.samples[made.pick].readings > 1 ? `, mean of ${made.samples[made.pick].readings} readings` : ''}. ${made.none.length ? `Not found: ${made.none.join(', ')}.` : ''}` : given.length ? given.map(([e, v]) => v === null ? e : `${e} ${+v.toFixed(3)} %`).join(', ') + (made.unit === 'at' && c.numbers ? ' by weight' : '') : 'Optional. Elements you are sure of, with amounts if known.')}</p></div>`;
+  $('slots').innerHTML = KINDS.map(box).join('') + `<div class="slot wide${shown === 'composition' && graded ? ' on' : ''}" data-k="composition"><label for="elements">Composition</label><input id="elements" placeholder="Fe 70, Cr 18, Ni 8   or   Fe, O, S" autocomplete="off" spellcheck="false" value="${esc(made.text)}"><div>${made.samples?.length > 1 ? `<select id="sample" aria-label="Sample">${opt(made.samples.slice(0, 500).map((q, n) => [n, esc(q.name || `Sample ${n + 1}`)]), made.pick)}</select>` : ''}<select id="instrument" aria-label="Instrument">${opt(INSTRUMENTS, made.instrument)}</select><select id="unit" aria-label="Unit">${opt([['wt', 'Weight %'], ['at', 'Atomic %']], made.unit)}</select><select id="whole" aria-label="Other elements">${opt([[false, 'Others possible'], [true, 'Nothing else']], made.whole)}</select>${made.file ? '<button class="off" id="drop-composition">Remove file</button>' : '<button class="choose" id="choose-composition">Choose file</button>'}${graded && items.length ? `<button class="view" id="view-composition" aria-pressed="${shown === 'composition'}">View</button>` : ''}</div><p id="given">${esc(made.file ? `${made.file}${made.samples[made.pick].readings > 1 ? `, mean of ${made.samples[made.pick].readings} readings` : ''}. ${made.none.length ? `Not found: ${made.none.join(', ')}.` : ''}` : given.length ? given.map(([e, v]) => v === null ? e : `${e} ${v < .001 ? v.toPrecision(1) : +v.toFixed(3)} %`).join(', ') + (made.unit === 'at' && c.numbers ? ' by weight' : '') : 'Optional. Elements you are sure of, with amounts if known.')}</p></div>`;
   $('slots').querySelectorAll('.slot[data-k]').forEach(b => {
     const k = b.dataset.k, i = items.find(q => q.k === k), on = (c, e, f) => { const q = b.querySelector('.' + c); if (q) q[e] = f; };
     on('choose', 'onclick', () => { want = k; $('file').click(); }); on('kind', 'onchange', e => { i.kind = e.target.value; run(); }); on('wave', 'onchange', e => { i.wave = +e.target.value; run(); });
