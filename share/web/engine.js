@@ -630,36 +630,167 @@ function readComposition(text) {
 function byWeight(a) {
   const k = Object.keys(a).filter(e => a[e] !== null), total = sum(k.map(e => a[e])), w = k.map(e => a[e] * WEIGHT[SYMBOLS.indexOf(e)]), n = sum(w), o = { ...a }; k.forEach((e, i) => { o[e] = n ? w[i] / n * total : 0; }); return o;
 }
-/** What the other techniques may use. need: surely there, so a phase or molecule must hold it (no amount given, or at least 5 %). only: everything there, when the list is complete. */
-function known(amounts, complete) {
+/** What the other techniques may use. need: surely there, so a phase or molecule must hold it (no amount given, or at least 5 %). only: everything there, when the list is complete; what the instrument can't see (unseen) stays possible. */
+function known(amounts, complete, unseen = []) {
   const there = Object.keys(amounts).filter(e => amounts[e] !== 0 && e !== 'H' && e !== 'D'), need = new Set(there.filter(e => amounts[e] === null || amounts[e] >= 5));
-  return there.length ? { need, only: complete ? new Set(there) : null } : null;
+  return there.length ? { need, only: complete ? new Set([...there, ...unseen]) : null } : null;
 }
 /** Can a substance of this formula be in the sample? Hydrogen is never asked for, and carbon and oxygen are never ruled out where `free` says so: many methods don't see them. */
 function agrees(formula, c, free = '') { if (!c || !formula) return true; const f = elementsOf(formula); return [...c.need].every(e => f.has(e)) && (!c.only || [...f].every(e => e === 'H' || e === 'D' || free.includes(e) || c.only.has(e))); }
+/** The normal distribution, from the erfc of Numerical Recipes: good to 1e-7. */
+function phi(x) { const z = Math.abs(x) / Math.SQRT2, t = 1 / (1 + z / 2), e = t * Math.exp(-z * z - 1.26551223 + t * (1.00002368 + t * (.37409196 + t * (.09678418 + t * (-.18628806 + t * (.27886807 + t * (-1.13520398 + t * (1.48851587 + t * (-.82215223 + t * .17087277))))))))); return x >= 0 ? 1 - e / 2 : e / 2; }
+const TESTS = { C: 'by spark emission or a combustion analyser', S: 'by spark emission or a combustion analyser', N: 'by inert gas fusion or spark emission', O: 'by inert gas fusion', H: 'by inert gas fusion' };
 class Alloys {
-  constructor(m) { this.m = m; this.minor = new Set(m.minor); }
+  constructor(m) { this.m = m; this.minor = new Set(m.minor); this.every = new Set(m.grades.flatMap(g => Object.keys(g.limits))); this.light = new Set(m.light); m.grades.forEach(g => { g.ids = new Set(g.ids); }); }
   /** The limits of one grade for element e, with the allowance for what its sheet doesn't list. */
   limit(g, e) { return g.limits[e] || [0, this.m.residual[g.family]?.[e] ?? (this.minor.has(e) ? .05 : .15)]; }
-  /** grade.py's grades(): misfit is the root sum square of the distance outside the limits, in units of the measuring error. complete: an element not given counts as zero. */
-  grades(c, complete = true, most = 3) {
-    const { rel, floor } = this.m, r = [];
-    for (const g of this.m.grades) {
-      let s = 0, bar = false;
-      for (const e of new Set([...Object.keys(c), ...Object.keys(g.limits)])) {
-        if (e === g.balance) continue;
-        if (c[e] === null) { bar ||= !this.minor.has(e) && this.limit(g, e)[1] <= .15; continue; }
-        if (c[e] === undefined && (!complete || this.minor.has(e))) continue;
-        const v = c[e] || 0, [lo, hi] = this.limit(g, e); s += (Math.max(lo - v, v - hi, 0) / (rel * Math.max(v, lo) + floor)) ** 2;
-      }
-      const misfit = Math.round(Math.sqrt(s) * 100) / 100; if (!bar && misfit < most) r.push({ grade: g, misfit });
+  /** assay.py's tolerance(): wt % an instrument may be off at value v. A value for an element this instrument can't see, such as carbon beside an XRF table, came from a better method, and is taken as such. */
+  tolerance(instrument) { const [r, f, cap, rl, fl] = this.m.errors[instrument], blind = new Set(instrument === 'unknown' || instrument === 'spark emission' ? [] : this.m.blind[instrument]), other = blind.size ? this.tolerance('spark emission') : null; return (e, v) => blind.has(e) ? other(e, v) : this.light.has(e) ? Math.min(rl * v, rl > .3 ? Math.max(cap, 2) : cap) + fl : Math.min(r * v, cap) + f; }
+  /** Every element that counts, with how far it lies outside the limits in units of the error. */
+  *off(c, g, tol, hidden) {
+    for (const e of new Set([...Object.keys(c), ...Object.keys(g.limits)])) {
+      if (e === g.balance || (c[e] === undefined && hidden.has(e))) continue;
+      const v = c[e] || 0, [lo, hi] = this.limit(g, e); yield [e, v, lo, hi, Math.max(lo - v, v - hi, 0) / tol(e, Math.max(v, lo))];
     }
-    return r.sort((a, b) => a.misfit - b.misfit);
   }
-  verdict(c, complete = true) {
-    const r = this.grades(c, complete), fit = r.filter(q => q.misfit <= 1), steel = fit.some(q => /steel$|^stainless$/.test(q.grade.family)), iron = (c.Fe > 50 && c.C > 2.5 && (c.Cr || 0) < 10) || fit.some(q => q.grade.family.endsWith(' iron'));
-    return { answer: fit.length ? 'fits' : r.length ? 'close to' : 'none', grades: fit.length ? fit : r.slice(0, 1), carbon: steel && (c.C === undefined || c.C === null), iron };
+  misfit(c, g, tol, hidden) { let s = 0; for (const q of this.off(c, g, tol, hidden)) s += q[4] ** 2; return Math.sqrt(s); }
+  /** grade.py's rank(). given: {Fe: 70, Ni: null}; null is there, amount unknown. complete: what isn't given is absent, unless the instrument can't see it; otherwise it is unknown. */
+  rank(given, instrument = 'unknown', complete = true) {
+    const c = Object.fromEntries(Object.entries(given).filter(([, v]) => v !== null)), some = Object.keys(given).filter(e => given[e] === null && !this.minor.has(e)), blind = new Set(this.m.blind[instrument]);
+    const tol = this.tolerance(instrument), see = e => e in c || (complete && !blind.has(e) && given[e] !== null), hidden = new Set([...this.every].filter(e => !see(e)));
+    const all = this.m.grades.filter(g => some.every(e => e === g.balance || this.limit(g, e)[1] > .15)).map(g => ({ g, m: this.misfit(c, g, tol, hidden) })), fit = all.filter(q => q.m <= 1).map(q => q.g);
+    const meet = (a, b) => [...a].some(n => b.has(n));
+    if (!fit.length) {
+      const out = [];
+      for (const { g } of all.filter(q => q.m < 3).sort((a, b) => a.m - b.m)) {
+        const home = out.find(q => meet(q.ids, g.ids)); if (home) { home.also.push(g.name); continue; }
+        out.push({ name: g.name, also: [], grade: g, ids: g.ids, off: [...this.off(c, g, tol, hidden)].filter(q => q[4] > .5).sort((a, b) => b[4] - a[4]).map(([e, v, lo, hi]) => ({ e, v, lo, hi, listed: e in g.limits })) });
+      }
+      return { answer: out.length ? 'close to' : 'none', grades: out.slice(0, 3), next: null, total: 0 };
+    }
+    const use = new Set([...Object.keys(c), ...fit.flatMap(g => Object.keys(g.limits))].filter(see));
+    const L = fit.map(g => {
+      let s = g.common ? LN(10) : g.inactive ? -LN(10) : 0;
+      for (const e of use) if (e !== g.balance) { const v = c[e] || 0, [lo, hi] = this.limit(g, e), d = tol(e, v) / 2; s += LN(Math.max((phi((hi - v) / d) - phi((lo - v) / d)) / Math.max(hi - lo, .01), 1e-9)); }
+      return s;
+    }), most = Math.max(...L), w = L.map(s => Math.exp(s - most)), z = sum(w), groups = [];
+    for (const i of argsort(w, true)) {
+      const g = fit[i], home = groups.find(q => meet(q.ids, g.ids));
+      if (home) { home.also.push(g.name); home.ids = new Set([...home.ids, ...g.ids]); home.share += w[i] / z; } else groups.push({ name: g.name, also: [], grade: g, share: w[i] / z, ids: g.ids });
+    }
+    groups.sort((a, b) => b.share - a.share);
+    const iron = (c.Fe > 50 && c.C > 2.5 && (c.Cr || 0) < 10) || fit.some(g => g.family.endsWith(' iron'));
+    return { answer: 'fits', grades: groups, next: this.next(groups, c, tol, see), total: groups.length, iron };
   }
+  /** The element whose better measurement would tell the listed grades apart most often. */
+  next(groups, c, tol, see) {
+    const q = groups.slice(0, 12), fine = this.tolerance('spark emission'); let best = null, gain = .1; if (q.length < 2) return null;
+    for (const e of [...new Set(q.flatMap(a => Object.keys(a.grade.limits)))].sort()) {
+      if (see(e) && tol(e, c[e] || 0) <= 1.5 * fine(e, c[e] || 0)) continue;
+      let n = 0, total = 0;
+      for (let i = 0; i < q.length; i++) for (let j = 0; j < i; j++) {
+        const x = q[i].grade, y = q[j].grade, w = q[i].share * q[j].share; total += w; if (e === x.balance || e === y.balance || (!(e in x.limits) && !(e in y.limits))) continue;
+        let [a, b] = this.limit(x, e), [r, s] = this.limit(y, e); const d = fine(e, Math.max(a, r));
+        if (see(e)) { const v = c[e] || 0, k = tol(e, v); a = Math.max(a, v - k); r = Math.max(r, v - k); b = Math.max(Math.min(b, v + k), a); s = Math.max(Math.min(s, v + k), r); }
+        n += w * Math.max(1 - Math.max(Math.min(b, s) - Math.max(a, r) + d, 0) / Math.max(b - a + d, s - r + d, 1e-6), 0);
+      }
+      n /= Math.max(total, 1e-12); if (n >= gain && (!best || n > gain)) { best = e; gain = n; }
+    }
+    return { element: best, how: best && (TESTS[best] || 'by spark emission or ICP'), two: best ? q.filter(a => best in a.grade.limits).slice(0, 3).map(a => ({ name: a.name, limits: this.limit(a.grade, best) })) : [] };
+  }
+}
+
+// ---------------------------------------------------------------- result tables of instruments: ident/assay.py
+const ELEMENT = /^\s*([A-Z][a-z]?)(?:\s*(?:K|L|M)(?:[aα]1?)?)?\s*[([]?\s*(wt\.?\s*%|%|ppm|mass\s*%)?\s*[)\]]?\s*(err(?:or)?|\+\/-|±|sd|std|[123]\s*(?:σ|sigma))?\s*\.?$/i;
+function heading(cell) { const m = String(cell).match(ELEMENT); return m && ASSAYED.has(m[1]) ? { e: m[1], ppm: (m[2] || '').toLowerCase() === 'ppm', error: !!m[3] } : null; }
+const ASSAYED = new Set(SYMBOLS.filter(e => !['He', 'Ne', 'Ar', 'Kr', 'Xe', 'Rn', 'Tc', 'Pm', 'Po', 'At', 'Fr', 'Ra', 'Ac', 'Pa', 'D', 'I', 'Eu', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb', 'Lu'].includes(e)));
+function heads(row) { const h = new Map(); row.forEach((c, i) => { const q = heading(c); if (q) h.set(i, q); }); return new Set([...h.values()].filter(q => !q.error).map(q => q.e)).size >= 3 ? h : null; }
+/** A cell as a number; 0 when the instrument looked and found nothing; null when it says nothing. */
+function reading(c) {
+  let s = String(c).replace(/ /g, '').trim(); if (/^(<|n\.?d\.?$|lod$|bdl$)/i.test(s)) return 0; if (/^[-+]?\d+,\d+(e[-+]?\d+)?$/i.test(s)) s = s.replace(',', '.');
+  return /^[-+]?(\d+\.?\d*|\.\d+)(e[-+]?\d+)?$/i.test(s) && Math.abs(+s) < 1e7 ? +s : null;
+}
+function cells(text, d) {
+  const rows = [[]]; let c = '', quoted = false;
+  for (let i = 0; i < text.length; i++) { const k = text[i]; if (quoted) { if (k !== '"') c += k; else if (text[i + 1] === '"') { c += k; i++; } else quoted = false; } else if (k === '"' && !c) quoted = true; else if (k === d) { rows[rows.length - 1].push(c); c = ''; } else if (k === '\n') { rows[rows.length - 1].push(c); c = ''; rows.push([]); } else c += k; }
+  rows[rows.length - 1].push(c); return rows.map(r => r.length === 1 && !r[0] ? [] : r);
+}
+function delimited(text) {
+  const t = text.replace(/\r\n?/g, '\n'), wideRows = r => r.filter(q => q.length > 2).length, named = r => r.filter(heads).length; let best = null;
+  for (const d of '\t;,') { const r = cells(t, d); if (!best || wideRows(r) > wideRows(best)) best = r; }
+  const loose = t.split('\n').map(l => l.trim().split(/\s+/)); return named(loose) > named(best) ? loose : best;
+}
+/** The sheets of an .xlsx file, as rows of text. Only stored values are read: no formulas, links or macros. */
+async function sheets(bytes) {
+  const v = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength), files = new Map(); let at = bytes.length - 22, size = 0;
+  while (at >= 0 && v.getUint32(at, true) !== 0x06054b50) at--; if (at < 0) throw Error('The workbook is damaged.');
+  for (let n = v.getUint16(at + 10, true), p = v.getUint32(at + 16, true); n--;) {
+    if (v.getUint32(p, true) !== 0x02014b50) throw Error('The workbook is damaged.');
+    const l = v.getUint16(p + 28, true), q = { way: v.getUint16(p + 10, true), packed: v.getUint32(p + 20, true), at: v.getUint32(p + 42, true) }; size += v.getUint32(p + 24, true);
+    files.set(new TextDecoder().decode(bytes.subarray(p + 46, p + 46 + l)), q); p += 46 + l + v.getUint16(p + 30, true) + v.getUint16(p + 32, true);
+  }
+  if (size > 1e8) throw Error('The workbook is too large.');
+  const open = async name => {
+    const q = files.get(name), from = q.at + 30 + v.getUint16(q.at + 26, true) + v.getUint16(q.at + 28, true), b = bytes.subarray(from, from + q.packed); if (!q.way) return new TextDecoder().decode(b); if (q.way !== 8) throw Error('The workbook is packed in an unknown way.');
+    const r = new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(), d = new TextDecoder(); let s = '', n = 0; for (;;) { const { done, value } = await r.read(); if (done) return s + d.decode(); n += value.length; if (n > 1e8) { r.cancel(); throw Error('The workbook is too large.'); } s += d.decode(value, { stream: true }); }
+  };
+  const plain = s => s.replace(/<[^>]+>/g, '').replace(/&(?:lt|gt|quot|apos|amp|#(\d+)|#x([\da-f]+));/gi, (m, a, b) => a ? String.fromCodePoint(+a) : b ? String.fromCodePoint(parseInt(b, 16)) : { '&lt;': '<', '&gt;': '>', '&quot;': '"', '&apos;': "'", '&amp;': '&' }[m.toLowerCase()]);
+  const shared = files.has('xl/sharedStrings.xml') ? [...(await open('xl/sharedStrings.xml')).matchAll(/<si>(.*?)<\/si>/gs)].map(m => plain(m[1])) : [], out = [];
+  for (const n of [...files.keys()].filter(n => /^xl\/worksheets\/sheet\d+\.xml$/.test(n)).sort((a, b) => a.match(/\d+/)[0] - b.match(/\d+/)[0]).slice(0, 20)) {
+    out.push([...(await open(n)).matchAll(/<row (?:[^>]*[^>/])?>(.*?)<\/row>/gs)].map(r => {
+      const row = []; for (const m of r[1].matchAll(/<c r="([A-Z]+)\d+"([^>]*?)(?:\/>|>(.*?)<\/c>)/gs)) {
+        const col = [...m[1]].reduce((a, c) => 26 * a + c.charCodeAt(0) - 64, 0); if (col > 2000) continue; while (row.length < col - 1) row.push('');
+        const x = (m[3] || '').match(/<v>(.*?)<\/v>/s), kind = (m[2].match(/t="(\w+)"/) || [])[1]; row.push(kind === 's' && x ? shared[+x[1]] ?? '' : kind === 'inlineStr' ? plain(m[3] || '') : x ? plain(x[1]) : '');
+      } return row; }));
+  }
+  return out;
+}
+const MEAN = /^(mw|mean|average|avg\.?|mittel(wert)?|x̄)$/i, SPREAD = /^(sa|sd|rsd|std.*|sa[^\p{L}\p{N}_].*|.*σ.*|.*confidence.*|min|max)%?$/iu;
+/** One row per reading. */
+function wideTable(rows) {
+  const out = [], is = (c, w) => w.test(c); let head = null, unit = new Map(), label = {}, title = '';
+  for (const r of rows) {
+    const h = heads(r);
+    if (h) {
+      const first = Math.min(...h.keys()); if (head && h.size === head.size && [...h].every(([i, q]) => { const p = head.get(i); return p && p.e === q.e && p.ppm === q.ppm && p.error === q.error; }) && !r.slice(0, first).slice(0, 2).some(c => String(c).trim())) continue;
+      head = h; unit = new Map(); const low = r.map(c => String(c).trim().toLowerCase()), pick = (...ws) => { for (const w of ws) { const i = low.findIndex((c, j) => !h.has(j) && is(c, w)); if (i >= 0) return i; } return -1; };
+      label = { name: pick(/^field2/, /^sample/, /^probe/, /^specimen/, /^name/, /^id$/, /^reading/, /^file/), match: pick(/^alloy ?1/, /^grade ?1?$/, /^alloy$/, /^match ?1/), first }; continue;
+    }
+    const m = r.join(' ').trim().match(/(?:probe|sample|specimen)(?: name| id)?\s*:\s*(.+?)(?:\s{2,}|\t|$)/i); if (m) { title = m[1].trim(); continue; }
+    if (!head) continue;
+    for (const i of head.keys()) if (i < r.length && /^\s*\(?\s*(wt\.?\s*%|%|ppm|kcps|cps|mass\s*%)\s*\)?\s*$/i.test(r[i])) unit.set(i, String(r[i]).replace(/^[()\s]+|[()\s]+$/g, '').toLowerCase());
+    const v = new Map(); for (const i of head.keys()) if (i < r.length && String(r[i]).trim()) { const x = reading(r[i]); if (x !== null) v.set(i, x); } if (v.size < 2) continue;
+    const cell = k => label[k] >= 0 && label[k] < r.length ? String(r[label[k]]).trim() : '', tag = (r.slice(0, label.first).find(c => String(c).trim()) || '').trim(), values = {}; if (SPREAD.test(tag)) continue;
+    for (const [i, x] of v) { const q = head.get(i), u = unit.get(i) ?? (q.ppm ? 'ppm' : '%'); if (!u.includes('cps') && !q.error) values[q.e] = x * (u === 'ppm' ? 1e-4 : 1); }
+    if (Object.keys(values).length) out.push({ name: title || cell('name') || tag, mean: MEAN.test(tag), match: cell('match'), values });
+  }
+  const groups = new Map(); for (const q of out) groups.has(q.name) ? groups.get(q.name).push(q) : groups.set(q.name, [q]);
+  return [...groups].map(([name, qs]) => {
+    const means = new Set(qs.filter(q => q.mean).flatMap(q => Object.keys(q.values))), val = {}; for (const q of qs) for (const [e, x] of Object.entries(q.values)) if (q.mean || !means.has(e)) (val[e] ||= []).push(x);
+    return { name, composition: Object.fromEntries(Object.entries(val).map(([e, x]) => [e, Math.max(sum(x) / x.length, 0)])), readings: qs.length, match: qs.map(q => q.match).find(Boolean) || '' };
+  });
+}
+/** One row per element: an EDS quantification table. Weight per cent is taken, never atomic per cent. */
+function tallTable(rows) {
+  for (let k = 0; k < rows.length; k++) {
+    const low = rows[k].map(c => String(c).trim().toLowerCase()), w = low.findIndex(c => /^(wt|weight|mass|conc)/.test(c) && !/err|sigma|σ|±/.test(c)); if (w < 0) continue;
+    const c = {}; for (const q of rows.slice(k + 1)) { const s = q.slice(0, w).map(heading).find(Boolean), v = w < q.length ? reading(q[w]) : null; if (s && v !== null) c[s.e] = (c[s.e] || 0) + Math.max(v, 0) * (low[w].includes('ppm') ? 1e-4 : 1); else if (Object.keys(c).length) break; }
+    if (Object.keys(c).length >= 2) return [{ name: '', composition: c, readings: 1, match: '', tall: true }];
+  }
+  return [];
+}
+const workbook = b => b[0] === 80 && b[1] === 75 && b[2] === 3 && b[3] === 4;
+/** Is this text a table of elements? Three element names side by side, or one below the other beside a weight column. */
+function assayed(text) { const r = delimited(text.slice(0, 2e5)); return r.some(heads) || tallTable(r).length > 0; }
+/** Every sample of a result table, in wt %. What the instrument looked for and did not find is 0; what it did not report is missing. */
+async function readAssay(text, bytes) {
+  for (const rows of bytes ? await sheets(bytes) : [delimited(text)]) {
+    const wide = wideTable(rows), all = wide.length ? wide : tallTable(rows); if (!all.length) continue;
+    const good = all.filter(q => sum(Object.values(q.composition)) <= 105); if (!good.length) throw Error('Every sample adds up to more than 105 %, so these are not weight %.');
+    const top = rows.slice(0, 12).flat().join(' '), instrument = all[0].tall ? 'EDS' : /panalytical/i.test(top) ? 'laboratory XRF' : /match qual/i.test(top) ? 'handheld XRF' : 'unknown';
+    return { samples: good, left: all.length - good.length, instrument };
+  }
+  throw Error('No table of elements found. It needs a column for each element, or a row for each element with a weight column.');
 }
 
 // ---------------------------------------------------------------- two measurements of one sample
@@ -689,5 +820,5 @@ function withPattern(r, q, D) {
   return L.sort((a, b) => a.spectrum + a.place - b.spectrum - b.place || a.spectrum - b.spectrum);
 }
 
-root.Engine = { Alloys, readComposition, byWeight, known, agrees, together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
+root.Engine = { Alloys, assayed, readAssay, workbook, readComposition, byWeight, known, agrees, together, withPattern, Thermal, Mass, readPeaks, readThermal, sniff, GRID, TG, ramp, gradeOf, readText, guess, infraredKind, process, features, Channel, Diffraction, observed, composition, apart, elementsOf, softmax, argsort, interp };
 })(typeof globalThis !== 'undefined' ? globalThis : window);

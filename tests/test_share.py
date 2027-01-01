@@ -100,15 +100,32 @@ def test_the_page_reads_a_composition():
     assert abs(r[4] - 52.93) < .01 and r[5:] == [[True, False, True], False, True]
 
 
-def test_the_page_finds_the_same_alloy_grades_as_the_tool():
+def test_the_page_ranks_alloy_grades_as_the_tool_does():
     import random
-    from ident.grade import table, verdict
-    rng = random.Random(1); Q = []
-    for t in table().values():
-        c = {e: round(rng.uniform(lo, hi) * rng.uniform(.9, 1.1), 3) for e, (lo, hi) in t["limits"].items()}
-        Q.append(c | {t["balance"]: round(max(100 - sum(c.values()), 0), 3)} if t["balance"] else c)
-    J = _node(f"const A = new E.Alloys({(WEB / 'data/alloys.json').read_text()}); return {json.dumps(Q)}.map(c => {{ const v = A.verdict(c); return [v.answer, v.grades.map(g => [g.grade.name, g.misfit])]; }});")
-    for c, (answer, grades) in zip(Q, J):
-        v = verdict(c)
-        assert answer == v["answer"] and {g for g, _ in grades} == {g for g, _ in v["grades"]}, c
-    assert f"{len(table())} grades" in (WEB / "index.html").read_text()      # the number the page states
+    from ident.assay import BLIND
+    from ident.grade import rank, table
+    T = table("public"); rng = random.Random(1); Q = []; kinds = ["handheld XRF", "spark emission", "unknown", "EDS"]
+    for i, t in enumerate(list(T.values())[::4]):
+        c = {e: round(rng.uniform(lo, hi), 3) for e, (lo, hi) in t["limits"].items()}
+        c |= {t["balance"]: round(max(100 - sum(c.values()), 0), 3)} if t["balance"] else {}
+        Q.append([{e: v for e, v in c.items() if kinds[i % 4] == "unknown" or e not in BLIND[kinds[i % 4]]}, kinds[i % 4], i % 3 > 0])
+    J = _node(f"const A = new E.Alloys(require({json.dumps(str(WEB / 'data/alloys.json'))})); return {json.dumps(Q)}.map(q => {{ const v = A.rank(...q); return [v.answer, v.total, v.grades.slice(0, 1).map(g => g.name)]; }});")
+    for (c, kind, whole), j in zip(Q, J):
+        v = rank(c, kind, None if whole else set(c), more="public")
+        assert j == [v["answer"], v["total"], [g["name"] for g in v["grades"][:1]]], (c, kind, whole)
+    assert f"{len(T)} grades" in (WEB / "index.html").read_text()      # the number the page states
+
+
+def test_the_page_holds_only_grades_that_may_be_published():
+    from ident.grade import table
+    m = json.loads((WEB / "data/alloys.json").read_text())
+    assert {g["name"] for g in m["grades"]} == set(table("public")) and all(g["cited"] for g in m["grades"])
+
+
+def test_the_page_reads_instrument_tables_as_the_tool_does(tmp_path):
+    from ident import assay
+    (tmp_path / "a.csv").write_text("Sample;Cr (ppm);Ni %;Fe %;Mn %\nx;2500;1,5;97;0,7\n"); (tmp_path / "b.txt").write_text("Element\tAt%\tWt%\tWt% Error\nAl K\t97\t95.1\t.3\nMg K\t2\t2.1\t.1\nCu K\t1\t2.8\t.2\n")
+    for f in [tmp_path / "a.csv", tmp_path / "b.txt", *(Path(__file__).parents[1] / "data/examples").glob("*.csv")]:
+        out = subprocess.run(["node", "-e", f"require({json.dumps(str(WEB / 'engine.js'))}); Engine.readAssay({json.dumps(f.read_text())}).then(t => console.log(JSON.stringify(t.samples)))"], capture_output=True, text=True, check=True).stdout
+        for a, b in zip(assay.read(f), json.loads(out), strict=True):
+            assert a["name"] == b["name"] and a["composition"].keys() == b["composition"].keys() and all(abs(a["composition"][e] - v) < 1e-9 for e, v in b["composition"].items())
