@@ -31,3 +31,10 @@ def test_list_of_common_drugs():
 
 def test_spectra_named_by_library_likeness_stay_out():
     assert NOT_GNPS.search("GNPS-NIST14-MATCHES") and not NOT_GNPS.search("GNPS-SELLECKCHEM-FDA-PART1")
+
+
+def test_salts_are_stripped_from_names_but_esters_are_not():
+    from agents.swgdrug import find
+    t = {"ephedrine": 1, "testosterone": 2, "lidocaine": 3}
+    assert find("(1R,2S)-(-)-Ephedrine HCl", t) == 1 and find("d,l-Ephedrine HCl", t) == 1 and find("Lidocaine HCl monohydrate", t) == 3
+    assert find("Testosterone Acetate", t) is None and find("3-Lidocaine", t) is None

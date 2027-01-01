@@ -17,12 +17,14 @@ def main(folder):
     ms = lambda f: pd.read_parquet(f, columns=["inchikey14", "ionisation"])
     old, new = ms(OUT / "molecules/ms.parquet"), ms(DEST / "ms8_drugs.parquet")
     n0, n1 = (pd.read_parquet(f, columns=["inchikey14", "nucleus"]) for f in (OUT / "molecules/nmr.parquet", DEST / "nmr8_drugs.parquet"))
+    sw = [pd.read_parquet(DEST / f"swgdrug_{q}.parquet", columns=["inchikey14"]).inchikey14 for q in ("infrared", "ms")]       # private training only
     sp = pd.read_parquet(DEST / "drug_spectra.parquet", columns=["inchikey14", "technique", "role"])
     x = pd.read_parquet(DEST / "drug_xrd_SIMULATED.parquet", columns=["inchikey14"])
     count = lambda s: c.key.map(s.value_counts()).fillna(0).astype(int)
     ei = lambda d: d.ionisation.str.contains(r"(?:^|-)EI(?:$|-)")
     c["ms_ms_before"], c["ms_ms_added"] = count(old.inchikey14[~ei(old)]), count(new.inchikey14[~ei(new)])
     c["gc_ms_before"], c["gc_ms_added"] = count(old.inchikey14[ei(old)]), count(new.inchikey14[ei(new)])
+    c["swgdrug_infrared_added_PRIVATE"], c["swgdrug_gc_ms_added_PRIVATE"] = count(sw[0]), count(sw[1])
     for q in ("1H", "13C"):
         c[f"nmr_{q}_before"], c[f"nmr_{q}_added"] = count(n0.inchikey14[n0.nucleus == q]), count(n1.inchikey14[n1.nucleus == q])
     one = sp[sp.role.isin(["drug", "medicine", "seized sample"])]
@@ -30,7 +32,7 @@ def main(folder):
         c[n.replace(" ", "_").replace(",", "") + "_added"] = count(one.inchikey14[one.technique == t])
     c["powder_diffraction_SIMULATED_added"] = count(x.inchikey14)
     c.to_csv(folder / "coverage.csv", index=False)
-    k = [q for q in c.columns if q.endswith(("_before", "_added"))]
+    k = [q for q in c.columns if q.endswith(("_before", "_added", "_PRIVATE"))]
     u = c.drop_duplicates("key")
     print(len(u), "different skeletons"), print((u[k] > 0).sum().to_string())
     for a, b in (("ms_ms_before", "ms_ms_added"), ("nmr_1H_before", "nmr_1H_added"), ("nmr_13C_before", "nmr_13C_added")):
@@ -41,6 +43,7 @@ def main(folder):
     for i, s in {**SOURCES, **CURVES}.items():
         t.append(f"| {i} | {s['title']}{'. ' + s['note'] if s.get('note') else ''} | {s.get('authors') or s.get('by')} | {s['licence_id']} | {s['url']} |")
     t.append("| cod | Crystallography Open Database, structures behind drug_xrd_SIMULATED; each row names its entry and paper | the authors of each entry | CC0-1.0 (public domain) | https://www.crystallography.net/cod/ |")
+    t.append("| swgdrug_ir, swgdrug_ms | SWGDRUG infrared library 3.1 and mass spectral library 3.14 | SWGDRUG | none stated: private training only, never shared | https://www.swgdrug.org |")
     (folder / "SOURCES.md").write_text("# Sources of the common-drug records\n\n" + "\n".join(t) + "\n")
 
 
