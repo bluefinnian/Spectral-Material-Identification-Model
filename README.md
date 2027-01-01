@@ -120,6 +120,7 @@ python -m agents.xrd_library    # SIMULATED diffraction library, about 35 minute
 python -m agents.known_values   # published values, one row each
 python -m agents.molecules      # mass and NMR spectra of molecules, separate tables
 python -m agents.molecules7     # additions for version 7 (names, nmr, wide, ms, infrared, sources)
+python -m agents.drugs ms            # common drugs for version 8 (also: agents.drugs nmr, agents.drug_spectra measured, agents.drug_crystals, agents.drug_report FOLDER)
 python -m agents.molecule_report
 tools/after_harvest.sh          # source list, diffraction types, side tables, splits, census, then the tests
 ```

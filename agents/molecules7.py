@@ -217,9 +217,9 @@ def drugs():
     return set(d.inchikey[d.source_file.str.contains("mcedrug")].str[:14]) - set(n.inchikey14[n.in_lotus])
 
 
-def msnlib():
+def msnlib(parts=lambda f: ~f.str.contains("mcedrug|mcebio")):
     d = pd.read_parquet(RAW / "msnlib/msnlib_ms2.parquet", filters=[("spectype", "==", "SINGLE_BEST_SCAN"), ("quality_chimeric", "==", "PASSED")])
-    d = d[~d.source_file.str.contains("mcedrug|mcebio") & (d.other_matched_compounds.fillna(0) == 0) & (d.precursor_purity >= .9) & (d.quality_explained_intensity.fillna(0) >= .7)]
+    d = d[parts(d.source_file) & (d.other_matched_compounds.fillna(0) == 0) & (d.precursor_purity >= .9) & (d.quality_explained_intensity.fillna(0) >= .7)]
     for r in d.itertuples():
         mz, y = (np.array(v.split(","), float) for v in (r.mzs, r.intensities))
         yield base(accession=r.identifier, inchikey=r.inchikey, name=r.name or "", smiles=r.smiles, formula=r.formula, ion_mode=r.ionmode, collision_energy=f"{r.collision_energy} ({r.fragmentation_method})", precursor_mz=r.precursor_mz, adduct=r.adduct,
@@ -227,12 +227,12 @@ def msnlib():
                    sample="pure compound from a purchased or public collection, in solution", parent=r.parent_mass, mz=mz, intensity=y)
 
 
-def gnps():
+def gnps(skip=NOT_GNPS):
     def want(f):
         i, lib = f.get("SPECTRUM_ID", ""), " ".join(f.get(k, "") for k in ("ORIGIN", "ORGANISM_NAME", "FILE_NAME", "COMPOUND_SOURCE"))
         if not (i.startswith("CCMSLIB") or i.startswith(FROM_MONA)) or f.get("MS_LEVEL", "2").strip("MS") not in ("2", ""):
             return False
-        return not i.startswith("CCMSLIB") or not (NOT_GNPS.search(lib) or COPIED.match(f.get("COMPOUND_NAME", "")))
+        return not i.startswith("CCMSLIB") or not (skip.search(lib) or COPIED.match(f.get("COMPOUND_NAME", "")))
     for f, p in mgf(next((RAW / "gnps").glob("*.mgf")), want):
         i = f["SPECTRUM_ID"]
         ccms = i.startswith("CCMSLIB")
@@ -371,47 +371,45 @@ def mark(d):
     return pd.Series(out, d.index)
 
 
-def ms(per=4):
-    """At most `per` spectra of a molecule for one ion and one source, spread over the collision energies."""
+def sift(sid, rows, have, splash, keep, per=4):
+    """The spectra of one source whose molecule passes `keep`, whose ion fits the structure and that are not in `have` yet: at most `per` of a molecule for one ion and one laboratory, spread over the collision energies."""
     from rdkit import Chem, RDLogger
     from rdkit.Chem.Descriptors import ExactMolWt
     RDLogger.DisableLog("rdApp.*")
-    stop, parts = drugs(), []
-    old = pd.read_parquet(OUT / "molecules/ms.parquet", columns=["inchikey14", "splash", "mz", "intensity"])
-    have, splash = set(mark(old)), set(old.splash) - {""}
-    print("held", len(old), flush=True)
-    del old
-    for sid, rows in (("flavonoids_ms", flavonoids()), ("etplib_np", etplib()), ("recetox_esi", recetox_esi()), ("chemotion_ms", chemotion()), ("msnlib", msnlib()), ("gnps", gnps())):
-        d = pd.DataFrame([dict(r, **dict(zip(("mz", "intensity"), tidy(r["mz"], r["intensity"])))) for r in rows])
-        n = [len(d)]
-        if "inchi" not in d:
-            d["inchi"] = ""
-        d = M.structures(d.reset_index(drop=True))
-        d["inchikey14"] = d.inchikey.fillna("").str[:14]
-        d = d[(d.inchikey14 != "") & ~d.inchikey14.isin(stop)]
-        n.append(len(d))
-        w = {}
-        for s in d.smiles.unique():
-            m = Chem.MolFromSmiles(s) if s else None
-            w[s] = ExactMolWt(m) if m else np.nan
-        d["parent"] = d.smiles.map(w).fillna(d["parent"] if "parent" in d else np.nan)
-        e = np.array([expected(a, b) for a, b in zip(d.parent, d.adduct if "adduct" in d else [""] * len(d))])
-        off = np.abs(e - d.get("precursor_mz", pd.Series(np.nan, d.index)).astype(float)) > .6
-        d = d[~off & (d.mz.str.len() >= 3)]
-        n.append(len(d))
-        k = mark(d)
-        d = d[~k.isin(have) & ~k.duplicated() & ~d.get("splash", pd.Series("", d.index)).isin(splash)]
-        n.append(len(d))
-        if sid not in ("chemotion_ms",):       # spread over the energies: one per energy first, the richest spectrum of each
-            d = d.assign(rich=-d.mz.str.len()).sort_values("rich", kind="stable")
-            g = ["inchikey14", "adduct", "ion_mode", "contributor"]
-            d["turn"] = d.groupby(g + ["collision_energy"]).cumcount()
-            d = d.sort_values(["turn", "rich"], kind="stable")
-            d = d[d.groupby(g).cumcount() < per].sort_index()
-        have |= set(mark(d))
-        print(sid, "read, with a structure and no drug, ion fits the structure, not held yet, kept:", *n, len(d), flush=True)
-        d = M.finish(d.reset_index(drop=True), sid)
-        parts.append(d)
+    d = pd.DataFrame([dict(r, **dict(zip(("mz", "intensity"), tidy(r["mz"], r["intensity"])))) for r in rows])
+    n = [len(d)]
+    if "inchi" not in d:
+        d["inchi"] = ""
+    d = M.structures(d.reset_index(drop=True))
+    d["inchikey14"] = d.inchikey.fillna("").str[:14]
+    d = d[(d.inchikey14 != "") & keep(d.inchikey14)]
+    n.append(len(d))
+    w = {}
+    for s in d.smiles.unique():
+        m = Chem.MolFromSmiles(s) if s else None
+        w[s] = ExactMolWt(m) if m else np.nan
+    d["parent"] = d.smiles.map(w).fillna(d["parent"] if "parent" in d else np.nan)
+    e = np.array([expected(a, b) for a, b in zip(d.parent, d.adduct if "adduct" in d else [""] * len(d))])
+    off = np.abs(e - d.get("precursor_mz", pd.Series(np.nan, d.index)).astype(float)) > .6
+    d = d[~off & (d.mz.str.len() >= 3)]
+    n.append(len(d))
+    k = mark(d)
+    d = d[~k.isin(have) & ~k.duplicated() & ~d.get("splash", pd.Series("", d.index)).isin(splash)]
+    n.append(len(d))
+    if sid not in ("chemotion_ms",):       # spread over the energies: one per energy first, the richest spectrum of each
+        d = d.assign(rich=-d.mz.str.len()).sort_values("rich", kind="stable")
+        g = ["inchikey14", "adduct", "ion_mode", "contributor"]
+        d["turn"] = d.groupby(g + ["collision_energy"]).cumcount()
+        d = d.sort_values(["turn", "rich"], kind="stable")
+        d = d[d.groupby(g).cumcount() < per].sort_index()
+    have |= set(mark(d))
+    print(sid, "read, with a wanted structure, ion fits the structure, not held yet, kept:", *n, len(d), flush=True)
+    return M.finish(d.reset_index(drop=True), sid)
+
+
+def whole(parts):
+    """One table in the columns of the corpus."""
+    from rdkit import Chem
     d = pd.concat(parts, ignore_index=True)
     for c in M.MS_COLUMNS:
         if c not in d:
@@ -425,6 +423,19 @@ def ms(per=4):
     d["pubchem_cid"] = pd.Series(pd.NA, d.index, dtype="Int64")
     d["derivative"] = M.derivatives(d)
     d = d[M.MS_COLUMNS + ["inchikey14"]]
+    return d
+
+
+def ms(per=4):
+    """ms7.parquet, without the drug collections."""
+    stop, parts = drugs(), []
+    old = pd.read_parquet(OUT / "molecules/ms.parquet", columns=["inchikey14", "splash", "mz", "intensity"])
+    have, splash = set(mark(old)), set(old.splash) - {""}
+    print("held", len(old), flush=True)
+    del old
+    for sid, rows in (("flavonoids_ms", flavonoids()), ("etplib_np", etplib()), ("recetox_esi", recetox_esi()), ("chemotion_ms", chemotion()), ("msnlib", msnlib()), ("gnps", gnps())):
+        parts.append(sift(sid, rows, have, splash, lambda k: ~k.isin(stop), per))
+    d = whole(parts)
     d.to_parquet(DEST / "ms7.parquet", compression="zstd", compression_level=15, index=False)
     print(len(d), "spectra,", d.inchikey14.nunique(), "molecules")
 

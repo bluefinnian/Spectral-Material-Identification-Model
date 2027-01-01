@@ -1,0 +1,738 @@
+name,group,aliases,key,smiles,cid,pubchem_name
+paracetamol,"pain, fever, inflammation",paracetamol|acetaminophen,RZVAJINKPMORJF,CC(=O)NC1=CC=C(C=C1)O,1983,N-(4-hydroxyphenyl)acetamide
+aspirin,"pain, fever, inflammation",aspirin|acetylsalicylic acid,BSYNRYMUTXBXSQ,CC(=O)OC1=CC=CC=C1C(=O)O,2244,2-acetyloxybenzoic acid
+ibuprofen,"pain, fever, inflammation",ibuprofen,HEFNNWSXXWATRW,O=C(O)C(C1=CC=C(C=C1)CC(C)C)C,,
+naproxen,"pain, fever, inflammation",naproxen,CMWTZPSULFXXJA,C[C@@H](C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O,156391,(2S)-2-(6-methoxynaphthalen-2-yl)propanoic acid
+diclofenac,"pain, fever, inflammation",diclofenac,DCOPUUMXTXDBNB,C1=CC=C(C(=C1)CC(=O)O)NC2=C(C=CC=C2Cl)Cl,3033,"2-[2-(2,6-dichloroanilino)phenyl]acetic acid"
+ketoprofen,"pain, fever, inflammation",ketoprofen,DKYWVDODHFEZIM,CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O,3825,2-(3-benzoylphenyl)propanoic acid
+indomethacin,"pain, fever, inflammation",indomethacin|indometacin,CGIGDMFJXJATDK,CC1=C(C2=C(N1C(=O)C3=CC=C(C=C3)Cl)C=CC(=C2)OC)CC(=O)O,3715,2-[1-(4-chlorobenzoyl)-5-methoxy-2-methylindol-3-yl]acetic acid
+meloxicam,"pain, fever, inflammation",meloxicam,ZRVUJXDFFKFLMG,CC1=CN=C(S1)NC(=O)C2=C(C3=CC=CC=C3S(=O)(=O)N2C)O,,
+piroxicam,"pain, fever, inflammation",piroxicam,QYSPLQLAKJAUJT,CN1C(=C(C2=CC=CC=C2S1(=O)=O)O)C(=O)NC3=CC=CC=N3,,
+celecoxib,"pain, fever, inflammation",celecoxib,RZEKVGVHFLEQIL,CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F,2662,4-[5-(4-methylphenyl)-3-(trifluoromethyl)pyrazol-1-yl]benzenesulfonamide
+etoricoxib,"pain, fever, inflammation",etoricoxib,MNJVRJDLRVPLFE,CC1=NC=C(C=C1)C2=C(C=C(C=N2)Cl)C3=CC=C(C=C3)S(=O)(=O)C,123619,5-chloro-2-(6-methyl-3-pyridinyl)-3-(4-methylsulfonylphenyl)pyridine
+ketorolac,"pain, fever, inflammation",ketorolac,OZWKMVRBQXNZKK,C1CN2C(=CC=C2C(=O)C3=CC=CC=C3)C1C(=O)O,3826,"5-benzoyl-2,3-dihydro-1H-pyrrolizine-1-carboxylic acid"
+mefenamic acid,"pain, fever, inflammation",mefenamic acid,HYYBABOKPJLUIN,CC1=C(C(=CC=C1)NC2=CC=CC=C2C(=O)O)C,4044,"2-(2,3-dimethylanilino)benzoic acid"
+flurbiprofen,"pain, fever, inflammation",flurbiprofen,SYTBZMRGLBWNTM,CC(C1=CC(=C(C=C1)C2=CC=CC=C2)F)C(=O)O,3394,2-(3-fluoro-4-phenylphenyl)propanoic acid
+nabumetone,"pain, fever, inflammation",nabumetone,BLXXJMDCKKHMKV,CC(=O)CCC1=CC2=C(C=C1)C=C(C=C2)OC,4409,4-(6-methoxynaphthalen-2-yl)butan-2-one
+etodolac,"pain, fever, inflammation",etodolac,NNYBQONXHNTVIJ,CCC1=C2C(=CC=C1)C3=C(N2)C(OCC3)(CC)CC(=O)O,3308,"2-(1,8-diethyl-4,9-dihydro-3H-pyrano[3,4-b]indol-1-yl)acetic acid"
+sulindac,"pain, fever, inflammation",sulindac,MLKXDPUZXIRXEP,CC\1=C(C2=C(/C1=C\C3=CC=C(C=C3)S(=O)C)C=CC(=C2)F)CC(=O)O,1548887,2-[(3Z)-6-fluoro-2-methyl-3-[(4-methylsulfinylphenyl)methylidene]inden-1-yl]acetic acid
+oxaprozin,"pain, fever, inflammation",oxaprozin,OFPXSFXSNFPTHF,C1=CC=C(C=C1)C2=C(OC(=N2)CCC(=O)O)C3=CC=CC=C3,4614,"3-(4,5-diphenyl-1,3-oxazol-2-yl)propanoic acid"
+metamizole,"pain, fever, inflammation",metamizole|dipyrone,LVWZTYCIRDMTEY,CC1=C(C(=O)N(N1C)C2=CC=CC=C2)N(C)CS(=O)(=O)O,3111,"[(1,5-dimethyl-3-oxo-2-phenylpyrazol-4-yl)-methylamino]methanesulfonic acid"
+phenazone,"pain, fever, inflammation",phenazone|antipyrine,VEQOALNAAJBPNY,CC1=CC(=O)N(N1C)C2=CC=CC=C2,2206,"1,5-dimethyl-2-phenylpyrazol-3-one"
+nimesulide,"pain, fever, inflammation",nimesulide,HYWYRSMBCFDLJT,CS(=O)(=O)NC1=C(C=C(C=C1)[N+](=O)[O-])OC2=CC=CC=C2,4495,N-(4-nitro-2-phenoxyphenyl)methanesulfonamide
+aceclofenac,"pain, fever, inflammation",aceclofenac,MNIPYSSQXLZQLJ,C1=CC=C(C(=C1)CC(=O)OCC(=O)O)NC2=C(C=CC=C2Cl)Cl,71771,"2-[2-[2-(2,6-dichloroanilino)phenyl]acetyl]oxyacetic acid"
+dexketoprofen,"pain, fever, inflammation",dexketoprofen,DKYWVDODHFEZIM,CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O,,
+diflunisal,"pain, fever, inflammation",diflunisal,HUPFGZXOMWLGNK,C1=CC(=C(C=C1C2=C(C=C(C=C2)F)F)C(=O)O)O,3059,"5-(2,4-difluorophenyl)-2-hydroxybenzoic acid"
+salicylic acid,"pain, fever, inflammation",salicylic acid,YGSDEFSMJLZEOE,C1=CC=C(C(=C1)C(=O)O)O,338,2-hydroxybenzoic acid
+phenylbutazone,"pain, fever, inflammation",phenylbutazone,VYMDGNCVAMGZFE,CCCCC1C(=O)N(N(C1=O)C2=CC=CC=C2)C3=CC=CC=C3,4781,"4-butyl-1,2-diphenylpyrazolidine-3,5-dione"
+tenoxicam,"pain, fever, inflammation",tenoxicam,LZNWYQJJBLGYLT,CN1C(=C(C2=C(S1(=O)=O)C=CS2)O)C(=O)NC3=CC=CC=N3,,
+lornoxicam,"pain, fever, inflammation",lornoxicam,WLHQHAUOOXYABV,CN1C(C(=O)Nc2ccccn2)=C(O)c2c(cc(Cl)s2)S1(=O)=O,,
+capsaicin,"pain, fever, inflammation",capsaicin,YKPUWZUDDOIDPM,CC(C)/C=C/CCCCC(=O)NCC1=CC(=C(C=C1)O)OC,1548943,(E)-N-[(4-hydroxy-3-methoxyphenyl)methyl]-8-methylnon-6-enamide
+menthol,"pain, fever, inflammation",menthol,NOOLISFMXDJSKH,CC1CCC(C(C1)O)C(C)C,1254,5-methyl-2-propan-2-ylcyclohexan-1-ol
+benzydamine,"pain, fever, inflammation",benzydamine,CNBGNNVCVSKAQZ,CN(C)CCCOC1=NN(C2=CC=CC=C21)CC3=CC=CC=C3,12555,"3-(1-benzylindazol-3-yl)oxy-N,N-dimethylpropan-1-amine"
+morphine,strong pain relief and addiction medicine,morphine,BQJCRHHNABKAKU,CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3[C@H](C=C4)O,5288826,"(4R,4aR,7S,7aR,12bS)-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinoline-7,9-diol"
+codeine,strong pain relief and addiction medicine,codeine,OROGSEYTTFOCAN,CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](C=C4)O,5284371,"(4R,4aR,7S,7aR,12bS)-9-methoxy-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-ol"
+oxycodone,strong pain relief and addiction medicine,oxycodone,BRUQQQPBMZOVGD,CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)OC)O4)O,5284603,"(4R,4aS,7aR,12bS)-4a-hydroxy-9-methoxy-3-methyl-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one"
+hydrocodone,strong pain relief and addiction medicine,hydrocodone,LLPOLZWFYMWNKH,CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3C(=O)CC4,5284569,"(4R,4aR,7aR,12bS)-9-methoxy-3-methyl-1,2,4,4a,5,6,7a,13-octahydro-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one"
+hydromorphone,strong pain relief and addiction medicine,hydromorphone,WVLOADHCBXTIJK,CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)O)O[C@H]3C(=O)CC4,5284570,"(4R,4aR,7aR,12bS)-9-hydroxy-3-methyl-1,2,4,4a,5,6,7a,13-octahydro-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one"
+oxymorphone,strong pain relief and addiction medicine,oxymorphone,UQCNKQCJZOAFTQ,CN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)O)O4)O,5284604,"(4R,4aS,7aR,12bS)-4a,9-dihydroxy-3-methyl-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one"
+tramadol,strong pain relief and addiction medicine,tramadol,TVYLLZQTGLZFBW,CN(C)C[C@H]1CCCC[C@@]1(C2=CC(=CC=C2)OC)O,33741,"cis-(1R,2R)-2-[(dimethylamino)methyl]-1-(3-methoxyphenyl)cyclohexan-1-ol"
+tapentadol,strong pain relief and addiction medicine,tapentadol,KWTWDQCKEHXFFR,CCC(c1cccc(O)c1)C(C)CN(C)C,,"structure written by us, formula checked"
+fentanyl,strong pain relief and addiction medicine,fentanyl,PJMPHNIQZUBGLI,CCC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3,3345,N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]propanamide
+methadone,strong pain relief and addiction medicine,methadone,USSIQXCVUWKGNF,CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2,4095,"6-(dimethylamino)-4,4-diphenylheptan-3-one"
+buprenorphine,strong pain relief and addiction medicine,buprenorphine,RMRJXGBAOAMLHD,C[C@]([C@H]1C[C@@]23CC[C@@]1([C@H]4[C@@]25CCN([C@@H]3CC6=C5C(=C(C=C6)O)O4)CC7CC7)OC)(C(C)(C)C)O,644073,"(1S,2S,6R,14R,15R,16R)-5-(cyclopropylmethyl)-16-[(2S)-2-hydroxy-3,3-dimethylbutan-2-yl]-15-methoxy-13-oxa-5-azahexacyclo[13.2.2.12,8.01,6.02,14.012,20]icosa-8(20),9,11-trien-11-ol"
+naloxone,strong pain relief and addiction medicine,naloxone,UZHSEJADLWPNLE,C=CCN1CC[C@]23[C@@H]4C(=O)CC[C@]2([C@H]1CC5=C3C(=C(C=C5)O)O4)O,5284596,"(4R,4aS,7aR,12bS)-4a,9-dihydroxy-3-prop-2-enyl-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one"
+naltrexone,strong pain relief and addiction medicine,naltrexone,DQCKKXVULJGBQN,C1CC1CN2CC[C@]34[C@@H]5C(=O)CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O,5360515,"(4R,4aS,7aR,12bS)-3-(cyclopropylmethyl)-4a,9-dihydroxy-2,4,5,6,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-one"
+pethidine,strong pain relief and addiction medicine,pethidine|meperidine,XADCESSVHJOZHK,CCOC(=O)C1(CCN(CC1)C)C2=CC=CC=C2,4058,ethyl 1-methyl-4-phenylpiperidine-4-carboxylate
+loperamide,strong pain relief and addiction medicine,loperamide,RDOIQAHITMMDAJ,CN(C)C(=O)C(CCN1CCC(CC1)(C2=CC=C(C=C2)Cl)O)(C3=CC=CC=C3)C4=CC=CC=C4,3955,"4-[4-(4-chlorophenyl)-4-hydroxypiperidin-1-yl]-N,N-dimethyl-2,2-diphenylbutanamide"
+butorphanol,strong pain relief and addiction medicine,butorphanol,IFKLAQQSCNILHL,C1CC[C@]2([C@H]3CC4=C([C@]2(C1)CCN3CC5CCC5)C=C(C=C4)O)O,5361092,"(1S,9R,10S)-17-(cyclobutylmethyl)-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5-triene-4,10-diol"
+nalbuphine,strong pain relief and addiction medicine,nalbuphine,NETZHAKZCGBWSS,C1CC(C1)CN2CC[C@]34[C@@H]5[C@H](CC[C@]3([C@H]2CC6=C4C(=C(C=C6)O)O5)O)O,5311304,"(4R,4aS,7S,7aR,12bS)-3-(cyclobutylmethyl)-1,2,4,5,6,7,7a,13-octahydro-4,12-methanobenzofuro[3,2-e]isoquinoline-4a,7,9-triol"
+dihydrocodeine,strong pain relief and addiction medicine,dihydrocodeine,RBOXVHNMENFORY,CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3[C@H](CC4)O,5284543,"(4R,4aR,7S,7aR,12bS)-9-methoxy-3-methyl-2,4,4a,5,6,7,7a,13-octahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-ol"
+sufentanil,strong pain relief and addiction medicine,sufentanil,GGCSSNBKKAUURC,CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC3=CC=CS3)COC,41693,N-[4-(methoxymethyl)-1-(2-thiophen-2-ylethyl)piperidin-4-yl]-N-phenylpropanamide
+remifentanil,strong pain relief and addiction medicine,remifentanil,ZTVQQQVZCWLTDF,CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCC(=O)OC)C(=O)OC,60815,methyl 1-(3-methoxy-3-oxopropyl)-4-(N-propanoylanilino)piperidine-4-carboxylate
+alfentanil,strong pain relief and addiction medicine,alfentanil,IDBPHNDTYPBSNI,CCC(=O)N(C1=CC=CC=C1)C2(CCN(CC2)CCN3C(=O)N(N=N3)CC)COC,51263,N-[1-[2-(4-ethyl-5-oxotetrazol-1-yl)ethyl]-4-(methoxymethyl)piperidin-4-yl]-N-phenylpropanamide
+lidocaine,anaesthesia and muscles,lidocaine,NNJVILVZKWQKPM,CCN(CC)CC(=O)NC1=C(C=CC=C1C)C,3676,"2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide"
+bupivacaine,anaesthesia and muscles,bupivacaine,LEBVLXFERQHONN,CCCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C,,
+ropivacaine,anaesthesia and muscles,ropivacaine,ZKMNUMMKYBVTFN,CCCN1CCCC[C@H]1C(=O)NC2=C(C=CC=C2C)C,175805,"(2S)-N-(2,6-dimethylphenyl)-1-propylpiperidine-2-carboxamide"
+prilocaine,anaesthesia and muscles,prilocaine,MVFGUOIZUNYYSO,CCCNC(C)C(=O)NC1=CC=CC=C1C,4906,N-(2-methylphenyl)-2-(propylamino)propanamide
+benzocaine,anaesthesia and muscles,benzocaine,BLFLLBZGZJTVJG,CCOC(=O)C1=CC=C(C=C1)N,2337,ethyl 4-aminobenzoate
+articaine,anaesthesia and muscles,articaine,QTGIAADRBBLJGA,CCCNC(C)C(=O)NC1=C(SC=C1C)C(=O)OC,32170,methyl 4-methyl-3-[2-(propylamino)propanoylamino]thiophene-2-carboxylate
+mepivacaine,anaesthesia and muscles,mepivacaine,INWLQCZOYSRPNW,CC1=C(C(=CC=C1)C)NC(=O)C2CCCCN2C,4062,"N-(2,6-dimethylphenyl)-1-methylpiperidine-2-carboxamide"
+tetracaine,anaesthesia and muscles,tetracaine,GKCBAIGFKIBETG,CCCCNC1=CC=C(C=C1)C(=O)OCCN(C)C,5411,2-(dimethylamino)ethyl 4-(butylamino)benzoate
+procaine,anaesthesia and muscles,procaine,MFDFERRIHVXMIY,CCN(CC)CCOC(=O)C1=CC=C(C=C1)N,4914,2-(diethylamino)ethyl 4-aminobenzoate
+ketamine,anaesthesia and muscles,ketamine,YQEZLKZALYSWHR,CNC1(CCCCC1=O)C2=CC=CC=C2Cl,3821,2-(2-chlorophenyl)-2-(methylamino)cyclohexan-1-one
+propofol,anaesthesia and muscles,propofol,OLBCVFGFOZPWHH,CC(C)C1=C(C(=CC=C1)C(C)C)O,4943,"2,6-di(propan-2-yl)phenol"
+etomidate,anaesthesia and muscles,etomidate,NPUKDXXFDDZOKR,CCOC(=O)C1=CN=CN1[C@H](C)C2=CC=CC=C2,667484,ethyl 3-[(1R)-1-phenylethyl]imidazole-4-carboxylate
+thiopental,anaesthesia and muscles,thiopental,IUJDSEJGGMCXSG,CCCC(C)C1(C(=O)NC(=S)NC1=O)CC,3000715,"5-ethyl-5-pentan-2-yl-2-sulfanylidene-1,3-diazinane-4,6-dione"
+midazolam,anaesthesia and muscles,midazolam,DDLIGBOFAVUZHB,CC1=NC=C2N1C3=C(C=C(C=C3)Cl)C(=NC2)C4=CC=CC=C4F,4192,"8-chloro-6-(2-fluorophenyl)-1-methyl-4H-imidazo[1,5-a][1,4]benzodiazepine"
+baclofen,anaesthesia and muscles,baclofen,KPYSYYIEGFHWSV,C1=CC(=CC=C1C(CC(=O)O)CN)Cl,2284,4-amino-3-(4-chlorophenyl)butanoic acid
+cyclobenzaprine,anaesthesia and muscles,cyclobenzaprine,JURKNVYFZMSNLP,CN(C)CCC=C1C2=CC=CC=C2C=CC3=CC=CC=C31,2895,"N,N-dimethyl-3-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,9,11,13-heptaenylidene)propan-1-amine"
+methocarbamol,anaesthesia and muscles,methocarbamol,GNXFOGHNGIVQEH,COC1=CC=CC=C1OCC(COC(=O)N)O,4107,[2-hydroxy-3-(2-methoxyphenoxy)propyl] carbamate
+tizanidine,anaesthesia and muscles,tizanidine,XFYDIVBRZNQMJC,C1CN=C(N1)NC2=C(C=CC3=NSN=C32)Cl,5487,"5-chloro-N-(4,5-dihydro-1H-imidazol-2-yl)-2,1,3-benzothiadiazol-4-amine"
+carisoprodol,anaesthesia and muscles,carisoprodol,OFZCIYFFPZCNJE,CCCC(C)(COC(=O)N)COC(=O)NC(C)C,2576,[2-(carbamoyloxymethyl)-2-methylpentyl] N-propan-2-ylcarbamate
+metaxalone,anaesthesia and muscles,metaxalone,IMWZZHHPURKASS,CC1=CC(=CC(=C1)OCC2CNC(=O)O2)C,15459,"5-[(3,5-dimethylphenoxy)methyl]-1,3-oxazolidin-2-one"
+orphenadrine,anaesthesia and muscles,orphenadrine,QVYRGXJJSLMXQH,CC1=CC=CC=C1C(C2=CC=CC=C2)OCCN(C)C,4601,"N,N-dimethyl-2-[(2-methylphenyl)-phenylmethoxy]ethanamine"
+dantrolene,anaesthesia and muscles,dantrolene,OZOMQRBLCMDCEG,C1C(=O)NC(=O)N1/N=C/C2=CC=C(O2)C3=CC=C(C=C3)[N+](=O)[O-],,
+rocuronium,anaesthesia and muscles,rocuronium,YXRDKMPIGHSVRX,CC(=O)O[C@H]1[C@H](C[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC[C@@H]4[C@@]3(C[C@@H]([C@H](C4)O)N5CCOCC5)C)C)[N+]6(CCCC6)CC=C,441290,"[(2S,3S,5S,8R,9S,10S,13S,14S,16S,17R)-3-hydroxy-10,13-dimethyl-2-morpholin-4-yl-16-(1-prop-2-enylpyrrolidin-1-ium-1-yl)-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-17-yl] acetate"
+vecuronium,anaesthesia and muscles,vecuronium,BGSZAXLLHYERSY,CC(=O)O[C@H]1C[C@@H]2CC[C@@H]3[C@@H]([C@]2(C[C@@H]1N4CCCCC4)C)CC[C@]5([C@H]3C[C@@H]([C@@H]5OC(=O)C)[N+]6(CCCCC6)C)C,39765,"[(2S,3S,5S,8R,9S,10S,13S,14S,16S,17R)-17-acetyloxy-10,13-dimethyl-16-(1-methylpiperidin-1-ium-1-yl)-2-piperidin-1-yl-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-3-yl] acetate"
+dexmedetomidine,anaesthesia and muscles,dexmedetomidine,CUHVIMMYOGQXCV,CC1=C(C(=CC=C1)[C@H](C)C2=CN=CN2)C,5311068,"5-[(1S)-1-(2,3-dimethylphenyl)ethyl]-1H-imidazole"
+chlorzoxazone,anaesthesia and muscles,chlorzoxazone,TZFWDZFKRBELIQ,C1=CC2=C(C=C1Cl)NC(=O)O2,2733,"5-chloro-3H-1,3-benzoxazol-2-one"
+sertraline,mind and nerves,sertraline,VGKDLMBJGBXTGI,CN[C@H]1CC[C@H](C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl,68617,"(1S,4S)-4-(3,4-dichlorophenyl)-N-methyl-1,2,3,4-tetrahydronaphthalen-1-amine"
+fluoxetine,mind and nerves,fluoxetine,RTHCYVBBDHJXIQ,CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F,3386,N-methyl-3-phenyl-3-[4-(trifluoromethyl)phenoxy]propan-1-amine
+citalopram,mind and nerves,citalopram,WSEQXVZVJXJVFP,CN(C)CCCC1(C2=C(CO1)C=C(C=C2)C#N)C3=CC=C(C=C3)F,2771,1-[3-(dimethylamino)propyl]-1-(4-fluorophenyl)-3H-2-benzofuran-5-carbonitrile
+paroxetine,mind and nerves,paroxetine,AHOUBRCZNHFOSL,C1CNC[C@H]([C@@H]1C2=CC=C(C=C2)F)COC3=CC4=C(C=C3)OCO4,43815,"(3S,4R)-3-(1,3-benzodioxol-5-yloxymethyl)-4-(4-fluorophenyl)piperidine"
+fluvoxamine,mind and nerves,fluvoxamine,CJOFXWAVKWHTFT,COCCCC/C(=N\OCCN)/C1=CC=C(C=C1)C(F)(F)F,5324346,2-[(E)-[5-methoxy-1-[4-(trifluoromethyl)phenyl]pentylidene]amino]oxyethanamine
+venlafaxine,mind and nerves,venlafaxine,PNVNVHUZROJLTJ,CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O,5656,1-[2-(dimethylamino)-1-(4-methoxyphenyl)ethyl]cyclohexan-1-ol
+desvenlafaxine,mind and nerves,desvenlafaxine,KYYIDSXMWOZKMP,CN(C)CC(C1=CC=C(C=C1)O)C2(CCCCC2)O,125017,4-[2-(dimethylamino)-1-(1-hydroxycyclohexyl)ethyl]phenol
+duloxetine,mind and nerves,duloxetine,ZEUITGRIYCTCEM,CNCC[C@@H](C1=CC=CS1)OC2=CC=CC3=CC=CC=C32,60835,(3S)-N-methyl-3-naphthalen-1-yloxy-3-thiophen-2-ylpropan-1-amine
+bupropion,mind and nerves,bupropion,SNPPWIUOZRMYNY,CC(C(=O)C1=CC(=CC=C1)Cl)NC(C)(C)C,444,2-(tert-butylamino)-1-(3-chlorophenyl)propan-1-one
+mirtazapine,mind and nerves,mirtazapine,RONZAEMNMFQXRA,CN1CCN2C(C1)C3=CC=CC=C3CC4=C2N=CC=C4,4205,"5-methyl-2,5,19-triazatetracyclo[13.4.0.02,7.08,13]nonadeca-1(15),8,10,12,16,18-hexaene"
+trazodone,mind and nerves,trazodone,PHLBKPHSAVXXEF,C1CN(CCN1CCCN2C(=O)N3C=CC=CC3=N2)C4=CC(=CC=C4)Cl,5533,"2-[3-[4-(3-chlorophenyl)piperazin-1-yl]propyl]-[1,2,4]triazolo[4,3-a]pyridin-3-one"
+amitriptyline,mind and nerves,amitriptyline,KRMDCWKBEZIMAB,CN(C)CCC=C1C2=CC=CC=C2CCC3=CC=CC=C31,2160,"N,N-dimethyl-3-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,11,13-hexaenylidene)propan-1-amine"
+nortriptyline,mind and nerves,nortriptyline,PHVGLTMQBUFIQQ,CNCCC=C1C2=CC=CC=C2CCC3=CC=CC=C31,4543,"N-methyl-3-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,11,13-hexaenylidene)propan-1-amine"
+imipramine,mind and nerves,imipramine,BCGWQEUPMDMJNV,CN(C)CCCN1C2=CC=CC=C2CCC3=CC=CC=C31,3696,"3-(5,6-dihydrobenzo[b][1]benzazepin-11-yl)-N,N-dimethylpropan-1-amine"
+clomipramine,mind and nerves,clomipramine,GDLIGKIOYRNHDA,CN(C)CCCN1C2=CC=CC=C2CCC3=C1C=C(C=C3)Cl,2801,"3-(2-chloro-5,6-dihydrobenzo[b][1]benzazepin-11-yl)-N,N-dimethylpropan-1-amine"
+doxepin,mind and nerves,doxepin,ODQWQRRAPPTVAG,CN(C)CCC=C1C2=CC=CC=C2COC3=CC=CC=C31,3158,"3-(6H-benzo[c][1]benzoxepin-11-ylidene)-N,N-dimethylpropan-1-amine"
+desipramine,mind and nerves,desipramine,HCYAFALTSJYZDH,CNCCCN1C2=CC=CC=C2CCC3=CC=CC=C31,2995,"3-(5,6-dihydrobenzo[b][1]benzazepin-11-yl)-N-methylpropan-1-amine"
+vortioxetine,mind and nerves,vortioxetine,YQNWZWMKLDQSAC,Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,,
+vilazodone,mind and nerves,vilazodone,SGEGOXDYSFKCPT,N#Cc1cc2c(cc1)[nH]cc2CCCCN1CCN(c2cc3c(cc2)oc(C(N)=O)c3)CC1,,
+buspirone,mind and nerves,buspirone,QWCRAEMEVRGPNT,C1CCC2(C1)CC(=O)N(C(=O)C2)CCCCN3CCN(CC3)C4=NC=CC=N4,2477,"8-[4-(4-pyrimidin-2-ylpiperazin-1-yl)butyl]-8-azaspiro[4.5]decane-7,9-dione"
+diazepam,mind and nerves,diazepam,AAOVKJBEBIDNHE,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,3016,"7-chloro-1-methyl-5-phenyl-3H-1,4-benzodiazepin-2-one"
+lorazepam,mind and nerves,lorazepam,DIWRORZWFLOCLC,C1=CC=C(C(=C1)C2=NC(C(=O)NC3=C2C=C(C=C3)Cl)O)Cl,3958,"7-chloro-5-(2-chlorophenyl)-3-hydroxy-1,3-dihydro-1,4-benzodiazepin-2-one"
+alprazolam,mind and nerves,alprazolam,VREFGVBLTWBCJP,CC1=NN=C2N1C3=C(C=C(C=C3)Cl)C(=NC2)C4=CC=CC=C4,2118,"8-chloro-1-methyl-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepine"
+clonazepam,mind and nerves,clonazepam,DGBIGWXXNGSACT,C1C(=O)NC2=C(C=C(C=C2)[N+](=O)[O-])C(=N1)C3=CC=CC=C3Cl,2802,"5-(2-chlorophenyl)-7-nitro-1,3-dihydro-1,4-benzodiazepin-2-one"
+temazepam,mind and nerves,temazepam,SEQDDYPDSLOBDC,CN1C2=C(C=C(C=C2)Cl)C(=NC(C1=O)O)C3=CC=CC=C3,5391,"7-chloro-3-hydroxy-1-methyl-5-phenyl-3H-1,4-benzodiazepin-2-one"
+oxazepam,mind and nerves,oxazepam,ADIMAYPTOBDMTL,C1=CC=C(C=C1)C2=NC(C(=O)NC3=C2C=C(C=C3)Cl)O,4616,"7-chloro-3-hydroxy-5-phenyl-1,3-dihydro-1,4-benzodiazepin-2-one"
+chlordiazepoxide,mind and nerves,chlordiazepoxide,ANTSCNMPPGJYLG,C/N=C\1/C[N+](=C(c2cc(ccc2N1)Cl)c3ccccc3)[O-],,
+nitrazepam,mind and nerves,nitrazepam,KJONHKAYOJNZEC,C1C(=O)NC2=C(C=C(C=C2)[N+](=O)[O-])C(=N1)C3=CC=CC=C3,4506,"7-nitro-5-phenyl-1,3-dihydro-1,4-benzodiazepin-2-one"
+bromazepam,mind and nerves,bromazepam,VMIYHDSEFNYJSL,C1C(=O)NC2=C(C=C(C=C2)Br)C(=N1)C3=CC=CC=N3,2441,"7-bromo-5-pyridin-2-yl-1,3-dihydro-1,4-benzodiazepin-2-one"
+zolpidem,mind and nerves,zolpidem,ZAFYATHCZYHLPB,CC1=CC=C(C=C1)C2=C(N3C=C(C=CC3=N2)C)CC(=O)N(C)C,5732,"N,N-dimethyl-2-[6-methyl-2-(4-methylphenyl)imidazo[1,2-a]pyridin-3-yl]acetamide"
+zopiclone,mind and nerves,zopiclone,GBBSUAFBMRNDJC,CN1CCN(CC1)C(=O)OC2C3=NC=CN=C3C(=O)N2C4=NC=C(C=C4)Cl,,
+zaleplon,mind and nerves,zaleplon,HUNXMJYCHXQEGX,CCN(C1=CC=CC(=C1)C2=CC=NC3=C(C=NN23)C#N)C(=O)C,5719,"N-[3-(3-cyanopyrazolo[1,5-a]pyrimidin-7-yl)phenyl]-N-ethylacetamide"
+melatonin,mind and nerves,melatonin,DRLFMBDRBRZALE,CC(=O)NCCC1=CNC2=C1C=C(C=C2)OC,896,N-[2-(5-methoxy-1H-indol-3-yl)ethyl]acetamide
+ramelteon,mind and nerves,ramelteon,YLXDSYKOBKBWJQ,CCC(=O)NCC[C@@H]1CCC2=C1C3=C(C=C2)OCC3,208902,"N-[2-[(8S)-2,6,7,8-tetrahydro-1H-cyclopenta[e][1]benzofuran-8-yl]ethyl]propanamide"
+suvorexant,mind and nerves,suvorexant,JYTNQNCOQXFQPK,CC1CCN(CCN1C(=O)c1cc(C)ccc1-n1nccn1)c1nc2cc(Cl)ccc2o1,,"structure written by us, formula checked"
+haloperidol,mind and nerves,haloperidol,LNEPOXFFQSENCJ,C1CN(CCC1(C2=CC=C(C=C2)Cl)O)CCCC(=O)C3=CC=C(C=C3)F,3559,4-[4-(4-chlorophenyl)-4-hydroxypiperidin-1-yl]-1-(4-fluorophenyl)butan-1-one
+chlorpromazine,mind and nerves,chlorpromazine,ZPEIMTDSQAKGNT,CN(C)CCCN1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl,2726,"3-(2-chlorophenothiazin-10-yl)-N,N-dimethylpropan-1-amine"
+olanzapine,mind and nerves,olanzapine,KVWDHTXUZHCGIO,CC1=CC2=C(S1)NC3=CC=CC=C3N=C2N4CCN(CC4)C,,
+quetiapine,mind and nerves,quetiapine,URKOMYMAXPYINW,C1CN(CCN1CCOCCO)C2=NC3=CC=CC=C3SC4=CC=CC=C42,5002,"2-[2-(4-benzo[b][1,4]benzothiazepin-6-ylpiperazin-1-yl)ethoxy]ethanol"
+risperidone,mind and nerves,risperidone,RAPZEAPATHNIPO,CC1=C(C(=O)N2CCCCC2=N1)CCN3CCC(CC3)C4=NOC5=C4C=CC(=C5)F,5073,"3-[2-[4-(6-fluoro-1,2-benzoxazol-3-yl)piperidin-1-yl]ethyl]-2-methyl-6,7,8,9-tetrahydropyrido[1,2-a]pyrimidin-4-one"
+paliperidone,mind and nerves,paliperidone,PMXMIIMHBWHSKN,CC1=C(C(=O)N2CCCC(C2=N1)O)CCN3CCC(CC3)C4=NOC5=C4C=CC(=C5)F,115237,"3-[2-[4-(6-fluoro-1,2-benzoxazol-3-yl)piperidin-1-yl]ethyl]-9-hydroxy-2-methyl-6,7,8,9-tetrahydropyrido[1,2-a]pyrimidin-4-one"
+aripiprazole,mind and nerves,aripiprazole,CEUORZQYGODEFX,C1CC(=O)NC2=C1C=CC(=C2)OCCCCN3CCN(CC3)C4=C(C(=CC=C4)Cl)Cl,60795,"7-[4-[4-(2,3-dichlorophenyl)piperazin-1-yl]butoxy]-3,4-dihydro-1H-quinolin-2-one"
+clozapine,mind and nerves,clozapine,QZUDBNBUXVUHMW,CN1CCN(CC1)C2=NC3=C(C=CC(=C3)Cl)NC4=CC=CC=C42,,
+ziprasidone,mind and nerves,ziprasidone,MVWVFYHBGMAFLY,C1CN(CCN1CCC2=C(C=C3C(=C2)CC(=O)N3)Cl)C4=NSC5=CC=CC=C54,60854,"5-[2-[4-(1,2-benzothiazol-3-yl)piperazin-1-yl]ethyl]-6-chloro-1,3-dihydroindol-2-one"
+lurasidone,mind and nerves,lurasidone,PQXKDMSYBGKCJA,C1CC[C@H]([C@@H](C1)CN2CCN(CC2)C3=NSC4=CC=CC=C43)CN5C(=O)[C@H]6[C@@H]7CC[C@@H](C7)[C@H]6C5=O,213046,"(1R,2S,6R,7S)-4-[[(1R,2R)-2-[[4-(1,2-benzothiazol-3-yl)piperazin-1-yl]methyl]cyclohexyl]methyl]-4-azatricyclo[5.2.1.02,6]decane-3,5-dione"
+fluphenazine,mind and nerves,fluphenazine,PLDUPXSUYLZYBN,C1CN(CCN1CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)C(F)(F)F)CCO,3372,2-[4-[3-[2-(trifluoromethyl)phenothiazin-10-yl]propyl]piperazin-1-yl]ethanol
+perphenazine,mind and nerves,perphenazine,RGCVKNLCSQQDEP,C1CN(CCN1CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl)CCO,4748,2-[4-[3-(2-chlorophenothiazin-10-yl)propyl]piperazin-1-yl]ethanol
+amisulpride,mind and nerves,amisulpride,NTJOBXMMWNYJFB,CCN1CCCC1CNC(=O)C2=CC(=C(C=C2OC)N)S(=O)(=O)CC,2159,4-amino-N-[(1-ethylpyrrolidin-2-yl)methyl]-5-ethylsulfonyl-2-methoxybenzamide
+sulpiride,mind and nerves,sulpiride,BGRJTUBHPOOWDU,CCN1CCCC1CNC(=O)C2=C(C=CC(=C2)S(=O)(=O)N)OC,5355,N-[(1-ethylpyrrolidin-2-yl)methyl]-2-methoxy-5-sulfamoylbenzamide
+trifluoperazine,mind and nerves,trifluoperazine,ZEWQUBUPAILYHI,CN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)C(F)(F)F,5566,10-[3-(4-methylpiperazin-1-yl)propyl]-2-(trifluoromethyl)phenothiazine
+brexpiprazole,mind and nerves,brexpiprazole,ZKIAIYBUSXZPLP,O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1,,
+cariprazine,mind and nerves,cariprazine,KPWSJANDNDDRMB,CN(C)C(=O)N[C@H]1CC[C@H](CCN2CCN(c3cccc(Cl)c3Cl)CC2)CC1,,
+methylphenidate,mind and nerves,methylphenidate,DUGOZIWVEXMGBE,COC(=O)C(C1CCCCN1)C2=CC=CC=C2,4158,methyl 2-phenyl-2-piperidin-2-ylacetate
+atomoxetine,mind and nerves,atomoxetine,VHGCDTVCOLNTBX,CC1=CC=CC=C1O[C@H](CCNC)C2=CC=CC=C2,54841,(3R)-N-methyl-3-(2-methylphenoxy)-3-phenylpropan-1-amine
+amphetamine,mind and nerves,amphetamine,KWTSXDURSIMDCE,CC(CC1=CC=CC=C1)N,3007,1-phenylpropan-2-amine
+modafinil,mind and nerves,modafinil,YFGHCGITMMYXAQ,C1=CC=C(C=C1)C(C2=CC=CC=C2)S(=O)CC(=O)N,4236,2-benzhydrylsulfinylacetamide
+guanfacine,mind and nerves,guanfacine,INJOMKTZOLKMBF,C1=CC(=C(C(=C1)Cl)CC(=O)N=C(N)N)Cl,3519,"N-(diaminomethylidene)-2-(2,6-dichlorophenyl)acetamide"
+caffeine,mind and nerves,caffeine,RYYVLZVUVIJVGH,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,2519,"1,3,7-trimethylpurine-2,6-dione"
+phenytoin,mind and nerves,phenytoin,CXOFVDLJLONNDW,C1=CC=C(C=C1)C2(C(=O)NC(=O)N2)C3=CC=CC=C3,1775,"5,5-diphenylimidazolidine-2,4-dione"
+carbamazepine,mind and nerves,carbamazepine,FFGPTBGBLSHEPO,C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N,2554,benzo[b][1]benzazepine-11-carboxamide
+oxcarbazepine,mind and nerves,oxcarbazepine,CTRLABGOLIVAIY,C1C2=CC=CC=C2N(C3=CC=CC=C3C1=O)C(=O)N,34312,5-oxo-6H-benzo[b][1]benzazepine-11-carboxamide
+valproic acid,mind and nerves,valproic acid,NIJJYAXOARWZEE,CCCC(CCC)C(=O)O,3121,2-propylpentanoic acid
+lamotrigine,mind and nerves,lamotrigine,PYZRQGJRPPTADH,C1=CC(=C(C(=C1)Cl)Cl)C2=C(N=C(N=N2)N)N,3878,"6-(2,3-dichlorophenyl)-1,2,4-triazine-3,5-diamine"
+levetiracetam,mind and nerves,levetiracetam,HPHUVLMMVZITSG,CC[C@@H](C(=O)N)N1CCCC1=O,5284583,(2S)-2-(2-oxopyrrolidin-1-yl)butanamide
+topiramate,mind and nerves,topiramate,KJADKKWYZYXHBB,CC1(O[C@@H]2CO[C@@]3([C@H]([C@@H]2O1)OC(O3)(C)C)COS(=O)(=O)N)C,5284627,"[(1R,2S,6S,9R)-4,4,11,11-tetramethyl-3,5,7,10,12-pentaoxatricyclo[7.3.0.02,6]dodecan-6-yl]methyl sulfamate"
+gabapentin,mind and nerves,gabapentin,UGJMXCAKCUNAIE,C1CCC(CC1)(CC(=O)O)CN,3446,2-[1-(aminomethyl)cyclohexyl]acetic acid
+pregabalin,mind and nerves,pregabalin,AYXYPKUFHZROOJ,CC(C)C[C@@H](CC(=O)O)CN,5486971,(3S)-3-(aminomethyl)-5-methylhexanoic acid
+phenobarbital,mind and nerves,phenobarbital,DDBREPKUVSBGFI,CCC1(C(=O)NC(=O)NC1=O)C2=CC=CC=C2,4763,"5-ethyl-5-phenyl-1,3-diazinane-2,4,6-trione"
+primidone,mind and nerves,primidone,DQMZLTXERSFNPB,CCC1(C(=O)NCNC1=O)C2=CC=CC=C2,4909,"5-ethyl-5-phenyl-1,3-diazinane-4,6-dione"
+ethosuximide,mind and nerves,ethosuximide,HAPOVYFOVVWLRS,CCC1(CC(=O)NC1=O)C,3291,"3-ethyl-3-methylpyrrolidine-2,5-dione"
+lacosamide,mind and nerves,lacosamide,VPPJLAIAVCUEMN,CC(=O)N[C@H](COC)C(=O)NCC1=CC=CC=C1,219078,(2R)-2-acetamido-N-benzyl-3-methoxypropanamide
+zonisamide,mind and nerves,zonisamide,UBQNRHZMVUUOMG,C1=CC=C2C(=C1)C(=NO2)CS(=O)(=O)N,5734,"1,2-benzoxazol-3-ylmethanesulfonamide"
+rufinamide,mind and nerves,rufinamide,POGQSBRIGCQNEG,C1=CC(=C(C(=C1)F)CN2C=C(N=N2)C(=O)N)F,129228,"1-[(2,6-difluorophenyl)methyl]triazole-4-carboxamide"
+vigabatrin,mind and nerves,vigabatrin,PJDFLNIOAUIZSL,C=CC(CCC(=O)O)N,5665,4-aminohex-5-enoic acid
+tiagabine,mind and nerves,tiagabine,PBJUNZJWGZTSKL,CC1=C(SC=C1)C(=CCCN2CCC[C@H](C2)C(=O)O)C3=C(C=CS3)C,60648,"(3R)-1-[4,4-bis(3-methylthiophen-2-yl)but-3-enyl]piperidine-3-carboxylic acid"
+perampanel,mind and nerves,perampanel,PRMWGUBFXWROHD,N#Cc1ccccc1-c1cc(-c2ccccn2)cn(-c2ccccc2)c1=O,,"structure written by us, formula checked"
+levodopa,mind and nerves,levodopa,WTDRDQBEARUVNC,C1=CC(=C(C=C1C[C@@H](C(=O)O)N)O)O,6047,"(2S)-2-amino-3-(3,4-dihydroxyphenyl)propanoic acid"
+carbidopa,mind and nerves,carbidopa,TZFNLOMSOLWIDK,C[C@](CC1=CC(=C(C=C1)O)O)(C(=O)O)NN,34359,"(2S)-3-(3,4-dihydroxyphenyl)-2-hydrazinyl-2-methylpropanoic acid"
+entacapone,mind and nerves,entacapone,JRURYQJSLYLRLN,CCN(CC)C(=O)/C(=C/C1=CC(=C(C(=C1)O)O)[N+](=O)[O-])/C#N,5281081,"(E)-2-cyano-3-(3,4-dihydroxy-5-nitrophenyl)-N,N-diethylprop-2-enamide"
+pramipexole,mind and nerves,pramipexole,FASDKYOPVNHBLU,CCCN[C@H]1CCC2=C(C1)SC(=N2)N,119570,"(6S)-6-N-propyl-4,5,6,7-tetrahydro-1,3-benzothiazole-2,6-diamine"
+ropinirole,mind and nerves,ropinirole,UHSKFQJFRQCDBE,CCCN(CCC)CCC1=C2CC(=O)NC2=CC=C1,5095,"4-[2-(dipropylamino)ethyl]-1,3-dihydroindol-2-one"
+rasagiline,mind and nerves,rasagiline,RUOKEQAAGRXIBM,C#CCN[C@@H]1CCC2=CC=CC=C12,3052776,"(1R)-N-prop-2-ynyl-2,3-dihydro-1H-inden-1-amine"
+selegiline,mind and nerves,selegiline,MEZLKOACVSPNER,C[C@H](CC1=CC=CC=C1)N(C)CC#C,26757,(2R)-N-methyl-1-phenyl-N-prop-2-ynylpropan-2-amine
+benserazide,mind and nerves,benserazide,BNQDCRGUHNALGH,C1=CC(=C(C(=C1CNNC(=O)C(CO)N)O)O)O,2327,"2-amino-3-hydroxy-N'-[(2,3,4-trihydroxyphenyl)methyl]propanehydrazide"
+amantadine,mind and nerves,amantadine,DKNWSYNQZKUICI,C1C2CC3CC1CC(C2)(C3)N,2130,adamantan-1-amine
+trihexyphenidyl,mind and nerves,trihexyphenidyl,HWHLPVGTWGOCJO,C1CCC(CC1)C(CCN2CCCCC2)(C3=CC=CC=C3)O,5572,1-cyclohexyl-1-phenyl-3-piperidin-1-ylpropan-1-ol
+benztropine,mind and nerves,benztropine|benzatropine,GIJXKZJWITVLHI,CN1[C@@H]2CC[C@H]1CC(C2)OC(C3=CC=CC=C3)C4=CC=CC=C4,,
+donepezil,mind and nerves,donepezil,ADEBPBSSDYVVLD,COC1=C(C=C2C(=C1)CC(C2=O)CC3CCN(CC3)CC4=CC=CC=C4)OC,3152,"2-[(1-benzylpiperidin-4-yl)methyl]-5,6-dimethoxy-2,3-dihydroinden-1-one"
+rivastigmine,mind and nerves,rivastigmine,XSVMFMHYUFZWBK,CCN(C)C(=O)OC1=CC=CC(=C1)[C@H](C)N(C)C,77991,[3-[(1S)-1-(dimethylamino)ethyl]phenyl] N-ethyl-N-methylcarbamate
+galantamine,mind and nerves,galantamine,ASUTZQLVASHGKV,CN1CC[C@@]23C=C[C@@H](C[C@@H]2OC4=C(C=CC(=C34)C1)OC)O,,
+memantine,mind and nerves,memantine,BUGYDGFZZOZRHP,CC12CC3CC(C1)(CC(C3)(C2)N)C,4054,"3,5-dimethyladamantan-1-amine"
+sumatriptan,mind and nerves,sumatriptan,KQKPFRSPSRPDEB,CNS(=O)(=O)CC1=CC2=C(C=C1)NC=C2CCN(C)C,5358,1-[3-[2-(dimethylamino)ethyl]-1H-indol-5-yl]-N-methylmethanesulfonamide
+rizatriptan,mind and nerves,rizatriptan,ULFRLSNUDGIQQP,CN(C)CCC1=CNC2=C1C=C(C=C2)CN3C=NC=N3,5078,"N,N-dimethyl-2-[5-(1,2,4-triazol-1-ylmethyl)-1H-indol-3-yl]ethanamine"
+zolmitriptan,mind and nerves,zolmitriptan,ULSDMUVEXKOYBU,CN(C)CCC1=CNC2=C1C=C(C=C2)C[C@H]3COC(=O)N3,60857,"(4S)-4-[[3-[2-(dimethylamino)ethyl]-1H-indol-5-yl]methyl]-1,3-oxazolidin-2-one"
+eletriptan,mind and nerves,eletriptan,PWVXXGRKLHYWKM,CN1CCC[C@@H]1CC2=CNC3=C2C=C(C=C3)CCS(=O)(=O)C4=CC=CC=C4,77993,5-[2-(benzenesulfonyl)ethyl]-3-[[(2R)-1-methylpyrrolidin-2-yl]methyl]-1H-indole
+naratriptan,mind and nerves,naratriptan,AMKVXSZCKVJAGH,CNS(=O)(=O)CCC1=CC2=C(C=C1)NC=C2C3CCN(CC3)C,4440,N-methyl-2-[3-(1-methylpiperidin-4-yl)-1H-indol-5-yl]ethanesulfonamide
+riluzole,mind and nerves,riluzole,FTALBRSUTCGOEG,C1=CC2=C(C=C1OC(F)(F)F)SC(=N2)N,5070,"6-(trifluoromethoxy)-1,3-benzothiazol-2-amine"
+tetrabenazine,mind and nerves,tetrabenazine,MKJIEFSOBYUXJB,CC(C)CC1CN2CCC3=CC(=C(C=C3C2CC1=O)OC)OC,6018,"9,10-dimethoxy-3-(2-methylpropyl)-1,3,4,6,7,11b-hexahydrobenzo[a]quinolizin-2-one"
+nicotine,mind and nerves,nicotine,SNICXCGAKADSCV,CN1CCC[C@H]1C2=CN=CC=C2,89594,3-[(2S)-1-methylpyrrolidin-2-yl]pyridine
+varenicline,mind and nerves,varenicline,JQSHBVHOMNKWFT,C1[C@@H]2CNC[C@H]1C3=CC4=NC=CN=C4C=C23,5310966,"(1S,12R)-5,8,14-triazatetracyclo[10.3.1.02,11.04,9]hexadeca-2,4,6,8,10-pentaene"
+disulfiram,mind and nerves,disulfiram,AUZONCFQVSMFAP,CCN(CC)C(=S)SSC(=S)N(CC)CC,3117,"diethylcarbamothioylsulfanyl N,N-diethylcarbamodithioate"
+acamprosate,mind and nerves,acamprosate,AFCGFAGUEYAMAO,CC(=O)NCCCS(=O)(=O)O,71158,3-acetamidopropane-1-sulfonic acid
+atorvastatin,"heart, blood pressure, blood",atorvastatin,XUKUURHRXDUEBC,CC(C)C1=C(C(=C(N1CC[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4,60823,"(3R,5R)-7-[2-(4-fluorophenyl)-3-phenyl-4-(phenylcarbamoyl)-5-propan-2-ylpyrrol-1-yl]-3,5-dihydroxyheptanoic acid"
+simvastatin,"heart, blood pressure, blood",simvastatin,RYMZZMVNJRMUDD,CCC(C)(C)C(=O)O[C@H]1C[C@H](C=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@@H]3C[C@H](CC(=O)O3)O)C,54454,"[(1S,3R,7S,8S,8aR)-8-[2-[(2R,4R)-4-hydroxy-6-oxooxan-2-yl]ethyl]-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphthalen-1-yl] 2,2-dimethylbutanoate"
+rosuvastatin,"heart, blood pressure, blood",rosuvastatin,BPRHUIZQVSMCRT,CC(C)C1=NC(=NC(=C1/C=C/[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C,446157,"(E,3R,5S)-7-[4-(4-fluorophenyl)-2-[methyl(methylsulfonyl)amino]-6-propan-2-ylpyrimidin-5-yl]-3,5-dihydroxyhept-6-enoic acid"
+pravastatin,"heart, blood pressure, blood",pravastatin,TUZYXOIXSAXUGO,CC[C@H](C)C(=O)O[C@H]1C[C@@H](C=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@H](C[C@H](CC(=O)O)O)O)O,54687,"(3R,5R)-7-[(1S,2S,6S,8S,8aR)-6-hydroxy-2-methyl-8-[(2S)-2-methylbutanoyl]oxy-1,2,6,7,8,8a-hexahydronaphthalen-1-yl]-3,5-dihydroxyheptanoic acid"
+lovastatin,"heart, blood pressure, blood",lovastatin,PCZOHLXUXFIOCF,CC[C@H](C)C(=O)O[C@H]1C[C@H](C=C2[C@H]1[C@H]([C@H](C=C2)C)CC[C@@H]3C[C@H](CC(=O)O3)O)C,53232,"[(1S,3R,7S,8S,8aR)-8-[2-[(2R,4R)-4-hydroxy-6-oxooxan-2-yl]ethyl]-3,7-dimethyl-1,2,3,7,8,8a-hexahydronaphthalen-1-yl] (2S)-2-methylbutanoate"
+fluvastatin,"heart, blood pressure, blood",fluvastatin,FJLGEFLZQAZZCD,CC(C)N1C2=CC=CC=C2C(=C1/C=C/[C@@H](C[C@@H](CC(=O)O)O)O)C3=CC=C(C=C3)F,1548972,"(E,3S,5R)-7-[3-(4-fluorophenyl)-1-propan-2-ylindol-2-yl]-3,5-dihydroxyhept-6-enoic acid"
+pitavastatin,"heart, blood pressure, blood",pitavastatin,VGYFMXBACGZSIL,C1CC1C2=NC3=CC=CC=C3C(=C2/C=C/[C@H](C[C@H](CC(=O)O)O)O)C4=CC=C(C=C4)F,5282452,"(E,3R,5S)-7-[2-cyclopropyl-4-(4-fluorophenyl)quinolin-3-yl]-3,5-dihydroxyhept-6-enoic acid"
+ezetimibe,"heart, blood pressure, blood",ezetimibe,OLNTVTPDXPETLC,C1=CC(=CC=C1[C@@H]2[C@H](C(=O)N2C3=CC=C(C=C3)F)CC[C@@H](C4=CC=C(C=C4)F)O)O,150311,"(3R,4S)-1-(4-fluorophenyl)-3-[(3S)-3-(4-fluorophenyl)-3-hydroxypropyl]-4-(4-hydroxyphenyl)azetidin-2-one"
+fenofibrate,"heart, blood pressure, blood",fenofibrate,YMTINGFKWWXKFG,CC(C)OC(=O)C(C)(C)OC1=CC=C(C=C1)C(=O)C2=CC=C(C=C2)Cl,3339,propan-2-yl 2-[4-(4-chlorobenzoyl)phenoxy]-2-methylpropanoate
+gemfibrozil,"heart, blood pressure, blood",gemfibrozil,HEMJJKBWTPKOJG,CC1=CC(=C(C=C1)C)OCCCC(C)(C)C(=O)O,3463,"5-(2,5-dimethylphenoxy)-2,2-dimethylpentanoic acid"
+bezafibrate,"heart, blood pressure, blood",bezafibrate,IIBYAHWJQTYFKB,CC(C)(C(=O)O)OC1=CC=C(C=C1)CCNC(=O)C2=CC=C(C=C2)Cl,39042,2-[4-[2-[(4-chlorobenzoyl)amino]ethyl]phenoxy]-2-methylpropanoic acid
+niacin,"heart, blood pressure, blood",niacin|nicotinic acid,PVNIIMVLHYAWGP,C1=CC(=CN=C1)C(=O)O,938,pyridine-3-carboxylic acid
+amlodipine,"heart, blood pressure, blood",amlodipine,HTIQEAQVCYTUBX,CCOC(=O)C1=C(NC(=C(C1C2=CC=CC=C2Cl)C(=O)OC)C)COCCN,2162,"3-O-ethyl 5-O-methyl 2-(2-aminoethoxymethyl)-4-(2-chlorophenyl)-6-methyl-1,4-dihydropyridine-3,5-dicarboxylate"
+nifedipine,"heart, blood pressure, blood",nifedipine,HYIMSNHJOBLJNT,CC1=C(C(C(=C(N1)C)C(=O)OC)C2=CC=CC=C2[N+](=O)[O-])C(=O)OC,4485,"dimethyl 2,6-dimethyl-4-(2-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate"
+felodipine,"heart, blood pressure, blood",felodipine,RZTAMFZIAATZDJ,CCOC(=O)C1=C(NC(=C(C1C2=C(C(=CC=C2)Cl)Cl)C(=O)OC)C)C,3333,"5-O-ethyl 3-O-methyl 4-(2,3-dichlorophenyl)-2,6-dimethyl-1,4-dihydropyridine-3,5-dicarboxylate"
+diltiazem,"heart, blood pressure, blood",diltiazem,HSUGRBWQSSZJOP,CC(=O)O[C@@H]1[C@@H](SC2=CC=CC=C2N(C1=O)CCN(C)C)C3=CC=C(C=C3)OC,39186,"[(2S,3S)-5-[2-(dimethylamino)ethyl]-2-(4-methoxyphenyl)-4-oxo-2,3-dihydro-1,5-benzothiazepin-3-yl] acetate"
+verapamil,"heart, blood pressure, blood",verapamil,SGTNSNPWRIOYBX,CC(C)C(CCCN(C)CCC1=CC(=C(C=C1)OC)OC)(C#N)C2=CC(=C(C=C2)OC)OC,2520,"2-(3,4-dimethoxyphenyl)-5-[2-(3,4-dimethoxyphenyl)ethyl-methylamino]-2-propan-2-ylpentanenitrile"
+nimodipine,"heart, blood pressure, blood",nimodipine,UIAGMCDKSXEBJQ,CC1=C(C(C(=C(N1)C)C(=O)OC(C)C)C2=CC(=CC=C2)[N+](=O)[O-])C(=O)OCCOC,4497,"3-O-(2-methoxyethyl) 5-O-propan-2-yl 2,6-dimethyl-4-(3-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate"
+isradipine,"heart, blood pressure, blood",isradipine,HMJIYCCIJYRONP,CC1=C(C(C(=C(N1)C)C(=O)OC(C)C)C2=CC=CC3=NON=C32)C(=O)OC,3784,"3-O-methyl 5-O-propan-2-yl 4-(2,1,3-benzoxadiazol-4-yl)-2,6-dimethyl-1,4-dihydropyridine-3,5-dicarboxylate"
+lercanidipine,"heart, blood pressure, blood",lercanidipine,ZDXUKAKRHYTAKV,CC1=C(C(C(=C(N1)C)C(=O)OC(C)(C)CN(C)CCC(C2=CC=CC=C2)C3=CC=CC=C3)C4=CC(=CC=C4)[N+](=O)[O-])C(=O)OC,65866,"5-O-[1-[3,3-diphenylpropyl(methyl)amino]-2-methylpropan-2-yl] 3-O-methyl 2,6-dimethyl-4-(3-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate"
+lisinopril,"heart, blood pressure, blood",lisinopril,RLAWWYSOJDYHDC,C1C[C@H](N(C1)C(=O)[C@H](CCCCN)N[C@@H](CCC2=CC=CC=C2)C(=O)O)C(=O)O,5362119,(2S)-1-[(2S)-6-amino-2-[[(1S)-1-carboxy-3-phenylpropyl]amino]hexanoyl]pyrrolidine-2-carboxylic acid
+enalapril,"heart, blood pressure, blood",enalapril,GBXSMTUPTTWBMN,CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2CCC[C@H]2C(=O)O,5388962,(2S)-1-[(2S)-2-[[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino]propanoyl]pyrrolidine-2-carboxylic acid
+ramipril,"heart, blood pressure, blood",ramipril,HDACQVRGBOVJII,CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2[C@H]3CCC[C@H]3C[C@H]2C(=O)O,5362129,"(2S,3aS,6aS)-1-[(2S)-2-[[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino]propanoyl]-3,3a,4,5,6,6a-hexahydro-2H-cyclopenta[b]pyrrole-2-carboxylic acid"
+captopril,"heart, blood pressure, blood",captopril,FAKRSMQSSFJEIM,C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O,44093,(2S)-1-[(2S)-2-methyl-3-sulfanylpropanoyl]pyrrolidine-2-carboxylic acid
+benazepril,"heart, blood pressure, blood",benazepril,XPCFTKFZXHTYIP,CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@H]2CCC3=CC=CC=C3N(C2=O)CC(=O)O,5362124,"2-[(3S)-3-[[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino]-2-oxo-4,5-dihydro-3H-1-benzazepin-1-yl]acetic acid"
+perindopril,"heart, blood pressure, blood",perindopril,IPVQLZZIHOAWMC,CCC[C@@H](C(=O)OCC)N[C@@H](C)C(=O)N1[C@H]2CCCC[C@H]2C[C@H]1C(=O)O,107807,"(2S,3aS,7aS)-1-[(2S)-2-[[(2S)-1-ethoxy-1-oxopentan-2-yl]amino]propanoyl]-2,3,3a,4,5,6,7,7a-octahydroindole-2-carboxylic acid"
+quinapril,"heart, blood pressure, blood",quinapril,JSDRRTOADPPCHY,CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2CC3=CC=CC=C3C[C@H]2C(=O)O,54892,"(3S)-2-[(2S)-2-[[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino]propanoyl]-3,4-dihydro-1H-isoquinoline-3-carboxylic acid"
+fosinopril,"heart, blood pressure, blood",fosinopril,BIDNLKIUORFRQP,CCC(=O)O[C@H](C(C)C)O[P@@](=O)(CCCCC1=CC=CC=C1)CC(=O)N2C[C@@H](C[C@H]2C(=O)O)C3CCCCC3,,
+trandolapril,"heart, blood pressure, blood",trandolapril,VXFJYXUZANRPDJ,CCOC(=O)[C@H](CCC1=CC=CC=C1)N[C@@H](C)C(=O)N2[C@H]3CCCC[C@@H]3C[C@H]2C(=O)O,5484727,"(2S,3aR,7aS)-1-[(2S)-2-[[(2S)-1-ethoxy-1-oxo-4-phenylbutan-2-yl]amino]propanoyl]-2,3,3a,4,5,6,7,7a-octahydroindole-2-carboxylic acid"
+losartan,"heart, blood pressure, blood",losartan,PSIFNNKUMBGKDQ,CCCCC1=NC(=C(N1CC2=CC=C(C=C2)C3=CC=CC=C3C4=NNN=N4)CO)Cl,3961,[2-butyl-5-chloro-3-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]imidazol-4-yl]methanol
+valsartan,"heart, blood pressure, blood",valsartan,ACWBQPMHZXGDFX,CCCCC(=O)N(CC1=CC=C(C=C1)C2=CC=CC=C2C3=NNN=N3)[C@@H](C(C)C)C(=O)O,60846,(2S)-3-methyl-2-[pentanoyl-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]amino]butanoic acid
+irbesartan,"heart, blood pressure, blood",irbesartan,YOSHYTLCDANDAN,CCCCC1=NC2(CCCC2)C(=O)N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5,3749,"2-butyl-3-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]-1,3-diazaspiro[4.4]non-1-en-4-one"
+candesartan,"heart, blood pressure, blood",candesartan,HTQMVQVXFRQIKW,CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NNN=N5)C(=O)O,2541,2-ethoxy-3-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]benzimidazole-4-carboxylic acid
+olmesartan,"heart, blood pressure, blood",olmesartan,VTRAEEWXHOVJFV,CCCC1=NC(=C(N1CC2=CC=C(C=C2)C3=CC=CC=C3C4=NNN=N4)C(=O)O)C(C)(C)O,158781,5-(2-hydroxypropan-2-yl)-2-propyl-3-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]imidazole-4-carboxylic acid
+telmisartan,"heart, blood pressure, blood",telmisartan,RMMXLENWKUUMAY,CCCC1=NC2=C(N1CC3=CC=C(C=C3)C4=CC=CC=C4C(=O)O)C=C(C=C2C)C5=NC6=CC=CC=C6N5C,65999,2-[4-[[4-methyl-6-(1-methylbenzimidazol-2-yl)-2-propylbenzimidazol-1-yl]methyl]phenyl]benzoic acid
+azilsartan,"heart, blood pressure, blood",azilsartan,KGSXMPPBFPAXLY,CCOc1nc2cccc(C(=O)O)c2n1Cc1ccc(-c2ccccc2-c2nc(=O)o[nH]2)cc1,,
+sacubitril,"heart, blood pressure, blood",sacubitril,PYNXFZCZUAOOQC,CCOC(=O)C(C)CC(CC1=CC=C(C=C1)C2=CC=CC=C2)NC(=O)CCC(=O)O,,
+metoprolol,"heart, blood pressure, blood",metoprolol,IUBSYMUCCVWXPE,CC(C)NCC(COC1=CC=C(C=C1)CCOC)O,4171,1-[4-(2-methoxyethyl)phenoxy]-3-(propan-2-ylamino)propan-2-ol
+atenolol,"heart, blood pressure, blood",atenolol,METKIMKYRPQLGS,CC(C)NCC(COC1=CC=C(C=C1)CC(=O)N)O,2249,2-[4-[2-hydroxy-3-(propan-2-ylamino)propoxy]phenyl]acetamide
+propranolol,"heart, blood pressure, blood",propranolol,AQHHHDLHHXJYJD,CC(C)NCC(COC1=CC=CC2=CC=CC=C21)O,4946,1-naphthalen-1-yloxy-3-(propan-2-ylamino)propan-2-ol
+bisoprolol,"heart, blood pressure, blood",bisoprolol,VHYCDWMUTMEGQY,CC(C)NCC(COC1=CC=C(C=C1)COCCOC(C)C)O,2405,1-(propan-2-ylamino)-3-[4-(2-propan-2-yloxyethoxymethyl)phenoxy]propan-2-ol
+carvedilol,"heart, blood pressure, blood",carvedilol,OGHNVEJMJSYVRP,COC1=CC=CC=C1OCCNCC(COC2=CC=CC3=C2C4=CC=CC=C4N3)O,2585,1-(9H-carbazol-4-yloxy)-3-[2-(2-methoxyphenoxy)ethylamino]propan-2-ol
+labetalol,"heart, blood pressure, blood",labetalol,SGUAFYQXFOLMHL,CC(CCC1=CC=CC=C1)NCC(C2=CC(=C(C=C2)O)C(=O)N)O,3869,2-hydroxy-5-[1-hydroxy-2-(4-phenylbutan-2-ylamino)ethyl]benzamide
+nebivolol,"heart, blood pressure, blood",nebivolol,KOHIRBRYDXPAMZ,C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O,71301,"1-(6-fluoro-3,4-dihydro-2H-chromen-2-yl)-2-[[2-(6-fluoro-3,4-dihydro-2H-chromen-2-yl)-2-hydroxyethyl]amino]ethanol"
+nadolol,"heart, blood pressure, blood",nadolol,VWPOSFSPZNDTMJ,CC(C)(C)NCC(COC1=CC=CC2=C1C[C@@H]([C@@H](C2)O)O)O,39147,"(2R,3S)-5-[3-(tert-butylamino)-2-hydroxypropoxy]-1,2,3,4-tetrahydronaphthalene-2,3-diol"
+sotalol,"heart, blood pressure, blood",sotalol,ZBMZVLHSJCTVON,CC(C)NCC(C1=CC=C(C=C1)NS(=O)(=O)C)O,5253,N-[4-[1-hydroxy-2-(propan-2-ylamino)ethyl]phenyl]methanesulfonamide
+timolol,"heart, blood pressure, blood",timolol,BLJRIMJGRPQVNF,CC(C)(C)NC[C@@H](COC1=NSN=C1N2CCOCC2)O,33624,"(2S)-1-(tert-butylamino)-3-[(4-morpholin-4-yl-1,2,5-thiadiazol-3-yl)oxy]propan-2-ol"
+esmolol,"heart, blood pressure, blood",esmolol,AQNDDEOPVVGCPG,CC(C)NCC(COC1=CC=C(C=C1)CCC(=O)OC)O,59768,methyl 3-[4-[2-hydroxy-3-(propan-2-ylamino)propoxy]phenyl]propanoate
+pindolol,"heart, blood pressure, blood",pindolol,JZQKKSLKJUAGIC,CC(C)NCC(COC1=CC=CC2=C1C=CN2)O,4828,1-(1H-indol-4-yloxy)-3-(propan-2-ylamino)propan-2-ol
+acebutolol,"heart, blood pressure, blood",acebutolol,GOEMGAFJFRBGGG,CCCC(=O)NC1=CC(=C(C=C1)OCC(CNC(C)C)O)C(=O)C,1978,N-[3-acetyl-4-[2-hydroxy-3-(propan-2-ylamino)propoxy]phenyl]butanamide
+betaxolol,"heart, blood pressure, blood",betaxolol,NWIUTZDMDHAVTP,CC(C)NCC(COC1=CC=C(C=C1)CCOCC2CC2)O,2369,1-[4-[2-(cyclopropylmethoxy)ethyl]phenoxy]-3-(propan-2-ylamino)propan-2-ol
+hydrochlorothiazide,"heart, blood pressure, blood",hydrochlorothiazide,JZUFKLXOESDKRF,C1NC2=CC(=C(C=C2S(=O)(=O)N1)S(=O)(=O)N)Cl,3639,"6-chloro-1,1-dioxo-3,4-dihydro-2H-1lambda6,2,4-benzothiadiazine-7-sulfonamide"
+chlorthalidone,"heart, blood pressure, blood",chlorthalidone|chlortalidone,JIVPVXMEBJLZRO,C1=CC=C2C(=C1)C(=O)NC2(C3=CC(=C(C=C3)Cl)S(=O)(=O)N)O,2732,2-chloro-5-(1-hydroxy-3-oxo-2H-isoindol-1-yl)benzenesulfonamide
+furosemide,"heart, blood pressure, blood",furosemide,ZZUFCTLCJUWOSV,C1=COC(=C1)CNC2=CC(=C(C=C2C(=O)O)S(=O)(=O)N)Cl,3440,4-chloro-2-(furan-2-ylmethylamino)-5-sulfamoylbenzoic acid
+bumetanide,"heart, blood pressure, blood",bumetanide,MAEIEVLCKWDQJH,CCCCNC1=C(C(=CC(=C1)C(=O)O)S(=O)(=O)N)OC2=CC=CC=C2,2471,3-(butylamino)-4-phenoxy-5-sulfamoylbenzoic acid
+torsemide,"heart, blood pressure, blood",torsemide|torasemide,NGBFQHCMQULJNZ,CC1=CC(=CC=C1)NC2=C(C=NC=C2)S(=O)(=O)NC(=O)NC(C)C,41781,1-[[4-(3-methylanilino)-3-pyridinyl]sulfonyl]-3-propan-2-ylurea
+spironolactone,"heart, blood pressure, blood",spironolactone,LXMSZDCAJNLERA,CC(=O)S[C@@H]1CC2=CC(=O)CC[C@@]2([C@@H]3[C@@H]1[C@@H]4CC[C@]5([C@]4(CC3)C)CCC(=O)O5)C,5833,"S-[(7R,8R,9S,10R,13S,14S,17R)-10,13-dimethyl-3,5'-dioxospiro[2,6,7,8,9,11,12,14,15,16-decahydro-1H-cyclopenta[a]phenanthrene-17,2'-oxolane]-7-yl] ethanethioate"
+eplerenone,"heart, blood pressure, blood",eplerenone,JUKPWJGBANNWMW,C[C@]12CCC(=O)C=C1C[C@H]([C@@H]3[C@]24[C@H](O4)C[C@]5([C@H]3CC[C@@]56CCC(=O)O6)C)C(=O)OC,443872,"methyl (1R,2S,9R,10R,11S,14R,15S,17R)-2,15-dimethyl-5,5'-dioxospiro[18-oxapentacyclo[8.8.0.01,17.02,7.011,15]octadec-6-ene-14,2'-oxolane]-9-carboxylate"
+triamterene,"heart, blood pressure, blood",triamterene,FNYLWPVRPXGIIP,C1=CC=C(C=C1)C2=NC3=C(N=C(N=C3N=C2N)N)N,5546,"6-phenylpteridine-2,4,7-triamine"
+amiloride,"heart, blood pressure, blood",amiloride,XSDQTOBWRPYKKA,C1(=C(N=C(C(=N1)Cl)N)N)C(=O)N=C(N)N,16231,"3,5-diamino-6-chloro-N-(diaminomethylidene)pyrazine-2-carboxamide"
+indapamide,"heart, blood pressure, blood",indapamide,NDDAHWYSQHTHNT,CC1CC2=CC=CC=C2N1NC(=O)C3=CC(=C(C=C3)Cl)S(=O)(=O)N,3702,"4-chloro-N-(2-methyl-2,3-dihydroindol-1-yl)-3-sulfamoylbenzamide"
+metolazone,"heart, blood pressure, blood",metolazone,AQCHWTWZEMGIFD,CC1NC2=CC(=C(C=C2C(=O)N1C3=CC=CC=C3C)S(=O)(=O)N)Cl,4170,"7-chloro-2-methyl-3-(2-methylphenyl)-4-oxo-1,2-dihydroquinazoline-6-sulfonamide"
+acetazolamide,"heart, blood pressure, blood",acetazolamide,BZKPWHYZMXOIDC,CC(=O)NC1=NN=C(S1)S(=O)(=O)N,1986,"N-(5-sulfamoyl-1,3,4-thiadiazol-2-yl)acetamide"
+clonidine,"heart, blood pressure, blood",clonidine,GJSURZIOUXUGAL,C1CN=C(N1)NC2=C(C=CC=C2Cl)Cl,2803,"N-(2,6-dichlorophenyl)-4,5-dihydro-1H-imidazol-2-amine"
+methyldopa,"heart, blood pressure, blood",methyldopa,CJCSPKMFHVPWAR,C[C@](CC1=CC(=C(C=C1)O)O)(C(=O)O)N,38853,"(2S)-2-amino-3-(3,4-dihydroxyphenyl)-2-methylpropanoic acid"
+hydralazine,"heart, blood pressure, blood",hydralazine,RPTUSVTUFVMDQK,C1=CC=C2C(=C1)C=NN=C2NN,3637,phthalazin-1-ylhydrazine
+minoxidil,"heart, blood pressure, blood",minoxidil,ZIMGGGWCDYVHOY,C1CCN(CC1)C2=NC(=N)N(C(=C2)N)O,4201,3-hydroxy-2-imino-6-piperidin-1-ylpyrimidin-4-amine
+doxazosin,"heart, blood pressure, blood",doxazosin,RUZYUOTYCVRMRZ,COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCN(CC3)C(=O)C4COC5=CC=CC=C5O4)N)OC,3157,"[4-(4-amino-6,7-dimethoxyquinazolin-2-yl)piperazin-1-yl]-(2,3-dihydro-1,4-benzodioxin-3-yl)methanone"
+prazosin,"heart, blood pressure, blood",prazosin,IENZQIKPVFGBNW,COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCN(CC3)C(=O)C4=CC=CO4)N)OC,4893,"[4-(4-amino-6,7-dimethoxyquinazolin-2-yl)piperazin-1-yl]-(furan-2-yl)methanone"
+terazosin,"heart, blood pressure, blood",terazosin,VCKUSRYTPJJLNI,COC1=C(C=C2C(=C1)C(=NC(=N2)N3CCN(CC3)C(=O)C4CCCO4)N)OC,5401,"[4-(4-amino-6,7-dimethoxyquinazolin-2-yl)piperazin-1-yl]-(oxolan-2-yl)methanone"
+isosorbide dinitrate,"heart, blood pressure, blood",isosorbide dinitrate,MOYKHGMNXAOIAT,C1[C@H]([C@@H]2[C@H](O1)[C@H](CO2)O[N+](=O)[O-])O[N+](=O)[O-],6883,"[(3S,3aS,6R,6aS)-3-nitrooxy-2,3,3a,5,6,6a-hexahydrofuro[3,2-b]furan-6-yl] nitrate"
+isosorbide mononitrate,"heart, blood pressure, blood",isosorbide mononitrate,YWXYYJSYQOXTPL,C1[C@@H]([C@@H]2[C@H](O1)[C@@H](CO2)O[N+](=O)[O-])O,27661,"[(3S,3aR,6R,6aS)-3-hydroxy-2,3,3a,5,6,6a-hexahydrofuro[3,2-b]furan-6-yl] nitrate"
+nitroglycerin,"heart, blood pressure, blood",nitroglycerin,SNIOPGDIGTZGOP,C(C(CO[N+](=O)[O-])O[N+](=O)[O-])O[N+](=O)[O-],4510,"1,3-dinitrooxypropan-2-yl nitrate"
+ranolazine,"heart, blood pressure, blood",ranolazine,XKLMZUWKNUAPSZ,CC1=C(C(=CC=C1)C)NC(=O)CN2CCN(CC2)CC(COC3=CC=CC=C3OC)O,56959,"N-(2,6-dimethylphenyl)-2-[4-[2-hydroxy-3-(2-methoxyphenoxy)propyl]piperazin-1-yl]acetamide"
+ivabradine,"heart, blood pressure, blood",ivabradine,ACRHBAYQBXXRTO,CN(CCCN1CCC2=CC(=C(C=C2CC1=O)OC)OC)C[C@H]3CC4=CC(=C(C=C34)OC)OC,132999,"3-[3-[[(7S)-3,4-dimethoxy-7-bicyclo[4.2.0]octa-1,3,5-trienyl]methyl-methylamino]propyl]-7,8-dimethoxy-2,5-dihydro-1H-3-benzazepin-4-one"
+digoxin,"heart, blood pressure, blood",digoxin,LTMHDMANZUZIPE,C[C@@H]1[C@H]([C@H](C[C@@H](O1)O[C@@H]2[C@H](O[C@H](C[C@@H]2O)O[C@@H]3[C@H](O[C@H](C[C@@H]3O)O[C@H]4CC[C@]5([C@@H](C4)CC[C@@H]6[C@@H]5C[C@H]([C@]7([C@@]6(CC[C@@H]7C8=CC(=O)OC8)O)C)O)C)C)C)O)O,2724385,"3-[(3S,5R,8R,9S,10S,12R,13S,14S,17R)-3-[(2R,4S,5S,6R)-5-[(2S,4S,5S,6R)-5-[(2S,4S,5S,6R)-4,5-dihydroxy-6-methyloxan-2-yl]oxy-4-hydroxy-6-methyloxan-2-yl]oxy-4-hydroxy-6-methyloxan-2-yl]oxy-12,14-dihydroxy-10,13-dimethyl-1,2,3,4,5,6,7,8,9,11,12,15,16,17-tetradecahydrocyclopenta[a]phenanthren-17-yl]-2H-furan-5-one"
+amiodarone,"heart, blood pressure, blood",amiodarone,IYIKLHRQXLHMJQ,CCCCC1=C(C2=CC=CC=C2O1)C(=O)C3=CC(=C(C(=C3)I)OCCN(CC)CC)I,2157,"(2-butyl-1-benzofuran-3-yl)-[4-[2-(diethylamino)ethoxy]-3,5-diiodophenyl]methanone"
+dronedarone,"heart, blood pressure, blood",dronedarone,ZQTNQVWKHCQYLQ,CCCCC1=C(C2=C(O1)C=CC(=C2)NS(=O)(=O)C)C(=O)C3=CC=C(C=C3)OCCCN(CCCC)CCCC,208898,N-[2-butyl-3-[4-[3-(dibutylamino)propoxy]benzoyl]-1-benzofuran-5-yl]methanesulfonamide
+flecainide,"heart, blood pressure, blood",flecainide,DJBNUMBKLMJRSA,C1CCNC(C1)CNC(=O)C2=C(C=CC(=C2)OCC(F)(F)F)OCC(F)(F)F,3356,"N-(piperidin-2-ylmethyl)-2,5-bis(2,2,2-trifluoroethoxy)benzamide"
+propafenone,"heart, blood pressure, blood",propafenone,JWHAUXFOSRPERK,CCCNCC(COC1=CC=CC=C1C(=O)CCC2=CC=CC=C2)O,4932,1-[2-[2-hydroxy-3-(propylamino)propoxy]phenyl]-3-phenylpropan-1-one
+quinidine,"heart, blood pressure, blood",quinidine,LOUPRKONTZGTKE,COC1=CC2=C(C=CN=C2C=C1)[C@@H]([C@H]3C[C@@H]4CCN3C[C@@H]4C=C)O,,
+procainamide,"heart, blood pressure, blood",procainamide,REQCZEXYDRLIBE,CCN(CC)CCNC(=O)C1=CC=C(C=C1)N,4913,4-amino-N-[2-(diethylamino)ethyl]benzamide
+mexiletine,"heart, blood pressure, blood",mexiletine,VLPIATFUUWWMKC,CC1=C(C(=CC=C1)C)OCC(C)N,4178,"1-(2,6-dimethylphenoxy)propan-2-amine"
+warfarin,"heart, blood pressure, blood",warfarin,PJVWKTKQMONHTI,CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O,,
+rivaroxaban,"heart, blood pressure, blood",rivaroxaban,KGFYHTZWPPHNLQ,C1COCC(=O)N1C2=CC=C(C=C2)N3C[C@@H](OC3=O)CNC(=O)C4=CC=C(S4)Cl,,
+apixaban,"heart, blood pressure, blood",apixaban,QNZCBYKSOIHPEH,COC1=CC=C(C=C1)N2C3=C(CCN(C3=O)C4=CC=C(C=C4)N5CCCCC5=O)C(=N2)C(=O)N,,
+dabigatran,"heart, blood pressure, blood",dabigatran,YBSJFWOBGCMAKL,CN1C2=C(C=C(C=C2)C(=O)N(CCC(=O)O)C3=CC=CC=N3)N=C1CNC4=CC=C(C=C4)C(=N)N,216210,3-[[2-[(4-carbamimidoylanilino)methyl]-1-methylbenzimidazole-5-carbonyl]-pyridin-2-ylamino]propanoic acid
+edoxaban,"heart, blood pressure, blood",edoxaban,HGVDHZBSSITLCT,CN1CCC2=C(C1)SC(=N2)C(=O)NC3CC(CCC3NC(=O)C(=O)NC4=NC=C(C=C4)Cl)C(=O)N(C)C,,
+clopidogrel,"heart, blood pressure, blood",clopidogrel,GKTWGGQPFAXNFI,COC(=O)[C@H](C1=CC=CC=C1Cl)N2CCC3=C(C2)C=CS3,60606,"methyl (2S)-2-(2-chlorophenyl)-2-(6,7-dihydro-4H-thieno[3,2-c]pyridin-5-yl)acetate"
+prasugrel,"heart, blood pressure, blood",prasugrel,DTGLZDAWLRGWQN,CC(=O)OC1=CC2=C(S1)CCN(C2)C(C3=CC=CC=C3F)C(=O)C4CC4,,
+ticagrelor,"heart, blood pressure, blood",ticagrelor,OEKWJQXRCDYSHL,CCCSc1nc(N[C@@H]2C[C@H]2c2cc(F)c(F)cc2)c2nnn([C@@H]3C[C@H](OCCO)[C@@H](O)[C@H]3O)c2n1,,
+cilostazol,"heart, blood pressure, blood",cilostazol,RRGUKTPIGVIEKM,C1CCC(CC1)N2C(=NN=N2)CCCCOC3=CC4=C(C=C3)NC(=O)CC4,2754,"6-[4-(1-cyclohexyltetrazol-5-yl)butoxy]-3,4-dihydro-1H-quinolin-2-one"
+dipyridamole,"heart, blood pressure, blood",dipyridamole,IZEKFCXSFNUWAM,C1CCN(CC1)C2=NC(=NC3=C2N=C(N=C3N4CCCCC4)N(CCO)CCO)N(CCO)CCO,3108,"2-[[2-[bis(2-hydroxyethyl)amino]-4,8-di(piperidin-1-yl)pyrimido[5,4-d]pyrimidin-6-yl]-(2-hydroxyethyl)amino]ethanol"
+pentoxifylline,"heart, blood pressure, blood",pentoxifylline,BYPFEZZEUUWMEJ,CC(=O)CCCCN1C(=O)C2=C(N=CN2C)N(C1=O)C,4740,"3,7-dimethyl-1-(5-oxohexyl)purine-2,6-dione"
+tranexamic acid,"heart, blood pressure, blood",tranexamic acid,GYDJEQRTZSCIOI,C1CC(CCC1CN)C(=O)O,,
+bosentan,"heart, blood pressure, blood",bosentan,GJPICJJJRGTNOD,CC(C)(C)C1=CC=C(C=C1)S(=O)(=O)NC2=C(C(=NC(=N2)C3=NC=CC=N3)OCCO)OC4=CC=CC=C4OC,104865,4-tert-butyl-N-[6-(2-hydroxyethoxy)-5-(2-methoxyphenoxy)-2-pyrimidin-2-ylpyrimidin-4-yl]benzenesulfonamide
+ambrisentan,"heart, blood pressure, blood",ambrisentan,OUJTZYPIHDYQMC,CC1=CC(=NC(=N1)O[C@H](C(=O)O)C(C2=CC=CC=C2)(C3=CC=CC=C3)OC)C,,
+midodrine,"heart, blood pressure, blood",midodrine,PTKSEFOSCHHMPD,COC1=CC(=C(C=C1)OC)C(CNC(=O)CN)O,4195,"2-amino-N-[2-(2,5-dimethoxyphenyl)-2-hydroxyethyl]acetamide"
+epinephrine,"heart, blood pressure, blood",epinephrine|adrenaline,UCTWMZQNUQWSLP,CNC[C@@H](C1=CC(=C(C=C1)O)O)O,5816,"4-[(1R)-1-hydroxy-2-(methylamino)ethyl]benzene-1,2-diol"
+norepinephrine,"heart, blood pressure, blood",norepinephrine|noradrenaline,SFLSHLFXELFNJZ,C1=CC(=C(C=C1[C@H](CN)O)O)O,439260,"4-[(1R)-2-amino-1-hydroxyethyl]benzene-1,2-diol"
+dopamine,"heart, blood pressure, blood",dopamine,VYFYYTLLBUKUHU,C1=CC(=C(C=C1CCN)O)O,681,"4-(2-aminoethyl)benzene-1,2-diol"
+dobutamine,"heart, blood pressure, blood",dobutamine,JRWZLRBJNMZMFE,CC(CCC1=CC=C(C=C1)O)NCCC2=CC(=C(C=C2)O)O,36811,"4-[2-[4-(4-hydroxyphenyl)butan-2-ylamino]ethyl]benzene-1,2-diol"
+atropine,"heart, blood pressure, blood",atropine,RKUNBYITZUJHSG,CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)C(CO)C3=CC=CC=C3,,
+metformin,hormones and metabolism,metformin,XZWYZXLIPXDOLR,CN(C)C(=N)N=C(N)N,4091,"3-(diaminomethylidene)-1,1-dimethylguanidine"
+glipizide,hormones and metabolism,glipizide,ZJJXGWJIGJFDTL,CC1=CN=C(C=N1)C(=O)NCCC2=CC=C(C=C2)S(=O)(=O)NC(=O)NC3CCCCC3,3478,N-[2-[4-(cyclohexylcarbamoylsulfamoyl)phenyl]ethyl]-5-methylpyrazine-2-carboxamide
+glimepiride,hormones and metabolism,glimepiride,WIGIZIANZCJQQY,CCC1=C(CN(C1=O)C(=O)NCCC2=CC=C(C=C2)S(=O)(=O)NC(=O)NC3CCC(CC3)C)C,,
+glibenclamide,hormones and metabolism,glibenclamide|glyburide,ZNNLBTZKUZBEKO,COC1=C(C=C(C=C1)Cl)C(=O)NCCC2=CC=C(C=C2)S(=O)(=O)NC(=O)NC3CCCCC3,3488,5-chloro-N-[2-[4-(cyclohexylcarbamoylsulfamoyl)phenyl]ethyl]-2-methoxybenzamide
+gliclazide,hormones and metabolism,gliclazide,BOVGTQGAOIONJV,CC1=CC=C(C=C1)S(=O)(=O)NC(=O)NN2CC3CCCC3C2,3475,"1-(3,3a,4,5,6,6a-hexahydro-1H-cyclopenta[c]pyrrol-2-yl)-3-(4-methylphenyl)sulfonylurea"
+pioglitazone,hormones and metabolism,pioglitazone,HYAFETHFCAUJAY,CCC1=CN=C(C=C1)CCOC2=CC=C(C=C2)CC3C(=O)NC(=O)S3,4829,"5-[[4-[2-(5-ethyl-2-pyridinyl)ethoxy]phenyl]methyl]-1,3-thiazolidine-2,4-dione"
+rosiglitazone,hormones and metabolism,rosiglitazone,YASAKCUCGLMORW,CN(CCOC1=CC=C(C=C1)CC2C(=O)NC(=O)S2)C3=CC=CC=N3,77999,"5-[[4-[2-[methyl(pyridin-2-yl)amino]ethoxy]phenyl]methyl]-1,3-thiazolidine-2,4-dione"
+sitagliptin,hormones and metabolism,sitagliptin,MFFMDFFZMYYVKS,C1CN2C(=NN=C2C(F)(F)F)CN1C(=O)C[C@@H](CC3=CC(=C(C=C3F)F)F)N,4369359,"(3R)-3-amino-1-[3-(trifluoromethyl)-6,8-dihydro-5H-[1,2,4]triazolo[4,3-a]pyrazin-7-yl]-4-(2,4,5-trifluorophenyl)butan-1-one"
+saxagliptin,hormones and metabolism,saxagliptin,QGJUIPDUBHWZPV,N#C[C@@H]1C[C@@H]2C[C@@H]2N1C(=O)[C@@H](N)C12CC3CC(CC(O)(C3)C1)C2,,
+linagliptin,hormones and metabolism,linagliptin,LTXREWYXXSTFRX,CC#CCn1c(N2CCC[C@@H](N)C2)nc2c1c(=O)n(Cc1nc3ccccc3c(C)n1)c(=O)n2C,,
+alogliptin,hormones and metabolism,alogliptin,ZSBOMTDTBDDKMP,C(#N)c1ccccc1Cn1c(N2CCC[C@H](N)C2)cc(=O)n(C)c1=O,,
+vildagliptin,hormones and metabolism,vildagliptin,SYOKIDBDQMKNDQ,C1C[C@H](N(C1)C(=O)CNC23CC4CC(C2)CC(C4)(C3)O)C#N,,
+empagliflozin,hormones and metabolism,empagliflozin,OBWASQILIWPZMG,OC[C@H]1O[C@@H](c2cc(Cc3ccc(O[C@H]4CCOC4)cc3)c(Cl)cc2)[C@H](O)[C@@H](O)[C@@H]1O,,
+dapagliflozin,hormones and metabolism,dapagliflozin,JVHXJTBJCFBINQ,CCOc1ccc(Cc2cc([C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@@H]3O)ccc2Cl)cc1,,
+canagliflozin,hormones and metabolism,canagliflozin,XTNGUQKDFGDXSJ,Cc1c(Cc2ccc(-c3ccc(F)cc3)s2)cc([C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc1,,
+ertugliflozin,hormones and metabolism,ertugliflozin,MCIACXAZCBVDEE,CCOc1ccc(Cc2c(Cl)ccc([C@]34OC[C@](CO)(O3)[C@@H](O)[C@H](O)[C@H]4O)c2)cc1,,
+repaglinide,hormones and metabolism,repaglinide,FAEKWTJYAYMJKF,CCOC1=C(C=CC(=C1)CC(=O)N[C@@H](CC(C)C)C2=CC=CC=C2N3CCCCC3)C(=O)O,65981,2-ethoxy-4-[2-[[(1S)-3-methyl-1-(2-piperidin-1-ylphenyl)butyl]amino]-2-oxoethyl]benzoic acid
+nateglinide,hormones and metabolism,nateglinide,OELFLUMRDSZNSF,CC(C)C1CCC(CC1)C(=O)N[C@H](CC2=CC=CC=C2)C(=O)O,5311309,(2R)-3-phenyl-2-[(4-propan-2-ylcyclohexanecarbonyl)amino]propanoic acid
+acarbose,hormones and metabolism,acarbose,XUFXOAAUWZOOIT,C[C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@@H]2[C@H](O[C@@H]([C@@H]([C@H]2O)O)O[C@@H]3[C@H](OC([C@@H]([C@H]3O)O)O)CO)CO)O)O)N[C@H]4C=C([C@H]([C@@H]([C@H]4O)O)O)CO,,
+levothyroxine,hormones and metabolism,levothyroxine|thyroxine,XUIIKFGFIJCVMT,C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)O)N,5819,"(2S)-2-amino-3-[4-(4-hydroxy-3,5-diiodophenoxy)-3,5-diiodophenyl]propanoic acid"
+liothyronine,hormones and metabolism,liothyronine,AUYYCJSJGJYCDS,C1=CC(=C(C=C1OC2=C(C=C(C=C2I)C[C@@H](C(=O)O)N)I)I)O,5920,"(2S)-2-amino-3-[4-(4-hydroxy-3-iodophenoxy)-3,5-diiodophenyl]propanoic acid"
+methimazole,hormones and metabolism,methimazole|thiamazole,PMRYVIKBURPHAH,CN1C=CNC1=S,1349907,3-methyl-1H-imidazole-2-thione
+propylthiouracil,hormones and metabolism,propylthiouracil,KNAHARQHSZJURB,CCCC1=CC(=O)NC(=S)N1,657298,6-propyl-2-sulfanylidene-1H-pyrimidin-4-one
+carbimazole,hormones and metabolism,carbimazole,CFOYWRHIYXMDOT,CCOC(=O)N1C=CN(C1=S)C,31072,ethyl 3-methyl-2-sulfanylideneimidazole-1-carboxylate
+prednisone,hormones and metabolism,prednisone,XOFYZVNMUHMLCC,C[C@]12CC(=O)[C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C,5865,"(8S,9S,10R,13S,14S,17R)-17-hydroxy-17-(2-hydroxyacetyl)-10,13-dimethyl-6,7,8,9,12,14,15,16-octahydrocyclopenta[a]phenanthrene-3,11-dione"
+prednisolone,hormones and metabolism,prednisolone,OIGNJSKKLXVSLS,C[C@]12C[C@@H]([C@H]3[C@H]([C@@H]1CC[C@@]2(C(=O)CO)O)CCC4=CC(=O)C=C[C@]34C)O,5755,"(8S,9S,10R,11S,13S,14S,17R)-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13-dimethyl-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthren-3-one"
+methylprednisolone,hormones and metabolism,methylprednisolone,VHRSUDSXCMQTMA,C[C@H]1C[C@H]2[C@@H]3CC[C@@]([C@]3(C[C@@H]([C@@H]2[C@@]4(C1=CC(=O)C=C4)C)O)C)(C(=O)CO)O,6741,"(6S,8S,9S,10R,11S,13S,14S,17R)-11,17-dihydroxy-17-(2-hydroxyacetyl)-6,10,13-trimethyl-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthren-3-one"
+dexamethasone,hormones and metabolism,dexamethasone,UREBDLICKHMUKA,C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)F)C,5743,"(8S,9R,10S,11S,13S,14S,16R,17R)-9-fluoro-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13,16-trimethyl-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-3-one"
+betamethasone,hormones and metabolism,betamethasone,UREBDLICKHMUKA,C[C@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CO)O)C)O)F)C,,
+hydrocortisone,hormones and metabolism,hydrocortisone,JYGXADMDTFJGBT,C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2[C@H](C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C)O,5754,"(8S,9S,10R,11S,13S,14S,17R)-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13-dimethyl-2,6,7,8,9,11,12,14,15,16-decahydro-1H-cyclopenta[a]phenanthren-3-one"
+cortisone,hormones and metabolism,cortisone,MFYSYFVPBJMHGN,C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2C(=O)C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C,222786,"(8S,9S,10R,13S,14S,17R)-17-hydroxy-17-(2-hydroxyacetyl)-10,13-dimethyl-1,2,6,7,8,9,12,14,15,16-decahydrocyclopenta[a]phenanthrene-3,11-dione"
+triamcinolone acetonide,hormones and metabolism,triamcinolone acetonide,YNDXUCZADRHECN,C[C@]12C[C@@H]([C@]3([C@H]([C@@H]1C[C@@H]4[C@]2(OC(O4)(C)C)C(=O)CO)CCC5=CC(=O)C=C[C@@]53C)F)O,6436,"(1S,2S,4R,8S,9S,11S,12R,13S)-12-fluoro-11-hydroxy-8-(2-hydroxyacetyl)-6,6,9,13-tetramethyl-5,7-dioxapentacyclo[10.8.0.02,9.04,8.013,18]icosa-14,17-dien-16-one"
+budesonide,hormones and metabolism,budesonide,VOVIALXJUBGFJZ,CCCC1O[C@@H]2C[C@H]3[C@@H]4CCC5=CC(=O)C=C[C@@]5([C@H]4[C@H](C[C@@]3([C@@]2(O1)C(=O)CO)C)O)C,5281004,"(1S,2S,4R,8S,9S,11S,12S,13R)-11-hydroxy-8-(2-hydroxyacetyl)-9,13-dimethyl-6-propyl-5,7-dioxapentacyclo[10.8.0.02,9.04,8.013,18]icosa-14,17-dien-16-one"
+fluticasone propionate,hormones and metabolism,fluticasone propionate,WMWTYOKRWGGJOA,CCC(=O)O[C@@]1([C@@H](C[C@@H]2[C@@]1(C[C@@H]([C@]3([C@H]2C[C@@H](C4=CC(=O)C=C[C@@]43C)F)F)O)C)C)C(=O)SCF,444036,"[(6S,8S,9R,10S,11S,13S,14S,16R,17R)-6,9-difluoro-17-(fluoromethylsulfanylcarbonyl)-11-hydroxy-10,13,16-trimethyl-3-oxo-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-17-yl] propanoate"
+mometasone furoate,hormones and metabolism,mometasone furoate,WOFMFGQZHJDGCX,C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@@]4([C@]3([C@H](C[C@@]2([C@]1(C(=O)CCl)OC(=O)C5=CC=CO5)C)O)Cl)C,441336,"[(8S,9R,10S,11S,13S,14S,16R,17R)-9-chloro-17-(2-chloroacetyl)-11-hydroxy-10,13,16-trimethyl-3-oxo-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-17-yl] furan-2-carboxylate"
+beclomethasone dipropionate,hormones and metabolism,beclomethasone dipropionate|beclometasone dipropionate,KUVIULQEHSCUHY,CCC(=O)OCC(=O)[C@]1([C@H](C[C@@H]2[C@@]1(C[C@@H]([C@]3([C@H]2CCC4=CC(=O)C=C[C@@]43C)Cl)O)C)C)OC(=O)CC,21700,"[2-[(8S,9R,10S,11S,13S,14S,16S,17R)-9-chloro-11-hydroxy-10,13,16-trimethyl-3-oxo-17-propanoyloxy-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-17-yl]-2-oxoethyl] propanoate"
+fludrocortisone,hormones and metabolism,fludrocortisone,AAXVEMMRQDVLJB,C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@]2([C@H](C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C)O)F,31378,"(8S,9R,10S,11S,13S,14S,17R)-9-fluoro-11,17-dihydroxy-17-(2-hydroxyacetyl)-10,13-dimethyl-1,2,6,7,8,11,12,14,15,16-decahydrocyclopenta[a]phenanthren-3-one"
+clobetasol propionate,hormones and metabolism,clobetasol propionate,CBGUOGMQLZIXBE,CCC(=O)O[C@@]1([C@H](C[C@@H]2[C@@]1(C[C@@H]([C@]3([C@H]2CCC4=CC(=O)C=C[C@@]43C)F)O)C)C)C(=O)CCl,32798,"[(8S,9R,10S,11S,13S,14S,16S,17R)-17-(2-chloroacetyl)-9-fluoro-11-hydroxy-10,13,16-trimethyl-3-oxo-6,7,8,11,12,14,15,16-octahydrocyclopenta[a]phenanthren-17-yl] propanoate"
+estradiol,hormones and metabolism,estradiol,VOXZDWNPVJITMN,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=C3C=CC(=C4)O,5757,"(8R,9S,13S,14S,17S)-13-methyl-6,7,8,9,11,12,14,15,16,17-decahydrocyclopenta[a]phenanthrene-3,17-diol"
+ethinyl estradiol,hormones and metabolism,ethinyl estradiol|ethinylestradiol,BFPYWIDHMRZLRN,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=C3C=CC(=C4)O,5991,"(8R,9S,13S,14S,17R)-17-ethynyl-13-methyl-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthrene-3,17-diol"
+estriol,hormones and metabolism,estriol,PROQIPRRNZUXQM,C[C@]12CC[C@H]3[C@H]([C@@H]1C[C@H]([C@@H]2O)O)CCC4=C3C=CC(=C4)O,5756,"(8R,9S,13S,14S,16R,17R)-13-methyl-6,7,8,9,11,12,14,15,16,17-decahydrocyclopenta[a]phenanthrene-3,16,17-triol"
+progesterone,hormones and metabolism,progesterone,RJKFOVLPORLFTN,CC(=O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C,5994,"(8S,9S,10R,13S,14S,17S)-17-acetyl-10,13-dimethyl-1,2,6,7,8,9,11,12,14,15,16,17-dodecahydrocyclopenta[a]phenanthren-3-one"
+medroxyprogesterone acetate,hormones and metabolism,medroxyprogesterone acetate,PSGAAPLEWMOORI,C[C@H]1C[C@@H]2[C@H](CC[C@]3([C@H]2CC[C@@]3(C(=O)C)OC(=O)C)C)[C@@]4(C1=CC(=O)CC4)C,6279,"[(6S,8R,9S,10R,13S,14S,17R)-17-acetyl-6,10,13-trimethyl-3-oxo-2,6,7,8,9,11,12,14,15,16-decahydro-1H-cyclopenta[a]phenanthren-17-yl] acetate"
+norethindrone,hormones and metabolism,norethindrone|norethisterone,VIKNJXKGJWUCNN,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CC(=O)CC[C@H]34,6230,"(8R,9S,10R,13S,14S,17R)-17-ethynyl-17-hydroxy-13-methyl-1,2,6,7,8,9,10,11,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-3-one"
+levonorgestrel,hormones and metabolism,levonorgestrel,WWYNJERNGUHSAO,CC[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CC(=O)CC[C@H]34,13109,"(8R,9S,10R,13S,14S,17R)-13-ethyl-17-ethynyl-17-hydroxy-1,2,6,7,8,9,10,11,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-3-one"
+norgestimate,hormones and metabolism,norgestimate,KIQQMECNKUGGKA,CC[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)OC(=O)C)CCC4=C/C(=N/O)/CC[C@H]34,,
+desogestrel,hormones and metabolism,desogestrel,RPLCPCMSCLEKRS,CC[C@]12CC(=C)[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CCCC[C@H]34,40973,"(8S,9S,10R,13S,14S,17R)-13-ethyl-17-ethynyl-11-methylidene-1,2,3,6,7,8,9,10,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-17-ol"
+drospirenone,hormones and metabolism,drospirenone,METQSPRSQINEEU,C[C@]12CCC(=O)C=C1[C@@H]3C[C@@H]3[C@@H]4[C@@H]2CC[C@]5([C@H]4[C@@H]6C[C@@H]6[C@@]57CCC(=O)O7)C,68873,"(1R,2R,4R,10R,11S,14S,15S,16S,18S,19S)-10,14-dimethylspiro[hexacyclo[9.8.0.02,4.05,10.014,19.016,18]nonadec-5-ene-15,5'-oxolane]-2',7-dione"
+etonogestrel,hormones and metabolism,etonogestrel,GCKFUYQCUCGESZ,C=C1CC2(CC)C(CCC2(O)C#C)C2CCC3=CC(=O)CCC3C12,,"structure written by us, formula checked"
+megestrol acetate,hormones and metabolism,megestrol acetate,RQZAXGRLVPAYTJ,CC1=C[C@@H]2[C@H](CC[C@]3([C@H]2CC[C@@]3(C(=O)C)OC(=O)C)C)[C@@]4(C1=CC(=O)CC4)C,11683,"[(8R,9S,10R,13S,14S,17R)-17-acetyl-6,10,13-trimethyl-3-oxo-2,8,9,11,12,14,15,16-octahydro-1H-cyclopenta[a]phenanthren-17-yl] acetate"
+testosterone,hormones and metabolism,testosterone,MUMGGOZAMZWBJJ,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2O)CCC4=CC(=O)CC[C@]34C,6013,"(8R,9S,10R,13S,14S,17S)-17-hydroxy-10,13-dimethyl-1,2,6,7,8,9,11,12,14,15,16,17-dodecahydrocyclopenta[a]phenanthren-3-one"
+danazol,hormones and metabolism,danazol,POZRVZJJTULAOH,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CC5=C(C[C@]34C)C=NO5,28417,"(1S,2R,13R,14S,17R,18S)-17-ethynyl-2,18-dimethyl-7-oxa-6-azapentacyclo[11.7.0.02,10.04,8.014,18]icosa-4(8),5,9-trien-17-ol"
+finasteride,hormones and metabolism,finasteride,DBEPLOCGEIEOCV,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@@H]2C(=O)NC(C)(C)C)CC[C@@H]4[C@@]3(C=CC(=O)N4)C,57363,"(1S,3aS,3bS,5aR,9aR,9bS,11aS)-N-tert-butyl-9a,11a-dimethyl-7-oxo-1,2,3,3a,3b,4,5,5a,6,9b,10,11-dodecahydroindeno[5,4-f]quinoline-1-carboxamide"
+dutasteride,hormones and metabolism,dutasteride,JWJOTENAMICLJG,C[C@]12C=CC(=O)N[C@@H]1CC[C@@H]1[C@@H]2CC[C@]2(C)[C@@H](C(=O)Nc3c(C(F)(F)F)ccc(C(F)(F)F)c3)CC[C@@H]12,,
+tamoxifen,hormones and metabolism,tamoxifen,NKANXQFJJICGDU,CC/C(=C(\C1=CC=CC=C1)/C2=CC=C(C=C2)OCCN(C)C)/C3=CC=CC=C3,2733526,"2-[4-[(Z)-1,2-diphenylbut-1-enyl]phenoxy]-N,N-dimethylethanamine"
+raloxifene,hormones and metabolism,raloxifene,GZUITABIAKMVPG,C1CCN(CC1)CCOC2=CC=C(C=C2)C(=O)C3=C(SC4=C3C=CC(=C4)O)C5=CC=C(C=C5)O,5035,[6-hydroxy-2-(4-hydroxyphenyl)-1-benzothiophen-3-yl]-[4-(2-piperidin-1-ylethoxy)phenyl]methanone
+clomifene,hormones and metabolism,clomifene|clomiphene,GKIRPKYJQBWNGO,CCN(CC)CCOC1=CC=C(C=C1)C(=C(C2=CC=CC=C2)Cl)C3=CC=CC=C3,2800,"2-[4-(2-chloro-1,2-diphenylethenyl)phenoxy]-N,N-diethylethanamine"
+letrozole,hormones and metabolism,letrozole,HPJKCIUCZWXJDR,C1=CC(=CC=C1C#N)C(C2=CC=C(C=C2)C#N)N3C=NC=N3,3902,"4-[(4-cyanophenyl)-(1,2,4-triazol-1-yl)methyl]benzonitrile"
+anastrozole,hormones and metabolism,anastrozole,YBBLVLTVTVSKRW,CC(C)(C#N)C1=CC(=CC(=C1)CN2C=NC=N2)C(C)(C)C#N,2187,"2-[3-(2-cyanopropan-2-yl)-5-(1,2,4-triazol-1-ylmethyl)phenyl]-2-methylpropanenitrile"
+exemestane,hormones and metabolism,exemestane,BFYIZQONLCFLEV,C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CC(=C)C4=CC(=O)C=C[C@]34C,60198,"(8R,9S,10R,13S,14S)-10,13-dimethyl-6-methylidene-7,8,9,11,12,14,15,16-octahydrocyclopenta[a]phenanthrene-3,17-dione"
+cabergoline,hormones and metabolism,cabergoline,KORNTPPJEAJQIU,CCNC(=O)N(CCCN(C)C)C(=O)[C@@H]1C[C@H]2[C@@H](CC3=CNC4=CC=CC2=C34)N(C1)CC=C,54746,"(6aR,9R,10aR)-N-[3-(dimethylamino)propyl]-N-(ethylcarbamoyl)-7-prop-2-enyl-6,6a,8,9,10,10a-hexahydro-4H-indolo[4,3-fg]quinoline-9-carboxamide"
+bromocriptine,hormones and metabolism,bromocriptine,OZVBMTJYIDMWIL,CC(C)C[C@H]1C(=O)N2CCC[C@H]2[C@]3(N1C(=O)[C@](O3)(C(C)C)NC(=O)[C@H]4CN([C@@H]5CC6=C(NC7=CC=CC(=C67)C5=C4)Br)C)O,31101,"(6aR,9R)-5-bromo-N-[(1S,2S,4R,7S)-2-hydroxy-7-(2-methylpropyl)-5,8-dioxo-4-propan-2-yl-3-oxa-6,9-diazatricyclo[7.3.0.02,6]dodecan-4-yl]-7-methyl-6,6a,8,9-tetrahydro-4H-indolo[4,3-fg]quinoline-9-carboxamide"
+mifepristone,hormones and metabolism,mifepristone,VKHAHZOOUSRJNA,CC#C[C@@]1(CC[C@@H]2[C@@]1(C[C@@H](C3=C4CCC(=O)C=C4CC[C@@H]23)C5=CC=C(C=C5)N(C)C)C)O,55245,"(8S,11R,13S,14S,17S)-11-[4-(dimethylamino)phenyl]-17-hydroxy-13-methyl-17-prop-1-ynyl-1,2,6,7,8,11,12,14,15,16-decahydrocyclopenta[a]phenanthren-3-one"
+misoprostol,hormones and metabolism,misoprostol,OJLOPKGSLYJEMD,CCCCC(C)(C/C=C/[C@H]1[C@@H](CC(=O)[C@@H]1CCCCCCC(=O)OC)O)O,5282381,"methyl 7-[(1R,2R,3R)-3-hydroxy-2-[(E)-4-hydroxy-4-methyloct-1-enyl]-5-oxocyclopentyl]heptanoate"
+ulipristal acetate,hormones and metabolism,ulipristal acetate,OOLLAFOLCSJHRE,CC(=O)[C@]1(CC[C@@H]2[C@@]1(C[C@@H](C3=C4CCC(=O)C=C4CC[C@@H]23)C5=CC=C(C=C5)N(C)C)C)OC(=O)C,130904,"[(8S,11R,13S,14S,17R)-17-acetyl-11-[4-(dimethylamino)phenyl]-13-methyl-3-oxo-1,2,6,7,8,11,12,14,15,16-decahydrocyclopenta[a]phenanthren-17-yl] acetate"
+alendronic acid,hormones and metabolism,alendronic acid,OGSPWJRAVKPPFI,C(CC(O)(P(=O)(O)O)P(=O)(O)O)CN,2088,(4-amino-1-hydroxy-1-phosphonobutyl)phosphonic acid
+risedronic acid,hormones and metabolism,risedronic acid,IIDJRNMFWXDHID,C1=CC(=CN=C1)CC(O)(P(=O)(O)O)P(=O)(O)O,5245,(1-hydroxy-1-phosphono-2-pyridin-3-ylethyl)phosphonic acid
+zoledronic acid,hormones and metabolism,zoledronic acid,XRASPMIURGNCCH,C1=CN(C=N1)CC(O)(P(=O)(O)O)P(=O)(O)O,68740,(1-hydroxy-2-imidazol-1-yl-1-phosphonoethyl)phosphonic acid
+ibandronic acid,hormones and metabolism,ibandronic acid,MPBVHIBUJCELCL,CCCCCN(C)CCC(O)(P(=O)(O)O)P(=O)(O)O,60852,[1-hydroxy-3-[methyl(pentyl)amino]-1-phosphonopropyl]phosphonic acid
+cinacalcet,hormones and metabolism,cinacalcet,VDHAWDNDOKGFTD,C[C@H](C1=CC=CC2=CC=CC=C21)NCCCC3=CC(=CC=C3)C(F)(F)F,156419,N-[(1R)-1-naphthalen-1-ylethyl]-3-[3-(trifluoromethyl)phenyl]propan-1-amine
+allopurinol,hormones and metabolism,allopurinol,OFCNXPDARWKPPY,C1=NNC2=C1C(=O)NC=N2,,
+febuxostat,hormones and metabolism,febuxostat,BQSJTQLCZDPROO,CC1=C(SC(=N1)C2=CC(=C(C=C2)OCC(C)C)C#N)C(=O)O,134018,"2-[3-cyano-4-(2-methylpropoxy)phenyl]-4-methyl-1,3-thiazole-5-carboxylic acid"
+colchicine,hormones and metabolism,colchicine,IAKHMKGGTNLKSZ,CC(=O)N[C@H]1CCC2=CC(=C(C(=C2C3=CC=C(C(=O)C=C13)OC)OC)OC)OC,6167,"N-[(7S)-1,2,3,10-tetramethoxy-9-oxo-6,7-dihydro-5H-benzo[a]heptalen-7-yl]acetamide"
+probenecid,hormones and metabolism,probenecid,DBABZHXKTCFAPX,CCCN(CCC)S(=O)(=O)C1=CC=C(C=C1)C(=O)O,4911,4-(dipropylsulfamoyl)benzoic acid
+orlistat,hormones and metabolism,orlistat,AHLBNYSZXLDEJQ,CCCCCCCCCCC[C@@H](C[C@H]1[C@@H](C(=O)O1)CCCCCC)OC(=O)[C@H](CC(C)C)NC=O,3034010,"[(2S)-1-[(2S,3S)-3-hexyl-4-oxooxetan-2-yl]tridecan-2-yl] (2S)-2-formamido-4-methylpentanoate"
+phentermine,hormones and metabolism,phentermine,DHHVAGZRUROJKS,CC(C)(CC1=CC=CC=C1)N,4771,2-methyl-1-phenylpropan-2-amine
+sildenafil,hormones and metabolism,sildenafil,BNRNXUUZRGQAQC,CCCC1=NN(C2=C1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)C)OCC)C,,
+tadalafil,hormones and metabolism,tadalafil,WOXKDUGGOYFFRN,CN1CC(=O)N2[C@@H](C1=O)CC3=C([C@H]2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36,110635,"(2R,8R)-2-(1,3-benzodioxol-5-yl)-6-methyl-3,6,17-triazatetracyclo[8.7.0.03,8.011,16]heptadeca-1(10),11,13,15-tetraene-4,7-dione"
+vardenafil,hormones and metabolism,vardenafil,SECKRCOLJRRGGV,CCCC1=NC(=C2N1N=C(NC2=O)C3=C(C=CC(=C3)S(=O)(=O)N4CCN(CC4)CC)OCC)C,,
+tamsulosin,hormones and metabolism,tamsulosin,DRHKJLXJIQTDTD,CCOC1=CC=CC=C1OCCN[C@H](C)CC2=CC(=C(C=C2)OC)S(=O)(=O)N,129211,5-[(2R)-2-[2-(2-ethoxyphenoxy)ethylamino]propyl]-2-methoxybenzenesulfonamide
+alfuzosin,hormones and metabolism,alfuzosin,WNMJYKCGWZFFKR,CN(CCCNC(=O)C1CCCO1)C2=NC3=CC(=C(C=C3C(=N2)N)OC)OC,2092,"N-[3-[(4-amino-6,7-dimethoxyquinazolin-2-yl)-methylamino]propyl]oxolane-2-carboxamide"
+silodosin,hormones and metabolism,silodosin,PNCPYILNMDWPEY,C[C@H](CC1=CC2=C(C(=C1)C(=O)N)N(CC2)CCCO)NCCOC3=CC=CC=C3OCC(F)(F)F,5312125,"1-(3-hydroxypropyl)-5-[(2R)-2-[2-[2-(2,2,2-trifluoroethoxy)phenoxy]ethylamino]propyl]-2,3-dihydroindole-7-carboxamide"
+oxybutynin,hormones and metabolism,oxybutynin,XIQVNETUBQGFHX,CCN(CC)CC#CCOC(=O)C(C1CCCCC1)(C2=CC=CC=C2)O,4634,4-(diethylamino)but-2-ynyl 2-cyclohexyl-2-hydroxy-2-phenylacetate
+tolterodine,hormones and metabolism,tolterodine,OOGJQPCLVADCPB,CC1=CC(=C(C=C1)O)[C@H](CCN(C(C)C)C(C)C)C2=CC=CC=C2,443879,2-[(1R)-3-[di(propan-2-yl)amino]-1-phenylpropyl]-4-methylphenol
+solifenacin,hormones and metabolism,solifenacin,FBOUYBDGKBSUES,C1CN2CCC1[C@H](C2)OC(=O)N3CCC4=CC=CC=C4[C@@H]3C5=CC=CC=C5,154059,"[(3R)-1-azabicyclo[2.2.2]octan-3-yl] (1S)-1-phenyl-3,4-dihydro-1H-isoquinoline-2-carboxylate"
+mirabegron,hormones and metabolism,mirabegron,PBAPPPCECJKMCM,C1=CC=C(C=C1)C(CNCCC2=CC=C(C=C2)NC(=O)CC3=CSC(=N3)N)O,,
+darifenacin,hormones and metabolism,darifenacin,HXGBXQDTNZMWGS,C1CN(C[C@@H]1C(C2=CC=CC=C2)(C3=CC=CC=C3)C(=O)N)CCC4=CC5=C(C=C4)OCC5,444031,"2-[(3S)-1-[2-(2,3-dihydro-1-benzofuran-5-yl)ethyl]pyrrolidin-3-yl]-2,2-diphenylacetamide"
+trospium,hormones and metabolism,trospium,OYYDSUSKLWTMMQ,C1CC[N+]2(C1)[C@@H]3CC[C@H]2CC(C3)OC(=O)C(C4=CC=CC=C4)(C5=CC=CC=C5)O,5284632,"[(1R,5S)-spiro[8-azoniabicyclo[3.2.1]octane-8,1'-azolidin-1-ium]-3-yl] 2-hydroxy-2,2-diphenylacetate"
+desmopressin,hormones and metabolism,desmopressin,NFLWUMRGJYTJIN,C1C[C@H](N(C1)C(=O)[C@@H]2CSSCCC(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N[C@H](C(=O)N2)CC(=O)N)CCC(=O)N)CC3=CC=CC=C3)CC4=CC=C(C=C4)O)C(=O)N[C@H](CCCN=C(N)N)C(=O)NCC(=O)N,5311065,"(2S)-N-[(2R)-1-[(2-amino-2-oxoethyl)amino]-5-(diaminomethylideneamino)-1-oxopentan-2-yl]-1-[(4R,7S,10S,13S,16S)-7-(2-amino-2-oxoethyl)-10-(3-amino-3-oxopropyl)-13-benzyl-16-[(4-hydroxyphenyl)methyl]-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentazacycloicosane-4-carbonyl]pyrrolidine-2-carboxamide"
+omeprazole,stomach,omeprazole,SUBDBMMJDZJVOS,CC1=CN=C(C(=C1OC)C)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC,4594,"6-methoxy-2-[(4-methoxy-3,5-dimethyl-2-pyridinyl)methylsulfinyl]-1H-benzimidazole"
+lansoprazole,stomach,lansoprazole,MJIHNNLFOKEZEW,CC1=C(C=CN=C1CS(=O)C2=NC3=CC=CC=C3N2)OCC(F)(F)F,3883,"2-[[3-methyl-4-(2,2,2-trifluoroethoxy)-2-pyridinyl]methylsulfinyl]-1H-benzimidazole"
+pantoprazole,stomach,pantoprazole,IQPSEEYGBUAQFF,COC1=C(C(=NC=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC,4679,"6-(difluoromethoxy)-2-[(3,4-dimethoxy-2-pyridinyl)methylsulfinyl]-1H-benzimidazole"
+rabeprazole,stomach,rabeprazole,YREYEVIYCVEVJK,CC1=C(C=CN=C1CS(=O)C2=NC3=CC=CC=C3N2)OCCCOC,5029,2-[[4-(3-methoxypropoxy)-3-methyl-2-pyridinyl]methylsulfinyl]-1H-benzimidazole
+famotidine,stomach,famotidine,XUFQPHANEAPEMJ,C1=C(N=C(S1)N=C(N)N)CSCC/C(=N/S(=O)(=O)N)/N,5702160,"3-[[2-(diaminomethylideneamino)-1,3-thiazol-4-yl]methylsulfanyl]-N'-sulfamoylpropanimidamide"
+ranitidine,stomach,ranitidine,VMXUWOKSQNHOCA,CN/C(=C\[N+](=O)[O-])/NCCSCC1=CC=C(O1)CN(C)C,3001055,"(E)-1-N'-[2-[[5-[(dimethylamino)methyl]furan-2-yl]methylsulfanyl]ethyl]-1-N-methyl-2-nitroethene-1,1-diamine"
+cimetidine,stomach,cimetidine,AQIXAKUUQRKLND,CC1=C(N=CN1)CSCCNC(=NC)NC#N,2756,1-cyano-2-methyl-3-[2-[(5-methyl-1H-imidazol-4-yl)methylsulfanyl]ethyl]guanidine
+nizatidine,stomach,nizatidine,SGXXNSQHWDMGGP,CN/C(=C\[N+](=O)[O-])/NCCSCC1=CSC(=N1)CN(C)C,,
+sucralfate,stomach,sucralfate,,,,
+metoclopramide,stomach,metoclopramide,TTWJBBZEZQICBI,CCN(CC)CCNC(=O)C1=CC(=C(C=C1OC)N)Cl,4168,4-amino-5-chloro-N-[2-(diethylamino)ethyl]-2-methoxybenzamide
+domperidone,stomach,domperidone,FGXWKSZFVQUSTL,C1CN(CCC1N2C3=C(C=C(C=C3)Cl)NC2=O)CCCN4C5=CC=CC=C5NC4=O,3151,6-chloro-3-[1-[3-(2-oxo-3H-benzimidazol-1-yl)propyl]piperidin-4-yl]-1H-benzimidazol-2-one
+ondansetron,stomach,ondansetron,FELGMEQIXOGIFQ,CC1=NC=CN1CC2CCC3=C(C2=O)C4=CC=CC=C4N3C,4595,"9-methyl-3-[(2-methylimidazol-1-yl)methyl]-2,3-dihydro-1H-carbazol-4-one"
+granisetron,stomach,granisetron,MFWNKCLOYSRHCJ,CN1[C@@H]2CCC[C@H]1CC(C2)NC(=O)C3=NN(C4=CC=CC=C43)C,,
+prochlorperazine,stomach,prochlorperazine,WIKYUJGCLQQFNW,CN1CCN(CC1)CCCN2C3=CC=CC=C3SC4=C2C=C(C=C4)Cl,4917,2-chloro-10-[3-(4-methylpiperazin-1-yl)propyl]phenothiazine
+promethazine,stomach,promethazine,PWWVAXIEGOYWEE,CC(CN1C2=CC=CC=C2SC3=CC=CC=C31)N(C)C,4927,"N,N-dimethyl-1-phenothiazin-10-ylpropan-2-amine"
+meclizine,stomach,meclizine|meclozine,OCJYIGYOJCODJL,CC1=CC(=CC=C1)CN2CCN(CC2)C(C3=CC=CC=C3)C4=CC=C(C=C4)Cl,4034,1-[(4-chlorophenyl)-phenylmethyl]-4-[(3-methylphenyl)methyl]piperazine
+scopolamine,stomach,scopolamine|hyoscine,STECJAGHUSJQJN,CN1[C@@H]2CC(C[C@H]1[C@H]3[C@@H]2O3)OC(=O)[C@H](CO)C4=CC=CC=C4,,
+butylscopolamine,stomach,butylscopolamine,YBCNXCRZPWQOBR,CCCC[N+]1([C@@H]2CC(C[C@H]1[C@H]3[C@@H]2O3)OC(=O)[C@H](CO)C4=CC=CC=C4)C,160883,"[(1R,2R,4S,5S)-9-butyl-9-methyl-3-oxa-9-azoniatricyclo[3.3.1.02,4]nonan-7-yl] (2S)-3-hydroxy-2-phenylpropanoate"
+dicyclomine,stomach,dicyclomine|dicycloverine,CURUTKGFNZGFSE,CCN(CC)CCOC(=O)C1(CCCCC1)C2CCCCC2,3042,2-(diethylamino)ethyl 1-cyclohexylcyclohexane-1-carboxylate
+hyoscyamine,stomach,hyoscyamine,RKUNBYITZUJHSG,CN1[C@@H]2CC[C@H]1CC(C2)OC(=O)C(CO)C3=CC=CC=C3,,
+mesalamine,stomach,mesalamine|mesalazine,KBOPZPXVLCULAV,C1=CC(=C(C=C1N)C(=O)O)O,,
+sulfasalazine,stomach,sulfasalazine,NCEXYHBECQHGNR,C1=CC=NC(=C1)NS(=O)(=O)C2=CC=C(C=C2)N=NC3=CC(=C(C=C3)O)C(=O)O,5339,2-hydroxy-5-[[4-(pyridin-2-ylsulfamoyl)phenyl]diazenyl]benzoic acid
+bisacodyl,stomach,bisacodyl,KHOITXIGCFIULA,CC(=O)OC1=CC=C(C=C1)C(C2=CC=C(C=C2)OC(=O)C)C3=CC=CC=N3,2391,[4-[(4-acetyloxyphenyl)-pyridin-2-ylmethyl]phenyl] acetate
+sennoside a,stomach,sennoside a,IPQVTOJGNYVQEO,OCC1OC(OC2=CC=CC3=C2C(=O)C2=C(C=C(C=C2O)C(O)=O)C3C2C3=C(C(OC4OC(CO)C(O)C(O)C4O)=CC=C3)C(=O)C3=C2C=C(C=C3O)C(O)=O)C(O)C(O)C1O,,
+ursodiol,stomach,ursodiol|ursodeoxycholic acid,RUDATBOHQWOJDD,C[C@H](CCC(=O)O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2[C@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)C,31401,"(4R)-4-[(3R,5S,7S,8R,9S,10S,13R,14S,17R)-3,7-dihydroxy-10,13-dimethyl-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-17-yl]pentanoic acid"
+diphenoxylate,stomach,diphenoxylate,HYPPXZBJBPSRLK,CCOC(=O)C1(CCN(CC1)CCC(C#N)(C2=CC=CC=C2)C3=CC=CC=C3)C4=CC=CC=C4,13505,"ethyl 1-(3-cyano-3,3-diphenylpropyl)-4-phenylpiperidine-4-carboxylate"
+aprepitant,stomach,aprepitant,ATALOFNDEOCMKK,C[C@H](C1=CC(=CC(=C1)C(F)(F)F)C(F)(F)F)O[C@@H]2[C@@H](N(CCO2)CC3=NNC(=O)N3)C4=CC=C(C=C4)F,,
+prucalopride,stomach,prucalopride,ZPMNHBXQOOVQJL,COCCCN1CCC(CC1)NC(=O)C2=CC(=C(C3=C2OCC3)N)Cl,3052762,"4-amino-5-chloro-N-[1-(3-methoxypropyl)piperidin-4-yl]-2,3-dihydro-1-benzofuran-7-carboxamide"
+linaclotide,stomach,linaclotide,KXGCNMMJRFDFNR,C[C@@H]1NC(=O)[C@@H]2CCCN2C(=O)[C@H](CC(N)=O)NC(=O)[C@@H]2CSSC[C@H](N)C(=O)N[C@H]3CSSC[C@H](NC1=O)C(=O)N[C@@H]([C@@H](C)O)C(=O)NCC(=O)N[C@H](C(=O)N[C@@H](Cc1ccc(O)cc1)C(=O)O)CSSC[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CCC(=O)O)NC3=O)C(=O)N2,,
+salbutamol,"lungs, allergy, colds",salbutamol|albuterol,NDAUXUAQIAJITI,CC(C)(C)NCC(C1=CC(=C(C=C1)O)CO)O,2083,4-[2-(tert-butylamino)-1-hydroxyethyl]-2-(hydroxymethyl)phenol
+salmeterol,"lungs, allergy, colds",salmeterol,GIIZNNXWQWCKIB,C1=CC=C(C=C1)CCCCOCCCCCCNCC(C2=CC(=C(C=C2)O)CO)O,5152,2-(hydroxymethyl)-4-[1-hydroxy-2-[6-(4-phenylbutoxy)hexylamino]ethyl]phenol
+formoterol,"lungs, allergy, colds",formoterol,BPZSYCZIITTYBL,CC(CC1=CC=C(C=C1)OC)NCC(C2=CC(=C(C=C2)O)NC=O)O,3410,N-[2-hydroxy-5-[1-hydroxy-2-[1-(4-methoxyphenyl)propan-2-ylamino]ethyl]phenyl]formamide
+terbutaline,"lungs, allergy, colds",terbutaline,XWTYSIMOBUGWOL,CC(C)(C)NCC(C1=CC(=CC(=C1)O)O)O,5403,"5-[2-(tert-butylamino)-1-hydroxyethyl]benzene-1,3-diol"
+indacaterol,"lungs, allergy, colds",indacaterol,QZZUEBNBZAPZLX,CCc1c(CC)cc2CC(NC[C@H](O)c3c4ccc(=O)[nH]c4c(O)cc3)Cc2c1,,
+ipratropium,"lungs, allergy, colds",ipratropium,OEXHQOGQTVQTAT,CC(C)[N+]1([C@@H]2CC[C@H]1CC(C2)OC(=O)C(CO)C3=CC=CC=C3)C,657309,"[(1R,5S)-8-methyl-8-propan-2-yl-8-azoniabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenylpropanoate"
+tiotropium,"lungs, allergy, colds",tiotropium,LERNTVKEWCAPOY,C[N+]1(C)[C@@H]2CC(OC(=O)C(O)(c3cccs3)c3cccs3)C[C@H]1[C@@H]1O[C@@H]12,,
+montelukast,"lungs, allergy, colds",montelukast,UCHDWCPVSPXUMX,CC(C)(C1=CC=CC=C1CC[C@H](C2=CC=CC(=C2)/C=C/C3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5(CC5)CC(=O)O)O,5281040,2-[1-[[(1R)-1-[3-[(E)-2-(7-chloroquinolin-2-yl)ethenyl]phenyl]-3-[2-(2-hydroxypropan-2-yl)phenyl]propyl]sulfanylmethyl]cyclopropyl]acetic acid
+zafirlukast,"lungs, allergy, colds",zafirlukast,YEEZWCHGZNKEEK,CC1=CC=CC=C1S(=O)(=O)NC(=O)C2=CC(=C(C=C2)CC3=CN(C4=C3C=C(C=C4)NC(=O)OC5CCCC5)C)OC,5717,cyclopentyl N-[3-[[2-methoxy-4-[(2-methylphenyl)sulfonylcarbamoyl]phenyl]methyl]-1-methylindol-5-yl]carbamate
+theophylline,"lungs, allergy, colds",theophylline,ZFXYFBGIUFBOJW,CN1C2=C(C(=O)N(C1=O)C)NC=N2,2153,"1,3-dimethyl-7H-purine-2,6-dione"
+aminophylline,"lungs, allergy, colds",aminophylline,ZFXYFBGIUFBOJW,CN1C2=C(C(=O)N(C1=O)C)NC=N2,,
+roflumilast,"lungs, allergy, colds",roflumilast,MNDBXUUTURYVHR,C1CC1COC2=C(C=CC(=C2)C(=O)NC3=C(C=NC=C3Cl)Cl)OC(F)F,449193,"3-(cyclopropylmethoxy)-N-(3,5-dichloro-4-pyridinyl)-4-(difluoromethoxy)benzamide"
+cetirizine,"lungs, allergy, colds",cetirizine,ZKLPARSLTMPFCP,C1CN(CCN1CCOCC(=O)O)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl,2678,2-[2-[4-[(4-chlorophenyl)-phenylmethyl]piperazin-1-yl]ethoxy]acetic acid
+levocetirizine,"lungs, allergy, colds",levocetirizine,ZKLPARSLTMPFCP,C1CN(CCN1CCOCC(=O)O)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl,,
+loratadine,"lungs, allergy, colds",loratadine,JCCNYMKQOSZNPW,CCOC(=O)N1CCC(=C2C3=C(CCC4=C2N=CC=C4)C=C(C=C3)Cl)CC1,3957,"ethyl 4-(13-chloro-4-azatricyclo[9.4.0.03,8]pentadeca-1(11),3(8),4,6,12,14-hexaen-2-ylidene)piperidine-1-carboxylate"
+desloratadine,"lungs, allergy, colds",desloratadine,JAUOIFJMECXRGI,C1CC2=C(C=CC(=C2)Cl)C(=C3CCNCC3)C4=C1C=CC=N4,124087,"13-chloro-2-piperidin-4-ylidene-4-azatricyclo[9.4.0.03,8]pentadeca-1(11),3(8),4,6,12,14-hexaene"
+fexofenadine,"lungs, allergy, colds",fexofenadine,RWTNPBWLLIMQHL,CC(C)(C1=CC=C(C=C1)C(CCCN2CCC(CC2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)O)C(=O)O,3348,2-[4-[1-hydroxy-4-[4-[hydroxy(diphenyl)methyl]piperidin-1-yl]butyl]phenyl]-2-methylpropanoic acid
+diphenhydramine,"lungs, allergy, colds",diphenhydramine,ZZVUWRFHKOJYTH,CN(C)CCOC(C1=CC=CC=C1)C2=CC=CC=C2,3100,"2-benzhydryloxy-N,N-dimethylethanamine"
+chlorpheniramine,"lungs, allergy, colds",chlorpheniramine|chlorphenamine,SOYKEARSMXGVTM,CN(C)CCC(C1=CC=C(C=C1)Cl)C2=CC=CC=N2,2725,"3-(4-chlorophenyl)-N,N-dimethyl-3-pyridin-2-ylpropan-1-amine"
+doxylamine,"lungs, allergy, colds",doxylamine,HCFDWZZGGLSKEP,CC(C1=CC=CC=C1)(C2=CC=CC=N2)OCCN(C)C,3162,"N,N-dimethyl-2-(1-phenyl-1-pyridin-2-ylethoxy)ethanamine"
+hydroxyzine,"lungs, allergy, colds",hydroxyzine,ZQDWXGKKHFNSQK,C1CN(CCN1CCOCCO)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl,3658,2-[2-[4-[(4-chlorophenyl)-phenylmethyl]piperazin-1-yl]ethoxy]ethanol
+cyproheptadine,"lungs, allergy, colds",cyproheptadine,JJCFRYNCJDLXIK,CN1CCC(=C2C3=CC=CC=C3C=CC4=CC=CC=C42)CC1,2913,"1-methyl-4-(2-tricyclo[9.4.0.03,8]pentadeca-1(15),3,5,7,9,11,13-heptaenylidene)piperidine"
+ketotifen,"lungs, allergy, colds",ketotifen,ZCVMWBYGMWKGHF,CN1CCC(=C2C3=C(C(=O)CC4=CC=CC=C42)SC=C3)CC1,3827,"2-(1-methylpiperidin-4-ylidene)-6-thiatricyclo[8.4.0.03,7]tetradeca-1(14),3(7),4,10,12-pentaen-8-one"
+azelastine,"lungs, allergy, colds",azelastine,MBUVEWMHONZEQD,CN1CCCC(CC1)N2C(=O)C3=CC=CC=C3C(=N2)CC4=CC=C(C=C4)Cl,2267,4-[(4-chlorophenyl)methyl]-2-(1-methylazepan-4-yl)phthalazin-1-one
+olopatadine,"lungs, allergy, colds",olopatadine,JBIMVDZLSHOPLA,CN(C)CC/C=C\1/C2=CC=CC=C2COC3=C1C=C(C=C3)CC(=O)O,5281071,2-[(11Z)-11-[3-(dimethylamino)propylidene]-6H-benzo[c][1]benzoxepin-2-yl]acetic acid
+pseudoephedrine,"lungs, allergy, colds",pseudoephedrine,KWGRBVOPPLSCSI,c1([C@H]([C@@H](NC)C)O)ccccc1,,
+phenylephrine,"lungs, allergy, colds",phenylephrine,SONNWYBIRXJNDC,CNC[C@@H](C1=CC(=CC=C1)O)O,6041,3-[(1R)-1-hydroxy-2-(methylamino)ethyl]phenol
+oxymetazoline,"lungs, allergy, colds",oxymetazoline,WYWIFABBXFUGLM,CC1=CC(=C(C(=C1CC2=NCCN2)C)O)C(C)(C)C,4636,"6-tert-butyl-3-(4,5-dihydro-1H-imidazol-2-ylmethyl)-2,4-dimethylphenol"
+xylometazoline,"lungs, allergy, colds",xylometazoline,HUCJFAOMUPXHDK,CC1=CC(=CC(=C1CC2=NCCN2)C)C(C)(C)C,5709,"2-[(4-tert-butyl-2,6-dimethylphenyl)methyl]-4,5-dihydro-1H-imidazole"
+dextromethorphan,"lungs, allergy, colds",dextromethorphan,MKXZASYAUGDDCJ,CN1CC[C@@]23CCCC[C@@H]2[C@@H]1CC4=C3C=C(C=C4)OC,5360696,"(1S,9S,10S)-4-methoxy-17-methyl-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5-triene"
+guaifenesin,"lungs, allergy, colds",guaifenesin,HSRJKNPTNIJEKV,COC1=CC=CC=C1OCC(CO)O,3516,"3-(2-methoxyphenoxy)propane-1,2-diol"
+benzonatate,"lungs, allergy, colds",benzonatate,MAFMQEKGGFWBAB,CCCCNC1=CC=C(C=C1)C(=O)OCCOCCOCCOCCOCCOCCOCCOCCOCCOC,7699,2-[2-[2-[2-[2-[2-[2-[2-(2-methoxyethoxy)ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethoxy]ethyl 4-(butylamino)benzoate
+ambroxol,"lungs, allergy, colds",ambroxol,JBDGDEWWOUBZPM,C1CC(CCC1NCC2=C(C(=CC(=C2)Br)Br)N)O,2132,"4-[(2-amino-3,5-dibromophenyl)methylamino]cyclohexan-1-ol"
+bromhexine,"lungs, allergy, colds",bromhexine,OJGDCBLYJGHCIH,CN(CC1=C(C(=CC(=C1)Br)Br)N)C2CCCCC2,2442,"2,4-dibromo-6-[[cyclohexyl(methyl)amino]methyl]aniline"
+acetylcysteine,"lungs, allergy, colds",acetylcysteine|n-acetylcysteine,PWKSKIMOESPYIA,CC(=O)NC(CS)C(O)=O,,
+carbocisteine,"lungs, allergy, colds",carbocisteine,GBFLZEXEOZUWRN,C([C@@H](C(=O)O)N)SCC(=O)O,193653,(2R)-2-amino-3-(carboxymethylsulfanyl)propanoic acid
+cromolyn,"lungs, allergy, colds",cromolyn|cromoglicic acid,IMZMKUWMOSJXDT,C1=CC2=C(C(=C1)OCC(COC3=CC=CC4=C3C(=O)C=C(O4)C(=O)O)O)C(=O)C=C(O2)C(=O)O,2882,5-[3-(2-carboxy-4-oxochromen-5-yl)oxy-2-hydroxypropoxy]-4-oxochromene-2-carboxylic acid
+triprolidine,"lungs, allergy, colds",triprolidine,CBEQULMOCCWAQT,CC1=CC=C(C=C1)/C(=C\CN2CCCC2)/C3=CC=CC=N3,5282443,2-[(E)-1-(4-methylphenyl)-3-pyrrolidin-1-ylprop-1-enyl]pyridine
+brompheniramine,"lungs, allergy, colds",brompheniramine,ZDIGNSYAACHWNL,CN(C)CCC(C1=CC=C(C=C1)Br)C2=CC=CC=N2,6834,"3-(4-bromophenyl)-N,N-dimethyl-3-pyridin-2-ylpropan-1-amine"
+ephedrine,"lungs, allergy, colds",ephedrine,KWGRBVOPPLSCSI,C[C@@H]([C@@H](C1=CC=CC=C1)O)NC,9294,"(1R,2S)-2-(methylamino)-1-phenylpropan-1-ol"
+noscapine,"lungs, allergy, colds",noscapine,AKNNEGZIBPJZJG,CN1CCC2=CC3=C(C(=C2[C@@H]1[C@@H]4C5=C(C(=C(C=C5)OC)OC)C(=O)O4)OC)OCO3,275196,"(3S)-6,7-dimethoxy-3-[(5R)-4-methoxy-6-methyl-7,8-dihydro-5H-[1,3]dioxolo[4,5-g]isoquinolin-5-yl]-3H-2-benzofuran-1-one"
+amoxicillin,infections,amoxicillin,LSQZJLSUYDQPKJ,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C,33613,"(2S,5R,6R)-6-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+ampicillin,infections,ampicillin,AVKUERGKIZMTKX,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)O)C,6249,"(2S,5R,6R)-6-[[(2R)-2-amino-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+penicillin g,infections,penicillin g|benzylpenicillin,JGSARLDLIJGVTE,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,5904,"(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenylacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+penicillin v,infections,penicillin v|phenoxymethylpenicillin,BPLBGHOLXOTWMN,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)COC3=CC=CC=C3)C(=O)O)C,6869,"(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenoxyacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+cloxacillin,infections,cloxacillin,LQOLIRLGBULYKD,CC1=C(C(=NO1)C2=CC=CC=C2Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O,6098,"(2S,5R,6R)-6-[[3-(2-chlorophenyl)-5-methyl-1,2-oxazole-4-carbonyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+dicloxacillin,infections,dicloxacillin,YFAGHNZHGGCZAX,CC1=C(C(=NO1)C2=C(C=CC=C2Cl)Cl)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O,18381,"(2S,5R,6R)-6-[[3-(2,6-dichlorophenyl)-5-methyl-1,2-oxazole-4-carbonyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+flucloxacillin,infections,flucloxacillin,UIOFUWFRIANQPC,CC1=C(C(=NO1)C2=C(C=CC=C2Cl)F)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O,21319,"(2S,5R,6R)-6-[[3-(2-chloro-6-fluorophenyl)-5-methyl-1,2-oxazole-4-carbonyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+oxacillin,infections,oxacillin,UWYHMGVUTGAWSP,CC1=C(C(=NO1)C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O,6196,"(2S,5R,6R)-3,3-dimethyl-6-[(5-methyl-3-phenyl-1,2-oxazole-4-carbonyl)amino]-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+piperacillin,infections,piperacillin,IVBHGBMCVLDMKU,CCN1CCN(C(=O)C1=O)C(=O)N[C@H](C2=CC=CC=C2)C(=O)N[C@H]3[C@@H]4N(C3=O)[C@H](C(S4)(C)C)C(=O)O,43672,"(2S,5R,6R)-6-[[(2R)-2-[(4-ethyl-2,3-dioxopiperazine-1-carbonyl)amino]-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+tazobactam,infections,tazobactam,LPQZKKCYTLCDGQ,C[C@@]1([C@@H](N2[C@H](S1(=O)=O)CC2=O)C(=O)O)CN3C=CN=N3,123630,"(2S,3S,5R)-3-methyl-4,4,7-trioxo-3-(triazol-1-ylmethyl)-4lambda6-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+clavulanic acid,infections,clavulanic acid,HZZVJAQRINQKSD,C1[C@@H]2N(C1=O)[C@H](/C(=C/CO)/O2)C(=O)O,5280980,"(2R,3Z,5R)-3-(2-hydroxyethylidene)-7-oxo-4-oxa-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+sulbactam,infections,sulbactam,FKENQMMABCRJMK,CC1([C@@H](N2[C@H](S1(=O)=O)CC2=O)C(=O)O)C,130313,"(2S,5R)-3,3-dimethyl-4,4,7-trioxo-4lambda6-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid"
+cefalexin,infections,cefalexin|cephalexin,ZAIPMKNFIOOWCQ,CC1=C(N2[C@@H]([C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)SC1)C(=O)O,27447,"(6R,7R)-7-[[(2R)-2-amino-2-phenylacetyl]amino]-3-methyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+cefazolin,infections,cefazolin,MLYYVTUWGNIJIB,CC1=NN=C(S1)SCC2=C(N3[C@@H]([C@@H](C3=O)NC(=O)CN4C=NN=N4)SC2)C(=O)O,33255,"(6R,7R)-3-[(5-methyl-1,3,4-thiadiazol-2-yl)sulfanylmethyl]-8-oxo-7-[[2-(tetrazol-1-yl)acetyl]amino]-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+cefadroxil,infections,cefadroxil,BOEGTKLJZSQCCD,CC1=C(N2[C@@H]([C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)SC1)C(=O)O,47965,"(6R,7R)-7-[[(2R)-2-amino-2-(4-hydroxyphenyl)acetyl]amino]-3-methyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+cefuroxime,infections,cefuroxime,JFPVXVDWJQMJEE,CO/N=C(/C1=CC=CO1)\C(=O)N[C@H]2[C@@H]3N(C2=O)C(=C(CS3)COC(=O)N)C(=O)O,5479529,"(6R,7R)-3-(carbamoyloxymethyl)-7-[[(2Z)-2-(furan-2-yl)-2-methoxyiminoacetyl]amino]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+cefaclor,infections,cefaclor,QYIYFLOTGYLRGG,C1C(=C(N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)C(=O)O)Cl,51039,"(6R,7R)-7-[[(2R)-2-amino-2-phenylacetyl]amino]-3-chloro-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+cefixime,infections,cefixime,OKBVVJOGVLARMR,C=CC1=C(N2[C@@H]([C@@H](C2=O)NC(=O)/C(=N\OCC(=O)O)/C3=CSC(=N3)N)SC1)C(=O)O,5362065,"(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-(carboxymethoxyimino)acetyl]amino]-3-ethenyl-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+cefotaxime,infections,cefotaxime,GPRBEKHLDVQUJE,CC(=O)OCC1=C(N2[C@@H]([C@@H](C2=O)NC(=O)/C(=N\OC)/C3=CSC(=N3)N)SC1)C(=O)O,5742673,"(6R,7R)-3-(acetyloxymethyl)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+ceftriaxone,infections,ceftriaxone,VAAUVRVFOQPIGI,CN1C(=NC(=O)C(=O)N1)SCC2=C(N3[C@@H]([C@@H](C3=O)NC(=O)/C(=N\OC)/C4=CSC(=N4)N)SC2)C(=O)O,5479530,"(6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-3-[(2-methyl-5,6-dioxo-1H-1,2,4-triazin-3-yl)sulfanylmethyl]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylic acid"
+ceftazidime,infections,ceftazidime,ORFOPKXBNMVMKC,CC(C)(C(=O)O)O/N=C(/C1=CSC(=N1)N)\C(=O)N[C@H]2[C@@H]3N(C2=O)C(=C(CS3)C[N+]4=CC=CC=C4)C(=O)[O-],,
+cefepime,infections,cefepime,HVFLCNVBZFFHBT,C[N+]1(CCCC1)CC2=C(N3[C@@H]([C@@H](C3=O)NC(=O)/C(=N\OC)/C4=CSC(=N4)N)SC2)C(=O)[O-],,
+cefdinir,infections,cefdinir,RTXOFQZKPXMALH,C=CC1=C(N2[C@@H]([C@@H](C2=O)NC(=O)/C(=N\O)/C3=CSC(=N3)N)SC1)C(=O)O,,
+cefpodoxime,infections,cefpodoxime,WYUSVOMTXWRGEK,CON=C(C(=O)NC1C2SCC(COC)=C(N2C1=O)C(=O)O)c1csc(N)n1,,"structure written by us, formula checked"
+meropenem,infections,meropenem,DMJNNHOOLUXYBV,C[C@@H]1[C@@H]2[C@H](C(=O)N2C(=C1S[C@H]3C[C@H](NC3)C(=O)N(C)C)C(=O)O)[C@@H](C)O,441130,"(4R,5S,6S)-3-[(3S,5S)-5-(dimethylcarbamoyl)pyrrolidin-3-yl]sulfanyl-6-[(1R)-1-hydroxyethyl]-4-methyl-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid"
+imipenem,infections,imipenem,ZSKVGTPCRGIANV,C[C@H]([C@@H]1[C@H]2CC(=C(N2C1=O)C(=O)O)SCCN=CN)O,104838,"(5R,6S)-3-[2-(aminomethylideneamino)ethylsulfanyl]-6-[(1R)-1-hydroxyethyl]-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid"
+ertapenem,infections,ertapenem,JUZNIMUFDBIJCM,C[C@@H]1[C@@H]2[C@H](C(=O)N2C(=C1S[C@H]3C[C@H](NC3)C(=O)NC4=CC=CC(=C4)C(=O)O)C(=O)O)[C@@H](C)O,150610,"(4R,5S,6S)-3-[(3S,5S)-5-[(3-carboxyphenyl)carbamoyl]pyrrolidin-3-yl]sulfanyl-6-[(1R)-1-hydroxyethyl]-4-methyl-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid"
+aztreonam,infections,aztreonam,WZPBZJONDBGPKJ,C[C@H]1[C@@H](C(=O)N1S(=O)(=O)O)NC(=O)/C(=N\OC(C)(C)C(=O)O)/C2=CSC(=N2)N,5742832,"2-[(Z)-[1-(2-amino-1,3-thiazol-4-yl)-2-[[(2S,3S)-2-methyl-4-oxo-1-sulfoazetidin-3-yl]amino]-2-oxoethylidene]amino]oxy-2-methylpropanoic acid"
+azithromycin,infections,azithromycin,MQTOSJVFKKJCRP,CC[C@@H]1[C@@]([C@@H]([C@H](N(C[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)C)O)(C)O,447043,"(2R,3S,4R,5R,8R,10R,11R,12S,13S,14R)-11-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-2-ethyl-3,4,10-trihydroxy-13-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-3,5,6,8,10,12,14-heptamethyl-1-oxa-6-azacyclopentadecan-15-one"
+clarithromycin,infections,clarithromycin,AGOYDEPGAOXOCK,CC[C@@H]1[C@@]([C@@H]([C@H](C(=O)[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)OC)C)C)O)(C)O,84029,"(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-12,13-dihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-7-methoxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione"
+erythromycin,infections,erythromycin,ULGZDMOVFRHVEP,CC[C@@H]1[C@@]([C@@H]([C@H](C(=O)[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)O)(C)O,12560,"(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-7,12,13-trihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione"
+roxithromycin,infections,roxithromycin,RXZBMPWDPOLZGW,CC[C@@H]1[C@@]([C@@H]([C@H](/C(=N/OCOCCOC)/[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)O)(C)O,,
+clindamycin,infections,clindamycin,KDLRVYVGXIQJDK,CCC[C@@H]1C[C@H](N(C1)C)C(=O)N[C@@H]([C@@H]2[C@@H]([C@@H]([C@H]([C@H](O2)SC)O)O)O)[C@H](C)Cl,446598,"(2S,4R)-N-[(1S,2S)-2-chloro-1-[(2R,3R,4S,5R,6R)-3,4,5-trihydroxy-6-methylsulfanyloxan-2-yl]propyl]-1-methyl-4-propylpyrrolidine-2-carboxamide"
+lincomycin,infections,lincomycin,OJMMVQQUTAEWLP,CCC[C@@H]1C[C@H](N(C1)C)C(=O)N[C@@H]([C@@H]2[C@@H]([C@@H]([C@H]([C@H](O2)SC)O)O)O)[C@@H](C)O,3000540,"(2S,4R)-N-[(1R,2R)-2-hydroxy-1-[(2R,3R,4S,5R,6R)-3,4,5-trihydroxy-6-methylsulfanyloxan-2-yl]propyl]-1-methyl-4-propylpyrrolidine-2-carboxamide"
+doxycycline,infections,doxycycline,SGKRLCUYIXIAHR,C[C@@H]1[C@H]2[C@@H]([C@H]3[C@@H](C(=O)C(=C([C@]3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O,,
+tetracycline,infections,tetracycline,NWXMGUDVXFXRIG,C[C@@]1([C@H]2C[C@H]3[C@@H](C(=O)C(=C([C@]3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O,,
+minocycline,infections,minocycline,FFTVPQUHLQBXQZ,CN(C)[C@H]1[C@@H]2C[C@@H]3CC4=C(C=CC(=C4C(=C3C(=O)[C@@]2(C(=C(C1=O)C(=O)N)O)O)O)O)N(C)C,,
+oxytetracycline,infections,oxytetracycline,OWFJMIVZYSDULZ,C[C@@]1([C@H]2[C@@H]([C@H]3[C@@H](C(=O)C(=C([C@]3(C(=O)C2=C(C4=C1C=CC=C4O)O)O)O)C(=O)N)N(C)C)O)O,,
+tigecycline,infections,tigecycline,SOVUOXKZCCAWOJ,CN(C)c1c2C[C@H]3C[C@H]4[C@H](N(C)C)C(=O)C(C(N)=O)=C(O)[C@@]4(O)C(=O)C3=C(O)c2c(O)c(NC(=O)CNC(C)(C)C)c1,,
+ciprofloxacin,infections,ciprofloxacin,MYSWGUAQZAJSOK,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O,2764,1-cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid
+levofloxacin,infections,levofloxacin,GSDSWSVVBLHKDQ,C[C@H]1COC2=C3N1C=C(C(=O)C3=CC(=C2N4CCN(CC4)C)F)C(=O)O,149096,"(2S)-7-fluoro-2-methyl-6-(4-methylpiperazin-1-yl)-10-oxo-4-oxa-1-azatricyclo[7.3.1.05,13]trideca-5(13),6,8,11-tetraene-11-carboxylic acid"
+moxifloxacin,infections,moxifloxacin,FABPRXSRWADJSP,COC1=C2C(=CC(=C1N3C[C@@H]4CCCN[C@@H]4C3)F)C(=O)C(=CN2C5CC5)C(=O)O,152946,"7-[(4aS,7aS)-1,2,3,4,4a,5,7,7a-octahydropyrrolo[3,4-b]pyridin-6-yl]-1-cyclopropyl-6-fluoro-8-methoxy-4-oxoquinoline-3-carboxylic acid"
+ofloxacin,infections,ofloxacin,GSDSWSVVBLHKDQ,CC1COC2=C3N1C=C(C(=O)C3=CC(=C2N4CCN(CC4)C)F)C(=O)O,,
+norfloxacin,infections,norfloxacin,OGJPXUAPXNRGGI,CCN1C=C(C(=O)C2=CC(=C(C=C21)N3CCNCC3)F)C(=O)O,4539,1-ethyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid
+gentamicin,infections,gentamicin,CEAZRRDELHUEMR,CC(C1CCC(C(O1)OC2C(CC(C(C2O)OC3C(C(C(CO3)(C)O)NC)O)N)N)N)NC,3467,"2-[4,6-diamino-3-[3-amino-6-[1-(methylamino)ethyl]oxan-2-yl]oxy-2-hydroxycyclohexyl]oxy-5-methyl-4-(methylamino)oxane-3,5-diol"
+amikacin,infections,amikacin,LKCWBDHBTVXHDL,C1[C@@H]([C@H]([C@@H]([C@H]([C@@H]1NC(=O)[C@H](CCN)O)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)N)O)O)O[C@@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CN)O)O)O)N,37768,"(2S)-4-amino-N-[(1R,2S,3S,4R,5S)-5-amino-2-[(2S,3R,4S,5S,6R)-4-amino-3,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-4-[(2R,3R,4S,5S,6R)-6-(aminomethyl)-3,4,5-trihydroxyoxan-2-yl]oxy-3-hydroxycyclohexyl]-2-hydroxybutanamide"
+tobramycin,infections,tobramycin,NLVFBUXFDBBNBW,C1[C@@H]([C@H]([C@@H]([C@H]([C@@H]1N)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)N)O)O)O[C@@H]3[C@@H](C[C@@H]([C@H](O3)CN)O)N)N,36294,"(2S,3R,4S,5S,6R)-4-amino-2-[(1S,2S,3R,4S,6R)-4,6-diamino-3-[(2R,3R,5S,6R)-3-amino-6-(aminomethyl)-5-hydroxyoxan-2-yl]oxy-2-hydroxycyclohexyl]oxy-6-(hydroxymethyl)oxane-3,5-diol"
+streptomycin,infections,streptomycin,UCSJYZPVAKXKNQ,C[C@H]1[C@@]([C@H]([C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H]([C@@H]([C@H]2O)O)N=C(N)N)O)N=C(N)N)O[C@H]3[C@H]([C@@H]([C@H]([C@@H](O3)CO)O)O)NC)(C=O)O,19649,"2-[(1R,2R,3S,4R,5R,6S)-3-(diaminomethylideneamino)-4-[(2R,3R,4R,5S)-3-[(2S,3S,4S,5R,6S)-4,5-dihydroxy-6-(hydroxymethyl)-3-(methylamino)oxan-2-yl]oxy-4-formyl-4-hydroxy-5-methyloxolan-2-yl]oxy-2,5,6-trihydroxycyclohexyl]guanidine"
+neomycin,infections,neomycin,PGBHMTALBVVCIT,C1[C@H]([C@@H]([C@H]([C@@H]([C@H]1N)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CN)O)O)N)O[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O[C@@H]4[C@@H]([C@H]([C@@H]([C@@H](O4)CN)O)O)N)O)O)N,8378,"(2R,3S,4R,5R,6R)-5-amino-2-(aminomethyl)-6-[(1R,2R,3S,4R,6S)-4,6-diamino-2-[(2S,3R,4S,5R)-4-[(2R,3R,4R,5S,6S)-3-amino-6-(aminomethyl)-4,5-dihydroxyoxan-2-yl]oxy-3-hydroxy-5-(hydroxymethyl)oxolan-2-yl]oxy-3-hydroxycyclohexyl]oxyoxane-3,4-diol"
+vancomycin,infections,vancomycin,MYPYJXKWCTUITO,C[C@H]1[C@H]([C@@](C[C@@H](O1)O[C@@H]2[C@H]([C@@H]([C@H](O[C@H]2OC3=C4C=C5C=C3OC6=C(C=C(C=C6)[C@H]([C@H](C(=O)N[C@H](C(=O)N[C@H]5C(=O)N[C@@H]7C8=CC(=C(C=C8)O)C9=C(C=C(C=C9O)O)[C@H](NC(=O)[C@H]([C@@H](C1=CC(=C(O4)C=C1)Cl)O)NC7=O)C(=O)O)CC(=O)N)NC(=O)[C@@H](CC(C)C)NC)O)Cl)CO)O)O)(C)N)O,14969,"(1S,2R,18R,19R,22S,25R,28R,40S)-48-[(2S,3R,4S,5S,6R)-3-[(2S,4S,5S,6S)-4-amino-5-hydroxy-4,6-dimethyloxan-2-yl]oxy-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-22-(2-amino-2-oxoethyl)-5,15-dichloro-2,18,32,35,37-pentahydroxy-19-[[(2R)-4-methyl-2-(methylamino)pentanoyl]amino]-20,23,26,42,44-pentaoxo-7,13-dioxa-21,24,27,41,43-pentazaoctacyclo[26.14.2.23,6.214,17.18,12.129,33.010,25.034,39]pentaconta-3,5,8(48),9,11,14,16,29(45),30,32,34(39),35,37,46,49-pentadecaene-40-carboxylic acid"
+linezolid,infections,linezolid,TYZROVQLWOKYKF,CC(=O)NC[C@H]1CN(C(=O)O1)C2=CC(=C(C=C2)N3CCOCC3)F,441401,"N-[[(5S)-3-(3-fluoro-4-morpholin-4-ylphenyl)-2-oxo-1,3-oxazolidin-5-yl]methyl]acetamide"
+chloramphenicol,infections,chloramphenicol,WIIZWVCIJKGZOK,C1=CC(=CC=C1[C@H]([C@@H](CO)NC(=O)C(Cl)Cl)O)[N+](=O)[O-],5959,"2,2-dichloro-N-[(1R,2R)-1,3-dihydroxy-1-(4-nitrophenyl)propan-2-yl]acetamide"
+sulfamethoxazole,infections,sulfamethoxazole,JLKIGFTWXXRPMT,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N,5329,"4-amino-N-(5-methyl-1,2-oxazol-3-yl)benzenesulfonamide"
+trimethoprim,infections,trimethoprim,IEDVJHCEMCRBQM,COC1=CC(=CC(=C1OC)OC)CC2=CN=C(N=C2N)N,5578,"5-[(3,4,5-trimethoxyphenyl)methyl]pyrimidine-2,4-diamine"
+sulfadiazine,infections,sulfadiazine,SEEPANYCNGTZFQ,C1=CN=C(N=C1)NS(=O)(=O)C2=CC=C(C=C2)N,5215,4-amino-N-pyrimidin-2-ylbenzenesulfonamide
+nitrofurantoin,infections,nitrofurantoin,NXFQHRVNIOXGAQ,C1C(=O)NC(=O)N1/N=C/C2=CC=C(O2)[N+](=O)[O-],,
+fosfomycin,infections,fosfomycin,YMDXZJFXQJVXBF,C[C@H]1[C@H](O1)P(=O)(O)O,446987,"[(2R,3S)-3-methyloxiran-2-yl]phosphonic acid"
+metronidazole,infections,metronidazole,VAOCPAMSLUNLGC,CC1=NC=C(N1CCO)[N+](=O)[O-],4173,2-(2-methyl-5-nitroimidazol-1-yl)ethanol
+tinidazole,infections,tinidazole,HJLSLZFTEKNLFI,CCS(=O)(=O)CCN1C(=NC=C1[N+](=O)[O-])C,5479,1-(2-ethylsulfonylethyl)-2-methyl-5-nitroimidazole
+rifampicin,infections,rifampicin|rifampin,JQXXHWHPUNPDRT,C[C@H]1/C=C/C=C(\C(=O)NC2=C(C(=C3C(=C2O)C(=C(C4=C3C(=O)[C@](O4)(O/C=C/[C@@H]([C@H]([C@H]([C@@H]([C@@H]([C@@H]([C@H]1O)C)O)C)OC(=O)C)C)OC)C)C)O)O)/C=N/N5CCN(CC5)C)/C,,
+rifabutin,infections,rifabutin,AZFBLLCNOQPJGJ,C[C@H]1/C=C/C=C(\C(=O)NC2=C(C3=C(C4=C(C(=C3O)C)O[C@@](C4=O)(O/C=C/[C@@H]([C@H]([C@H]([C@@H]([C@@H]([C@@H]([C@H]1O)C)O)C)OC(=O)C)C)OC)C)C5=NC6(CCN(CC6)CC(C)C)N=C25)O)/C,,
+rifaximin,infections,rifaximin,NZCRJKRKKOLAOJ,C[C@H]1/C=C/C=C(\C(=O)NC2=C(C3=C(C4=C(C(=C3O)C)O[C@@](C4=O)(O/C=C/[C@@H]([C@H]([C@H]([C@@H]([C@@H]([C@@H]([C@H]1O)C)O)C)OC(=O)C)C)OC)C)C5=C2N6C=CC(=CC6=N5)C)O)/C,,
+isoniazid,infections,isoniazid,QRXWMOHMRWLFEY,C1=CN=CC=C1C(=O)NN,3767,pyridine-4-carbohydrazide
+pyrazinamide,infections,pyrazinamide,IPEHBUMCGVEMRF,C1=CN=C(C=N1)C(=O)N,1046,pyrazine-2-carboxamide
+ethambutol,infections,ethambutol,AEUTYOVWOVBAKS,CC[C@@H](CO)NCCN[C@@H](CC)CO,14052,(2S)-2-[2-[[(2S)-1-hydroxybutan-2-yl]amino]ethylamino]butan-1-ol
+bedaquiline,infections,bedaquiline,QUIJNHUBAXPXFS,CN(C)CC[C@@](C1=CC=CC2=CC=CC=C21)([C@H](C3=CC=CC=C3)C4=C(N=C5C=CC(=CC5=C4)Br)OC)O,5388906,"(1R,2S)-1-(6-bromo-2-methoxyquinolin-3-yl)-4-(dimethylamino)-2-naphthalen-1-yl-1-phenylbutan-2-ol"
+delamanid,infections,delamanid,XDAOLTSRNUSPPH,C[C@]1(COc2ccc(N3CCC(Oc4ccc(OC(F)(F)F)cc4)CC3)cc2)Cn2cc([N+](=O)[O-])nc2O1,,
+pretomanid,infections,pretomanid,ZLHZLMOSPGACSZ,C1[C@@H](COC2=NC(=CN21)[N+](=O)[O-])OCC3=CC=C(C=C3)OC(F)(F)F,456199,"(6S)-2-nitro-6-[[4-(trifluoromethoxy)phenyl]methoxy]-6,7-dihydro-5H-imidazo[2,1-b][1,3]oxazine"
+ethionamide,infections,ethionamide,AEOCXXJPGCBFJA,CCC1=NC=CC(=C1)C(=S)N,2761171,2-ethylpyridine-4-carbothioamide
+dapsone,infections,dapsone,MQJKPEGWNLWLTK,C1=CC(=CC=C1N)S(=O)(=O)C2=CC=C(C=C2)N,2955,4-(4-aminophenyl)sulfonylaniline
+clofazimine,infections,clofazimine,WDQPAMHFFCXSNU,CC(C)N=C1C=C2C(=NC3=CC=CC=C3N2C4=CC=C(C=C4)Cl)C=C1NC5=CC=C(C=C5)Cl,2794,"N,5-bis(4-chlorophenyl)-3-propan-2-yliminophenazin-2-amine"
+colistin,infections,colistin,YKQOSKADJPQZHB,CCC(C)CCCC(=O)N[C@@H](CCN)C(=O)N[C@@H]([C@@H](C)O)C(=O)N[C@@H](CCN)C(=O)N[C@H]1CCNC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](NC1=O)CCN)CC(C)C)CC(C)C)CCN)CCN)[C@@H](C)O,5311054,"N-[(2S)-4-amino-1-[[(2S,3R)-1-[[(2S)-4-amino-1-oxo-1-[[(3S,6S,9S,12S,15R,18S,21S)-6,9,18-tris(2-aminoethyl)-3-[(1R)-1-hydroxyethyl]-12,15-bis(2-methylpropyl)-2,5,8,11,14,17,20-heptaoxo-1,4,7,10,13,16,19-heptazacyclotricos-21-yl]amino]butan-2-yl]amino]-3-hydroxy-1-oxobutan-2-yl]amino]-1-oxobutan-2-yl]-5-methylheptanamide"
+mupirocin,infections,mupirocin,MINDHVHHQZYEEK,C[C@H]([C@H]1[C@@H](O1)C[C@H]2CO[C@H]([C@@H]([C@@H]2O)O)C/C(=C/C(=O)OCCCCCCCCC(=O)O)/C)[C@H](C)O,446596,"9-[(E)-4-[(2S,3R,4R,5S)-3,4-dihydroxy-5-[[(2S,3S)-3-[(2S,3S)-3-hydroxybutan-2-yl]oxiran-2-yl]methyl]oxan-2-yl]-3-methylbut-2-enoyl]oxynonanoic acid"
+fusidic acid,infections,fusidic acid,IECPWNUMDGFDKC,C[C@H]1[C@@H]2CC[C@]3([C@H]([C@]2(CC[C@H]1O)C)[C@@H](C[C@@H]\4[C@@]3(C[C@@H](/C4=C(/CCC=C(C)C)\C(=O)O)OC(=O)C)C)O)C,3000226,"(2Z)-2-[(3R,4S,5S,8S,9S,10S,11R,13R,14S,16S)-16-acetyloxy-3,11-dihydroxy-4,8,10,14-tetramethyl-2,3,4,5,6,7,9,11,12,13,15,16-dodecahydro-1H-cyclopenta[a]phenanthren-17-ylidene]-6-methylhept-5-enoic acid"
+nalidixic acid,infections,nalidixic acid,MHWLWQUZZRMNGJ,CCN1C=C(C(=O)C2=C1N=C(C=C2)C)C(=O)O,4421,"1-ethyl-7-methyl-4-oxo-1,8-naphthyridine-3-carboxylic acid"
+fluconazole,infections,fluconazole,RFHAOTPXVQNOHP,C1=CC(=C(C=C1F)F)C(CN2C=NC=N2)(CN3C=NC=N3)O,3365,"2-(2,4-difluorophenyl)-1,3-bis(1,2,4-triazol-1-yl)propan-2-ol"
+itraconazole,infections,itraconazole,VHVPQPYKVGDNFY,CCC(C)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OC[C@H]5CO[C@](O5)(CN6C=NC=N6)C7=C(C=C(C=C7)Cl)Cl,55283,"2-butan-2-yl-4-[4-[4-[4-[[(2R,4S)-2-(2,4-dichlorophenyl)-2-(1,2,4-triazol-1-ylmethyl)-1,3-dioxolan-4-yl]methoxy]phenyl]piperazin-1-yl]phenyl]-1,2,4-triazol-3-one"
+voriconazole,infections,voriconazole,BCEHBSKCWLPMDN,C[C@@H](C1=NC=NC=C1F)[C@](CN2C=NC=N2)(C3=C(C=C(C=C3)F)F)O,71616,"(2R,3S)-2-(2,4-difluorophenyl)-3-(5-fluoropyrimidin-4-yl)-1-(1,2,4-triazol-1-yl)butan-2-ol"
+posaconazole,infections,posaconazole,RAGOYPUPXAKGKH,CC[C@@H]([C@H](C)O)N1C(=O)N(C=N1)C2=CC=C(C=C2)N3CCN(CC3)C4=CC=C(C=C4)OC[C@H]5C[C@](OC5)(CN6C=NC=N6)C7=C(C=C(C=C7)F)F,468595,"4-[4-[4-[4-[[(3R,5R)-5-(2,4-difluorophenyl)-5-(1,2,4-triazol-1-ylmethyl)oxolan-3-yl]methoxy]phenyl]piperazin-1-yl]phenyl]-2-[(2S,3S)-2-hydroxypentan-3-yl]-1,2,4-triazol-3-one"
+ketoconazole,infections,ketoconazole,XMAYWYJOQHXEEK,CC(=O)N1CCN(CC1)C2=CC=C(C=C2)OC[C@@H]3CO[C@@](O3)(CN4C=CN=C4)C5=C(C=C(C=C5)Cl)Cl,47576,"1-[4-[4-[[(2S,4R)-2-(2,4-dichlorophenyl)-2-(imidazol-1-ylmethyl)-1,3-dioxolan-4-yl]methoxy]phenyl]piperazin-1-yl]ethanone"
+clotrimazole,infections,clotrimazole,VNFPBHJOKIVQEB,C1=CC=C(C=C1)C(C2=CC=CC=C2)(C3=CC=CC=C3Cl)N4C=CN=C4,2812,1-[(2-chlorophenyl)-diphenylmethyl]imidazole
+miconazole,infections,miconazole,BYBLEWFAAKGYCD,C1=CC(=C(C=C1Cl)Cl)COC(CN2C=CN=C2)C3=C(C=C(C=C3)Cl)Cl,4189,"1-[2-(2,4-dichlorophenyl)-2-[(2,4-dichlorophenyl)methoxy]ethyl]imidazole"
+terbinafine,infections,terbinafine,DOMXUEMWDBAQBQ,CC(C)(C)C#C/C=C/CN(C)CC1=CC=CC2=CC=CC=C21,1549008,"(E)-N,6,6-trimethyl-N-(naphthalen-1-ylmethyl)hept-2-en-4-yn-1-amine"
+griseofulvin,infections,griseofulvin,DDUHZTYCFQRHIY,C[C@@H]1CC(=O)C=C([C@]12C(=O)C3=C(O2)C(=C(C=C3OC)OC)Cl)OC,441140,"(2S,5'R)-7-chloro-3',4,6-trimethoxy-5'-methylspiro[1-benzofuran-2,4'-cyclohex-2-ene]-1',3-dione"
+nystatin,infections,nystatin,VQOXZBDYSJBXMA,CC1C=CC=CCCC=CC=CC=CC=CC(CC2C(C(CC(O2)(CC(C(CCC(CC(CC(CC(=O)OC(C(C1O)C)C)O)O)O)O)O)O)O)C(=O)O)OC3C(C(C(C(O3)C)O)N)O,,
+amphotericin b,infections,amphotericin b,APKFDSVGJQXUKY,C[C@H]1/C=C/C=C/C=C/C=C/C=C/C=C/C=C/[C@@H](C[C@H]2[C@@H]([C@H](C[C@](O2)(C[C@H](C[C@H]([C@@H](CC[C@H](C[C@H](CC(=O)O[C@H]([C@@H]([C@@H]1O)C)C)O)O)O)O)O)O)O)C(=O)O)O[C@H]3[C@H]([C@H]([C@@H]([C@H](O3)C)O)N)O,5280965,"(1R,3S,5R,6R,9R,11R,15S,16R,17R,18S,19E,21E,23E,25E,27E,29E,31E,33R,35S,36R,37S)-33-[(2R,3S,4S,5S,6R)-4-amino-3,5-dihydroxy-6-methyloxan-2-yl]oxy-1,3,5,6,9,11,17,37-octahydroxy-15,16,18-trimethyl-13-oxo-14,39-dioxabicyclo[33.3.1]nonatriaconta-19,21,23,25,27,29,31-heptaene-36-carboxylic acid"
+flucytosine,infections,flucytosine,XRECTZIEBJDKEO,C1=NC(=O)NC(=C1F)N,,
+aciclovir,infections,aciclovir|acyclovir,MKUXAQIIEYXACX,C1=NC2=C(N1COCCO)N=C(NC2=O)N,,
+valaciclovir,infections,valaciclovir|valacyclovir,HDOVUKNUBWVHOX,CC(C)[C@@H](C(=O)OCCOCN1C=NC2=C1N=C(NC2=O)N)N,,
+famciclovir,infections,famciclovir,GGXKWVWZWMLJEH,CC(=O)OCC(CCN1C=NC2=CN=C(N=C21)N)COC(=O)C,3324,[2-(acetyloxymethyl)-4-(2-aminopurin-9-yl)butyl] acetate
+ganciclovir,infections,ganciclovir,IRSCQMHQWWYFCW,C1=NC2=C(N1COC(CO)CO)N=C(NC2=O)N,,
+valganciclovir,infections,valganciclovir,WPVFJKSGQUFQAP,O=C(OCC(OCn1c2N\C(=N/C(=O)c2nc1)N)CO)[C@@H](N)C(C)C,,
+oseltamivir,infections,oseltamivir,VSZGPKBBMSAYNT,CCC(CC)O[C@@H]1C=C(C[C@@H]([C@H]1NC(=O)C)N)C(=O)OCC,65028,"ethyl (3R,4R,5S)-4-acetamido-5-amino-3-pentan-3-yloxycyclohexene-1-carboxylate"
+remdesivir,infections,remdesivir,RWWYLEGWBNMMLJ,CCC(CC)COC(=O)C(C)NP(=O)(OCC1C(C(C(O1)(C#N)C2=CC=C3N2N=CN=C3N)O)O)OC4=CC=CC=C4,,
+nirmatrelvir,infections,nirmatrelvir,LIENCHBZNNMNKG,CC1(C)C2CN(C(C12)C(=O)NC(CC1CCNC1=O)C#N)C(=O)C(NC(=O)C(F)(F)F)C(C)(C)C,,"structure written by us, formula checked"
+molnupiravir,infections,molnupiravir,HTNPEHXGEKVIHG,CC(C)C(=O)OCC1OC(C(O)C1O)N1C=CC(NO)=NC1=O,,"structure written by us, formula checked"
+favipiravir,infections,favipiravir,ZCGNOVWYSGBHAU,C1=C(N=C(C(=O)N1)C(=O)N)F,492405,5-fluoro-2-oxo-1H-pyrazine-3-carboxamide
+ribavirin,infections,ribavirin,IWUCXVSUMQZMFG,C1=NC(=NN1[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O)C(=O)N,37542,"1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]-1,2,4-triazole-3-carboxamide"
+sofosbuvir,infections,sofosbuvir,TTZHDVOVKQGIBA,CC(C)OC(=O)[C@H](C)N[P@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](C)(F)[C@@H]1O)Oc1ccccc1,,
+ledipasvir,infections,ledipasvir,VRTWBAAJJOHBQU,COC(=O)N[C@H](C(=O)N1CC2(CC2)C[C@H]1c1ncc(-c2cc3c(cc2)-c2c(cc(-c4cc5c(cc4)nc([C@@H]4[C@H]6CC[C@H](C6)N4C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]5)cc2)C3(F)F)[nH]1)C(C)C,,
+daclatasvir,infections,daclatasvir,FKRSSPOQAMALKA,COC(=O)N[C@H](C(=O)N1CCC[C@H]1c1ncc(-c2ccc(-c3ccc(-c4cnc([C@@H]5CCCN5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]4)cc3)cc2)[nH]1)C(C)C,,
+velpatasvir,infections,velpatasvir,FHCUMDQMBHQXKK,COC[C@H]1C[C@@H](c2ncc(-c3cc4c(cc3)-c3c(cc5c(c3)ccc3c5nc([C@@H]5CC[C@H](C)N5C(=O)[C@@H](NC(=O)OC)C(C)C)[nH]3)OC4)[nH]2)N(C(=O)[C@H](NC(=O)OC)c2ccccc2)C1,,
+entecavir,infections,entecavir,QDGZDCVAUDNJFG,C=C1C(CO)C(O)CC1n1cnc2c1nc(N)[nH]c2=O,,"structure written by us, formula checked"
+tenofovir,infections,tenofovir,SGOIRFVFHAKUTI,C[C@H](CN1C=NC2=C(N=CN=C21)N)OCP(=O)(O)O,464205,[(2R)-1-(6-aminopurin-9-yl)propan-2-yl]oxymethylphosphonic acid
+tenofovir disoproxil,infections,tenofovir disoproxil,JFVZFKDSXNQEJW,C[C@H](CN1C=NC2=C(N=CN=C21)N)OCP(=O)(OCOC(=O)OC(C)C)OCOC(=O)OC(C)C,5481350,[[(2R)-1-(6-aminopurin-9-yl)propan-2-yl]oxymethyl-(propan-2-yloxycarbonyloxymethoxy)phosphoryl]oxymethyl propan-2-yl carbonate
+lamivudine,infections,lamivudine,JTEGQNOMFQHVDC,C1[C@H](O[C@H](S1)CO)N2C=CC(=NC2=O)N,60825,"4-amino-1-[(2R,5S)-2-(hydroxymethyl)-1,3-oxathiolan-5-yl]pyrimidin-2-one"
+zidovudine,infections,zidovudine,HBOMLICNUCNMMY,CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)N=[N+]=[N-],35370,"1-[(2R,4S,5S)-4-azido-5-(hydroxymethyl)oxolan-2-yl]-5-methylpyrimidine-2,4-dione"
+abacavir,infections,abacavir,MCGSCOLBFJQGHM,C1CC1NC2=C3C(=NC(=N2)N)N(C=N3)[C@@H]4C[C@@H](C=C4)CO,441300,"[(1S,4R)-4-[2-amino-6-(cyclopropylamino)purin-9-yl]cyclopent-2-en-1-yl]methanol"
+emtricitabine,infections,emtricitabine,XQSPYNMVSIKCOC,C1[C@H](O[C@H](S1)CO)N2C=C(C(=NC2=O)N)F,60877,"4-amino-5-fluoro-1-[(2R,5S)-2-(hydroxymethyl)-1,3-oxathiolan-5-yl]pyrimidin-2-one"
+efavirenz,infections,efavirenz,XPOQHMRABVBWPR,C1CC1C#C[C@]2(C3=C(C=CC(=C3)Cl)NC(=O)O2)C(F)(F)F,64139,"(4S)-6-chloro-4-(2-cyclopropylethynyl)-4-(trifluoromethyl)-1H-3,1-benzoxazin-2-one"
+nevirapine,infections,nevirapine,NQDJXKOVJZTUJA,CC1=C2C(=NC=C1)N(C3=C(C=CC=N3)C(=O)N2)C4CC4,4463,"2-cyclopropyl-7-methyl-2,4,9,15-tetrazatricyclo[9.4.0.03,8]pentadeca-1(11),3,5,7,12,14-hexaen-10-one"
+rilpivirine,infections,rilpivirine,YIBOMRUWOWDFLG,Cc1cc(/C=C/C#N)cc(C)c1Nc1ccnc(Nc2ccc(C#N)cc2)n1,,
+dolutegravir,infections,dolutegravir,RHWKPHLQXYSBKR,C[C@@H]1CCO[C@H]2Cn3cc(C(=O)NCc4c(F)cc(F)cc4)c(=O)c(O)c3C(=O)N12,,
+raltegravir,infections,raltegravir,CZFFBEXEKNGXKS,Cc1nnc(C(=O)NC(C)(C)c2nc(C(=O)NCc3ccc(F)cc3)c(O)c(=O)n2C)o1,,
+bictegravir,infections,bictegravir,SOLUWJRYJLAZCX,O=C(NCc1c(F)cc(F)cc1F)c1cn2C[C@H]3O[C@@H]4CC[C@@H](C4)N3C(=O)c2c(O)c1=O,,
+lopinavir,infections,lopinavir,KJHKTHWMRKYKJE,CC1=C(C(=CC=C1)C)OCC(=O)N[C@@H](CC2=CC=CC=C2)[C@H](C[C@H](CC3=CC=CC=C3)NC(=O)[C@H](C(C)C)N4CCCNC4=O)O,92727,"(2S)-N-[(2S,4S,5S)-5-[[2-(2,6-dimethylphenoxy)acetyl]amino]-4-hydroxy-1,6-diphenylhexan-2-yl]-3-methyl-2-(2-oxo-1,3-diazinan-1-yl)butanamide"
+ritonavir,infections,ritonavir,NCDNCNXCDXHOMX,CC(C)C1=NC(=CS1)CN(C)C(=O)N[C@@H](C(C)C)C(=O)N[C@@H](CC2=CC=CC=C2)C[C@@H]([C@H](CC3=CC=CC=C3)NC(=O)OCC4=CN=CS4)O,392622,"1,3-thiazol-5-ylmethyl N-[(2S,3S,5S)-3-hydroxy-5-[[(2S)-3-methyl-2-[[methyl-[(2-propan-2-yl-1,3-thiazol-4-yl)methyl]carbamoyl]amino]butanoyl]amino]-1,6-diphenylhexan-2-yl]carbamate"
+darunavir,infections,darunavir,CJBJHOAVZSMMDJ,CC(C)CN(C[C@H]([C@H](CC1=CC=CC=C1)NC(=O)O[C@H]2CO[C@@H]3[C@H]2CCO3)O)S(=O)(=O)C4=CC=C(C=C4)N,213039,"[(3aS,4R,6aR)-2,3,3a,4,5,6a-hexahydrofuro[2,3-b]furan-4-yl] N-[(2S,3R)-4-[(4-aminophenyl)sulfonyl-(2-methylpropyl)amino]-3-hydroxy-1-phenylbutan-2-yl]carbamate"
+atazanavir,infections,atazanavir,AXRYRYVKAWYZBR,CC(C)(C)[C@@H](C(=O)N[C@@H](CC1=CC=CC=C1)[C@H](CN(CC2=CC=C(C=C2)C3=CC=CC=N3)NC(=O)[C@H](C(C)(C)C)NC(=O)OC)O)NC(=O)OC,148192,"methyl N-[(2S)-1-[2-[(2S,3S)-2-hydroxy-3-[[(2S)-2-(methoxycarbonylamino)-3,3-dimethylbutanoyl]amino]-4-phenylbutyl]-2-[(4-pyridin-2-ylphenyl)methyl]hydrazinyl]-3,3-dimethyl-1-oxobutan-2-yl]carbamate"
+maraviroc,infections,maraviroc,GSNHKUDZZFZSJB,Cc1nnc(C(C)C)n1C1C[C@H]2CC[C@@H](C1)N2CC[C@H](NC(=O)C1CCC(F)(F)CC1)c1ccccc1,,
+chloroquine,infections,chloroquine,WHTVZRBIWZFKQO,CCN(CC)CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl,2719,"4-N-(7-chloroquinolin-4-yl)-1-N,1-N-diethylpentane-1,4-diamine"
+hydroxychloroquine,infections,hydroxychloroquine,XXSMGPRMXLTPCZ,CCN(CCCC(C)NC1=C2C=CC(=CC2=NC=C1)Cl)CCO,3652,2-[4-[(7-chloroquinolin-4-yl)amino]pentyl-ethylamino]ethanol
+quinine,infections,quinine,LOUPRKONTZGTKE,COC1=CC2=C(C=CN=C2C=C1)[C@H]([C@@H]3C[C@@H]4CCN3C[C@@H]4C=C)O,3034034,"(R)-[(2S,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methanol"
+mefloquine,infections,mefloquine,XEEQGYMUWCZPDN,C1CCNC(C1)C(C2=CC(=NC3=C2C=CC=C3C(F)(F)F)C(F)(F)F)O,4046,"[2,8-bis(trifluoromethyl)quinolin-4-yl]-piperidin-2-ylmethanol"
+primaquine,infections,primaquine,INDBQLZJXZLFIT,CC(CCCN)NC1=C2C(=CC(=C1)OC)C=CC=N2,4908,"4-N-(6-methoxyquinolin-8-yl)pentane-1,4-diamine"
+atovaquone,infections,atovaquone,BSJMWHQBCZFXBR,C1CC(CCC1C2=CC=C(C=C2)Cl)C3=C(C4=CC=CC=C4C(=O)C3=O)O,,
+proguanil,infections,proguanil,SSOLNOMRVKKSON,CC(C)N=C(N)/N=C(\N)/NC1=CC=C(C=C1)Cl,,
+artemether,infections,artemether,SXYIRMFQILZOAM,C[C@@H]1CC[C@H]2[C@H]([C@H](O[C@H]3[C@@]24[C@H]1CC[C@](O3)(OO4)C)OC)C,68911,"(1R,4S,5R,8S,9R,10S,12R,13R)-10-methoxy-1,5,9-trimethyl-11,14,15,16-tetraoxatetracyclo[10.3.1.04,13.08,13]hexadecane"
+lumefantrine,infections,lumefantrine,DYLGFOYVTXJFJP,CCCCN(CCCC)CC(C1=C2C3=C(C=C(C=C3)Cl)C(=CC4=CC=C(C=C4)Cl)C2=CC(=C1)Cl)O,,
+artesunate,infections,artesunate,FIHJKUPKCHIPAT,CC1CCC2C(C)C(OC(=O)CCC(=O)O)OC3OC4(C)CCC1C23OO4,,"structure written by us, formula checked"
+dihydroartemisinin,infections,dihydroartemisinin,BJDCWCLMFKKGEE,CC1CCC2C(C)C(O)OC3OC4(C)CCC1C23OO4,,"structure written by us, formula checked"
+artemisinin,infections,artemisinin,BLUAFEHZUWYNDE,C[C@@H]1CC[C@H]2[C@H](C(=O)O[C@H]3[C@@]24[C@H]1CC[C@](O3)(OO4)C)C,68827,"(1R,4S,5R,8S,9R,12S,13R)-1,5,9-trimethyl-11,14,15,16-tetraoxatetracyclo[10.3.1.04,13.08,13]hexadecan-10-one"
+piperaquine,infections,piperaquine,UCRHFBCYFMIWHC,C1CN(CCN1CCCN2CCN(CC2)C3=C4C=CC(=CC4=NC=C3)Cl)C5=C6C=CC(=CC6=NC=C5)Cl,122262,7-chloro-4-[4-[3-[4-(7-chloroquinolin-4-yl)piperazin-1-yl]propyl]piperazin-1-yl]quinoline
+pyrimethamine,infections,pyrimethamine,WKSAUQYGYAYLPV,CCC1=C(C(=NC(=N1)N)N)C2=CC=C(C=C2)Cl,4993,"5-(4-chlorophenyl)-6-ethylpyrimidine-2,4-diamine"
+sulfadoxine,infections,sulfadoxine,PJSFRIWCGOHTNF,COC1=C(N=CN=C1OC)NS(=O)(=O)C2=CC=C(C=C2)N,17134,"4-amino-N-(5,6-dimethoxypyrimidin-4-yl)benzenesulfonamide"
+amodiaquine,infections,amodiaquine,OVCDSSHSILBFBN,CCN(CC)CC1=C(C=CC(=C1)NC2=C3C=CC(=CC3=NC=C2)Cl)O,2165,4-[(7-chloroquinolin-4-yl)amino]-2-(diethylaminomethyl)phenol
+tafenoquine,infections,tafenoquine,LBHLFPGPEGDCJG,CC1=CC(=NC2=C1C(=C(C=C2NC(C)CCCN)OC)OC3=CC=CC(=C3)C(F)(F)F)OC,115358,"4-N-[2,6-dimethoxy-4-methyl-5-[3-(trifluoromethyl)phenoxy]quinolin-8-yl]pentane-1,4-diamine"
+albendazole,infections,albendazole,HXHWSAZORRCQMX,CCCSC1=CC2=C(C=C1)N=C(N2)NC(=O)OC,2082,methyl N-(6-propylsulfanyl-1H-benzimidazol-2-yl)carbamate
+mebendazole,infections,mebendazole,OPXLLQIJSORQAM,COC(=O)NC1=NC2=C(N1)C=C(C=C2)C(=O)C3=CC=CC=C3,4030,methyl N-(6-benzoyl-1H-benzimidazol-2-yl)carbamate
+ivermectin,infections,ivermectin,AZSNMRSAGSSBNP,CC[C@H](C)[C@@H]1[C@H](CC[C@@]2(O1)C[C@@H]3C[C@H](O2)C/C=C(/[C@H]([C@H](/C=C/C=C/4\CO[C@H]5[C@@]4([C@@H](C=C([C@H]5O)C)C(=O)O3)O)C)O[C@H]6C[C@@H]([C@H]([C@@H](O6)C)O[C@H]7C[C@@H]([C@H]([C@@H](O7)C)O)OC)OC)\C)C,,
+praziquantel,infections,praziquantel,FSVJFNAIGNNGKK,C1CCC(CC1)C(=O)N2CC3C4=CC=CC=C4CCN3C(=O)C2,4891,"2-(cyclohexanecarbonyl)-3,6,7,11b-tetrahydro-1H-pyrazino[2,1-a]isoquinolin-4-one"
+pyrantel,infections,pyrantel,YSAUAVHXTIETRK,CN1CCCN=C1/C=C/C2=CC=CS2,708857,"1-methyl-2-[(E)-2-thiophen-2-ylethenyl]-5,6-dihydro-4H-pyrimidine"
+niclosamide,infections,niclosamide,RJMUSRYZPJIFPJ,C1=CC(=C(C=C1[N+](=O)[O-])Cl)NC(=O)C2=C(C=CC(=C2)Cl)O,4477,5-chloro-N-(2-chloro-4-nitrophenyl)-2-hydroxybenzamide
+diethylcarbamazine,infections,diethylcarbamazine,RCKMWOKWVGPNJF,CCN(CC)C(=O)N1CCN(CC1)C,3052,"N,N-diethyl-4-methylpiperazine-1-carboxamide"
+permethrin,infections,permethrin,RLLPVAHGXHCWKJ,CC1(C(C1C(=O)OCC2=CC(=CC=C2)OC3=CC=CC=C3)C=C(Cl)Cl)C,40326,"(3-phenoxyphenyl)methyl 3-(2,2-dichloroethenyl)-2,2-dimethylcyclopropane-1-carboxylate"
+benznidazole,infections,benznidazole,CULUWZNBISUWAS,C1=CC=C(C=C1)CNC(=O)CN2C=CN=C2[N+](=O)[O-],31593,N-benzyl-2-(2-nitroimidazol-1-yl)acetamide
+nifurtimox,infections,nifurtimox,ARFHIAQFJWUCFH,CC1CS(=O)(=O)CCN1/N=C/C2=CC=C(O2)[N+](=O)[O-],,
+miltefosine,infections,miltefosine,PQLXHQMOHUQAKB,CCCCCCCCCCCCCCCCOP(=O)([O-])OCC[N+](C)(C)C,,"structure written by us, formula checked"
+triclabendazole,infections,triclabendazole,NQPDXQQQCQDHHW,CSC1=NC2=CC(=C(C=C2N1)Cl)OC3=C(C(=CC=C3)Cl)Cl,50248,"6-chloro-5-(2,3-dichlorophenoxy)-2-methylsulfanyl-1H-benzimidazole"
+levamisole,infections,levamisole,HLFSDGLLUJUHTE,C1CSC2=N[C@H](CN21)C3=CC=CC=C3,26879,"(6S)-6-phenyl-2,3,5,6-tetrahydroimidazo[2,1-b][1,3]thiazole"
+methotrexate,cancer and immune system,methotrexate,FBOZXECLQNJBKD,CN(CC1=CN=C2C(=N1)C(=NC(=N2)N)N)C3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O,126941,"(2S)-2-[[4-[(2,4-diaminopteridin-6-yl)methyl-methylamino]benzoyl]amino]pentanedioic acid"
+cyclophosphamide,cancer and immune system,cyclophosphamide,CMSMOCZEIVJLDB,C1CNP(=O)(OC1)N(CCCl)CCCl,2907,"N,N-bis(2-chloroethyl)-2-oxo-1,3,2lambda5-oxazaphosphinan-2-amine"
+ifosfamide,cancer and immune system,ifosfamide,HOMGKSMUEGBAAB,C1CN(P(=O)(OC1)NCCCl)CCCl,3690,"N,3-bis(2-chloroethyl)-2-oxo-1,3,2lambda5-oxazaphosphinan-2-amine"
+fluorouracil,cancer and immune system,fluorouracil,GHASVSINZRGABV,O=c1[nH]cc(F)c(=O)[nH]1,,"structure written by us, formula checked"
+capecitabine,cancer and immune system,capecitabine,GAGWJHPBXLXJQN,CCCCCOC(=O)NC1=NC(=O)N(C=C1F)[C@H]2[C@@H]([C@@H]([C@H](O2)C)O)O,60953,"pentyl N-[1-[(2R,3R,4S,5R)-3,4-dihydroxy-5-methyloxolan-2-yl]-5-fluoro-2-oxopyrimidin-4-yl]carbamate"
+gemcitabine,cancer and immune system,gemcitabine,SDUQYLNIPVEERB,C1=CN(C(=O)N=C1N)[C@H]2C([C@@H]([C@H](O2)CO)O)(F)F,60750,"4-amino-1-[(2R,4R,5R)-3,3-difluoro-4-hydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidin-2-one"
+cytarabine,cancer and immune system,cytarabine,UHDGCWIWMRVCDJ,C1=CN(C(=O)N=C1N)[C@H]2[C@H]([C@@H]([C@H](O2)CO)O)O,6253,"4-amino-1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidin-2-one"
+mercaptopurine,cancer and immune system,mercaptopurine,GLVAUDGFNGKCSF,S=c1[nH]cnc2nc[nH]c12,,"structure written by us, formula checked"
+tioguanine,cancer and immune system,tioguanine|thioguanine,WYWHKKSPHMUBEB,C1=NC2=C(N1)C(=S)N=C(N2)N,,
+azathioprine,cancer and immune system,azathioprine,LMEKQMALGUDUQG,CN1C=NC(=C1SC2=NC=NC3=C2NC=N3)[N+](=O)[O-],2265,6-(3-methyl-5-nitroimidazol-4-yl)sulfanyl-7H-purine
+doxorubicin,cancer and immune system,doxorubicin,AOJJSUZBOXZQNB,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O,31703,"(7S,9S)-7-[(2R,4S,5S,6S)-4-amino-5-hydroxy-6-methyloxan-2-yl]oxy-6,9,11-trihydroxy-9-(2-hydroxyacetyl)-4-methoxy-8,10-dihydro-7H-tetracene-5,12-dione"
+daunorubicin,cancer and immune system,daunorubicin,STQGQHZAVUOBTE,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)C)O)N)O,30323,"(7S,9S)-9-acetyl-7-[(2R,4S,5S,6S)-4-amino-5-hydroxy-6-methyloxan-2-yl]oxy-6,9,11-trihydroxy-4-methoxy-8,10-dihydro-7H-tetracene-5,12-dione"
+epirubicin,cancer and immune system,epirubicin,AOJJSUZBOXZQNB,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O,,
+bleomycin,cancer and immune system,bleomycin,OYVAGSVQBOHSSS,CC1=C(N=C(N=C1N)[C@H](CC(=O)N)NC[C@@H](C(=O)N)N)C(=O)N[C@@H]([C@H](C2=CN=CN2)OC3C(C(C(C(O3)CO)O)O)OC4C(C(C(C(O4)CO)O)OC(=O)N)O)C(=O)N[C@H](C)[C@H]([C@H](C)C(=O)N[C@@H]([C@@H](C)O)C(=O)NCCC5=NC(=CS5)C6=NC(=CS6)C(=O)NCCC[S+](C)C)O,5360373,"3-[[2-[2-[2-[[(2S,3R)-2-[[(2S,3S,4R)-4-[[(2S,3R)-2-[[6-amino-2-[(1S)-3-amino-1-[[(2S)-2,3-diamino-3-oxopropyl]amino]-3-oxopropyl]-5-methylpyrimidine-4-carbonyl]amino]-3-[3-[4-carbamoyloxy-3,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-4,5-dihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3-(1H-imidazol-5-yl)propanoyl]amino]-3-hydroxy-2-methylpentanoyl]amino]-3-hydroxybutanoyl]amino]ethyl]-1,3-thiazol-4-yl]-1,3-thiazole-4-carbonyl]amino]propyl-dimethylsulfanium"
+paclitaxel,cancer and immune system,paclitaxel,RCINICONZNJXQF,CC1=C2[C@H](C(=O)[C@@]3([C@H](C[C@@H]4[C@]([C@H]3[C@@H]([C@@](C2(C)C)(C[C@@H]1OC(=O)[C@@H]([C@H](C5=CC=CC=C5)NC(=O)C6=CC=CC=C6)O)O)OC(=O)C7=CC=CC=C7)(CO4)OC(=O)C)O)C)OC(=O)C,36314,"[(1S,2S,3R,4S,7R,9S,10S,12R,15S)-4,12-diacetyloxy-15-[(2R,3S)-3-benzamido-2-hydroxy-3-phenylpropanoyl]oxy-1,9-dihydroxy-10,14,17,17-tetramethyl-11-oxo-6-oxatetracyclo[11.3.1.03,10.04,7]heptadec-13-en-2-yl] benzoate"
+docetaxel,cancer and immune system,docetaxel,ZDZOTLJHXYCWBA,CC1=C2[C@H](C(=O)[C@@]3([C@H](C[C@@H]4[C@]([C@H]3[C@@H]([C@@](C2(C)C)(C[C@@H]1OC(=O)[C@@H]([C@H](C5=CC=CC=C5)NC(=O)OC(C)(C)C)O)O)OC(=O)C6=CC=CC=C6)(CO4)OC(=O)C)O)C)O,148124,"[(1S,2S,3R,4S,7R,9S,10S,12R,15S)-4-acetyloxy-1,9,12-trihydroxy-15-[(2R,3S)-2-hydroxy-3-[(2-methylpropan-2-yl)oxycarbonylamino]-3-phenylpropanoyl]oxy-10,14,17,17-tetramethyl-11-oxo-6-oxatetracyclo[11.3.1.03,10.04,7]heptadec-13-en-2-yl] benzoate"
+vincristine,cancer and immune system,vincristine,OGWKCGZFUXNPDA,CC[C@@]1(C[C@@H]2C[C@@](C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)[C@]78CCN9[C@H]7[C@@](C=CC9)([C@H]([C@@]([C@@H]8N6C=O)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O,5978,"methyl (1R,9R,10S,11R,12R,19R)-11-acetyloxy-12-ethyl-4-[(13S,15S,17S)-17-ethyl-17-hydroxy-13-methoxycarbonyl-1,11-diazatetracyclo[13.3.1.04,12.05,10]nonadeca-4(12),5,7,9-tetraen-13-yl]-8-formyl-10-hydroxy-5-methoxy-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraene-10-carboxylate"
+vinblastine,cancer and immune system,vinblastine,JXLYSJRDGCGARV,CC[C@@]1(C[C@H]2C[C@@](C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)[C@]78CCN9[C@H]7[C@@](C=CC9)([C@H]([C@@]([C@@H]8N6C)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O,13342,"methyl (1R,9R,10S,11R,12R,19R)-11-acetyloxy-12-ethyl-4-[(13S,15R,17S)-17-ethyl-17-hydroxy-13-methoxycarbonyl-1,11-diazatetracyclo[13.3.1.04,12.05,10]nonadeca-4(12),5,7,9-tetraen-13-yl]-10-hydroxy-5-methoxy-8-methyl-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraene-10-carboxylate"
+vinorelbine,cancer and immune system,vinorelbine,GBABOYUKABKIAF,CCC1=C[C@H]2C[C@@](C3=C(CN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)[C@]78CCN9[C@H]7[C@@](C=CC9)([C@H]([C@@]([C@@H]8N6C)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC,5311497,"methyl (1R,9R,10S,11R,12R,19R)-11-acetyloxy-12-ethyl-4-[(12S,14R)-16-ethyl-12-methoxycarbonyl-1,10-diazatetracyclo[12.3.1.03,11.04,9]octadeca-3(11),4,6,8,15-pentaen-12-yl]-10-hydroxy-5-methoxy-8-methyl-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraene-10-carboxylate"
+etoposide,cancer and immune system,etoposide,VJJPUSNTGOMMGY,C[C@@H]1OC[C@@H]2[C@@H](O1)[C@@H]([C@H]([C@@H](O2)O[C@H]3[C@H]4COC(=O)[C@@H]4[C@@H](C5=CC6=C(C=C35)OCO6)C7=CC(=C(C(=C7)OC)O)OC)O)O,36462,"(5S,5aR,8aR,9R)-5-[[(2R,4aR,6R,7R,8R,8aS)-7,8-dihydroxy-2-methyl-4,4a,6,7,8,8a-hexahydropyrano[3,2-d][1,3]dioxin-6-yl]oxy]-9-(4-hydroxy-3,5-dimethoxyphenyl)-5a,6,8a,9-tetrahydro-5H-[2]benzofuro[6,5-f][1,3]benzodioxol-8-one"
+irinotecan,cancer and immune system,irinotecan,UWKQSNNFCGGAFS,CCC1=C2CN3C(=CC4=C(C3=O)COC(=O)[C@@]4(CC)O)C2=NC5=C1C=C(C=C5)OC(=O)N6CCC(CC6)N7CCCCC7,60838,"[(19S)-10,19-diethyl-19-hydroxy-14,18-dioxo-17-oxa-3,13-diazapentacyclo[11.8.0.02,11.04,9.015,20]henicosa-1(21),2,4(9),5,7,10,15(20)-heptaen-7-yl] 4-piperidin-1-ylpiperidine-1-carboxylate"
+topotecan,cancer and immune system,topotecan,UCFGDBYHRUNTLO,CC[C@@]1(C2=C(COC1=O)C(=O)N3CC4=CC5=C(C=CC(=C5CN(C)C)O)N=C4C3=C2)O,60700,"(19S)-8-[(dimethylamino)methyl]-19-ethyl-7,19-dihydroxy-17-oxa-3,13-diazapentacyclo[11.8.0.02,11.04,9.015,20]henicosa-1(21),2,4(9),5,7,10,15(20)-heptaene-14,18-dione"
+cisplatin,cancer and immune system,cisplatin,,,,
+carboplatin,cancer and immune system,carboplatin,,,,
+oxaliplatin,cancer and immune system,oxaliplatin,,,,
+imatinib,cancer and immune system,imatinib,KTUFNOKKBVMGRW,CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5,5291,4-[(4-methylpiperazin-1-yl)methyl]-N-[4-methyl-3-[(4-pyridin-3-ylpyrimidin-2-yl)amino]phenyl]benzamide
+dasatinib,cancer and immune system,dasatinib,ZBNZXTGUTAYRHI,CC1=C(C(=CC=C1)Cl)NC(=O)C2=CN=C(S2)NC3=CC(=NC(=N3)C)N4CCN(CC4)CCO,3062316,"N-(2-chloro-6-methylphenyl)-2-[[6-[4-(2-hydroxyethyl)piperazin-1-yl]-2-methylpyrimidin-4-yl]amino]-1,3-thiazole-5-carboxamide"
+nilotinib,cancer and immune system,nilotinib,HHZIURLSWUIHRB,CC1=C(C=C(C=C1)C(=O)NC2=CC(=CC(=C2)C(F)(F)F)N3C=C(N=C3)C)NC4=NC=CC(=N4)C5=CN=CC=C5,644241,4-methyl-N-[3-(4-methylimidazol-1-yl)-5-(trifluoromethyl)phenyl]-3-[(4-pyridin-3-ylpyrimidin-2-yl)amino]benzamide
+erlotinib,cancer and immune system,erlotinib,AAKJLRGGTJKAMG,COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC,176870,"N-(3-ethynylphenyl)-6,7-bis(2-methoxyethoxy)quinazolin-4-amine"
+gefitinib,cancer and immune system,gefitinib,XGALLCVXEZPNRQ,COC1=C(C=C2C(=C1)N=CN=C2NC3=CC(=C(C=C3)F)Cl)OCCCN4CCOCC4,123631,N-(3-chloro-4-fluorophenyl)-7-methoxy-6-(3-morpholin-4-ylpropoxy)quinazolin-4-amine
+osimertinib,cancer and immune system,osimertinib,DUYJMQONPNNFPI,C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C,,
+afatinib,cancer and immune system,afatinib,ULXXDDBFHOBEHA,CN(C)C/C=C/C(=O)Nc1c(O[C@H]2CCOC2)cc2ncnc(Nc3cc(Cl)c(F)cc3)c2c1,,
+lapatinib,cancer and immune system,lapatinib,BCFGMOOMADDAQU,CS(=O)(=O)CCNCC1=CC=C(O1)C2=CC3=C(C=C2)N=CN=C3NC4=CC(=C(C=C4)OCC5=CC(=CC=C5)F)Cl,208908,N-[3-chloro-4-[(3-fluorophenyl)methoxy]phenyl]-6-[5-[(2-methylsulfonylethylamino)methyl]furan-2-yl]quinazolin-4-amine
+sorafenib,cancer and immune system,sorafenib,MLDQJTXFUGDVEO,CNC(=O)C1=NC=CC(=C1)OC2=CC=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F,216239,4-[4-[[4-chloro-3-(trifluoromethyl)phenyl]carbamoylamino]phenoxy]-N-methylpyridine-2-carboxamide
+sunitinib,cancer and immune system,sunitinib,WINHZLLDWRZWRT,CCN(CC)CCNC(=O)C1=C(NC(=C1C)/C=C\2/C3=C(C=CC(=C3)F)NC2=O)C,5329102,"N-[2-(diethylamino)ethyl]-5-[(Z)-(5-fluoro-2-oxo-1H-indol-3-ylidene)methyl]-2,4-dimethyl-1H-pyrrole-3-carboxamide"
+pazopanib,cancer and immune system,pazopanib,CUIHSIWYWATEQL,Cc1ccc(Nc2nccc(N(C)c3ccc4c(C)n(C)nc4c3)n2)cc1S(N)(=O)=O,,
+regorafenib,cancer and immune system,regorafenib,FNHKPVJBJVTLMP,CNC(=O)c1nccc(Oc2cc(F)c(NC(=O)Nc3cc(C(F)(F)F)c(Cl)cc3)cc2)c1,,
+ibrutinib,cancer and immune system,ibrutinib,XYFPWWZEPKGCCK,C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1,,
+ruxolitinib,cancer and immune system,ruxolitinib,HFNKQEVNSGCOJV,N#CC[C@@H](C1CCCC1)n1cc(-c2c3cc[nH]c3ncn2)cn1,,
+tofacitinib,cancer and immune system,tofacitinib,UJLAWZDWDVHWOW,C[C@@H]1CCN(C(=O)CC#N)C[C@@H]1N(C)c1c2cc[nH]c2ncn1,,
+baricitinib,cancer and immune system,baricitinib,XUZMWHLSFXCVMG,CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3c4cc[nH]c4ncn3)cn2)C1,,
+upadacitinib,cancer and immune system,upadacitinib,WYQFJHHDOKWSHR,CC[C@@H]1CN(C(=O)NCC(F)(F)F)C[C@@H]1c1cnc2cnc3c(cc[nH]3)n12,,
+palbociclib,cancer and immune system,palbociclib,AHJRHEGDXFFMBM,CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C,5330286,"6-acetyl-8-cyclopentyl-5-methyl-2-[(5-piperazin-1-yl-2-pyridinyl)amino]pyrido[2,3-d]pyrimidin-7-one"
+ribociclib,cancer and immune system,ribociclib,RHXHGRAEPCAFML,CN(C)C(=O)c1cc2cnc(Nc3ncc(N4CCNCC4)cc3)nc2n1C1CCCC1,,
+abemaciclib,cancer and immune system,abemaciclib,UZWDCWONPYILKI,CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F,,
+olaparib,cancer and immune system,olaparib,FDLYAMZZIXQODN,O=C(c1c(F)ccc(Cc2n[nH]c(=O)c3ccccc23)c1)N1CCN(C(=O)C2CC2)CC1,,
+venetoclax,cancer and immune system,venetoclax,LQBVNQSMGBZMKD,CC1(C)CCC(CN2CCN(c3cc(Oc4cnc5[nH]ccc5c4)c(C(=O)NS(=O)(=O)c4cc([N+](=O)[O-])c(NCC5CCOCC5)cc4)cc3)CC2)=C(c2ccc(Cl)cc2)C1,,
+bortezomib,cancer and immune system,bortezomib,GXJABQQUPOEUTA,B([C@H](CC(C)C)NC(=O)[C@H](CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O,387447,[(1R)-3-methyl-1-[[(2S)-3-phenyl-2-(pyrazine-2-carbonylamino)propanoyl]amino]butyl]boronic acid
+lenalidomide,cancer and immune system,lenalidomide,GOTYRUGSSMKFNF,C1CC(=O)NC(=O)C1N2CC3=C(C2=O)C=CC=C3N,216326,"3-(7-amino-3-oxo-1H-isoindol-2-yl)piperidine-2,6-dione"
+thalidomide,cancer and immune system,thalidomide,UEJJHQNACJXSKW,C1CC(=O)NC(=O)C1N2C(=O)C3=CC=CC=C3C2=O,5426,"2-(2,6-dioxopiperidin-3-yl)isoindole-1,3-dione"
+pomalidomide,cancer and immune system,pomalidomide,UVSMNLNDYGZFPF,C1CC(=O)NC(=O)C1N2C(=O)C3=C(C2=O)C(=CC=C3)N,134780,"4-amino-2-(2,6-dioxopiperidin-3-yl)isoindole-1,3-dione"
+bicalutamide,cancer and immune system,bicalutamide,LKJPYSCBVHEWIU,CC(CS(=O)(=O)C1=CC=C(C=C1)F)(C(=O)NC2=CC(=C(C=C2)C#N)C(F)(F)F)O,2375,N-[4-cyano-3-(trifluoromethyl)phenyl]-3-(4-fluorophenyl)sulfonyl-2-hydroxy-2-methylpropanamide
+flutamide,cancer and immune system,flutamide,MKXKFYHWDHIYRV,CC(C)C(=O)NC1=CC(=C(C=C1)[N+](=O)[O-])C(F)(F)F,3397,2-methyl-N-[4-nitro-3-(trifluoromethyl)phenyl]propanamide
+enzalutamide,cancer and immune system,enzalutamide,WXCXUHSOUPDCQV,CC1(C(=O)N(C(=S)N1C2=CC(=C(C=C2)C(=O)NC)F)C3=CC(=C(C=C3)C#N)C(F)(F)F)C,,
+abiraterone,cancer and immune system,abiraterone,GZOSMCIZMLWJML,C[C@]12CC[C@@H](CC1=CC[C@@H]3[C@@H]2CC[C@]4([C@H]3CC=C4C5=CN=CC=C5)C)O,132971,"(3S,8R,9S,10R,13S,14S)-10,13-dimethyl-17-pyridin-3-yl-2,3,4,7,8,9,11,12,14,15-decahydro-1H-cyclopenta[a]phenanthren-3-ol"
+hydroxycarbamide,cancer and immune system,hydroxycarbamide|hydroxyurea,VSNHCAURESNICA,C(=O)(N)NO,3657,hydroxyurea
+busulfan,cancer and immune system,busulfan,COVZYZSDYWQREU,CS(=O)(=O)OCCCCOS(=O)(=O)C,2478,4-methylsulfonyloxybutyl methanesulfonate
+chlorambucil,cancer and immune system,chlorambucil,JCKYGMPEJWAADB,C1=CC(=CC=C1CCCC(=O)O)N(CCCl)CCCl,2708,4-[4-[bis(2-chloroethyl)amino]phenyl]butanoic acid
+melphalan,cancer and immune system,melphalan,SGDBTWWWUNNDEQ,C1=CC(=CC=C1C[C@@H](C(=O)O)N)N(CCCl)CCCl,460612,(2S)-2-amino-3-[4-[bis(2-chloroethyl)amino]phenyl]propanoic acid
+temozolomide,cancer and immune system,temozolomide,BPEGJWRSRHCHSN,CN1C(=O)N2C=NC(=C2N=N1)C(=O)N,5394,"3-methyl-4-oxoimidazo[5,1-d][1,2,3,5]tetrazine-8-carboxamide"
+dacarbazine,cancer and immune system,dacarbazine,FDKXTQMXEQVLRF,CN(C)/N=N/C1=C(NC=N1)C(=O)N,,
+procarbazine,cancer and immune system,procarbazine,CPTBDICYNRMXFX,CC(C)NC(=O)C1=CC=C(C=C1)CNNC,4915,4-[(2-methylhydrazinyl)methyl]-N-propan-2-ylbenzamide
+everolimus,cancer and immune system,everolimus,HKVAMNSJSFKALM,CO[C@H]1C[C@@H]2CC[C@@H](C)[C@@](O)(O2)C(=O)C(=O)N2CCCC[C@H]2C(=O)O[C@H]([C@H](C)C[C@@H]2CC[C@@H](OCCO)[C@H](OC)C2)CC(=O)[C@H](C)/C=C(\C)[C@@H](O)[C@@H](OC)C(=O)[C@H](C)C[C@H](C)/C=C/C=C/C=C/1C,,
+sirolimus,cancer and immune system,sirolimus,QFJCIRLUMZQUOT,COC1CC2CCC(C)C(O)(O2)C(=O)C(=O)N2CCCCC2C(=O)OC(C(C)CC2CCC(O)C(OC)C2)CC(=O)C(C)C=C(C)C(O)C(OC)C(=O)C(C)CC(C)C=CC=CC=C1C,,
+tacrolimus,cancer and immune system,tacrolimus,QJJXYPPXXYFBGM,C[C@@H]1C[C@@H]([C@@H]2[C@H](C[C@H]([C@@](O2)(C(=O)C(=O)N3CCCC[C@H]3C(=O)O[C@@H]([C@@H]([C@H](CC(=O)[C@@H](/C=C(/C1)\C)CC=C)O)C)/C(=C/[C@@H]4CC[C@H]([C@@H](C4)OC)O)/C)O)C)OC)OC,445643,"(1R,9S,12S,13R,14S,17R,18E,21S,23S,24R,25S,27R)-1,14-dihydroxy-12-[(E)-1-[(1R,3R,4R)-4-hydroxy-3-methoxycyclohexyl]prop-1-en-2-yl]-23,25-dimethoxy-13,19,21,27-tetramethyl-17-prop-2-enyl-11,28-dioxa-4-azatricyclo[22.3.1.04,9]octacos-18-ene-2,3,10,16-tetrone"
+ciclosporin,cancer and immune system,ciclosporin|cyclosporine,PMATZTZNYRCHOR,CC[C@H]1C(=O)N(CC(=O)N([C@H](C(=O)N[C@H](C(=O)N([C@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N([C@H](C(=O)N1)[C@@H]([C@H](C)C/C=C/C)O)C)C(C)C)C)CC(C)C)C)CC(C)C)C)C)C)CC(C)C)C)C(C)C)CC(C)C)C)C,,
+mycophenolic acid,cancer and immune system,mycophenolic acid,HPNSFSBZBAHARI,CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\C)/CCC(=O)O)O,446541,(E)-6-(4-hydroxy-6-methoxy-7-methyl-3-oxo-1H-2-benzofuran-5-yl)-4-methylhex-4-enoic acid
+mycophenolate mofetil,cancer and immune system,mycophenolate mofetil,RTGDFNSFWBGLEC,CC1=C2COC(=O)C2=C(C(=C1OC)C/C=C(\C)/CCC(=O)OCCN3CCOCC3)O,5281078,2-morpholin-4-ylethyl (E)-6-(4-hydroxy-6-methoxy-7-methyl-3-oxo-1H-2-benzofuran-5-yl)-4-methylhex-4-enoate
+leflunomide,cancer and immune system,leflunomide,VHOGYURTWQBHIL,CC1=C(C=NO1)C(=O)NC2=CC=C(C=C2)C(F)(F)F,3899,"5-methyl-N-[4-(trifluoromethyl)phenyl]-1,2-oxazole-4-carboxamide"
+teriflunomide,cancer and immune system,teriflunomide,UTNUDOFZCWSZMS,C/C(O)=C(\C#N)C(=O)Nc1ccc(C(F)(F)F)cc1,,
+fingolimod,cancer and immune system,fingolimod,KKGQTZUTZRNORY,CCCCCCCCC1=CC=C(C=C1)CCC(CO)(CO)N,107970,"2-amino-2-[2-(4-octylphenyl)ethyl]propane-1,3-diol"
+dimethyl fumarate,cancer and immune system,dimethyl fumarate,LDCRTTXIJACKKU,COC(=O)/C=C/C(=O)OC,637568,dimethyl (E)-but-2-enedioate
+apremilast,cancer and immune system,apremilast,IMOZEMNVLZVGJZ,CCOC1=C(C=CC(=C1)C(CS(=O)(=O)C)N2C(=O)C3=C(C2=O)C(=CC=C3)NC(=O)C)OC,,
+tretinoin,cancer and immune system,tretinoin,SHGAZHPCJJPHSC,C\C(\C=C\C1=C(C)CCCC1(C)C)=C/C=C/C(/C)=C/C(O)=O,,
+isotretinoin,cancer and immune system,isotretinoin,SHGAZHPCJJPHSC,CC1=C(C(CCC1)(C)C)/C=C/C(=C/C=C/C(=C\C(=O)O)/C)/C,5282379,"(2Z,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenoic acid"
+adapalene,cancer and immune system,adapalene,LZCDAPDGXCYOEH,COC1=C(C=C(C=C1)C2=CC3=C(C=C2)C=C(C=C3)C(=O)O)C45CC6CC(C4)CC(C6)C5,60164,6-[3-(1-adamantyl)-4-methoxyphenyl]naphthalene-2-carboxylic acid
+acitretin,cancer and immune system,acitretin,IHUNBGSDBOWDMA,CC1=CC(=C(C(=C1/C=C/C(=C/C=C/C(=C/C(=O)O)/C)/C)C)C)OC,5284513,"(2E,4E,6E,8E)-9-(4-methoxy-2,3,6-trimethylphenyl)-3,7-dimethylnona-2,4,6,8-tetraenoic acid"
+bexarotene,cancer and immune system,bexarotene,NAVMQTYZDKMPEU,CC1=CC2=C(C=C1C(=C)C3=CC=C(C=C3)C(=O)O)C(CCC2(C)C)(C)C,82146,"4-[1-(3,5,5,8,8-pentamethyl-6,7-dihydronaphthalen-2-yl)ethenyl]benzoic acid"
+latanoprost,"skin, eye, vitamins and others",latanoprost,GGXICVAJURFBLW,CC(C)OC(=O)CCC/C=C\C[C@H]1[C@H](C[C@H]([C@@H]1CC[C@H](CCC2=CC=CC=C2)O)O)O,5311221,"propan-2-yl (Z)-7-[(1R,2R,3R,5S)-3,5-dihydroxy-2-[(3R)-3-hydroxy-5-phenylpentyl]cyclopentyl]hept-5-enoate"
+bimatoprost,"skin, eye, vitamins and others",bimatoprost,AQOKCDNYWBIDND,CCNC(=O)CCC/C=C\C[C@H]1[C@H](C[C@H]([C@@H]1/C=C/[C@H](CCC2=CC=CC=C2)O)O)O,5311027,"(Z)-7-[(1R,2R,3R,5S)-3,5-dihydroxy-2-[(E,3S)-3-hydroxy-5-phenylpent-1-enyl]cyclopentyl]-N-ethylhept-5-enamide"
+travoprost,"skin, eye, vitamins and others",travoprost,MKPLKVHSHYCHOC,CC(C)OC(=O)CCC/C=C\C[C@H]1[C@H](C[C@H]([C@@H]1/C=C/[C@H](COC2=CC=CC(=C2)C(F)(F)F)O)O)O,5282226,"propan-2-yl (Z)-7-[(1R,2R,3R,5S)-3,5-dihydroxy-2-[(E,3R)-3-hydroxy-4-[3-(trifluoromethyl)phenoxy]but-1-enyl]cyclopentyl]hept-5-enoate"
+brimonidine,"skin, eye, vitamins and others",brimonidine,XYLJNLCSTIOKRM,C1CN=C(N1)NC2=C(C3=NC=CN=C3C=C2)Br,2435,"5-bromo-N-(4,5-dihydro-1H-imidazol-2-yl)quinoxalin-6-amine"
+dorzolamide,"skin, eye, vitamins and others",dorzolamide,IAVUPMFITXYVAF,CCN[C@H]1C[C@@H](S(=O)(=O)C2=C1C=C(S2)S(=O)(=O)N)C,5284549,"(4S,6S)-4-(ethylamino)-6-methyl-7,7-dioxo-5,6-dihydro-4H-thieno[2,3-b]thiopyran-2-sulfonamide"
+brinzolamide,"skin, eye, vitamins and others",brinzolamide,HCRKCZRJWPKOAR,CCN[C@H]1CN(S(=O)(=O)C2=C1C=C(S2)S(=O)(=O)N)CCCOC,68844,"(4R)-4-(ethylamino)-2-(3-methoxypropyl)-1,1-dioxo-3,4-dihydrothieno[3,2-e]thiazine-6-sulfonamide"
+pilocarpine,"skin, eye, vitamins and others",pilocarpine,QCHFTSOMWOSFHM,CC[C@H]1[C@H](COC1=O)CC2=CN=CN2C,5910,"(3S,4R)-3-ethyl-4-[(3-methylimidazol-4-yl)methyl]oxolan-2-one"
+benzoyl peroxide,"skin, eye, vitamins and others",benzoyl peroxide,OMPJBNCRMGITSC,C1=CC=C(C=C1)C(=O)OOC(=O)C2=CC=CC=C2,7187,benzoyl benzenecarboperoxoate
+azelaic acid,"skin, eye, vitamins and others",azelaic acid,BDJRBEYXGGNYIS,C(CCCC(=O)O)CCCC(=O)O,2266,nonanedioic acid
+hydroquinone,"skin, eye, vitamins and others",hydroquinone,QIGBRXMKCJKVMJ,C1=CC(=CC=C1O)O,785,"benzene-1,4-diol"
+imiquimod,"skin, eye, vitamins and others",imiquimod,DOUYETYNHWVLEO,CC(C)CN1C=NC2=C1C3=CC=CC=C3N=C2N,57469,"1-(2-methylpropyl)imidazo[4,5-c]quinolin-4-amine"
+calcipotriol,"skin, eye, vitamins and others",calcipotriol|calcipotriene,LWQQLNNNIPYSNX,C[C@H](/C=C/[C@H](C1CC1)O)[C@H]2CC[C@@H]\3[C@@]2(CCC/C3=C\C=C/4\C[C@H](C[C@@H](C4=C)O)O)C,5288783,"trans-(1R,3S,5Z)-5-[(2E)-2-[(1R,3aS,7aR)-1-[(E,2R,5S)-5-cyclopropyl-5-hydroxypent-3-en-2-yl]-7a-methyl-2,3,3a,5,6,7-hexahydro-1H-inden-4-ylidene]ethylidene]-4-methylidenecyclohexane-1,3-diol"
+methoxsalen,"skin, eye, vitamins and others",methoxsalen,QXKHYNVANLEOEG,COC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2,4114,"9-methoxyfuro[3,2-g]chromen-7-one"
+chlorhexidine,"skin, eye, vitamins and others",chlorhexidine,GHXZTYHSJHQHIJ,C1=CC(=CC=C1NC(=NC(=NCCCCCCN=C(N)N=C(N)NC2=CC=C(C=C2)Cl)N)N)Cl,,
+triclosan,"skin, eye, vitamins and others",triclosan,XEFQLINVKFYRCS,C1=CC(=C(C=C1Cl)O)OC2=C(C=C(C=C2)Cl)Cl,5564,"5-chloro-2-(2,4-dichlorophenoxy)phenol"
+ascorbic acid,"skin, eye, vitamins and others",ascorbic acid,CIWBSHSKHKDKBQ,OCC(O)C(O1)C(O)=C(O)C(=O)1,,
+folic acid,"skin, eye, vitamins and others",folic acid,OVBPIULPVIDEAO,C1=CC(=CC=C1C(=O)N[C@@H](CCC(=O)O)C(=O)O)NCC2=CN=C3C(=N2)C(=O)NC(=N3)N,,
+leucovorin,"skin, eye, vitamins and others",leucovorin|folinic acid,VVIAGPKUTFNRDU,C1C(N(C2=C(N1)N=C(NC2=O)N)C=O)CNC3=CC=C(C=C3)C(=O)N[C@@H](CCC(=O)O)C(=O)O,,
+cyanocobalamin,"skin, eye, vitamins and others",cyanocobalamin,RMRCNWBMXRMIRW,C/C(C1=N/C([C@@H](CCC(N)=O)[C@]1(C)CC(N)=O)=C\C2=N/C([C@@H](CCC(N)=O)C2(C)C)=C3C)=C4[C@@H](CCC(N)=O)[C@@](CC(N)=O)(C)[C@@]([C@@]5([H])[C@H](CC(N)=O)[C@@](C)(CCC(NC[C@@H](C)O[P@](O[C@]6([H])[C@](CO)([H])O[C@@]([N@]7C(C=C(C)C(C)=C8)=C8N=C7)([H])[C@]6([H])O)([O-])=O)=O)C/3=N5)(C)N\4[Co+]C#N,,
+thiamine,"skin, eye, vitamins and others",thiamine,JZRWCGZRTZMZEH,CC1=C(SC=[N+]1CC2=CN=C(N=C2N)C)CCO,1130,"2-[3-[(4-amino-2-methylpyrimidin-5-yl)methyl]-4-methyl-1,3-thiazol-3-ium-5-yl]ethanol"
+riboflavin,"skin, eye, vitamins and others",riboflavin,AUNGANRZJHBGPY,CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](CO)O)O)O,493570,"7,8-dimethyl-10-[(2S,3S,4R)-2,3,4,5-tetrahydroxypentyl]benzo[g]pteridine-2,4-dione"
+pyridoxine,"skin, eye, vitamins and others",pyridoxine,LXNHXLLTXMVWPM,CC1=NC=C(C(=C1O)CO)CO,1054,"4,5-bis(hydroxymethyl)-2-methylpyridin-3-ol"
+nicotinamide,"skin, eye, vitamins and others",nicotinamide|niacinamide,DFPAKSUCGFBDDF,C1=CC(=CN=C1)C(=O)N,936,pyridine-3-carboxamide
+biotin,"skin, eye, vitamins and others",biotin,YBJHBAHKTGYVGT,C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2,171548,"5-[(3aS,4S,6aR)-2-oxo-1,3,3a,4,6,6a-hexahydrothieno[3,4-d]imidazol-4-yl]pentanoic acid"
+cholecalciferol,"skin, eye, vitamins and others",cholecalciferol,QYSXJUFSXHHAJI,CC(C)CCCC(C)C1CCC2C1(CCCC2=CC=C3CC(CCC3=C)O)C,,
+ergocalciferol,"skin, eye, vitamins and others",ergocalciferol,MECHNRXZTMCUDQ,C[C@H](/C=C/[C@H](C)C(C)C)[C@H]1CC[C@@H]\2[C@@]1(CCC/C2=C\C=C/3\C[C@H](CCC3=C)O)C,5280793,"(1S,3Z)-3-[(2E)-2-[(1R,3aS,7aR)-1-[(E,2R,5R)-5,6-dimethylhept-3-en-2-yl]-7a-methyl-2,3,3a,5,6,7-hexahydro-1H-inden-4-ylidene]ethylidene]-4-methylidenecyclohexan-1-ol"
+calcitriol,"skin, eye, vitamins and others",calcitriol,GMRQFYUYWCNGIN,C[C@H](CCCC(C)(C)O)[C@H]1CC[C@@H]\2[C@@]1(CCC/C2=C\C=C/3\C[C@H](C[C@@H](C3=C)O)O)C,5280453,"trans-(1R,3S,5Z)-5-[(2E)-2-[(1R,3aS,7aR)-1-[(2R)-6-hydroxy-6-methylheptan-2-yl]-7a-methyl-2,3,3a,5,6,7-hexahydro-1H-inden-4-ylidene]ethylidene]-4-methylidenecyclohexane-1,3-diol"
+retinol,"skin, eye, vitamins and others",retinol,FPIPGXGPPPQFEQ,CC1=C(C(CCC1)(C)C)/C=C/C(=C/C=C/C(=C/CO)/C)/C,445354,"(2E,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraen-1-ol"
+tocopherol,"skin, eye, vitamins and others",tocopherol|alpha-tocopherol,GVJHHUAWPYXKBD,O(C(CCCC(C)CCCC(C)CCCC(C)C)1C)c(c(C)2)c(c(C)c(O)c2C)CC1,,
+phytonadione,"skin, eye, vitamins and others",phytonadione|phylloquinone,MBWXNTAXLNYFJB,CC(C)CCC[C@@H](C)CCC[C@@H](C)CCC\C(C)=C\CC1=C(C)C(=O)C2=C(C=CC=C2)C1=O,,
+neostigmine,"skin, eye, vitamins and others",neostigmine,ALWKGYPQUAPLQC,CN(C)C(=O)OC1=CC=CC(=C1)[N+](C)(C)C,4456,[3-(dimethylcarbamoyloxy)phenyl]-trimethylazanium
+pyridostigmine,"skin, eye, vitamins and others",pyridostigmine,RVOLLAQWKVFTGE,C[N+]1=CC=CC(=C1)OC(=O)N(C)C,4991,"(1-methylpyridin-1-ium-3-yl) N,N-dimethylcarbamate"
+physostigmine,"skin, eye, vitamins and others",physostigmine,PIJVFDBKTWXHHD,C[C@@]12CCN([C@@H]1N(C3=C2C=C(C=C3)OC(=O)NC)C)C,5983,"[(3aR,8bS)-3,4,8b-trimethyl-2,3a-dihydro-1H-pyrrolo[2,3-b]indol-7-yl] N-methylcarbamate"
+penicillamine,"skin, eye, vitamins and others",penicillamine,VVNCNSJFMMFHPL,CC(C)(S)C(N)C(=O)O,,"structure written by us, formula checked"
+deferasirox,"skin, eye, vitamins and others",deferasirox,BOFQWVMAQOTZIW,C1=CC=C(C(=C1)C2=NN(C(=N2)C3=CC=CC=C3O)C4=CC=C(C=C4)C(=O)O)O,214348,"4-[3,5-bis(2-hydroxyphenyl)-1,2,4-triazol-1-yl]benzoic acid"
+deferiprone,"skin, eye, vitamins and others",deferiprone,TZXKOCQBRNJULO,CC1=C(C(=O)C=CN1C)O,2972,"3-hydroxy-1,2-dimethylpyridin-4-one"
+flumazenil,"skin, eye, vitamins and others",flumazenil,OFBIFZUFASYYRE,CCOC(=O)C1=C2CN(C(=O)C3=C(N2C=N1)C=CC(=C3)F)C,3373,"ethyl 8-fluoro-5-methyl-6-oxo-4H-imidazo[1,5-a][1,4]benzodiazepine-3-carboxylate"
+methylene blue,"skin, eye, vitamins and others",methylene blue,RBTBFTRPCNLSDE,CN(C)c(c3)cc([s+1]1)c(c3)nc(c2)c(cc(N(C)C)c2)1,,
+glucosamine,"skin, eye, vitamins and others",glucosamine,MSWZFWKMSRAUBD,C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)N)O)O)O,439213,"(3R,4R,5S,6R)-3-amino-6-(hydroxymethyl)oxane-2,4,5-triol"
+betahistine,"skin, eye, vitamins and others",betahistine,UUQMNUMQCIQDMZ,CNCCC1=CC=CC=N1,2366,N-methyl-2-pyridin-2-ylethanamine
+flunarizine,"skin, eye, vitamins and others",flunarizine,SMANXXCATUTDDT,C1CN(CCN1C/C=C/C2=CC=CC=C2)C(C3=CC=C(C=C3)F)C4=CC=C(C=C4)F,941361,1-[bis(4-fluorophenyl)methyl]-4-[(E)-3-phenylprop-2-enyl]piperazine
+cinnarizine,"skin, eye, vitamins and others",cinnarizine,DERZBLKQOCDDDZ,C1CN(CCN1C/C=C/C2=CC=CC=C2)C(C3=CC=CC=C3)C4=CC=CC=C4,1547484,1-benzhydryl-4-[(E)-3-phenylprop-2-enyl]piperazine
+trimetazidine,"skin, eye, vitamins and others",trimetazidine,UHWVSEOVJBQKBE,COC1=C(C(=C(C=C1)CN2CCNCC2)OC)OC,21109,"1-[(2,3,4-trimethoxyphenyl)methyl]piperazine"
+piracetam,"skin, eye, vitamins and others",piracetam,GMZVRMREEHBGGF,C1CC(=O)N(C1)CC(=O)N,4843,2-(2-oxopyrrolidin-1-yl)acetamide
+tropicamide,"skin, eye, vitamins and others",tropicamide,BGDKAVGWHJFAGW,CCN(CC1=CC=NC=C1)C(=O)C(CO)C2=CC=CC=C2,5593,N-ethyl-3-hydroxy-2-phenyl-N-(pyridin-4-ylmethyl)propanamide
+cyclopentolate,"skin, eye, vitamins and others",cyclopentolate,SKYSRIRYMSLOIN,CN(C)CCOC(=O)C(C1=CC=CC=C1)C2(CCCC2)O,2905,2-(dimethylamino)ethyl 2-(1-hydroxycyclopentyl)-2-phenylacetate
+lactulose,"skin, eye, vitamins and others",lactulose,JCQLYHFGKNRPGE,C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@@]([C@H]2O)(CO)O)CO)O)O)O)O,11333,"(2S,3R,4S,5R,6R)-2-[(2R,3S,4S,5R)-4,5-dihydroxy-2,5-bis(hydroxymethyl)oxolan-3-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol"
+pancuronium,"skin, eye, vitamins and others",pancuronium,GVEAYVLWDAFXET,CC(=O)O[C@H]1C[C@@H]2CC[C@@H]3[C@@H]([C@]2(C[C@@H]1[N+]4(CCCCC4)C)C)CC[C@]5([C@H]3C[C@@H]([C@@H]5OC(=O)C)[N+]6(CCCCC6)C)C,441289,"[(2S,3S,5S,8R,9S,10S,13S,14S,16S,17R)-17-acetyloxy-10,13-dimethyl-2,16-bis(1-methylpiperidin-1-ium-1-yl)-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-3-yl] acetate"
+suxamethonium,"skin, eye, vitamins and others",suxamethonium|succinylcholine,AXOIZCJOOAYSMI,C[N+](C)(C)CCOC(=O)CCC(=O)OCC[N+](C)(C)C,5314,trimethyl-[2-[4-oxo-4-[2-(trimethylazaniumyl)ethoxy]butanoyl]oxyethyl]azanium
+cocaine,"controlled substances that forensic laboratories meet most, beyond the medicines above",cocaine,ZPUCINDJVBIVPJ,CN1[C@H]2CC[C@@H]1[C@H]([C@H](C2)OC(=O)C3=CC=CC=C3)C(=O)OC,446220,"methyl (1R,2R,3S,5S)-3-benzoyloxy-8-methyl-8-azabicyclo[3.2.1]octane-2-carboxylate"
+heroin,"controlled substances that forensic laboratories meet most, beyond the medicines above",heroin|diacetylmorphine,GVGLGOZIDCSQPN,CC(=O)O[C@H]1C=C[C@H]2[C@H]3CC4=C5[C@]2([C@H]1OC5=C(C=C4)OC(=O)C)CCN3C,5462328,"[(4R,4aR,7S,7aR,12bS)-9-acetyloxy-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-yl] acetate"
+methamphetamine,"controlled substances that forensic laboratories meet most, beyond the medicines above",methamphetamine,MYWUZJCMWCOHBA,C[C@@H](CC1=CC=CC=C1)NC,10836,(2S)-N-methyl-1-phenylpropan-2-amine
+mdma,"controlled substances that forensic laboratories meet most, beyond the medicines above",mdma,SHXWCVYOXRDMCX,CC(CC1=CC2=C(C=C1)OCO2)NC,1615,"1-(1,3-benzodioxol-5-yl)-N-methylpropan-2-amine"
+mda,"controlled substances that forensic laboratories meet most, beyond the medicines above",mda,NGBBVGZWCFBOGO,CC(CC1=CC2=C(C=C1)OCO2)N,,
+thc,"controlled substances that forensic laboratories meet most, beyond the medicines above",thc|delta9-tetrahydrocannabinol,CYQFCXCEBYINGO,CCCCCC1=CC2=C(C3C=C(CCC3C(O2)(C)C)C)C(=C1)O,,
+cannabidiol,"controlled substances that forensic laboratories meet most, beyond the medicines above",cannabidiol,QHMBSVQNZZTUGM,CCCCCC1=CC(=C(C(=C1)O)[C@@H]2C=C(CC[C@H]2C(=C)C)C)O,644019,"2-[(1R,6R)-3-methyl-6-prop-1-en-2-ylcyclohex-2-en-1-yl]-5-pentylbenzene-1,3-diol"
+cannabinol,"controlled substances that forensic laboratories meet most, beyond the medicines above",cannabinol,VBGLYOIFKLUMQG,CCCCCC1=CC(=C2C(=C1)OC(C3=C2C=C(C=C3)C)(C)C)O,2543,"6,6,9-trimethyl-3-pentylbenzo[c]chromen-1-ol"
+lsd,"controlled substances that forensic laboratories meet most, beyond the medicines above",lsd|lysergide,VAYOSLLFUXYJDT,CCN(CC)C(=O)[C@H]1CN([C@@H]2CC3=CNC4=CC=CC(=C34)C2=C1)C,5761,"(6aR,9R)-N,N-diethyl-7-methyl-6,6a,8,9-tetrahydro-4H-indolo[4,3-fg]quinoline-9-carboxamide"
+psilocybin,"controlled substances that forensic laboratories meet most, beyond the medicines above",psilocybin,QVDSEJDULKLHCG,CN(C)CCC1=CNC2=C1C(=CC=C2)OP(=O)(O)O,10624,[3-[2-(dimethylamino)ethyl]-1H-indol-4-yl] dihydrogen phosphate
+psilocin,"controlled substances that forensic laboratories meet most, beyond the medicines above",psilocin,SPCIYGNTAMCTRO,CN(C)CCC1=CNC2=C1C(=CC=C2)O,4980,3-[2-(dimethylamino)ethyl]-1H-indol-4-ol
+mescaline,"controlled substances that forensic laboratories meet most, beyond the medicines above",mescaline,RHCSKNNOAZULRK,COC1=CC(=CC(=C1OC)OC)CCN,4076,"2-(3,4,5-trimethoxyphenyl)ethanamine"
+phencyclidine,"controlled substances that forensic laboratories meet most, beyond the medicines above",phencyclidine,JTJMJGYZQZDUJJ,C1CCC(CC1)(C2=CC=CC=C2)N3CCCCC3,6468,1-(1-phenylcyclohexyl)piperidine
+mephedrone,"controlled substances that forensic laboratories meet most, beyond the medicines above",mephedrone,YELGFTGWJGBAQU,Cc1ccc(cc1)C(=O)C(C)NC,,
+ghb,"controlled substances that forensic laboratories meet most, beyond the medicines above",ghb|4-hydroxybutyric acid,SJZRECIVHVDYJC,OCCCC(=O)O,,"structure written by us, formula checked"
+xylazine,"controlled substances that forensic laboratories meet most, beyond the medicines above",xylazine,BPICBUSOMSTKRF,CC1=C(C(=CC=C1)C)NC2=NCCCS2,5707,"N-(2,6-dimethylphenyl)-5,6-dihydro-4H-1,3-thiazin-2-amine"
+acetylfentanyl,"controlled substances that forensic laboratories meet most, beyond the medicines above",acetylfentanyl,FYIUUQUPOKIKNI,CC(=O)N(C1CCN(CC1)CCC2=CC=CC=C2)C3=CC=CC=C3,527015,N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]acetamide
+flunitrazepam,"controlled substances that forensic laboratories meet most, beyond the medicines above",flunitrazepam,PPTYJKAXVCCBDU,CN1C(=O)CN=C(C2=C1C=CC(=C2)[N+](=O)[O-])C3=CC=CC=C3F,3380,"5-(2-fluorophenyl)-1-methyl-7-nitro-3H-1,4-benzodiazepin-2-one"
