@@ -208,18 +208,36 @@ BASE = {"Fe", "Al", "Cu", "Ni", "Ti", "Mg", "Zn", "Co", "Sn", "Pb", "Zr"}
 
 
 def typed(text):
-    """{element: wt %} from typed text: "Fe=97.4 Cr=1", commas or spaces between, decimal commas, lower case, % and ppm allowed. Says what is wrong instead of guessing."""
-    t = re.sub(r"\s*[=:]\s*", "=", " ".join([text] if isinstance(text, str) else text).strip()); t = re.sub(r"(?<=\d)\s+(?=(%|ppm))", "", t); out = {}
-    for w in filter(None, re.split(r"[\s;]+|,(?=\s*[A-Za-z]|\s*$)", t)):
-        m = re.fullmatch(r"([A-Za-z]{1,2})=(\d+(?:[.,]\d*)?|[.,]\d+)(%|ppm)?", w)
-        if not m:
-            raise ValueError(f"can't read {w!r}; write weight per cent like Fe=97.4 Cr=1 Mo=0.2")
-        e = m[1].capitalize()
+    """{element: wt %} from typed text: "Fe=97.4 Cr=1", "18Cr 8Ni", "Ti-6Al-4V", "Fe70Ni30" or "Cr 18, Fe bal"; decimal commas, any case, % and ppm. Says what is wrong instead of guessing."""
+    def put(e, v, unit=""):
+        e = e.capitalize()
         if e not in SYMBOLS:
-            raise ValueError(f"{m[1]!r} isn't an element this tool knows")
+            raise ValueError(f"{e!r} isn't an element this tool knows")
         if e in out:
             raise ValueError(f"{e} is given twice")
-        out[e] = float(m[2].replace(",", ".")) * (1e-4 if m[3] == "ppm" else 1)
+        out[e] = float(v) * (1e-4 if (unit or "").strip() == "ppm" else 1)
+    t = " ".join([text] if isinstance(text, str) else text).strip(); t = re.sub(r"(?<=\d),(?=\d)", ".", re.sub("[−–—]", "-", t)); out = {}; rest = None; n = r"(\d+(?:\.\d*)?|\.\d+)"; unit = r"\s*(%|ppm)?"
+    if m := re.search(r"\b([A-Za-z]{1,2})\s*[:=-]?\s*(?:balance|bal|remainder|rest|rem)\b\.?", t, flags=re.I):
+        rest = m[1]; t = t[:m.start()] + " " + t[m.end():]
+    lead = re.match(r"([A-Za-z]{1,2})[\s-]+(?=\d+(?:\.\d+)?[A-Za-z])", t); body = t[lead.end():] if lead else t; one = rf"{n}{unit}\s*([A-Za-z]{{1,2}})(?![A-Za-z])"
+    if re.fullmatch(rf"{one}(?:[\s,;/+-]+{one})*[\s,;.]*", body):                     # amounts in front; an element before them is the rest
+        for v, u, e in re.findall(one, body):
+            put(e, v, u)
+        rest = lead[1] if lead else rest
+    elif re.fullmatch(r"(?:[A-Z][a-z]?\d+(?:\.\d+)?){2,}", t):
+        for e, v in re.findall(r"([A-Z][a-z]?)(\d+(?:\.\d+)?)", t):
+            put(e, v)
+        if not 95 <= sum(out.values()) <= 105:
+            raise ValueError(f"{t} reads as a formula, not as weight per cent")
+    else:
+        t = re.sub(r"\s*[=:]\s*", "=", t); t = re.sub(rf"(?<=[A-Za-z])\s+(?={n})", "=", t); t = re.sub(r"(?<=\d)\s+(?=(%|ppm))", "", t)
+        for w in filter(None, re.split(r"[\s;,]+", t)):
+            m = re.fullmatch(rf"([A-Za-z]{{1,2}})=?{n}(%|ppm)?", w)
+            if not m:
+                raise ValueError(f"can't read {w!r}; write weight per cent like Fe=97.4 Cr=1 Mo=0.2")
+            put(*m.groups())
+    if rest:
+        put(rest, max(100 - sum(out.values()), 0))
     if w := fault(out):
         raise ValueError(w)
     return out

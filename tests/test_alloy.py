@@ -264,3 +264,19 @@ def test_reversed_scan_reads_the_same_and_a_short_one_says_why():
     for k in (slice(0, 100), slice(0, 0)):
         with pytest.raises(ValueError, match="cover at least"):
             alloy.identify(x[k], y[k])
+
+
+def test_usual_notations_of_a_typed_composition():
+    from ident import assay
+    for t, c in {"Ti-6Al-4V": dict(Ti=90, Al=6, V=4), "18Cr 8Ni": dict(Cr=18, Ni=8), "70Fe-30Ni": dict(Fe=70, Ni=30), "Fe70Ni30": dict(Fe=70, Ni=30), "Cr 18, Ni 8, Fe bal": dict(Cr=18, Ni=8, Fe=74), "C 300 ppm, Fe 99": dict(C=.03, Fe=99), "Fe .5": dict(Fe=.5), "18 % Cr": dict(Cr=18)}.items():
+        assert assay.typed(t) == pytest.approx(c), t
+    for t in ("Fe 60-70", "Fe 70.5.2", "Fe2O3", "Fe 70 Fe 10"):
+        with pytest.raises(ValueError):
+            assay.typed(t)
+
+
+def test_surface_dirt_in_an_eds_table_is_left_out():
+    clean = dict(Fe=70.6, Cr=18.3, Ni=8.4, Mn=1.6, Si=.6); dirty = {e: v * .958 for e, v in clean.items()} | dict(C=3.1, O=1.1)
+    r = grade.rank(dirty, "EDS", set(dirty)); q = grade.rank(clean, "EDS", set(clean))
+    assert r["answer"] == "fits" and [g["name"] for g in r["grades"]] == [g["name"] for g in q["grades"]] and "304" in [g["name"] for g in r["grades"]] and "dirt" in r["note"]
+    assert grade.rank(clean | dict(C=.9), "EDS", set(clean))["note"] == ""          # carbon from another test stays

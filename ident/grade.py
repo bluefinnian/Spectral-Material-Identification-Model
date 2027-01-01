@@ -122,7 +122,12 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
     from . import assay
     if not sum(comp.values()) > 0:
         return dict(answer="none", grades=[], next=None, total=0, note="no element was found, so there is nothing to compare")
+    dirt = {e for e in comp if e in assay.XRAY_BLIND and (measured is None or e in measured)} if instrument == "EDS" else set(); seen = sum(comp.values()); metal = sum(v for e, v in comp.items() if e not in dirt)
+    if dirt and metal > 0:                          # carbon and oxygen in an EDS table are mostly surface dirt and oxide: taken as not measured, and the rest scaled up
+        comp = {e: v * seen / metal for e, v in comp.items() if e not in dirt}; measured = None if measured is None else set(measured) - dirt
     blind = assay.BLIND[instrument]; T = table(more); left = 100 - sum(comp.values()); note = f"{left:.0f} % of the sample isn't accounted for; what it is could change the answer" if left > 5 and max(comp.values()) > 50 else ""
+    if dirt and metal > 0:
+        note = "; ".join(filter(None, [f"{' and '.join(assay.NAMES.get(e, e) for e in sorted(dirt))} from EDS left out: mostly surface dirt and oxide", note]))
     tol = assay.tolerance(instrument, {e for e in comp if e in blind and e not in (measured or ())} if instrument != "unknown" else ())       # what the instrument can't see was measured another way, unless its own file lists it
     see = lambda e: e in comp or (e in measured if measured is not None else e not in blind)
     every = {e for t in T.values() for e in t["limits"]}; hidden = {e for e in every if not see(e)}
