@@ -76,6 +76,17 @@
   "old_route_named": 0,
   "sources": 5
  },
+ "held out, for version 8": {
+  "patterns": 6,
+  "named": 6,
+  "right_main": 6,
+  "nothing_wrong_listed": 6,
+  "family_asked": 6,
+  "family_first": 6,
+  "family_in_list": 6,
+  "old_route_named": 1,
+  "sources": 1
+ },
  "opXRD films: cell against the published one": {
   "patterns": 246,
   "median_difference_A": 0.0063,

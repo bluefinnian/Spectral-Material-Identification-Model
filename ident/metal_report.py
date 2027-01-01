@@ -18,12 +18,13 @@ from . import alloy, phase
 DEV = ["in718_powder", "ss316l_oxid", "ti64_cu", "al_cu_mn", "ta_ti_v_w", "m300_aged"]
 LATER = ["aa2024_chips", "b319_ce", "alcocrfeni_mo", "niti_etched", "cofeni_coating", "cu_mg", "ag_ti", "pd_os", "cu_porous", "high_mn_steel", "niti_hvaf", "bainitic_steel", "cocrfemnni_coating"]      # came in after the card was written; scored once, with nothing changed
 FOURTH_ = [k for k, v in THIRD.items() if v[0] == "mendeley"]      # downloaded by Finn on 30 December, treated the same way
-THIRD_ = [k for k in THIRD if k not in FOURTH_]                   # the third search, 30 December: labels written first, scored once, with nothing changed
+FIFTH_ = ["zr_gd"]      # arrived for corpus version 8, treated the same way
+THIRD_ = [k for k in THIRD if k not in FOURTH_ + FIFTH_]                   # the third search, 30 December: labels written first, scored once, with nothing changed
 SECOND = list(MORE | FIGSHARE)           # the second search, scored once, with nothing changed
 ELEMENTS = {"sn_ag_ht": "Sn Ag", "cu_al_be_gd": "Cu Al Be", "nab_coating": "Cu Al Ni Fe", "co_ta": "Co Cr W Ni Ta", "co_csi": "Co Cr W Ni Si", "co_carbide": "Co Cr W O", "ni_tcp": "Ni Cr Co Mo W", "ni_alnb": "Ni Cr Co Al Nb", "cmsx4_couple": "Ni Ta Al Co W Cr", "nickel superalloy for repair": "Ni Cr Fe Nb", "ti_co_beta": "Ti Co", "tinbtasn": "Ti Nb Ta Sn", "cr_nb_ti_zr_grad": "Cr Nb Ti Zr", "fe_la_b": "Fe La B Si Nb",
             "w_hea": "Al Fe Co Cr Ni W", "femnsicu": "Fe Mn Si Cu", "martensitic_powder": "Fe Cr", "al_mo_nb_ti_zr": "Al Mo Nb Ti Zr", "cr_nb_ti_zr": "Cr Nb Ti Zr", "cr_nb_ti_zr_2": "Cr Nb Ti Zr", "bainitic_steel": "Fe C", "CoCrFeMnNi coating on copper": "Co Cr Fe Mn Ni Cu", "CoCrFeMnNi coating on steel": "Co Cr Fe Mn Ni"}    # known, but not their amounts
 TRUE_FAMILY = {  # what each alloy is, in the words of data/metal_families.csv
-    "cobalt alloy ISO 5832-7": "cobalt alloy", "Mg-1Ca": "magnesium alloy", "nickel-aluminium bronze": "brass or bronze (alpha)", "Fe-3Si": "ferritic or martensitic steel",
+    "Zr": "zirconium or hafnium alloy", "Zr-Gd": "zirconium or hafnium alloy", "cobalt alloy ISO 5832-7": "cobalt alloy", "Mg-1Ca": "magnesium alloy", "nickel-aluminium bronze": "brass or bronze (alpha)", "Fe-3Si": "ferritic or martensitic steel",
     "Ti-Fe-Mo-Al": "titanium alloy (beta)", "Ti-24Nb": "titanium alloy (beta)", "Ti-24Nb-Zr": "titanium alloy (beta)", "Ti-Nb-Au": "titanium alloy (beta)", "Ti-24Nb-4Sn": "titanium alloy (beta)", "Ti-24Nb-8Sn": "titanium alloy (beta)", "Ti-24Nb-4Zr-8Sn": "titanium alloy (beta)", "Ti-Nb-Ta-Sn": "titanium alloy (beta)",
     "cobalt superalloy Co-101a": "cobalt alloy", "cobalt superalloy Co-101": "cobalt alloy", "Cu-15Ni-8Sn": "brass or bronze (alpha)", "Al0.5CoCrCuFeNi": "high-entropy or other mixed fcc alloy", "nickel superalloy, Al to Nb series": "nickel superalloy", "nickel superalloy for repair": "nickel superalloy",
     "NiTi-Nb": "nickel-titanium shape-memory alloy", "Cu-Ni-Al": "copper or lean copper alloy", "Mg-1.8Y-0.3Zr": "magnesium alloy", "Mg": "magnesium alloy", "304": "austenitic stainless or high-manganese steel", "Cr-3Si": "high-entropy or other mixed bcc alloy", "Cr-Mo-Si": "refractory metal or alloy", "Cr-Mo": "refractory metal or alloy",
@@ -66,7 +67,7 @@ def main(only=()):
     with Pool(os.cpu_count()) as p:
         r = p.map(one, d.to_dict("records"), chunksize=4)
     out = pd.concat([d[["source_id", "sample", "alloy", "base", "composition", "comp_unit", "matrix", "matrix_basis", "other_phases", "lattice_A", "state", "surface", "wavelength_A"]].reset_index(drop=True), pd.DataFrame(r)], axis=1)
-    out.insert(0, "part", np.select([out.source_id.isin(DEV), out.source_id.isin(THIRD_), out.source_id.isin(FOURTH_), out.source_id.isin(LATER), out.source_id.isin(SECOND)], ["tuning", "held out, third search", "held out, downloads of 30 December", "held out, later", "held out, second search"], "held out")); out["true_family"] = out.alloy.map(TRUE_FAMILY).fillna("")
+    out.insert(0, "part", np.select([out.source_id.isin(DEV), out.source_id.isin(THIRD_), out.source_id.isin(FOURTH_), out.source_id.isin(FIFTH_), out.source_id.isin(LATER), out.source_id.isin(SECOND)], ["tuning", "held out, third search", "held out, downloads of 30 December", "held out, for version 8", "held out, later", "held out, second search"], "held out")); out["true_family"] = out.alloy.map(TRUE_FAMILY).fillna("")
     f = ROOT / "results/metals_xrd.csv"
     if only:
         old = pd.read_csv(f, keep_default_na=False); out = pd.concat([old[~old.source_id.isin(only)], out])
@@ -101,7 +102,7 @@ def score(d):
 def summary():
     d = pd.read_csv(ROOT / "results/metals_xrd.csv", keep_default_na=False); s = score(d); s.to_csv(ROOT / "results/metals_xrd_by_source.csv", index=False)
     n = ["patterns", "named", "right_main", "nothing_wrong_listed", "family_asked", "family_first", "family_in_list", "old_route_named"]
-    h = s[s.part == "held out"]; al = h[h.source_id != "opxrd_usc"]; out = {k: q[n].sum().astype(int).to_dict() | dict(sources=len(q)) for k, q in (("tuning", s[s.part == "tuning"]), ("held out, alloys and metals", al), ("held out, opXRD metal films", h[h.source_id == "opxrd_usc"]), ("held out, later", s[s.part == "held out, later"]), ("held out, second search", s[s.part == "held out, second search"]), ("held out, third search", s[s.part == "held out, third search"]), ("held out, downloads of 30 December", s[s.part == "held out, downloads of 30 December"]))}
+    h = s[s.part == "held out"]; al = h[h.source_id != "opxrd_usc"]; out = {k: q[n].sum().astype(int).to_dict() | dict(sources=len(q)) for k, q in (("tuning", s[s.part == "tuning"]), ("held out, alloys and metals", al), ("held out, opXRD metal films", h[h.source_id == "opxrd_usc"]), ("held out, later", s[s.part == "held out, later"]), ("held out, second search", s[s.part == "held out, second search"]), ("held out, third search", s[s.part == "held out, third search"]), ("held out, downloads of 30 December", s[s.part == "held out, downloads of 30 December"]), ("held out, for version 8", s[s.part == "held out, for version 8"]))}
     u = d[(d.source_id == "opxrd_usc") & (d.answer == "fcc")]; e = (u.a.astype(float) - u.lattice_A.astype(float)).abs()
     out["opXRD films: cell against the published one"] = dict(patterns=len(u), median_difference_A=round(float(e.median()), 4), within_0_01_A=int((e < .01).sum()))
     f = d[(d.source_id == "noble_films") & d.answer.str.startswith("fcc")]

@@ -62,6 +62,7 @@ THIRD = {
     "cu_al_be_gd": ("mendeley", "nn57h27km4.1", "Cu-Al-Be shape-memory alloy with 0 to 3 steps of gadolinium", ""),
     "fe_3si": ("mendeley", "d24fmr56db.1", "Cold-rolled Fe-3Si steel", ""),
     "ss316l_worked": ("mendeley", "trn635ktjv.2", "316L as received, shot-peened and cold-rolled", ""),
+    "zr_gd": ("scidb", "sciencedb.07295", "Zirconium with 0 to 9 wt % gadolinium", ""),      # Science Data Bank, files placed by hand
 }
 ITEM = {"tinbzr_omega": "c079d3cf-d571-41e8-a453-7684433283e8", "co_ta": "c5509eb5-7fd4-4651-837e-b56fefd39d52", "co_csi": "56e3b49e-0f9d-41bb-858b-78f7d5de0dbf", "co_carbide": "66d6f8da-8c9a-410a-a5ce-2723a07f4cf2", "toughmet3": "2b52617b-bb16-443a-b8bd-0f93ddb7a39c",
         "hea_alcu": "eff03f74-a927-421f-aabc-66cc157c823e", "hea_alcu_aged": "a5235532-066a-4da5-b382-828fefc639c7", "ni_tcp": "28b5f41e-689a-44e0-ba4a-65ef47431322", "ni_alnb": "a7081daa-6169-4c44-ab89-be3686943b6c", "cmsx4_couple": "628745b9-30b4-4c49-8dd3-9ea97fbb0506",
@@ -76,7 +77,7 @@ NITI = {"132407": ("50-0", {0: 18.7, 246: 150, 782: -150}), "132408": ("44-9", {
 def url(name):
     where, rec = THIRD[name][:2]
     return {"cambridge": "https://www.repository.cam.ac.uk/items/" + (rec or ITEM.get(name, "")), "zenodo": f"https://zenodo.org/records/{rec}", "figshare": f"https://doi.org/10.6084/m9.figshare.{rec}",
-            "mendeley": f"https://doi.org/10.17632/{rec}", "karlsruhe": f"https://radar.kit.edu/radar/en/dataset/{rec}"}[where] if name != "cu_ni_al" else "https://doi.org/10.15131/shef.data.12752705"
+            "mendeley": f"https://doi.org/10.17632/{rec}", "scidb": f"https://doi.org/10.57760/{rec}", "karlsruhe": f"https://radar.kit.edu/radar/en/dataset/{rec}"}[where] if name != "cu_ni_al" else "https://doi.org/10.15131/shef.data.12752705"
 
 
 def xrdml(p):
@@ -136,6 +137,10 @@ def rows(name, d, F, r, H):
     elif name == "cu_al_be_gd":        # austenite or martensite at room temperature: the deposit doesn't say
         for p in F(r"csv$"):
             yield r(*two(p), CU, p.stem, "Cu-Al-Be" if p.stem == "G0" else "Cu-Al-Be-Gd", {}, state="gadolinium step " + p.stem[1])
+    elif name == "zr_gd":              # solid pieces with the basal planes lined up: 002 is the highest line, not 101
+        for p in F(r"xy$"):
+            gd = 0 if p.stem == "Zr" else int(p.stem[0])
+            yield r(*two(p), CU, f"Zr {gd} Gd", "Zr-Gd" if gd else "Zr", dict(Zr=100 - gd, Gd=gd) if gd else dict(Zr=100), "hcp", state="grains lined up, our reading", other_phases="gadolinium or its oxide possible" if gd else "")
     elif name == "fe_3si":             # the file's header names the two columns the wrong way round
         yield r(*two(F(r"txt$")[0]), CU, "cold-rolled", "Fe-3Si", dict(Fe=97, Si=3), "bcc", state="cold-rolled")
     elif name == "ss316l_worked":      # both phases are in the source's own fits
@@ -257,7 +262,11 @@ def rows(name, d, F, r, H):
 
 
 def xps(raw):
-    """X-ray photoelectron scans of Ti-Nb-Ta-Sn, whose surface is an oxide."""
+    """X-ray photoelectron scans of Ti-Nb-Ta-Sn and of Zr-Gd, whose surfaces are oxides. Charge isn't corrected: carbon of Zr-Gd sits near 283 eV, about 1.5 to 2 eV low."""
+    for p in sorted((raw / "metals_zr_gd").glob("*.vms")):
+        gd = 0 if p.stem == "Zr" else int(p.stem[0])
+        for n, x, y in vamas(p):
+            yield "zr_gd", "Zr-Gd" if gd else "Zr", f"Zr {gd} Gd", "Survey" if n == "wide" else re.sub(r"\s+", " ", n), x, y, "as supplied"
     for p in sorted((raw / "metals_tinbtasn").rglob("*.vms")):
         for i, (n, x, y) in enumerate(vamas(p)):
             if len(y) > 20 and np.ptp(y) > 0:
@@ -279,7 +288,7 @@ def fetch(raw, only=()):
     from agents.metals import Remote
     for name, (where, rec, _, want) in THIRD.items():
         d = raw / f"metals_{name}"; j = d / "_record.json"
-        if (only and name not in only) or j.exists() or where == "mendeley":
+        if (only and name not in only) or j.exists() or where in ("mendeley", "scidb"):
             continue
         put = lambda n, b: (d.mkdir(parents=True, exist_ok=True), (d / re.sub(r"[^\w.+,()\- ]", "_", n)[-180:]).write_bytes(b))      # folders become part of the file name, which the reader uses
         if where == "karlsruhe":
