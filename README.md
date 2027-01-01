@@ -15,6 +15,7 @@ python -m ident.identify --proposed "COC(=O)c1ccccc1" --c13 "167.1, 132.9, 130.2
 python -m ident.identify --index 2.61 --elements Ti,O     # refractive index, EELS, DMA, evolved gas: a shortlist
 python -m ident.identify --raman film.txt --density 1.38   # a density or --chns C=62.5,H=4.2 settles a shortlist
 python -m ident.identify --powder steel.xy --tube Co --composition Fe=66,Cr=17,Ni=12,Mo=2.5     # metals and alloys: structure, cell, family, grade
+python -m ident.assay results.xlsx --instrument "handheld XRF"     # composition files: the grades that fit, and what to measure next
 python -m ident.identify --graphite-image polished.png --composition Fe=93.6,C=3.5,Si=2.5     # cast iron only: ductile, or grey/compacted
 python -m ident.identify --ir fibre.txt --natural-fibre --sem fibre.png     # only once the spectrum says cellulose: cotton, or flax/hemp/jute
 python -m ident.identify --raman powder.txt --sem powder.png     # only once the spectrum shows carbon: nanotubes, graphite or carbon black
@@ -116,6 +117,7 @@ python -m agents.fetch          # downloads about 8 GB once, then uses the cache
 tools/rebuild.sh                # data/raw -> corpus/*.parquet, about four minutes
 python -m agents.properties     # property tables, measured and computed kept apart
 python -m agents.alloys         # composition ranges, one citation per grade
+python -m agents.more_grades FOLDER     # more grade lists; the aluminium and copper ones are copyrighted and stay on your computer
 python -m agents.cod_snapshot   # measured crystal structures, about 2.5 GB over the network
 python -m agents.xrd_library    # SIMULATED diffraction library, about 35 minutes on four cores
 python -m agents.known_values   # published values, one row each
@@ -141,6 +143,7 @@ The EDS test needs Java and NIST's EPQ library: `python -m agents.eds_test "<cla
 | `data/known_values.csv` | published melting points, glass transitions, enthalpies, decomposition temperatures, band positions and lattice constants, one row per value with its source and how it was read |
 | `corpus/tables/xrd_library_SIMULATED.parquet` | calculated diffraction lines of measured and computed crystal structures; not in git |
 | `data/alloys.csv` | composition limits of 218 alloy grades, one citation each, and 3 cast irons listed without limits because none are published |
+| `data/alloys_steel.csv` | limits of 547 more steels, nickel alloys and titanium grades: Laxcon Steels Limited, Steel grade reference, https://www.laxconsteels.com/grades/data/, CC BY 4.0, reshaped by us |
 | `data/alloys_check.csv` | 618 of those limits beside a second published source |
 | `data/srm_anchors.csv` | certified NIST values to check instruments against, never training data |
 | `reports/unmapped_labels.csv` | every source label that fits no class |

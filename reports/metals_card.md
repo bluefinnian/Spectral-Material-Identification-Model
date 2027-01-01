@@ -116,6 +116,29 @@ The second row is not a fair test: the residuals steel may hold and the three an
 
 4130 and 4140 differ mainly in carbon, which X-ray instruments don't report; the tool says so when carbon is missing.
 
+### Naming the exact grade, January 2027
+
+**More grades.** `python -m agents.more_grades` adds three published lists to the 218 hand-checked grades: 547 steels, nickel alloys and titanium grades from [Laxcon Steels' grade reference](https://www.laxconsteels.com/grades/data/) (CC BY 4.0, `data/alloys_steel.csv`), the Aluminum Association's wrought alloys and the Copper Development Association's alloys. Without repeats that makes 2,064. The aluminium and copper lists are copyrighted and we found no terms for reuse, so they aren't in this repo; without them the table holds 693 grades. Read by machine and compared with the 89 aluminium and copper grades that had been entered by hand, 513 limits agree and none differs; the other 12 belong to two steels that share their number with an aluminium alloy.
+
+**Instrument files.** `python -m ident.assay FILE --instrument "handheld XRF"` reads result tables of handheld XRF and LIBS, laboratory XRF, spark emission printouts and EDS quantification tables. Tried on real exports of a handheld and a laboratory XRF instrument; the EDS and spark layouts only on examples we wrote. Each kind of instrument has its own error and its own blind spots (`ident/assay.py`). The errors of EDS and ICP are assumptions.
+
+**Ranking.** `ident.grade.rank` lists every grade that fits, likeliest first, and names the element whose measurement would narrow the list most, such as carbon for 4130 against 4140. Everyday grades count ten times. If nothing fits, it lists the nearest grades and the element that is out.
+
+| Test | Samples | Right grade first | In the first three | Listed | Nothing fits |
+|---|---|---|---|---|---|
+| Steels from open papers ([Taniushkina et al. 2026](https://doi.org/10.5281/zenodo.24231683), CC BY 4.0), first look | 35 | 18 | 21 | 22 | 8 |
+| the same, after the allowance for residuals was changed to EN 10020 | 35 | 20 | 23 | 25 | 6 |
+| the same without carbon, nitrogen and boron | 35 | 20 | 25 | 30 | 4 |
+| Commercial alloys on four kinds of instrument (seen before, and used to set the errors) | 37 | 22 | 30 | 35 | |
+
+Only the first row is an unseen test. Several of the steels that fit nothing are outside their own sheet in the paper: a 2507 with 0.8 % tungsten, a 34CrNiMo6 with 0.345 % carbon read against 4340. 45NiCrMo16, which is in no table, is given a neighbour such as EN 39 B on all four instruments, because carbon wasn't used: "fits" means this grade or a near twin.
+
+### More from diffraction
+
+**Phase amounts** (`ident/amounts.py`): volume per cent of fcc, bcc and hcp phases by direct comparison of line areas, as in ASTM E975. On four bainitic steels (Yazdani, Mendeley 7y2p3w6s5w, CC BY 4.0), where the authors give 15, 12, 10 and 8 % austenite, it gave 15, 12, 12 and 13 %, each time with the authors' figure inside its range. That is one laboratory and one kind of steel. Mixtures of other metals were only checked on a simulated pattern.
+
+**Dissolved metal from the cell** (`ident/solute.py`): for two known metals in one phase, a rough share of the second. On the database's own two-metal cells, each left out in turn, it answers 188 of 503; half are within 3 at %, one in ten is off by more than 11, and the range holds the truth in 84 %. It is a hint, not an analysis.
+
 ## XPS and Auger
 
 Surveys not seen before: main metal found in 13 of 14 (4 sources; three of them are pure metals or a simple alloy from similar experiments), but 6 of 14 also got an element that isn't there, all small peaks. XPS sees the outer few nanometres: fresh Inconel 718 powder showed oxygen, carbon and niobium, and no nickel. It supports the other techniques and never names a grade. The Auger lines inside the survey give the X-ray source away: some 316L files that state aluminium radiation only make sense with magnesium radiation. No open set of Auger spectra of metals was found, also not on 30 December. Since then 38 scans of printed and cast Ti-Nb-Ta-Sn were added; they are not scored. Six surveys of zirconium-gadolinium, 1 January 2027, looked at once: zirconium found in all six, gadolinium in none of the five that hold it (1 to 9 %), and a small false metal in four.

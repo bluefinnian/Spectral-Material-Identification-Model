@@ -459,22 +459,35 @@ def identify(x, y, lam=1.5418, elements=None, probe="X-ray", composition=None, l
         out["answer"] = "+".join(dict.fromkeys(f["structure"] for f in sure))
         if elements and library is not None:
             out["extras"] = extras(peaks(x, y, lam, probe, WEAK), sure, z, lam, elements, library)
+        from . import solute
+        if elements and len(elements) == 2 and len(sure) == 1 and sure[0]["structure"] in solute.PER:       # two metals, one phase: the cell says roughly how much of one is dissolved in the other
+            two = sorted(elements, key=lambda e: -(composition or {}).get(e, 0)); tries = [solute.estimate(sure[0]["a"], sure[0]["structure"], b, e, sure[0]["c"]) for b, e in ((two[0], two[1]), (two[1], two[0]))]
+            out["dissolved"] = [q for q in tries if q]
+    use = sure if len(sure) > 1 and out["answer"] != "ABSTAIN" else None; move = z
+    if not use and elements and "Fe" in elements and "too few lines" in out["reason"]:       # a short scan of a steel, as made for retained austenite (ASTM E975): iron itself names the two structures
+        t = solve(P, lam); move, g = refine(P, lam, t[0][1], t[0][2])
+        if sorted(f["structure"] for f in g) == ["bcc", "fcc"] and all(({"bcc": 2.85, "fcc": 3.55}[f["structure"]] < f["a"] < {"bcc": 2.91, "fcc": 3.67}[f["structure"]]) for f in g):
+            use = g
+    if use:
+        from . import amounts
+        out["amounts"] = amounts.amounts(x, y, lam, use, move, composition, probe)
     out["shape_memory"] = shape_memory(P, out, lam, elements, library)
     return out
 
 
 def main(argv=None):
     import argparse
-    from . import grade, phase
+    from . import assay, grade, phase
     from .identify import read_file
     p = argparse.ArgumentParser(description="Structure, cell and alloy family of a metal from its diffraction pattern; the grade from its composition.")
     p.add_argument("pattern", nargs="?", help="two columns: 2theta in degrees, intensity"); p.add_argument("--tube", default="Cu", choices=list(TUBES)); p.add_argument("--wavelength", type=float, help="angstrom, instead of --tube"); p.add_argument("--neutron", action="store_true")
     p.add_argument("--elements", nargs="*", help="symbols found by EDS, XRF, emission or XPS"); p.add_argument("--composition", nargs="*", help="wt %%, like Fe=66 Cr=17"); p.add_argument("--json", action="store_true")
+    p.add_argument("--instrument", default="unknown", choices=list(assay.ERRORS), help="what measured the composition; sets its error")
     a = p.parse_args(argv); comp = {k: float(v) for k, v in (q.split("=") for q in a.composition or [])} or None; r = {}
     if a.pattern:
         r = identify(*read_file(a.pattern), a.wavelength or TUBES[a.tube], a.elements, "neutron" if a.neutron else "X-ray", comp, phase.library() if a.elements or comp else None)
     if comp:
-        r["grades"] = grade.verdict(comp)
+        r["grades"] = grade.rank(comp, a.instrument)
     if a.json:
         print(json.dumps(r, indent=1, default=float)); return r
     if a.pattern:
@@ -485,9 +498,12 @@ def main(argv=None):
             print(f"  nickel-titanium shape-memory alloy: {form}, against {ref}" if ref.startswith("SIM") else f"  nickel-titanium shape-memory alloy: {form}, {ref}")
         for c in r.get("extras", {}).get("compounds", []):
             print(f"  small amounts, against {c['reference']}: {c['formula']}")
+    for q in r.get("amounts") or []:
+        print(f"  {q['structure']}: {q['percent']} % by volume ({q['low']} to {q['high']})")
+    for q in r.get("dissolved") or []:
+        print(f"  the cell fits about {q['at_pct']:g} at % {q['second']} in {q['base']} ({q['low']:g} to {q['high']:g}), if nothing else is dissolved and the sample isn't strained")
     if comp:
-        g = r["grades"]; names = ", ".join(q for q, _ in g["grades"][:8]) + (f" and {len(g['grades']) - 8} more" if len(g["grades"]) > 8 else "")
-        print("Grade: " + (f"{g['answer']} {names}" if names else "no answer") + (f" ({g['note']})" if g["note"] else ""))
+        print("Grade:\n" + assay.show(dict(name="composition", composition=comp, readings=1), r["grades"]))
     return r
 
 

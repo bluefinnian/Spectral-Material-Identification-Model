@@ -1,0 +1,36 @@
+paper,designation,label,basis,method,answer,place,listed,first,answer_no_carbon,place_no_carbon,listed_no_carbon,first_no_carbon
+W2460054504,42CrMo4 bolt A,4140; 42Cr Mo4; EN 19; SAE 4142,measured,optical emission spectroscopy,fits,1,10,4140,fits,1,23,4140
+W2572671036,AISI M42,M 42,measured,spectrograph,close to,0,0,M 42,fits,1,1,M 42
+W2621473481,UNS S32750 as-forged,2507,measured,optical emission spectrometry (OES),none,0,0,,close to,0,0,S32760 / F55
+W2753724874,301LN 800/1,AISI 301 LN,measured,OES (ARL 4460) and XRF (ARL 9800 XP) at the producer,fits,1,1,AISI 301 LN,fits,2,2,301
+W2770242633,AISI H13 bulk,H13,measured,EDX (AMETEK),fits,1,1,H13,fits,1,2,H13
+W2790156040,DIN 34CrNiMo6 Q&T,4340; EN 24,certificate,certified composition furnished with material (Thyssen-Krupp),close to,0,0,EN 24,fits,3,5,17CrNiMo6
+W2793952225,301LN 32CR,AISI 301 LN,measured,"OES (ARL 4460) and XRF (ARL 9800 XP), determined at supplier (Outokumpu)",fits,1,1,AISI 301 LN,fits,2,2,301
+W2799868845,AISI D2 as-supplied,D2,measured,XRF (Bruker S8 TIGER ECO),fits,1,2,D2,fits,1,3,D2
+W2911917175,F55 UNS S32760 STT only,S32760 / F55,measured,OES,none,0,0,,close to,0,0,S32760 / F55
+W3041763725,H13,H13,measured,ICP-MS (PE ELAN9000),fits,1,1,H13,fits,1,2,H13
+W3046936560,AISI 316 as-received,316; DIN 1.4401,measured,OES (Thermo Scientific ARL 3460),fits,1,5,316,fits,1,6,316
+W3137607808,AISI 441 ICP,AISI 441,measured,Metal Lab 75/80 spectrometer (used to measure/adjust melt composition),fits,2,5,347,fits,2,7,347
+W3164711152,AISI/SAE 4320 shaft,4320; EN 354,measured,optical emission spectrometry (SPECTROMAXx),fits,1,2,4320,fits,1,5,4320
+W3187364532,H11 pre-hardened,H11,measured,"OES (SPECTROLAB, SPECTRO Analytical Instruments)",fits,1,2,H11,fits,1,2,H11
+W3197941078,4340,4340; EN 24,certificate,manufacturer-reported (Table 1); C additionally measured by LECO combustion,fits,1,3,4340,fits,1,8,4340
+W4224312942,"X37CrMoV5-1 (AISI H11) wire, HIP/dilatometer quenched (all parameter sets)",H11,measured,spark OES; C by combustion gas analysis,fits,1,2,H11,fits,1,2,H11
+W4289176748,AISI 316L hot-rolled plate (P),AISI 316 L; DIN 1.4404; SUS 316L,measured,"XRF (ARL ADVANT'X); C,S,N by LECO CS 230 / TCH 600; O by OES ICP (PerkinElmer Optima 8000)",fits,2,3,316,fits,2,6,316
+W4291891334,15CrNi6,15CrNi6,measured,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",fits,1,1,15CrNi6,fits,1,3,15CrNi6
+W4291891334,16MnCr5,16MnCr5,measured,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",fits,1,1,16MnCr5,fits,1,23,16MnCr5
+W4291891334,20MnCr5,20MnCr5,measured,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",fits,0,2,16MnCr5,fits,27,31,6150
+W4291891334,C22,C 22,measured,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",fits,0,9,1020,fits,17,25,1095
+W4291891334,C45,C 45,measured,"combustion (ELTRA, ASTM E1019) for C,S; spark OES (SPECTROLAB, ASTM E415) others; tundish immersion probe",fits,7,14,1045,fits,36,75,1018
+W4304136079,301 SS as-received,301,measured,XRF (Rigaku ZSX Primus IV),fits,1,3,301,fits,1,11,301
+W4308440153,C45 soft annealed,C 45,measured,"optical emission spectrometry (Bruker Q4 Tasman), 5 measurements",fits,7,17,1045,fits,12,72,1018
+W4308723841,20MnCr5 18 bar Direct,20MnCr5,measured,supplier data confirmed by X-ray fluorescence,fits,1,1,20MnCr5,fits,1,14,20MnCr5
+W4377292371,T15 HSS as-VHP,T 15,measured,ICP-AES (metallic elements); spectrophotometry GB/T 7729 (Si); combustion IR GB/T 20123 (C); inert gas fusion IR GB/T 11261 (O); thermal conductimetric GB/T 20124 (N) - measured on prealloyed powder,none,0,0,,close to,0,0,T 15
+W4378619413,AISI 4140 as-received,4140; 42Cr Mo4,measured,spark emission spectroscopy (Foundry Master Smart-Hitachi),fits,1,9,4140,fits,1,14,4140
+W4395073270,347H base metal,AISI 347 H,certificate,manufacturer/supplier material test reports (MTR),fits,1,2,347,fits,1,2,347
+W4403843245,17-4 PH BJ D0°,17-4 PH; DIN 1.4542,measured,"spark OES (Spectrolab spark analyzer), after sintering",fits,1,1,17-4 PH,fits,1,1,17-4 PH
+W4410866662,AISI 304L substrate,AISI 304 L; DIN 1.4307,certificate,supplier data ('according to the furnishers'),fits,0,12,321,fits,4,24,321
+W4412087858,42CrMo4 A-R,4140; 42Cr Mo4; EN 19; SAE 4142,measured,"optical emission spectrometry (Foundry-Master Optimum, Hitachi)",fits,2,6,4150,fits,1,12,4140
+W4412530893,M4 AC,M 4,measured,atomic absorption spectroscopy (Avanta),none,0,0,,close to,0,0,M 4
+W4413175490,42CrMo4 N+QT bearing ring batch 63813,4140; 42Cr Mo4; EN 19; SAE 4142,measured,OES (SPECTRO),fits,1,6,4140,fits,1,12,4140
+W4415991271,42CrMo4 as-received bar,4140; 42Cr Mo4; EN 19; SAE 4142,certificate,manufacturer-provided,fits,1,10,4140,fits,1,21,4140
+W7126276550,442 FSS cold-rolled (unannealed),AISI 442,measured,optical emission spectroscopy (SPECTRO spark spectrometer),fits,0,2,AISI 444,fits,0,2,AISI 444
