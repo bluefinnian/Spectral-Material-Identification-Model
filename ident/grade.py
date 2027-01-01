@@ -120,7 +120,8 @@ def rank(comp, instrument="unknown", measured=None, top=10, more=True):
     Each grade is taken to be evenly spread over its limits and blurred by the instrument's error, so a narrow grade that holds the sample beats a wide one. Hand-checked grades, the ones in everyday use, count ten
     times, withdrawn ones a tenth. The shares compare the listed grades with each other and say nothing about grades outside the table."""
     from . import assay
-    tol = assay.tolerance(instrument); blind = assay.BLIND[instrument]; T = table(more)
+    blind = assay.BLIND[instrument]; T = table(more)
+    tol = assay.tolerance(instrument, {e for e in comp if e in blind and e not in (measured or ())} if instrument != "unknown" else ())       # what the instrument can't see was measured another way, unless its own file lists it
     see = lambda e: e in comp or (e in measured if measured is not None else e not in blind)
     every = {e for t in T.values() for e in t["limits"]}; hidden = {e for e in every if not see(e)}
     ranked = [(g, misfit(comp, t, tol, hidden)) for g, t in T.items()]; fit = [g for g, m in ranked if m <= 1]
@@ -157,7 +158,7 @@ def next_test(groups, comp, tol, see, T):
     g = groups[:12]; best = {}; fine = assay.tolerance("spark emission")
     if len(g) < 2:
         return None
-    for e in {e for q in g for e in T[q["name"]]["limits"]}:
+    for e in sorted({e for q in g for e in T[q["name"]]["limits"]}):
         if see(e) and tol(e, comp.get(e) or 0) <= 1.5 * fine(e, comp.get(e) or 0):
             continue                                    # already known well enough
         gain = total = 0.
