@@ -55,6 +55,7 @@ def main(out):
     m = json.loads((Path(out) / "nmr.json").read_text())
     s["nmr"] = json.loads((S / "nmr_scores.json").read_text()) | dict(library=dict(c=m["shifts"]["13C"]["spectra"], h=m["shifts"]["1H"]["spectra"], molecules=m["molecules"], papers=m["papers"])); s["advice"] = json.loads((S / "advice_scores.json").read_text())
     s["eds"] = json.loads((S / "eds_scores.json").read_text())
+    s["metals"] = json.loads((S / "metals_scores.json").read_text())
     s["form"] = json.loads((S / "chiral_scores.json").read_text())
     r = lambda v: {k: r(x) for k, x in v.items()} if isinstance(v, dict) else [r(x) for x in v] if isinstance(v, list) else round(float(v), 4) if isinstance(v, float) or type(v).__module__ == "numpy" else v
     (Path(out) / "scores.json").write_text(json.dumps(r(s), allow_nan=False)); (S / "scores.json").write_text(json.dumps(r(s), indent=1, allow_nan=False))
