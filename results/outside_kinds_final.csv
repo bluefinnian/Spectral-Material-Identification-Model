@@ -1,0 +1,14 @@
+technique,curves,materials,kinds,first,in_3,first_each_kind_alike,in_3_each_kind_alike,stated,stated_right
+infrared,903,120,18,0.463,0.671,0.27,0.48,0.13,0.821
+raman,648,130,17,0.317,0.573,0.303,0.501,0.0,
+tga,243,28,11,0.372,0.776,0.187,0.597,0.173,0.518
+same materials as infrared + raman: infrared,760,38,13,0.409,0.703,0.317,0.58,0.174,0.712
+same materials as infrared + raman: raman,760,38,13,0.42,0.75,0.395,0.659,0.0,
+infrared + raman,760,38,13,0.533,0.768,0.364,0.6,0.422,0.785
+same materials as infrared + tga: infrared,400,20,8,0.412,0.575,0.385,0.463,0.182,0.918
+same materials as infrared + tga: tga,400,20,8,0.452,0.755,0.297,0.613,0.198,0.646
+infrared + tga,400,20,8,0.615,0.807,0.457,0.694,0.435,0.741
+same materials as infrared + raman + tga: infrared,180,9,5,0.306,0.661,0.27,0.462,0.15,0.63
+same materials as infrared + raman + tga: raman,180,9,5,0.633,0.867,0.5,0.776,0.0,
+same materials as infrared + raman + tga: tga,180,9,5,0.544,0.733,0.252,0.544,0.256,0.565
+infrared + raman + tga,180,9,5,0.706,0.761,0.478,0.57,0.706,0.89

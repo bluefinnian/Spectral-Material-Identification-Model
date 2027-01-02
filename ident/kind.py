@@ -15,8 +15,8 @@ from . import outside
 MODEL = ROOT / "models/kinds.pkl"
 PER = 6                     # curves of one material from one source that count
 SHARP, CLOSEST = 8., 3      # sharpness of the likeness, and how many curves of a kind it looks at
-# A kind is stated from this probability. Set on materials left out of training; Raman alone never came near 9 right in 10, so it states nothing.
-STATE = {"infrared": .7, "raman": 2., "tga": .8, "several": .9}
+# A kind is stated from this probability. Set on materials left out of training; Raman alone and TGA alone state nothing: Raman was right too rarely on those, and TGA only half the time in the final test.
+STATE = {"infrared": .7, "raman": 2., "tga": 2., "several": .9}
 UNKNOWN = {"other polymer", "pigment or paint", "other crystalline", "mixture", "unmapped"}
 ORGANIC = {"plastic", "rubber", "plant material or polysaccharide", "protein or animal material", "fat, oil, wax or resin", "nucleic acid", "bitumen", "paint, coating or adhesive"}
 NEEDS = {"silicate": "Si O", "clay or fired clay": "Si Al O", "glass or glass-like silicate": "Si O", "cement, lime or geopolymer": "O", "carbonate": "C O", "sulfate": "S O", "oxide or hydroxide": "O", "bone, tooth or phosphate": "Ca P O", "nitrate, borate or other oxygen salt": "O",
@@ -157,7 +157,7 @@ def guess(curve, elements=None, maybe=(), model=None, top=3):
     if elements is not None:
         L += by_elements(every, elements, maybe)
     p = chances(L); o = np.argsort(-p)[:top]; state = STATE["several"] if len(curve) + (elements is not None) > 1 else STATE[next(iter(curve))]
-    return dict(kind="kind of material", used=[*curve, *(["elements"] if elements is not None else [])], stated=bool(p.max() >= state and set(curve) != {"raman"}), kinds={every[i]: round(float(p[i]), 2) for i in o}, like=like)
+    return dict(kind="kind of material", used=[*curve, *(["elements"] if elements is not None else [])], stated=bool(p.max() >= state and bool({*curve} & {"infrared"} or len(curve) > 1)), kinds={every[i]: round(float(p[i]), 2) for i in o}, like=like)
 
 
 if __name__ == "__main__":

@@ -1,14 +1,14 @@
-material,label,source,rank,plain_rank,system,likely,guess,like,space_group,log_odds
-B,boron,gd_01ag,0,0,False,False,,,0,
-V6O13,vanadium oxide V6O13,gd_7v8m,1,3,True,False,V11O20,Ce11O20,2,-8.3
-V2O3,vanadium sesquioxide,gd_f6en,0,0,False,False,,,0,
-BiOCl,bismuth oxychloride,ox_bi2o3_biocl,1,0,True,False,BiClO,AmBrO,129,2.2
-Bi2Te3,bismuth telluride,ox_bisbte,3,0,True,False,Bi8Te9,Bi8Te9,166,19.9
-Sb2Te3,antimony telluride,ox_bisbte,2,2,True,False,Sb8Te9,Sb8Te9,166,18.5
-HfO2,hafnium dioxide,ox_hfo2_ald,1,0,True,False,HfO2,ZrO2,14,3.6
-NaTaO3,sodium tantalate,ox_natao3,4,0,False,True,TaNaO3,FeBiO3,1,70.8
-MoO2,molybdenum dioxide,ox_nb2o5_moo2,1,0,True,False,MoO2,TaO2,136,12.0
-Sb,antimony,ox_sb_anode,1,0,True,False,Sb,Bi,166,15.1
-U3O8,uranium oxide U3O8,ox_uo2,0,0,False,False,U(HO)8,U(HO)8,15,0.6
-CdWO4,cadmium tungstate,ox_w_cd,0,0,False,False,Cd3WO6,Ba3WO6,1,1.6
-SrWO4,strontium tungstate,ox_w_cd,1,0,True,False,SrWO4,SrMoO4,88,22.0
+material,label,source,rank,system,likely,guess,like,space_group,log_odds,lead,rank_amounts,system_amounts,likely_amounts,guess_amounts,like_amounts,space_group_amounts,log_odds_amounts,lead_amounts,plain_rank
+B,boron,gd_01ag,0,False,False,,,0,,,0,False,False,,,0,,,0
+V6O13,vanadium oxide V6O13,gd_7v8m,2,False,False,V2O3,As2O3,227,-13.1,2.2,1,True,False,V11O20,Ce11O20,2,-16.5,0.0,3
+V2O3,vanadium sesquioxide,gd_f6en,0,False,False,,,0,,,0,False,False,,,0,,,0
+BiOCl,bismuth oxychloride,ox_bi2o3_biocl,1,True,False,BiClO,AmBrO,129,-2.5,7.7,1,True,False,BiClO,AmBrO,129,-2.7,7.7,0
+Bi2Te3,bismuth telluride,ox_bisbte,1,True,False,Bi2Te3,Bi2Se3,166,15.5,2.7,1,True,False,Bi2Te3,Bi2Se3,166,15.4,4.6,0
+Sb2Te3,antimony telluride,ox_bisbte,1,True,False,Sb2Te3,Bi2Te3,166,13.9,2.4,1,True,False,Sb2Te3,Bi2Te3,166,13.8,4.4,2
+HfO2,hafnium dioxide,ox_hfo2_ald,1,True,False,HfO2,ZrO2,14,2.7,10.8,1,True,False,HfO2,ZrO2,14,2.7,10.8,0
+NaTaO3,sodium tantalate,ox_natao3,4,False,True,TaNaO3,FeBiO3,1,62.0,9.0,4,False,True,TaNaO3,FeBiO3,1,61.8,9.0,0
+MoO2,molybdenum dioxide,ox_nb2o5_moo2,1,True,False,MoO2,TaO2,136,8.3,13.5,1,True,False,MoO2,TaO2,136,8.3,13.5,0
+Sb,antimony,ox_sb_anode,1,True,False,Sb,Bi,166,12.5,3.8,1,True,False,Sb,Bi,166,12.5,3.8,0
+U3O8,uranium oxide U3O8,ox_uo2,0,True,False,UO3,CrO3,40,-6.9,2.5,0,True,False,UO3,CrO3,40,-6.9,6.3,0
+CdWO4,cadmium tungstate,ox_w_cd,4,False,False,Cd3WO6,Ba3WO6,1,-2.9,6.3,1,True,False,CdWO4,MnWO4,13,-13.3,0.5,0
+SrWO4,strontium tungstate,ox_w_cd,1,True,False,SrWO4,SrMoO4,88,21.1,4.5,1,True,False,SrWO4,SrMoO4,88,20.8,5.0,0

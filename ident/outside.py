@@ -263,7 +263,7 @@ def plastic(spectra, elements=None, maybe=(), Tg=None, Tm=None, model=None, top=
         L = L + by_density(density); used.append("density")
     u, F = families(L[None]); o = np.argsort(-L)[:top]
     have = {n for c in spectra for n in T.name[np.unique(b[c].i)]}
-    return dict(kind="plastic or organic material", used=used, family=str(u[F[0].argmax()]), stated=bool(F.max() >= STATE and used != ["raman"]), families={str(u[i]): round(float(F[0, i]), 2) for i in np.argsort(-F[0])[:3]}, clues=clues,
+    return dict(kind="plastic or organic material", used=used, family=str(u[F[0].argmax()]), stated=bool(F.max() >= STATE and {*used} & {"elements", "elemental analysis", "Tg", "Tm"}), families={str(u[i]): round(float(F[0, i]), 2) for i in np.argsort(-F[0])[:3]}, clues=clues,
                 candidates=[dict(name=T.name[i], family=T.family[i], on_file=T.name[i] in have, behind=round(float(L[o[0]] - L[i]), 1)) for i in o])
 
 
