@@ -1,0 +1,87 @@
+kind,first,in_3,technique,materials
+"bone, tooth or phosphate",0.39,0.6,infrared,2
+"carbide, nitride or boride",0.0,0.0,infrared,5
+carbon,0.2,0.46,infrared,4
+carbonate,0.63,0.8,infrared,15
+"cement, lime or geopolymer",0.25,0.53,infrared,6
+clay or fired clay,0.14,0.56,infrared,9
+"fat, oil, wax or resin",0.22,0.39,infrared,2
+fibre composite,0.0,0.0,infrared,2
+glass or glass-like silicate,0.4,0.56,infrared,8
+halide,0.0,0.5,infrared,4
+"nitrate, borate or other oxygen salt",0.0,0.0,infrared,5
+oxide or hydroxide,0.51,0.64,infrared,34
+"paint, coating or adhesive",0.39,0.52,infrared,14
+"phosphate, arsenate or vanadate",0.08,0.26,infrared,15
+plant material or polysaccharide,0.61,0.8,infrared,13
+plastic,0.65,0.82,infrared,92
+protein or animal material,0.53,0.69,infrared,6
+rubber,0.1,0.55,infrared,29
+silicate,0.63,0.83,infrared,63
+sulfate,0.6,0.66,infrared,13
+sulfide or selenide,0.0,0.04,infrared,8
+"bone, tooth or phosphate",0.0,0.0,raman,2
+"carbide, nitride or boride",0.0,0.11,raman,7
+carbon,0.81,1.0,raman,7
+carbonate,0.35,0.57,raman,14
+"cement, lime or geopolymer",0.0,0.58,raman,3
+clay or fired clay,0.0,0.0,raman,2
+"fat, oil, wax or resin",0.66,0.87,raman,2
+glass or glass-like silicate,0.21,0.62,raman,3
+halide,0.0,0.12,raman,8
+"nitrate, borate or other oxygen salt",0.2,0.34,raman,19
+oxide or hydroxide,0.51,0.85,raman,61
+"paint, coating or adhesive",0.0,0.38,raman,7
+"phosphate, arsenate or vanadate",0.0,0.03,raman,54
+plant material or polysaccharide,0.58,0.84,raman,12
+plastic,0.65,0.9,raman,75
+protein or animal material,0.7,0.8,raman,5
+rubber,0.0,0.0,raman,3
+silicate,0.23,0.44,raman,66
+sulfate,0.65,0.78,raman,37
+sulfide or selenide,0.03,0.12,raman,16
+"carbide, nitride or boride",0.0,0.0,tga,2
+carbon,0.67,0.94,tga,6
+"cement, lime or geopolymer",0.62,0.75,tga,4
+oxide or hydroxide,0.0,0.3,tga,5
+plant material or polysaccharide,0.36,0.81,tga,9
+plastic,0.69,0.96,tga,46
+protein or animal material,0.36,1.0,tga,3
+rubber,0.0,0.6,tga,5
+silicate,0.0,0.0,tga,2
+"bone, tooth or phosphate",0.0,0.05,infrared + raman,2
+"carbide, nitride or boride",0.0,0.0,infrared + raman,4
+carbon,0.79,0.98,infrared + raman,4
+carbonate,0.64,0.7,infrared + raman,7
+"cement, lime or geopolymer",0.0,0.32,infrared + raman,2
+clay or fired clay,0.0,0.0,infrared + raman,1
+"fat, oil, wax or resin",0.05,0.75,infrared + raman,1
+glass or glass-like silicate,0.35,0.5,infrared + raman,3
+halide,0.0,0.0,infrared + raman,2
+oxide or hydroxide,0.76,0.93,infrared + raman,15
+"paint, coating or adhesive",0.26,0.85,infrared + raman,4
+"phosphate, arsenate or vanadate",0.0,0.0,infrared + raman,1
+plant material or polysaccharide,0.48,0.92,infrared + raman,10
+plastic,0.84,0.96,infrared + raman,29
+protein or animal material,0.74,0.82,infrared + raman,5
+rubber,0.0,0.17,infrared + raman,3
+silicate,0.64,0.87,infrared + raman,19
+sulfate,0.66,0.88,infrared + raman,9
+"carbide, nitride or boride",0.0,0.0,infrared + tga,2
+carbon,0.5,0.72,infrared + tga,3
+"cement, lime or geopolymer",0.25,0.7,infrared + tga,3
+oxide or hydroxide,0.18,0.74,infrared + tga,4
+plant material or polysaccharide,0.76,0.98,infrared + tga,9
+plastic,0.96,1.0,infrared + tga,22
+protein or animal material,0.82,1.0,infrared + tga,3
+rubber,0.05,0.61,infrared + tga,5
+silicate,0.0,0.0,infrared + tga,1
+"carbide, nitride or boride",0.0,0.0,infrared + raman + tga,1
+carbon,0.98,1.0,infrared + raman + tga,3
+"cement, lime or geopolymer",0.0,0.05,infrared + raman + tga,1
+oxide or hydroxide,0.4,1.0,infrared + raman + tga,1
+plant material or polysaccharide,0.65,0.98,infrared + raman + tga,6
+plastic,0.96,1.0,infrared + raman + tga,11
+protein or animal material,0.92,1.0,infrared + raman + tga,3
+rubber,0.0,0.0,infrared + raman + tga,1
+silicate,0.0,0.35,infrared + raman + tga,1

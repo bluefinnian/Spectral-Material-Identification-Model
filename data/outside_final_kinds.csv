@@ -1,0 +1,408 @@
+what,kind,name
+material,"carbide, nitride or boride",zirconium carbide
+material,"carbide, nitride or boride",C2 M1
+material,"carbide, nitride or boride",MAX phase carbide
+material,carbon,glassy carbon
+material,carbon,diamond
+material,carbon,fluorinated carbon
+material,carbonate,C2 H3 Li1 O2
+material,carbonate,barytocalcite
+material,carbonate,Ba0.01 C2 Ca0.02 Ce0.98 F0.14 H2.64 O7.74 Sr0.98
+material,carbonate,eitelite
+material,carbonate,phosgenite
+material,carbonate,otavite
+material,carbonate,aragonite
+material,"cement, lime or geopolymer","hydrated cement paste, mortar or concrete"
+material,"cement, lime or geopolymer",afwillite
+material,"cement, lime or geopolymer",fly ash
+material,clay or fired clay,palygorskite
+material,clay or fired clay,clay mineral / raw clay
+material,clay or fired clay,halloysite
+material,clay or fired clay,sepiolite
+material,"fat, oil, wax or resin",wax or natural resin
+material,fibre composite,glass fibre composite
+material,glass or glass-like silicate,bioactive glass
+material,glass or glass-like silicate,basalt fibre
+material,glass or glass-like silicate,bioactive glass ceramic
+material,halide,chiolite
+material,halide,iodargyrite
+material,halide,halite
+material,"nitrate, borate or other oxygen salt",nitrobarite
+material,"nitrate, borate or other oxygen salt",ferrous iron perchlorate
+material,"nitrate, borate or other oxygen salt",johachidolite
+material,"nitrate, borate or other oxygen salt",sodium nitrate
+material,"nitrate, borate or other oxygen salt",strontium nitrate
+material,"nitrate, borate or other oxygen salt",nitrocalcite
+material,"nitrate, borate or other oxygen salt",atacamite
+material,"nitrate, borate or other oxygen salt",boric acid
+material,oxide or hydroxide,Li2 O1
+material,oxide or hydroxide,brizziite
+material,oxide or hydroxide,brownmillerite
+material,oxide or hydroxide,Li1 Nb3 O8
+material,oxide or hydroxide,niobium dioxide
+material,oxide or hydroxide,bismuth oxide
+material,oxide or hydroxide,manganese dioxide
+material,oxide or hydroxide,chromite
+material,oxide or hydroxide,romanechite
+material,oxide or hydroxide,Ba1 O2
+material,oxide or hydroxide,iron oxide
+material,oxide or hydroxide,boron trioxide
+material,oxide or hydroxide,bellingerite
+material,oxide or hydroxide,crocoite
+material,oxide or hydroxide,aravaipaite
+material,oxide or hydroxide,ottoite
+material,oxide or hydroxide,mushistonite
+material,oxide or hydroxide,vanadium dioxide
+material,oxide or hydroxide,TiO2 anatase
+material,oxide or hydroxide,brookite
+material,oxide or hydroxide,carlosbarbosaite
+material,oxide or hydroxide,wulfenite
+material,oxide or hydroxide,bindheimite
+material,oxide or hydroxide,cobalt ferrite
+material,oxide or hydroxide,clinochalcomenite
+material,oxide or hydroxide,natanite
+material,oxide or hydroxide,indium oxide
+material,"paint, coating or adhesive",alkyd coating
+material,"paint, coating or adhesive",hochglanzlack
+material,"paint, coating or adhesive",automotive basecoat paint
+material,"paint, coating or adhesive",photocured acrylate
+material,"paint, coating or adhesive",automotive clearcoat
+material,"paint, coating or adhesive",alkyd_varnish
+material,"phosphate, arsenate or vanadate",footemineite
+material,"phosphate, arsenate or vanadate",vladimirite
+material,"phosphate, arsenate or vanadate",beraunite
+material,"phosphate, arsenate or vanadate",pyromorphite
+material,"phosphate, arsenate or vanadate",kidwellite
+material,"phosphate, arsenate or vanadate",carminite
+material,"phosphate, arsenate or vanadate",herderite
+material,"phosphate, arsenate or vanadate",bertossaite
+material,"phosphate, arsenate or vanadate",childrenite
+material,"phosphate, arsenate or vanadate",monetite
+material,"phosphate, arsenate or vanadate",phosphosiderite
+material,"phosphate, arsenate or vanadate",bermanite
+material,"phosphate, arsenate or vanadate",chervetite
+material,"phosphate, arsenate or vanadate",dussertite
+material,"phosphate, arsenate or vanadate",segelerite
+material,"phosphate, arsenate or vanadate",mimetite
+material,"phosphate, arsenate or vanadate",lazulite
+material,"phosphate, arsenate or vanadate",monazite
+material,"phosphate, arsenate or vanadate",waylandite
+material,"phosphate, arsenate or vanadate",crandallite
+material,"phosphate, arsenate or vanadate",arsendescloizite
+material,"phosphate, arsenate or vanadate",betpakdalite-camg
+material,"phosphate, arsenate or vanadate",zigrasite
+material,plant material or polysaccharide,klucel g
+material,plant material or polysaccharide,cellulose nitrate
+material,plant material or polysaccharide,bacterial nanocellulose octanoate
+material,plant material or polysaccharide,cellulose acetate
+material,plant material or polysaccharide,plant husk or coir
+material,plastic,PA
+material,plastic,"pksd 57 polyethylene, oxidized pellets"
+material,plastic,PMMA
+material,plastic,E1 H1 O1 V1
+material,plastic,vinyl chloride-vinyl acetate copolymer
+material,plastic,C1 E1 F1 P1 T1
+material,plastic,PVC
+material,plastic,E1 N1 R1
+material,plastic,pksd 59 poly powder
+material,plastic,peva 11. purple fiber
+material,plastic,polyacrylic fiber
+material,plastic,styrene statistical copolymer with myrcene and acrylic acid
+material,plastic,ethylene-acrylic acid copolymer
+material,plastic,C1 I1
+material,plastic,mater-bi
+material,plastic,P1 U1
+material,plastic,PHB
+material,plastic,polyester 19. white label fiber
+material,plastic,polester polyuretane coated
+material,plastic,pla_pbsu_3_5%
+material,plastic,pksd 1 acrylonitrile
+material,plastic,POM
+material,plastic,metall schutzlack alkydharz hammerite dunkelgr├╝n
+material,plastic,B1 H1 P1 V1
+material,plastic,polyphenylene sulfide
+material,plastic,Ac1 P1 V1
+material,plastic,polyester 8. brown yarn fiber
+material,plastic,polyester 6. white fiber
+material,plastic,E1 O1 P1
+material,plastic,C2 P1 V1
+material,plastic,pla_pbsu_3_2.5%
+material,plastic,B1 C1 S1
+material,plastic,E1 G1 P1
+material,plastic,polyethylene_wax_oxidized
+material,plastic,peva 10. yellow fiber
+material,plastic,schaetti polyester
+material,plastic,"styrene statistical copolymer with myrcene and acrylic acid, crosslinked vitrimer"
+material,plastic,polydopamine
+material,plastic,polyethylene-vinyl acetate
+material,plastic,polyacrylonitrile
+material,plastic,peva 5. blue flip flop foam
+material,plastic,PP
+material,plastic,polyvinyl acetate
+material,plastic,carbopol ez 2
+material,plastic,peva 6. blue flip flop foam
+material,plastic,oxidized pe
+material,plastic,B1 E1 S2
+material,plastic,P1 Py1
+material,plastic,PEI
+material,plastic,pksd 73 poly beads
+material,plastic,phenoxy resin
+material,plastic,block copolyester of pla and poly 80/20
+material,protein or animal material,tierfaser merino waschwolle aufgekratzt
+material,protein or animal material,amino acid or peptide
+material,rubber,EPDM
+material,rubber,butyl rubber
+material,rubber,spandex
+material,rubber,"butadiene polyol, made by hydrogenating nitrile groups, partly converted, from a used gray glove"
+material,rubber,latex_handschuh
+material,rubber,styrene-isoprene
+material,rubber,"butadiene polyol, made by hydrogenating nitrile groups, from a used gray glove"
+material,rubber,NBR
+material,rubber,flourkautschuk
+material,rubber,"butadiene polyamine, made by hydrogenating nitrile groups, from a used blue glove"
+material,silicate,chabazite
+material,silicate,junitoite
+material,silicate,indialite
+material,silicate,amphibole
+material,silicate,andradite
+material,silicate,walstromite
+material,silicate,hypersthene
+material,silicate,quartz
+material,silicate,ilvaite
+material,silicate,spessartine
+material,silicate,parakeldyshite
+material,silicate,jadeite
+material,silicate,leucite
+material,silicate,tremolite
+material,silicate,pargasite
+material,silicate,beryl
+material,silicate,heulandite
+material,silicate,actinolite
+material,silicate,danburite
+material,silicate,staurolite
+material,silicate,celsian
+material,silicate,clinochlore
+material,silicate,uvite
+material,silicate,triberyllium dialuminium catena-silicate
+material,silicate,braunite
+material,silicate,clinohedrite
+material,silicate,coesite
+material,silicate,microcline
+material,silicate,harmotome
+material,silicate,paragonite
+material,silicate,anorthite
+material,silicate,bertrandite
+material,silicate,pyroxene
+material,silicate,lepidolite
+material,silicate,rossmanite
+material,silicate,topaz
+material,sulfate,antlerite
+material,sulfate,alunogen
+material,sulfate,linarite
+material,sulfate,hanksite
+material,sulfate,rhomboclase
+material,sulfate,burkeite
+material,sulfate,chenite
+material,sulfate,klebelsbergite
+material,sulfate,ferricopiapite
+material,sulfate,elyite
+material,sulfate,szomolnokite
+material,sulfate,cerium sulfate tetrahydrate
+material,sulfate,argentojarosite
+material,sulfate,Cu2 H3 O10 Rb1 S2
+material,sulfide or selenide,MoS2
+material,sulfide or selenide,galena
+material,sulfide or selenide,pyrrhotite
+material,sulfide or selenide,chalcostibite
+material,sulfide or selenide,pyrite
+material,sulfide or selenide,kesterite / chalcopyrite absorber
+material,sulfide or selenide,WS2
+material,sulfide or selenide,anorpiment
+alloy grade,Al,A380
+alloy grade,Al,319.0
+alloy grade,Al,7050
+alloy grade,Al,7085
+alloy grade,Al,6082
+alloy grade,Al,7475
+alloy grade,Al,4043
+alloy grade,Al,2219
+alloy grade,Al,A413
+alloy grade,Al,5454
+alloy grade,Al,4047
+alloy grade,Al,6351
+alloy grade,Al,6061
+alloy grade,Al,4032
+alloy grade,cobalt,CoCrMo F75
+alloy grade,copper,C71000
+alloy grade,copper,C50500
+alloy grade,copper,C63200
+alloy grade,copper,C95800
+alloy grade,copper,C46400
+alloy grade,copper,C35300
+alloy grade,copper,C28000
+alloy grade,copper,C51900
+alloy grade,copper,C95500
+alloy grade,copper,C37700
+alloy grade,copper,C92200
+alloy grade,ductile iron,60-40-18
+alloy grade,ductile iron,Ni-Resist D-5S
+alloy grade,grey iron,Ni-Resist 3
+alloy grade,magnesium,AZ80A
+alloy grade,magnesium,AM60B
+alloy grade,nickel,Incoloy 825 / Alloy 825
+alloy grade,nickel,Hastelloy C-276
+alloy grade,nickel,Haynes 230
+alloy grade,nickel,Monel 404
+alloy grade,nickel,Incoloy 925
+alloy grade,nickel,Incoloy 825
+alloy grade,nickel,Inconel 601
+alloy grade,nickel,Nichrome V
+alloy grade,nickel,Nimonic 75
+alloy grade,nickel,Inconel 600
+alloy grade,nickel,Inconel 721
+alloy grade,nickel,Monel K500
+alloy grade,nickel,Alloy C-276
+alloy grade,nickel,Incoloy 800
+alloy grade,nickel,Inconel 722
+alloy grade,stainless,95Kh18
+alloy grade,stainless,Custom 455 / S45500
+alloy grade,stainless,S 44700
+alloy grade,stainless,2205 / S32205 / F60
+alloy grade,stainless,2507 / S32750 / F53
+alloy grade,stainless,SUS 420J2
+alloy grade,stainless,AISI 410 S
+alloy grade,stainless,AISI 303
+alloy grade,stainless,AISI 316
+alloy grade,stainless,AISI 201
+alloy grade,stainless,17-4 PH
+alloy grade,stainless,SMO 254
+alloy grade,stainless,AISI 414
+alloy grade,stainless,AISI 405
+alloy grade,stainless,309S
+alloy grade,stainless,XM 1 / S20300
+alloy grade,stainless,DIN 1.4541
+alloy grade,stainless,3CR12 / 1.4003
+alloy grade,stainless,A 286 / S66286
+alloy grade,stainless,310S
+alloy grade,stainless,DIN 1.4713
+alloy grade,stainless,AISI 431
+alloy grade,stainless,DIN 1.4016
+alloy grade,stainless,F - 6NM
+alloy grade,stainless,DIN 1.4435
+alloy grade,stainless,XM 27 / S44627
+alloy grade,stainless,AISI 348
+alloy grade,stainless,DIN 1.4542
+alloy grade,stainless,15/7-Mo PH
+alloy grade,stainless,AISI 440 B
+alloy grade,stainless,AISI 305
+alloy grade,stainless,F - 50
+alloy grade,stainless,XM 11 / S21904
+alloy grade,stainless,AISI 440 F
+alloy grade,stainless,F - 6
+alloy grade,stainless,XM 2 / S30345
+alloy grade,stainless,EN 56 AM
+alloy grade,stainless,20Kh13
+alloy grade,stainless,17/7-PH
+alloy grade,stainless,AISI 316 Ti
+alloy grade,stainless,F - 51
+alloy grade,stainless,EN 56 A
+alloy grade,stainless,2507
+alloy grade,stainless,317L
+alloy grade,stainless,EN 56 BM
+alloy grade,stainless,302 HQ / S30430
+alloy grade,stainless,DIN 1.4313
+alloy grade,steel,EN 43 D
+alloy grade,steel,EN 19 C
+alloy grade,steel,42CrV6
+alloy grade,steel,1340
+alloy grade,steel,35 C 8
+alloy grade,steel,35KhGSA
+alloy grade,steel,EN 45 A
+alloy grade,steel,1045
+alloy grade,steel,SAE 1038
+alloy grade,steel,SAE 1552
+alloy grade,steel,EN 39 B
+alloy grade,steel,SAE 8642
+alloy grade,steel,SAE 8615
+alloy grade,steel,EN 15 AM
+alloy grade,steel,EN 8
+alloy grade,steel,C 22
+alloy grade,steel,EN 8 C
+alloy grade,steel,SAE 4815
+alloy grade,steel,C 30
+alloy grade,steel,SAE 4135 H
+alloy grade,steel,EN 22
+alloy grade,steel,SAE 1140
+alloy grade,steel,EN 3
+alloy grade,steel,SAE 8740
+alloy grade,steel,6150
+alloy grade,steel,C 35
+alloy grade,steel,SAE 1052
+alloy grade,steel,45 C 8
+alloy grade,steel,EN 36 B
+alloy grade,steel,IS 4923 YSt 210
+alloy grade,steel,1018
+alloy grade,steel,EN 30 B
+alloy grade,steel,ST 37
+alloy grade,steel,ASTM A 105
+alloy grade,steel,SSF 44
+alloy grade,steel,ST 50-11
+alloy grade,steel,EN 43 E
+alloy grade,steel,SAE 1137
+alloy grade,steel,Cr 40
+alloy grade,steel,SAE 5147
+alloy grade,steel,EN 43 B
+alloy grade,steel,EN 41 B
+alloy grade,steel,EN 45
+alloy grade,steel,SAE 8637
+alloy grade,steel,C 15 Mn 75
+alloy grade,steel,EN 16
+alloy grade,steel,SAE 1040
+alloy grade,steel,1215
+alloy grade,steel,CL 4
+alloy grade,steel,EN 8 E
+alloy grade,steel,SAE 4130
+alloy grade,steel,SAE 8822
+alloy grade,steel,SAE 4626
+alloy grade,steel,EN 15 B
+alloy grade,steel,EN 8 DM
+alloy grade,steel,SAE 5132
+alloy grade,steel,SAE 4337
+alloy grade,steel,SAE 5130
+alloy grade,steel,SAE 4161
+alloy grade,steel,15CrNi6
+alloy grade,steel,SAE 5135
+alloy grade,steel,EN 355
+alloy grade,steel,Ck 45
+alloy grade,steel,SAE 1045
+alloy grade,steel,31CrV3
+alloy grade,titanium,Titanium Grade 9 / Ti Grade 9 / Ti-3Al-2.5V
+alloy grade,titanium,Ti-3Al-2.5V
+alloy grade,titanium,Ti-10V-2Fe-3Al
+alloy grade,titanium,Titanium Grade 17 / Ti Grade 17
+alloy grade,tool steel,AISI O2 / SAE O2
+alloy grade,tool steel,M 50
+alloy grade,tool steel,H 43
+alloy grade,tool steel,H 24
+alloy grade,tool steel,H 22
+alloy grade,tool steel,H 41
+alloy grade,tool steel,M 33
+alloy grade,tool steel,AISI D - 3
+alloy grade,tool steel,W 2
+alloy grade,tool steel,M 15
+alloy grade,tool steel,AISI O7
+alloy grade,tool steel,M 10
+alloy grade,tool steel,AISI A - 2
+alloy grade,tool steel,H 14
+alloy grade,tool steel,P 5
+alloy grade,tool steel,M 44
+alloy grade,tool steel,L 6
+alloy grade,tool steel,T 1
+alloy grade,tool steel,AISI A - 5
+alloy grade,tool steel,M 3 CL-1
+alloy grade,tool steel,H 26
+alloy grade,tool steel,S 5
+alloy grade,tool steel,AISI A - 10
+alloy grade,tool steel,T 7
+alloy grade,zinc,Zamak 7
+alloy grade,zinc,ZA-8

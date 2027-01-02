@@ -109,6 +109,7 @@ def verdict(comp, **kw):
     return dict(answer="none", grades=[], note=say(f"none of the {len(table())} grades in the table is near; elements you didn't give count as zero"))
 
 
+@lru_cache(None)
 def aliases(g, more=True):
     """The names of one alloy under different standards, as far as the sheets give them: 304 is also 1.4301 and S30400."""
     t = table(more)[g]; return {plain(n) for n in g.split(" / ")} | {plain(n.strip()) for n in t["same"].split("·") if n.strip() and n != "inactive"}

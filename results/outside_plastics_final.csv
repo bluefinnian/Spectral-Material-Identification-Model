@@ -1,18 +1,34 @@
 clues,spectra,materials,names,first,in_3,in_5,family,family_stated,stated_right
-infrared,601,45,134,0.071,0.194,0.328,0.409,0.105,0.737
-infrared + elements,601,45,134,0.196,0.466,0.596,0.559,0.211,0.899
-"infrared, materials with Tg or Tm",446,23,134,0.039,0.167,0.297,0.31,0.076,0.874
-infrared + Tg and Tm,446,23,134,0.417,0.555,0.638,0.551,0.331,0.862
-infrared + elements + Tg and Tm,446,23,134,0.545,0.711,0.823,0.649,0.374,0.939
-raman,229,25,134,0.038,0.229,0.358,0.332,0.095,0.492
-raman + elements,229,25,134,0.154,0.448,0.577,0.429,0.166,0.719
-"raman, materials with Tg or Tm",187,14,134,0.02,0.164,0.311,0.353,0.14,0.599
-raman + Tg and Tm,187,14,134,0.371,0.557,0.647,0.567,0.23,0.882
-raman + elements + Tg and Tm,187,14,134,0.633,0.732,0.808,0.777,0.368,0.994
-same materials: infrared,400,20,134,0.082,0.283,0.49,0.48,0.138,0.836
-same materials: Raman,400,20,134,0.028,0.15,0.295,0.288,0.112,0.444
-same materials: infrared + Raman,400,20,134,0.132,0.373,0.485,0.508,0.212,0.894
-same materials: infrared + elements,400,20,134,0.17,0.565,0.72,0.56,0.25,0.9
-same materials: infrared + Raman + elements,400,20,134,0.285,0.552,0.668,0.613,0.248,0.949
-same materials: infrared + Raman + elements + Tg and Tm,400,20,134,0.498,0.71,0.798,0.718,0.45,0.933
+infrared,601,45,134,0.233,0.408,0.477,0.481,0.075,0.063
+infrared + elements,601,45,134,0.393,0.623,0.7,0.574,0.188,0.903
+"infrared, materials with Tg or Tm",446,23,134,0.182,0.305,0.428,0.405,0.113,0.039
+infrared + Tg and Tm,446,23,134,0.516,0.706,0.838,0.619,0.234,0.871
+infrared + elements + Tg and Tm,446,23,134,0.665,0.806,0.918,0.756,0.426,0.984
+"infrared, materials with measured CHNS",341,10,134,0.282,0.502,0.593,0.562,0.104,0.097
+infrared + measured CHNS,341,10,134,0.631,0.864,0.891,0.879,0.576,1.0
+"infrared + elements, materials with measured CHNS",341,10,134,0.361,0.709,0.817,0.619,0.15,0.875
+infrared + elements + measured CHNS,341,10,134,0.644,0.865,0.897,0.882,0.76,1.0
+"infrared, materials with measured density",362,13,134,0.217,0.386,0.456,0.432,0.131,0.059
+infrared + measured density,362,13,134,0.198,0.469,0.678,0.423,0.071,0.965
+"infrared + elements, materials with measured density",362,13,134,0.355,0.699,0.783,0.63,0.218,0.934
+infrared + elements + measured density,362,13,134,0.421,0.756,0.823,0.608,0.353,0.918
+raman,229,25,134,0.233,0.442,0.523,0.46,0.023,0.42
+raman + elements,229,25,134,0.461,0.753,0.825,0.622,0.28,0.957
+"raman, materials with Tg or Tm",187,14,134,0.225,0.443,0.558,0.481,0.017,1.0
+raman + Tg and Tm,187,14,134,0.694,0.803,0.85,0.802,0.203,1.0
+raman + elements + Tg and Tm,187,14,134,0.83,0.966,1.0,0.854,0.503,0.976
+"raman, materials with measured CHNS",170,10,134,0.216,0.47,0.62,0.574,0.024,1.0
+raman + measured CHNS,170,10,134,0.755,0.883,0.889,0.827,0.67,0.954
+"raman + elements, materials with measured CHNS",170,10,134,0.407,0.805,0.871,0.64,0.157,0.868
+raman + elements + measured CHNS,170,10,134,0.755,0.886,0.897,0.836,0.821,0.888
+"raman, materials with measured density",178,11,134,0.196,0.427,0.563,0.521,0.022,1.0
+raman + measured density,178,11,134,0.262,0.654,0.736,0.606,0.065,1.0
+"raman + elements, materials with measured density",178,11,134,0.37,0.823,0.883,0.673,0.234,0.92
+raman + elements + measured density,178,11,134,0.484,0.836,0.902,0.643,0.343,0.898
+same materials: infrared,400,20,134,0.285,0.515,0.592,0.518,0.082,0.121
+same materials: Raman,400,20,134,0.158,0.378,0.47,0.452,0.01,1.0
+same materials: infrared + Raman,400,20,134,0.232,0.555,0.7,0.582,0.185,0.689
+same materials: infrared + elements,400,20,134,0.398,0.745,0.832,0.62,0.183,0.89
+same materials: infrared + Raman + elements,400,20,134,0.445,0.82,0.928,0.712,0.327,0.924
+same materials: infrared + Raman + elements + Tg and Tm,400,20,134,0.727,0.918,0.978,0.877,0.52,0.976
 same materials: elements alone,400,20,134,0.05,0.15,0.25,0.25,0.1,1.0

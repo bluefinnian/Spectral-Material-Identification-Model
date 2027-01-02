@@ -61,7 +61,14 @@ Each job takes a config file and a seed and writes plain files to `results/`. On
 
 ### When nothing in the library fits
 
-If the tool can't name a sample, it adds an educated guess, reasoned from the chemistry and always marked as a guess. For plastics it reads chemical groups from infrared and Raman, and uses the elements and DSC values if you give them, to rank 134 plastics, many of them with no spectrum on file. For powder patterns with known elements it looks for a related compound with the same structure type. With infrared, Raman and elements, a plastic the tool had never seen was first in 29 % of cases and in the first five in 67 %; a new crystal's structure type was first in 6 of 13. Build it once with `python -m ident.outside`; leave it out with `--no-guess`. Scores and limits: [reports/outside_card.md](reports/outside_card.md).
+If the tool can't name a sample, it adds an educated guess, reasoned from the chemistry and always marked as a guess:
+
+- **Any material:** its kind, one of 23 such as silicate, cement, rubber, coating or protein, from infrared, Raman or TGA, and the most similar materials on file. For materials it had never seen, the right kind was first in 46 % of cases from infrared and among three in 67 %; with Raman added, 53 and 77 %. Rubbers, phosphates and sulfides are still mostly missed.
+- **Plastics:** a ranking of 134, many with no spectrum on file. With infrared, Raman and elements the right one was first in 45 % and in the first five in 93 %; with Tg and Tm from DSC 73 and 98 %.
+- **Crystals:** a related compound with the same structure type, from a powder pattern and the elements. Right for 7 of 13 new crystals, 9 when the amounts are given with `--composition`.
+- **Metals:** when a composition fits no grade, the sort of alloy and the closest grades with what differs. The family was right for 96 % of hidden grades.
+
+Build it once with `python -m ident.outside` and `python -m ident.kind build`; leave it out with `--no-guess`. Scores and limits: [reports/outside_card.md](reports/outside_card.md).
 
 ### Biological samples
 

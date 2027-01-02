@@ -350,7 +350,7 @@ def symbols(words):
     return read(words) or []
 
 
-def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None, instrument="unknown", partial=False):
+def metals(files, elements=None, composition=None, metal=False, wavelength=None, xps=None, xps_source=None, graphite_image=None, instrument="unknown", partial=False, guess=True):
     """Metals and alloys: structure and family from the diffraction pattern with a free cell (ident/alloy.py), grades from the composition (ident/grade.py), elements from an XPS survey, graphite shape of a cast iron from an image (ident/graphite.py).
     Takes the pattern out of `files` unless no simple metal structure explains it; then the search over fixed cells goes on with it."""
     out = {}; elements = elements or (sorted(composition) if composition else None)
@@ -368,6 +368,9 @@ def metals(files, elements=None, composition=None, metal=False, wavelength=None,
         from . import grade
         out["grade"] = grade.verdict(composition)
         out["ranked"] = grade.rank(composition, instrument, set(composition) if partial else None) | dict(composition=composition)
+        if out["ranked"]["answer"] != "fits" and guess and composition:
+            from . import family
+            out["guess"] = family.guess(composition, instrument, set(composition) if partial else None)
     if xps:
         from . import xps_elements
         out["xps"] = xps_elements.identify(*read_file(xps), xps_source) | dict(note="XPS sees the outer few nanometres and sometimes lists a small element that is not there. It supports the other measurements and never names a grade; its elements are not passed on to them.")
@@ -413,6 +416,9 @@ def show_metals(r):
                 L.append("  It is one of these or a near twin that is not in the table.")
         else:
             L.append("grade: " + assay.show(dict(name="composition", composition=k["composition"], readings=1), k))
+    if "guess" in r:
+        from . import family
+        L.append(family.show(r["guess"]))
     if "xps" in r:
         x = r["xps"]
         L.append("xps, surface: " + (", ".join(e for e, *_ in x["elements"]) or "no element found") + (f"; doubtful: {', '.join(x['doubtful'])}" if x["doubtful"] else ""))
@@ -685,7 +691,7 @@ def run(argv=None):
         forms = dict(note=f"{likely[0]} has two mirror-image forms. {chiral.NEEDS}")
     more = techniques(a)
     # EDS does not judge oxygen, so iron alone may be rust: its elements do not make the sample a metal unless --metal says so
-    met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image, a.instrument, a.partial)
+    met = metals(files, need if a.metal or not maybe else None, composition, a.metal, a.wavelength, a.xps, dict(Al=1486.6, Mg=1253.6).get(a.xps_source), a.graphite_image, a.instrument, a.partial, not a.no_guess)
     main = met.get("xrd", {}).get("phases") if met.get("xrd", {}).get("answer") != "ABSTAIN" else None
     if main and ebsd_systems(scope):
         s = dict(hcp="hexagonal", bct="tetragonal").get(main[0]["structure"], "cubic")
@@ -725,7 +731,7 @@ def run(argv=None):
     if sem:
         r["lookalike"] = sem
     from . import outside
-    if r["status"] == "ABSTAIN" and not a.no_guess and not a.biological and (found := outside.from_case(files, r, need, maybe, a.wavelength, a.ir_kind)):
+    if r["status"] == "ABSTAIN" and not a.no_guess and not a.biological and (found := outside.from_case(files, r, need, maybe, a.wavelength, a.ir_kind, amounts=n.get("CHNS"), density=a.density, weights=weights)):
         r["educated_guess"] = found
     print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), outside.show(r.get("educated_guess")), show_techniques(more), show_molecules(mol), chiral.show(forms), show_shape(sem)) if v))
     return 0

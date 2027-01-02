@@ -1,0 +1,73 @@
+kind,first,in_3,technique,materials
+"carbide, nitride or boride",0.0,0.0,infrared,2
+carbon,0.0,0.0,infrared,1
+carbonate,0.27,0.98,infrared,3
+"cement, lime or geopolymer",0.76,0.83,infrared,2
+clay or fired clay,0.19,0.44,infrared,4
+"fat, oil, wax or resin",0.0,0.33,infrared,1
+glass or glass-like silicate,0.28,0.31,infrared,3
+halide,0.0,0.0,infrared,1
+"nitrate, borate or other oxygen salt",0.0,0.5,infrared,2
+oxide or hydroxide,0.62,0.74,infrared,9
+"paint, coating or adhesive",0.16,0.75,infrared,5
+"phosphate, arsenate or vanadate",0.33,0.51,infrared,7
+plant material or polysaccharide,0.42,0.91,infrared,5
+plastic,0.64,0.79,infrared,34
+rubber,0.21,0.24,infrared,8
+silicate,0.63,0.9,infrared,26
+sulfate,0.33,0.33,infrared,3
+sulfide or selenide,0.04,0.08,infrared,4
+"carbide, nitride or boride",0.25,0.5,raman,2
+carbon,0.74,0.82,raman,2
+carbonate,0.67,0.67,raman,6
+"cement, lime or geopolymer",0.0,0.0,raman,1
+"fat, oil, wax or resin",0.0,0.43,raman,1
+halide,0.0,0.0,raman,2
+"nitrate, borate or other oxygen salt",0.0,0.12,raman,8
+oxide or hydroxide,0.44,0.78,raman,23
+"paint, coating or adhesive",0.25,0.62,raman,4
+"phosphate, arsenate or vanadate",0.06,0.09,raman,16
+plant material or polysaccharide,0.8,0.9,raman,1
+plastic,0.52,0.91,raman,23
+protein or animal material,0.5,0.58,raman,2
+rubber,0.25,0.62,raman,4
+silicate,0.21,0.58,raman,17
+sulfate,0.33,0.67,raman,12
+sulfide or selenide,0.14,0.22,raman,6
+"carbide, nitride or boride",0.0,0.0,tga,2
+carbon,0.0,1.0,tga,1
+"cement, lime or geopolymer",0.52,0.91,tga,1
+fibre composite,0.0,0.67,tga,1
+glass or glass-like silicate,0.17,0.67,tga,1
+oxide or hydroxide,0.17,0.33,tga,2
+plant material or polysaccharide,0.5,1.0,tga,2
+plastic,0.7,0.99,tga,12
+protein or animal material,0.0,0.0,tga,1
+rubber,0.0,1.0,tga,4
+sulfide or selenide,0.0,0.0,tga,1
+"carbide, nitride or boride",0.0,0.0,infrared + raman,1
+carbon,0.0,0.25,infrared + raman,1
+carbonate,0.5,0.5,infrared + raman,2
+"fat, oil, wax or resin",0.0,0.5,infrared + raman,1
+"nitrate, borate or other oxygen salt",0.0,0.0,infrared + raman,2
+oxide or hydroxide,0.83,0.95,infrared + raman,5
+"paint, coating or adhesive",0.0,0.97,infrared + raman,3
+plant material or polysaccharide,0.45,0.9,infrared + raman,1
+plastic,0.86,1.0,infrared + raman,9
+rubber,0.33,0.72,infrared + raman,3
+silicate,0.69,0.94,infrared + raman,7
+sulfate,1.0,1.0,infrared + raman,1
+sulfide or selenide,0.08,0.08,infrared + raman,2
+"carbide, nitride or boride",0.0,0.0,infrared + tga,2
+"cement, lime or geopolymer",0.65,0.95,infrared + tga,1
+glass or glass-like silicate,0.45,1.0,infrared + tga,1
+oxide or hydroxide,0.35,0.6,infrared + tga,2
+plant material or polysaccharide,1.0,1.0,infrared + tga,2
+plastic,0.98,1.0,infrared + tga,8
+rubber,0.23,1.0,infrared + tga,3
+sulfide or selenide,0.0,0.0,infrared + tga,1
+"carbide, nitride or boride",0.0,0.0,infrared + raman + tga,1
+oxide or hydroxide,0.85,0.85,infrared + raman + tga,1
+plastic,0.99,1.0,infrared + raman + tga,5
+rubber,0.55,1.0,infrared + raman + tga,1
+sulfide or selenide,0.0,0.0,infrared + raman + tga,1

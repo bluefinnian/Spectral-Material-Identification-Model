@@ -1,0 +1,27 @@
+instrument,family,grades,family_right,nearest_grade_in_family,with_a_telling_number,sort_right
+handheld XRF,all,517,0.935,0.891,173,0.931
+handheld XRF,Al,41,1.0,1.0,31,0.843
+handheld XRF,cobalt,2,1.0,1.0,0,
+handheld XRF,copper,34,1.0,0.408,34,1.0
+handheld XRF,ductile iron,4,0.531,0.938,0,
+handheld XRF,grey iron,2,0.5,1.0,0,
+handheld XRF,magnesium,6,1.0,1.0,0,
+handheld XRF,nickel,45,0.947,0.781,0,
+handheld XRF,stainless,126,0.967,0.989,66,0.983
+handheld XRF,steel,177,0.977,0.948,0,
+handheld XRF,titanium,10,1.0,1.0,0,
+handheld XRF,tool steel,66,0.699,0.769,42,0.86
+handheld XRF,zinc,4,1.0,1.0,0,
+spark emission,all,517,0.949,0.885,173,0.942
+spark emission,Al,41,1.0,1.0,31,0.911
+spark emission,cobalt,2,1.0,1.0,0,
+spark emission,copper,34,1.0,0.408,34,1.0
+spark emission,ductile iron,4,1.0,1.0,0,
+spark emission,grey iron,2,1.0,1.0,0,
+spark emission,magnesium,6,1.0,1.0,0,
+spark emission,nickel,45,0.928,0.803,0,
+spark emission,stainless,126,0.974,0.989,66,0.945
+spark emission,steel,177,0.996,0.922,0,
+spark emission,titanium,10,1.0,1.0,0,
+spark emission,tool steel,66,0.712,0.769,42,0.914
+spark emission,zinc,4,1.0,1.0,0,

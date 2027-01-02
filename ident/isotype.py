@@ -4,7 +4,7 @@ Isostructural compounds have the same lines, moved by the size of the atoms. So 
 long as each can stand for one of the sample's (an oxide stays an oxide, a metal is replaced by a chemically similar one); the cell may differ by up to 5 %; and each axis is then fitted
 on its own, as far as the symmetry allows. The answer is a structure type with the sample's elements put in: a hypothesis, never a name. Needs the elements. python -m ident.isotype scores it.
 """
-import itertools, re, sys
+import itertools, re, sys, zlib
 from functools import lru_cache
 
 import numpy as np, pandas as pd
@@ -16,7 +16,8 @@ from .xrd import LAM
 
 WIDE, SD = np.linspace(-.05, .05, 41), .02      # change of the cell, and how large it usually is
 KEEP, TIGHT = 250, .12                          # structures whose cell is fitted; degrees a fitted line may be off
-COST = 4.                                       # log odds lost per unit of chemical unlikeness
+COST, CHARGE, AMOUNT = 8., 20., 60.              # log odds lost per unit of chemical unlikeness, of charge left over per atom, and of mean squared log ratio to the measured amounts; set on opXRD's patterns
+FAR = .35                                       # a structure whose proportions are further than this from the measured amounts isn't tried
 SAME_KIND = [{"O"}, {"F"}, {"Cl", "Br", "I"}, {"S", "Se", "Te"}, {"N"}, {"C"}, {"B"}, {"P", "As", "Sb", "Bi"}]
 
 
@@ -46,6 +47,40 @@ def swap(have, want):
         if None not in c and (best is None or sum(c) < best[0]):
             best = (sum(c), dict(zip(have, p)))
     return best
+
+
+STATES = {"O": (-2,), "F": (-1,), "Cl": (-1,), "Br": (-1,), "I": (-1,), "S": (-2, 6, 4), "Se": (-2, 4, 6), "Te": (-2, 4, 6), "N": (-3, 5), "C": (4, -4), "H": (1,), "P": (5, -3, 3), "As": (5, 3, -3), "Sb": (3, 5, -3), "Bi": (3, 5, -3), "B": (3,), "Si": (4, -4), "Ge": (4,)}
+
+
+@lru_cache(None)
+def charge(parts):
+    """Smallest charge per atom that usual oxidation states leave over, at most .5. parts: ((element, share of the atoms), ...). Metals and alloys count as balanced, and a metal may sit between two of its states."""
+    from pymatgen.core import Element
+    if not {e for e, _ in parts} & {"O", "F", "Cl", "Br", "I", "S", "Se", "Te", "N"}:
+        return 0.
+    ways = []
+    for e, v in parts:
+        o = STATES.get(e) or tuple(sorted({*Element(e).common_oxidation_states, *[x for x in Element(e).icsd_oxidation_states if x > 0]})) or (0,)
+        ways.append([(v * a, v * b) for a, b in zip(o, o[1:]) if a * b > 0] + [(v * a, v * a) for a in o])
+    best = .5
+    for p in itertools.product(*ways):
+        lo, hi = sum(a for a, _ in p), sum(b for _, b in p); best = min(best, 0. if lo * hi <= 0 or min(abs(lo), abs(hi)) < .02 else min(abs(lo), abs(hi)))
+    return best
+
+
+def atoms(weights):
+    """Weight per cent -> atoms, in any unit."""
+    from pymatgen.core import Element
+    return {e: v / float(Element(e).atomic_mass) for e, v in weights.items() if v > 0}
+
+
+def far(comp, amounts):
+    """Mean squared log ratio between a structure's proportions and measured ones, over the elements that were measured, at most 1. amounts: atoms, in any unit."""
+    k = [e for e in amounts if e not in ("H", "D") and amounts[e] > 0]
+    if len(k) < 2:
+        return 0.
+    a, b = np.array([comp.get(e, 0) + 1e-4 for e in k]), np.array([amounts[e] for e in k], float)
+    return float(min(((np.log(a / a.sum()) - np.log(b / b.sum())) ** 2).mean(), 1.))
 
 
 @lru_cache(1)
@@ -142,8 +177,8 @@ def kind(a, b):
     return int(a["space_group"]) == int(b["space_group"]) and len(x) == len(y) and np.abs(x - y).max() < .04
 
 
-def guess(two_theta, counts, elements, lib, leave_out=None, top=5):
-    """Structure types for a pattern (copper wavelength) with these elements. leave_out: mask of structures not to use."""
+def guess(two_theta, counts, elements, lib, leave_out=None, top=5, amounts=None):
+    """Structure types for a pattern (copper wavelength) with these elements. leave_out: mask of structures not to use. amounts: {element: atoms}, as measured."""
     T, h, lo, hi = phase.observed(two_theta, counts); E = {*elements} - {"H", "D"}
     if len(T) < 4 or not E:
         return []
@@ -154,6 +189,9 @@ def guess(two_theta, counts, elements, lib, leave_out=None, top=5):
     ok = np.array([frozenset(q) in seen for q in lib.el])
     if leave_out is not None:
         ok &= ~leave_out
+    put_in = lambda j: {seen[frozenset(lib.el[j])][1].get(e, e): v for e, v in lib.info[j]["comp"].items()}
+    if amounts:
+        k = np.flatnonzero(ok); ok[k] = [far(put_in(j), amounts) < FAR for j in k]
     out = []
     for j, e in shortlist(lib, T, lo, hi, ok):
         q = lib.info[j]
@@ -161,7 +199,8 @@ def guess(two_theta, counts, elements, lib, leave_out=None, top=5):
             continue
         L, change = fit(T, h, lo, hi, q["library_id"], q["crystal_system"], e)
         cost, put = seen[frozenset(lib.el[j])]
-        out.append((L - COST * cost, j, change, put))
+        c = put_in(j); L -= COST * cost + CHARGE * charge(tuple(sorted((a, round(b, 4)) for a, b in c.items()))) + (AMOUNT * far(c, amounts) if amounts else 0)
+        out.append((L, j, change, put))
     out.sort(key=lambda r: -r[0]); show = []
     for L, j, change, put in out:
         q = lib.info[j]
@@ -206,15 +245,21 @@ def cases(which):
     return t.drop_duplicates("material_label" if which == "new" else "material_raw").drop(columns="cond"), lib
 
 
+NOISE = .1          # relative error put on the ideal amounts in the test, about what EDS without standards gives
+
+
 def score_one(r):
     from . import powder
     lib, el = LIB, sorted(r["el"]); own = [lib.info[j] for j in r["true"]]; o = own[0]["comp"]
     out = np.array([q["comp"].keys() == o.keys() and max(abs(q["comp"][k] - o[k]) for k in o) < .06 for q in lib.info])        # every structure of this substance, in any form
-    x, k = powder.to_copper(r["axis"], r["lam"]); x, y = x[k], np.asarray(r["values"], float)[k]
-    g = guess(x, y, el, lib, out); hit = [any(kind(a["_"], q) for q in own) for a in g]
+    x, k = powder.to_copper(r["axis"], r["lam"]); x, y = x[k], np.asarray(r["values"], float)[k]; row = dict(material=r["material_raw"], label=r["material_label"], source=r["source_id"])
+    rng = np.random.default_rng(zlib.crc32(str(r["material_raw"]).encode())); amounts = {e: v * np.exp(NOISE * rng.standard_normal()) for e, v in o.items() if e not in ("H", "D")}
+    for to, a in (("", None), ("_amounts", amounts)):
+        g = guess(x, y, el, lib, out, amounts=a); hit = [any(kind(c["_"], q) for q in own) for c in g]
+        row.update({"rank" + to: hit.index(True) + 1 if any(hit) else 0, "system" + to: bool(g) and g[0]["crystal_system"] in {q["crystal_system"] for q in own}, "likely" + to: stated(g), "guess" + to: g[0]["formula"] if g else "", "like" + to: g[0]["like_formula"] if g else "",
+                    "space_group" + to: g[0]["space_group"] if g else 0, "log_odds" + to: g[0]["log_odds"] if g else np.nan, "lead" + to: round(g[0]["log_odds"] - g[1]["log_odds"], 1) if len(g) > 1 else np.nan})
     near = [j for j, m in enumerate(phase.identify(x, y, KEPT(out), el)["candidates"][:5]) if any(kind(dict(comp=phase.composition(m["formula"]), space_group=m["space_group"]), q) for q in own)]
-    return dict(material=r["material_raw"], label=r["material_label"], source=r["source_id"], rank=hit.index(True) + 1 if any(hit) else 0, plain_rank=near[0] + 1 if near else 0, system=bool(g) and g[0]["crystal_system"] in {q["crystal_system"] for q in own},
-                likely=stated(g), guess=g[0]["formula"] if g else "", like=g[0]["like_formula"] if g else "", space_group=g[0]["space_group"] if g else 0, log_odds=g[0]["log_odds"] if g else np.nan)
+    return dict(row, plain_rank=near[0] + 1 if near else 0)
 
 
 class KEPT:
@@ -238,10 +283,13 @@ def main(which):
     with Pool(4) as p:
         d = pd.DataFrame(p.map(score_one, c.to_dict("records"), chunksize=2))
     d.to_csv(ROOT / f"results/outside_crystals_{which}.csv", index=False)
-    k = d.likely
-    s = dict(set=which, materials=len(d), right_type_first=round((d["rank"] == 1).mean(), 3), in_five=round((d["rank"] > 0).mean(), 3), crystal_system=round(d.system.mean(), 3), plain_search_first=round((d.plain_rank == 1).mean(), 3),
-             called_likely=int(k.sum()), likely_right=int((d["rank"][k] == 1).sum()), likely_system_right=int(d.system[k].sum()))
-    print(d.to_string()); print(s)
+    s = []
+    for what, to in (("elements", ""), ("elements and amounts", "_amounts")):
+        k, r = d["likely" + to], d["rank" + to]
+        s.append(dict(set=which, known=what, materials=len(d), right_type_first=round((r == 1).mean(), 3), in_five=round((r > 0).mean(), 3), crystal_system=round(d["system" + to].mean(), 3), plain_search_first=round((d.plain_rank == 1).mean(), 3),
+                      called_likely=int(k.sum()), likely_right=int((r[k] == 1).sum()), likely_system_right=int(d["system" + to][k].sum())))
+    s = pd.DataFrame(s)
+    print(d.to_string()); print(s.to_string())
     return s
 
 
