@@ -1,6 +1,7 @@
 """Curves of common drugs that are not mass spectra or solution NMR, for version 8 of the corpus.
 
 python -m agents.drug_spectra measured   drug_spectra.parquet: infrared, Raman, near-infrared, DSC, weight loss, powder diffraction and solid-state 13C NMR, all measured
+python -m agents.drug_spectra antibiotics   antibiotics.parquet: Raman at four lasers and infrared of 14 essential antibiotics, same columns
 
 One row per curve. role says what the row may teach: "drug", "medicine" (a commercial tablet, so drug plus unnamed fillers), "mixture", "seized sample",
 "excipient", "solvent". components holds weight percent where the source states it. Raw files: data/raw/<source>, outputs: data/raw/v8drugs.
@@ -28,6 +29,7 @@ SOURCES = {
     "nir_illicit": src("10.21942/uva.21252300", "Near-infrared spectra of illicit drugs and casework samples by five portable spectrometers", "Kranenburg; Weesepoel; Alewijn; Sap; Arisz; van Esch; Keizers; van Asten", "Amsterdam Police Laboratory and University of Amsterdam", paper="10.1016/j.dib.2022.108660"),
     "indomethacin_asd": src("10.5281/zenodo.14846712", "Stability and recrystallization of amorphous solid dispersions prepared by hot-melt extrusion and spray drying", "Martynek; Šoóš; Ridvan; Sivén", "University of Chemistry and Technology, Prague", "CC-BY-NC-4.0", "10.1016/j.ijpharm.2025.125331"),
     "dexamethasone_sta": src("10.6084/m9.figshare.30281845", "Thermal stability of dexamethasone", "Svoboda", "University of Pardubice"),
+    "who_antibiotics": src("10.17632/n5wc25bg4f.1", "Raman and infrared spectra of WHO essential antibiotics", "Mclean; Crouch; Giergiel; Gassner; Rossetti; Izgorodina; Kochan", "Monash University", paper="10.1016/j.saa.2026.128024"),
 }
 
 
@@ -226,6 +228,40 @@ def dexamethasone_sta(t):
         k = dict(form="powder", instrument="NETZSCH STA 449 F5", heating_rate_K_min=rate, sample_mass_mg=field("SAMPLE MASS /mg") if head else None, rate_in_file_name=named, atmosphere="oxygen-containing purge" if air else "nitrogen", pan_type="aluminium, open")
         t.put("dexamethasone_sta", "DSC", "dexamethasone", "drug", d[0], d[2], ("degC", "uV/mg"), "as bought", n, "dexamethasone", **k, exotherm_direction="NETZSCH file setting EXO -1")
         t.put("dexamethasone_sta", "TGA", "dexamethasone", "drug", d[0], d[3], ("degC", "mass %"), "as bought", n, "dexamethasone", **k)
+
+
+def who_antibiotics(t):
+    """Averages of repeats on one powder per drug. The deposit's computed spectra (two files named Theoretical and the 4-molecule one) are not read."""
+    fix = {"Ampicilin": "ampicillin", "Ciplroflaxacin": "ciprofloxacin", "Piperacilin": "piperacillin", "Streptocmycin": "streptomycin", "Clavulanate": "clavulanic acid", "Potassium clavulanate": "clavulanic acid"}
+    for f in ("Average experimental IR", "488 nm Raman", "532 nm Raman", "633 nm Raman", "1064 nm FT-Raman"):
+        p = next((RAW / "antibiotics_0102").glob(f + "*.xlsx"))
+        d, laser = pd.read_excel(p, header=None), re.match(r"(\d+) nm", f)
+        num = lambda j, a: pd.to_numeric(d.iloc[a:, j], errors="coerce").to_numpy(float)
+        if laser and laser[1] in ("488", "633"):  # no shift column: start and step stand in the second row
+            curves = []
+            for j in range(d.shape[1]):
+                x0, dx = map(float, re.search(r"x0 = ([\d.]+)\s+dx = (-[\d.]+)", d.iloc[1, j]).groups())
+                curves.append((d.iloc[0, j], x0 + dx * np.arange(len(d) - 2), num(j, 2)))
+        elif laser and laser[1] == "532":  # a shift column before every drug, names in the third row
+            curves = [(d.iloc[2, j], num(j - 1, 3), num(j, 3)) for j in range(1, d.shape[1], 2)]
+        else:
+            a = 1 if laser else 2
+            curves = [(d.iloc[0, j], num(0, a), num(j, a)) for j in range(1, d.shape[1])]
+        for j, (n, x, y) in enumerate(curves):
+            n = n.strip()
+            w = x >= 50  # the 532 nm axis runs through the laser line
+            k = dict(laser_nm=int(laser[1]), notes="background not removed") if laser else {}
+            c = fix.get(n, n).lower()
+            t.put("who_antibiotics", "Raman" if laser else "infrared", n, "drug", x[w], y[w], (CM, "counts" if laser else "absorbance"), c, f"{p.name}#{j}", c, form="powder", preparation="powder; average of repeats", **k)
+
+
+def antibiotics():
+    t = Table()
+    who_antibiotics(t)
+    d = pd.DataFrame(t.rows)
+    d["common_drug"] = d.inchikey14.isin(set(common().key))
+    d.to_parquet(DEST / "antibiotics.parquet", compression="zstd", index=False)
+    print(d.groupby(["technique", "conditions"]).agg(n=("x", "size"), drugs=("compound", "nunique")).to_string())
 
 
 def measured():

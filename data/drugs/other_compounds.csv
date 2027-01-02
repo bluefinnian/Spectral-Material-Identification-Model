@@ -53,3 +53,6 @@ lactose,excipient or cutting agent,GUBGYTABKSRVRQ,OCC1OC(OC2C(O)C(O)C(O)OC2CO)C(
 xylitol,excipient or cutting agent,HEBKCHPVOIAQTA,OCC(O)C(O)C(O)CO,
 inositol,excipient or cutting agent,CDAISMWEOUEBRE,OC1C(O)C(O)C(O)C(O)C1O,
 ascorbic acid,excipient or cutting agent,CIWBSHSKHKDKBQ,OCC(O)C1OC(=O)C(O)=C1O,
+methicillin,antibiotic off the common list,RJQXTJLFIWVMTO,"CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C3=C(C=CC=C3OC)OC)C(=O)O)C",6087
+cefoxitin,antibiotic off the common list,WZOZEZRFJCJXNZ,"CO[C@@]1([C@@H]2N(C1=O)C(=C(CS2)COC(=O)N)C(=O)O)NC(=O)CC3=CC=CS3",441199
+daptomycin,antibiotic off the common list,DOAKLVKFURWEDJ,"CCCCCCCCCC(=O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)N[C@H](CC(=O)N)C(=O)N[C@@H](CC(=O)O)C(=O)N[C@H]3[C@H](OC(=O)[C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)CNC(=O)[C@@H](NC(=O)[C@H](NC(=O)[C@@H](NC(=O)[C@@H](NC(=O)CNC3=O)CCCN)CC(=O)O)C)CC(=O)O)CO)[C@H](C)CC(=O)O)CC(=O)C4=CC=CC=C4N)C",21585658
