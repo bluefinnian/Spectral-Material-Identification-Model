@@ -8,9 +8,7 @@ ftir_platereader,infrared,Other Plastic,unmapped,66
 ftir_platereader,infrared,Plastic,unmapped,64
 raman_aspex,raman,rotiprotect Latex Handschuh weiss,unmapped,53
 weddell,infrared,styrene_butyl_methacrylate,unmapped,49
-weddell,infrared,algae_fucus_serratus,unmapped,48
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 1:1:1 by weight",unmapped,28
-weddell,infrared,crangon _chitin_exuvie,unmapped,25
 raman_aspex,raman,PKSD 82 poly(vinyl stearate) powder,unmapped,25
 ftir_platereader,infrared,Paraffin,unmapped,24
 ftir_platereader,infrared,Umweltprobe,unmapped,24
@@ -23,7 +21,6 @@ curtin_filaments,infrared,"polymer filament, one roll, type not stated",polymer,
 bed_minerals,infrared,anorthosite lp,soil or rock mixture,20
 weddell,infrared,amber,unmapped,19
 raman_aspex,raman,Honigwachs ausgebrütet hellbraun,unmapped,19
-weddell,infrared,algae_desmarestia_viridis,unmapped,18
 os_moore,infrared,Opal,unmapped,18
 weddell,infrared,hydroxypropyl_cellulose,unmapped,16
 raman_aspex,raman,Expandable polystyrene weiss,unmapped,16
@@ -33,18 +30,17 @@ ftir_platereader,infrared,Varnish,unmapped,16
 ftir_platereader,infrared,coal,unmapped,16
 ftir_platereader,infrared,fibre_poplar_down,unmapped,16
 raman_aspex,raman,PKSD 71 poly(tetrafluoroethylene) powder,unmapped,14
-weddell,infrared,fur_wild_boar,unmapped,13
 weddell,infrared,sealing_ring_Gardena_2824_small,unmapped,13
 weddell,infrared,styrene_ethylene_butylene,unmapped,13
 weddell,infrared,sealing_ring_EPDM,unmapped,12
 uftir_tamu,infrared,insect fragments (BSF insect fragments),unmapped,12
 uftir_tamu,infrared,sand (Large sand granules),unmapped,12
 uftir_tamu,infrared,sand (Small sand granules),unmapped,12
+pu_mdf_poznan,tga,"waste polyurethane foam 45 %, wood fibreboard 45 %, isocyanate binder 10 %",unmapped,12
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:20:60 by weight",unmapped,12
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:60:20 by weight",unmapped,12
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 60:20:20 by weight",unmapped,12
 weddell,infrared,fibre_grass,unmapped,11
-weddell,infrared,fur_red_deer,unmapped,10
 weddell,infrared,merino_scoured_wool_made_rough,unmapped,10
 raman_aged,raman,"PVC, thermally degraded (category 3)",unmapped,10
 os_moore,infrared,Bauxite,unmapped,10
@@ -70,12 +66,6 @@ ftir_platereader,infrared,fibre_cocoanut,unmapped,8
 ftir_platereader,infrared,fibre_grass,unmapped,8
 ftir_platereader,infrared,fibre_turf,unmapped,8
 ftir_platereader,infrared,fibre_urtica_dioica_L_conar_fibra,unmapped,8
-ftir_platereader,infrared,fur_camel,unmapped,8
-ftir_platereader,infrared,fur_cat_european_shorthair,unmapped,8
-ftir_platereader,infrared,fur_cow,unmapped,8
-ftir_platereader,infrared,fur_lama,unmapped,8
-ftir_platereader,infrared,fur_yak,unmapped,8
-ftir_platereader,infrared,fur_yak_bleached,unmapped,8
 ftir_platereader,infrared,honeycomb,unmapped,8
 ftir_platereader,infrared,honeycomb_freshly_removed,unmapped,8
 ftir_platereader,infrared,honeycomb_freshly_removed_with_nectar,unmapped,8
@@ -85,6 +75,7 @@ bed_minerals,infrared,palagonite,soil or rock mixture,8
 raman_aspex,raman,Honigwachs Mittelland weiss,unmapped,7
 raman_aged,raman,"PET, thermally degraded (category 4)",unmapped,7
 raman_aged,raman,"PS, thermally degraded (category 4)",unmapped,7
+carbon_activated_bam,tga,activated carbon SAE loaded with carbamazepine (15 %),unmapped,7
 raman_aspex,raman,Spezial Haftgrund Harzdispersion Hammerite rot,unmapped,6
 raman_aspex,raman,"mf folien Polyamid 66, 60um",unmapped,6
 raman_aged,raman,"PAM, thermally degraded (category 3)",unmapped,6
@@ -93,6 +84,8 @@ raman_aged,raman,"PE, thermally degraded (category 3)",unmapped,6
 raman_aged,raman,"PET, thermally degraded (category 3)",unmapped,6
 raman_aged,raman,"PMMA, thermally degraded (category 3)",unmapped,6
 raman_aged,raman,"PS, thermally degraded (category 3)",unmapped,6
+bc_hap_gdansk,tga,bacterial cellulose from kombucha with hydroxyapatite,composite,6
+bc_hap_gdansk,xrd,bacterial cellulose from kombucha with hydroxyapatite,composite,6
 xps_asolectin,xps,soy phospholipids (asolectin),organic compound,5
 weddell,infrared,poly(diallyl_isophthalate),unmapped,5
 weddell,infrared,resin_dispersion,unmapped,5
@@ -106,21 +99,16 @@ mnhn,infrared,"Amber (Totolapa - Mexico, Miocene)",unmapped,5
 mnhn,infrared,Iron Formation,unmapped,5
 dsc_agriplast,infrared,"biodegradable mulch film, composition not stated",unmapped,5
 dsc_agriplast,tga,"biodegradable mulch film, composition not stated",unmapped,5
-xps_uracil,xps,uracil,organic compound,4
 weddell,infrared,ethylene_ethyl_acrylate,unmapped,4
-weddell,infrared,fur_cow,unmapped,4
 weddell,infrared,sealing_ring_Gardena_2824_large,unmapped,4
 raman_aspex,raman,Alroko Polyethylenwachs CWF 101 Powder,unmapped,4
-raman_aspex,raman,Long Chain Hydrocarbon [Olive Oil],unmapped,4
 raman_aspex,raman,Merck Paraffin dickflüssig,unmapped,4
 raman_aspex,raman,ORBITA FILM Polypropylen,unmapped,4
 raman_aged,raman,"PE, thermally degraded (category 4)",unmapped,4
 raman_aged,raman,"PP, thermally degraded (category 3)",unmapped,4
-pigments_granada,reflectance,Egg glair,binder,4
-pigments_granada,reflectance,Gum arabic,binder,4
+ox_nb2o5_moo2,xrd,"mixture of Nb2O5 and MoO2, composite",unmapped,4
 mnhn,infrared,"Amber (Ethiopia, Cenozoic)",unmapped,4
 mnhn,infrared,"Amber (Oise-France, Lower Eocene)",unmapped,4
-miller_2022,raman,bone,unmapped,4
 miller_2022,raman,cellulose,unmapped,4
 miller_2022,raman,not known,unmapped,4
 miller_2022,raman,polyethylene terephthalate (PETE),unmapped,4
@@ -138,6 +126,9 @@ cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:60:2
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 20:60:20 by weight plus 20 % zinc oxide",unmapped,4
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 60:20:20 by weight plus 20 % alumina",unmapped,4
 cer_corundum_quartz,xrd,"mixture of alumina, quartz and amorphous silica 60:20:20 by weight plus 20 % zinc oxide",unmapped,4
+carbon_activated_bam,tga,activated carbon CCP loaded with carbamazepine (5 %),unmapped,4
+carbon_activated_bam,tga,activated carbon HK loaded with carbamazepine (5 %),unmapped,4
+carbon_activated_bam,tga,activated carbon SAE loaded with carbamazepine (5 %),unmapped,4
 bed_minerals,infrared,basaltglass,soil or rock mixture,4
 bed_minerals,infrared,leucitite,soil or rock mixture,4
 bed_minerals,infrared,melilite-nephrite,soil or rock mixture,4
@@ -150,7 +141,6 @@ bed_minerals,infrared,salten skov,soil or rock mixture,4
 bed_minerals,infrared,tektite,soil or rock mixture,4
 batt_lirich_src,raman,"composite of Li6PS5Cl, lithium-rich layered oxide and carbon",unmapped,4
 weddell,infrared,broodcomb,unmapped,3
-weddell,infrared,fur_dog,unmapped,3
 weddell,infrared,lahmian_medium_acrylic_paint,unmapped,3
 usgs_splib07,reflectance,Alunite0.5+Kaol_KGa-1_AMX3,soil or rock mixture,3
 usgs_splib07,reflectance,Alunite_NH4+Jaro_NMNH145596A,soil or rock mixture,3
@@ -168,19 +158,27 @@ raman_aspex,raman,BASF Polyoxymethylen,unmapped,3
 raman_aspex,raman,Millipore Membranfilter Polycarbonat,unmapped,3
 raman_aspex,raman,Norflex Polystyrol ohne Beschichtung,unmapped,3
 phbv_rhodo,infrared,residue of depolymerised PET,unmapped,3
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product, dropcast film",crystalline,3
 mnhn,infrared,Granite,unmapped,3
+minerals_reflect,infrared,Amber,unmapped,3
+minerals_reflect,infrared,Ceresine,unmapped,3
+minerals_reflect,infrared,Tagua,unmapped,3
 miller_2022,raman,chitin,unmapped,3
 ftir_rusanda,infrared,fibre grass,unmapped,3
 ftir_rusanda,infrared,not stated,unmapped,3
 dsc_pa6can,dsc,polyamide covalent adaptable network CANFR13,unmapped,3
 dsc_pa6can,dsc,polyamide covalent adaptable network CANFR15,unmapped,3
+cement_bi2o3_zut,tga,"Portland cement paste with 10 % bismuth and gadolinium oxide, 1 days",inorganic,3
+cement_bi2o3_zut,tga,"Portland cement paste with 10 % bismuth and gadolinium oxide, 2 days",inorganic,3
+carbon_activated_bam,tga,activated carbon CCP loaded with carbamazepine (12 %),unmapped,3
+carbon_activated_bam,tga,activated carbon SAE loaded with carbamazepine (1 %),unmapped,3
 blop,infrared,Sugarcane,unmapped,3
 blop,raman,Sugarcane,unmapped,3
+bio_ramanbiolib,raman,xylanase,biological molecule,3
 asr_ftir,infrared,TYGON,unmapped,3
 xps_polymers,xps,PC4S (as the file is named),unmapped,2
 wood_myrtle,infrared,lignomor from myrtle,wood and bark,2
 wood_myrtle,infrared,"myrtle coal (cunnite, lignomor)",wood and bark,2
-weddell,infrared,algae_laminaria_digita_and_hyperborea,unmapped,2
 weddell,infrared,copolyamide,unmapped,2
 weddell,infrared,poly(vinyl_formal),unmapped,2
 weddell,infrared,polyethylene_wax,unmapped,2
@@ -197,7 +195,6 @@ usgs_splib07,reflectance,6-Cyanopurine_SA-852503,unmapped,2
 usgs_splib07,reflectance,7-8-Benzoquinoline_SA-123617,unmapped,2
 usgs_splib07,reflectance,9-Anthronitrile_SA-152765,unmapped,2
 usgs_splib07,reflectance,Acridine_SA-A23609,unmapped,2
-usgs_splib07,reflectance,Adenine_SA-A8626,unmapped,2
 usgs_splib07,reflectance,Alun.33+Kaol.33+Musc.33_AMX2,soil or rock mixture,2
 usgs_splib07,reflectance,Alunite.5+MuscCU91-250A_AMX4,soil or rock mixture,2
 usgs_splib07,reflectance,Alunite0.35K+.65Na_CU91-217H,soil or rock mixture,2
@@ -212,17 +209,12 @@ usgs_splib07,reflectance,Coronene_SA-C84801,unmapped,2
 usgs_splib07,reflectance,Cyanide_Cadmium_Potassium,unmapped,2
 usgs_splib07,reflectance,Cyanide_Nickel_Potassium,unmapped,2
 usgs_splib07,reflectance,Cyanide_Zinc_Potassium,unmapped,2
-usgs_splib07,reflectance,Cytosine_SA-C3506,unmapped,2
-usgs_splib07,reflectance,DL-Alanine_SA-A7502,unmapped,2
 usgs_splib07,reflectance,Dibenzothiophene_SA-D32202,unmapped,2
 usgs_splib07,reflectance,Erionite+Merlinoite_GDS144,soil or rock mixture,2
 usgs_splib07,reflectance,Erionite+Offretite_GDS72,soil or rock mixture,2
 usgs_splib07,reflectance,Fluoranthene_SA-423947,unmapped,2
 usgs_splib07,reflectance,Fluorene_SA-128333,unmapped,2
-usgs_splib07,reflectance,Glycine_SA-G7126,unmapped,2
-usgs_splib07,reflectance,Guanine_SA-G11950,unmapped,2
 usgs_splib07,reflectance,Halloysite+Kaolinite_CM29,soil or rock mixture,2
-usgs_splib07,reflectance,Hypoxanthine_SA-H9377,unmapped,2
 usgs_splib07,reflectance,Indole_SA-I3408,unmapped,2
 usgs_splib07,reflectance,Isocytosine_SA-I2127,unmapped,2
 usgs_splib07,reflectance,Isocytosine_SA-I2127_85K,unmapped,2
@@ -230,13 +222,6 @@ usgs_splib07,reflectance,Kaol+Muscov_intimate_CU93-5C,soil or rock mixture,2
 usgs_splib07,reflectance,Kaolin-Smect_KLF511_.12Kaol,soil or rock mixture,2
 usgs_splib07,reflectance,Kaolin_Smect_KLF508_.85Kaol,soil or rock mixture,2
 usgs_splib07,reflectance,Kaolwxl.75+Alun_HS295_AMX14,soil or rock mixture,2
-usgs_splib07,reflectance,L-Alanine_SA-26802,unmapped,2
-usgs_splib07,reflectance,L-Cysteine_SA-W326305,unmapped,2
-usgs_splib07,reflectance,L-Glutamine_NF,unmapped,2
-usgs_splib07,reflectance,L-Histidine_SA-H8000,unmapped,2
-usgs_splib07,reflectance,L-Lysine_SA-L5501,unmapped,2
-usgs_splib07,reflectance,L-Proline_SA-P0380,unmapped,2
-usgs_splib07,reflectance,L-Tyrosine_NF,unmapped,2
 usgs_splib07,reflectance,Mesolite+Hydroxyapop_GDS6,soil or rock mixture,2
 usgs_splib07,reflectance,Methane_XCEL_liquid_T~77K,unmapped,2
 usgs_splib07,reflectance,Mordenite+Clinopt._GDS151,soil or rock mixture,2
@@ -250,20 +235,13 @@ usgs_splib07,reflectance,Perylene_SA-P11204,unmapped,2
 usgs_splib07,reflectance,Phenanthraquinone_SA-275034,unmapped,2
 usgs_splib07,reflectance,Phenanthrene_SA-P11409,unmapped,2
 usgs_splib07,reflectance,Phenazine_SA-P13207,unmapped,2
-usgs_splib07,reflectance,Purine_SA-P55805,unmapped,2
 usgs_splib07,reflectance,Pyrazine_SA-W401501,unmapped,2
 usgs_splib07,reflectance,Pyrene_AA-L08162,unmapped,2
 usgs_splib07,reflectance,Pyrimidine_SA-131695,unmapped,2
 usgs_splib07,reflectance,Sanidine+albite_NMNH103200,soil or rock mixture,2
-usgs_splib07,reflectance,Taurine_NF,unmapped,2
 usgs_splib07,reflectance,Teepleite+Trona_NMNH102798,soil or rock mixture,2
-usgs_splib07,reflectance,Theobromine_SA-T4500,unmapped,2
-usgs_splib07,reflectance,Theobromine_SA-T4500_85K,unmapped,2
-usgs_splib07,reflectance,Thymine_SA-T0376,unmapped,2
 usgs_splib07,reflectance,Triphenylene_SA-T82600,unmapped,2
-usgs_splib07,reflectance,Uracil_SA-U0750,unmapped,2
 usgs_splib07,reflectance,Violanthrone79_SA-641790,unmapped,2
-usgs_splib07,reflectance,Xanthine_SA-X0626,unmapped,2
 usgs_splib07,reflectance,o-Terphenyl_SA-T2800,unmapped,2
 usgs_splib07,reflectance,trans-beta-Methylstyrene_85K,unmapped,2
 thermal_pha,dsc,"poly(3-hydroxy-2,2-dimethylbutyrate)",unmapped,2
@@ -276,20 +254,52 @@ sponge_silica,infrared,biogenic silica (sponge spicules),unmapped,2
 sponge_silica,raman,biogenic silica (sponge spicules),unmapped,2
 sponge_silica,xrd,biogenic silica (sponge spicules),unmapped,2
 semi_tio2_gcn,xrd,composite of g-C3N4 with TiO2,unmapped,2
+sediment_toffolo,infrared,Amber,unmapped,2
+sediment_toffolo,infrared,Charcoal fossil,unmapped,2
+sediment_toffolo,infrared,Charcoal fresh,unmapped,2
+sediment_toffolo,infrared,Clay minerals 300ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals 400ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals 500ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals 600ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals 700ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals 800ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals 900ºC 4h,unmapped,2
+sediment_toffolo,infrared,Clay minerals unheated,unmapped,2
+sediment_toffolo,infrared,Humic acids,unmapped,2
+sediment_toffolo,infrared,Obsidian,unmapped,2
+sediment_toffolo,infrared,Paraffin,unmapped,2
+sediment_toffolo,infrared,Silica,unmapped,2
 raman_selfbuilt,raman,chloroform,unmapped,2
 raman_aspex,raman,Alroko Polyethylenwachs CWN 201 Powder,unmapped,2
 raman_aspex,raman,Merck Quartz fine granular,unmapped,2
 raman_aspex,raman,ORBITA FILM Low Densitiy Polyethylen,unmapped,2
-pigments_granada,infrared,Egg glair,binder,2
-pigments_granada,infrared,Gum arabic,binder,2
-os_gorzsas,raman,"Pectin, citrus",unmapped,2
+pvc_cnt_deposita,dsc,PVC membrane with 1 % carbon nanotubes,polymer,2
+pvc_cnt_deposita,dsc,PVC membrane with 2 % carbon nanotubes,polymer,2
+pvc_cnt_deposita,dsc,PVC membrane with 3 % carbon nanotubes,polymer,2
 os_davidson,infrared,Poly(vinyl.butyral),unmapped,2
+mo2ga2c_gdansk,xrd,"Mo2CTx MXene with leftover Mo2Ga2C, etched in NaF and hydrochloric acid",crystalline,2
 mnhn,infrared,Amber,unmapped,2
 mnhn,infrared,Bauxite,unmapped,2
 mnhn,infrared,Ocher,unmapped,2
-miller_2022,raman,myofibrillar protein,unmapped,2
 miller_2022,raman,polypropylene (PP),unmapped,2
+gypsum_loughborough,xrd,plaster from refurbishment plasterboard,crystalline,2
+epoxy_rtm6_cf,tga,carbon fibre,inorganic,2
+epoxy_floor_wroclaw,dsc,"epoxy floor coating, bisphenol A resin with aliphatic polyamine, 10 % quartz-feldspar powder",polymer,2
+epoxy_floor_wroclaw,dsc,"epoxy floor coating, bisphenol A resin with aliphatic polyamine, 15 % quartz-feldspar powder",polymer,2
+epoxy_floor_wroclaw,dsc,"epoxy floor coating, bisphenol A resin with aliphatic polyamine, 2.5 % quartz-feldspar powder",polymer,2
+epoxy_floor_wroclaw,dsc,"epoxy floor coating, bisphenol A resin with aliphatic polyamine, 30 % quartz-feldspar powder",polymer,2
+csiro_mir,infrared,biotite with other minerals,unmapped,2
+csiro_mir,infrared,montmorillonite with other minerals,unmapped,2
+csiro_mir,infrared,spodumene with other minerals,unmapped,2
+cement_bi2o3_zut,tga,"Portland cement paste with 10 % bismuth and gadolinium oxide, 7 days",inorganic,2
 cellulose_ma,dsc,MA,liquid,2
+carbon_activated_bam,tga,activated carbon HK loaded with carbamazepine (15 %),unmapped,2
+bnt_bt_novisad,xrd,bismuth sodium titanate with 10 % barium titanate,crystalline,2
+bnt_bt_novisad,xrd,bismuth sodium titanate with 6 % barium titanate,crystalline,2
+bnt_bt_novisad,xrd,bismuth sodium titanate with 8 % barium titanate,crystalline,2
+bio_plant_exudates,infrared,"kino, the tannin exudate of a gum tree",biological material,2
+bc_hap_gdansk,tga,bacterial cellulose from kombucha,polymer,2
+bc_hap_gdansk,xrd,bacterial cellulose from kombucha,polymer,2
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3-900",crystalline,2
 batt_nasicon,xrd,"NASICON Na3Zr2Si2PO12, Na3p4-900",crystalline,2
 batt_blackmass_gd,xrd,"battery mass from spent cells, lithium cobalt oxide with graphite",unmapped,2
@@ -320,28 +330,30 @@ xrf_accu,xrf,Zn calibration sample 2.5.spx,reference sample,1
 xrf_accu,xrf,Zn calibration sample 25.spx,reference sample,1
 xrf_accu,xrf,Zn calibration sample 50.spx,reference sample,1
 xas_c1s,xas,BSA,organic compound,1
-xas_c1s,xas,DNA,organic compound,1
 xas_c1s,xas,PE-lipid,organic compound,1
-xas_c1s,xas,agarose,organic compound,1
-xas_c1s,xas,alginate,organic compound,1
 xas_c1s,xas,catechol,organic compound,1
 xas_c1s,xas,oxalic acid,organic compound,1
+ws2_go_zut,xrd,WS2 with reduced graphene oxide 1:1,crystalline,1
+ws2_go_zut,xrd,WS2 with reduced graphene oxide 1:2,crystalline,1
+ws2_go_zut,xrd,WS2 with reduced graphene oxide 2:1,crystalline,1
 wood_myrtle,infrared,"myrtle cheese (lignomor, decayed wood)",wood and bark,1
 wood_minicor,dsc,"wheat straw, Italian",unmapped,1
 wood_minicor,dsc,"wheat straw, Swedish",unmapped,1
 wood_minicor,tga,"wheat straw, Italian",unmapped,1
 wood_minicor,tga,"wheat straw, Swedish",unmapped,1
-weddell,infrared,algae laminaria sacharina,unmapped,1
 weddell,infrared,epoxide_resin,unmapped,1
 weddell,infrared,fibre_turf,unmapped,1
-weddell,infrared,fur_camel,unmapped,1
-weddell,infrared,fur_cat_european_shorthair,unmapped,1
-weddell,infrared,fur_yak_bleached,unmapped,1
 weddell,infrared,poly(acrylic_acid),unmapped,1
 weddell,infrared,poly(isobutyl_methacrylate),unmapped,1
 weddell,infrared,poly(phenylene_sulfide),unmapped,1
 weddell,infrared,polyethylene_chlorosulfonated,unmapped,1
 weddell,infrared,wood_glue,unmapped,1
+v2o5_film_ht_gdansk,xrd,V2O5 film on quartz glass at 200 °C,crystalline,1
+v2o5_film_ht_gdansk,xrd,V2O5 film on silicon at 200 °C,crystalline,1
+v2o5_film_ht_gdansk,xrd,V2O5 film on silicon at 300 °C,crystalline,1
+v2o5_film_ht_gdansk,xrd,V2O5 film on silicon at 400 °C,crystalline,1
+v2o5_film_ht_gdansk,xrd,V2O5 film on silicon at 500 °C,crystalline,1
+v2ctx_ni_gdansk,xrd,V2CTx MXene with nickel deposited in basic solution,crystalline,1
 usgs_splib07,reflectance,2-3-Benzanthracene_SA-B2403,unmapped,1
 usgs_splib07,reflectance,2-4-Diaminopyrimidine_85K,unmapped,1
 usgs_splib07,reflectance,2-4-Diaminopyrimidine_90K,unmapped,1
@@ -380,7 +392,6 @@ usgs_splib07,reflectance,Acridine_SA-A23609_85K,unmapped,1
 usgs_splib07,reflectance,Actinolite-Hornfels_BR93-5a,soil or rock mixture,1
 usgs_splib07,reflectance,Actinolite-Tremolit_BR93-22C,soil or rock mixture,1
 usgs_splib07,reflectance,Actinolite_Dolomit_BR93-60B,soil or rock mixture,1
-usgs_splib07,reflectance,Adenine_SA-A8626_85K,unmapped,1
 usgs_splib07,reflectance,Alizarin_crimson_(dk)_GDS780,unmapped,1
 usgs_splib07,reflectance,Allylbenzene_SA-A29402_75K,unmapped,1
 usgs_splib07,reflectance,Allylbenzene_SA-A29402_85K,unmapped,1
@@ -395,7 +406,6 @@ usgs_splib07,reflectance,Alunite0.66K+.34Na_CU91-217A,soil or rock mixture,1
 usgs_splib07,reflectance,Alunite0.73K+.27Na_CU91-217D,soil or rock mixture,1
 usgs_splib07,reflectance,Alunite_K_CU98-5C_MedTemp,soil or rock mixture,1
 usgs_splib07,reflectance,Ammonium_Chloride_GDS77,unmapped,1
-usgs_splib07,reflectance,Amylose_potato_SA-A0512,unmapped,1
 usgs_splib07,reflectance,Anthracene_AA-42197,unmapped,1
 usgs_splib07,reflectance,Anthracene_AA-42197_85K,unmapped,1
 usgs_splib07,reflectance,Anthrone_SA-A1631_85K,unmapped,1
@@ -566,9 +576,7 @@ usgs_splib07,reflectance,Covellite-Pyrite_HS477.4B,soil or rock mixture,1
 usgs_splib07,reflectance,Covellite-Pyrite_HS477.6,soil or rock mixture,1
 usgs_splib07,reflectance,Cyanide_Potassium_Ferro,unmapped,1
 usgs_splib07,reflectance,Cyanide_Trihydrate_CT1,unmapped,1
-usgs_splib07,reflectance,Cytosine_SA-C3506_85K,unmapped,1
 usgs_splib07,reflectance,D.spicata_DWV6-0511_dryNPV.a,vegetation,1
-usgs_splib07,reflectance,DL-Alanine_SA-A7502_85K,unmapped,1
 usgs_splib07,reflectance,Decane_SA-30550_T~76K,unmapped,1
 usgs_splib07,reflectance,Decane_SA-30550_frost_76K,unmapped,1
 usgs_splib07,reflectance,Desert_Varnish_ANP90-14,unmapped,1
@@ -578,17 +586,12 @@ usgs_splib07,reflectance,Dibenzothiophn_SA-D32202_75K,unmapped,1
 usgs_splib07,reflectance,Dibenzothiophn_SA-D32202_85K,unmapped,1
 usgs_splib07,reflectance,Dic.4+msc.3+gyp.2+jr.1_AMX20,soil or rock mixture,1
 usgs_splib07,reflectance,Dickite+others_CU91-219B,soil or rock mixture,1
-usgs_splib07,reflectance,Dihydrouracil_SA-D7628,unmapped,1
-usgs_splib07,reflectance,Dihydrouracil_SA-D7628_100K,unmapped,1
-usgs_splib07,reflectance,Dihydrouracil_SA-D7628_290K,unmapped,1
-usgs_splib07,reflectance,Dihydrouracil_SA-D7628_85K,unmapped,1
 usgs_splib07,reflectance,Dolomit+Calcite+Talc_PC99-1E,soil or rock mixture,1
 usgs_splib07,reflectance,Dotriacontane_SA-D223107,unmapped,1
 usgs_splib07,reflectance,Douglas-Fir_YNP-DF-1_forest,vegetation,1
 usgs_splib07,reflectance,Douglas-Fir_YNP-DF-2_forest,vegetation,1
 usgs_splib07,reflectance,Douglas-Fir_YNP-DF-3_forest,vegetation,1
 usgs_splib07,reflectance,Dysprosium_Oxide_JMC315,unmapped,1
-usgs_splib07,reflectance,Ellagic_Acid_SA-E2250,unmapped,1
 usgs_splib07,reflectance,Engelmann-Spruce_ES-Needls-1,vegetation,1
 usgs_splib07,reflectance,Erbium_Oxide_J.M._317,unmapped,1
 usgs_splib07,reflectance,Espruce-Sfir_YNP-SF-1_forst,vegetation,1
@@ -621,8 +624,6 @@ usgs_splib07,reflectance,Gadolinium_Oxide_A-5_SPEX,unmapped,1
 usgs_splib07,reflectance,Gadolinium_Oxide_JMC313,unmapped,1
 usgs_splib07,reflectance,Gallic_Acid_SA-G7384,unmapped,1
 usgs_splib07,reflectance,GalvanizedSheetMetal_GDS334,unmapped,1
-usgs_splib07,reflectance,Glucose_SA-G8270,unmapped,1
-usgs_splib07,reflectance,Glycine_SA-G7126_85K,unmapped,1
 usgs_splib07,reflectance,Goeth+qtz.5+Jarosite.5_AMX11,soil or rock mixture,1
 usgs_splib07,reflectance,Grass-FescueNeedlg_YNP-FN-1,vegetation,1
 usgs_splib07,reflectance,Grass-FescueWheatg_YNP-FW-1,vegetation,1
@@ -644,8 +645,6 @@ usgs_splib07,reflectance,Gray-Pine_CA01-PISA-1_branch,vegetation,1
 usgs_splib07,reflectance,Gray-Pine_CA01-PISA-2_branch,vegetation,1
 usgs_splib07,reflectance,Gray-Pine_CA01-PISA-3_needls,vegetation,1
 usgs_splib07,reflectance,Green_Slime_SM93-14A_Summitv,unmapped,1
-usgs_splib07,reflectance,Guanine_SA-G11950_75K,unmapped,1
-usgs_splib07,reflectance,Guanine_SA-G11950_85K,unmapped,1
 usgs_splib07,reflectance,Gyp+jar+ill_BRCM1_Marysvale,soil or rock mixture,1
 usgs_splib07,reflectance,Gyp.3+jr.1+msc.4+dic.2_AMX22,soil or rock mixture,1
 usgs_splib07,reflectance,Gyp.4+jr20+msc.2+dic.2_AMX23,soil or rock mixture,1
@@ -661,8 +660,6 @@ usgs_splib07,reflectance,Hexatriacontane_H12552_290K,unmapped,1
 usgs_splib07,reflectance,Holmium_Oxide_11281,unmapped,1
 usgs_splib07,reflectance,Hyacinth_DWO-3-DEL-2_leaf.a,vegetation,1
 usgs_splib07,reflectance,Hydrated_Volc_Tuff_CU01-4A,soil or rock mixture,1
-usgs_splib07,reflectance,Hypoxanthine_SA-H9377_82K,unmapped,1
-usgs_splib07,reflectance,Hypoxanthine_SA-H9377_93K,unmapped,1
 usgs_splib07,reflectance,Illite_CU00-5B_Hi-Al+Quartz,soil or rock mixture,1
 usgs_splib07,reflectance,Indole_SA-I3408_75K,unmapped,1
 usgs_splib07,reflectance,Indole_SA-I3408_85K,unmapped,1
@@ -692,17 +689,6 @@ usgs_splib07,reflectance,Kaolin_Smect_H89-FR-5_.3Kaol,soil or rock mixture,1
 usgs_splib07,reflectance,Kaolin_Smect_KLF506_.95Kaol,soil or rock mixture,1
 usgs_splib07,reflectance,Kaolin_Smect_KLF506_.95kaol,soil or rock mixture,1
 usgs_splib07,reflectance,Kerogen_BK-Cornell,unmapped,1
-usgs_splib07,reflectance,L-Alanine_SA-26802_lt75um85K,unmapped,1
-usgs_splib07,reflectance,L-Cysteine_SA-W326305_84K,unmapped,1
-usgs_splib07,reflectance,L-Cysteine_SA-W326305_85K,unmapped,1
-usgs_splib07,reflectance,L-Glutamine_NF_85K,unmapped,1
-usgs_splib07,reflectance,L-Histidine_SA-H8000_82K,unmapped,1
-usgs_splib07,reflectance,L-Histidine_SA-H8000_85K,unmapped,1
-usgs_splib07,reflectance,L-Lysine_SA-L5501_82K,unmapped,1
-usgs_splib07,reflectance,L-Lysine_SA-L5501_85K,unmapped,1
-usgs_splib07,reflectance,L-Proline_SA-P0380_82K,unmapped,1
-usgs_splib07,reflectance,L-Proline_SA-P0380_85K,unmapped,1
-usgs_splib07,reflectance,L-Tyrosine_NF_85K,unmapped,1
 usgs_splib07,reflectance,Lanthanum_Oxide_1271_SPEX,unmapped,1
 usgs_splib07,reflectance,LawnGrass_GDS91b_+1shf-unshf,vegetation,1
 usgs_splib07,reflectance,LawnGrass_GDS91b_+1shft_3nm,vegetation,1
@@ -824,7 +810,6 @@ usgs_splib07,reflectance,Naphthalene_ENOZ_75K,unmapped,1
 usgs_splib07,reflectance,Naphthalene_ENOZ_85K,unmapped,1
 usgs_splib07,reflectance,Naphthalene_ENOZ_cgr_89K,unmapped,1
 usgs_splib07,reflectance,Naples_yellow_GDS787,unmapped,1
-usgs_splib07,reflectance,Naringenin_SA-N5893,unmapped,1
 usgs_splib07,reflectance,Nat.Madder_Lake_Albas_GDS784,unmapped,1
 usgs_splib07,reflectance,Natrolite+Zeolite_HS168.1B,soil or rock mixture,1
 usgs_splib07,reflectance,Natrolite+Zeolite_HS168.2B,soil or rock mixture,1
@@ -936,11 +921,7 @@ usgs_splib07,reflectance,Praseodymium_Oxide_PR62_SPEX,unmapped,1
 usgs_splib07,reflectance,Propane_SA-536172_78K_ground,unmapped,1
 usgs_splib07,reflectance,Propene_SA-295663_ice_77K,unmapped,1
 usgs_splib07,reflectance,Propyne_SA-295493_Frost_80K,unmapped,1
-usgs_splib07,reflectance,Protein_soy_powder_NC2,unmapped,1
-usgs_splib07,reflectance,Protein_veg_powder_NC1,unmapped,1
 usgs_splib07,reflectance,Prussian_blue_GDS802,unmapped,1
-usgs_splib07,reflectance,Purine_SA-P55805_85K,unmapped,1
-usgs_splib07,reflectance,Purine_SA-P55805_90K,unmapped,1
 usgs_splib07,reflectance,Pyrazine_SA-W401501_82K,unmapped,1
 usgs_splib07,reflectance,Pyrene_AA-L08162_75K,unmapped,1
 usgs_splib07,reflectance,Pyrene_AA-L08162_85K,unmapped,1
@@ -952,7 +933,6 @@ usgs_splib07,reflectance,Pyrogallol_SA-16040,unmapped,1
 usgs_splib07,reflectance,Pyrophyl+Muscovite_JH_PYRM1,soil or rock mixture,1
 usgs_splib07,reflectance,Pyrophyl.50+Ca-Mont.50_AMX16,soil or rock mixture,1
 usgs_splib07,reflectance,Pyroxene_Basalt_CU01-20A,soil or rock mixture,1
-usgs_splib07,reflectance,Quercetin_SA-Q4951,unmapped,1
 usgs_splib07,reflectance,Rabbitbrush_ANP92-27,vegetation,1
 usgs_splib07,reflectance,Rangeland_C03-004_S08%_G27%,vegetation,1
 usgs_splib07,reflectance,Rangeland_C03-005_S25%_G24%,vegetation,1
@@ -1086,10 +1066,8 @@ usgs_splib07,reflectance,Stonwll_Ply+.1grnGrass_AMX33,vegetation,1
 usgs_splib07,reflectance,Stonwll_Ply+.2grnGrass_AMX34,vegetation,1
 usgs_splib07,reflectance,Strand_Board_GDS362_Oriented,unmapped,1
 usgs_splib07,reflectance,Styrene_SA-S4972_85K,unmapped,1
-usgs_splib07,reflectance,Tannic_Acid_SA-403040,unmapped,1
 usgs_splib07,reflectance,Tar_Paper_GDS285A_New_Blk,unmapped,1
 usgs_splib07,reflectance,Tar_Paper_GDS285B_Weath_Blk,unmapped,1
-usgs_splib07,reflectance,Taurine_NF_85K,unmapped,1
 usgs_splib07,reflectance,Terbium_(III)_Chloride_35798,unmapped,1
 usgs_splib07,reflectance,Terbium_Oxide_10917_G17T013,unmapped,1
 usgs_splib07,reflectance,Terra_Pozzuoli_GDS806,unmapped,1
@@ -1099,15 +1077,12 @@ usgs_splib07,reflectance,Tetracene_SA-B2403_75K,unmapped,1
 usgs_splib07,reflectance,Tetracene_SA-B2403_85K,unmapped,1
 usgs_splib07,reflectance,Tetracosane_SA-T8752,unmapped,1
 usgs_splib07,reflectance,Thulium_Oxide_J.M._318_S4939,unmapped,1
-usgs_splib07,reflectance,Thymine_SA-T0376_85K,unmapped,1
 usgs_splib07,reflectance,Titanium_dioxide_GDS798_TiO2,unmapped,1
 usgs_splib07,reflectance,Toluene_SA-244511_frost_84K,unmapped,1
 usgs_splib07,reflectance,Toyon_CA01-HEAR-1_bush,vegetation,1
 usgs_splib07,reflectance,Triphenylene_SA-T82600_85K,unmapped,1
 usgs_splib07,reflectance,Tumbleweed_ANP92-2C_Dry,vegetation,1
 usgs_splib07,reflectance,Ultramarine_GDS791_sy_vdark,unmapped,1
-usgs_splib07,reflectance,Uracil_SA-U0750_75K,unmapped,1
-usgs_splib07,reflectance,Uracil_SA-U0750_85K,unmapped,1
 usgs_splib07,reflectance,Venetian_red_GDS783,unmapped,1
 usgs_splib07,reflectance,Verdigris_GDS789,unmapped,1
 usgs_splib07,reflectance,Vermiculite+0wt%amph._GDS327,unmapped,1
@@ -1183,8 +1158,6 @@ usgs_splib07,reflectance,Willow-Sedge-Mix_YNP-WS-1,vegetation,1
 usgs_splib07,reflectance,Willow_Dead_FluvTailSite_A,vegetation,1
 usgs_splib07,reflectance,Willow_Willow-Leaves-1_dry,vegetation,1
 usgs_splib07,reflectance,Willow_YNP-WI-1,vegetation,1
-usgs_splib07,reflectance,Xanthine_SA-X0626_85K,unmapped,1
-usgs_splib07,reflectance,Xanthine_SA-X0626_90K,unmapped,1
 usgs_splib07,reflectance,Xenotime+Monazite_REE_WS384,soil or rock mixture,1
 usgs_splib07,reflectance,Xylene(s)_ice_77K,unmapped,1
 usgs_splib07,reflectance,Yellow_ochre_GDS794_Germany,unmapped,1
@@ -1201,40 +1174,45 @@ usgs_splib07,reflectance,cis-Stilbene_SA-S4808_75K,unmapped,1
 usgs_splib07,reflectance,cis-Stilbene_SA-S4808_85K,unmapped,1
 usgs_splib07,reflectance,o-Terphenyl_SA-T2800_75K,unmapped,1
 usgs_splib07,reflectance,o-Terphenyl_SA-T2800_85K,unmapped,1
+tio2_sio2_zut,xrd,titanium dioxide P25 (anatase with rutile),crystalline,1
 thermal_softrobotics,tga,FsCO-BMI689,unmapped,1
 thermal_pha,tga,poly(5-hydroxyvalerate),unmapped,1
 tga_biochar,tga,SWP550,unmapped,1
 tga_biochar,tga,SWP700,unmapped,1
 tartu_atr,infrared,acetone,unmapped,1
-tartu_atr,infrared,casein,unmapped,1
-tartu_atr,infrared,castor oil,unmapped,1
 tartu_atr,infrared,cherry tree resin,unmapped,1
-tartu_atr,infrared,d glucose,unmapped,1
-tartu_atr,infrared,egg white,unmapped,1
 tartu_atr,infrared,egg yolk,unmapped,1
 tartu_atr,infrared,ethanol,unmapped,1
 tartu_atr,infrared,ethyl acetate,unmapped,1
-tartu_atr,infrared,galactose,unmapped,1
 tartu_atr,infrared,glycerine,unmapped,1
 tartu_atr,infrared,isopropyl alcohol,unmapped,1
-tartu_atr,infrared,lactose,unmapped,1
-tartu_atr,infrared,linseed oil,unmapped,1
-tartu_atr,infrared,maltose,unmapped,1
 tartu_atr,infrared,milli q water,unmapped,1
 tartu_atr,infrared,plum tree resin,unmapped,1
-tartu_atr,infrared,poppy oil,unmapped,1
 tartu_atr,infrared,sand,crystalline,1
-tartu_atr,infrared,soybean oil,unmapped,1
 tartu_atr,infrared,stand oil safflower,unmapped,1
-tartu_atr,infrared,sucrose,unmapped,1
 tartu_atr,infrared,sunflower fatty acid,unmapped,1
-tartu_atr,infrared,sunflower oil,unmapped,1
 tartu_atr,infrared,toluene,unmapped,1
 tartu_atr,infrared,triammonium citrate,unmapped,1
-tartu_atr,infrared,tung oil,unmapped,1
 tartu_atr,infrared,turpentine,unmapped,1
-tartu_atr,infrared,walnut oil,unmapped,1
 tartu_atr,infrared,white spirit,unmapped,1
+talc_nitio3_zhejiang,xrd,"talc with nickel titanate, heated at 450 °C",crystalline,1
+talc_nitio3_zhejiang,xrd,"talc with nickel titanate, heated at 550 °C",crystalline,1
+talc_nitio3_zhejiang,xrd,"talc with nickel titanate, heated at 650 °C",crystalline,1
+sns_c_xrd_gdansk,xrd,"tin sulfide with carbon from chitosan, pyrolysed at 1000 °C",crystalline,1
+sns_c_xrd_gdansk,xrd,"tin sulfide with carbon from chitosan, pyrolysed at 600 °C",crystalline,1
+sns_c_xrd_gdansk,xrd,"tin sulfide with carbon from chitosan, pyrolysed at 800 °C",crystalline,1
+sioc_fibre_kansas,raman,"silazane without acid, pyrolysed at 600 °C",inorganic,1
+sioc_fibre_kansas,raman,"silazane without acid, pyrolysed at 700 °C",inorganic,1
+sioc_fibre_kansas,raman,"silazane without acid, pyrolysed at 800 °C",inorganic,1
+sioc_fibre_kansas,raman,"silicon oxycarbide/carbonitride fibre, pyrolysed at 600 °C",inorganic,1
+sioc_fibre_kansas,raman,"silicon oxycarbide/carbonitride fibre, pyrolysed at 700 °C",inorganic,1
+sioc_fibre_kansas,tga,crosslinked silazane and polyacrylic acid precursor fibre,inorganic,1
+sfm_sta_gdansk,dsc,lanthanum-doped strontium ferrite molybdate,crystalline,1
+sfm_sta_gdansk,dsc,niobium-doped strontium ferrite molybdate,crystalline,1
+sfm_sta_gdansk,dsc,strontium ferrite molybdate,crystalline,1
+sfm_sta_gdansk,tga,lanthanum-doped strontium ferrite molybdate,crystalline,1
+sfm_sta_gdansk,tga,niobium-doped strontium ferrite molybdate,crystalline,1
+sfm_sta_gdansk,tga,strontium ferrite molybdate,crystalline,1
 semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5H150,unmapped,1
 semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5H210,unmapped,1
 semi_zns_kaolinite,infrared,ZnS and kaolinite nanocomposite 1.5H90,unmapped,1
@@ -1327,7 +1305,6 @@ raman_aspex,raman,DEUREX Polyethylenwachs EO40 Kügelchen,unmapped,1
 raman_aspex,raman,DEUREX Polyethylenwachs EO40 K├╝gelchen,unmapped,1
 raman_aspex,raman,Edeka Gut und G├╝nstig Kerze weiss Teelicht,unmapped,1
 raman_aspex,raman,Ethylen Vinylakohol 18%,unmapped,1
-raman_aspex,raman,Fluka AG Chitin,unmapped,1
 raman_aspex,raman,Folienwerk Wolfen Polycarbonat,unmapped,1
 raman_aspex,raman,Folienwerk Wolfen Polymilchs├ñure,unmapped,1
 raman_aspex,raman,Holzleim Ponal wei├ƒ,unmapped,1
@@ -1336,9 +1313,7 @@ raman_aspex,raman,Kunstfaser Acetat,unmapped,1
 raman_aspex,raman,Merck Paraffin dickfl├╝ssig,unmapped,1
 raman_aspex,raman,Norflex Polystyrol antistatisch beschichtet,unmapped,1
 raman_aspex,raman,ORBITA FILM Linear Low Densitiy Polyethylen,unmapped,1
-raman_aspex,raman,PKSD 100 zein purified powder,unmapped,1
 raman_aspex,raman,PKSD 11 ethylene ethyl acrylate copolymer,unmapped,1
-raman_aspex,raman,PKSD 2 alginic acid sodium salt powder,unmapped,1
 raman_aspex,raman,PKSD 22 hydroxypropyl cellulose powder,unmapped,1
 raman_aspex,raman,PKSD 25 methyl vinyl ether,unmapped,1
 raman_aspex,raman,PKSD 26 methyl vinyl ether,unmapped,1
@@ -1375,13 +1350,88 @@ raman_aspex,raman,Tierfaser Schafwolle supersoft,unmapped,1
 raman_aspex,raman,Tierfaser Wolle,unmapped,1
 raman_aspex,raman,White Petroleum Jelly,unmapped,1
 raman_aspex,raman,"mf folien Polyethylene Polyamid Polyethylen, 22um",unmapped,1
+pvc_cnt_deposita,tga,PVC membrane with 1 % carbon nanotubes,polymer,1
+pvc_cnt_deposita,tga,PVC membrane with 2 % carbon nanotubes,polymer,1
+pvc_cnt_deposita,tga,PVC membrane with 3 % carbon nanotubes,polymer,1
+pvc_cnt_deposita,xrd,PVC membrane with 1 % carbon nanotubes,polymer,1
+pvc_cnt_deposita,xrd,PVC membrane with 2 % carbon nanotubes,polymer,1
+pvc_cnt_deposita,xrd,PVC membrane with 3 % carbon nanotubes,polymer,1
+pvb_interlayer,tga,"polyvinyl butyral interlayer with plasticiser, 3GO",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral interlayer with plasticiser, PVB APS",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral interlayer with plasticiser, PVBR-B",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral interlayer with plasticiser, PVBR-E",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral interlayer with plasticiser, PVBR-F",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral recovered from glass waste, PVB GW AA 01",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral recovered from glass waste, PVB GW NA 04",polymer,1
+pvb_interlayer,tga,"polyvinyl butyral recovered from glass waste, PVB-GW-C-01",polymer,1
+pu_wood_gdansk,tga,polyurethane with 30 % pine wood chips,composite,1
+pu_wood_gdansk,tga,polyurethane with 40 % pine wood chips,composite,1
+pu_wood_gdansk,tga,polyurethane with 50 % pine wood chips,composite,1
+pu_wood_gdansk,tga,polyurethane with 60 % pine wood chips,composite,1
+pu_wood_gdansk,tga,polyurethane with 70 % pine wood chips,composite,1
+pu_wood_gdansk,tga,polyurethane with 80 % pine wood chips,composite,1
+pu_soy_ufabc,infrared,"polyurethane from soybean oil polyol (24 h), with silane",polymer,1
+pu_soy_ufabc,infrared,"polyurethane from soybean oil polyol (48 h), with silane",polymer,1
+pu_mdf_poznan,tga,"waste polyurethane foam 22.5 %, wood fibreboard 67.5 %, isocyanate binder 10 %",unmapped,1
+pu_mdf_poznan,tga,"waste polyurethane foam 42.5 %, wood fibreboard 42.5 %, isocyanate binder 15 %",unmapped,1
+pu_mdf_poznan,tga,"waste polyurethane foam 47.5 %, wood fibreboard 47.5 %, isocyanate binder 5 %",unmapped,1
+pu_mdf_poznan,tga,"waste polyurethane foam 67.5 %, wood fibreboard 22.5 %, isocyanate binder 10 %",unmapped,1
+pu_hardsegment_model,dsc,"model urethane, 4,4′-MDI capped with butanol",organic compound,1
+pu_hardsegment_model,dsc,"model urethane, H12MDI capped with butanol",organic compound,1
+pu_hardsegment_model,dsc,"model urethane, HDI capped with butanol",organic compound,1
+pu_hardsegment_model,dsc,"model urethane, MDI-50 capped with butanol",organic compound,1
+pu_hardsegment_model,infrared,"model urethane, 4,4′-MDI capped with butanol",organic compound,1
+pu_hardsegment_model,infrared,"model urethane, H12MDI capped with butanol",organic compound,1
+pu_hardsegment_model,infrared,"model urethane, HDI capped with butanol",organic compound,1
+pu_hardsegment_model,infrared,"model urethane, MDI-50 capped with butanol",organic compound,1
 pmc_9918487,infrared,ANF,unmapped,1
 pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA/BSA/Hap],unmapped,1
 pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA/BSA],unmapped,1
 pmc_8586446,xrd,unclear sample (lines are those of calcite) [PLLA],unmapped,1
 pmc_11099186,dsc,poly(butyl methacrylate-co-methyl methacrylate),unmapped,1
+pla_cb_gdansk,dsc,"PLA with carbon black and diamond fillers, PLA 75 CB 20 BCNW 5",composite,1
+pla_cb_gdansk,dsc,"PLA with carbon black and diamond fillers, PLA 75 CB 20 DNP 5 EX",composite,1
+pla_cb_gdansk,dsc,"PLA with carbon black and diamond fillers, PLA 75 CB 25 EXT",composite,1
+pla_cb_gdansk,dsc,"PLA with carbon black and diamond fillers, PLA 80 CB 20 EXT",composite,1
+pla_cb_gdansk,dsc,"PLA with carbon black and diamond fillers, PLA 85 CB 15 EXT",composite,1
+pla_cb_gdansk,dsc,"PLA with carbon black and diamond fillers, PLA 90 CB 10 EXT",composite,1
+pla_cb_gdansk,dsc,commercial PLA with carbon black (ProtoPasta filament),composite,1
+pla_cb_gdansk,dsc,"commercial PLA with carbon black (ProtoPasta filament), passed 1 times at 190 °C",composite,1
+pla_cb_gdansk,dsc,"commercial PLA with carbon black (ProtoPasta filament), passed 1 times at 200 °C",composite,1
+pla_cb_gdansk,dsc,"commercial PLA with carbon black (ProtoPasta filament), passed 3 times at 190 °C",composite,1
+pla_cb_gdansk,dsc,"commercial PLA with carbon black (ProtoPasta filament), passed 3 times at 200 °C",composite,1
+pla_cb_gdansk,dsc,"commercial PLA with carbon black (ProtoPasta filament), passed 5 times at 190 °C",composite,1
+pla_cb_gdansk,dsc,"commercial PLA with carbon black (ProtoPasta filament), passed 5 times at 200 °C",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB-PLA",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB-PLA190stC x5",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB-PLA200stC x5",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB10 1",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB10 2",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB15 1",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB15 2",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB20 1",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB20 2",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB20BCNW5 1",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB20BCNW5 2",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB20DND5 1",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB20DND5 2",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB25 1",composite,1
+pla_cb_gdansk,raman,"PLA with carbon black, CB25 2",composite,1
+pla_cb_gdansk,tga,"PLA with carbon black and diamond fillers, PLA 75 CB 20 BCNW5EX",composite,1
+pla_cb_gdansk,tga,"PLA with carbon black and diamond fillers, PLA 75 CB 20 DND 5 EX",composite,1
+pla_cb_gdansk,tga,"PLA with carbon black and diamond fillers, PLA75 CB 25 EXT",composite,1
+pla_cb_gdansk,tga,"PLA with carbon black and diamond fillers, PLA80 CB 20 EXT",composite,1
+pla_cb_gdansk,tga,"PLA with carbon black and diamond fillers, PLA85 CB 15 EXT",composite,1
+pla_cb_gdansk,tga,"PLA with carbon black and diamond fillers, PLA90 CB 10 EXT",composite,1
+pla_cb_gdansk,tga,commercial PLA with carbon black (ProtoPasta filament),composite,1
+pla_cb_gdansk,tga,"commercial PLA with carbon black (ProtoPasta filament), passed 1 times at 190 °C",composite,1
+pla_cb_gdansk,tga,"commercial PLA with carbon black (ProtoPasta filament), passed 1 times at 200 °C",composite,1
+pla_cb_gdansk,tga,"commercial PLA with carbon black (ProtoPasta filament), passed 3 times at 190 °C",composite,1
+pla_cb_gdansk,tga,"commercial PLA with carbon black (ProtoPasta filament), passed 3 times at 200 °C",composite,1
+pla_cb_gdansk,tga,"commercial PLA with carbon black (ProtoPasta filament), passed 5 times at 200 °C",composite,1
 phbv_rhodo,infrared,bacterial triacylglycerols,unmapped,1
 phbv_rhodo,infrared,terephthalic acid,unmapped,1
+petpp_aerogel_xrd,xrd,"silica aerogel, hydrophilic",inorganic,1
 pet_interlab,infrared,(F) non-PET CA 01,unmapped,1
 pet_interlab,infrared,(F) non-PET CA 02,unmapped,1
 pet_interlab,infrared,(F) non-PET CA 03,unmapped,1
@@ -1539,13 +1589,28 @@ pe_rotomould,tga,spent coffee grounds,unmapped,1
 pasuruan,infrared,unidentified,unmapped,1
 paint_kiruna,infrared,lead white pigment,unmapped,1
 paint_boglosa,infrared,red lead pigment,unmapped,1
-os_gorzsas,infrared,"Pectin, citrus",unmapped,1
-os_gorzsas,raman,2-Deoxy-D-glucose,unmapped,1
-os_gorzsas,raman,Cellobiose,unmapped,1
-os_gorzsas,raman,D-Galactose,unmapped,1
-os_gorzsas,raman,D-Glucose,unmapped,1
-os_gorzsas,raman,D-Glucuronic acid,unmapped,1
-os_gorzsas,raman,D-Rhamnose,unmapped,1
+ox_vcro,xrd,"mixture of vanadium dioxide and vanadium sesquioxide, sold as VO2, sample _0",unmapped,1
+ox_vcro,xrd,"mixture of vanadium dioxide and vanadium sesquioxide, sold as VO2, sample _1",unmapped,1
+ox_sb_anode,xrd,"mixture of antimony and antimony oxychloride, electrode powder",unmapped,1
+ox_pcm,raman,"antimony sulfide film with the phase not confirmed, amorphous",unmapped,1
+ox_pcm,raman,"gallium sulfide film with the phase not confirmed, amorphous",unmapped,1
+ox_hfo2_passiv,xrd,"hafnium oxide film with the phase not confirmed, amorphous, 275 °C",unmapped,1
+ox_hfo2_passiv,xrd,"hafnium oxide film with the phase not confirmed, amorphous, 325 °C",unmapped,1
+ox_hfo2_passiv,xrd,"hafnium oxide film with the phase not confirmed, amorphous, As Deposited",unmapped,1
+ox_fe_xafs,xrd,"mixture of magnetite and hematite, 30-70",unmapped,1
+ox_fe_xafs,xrd,"mixture of magnetite and hematite, 50-50",unmapped,1
+ox_fe_xafs,xrd,"mixture of magnetite and hematite, 70-30",unmapped,1
+ox_fe_xafs,xrd,"mixture of magnetite and hematite, natural Mexican magnetite",unmapped,1
+ox_co3o4_raman,raman,cobalt oxide film on silicon with the phase not confirmed,unmapped,1
+ox_cela,raman,"mixture of lanthanum hydroxide and lanthanum oxide, sold as La2O3",unmapped,1
+ox_bi2o3_biocl,raman,"mixture of bismuth oxide and bismuth oxychloride, 10% oxide",unmapped,1
+ox_bi2o3_biocl,raman,"mixture of bismuth oxide and bismuth oxychloride, 25% oxide",unmapped,1
+ox_bi2o3_biocl,raman,"mixture of bismuth oxide and bismuth oxychloride, 50% oxide",unmapped,1
+ox_bi2o3_biocl,raman,"mixture of bismuth oxide and bismuth oxychloride, 75% oxide",unmapped,1
+ox_bi2o3_biocl,xrd,"mixture of bismuth oxide and bismuth oxychloride, 10% oxide",unmapped,1
+ox_bi2o3_biocl,xrd,"mixture of bismuth oxide and bismuth oxychloride, 25% oxide",unmapped,1
+ox_bi2o3_biocl,xrd,"mixture of bismuth oxide and bismuth oxychloride, 50% oxide",unmapped,1
+ox_bi2o3_biocl,xrd,"mixture of bismuth oxide and bismuth oxychloride, 75% oxide",unmapped,1
 os_flopp,infrared,*acrylic 4. purple yarn fiber,unmapped,1
 os_flopp,infrared,*acrylic 5. pink fiber,unmapped,1
 os_flopp,infrared,*acrylic 7. white fiber,unmapped,1
@@ -1605,7 +1670,6 @@ os_chsos,raman,Cobalt yellow 43500 785,unmapped,1
 os_chsos,raman,Egyptian blue 10060 532,unmapped,1
 os_chsos,raman,Gamboge 37050 785,unmapped,1
 os_chsos,raman,Green earth 11000 532,unmapped,1
-os_chsos,raman,Gum arabic 532,unmapped,1
 os_chsos,raman,Indigo 36000 532,unmapped,1
 os_chsos,raman,Indigo 36000 785,unmapped,1
 os_chsos,raman,Ivory black 12000 532,unmapped,1
@@ -1681,6 +1745,44 @@ os_chsos,raman,Viridian 44250 532,unmapped,1
 os_chsos,raman,Yellow ochre 40010 532,unmapped,1
 os_chsos,raman,Yellow ochre 40010 785,unmapped,1
 os_chsos,raman,Zinc white 46300 532,unmapped,1
+nio_ysz_prague,xrd,"nickel oxide with yttria-stabilised zirconia, plasma-sprayed (file 0036)",crystalline,1
+nio_ysz_prague,xrd,"nickel oxide with yttria-stabilised zirconia, plasma-sprayed (file 0037)",crystalline,1
+nio_ysz_prague,xrd,"nickel oxide with yttria-stabilised zirconia, plasma-sprayed (file 0038)",crystalline,1
+nio_ysz_prague,xrd,"nickel oxide with yttria-stabilised zirconia, plasma-sprayed (file 0043)",crystalline,1
+mxene_zut_szczecin,raman,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:3",crystalline,1
+mxene_zut_szczecin,raman,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:4",crystalline,1
+mxene_zut_szczecin,raman,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:5",crystalline,1
+mxene_zut_szczecin,tga,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:3",crystalline,1
+mxene_zut_szczecin,tga,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:4",crystalline,1
+mxene_zut_szczecin,tga,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:5",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3AlC2 MAX phase, residue after heating to 1400 °C in argon",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:3",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:3, residue after heating to 1400 °C in argon",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:4",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3C2Tx MXene, etched in hydrofluoric acid with H2SO4 1:5",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3C2Tx MXene, etched in hydrofluoric acid with HCl 1:3, residue after heating to 1400 °C in argon",crystalline,1
+mxene_zut_szczecin,xrd,"Ti3C2Tx MXene, etched in hydrofluoric acid, residue after heating to 1400 °C in argon",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run10",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run11",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run12",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run13",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run14",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run15",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run16",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run4",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run5",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run6",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run7",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run8",crystalline,1
+mxene_manchester,xrd,"Ti3C2 MXene synthesis product with leftover Ti3AlC2 and a weighed internal standard, run9",crystalline,1
+mxene_manchester,xrd,quartz sand,crystalline,1
+mose2_boron_zut,raman,MoSe2 milled with boron 1:1,crystalline,1
+mose2_boron_zut,xrd,MoSe2 milled with boron 1:1,crystalline,1
+mos2_boron_zut,xrd,MoS2 with boron 500:1 after hydrogen electrolysis,crystalline,1
+mos2_boron_zut,xrd,MoS2 with boron 500:1 after light,crystalline,1
+mos2_boron_zut,xrd,MoS2 with boron 500:1 after light and electrolysis,crystalline,1
+mo2ga2c_gdansk,xrd,"Mo2CTx MXene with leftover Mo2Ga2C, etched in LiF-KF and hydrochloric acid",crystalline,1
+mo2ga2c_gdansk,xrd,"nickel on Mo2CTx MXene with leftover Mo2Ga2C, etched in NaF and hydrochloric acid",crystalline,1
 mnhn,infrared,"Amber (Archingeay-les-Nouillers - France, Cretaceous)",unmapped,1
 mnhn,infrared,"Amber (Baltic sea, Eocene)",unmapped,1
 mnhn,infrared,Archaeological clay agglomerate (B6),unmapped,1
@@ -1724,20 +1826,6 @@ mnhn,infrared,Bone Modern - Calcite 2,unmapped,1
 mnhn,infrared,"Bone Modern - Calcite 2,5",unmapped,1
 mnhn,infrared,Bone Modern - Calcite 20,unmapped,1
 mnhn,infrared,Bone Modern - Calcite 5,unmapped,1
-mnhn,infrared,Bone-Archaeological-BZ-2011-02,unmapped,1
-mnhn,infrared,Bone-Archaeological-BZ-2011-27,unmapped,1
-mnhn,infrared,Bone-Archaeological-BZ-O30-10,unmapped,1
-mnhn,infrared,Bone-Archaeological-BZ-O30-18,unmapped,1
-mnhn,infrared,Bone-Archaeological-BZ-PJ1-05,unmapped,1
-mnhn,infrared,Bone-Archaeological-BZ-PJ1-06,unmapped,1
-mnhn,infrared,Bone-Archaeological-CAR,unmapped,1
-mnhn,infrared,Bone-Archaeological-EH2-23,unmapped,1
-mnhn,infrared,Bone-Archaeological-EH2-25,unmapped,1
-mnhn,infrared,Bone-Archaeological-Org-3,unmapped,1
-mnhn,infrared,Bone-Archaeological-PAT-74,unmapped,1
-mnhn,infrared,Bone-Archaeological-PAT-78,unmapped,1
-mnhn,infrared,Bone-Archaeological-SAN7,unmapped,1
-mnhn,infrared,Bone-Archaeological-VIRE,unmapped,1
 mnhn,infrared,Bone-Burnt-100C-60min,unmapped,1
 mnhn,infrared,Bone-Burnt-100C-90min,unmapped,1
 mnhn,infrared,Bone-Burnt-120C-60min (normalized),unmapped,1
@@ -1777,8 +1865,6 @@ mnhn,infrared,Bone-Burnt-800C-60min (normalized),unmapped,1
 mnhn,infrared,Bone-Burnt-800C-90min,unmapped,1
 mnhn,infrared,Bone-Burnt-850C-60min (normalized),unmapped,1
 mnhn,infrared,Bone-Burnt-850C-90min,unmapped,1
-mnhn,infrared,Bone-Modern-Horse,unmapped,1
-mnhn,infrared,Bone-Modern-Turkey,unmapped,1
 mnhn,infrared,Cement-Horse,unmapped,1
 mnhn,infrared,Consolidant-Butvar-B76,unmapped,1
 mnhn,infrared,Consolidant-Butvar-B98,unmapped,1
@@ -1870,14 +1956,64 @@ mnhn,infrared,South Trench-MM2,unmapped,1
 mnhn,infrared,South Trench-MM3,unmapped,1
 mnhn,infrared,South Trench-MM4,unmapped,1
 mnhn,infrared,Yew Tar,unmapped,1
+mnfe2o4_gdansk,xrd,manganese ferrite 5 % on titanium dioxide and Ti3C2,crystalline,1
+mnfe2o4_gdansk,xrd,manganese ferrite MnFe2O4,crystalline,1
+minerals_reflect,infrared,Anyolite,unmapped,1
+minerals_reflect,infrared,Apricena Bronzetto,unmapped,1
+minerals_reflect,infrared,Bauxite RO,unmapped,1
+minerals_reflect,infrared,Bauxite flat,unmapped,1
+minerals_reflect,infrared,Bianco Perlino,unmapped,1
+minerals_reflect,infrared,Black Obsidian,unmapped,1
+minerals_reflect,infrared,Breccia Irpina,unmapped,1
+minerals_reflect,infrared,Brown Obsidian,unmapped,1
+minerals_reflect,infrared,Calacatta Oro,unmapped,1
+minerals_reflect,infrared,Coral,unmapped,1
+minerals_reflect,infrared,Cultured Pearl,unmapped,1
+minerals_reflect,infrared,Forest Brown,unmapped,1
+minerals_reflect,infrared,Forest Green,unmapped,1
+minerals_reflect,infrared,GNEISS,unmapped,1
+minerals_reflect,infrared,GRANITE,unmapped,1
+minerals_reflect,infrared,Ghiandonato,unmapped,1
+minerals_reflect,infrared,Giallo Persiano,unmapped,1
+minerals_reflect,infrared,Giallo Turco,unmapped,1
+minerals_reflect,infrared,Kashmire Grey,unmapped,1
+minerals_reflect,infrared,Kashmire White,unmapped,1
+minerals_reflect,infrared,Lapis Lazuli,unmapped,1
+minerals_reflect,infrared,Lumaquela,unmapped,1
+minerals_reflect,infrared,Multicolor Granite,unmapped,1
+minerals_reflect,infrared,Nephrite,unmapped,1
+minerals_reflect,infrared,Nero Africa,unmapped,1
+minerals_reflect,infrared,Nero Assoluto,unmapped,1
+minerals_reflect,infrared,Peperino Grigio,unmapped,1
+minerals_reflect,infrared,Peperino Rosa,unmapped,1
+minerals_reflect,infrared,Perlato di Cassino,unmapped,1
+minerals_reflect,infrared,Pietra Serena,unmapped,1
+minerals_reflect,infrared,Pietra Vesuviana,unmapped,1
+minerals_reflect,infrared,Rosa Egitto,unmapped,1
+minerals_reflect,infrared,Rosa Perlino,unmapped,1
+minerals_reflect,infrared,Rosso Verona,unmapped,1
+minerals_reflect,infrared,Santafiora,unmapped,1
+minerals_reflect,infrared,Snowflake Obsidian,unmapped,1
+minerals_reflect,infrared,Travertino Noce,unmapped,1
+minerals_reflect,infrared,Travertino Persiano Rosa,unmapped,1
+minerals_reflect,infrared,Travertino Persiano Rosso,unmapped,1
+minerals_reflect,infrared,Travertino Romano,unmapped,1
+minerals_reflect,infrared,Tufo Grigio,unmapped,1
+minerals_reflect,infrared,Tufo giallo,unmapped,1
+minerals_reflect,infrared,Unakite,unmapped,1
+minerals_reflect,infrared,Uricite,unmapped,1
+minerals_reflect,infrared,Verde Guatemala,unmapped,1
+minerals_reflect,infrared,Verde Irpinia,unmapped,1
+minerals_reflect,infrared,Verde Verona,unmapped,1
 miller_2022,raman,acrylonitrile butadiene rubber (NBR),unmapped,1
 miller_2022,raman,algin,unmapped,1
 miller_2022,raman,bisphenol-F dihydroxydiphenylmethane (BPF),unmapped,1
+miller_2022,raman,bone,unmapped,1
 miller_2022,raman,cellulose acetate (CA),unmapped,1
 miller_2022,raman,collagen,unmapped,1
-miller_2022,raman,dentin,unmapped,1
 miller_2022,raman,fluorocarbon rubber (FPM),unmapped,1
 miller_2022,raman,latex,unmapped,1
+miller_2022,raman,myofibrillar protein,unmapped,1
 miller_2022,raman,perfluoroalkoxy (PFA),unmapped,1
 miller_2022,raman,poly(styrene butadiene) (SBS),unmapped,1
 miller_2022,raman,polybutadiene rubber (BR),unmapped,1
@@ -1892,6 +2028,22 @@ miller_2022,raman,pressure sensitive adhesive (PSA),unmapped,1
 miller_2022,raman,ultra high molecular weight (UHMW),unmapped,1
 mars_salts,raman,amorphous ferric sulfate,unmapped,1
 mars_salts,reflectance,amorphous ferric sulfate,unmapped,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 10 % cobalt, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 10 % cobalt, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 10 % nickel, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 10 % nickel, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 15 % cobalt, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 15 % cobalt, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 15 % nickel, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 15 % nickel, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 20 % cobalt, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 20 % cobalt, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 20 % nickel, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 20 % nickel, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 5 % cobalt, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 5 % cobalt, reduced in hydrogen at 800 °C",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 5 % nickel, as prepared",crystalline,1
+lsfm_gdansk,xrd,"lanthanum strontium ferrite molybdate with 5 % nickel, reduced in hydrogen at 800 °C",crystalline,1
 leather_zeolite,infrared,"tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132), as ZL-A, then brought to pH 5.5 with sodium hydroxide and dried at 120 C",inorganic,1
 leather_zeolite,infrared,"tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132), as supplied",inorganic,1
 leather_zeolite,infrared,"tanning chemical, zeolite with carboxylic acids (Zeology MZ 8132), stirred in formic acid, sulfuric acid and salt, filtrate dried 48 h at 105 C",inorganic,1
@@ -1900,12 +2052,48 @@ ldpe_modifiers,dsc,tetracosane,unmapped,1
 ldpe_modifiers,infrared,paraffin oil,unmapped,1
 ldpe_modifiers,infrared,paraffin wax,unmapped,1
 ldpe_modifiers,infrared,tetracosane,unmapped,1
+knn_film_ntnu,xrd,K0.5Na0.5NbO3 film on SrTiO3 (100),crystalline,1
+knn_film_ntnu,xrd,"K0.5Na0.5NbO3 film on SrTiO3 (100), made with salt flux",crystalline,1
+knn_film_ntnu,xrd,K0.5Na0.5NbO3 film on SrTiO3 (110),crystalline,1
+knn_film_ntnu,xrd,"K0.5Na0.5NbO3 film on SrTiO3 (110), made with salt flux",crystalline,1
+knn_film_ntnu,xrd,"K0.5Na0.5NbO3 film, annealed at 700 °C",crystalline,1
+knn_film_ntnu,xrd,"K0.5Na0.5NbO3 film, annealed at 800 °C",crystalline,1
+knn_film_ntnu,xrd,"K0.5Na0.5NbO3 film, annealed at 900 °C",crystalline,1
 hide_tanning_scidb,infrared,"hide collagen, pickled, before tanning",animal fibre and hide,1
 hide_tanning_scidb,xrd,"hide collagen, pickled, before tanning",animal fibre and hide,1
-ftir_rusanda,infrared,algae fucus serratus,unmapped,1
+he_perovskite_gdansk,xrd,"five-element barium perovskite Ba(Zr,Hf,Sn,Ti,Ce)O3",crystalline,1
+he_perovskite_gdansk,xrd,"five-element barium perovskite Ba(Zr,Hf,Sn,Ti,Sm)O3",crystalline,1
+he_perovskite_gdansk,xrd,"five-element barium perovskite Ba(Zr,Hf,Sn,Ti,Y)O3",crystalline,1
+he_perovskite_gdansk,xrd,"five-element barium perovskite Ba(Zr,Hf,Sn,Ti,Yb)O3",crystalline,1
+gypsum_loughborough,xrd,plaster from demolition plasterboard,crystalline,1
+gypsum_loughborough,xrd,plaster made from mineral gypsum,crystalline,1
+graphite_intercalated_liberec,dsc,"graphite intercalation compound, H2SO4-GIC",carbon,1
+graphite_intercalated_liberec,dsc,"graphite intercalation compound, HNO3-GIC",carbon,1
+gelatin_chitosan_guangxi,infrared,gelatin and chitosan film,polymer,1
+gelatin_chitosan_guangxi,infrared,gelatin and chitosan film with 0.5 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,infrared,gelatin and chitosan film with 1 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,infrared,gelatin and chitosan film with 2 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,infrared,gelatin and chitosan film with 3 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,xrd,gelatin and chitosan film,polymer,1
+gelatin_chitosan_guangxi,xrd,gelatin and chitosan film with 0.5 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,xrd,gelatin and chitosan film with 1 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,xrd,gelatin and chitosan film with 2 % crosslinked starch,polymer,1
+gelatin_chitosan_guangxi,xrd,gelatin and chitosan film with 3 % crosslinked starch,polymer,1
+gd_zqda,xrd,"mixture of bismuth oxide and gadolinium oxide, silica coated, type A",unmapped,1
+gd_zqda,xrd,"mixture of bismuth oxide and gadolinium oxide, silica coated, type B",unmapped,1
+gd_vz96,xrd,"mixture of vanadium dioxide and vanadium sesquioxide, xerogel heated 10 h in argon at 700 C",unmapped,1
+gd_vz96,xrd,"vanadium oxide with the phase not confirmed, xerogel heated 10 h in argon at 500 C",unmapped,1
+gd_hm8e,dsc,"mixture of vanadium dioxide and vanadium sesquioxide, xerogel first heated at 700 C in argon",unmapped,1
+gd_hm8e,tga,"mixture of vanadium dioxide and vanadium sesquioxide, xerogel first heated at 700 C in argon",unmapped,1
+gd_f6en,xrd,"vanadium oxide with the phase not confirmed, no crystal lines, xerogel heated 10 h in hydrogen at 350 C",unmapped,1
+gd_f6en,xrd,"vanadium oxide with the phase not confirmed, no crystal lines, xerogel heated 10 h in hydrogen at 400 C",unmapped,1
+gd_01ag,xrd,"boron, ball milled 450rpm_12h_2g, mostly amorphous, with the phase not confirmed",unmapped,1
 ftir_rusanda,infrared,zwieselite,unmapped,1
 ftir_prezero,infrared,PreZero recyclate 06HH06T10,unmapped,1
 ftir_prezero,infrared,PreZero recyclate 06MT05C15,unmapped,1
+fe2o3_tio2_tabasco,xrd,"iron oxide on titanium dioxide, heated at 400 °C",crystalline,1
+fe2o3_tio2_tabasco,xrd,"iron oxide on titanium dioxide, heated at 500 °C",crystalline,1
+fe2o3_tio2_tabasco,xrd,"iron oxide on titanium dioxide, heated at 600 °C",crystalline,1
 dsc_plaphsq,tga,phSQ,unmapped,1
 dsc_pa6can,dsc,polyamide covalent adaptable network CANFR10,unmapped,1
 dsc_ftpo_rex,dsc,not stated: sample 0005_01,unmapped,1
@@ -1964,7 +2152,6 @@ drying_oils_uva,infrared,"linseed oil, after 2.0 h at 70 C",adhesive or coating,
 drying_oils_uva,infrared,"linseed oil, after 22.8 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"linseed oil, after 4.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"linseed oil, after 8.0 h at 70 C",adhesive or coating,1
-drying_oils_uva,infrared,"linseed oil, liquid",adhesive or coating,1
 drying_oils_uva,infrared,"poppyseed oil, after 1.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"poppyseed oil, after 16.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"poppyseed oil, after 2.0 h at 70 C",adhesive or coating,1
@@ -1973,7 +2160,6 @@ drying_oils_uva,infrared,"poppyseed oil, after 4.0 h at 70 C",adhesive or coatin
 drying_oils_uva,infrared,"poppyseed oil, after 48.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"poppyseed oil, after 66.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"poppyseed oil, after 8.0 h at 70 C",adhesive or coating,1
-drying_oils_uva,infrared,"poppyseed oil, liquid",adhesive or coating,1
 drying_oils_uva,infrared,"safflower oil, after 1.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"safflower oil, after 16.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"safflower oil, after 2.0 h at 70 C",adhesive or coating,1
@@ -1982,7 +2168,6 @@ drying_oils_uva,infrared,"safflower oil, after 4.0 h at 70 C",adhesive or coatin
 drying_oils_uva,infrared,"safflower oil, after 48.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"safflower oil, after 63.5 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"safflower oil, after 8.0 h at 70 C",adhesive or coating,1
-drying_oils_uva,infrared,"safflower oil, liquid",adhesive or coating,1
 drying_oils_uva,infrared,"stand oil, after 1.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"stand oil, after 16.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"stand oil, after 2.0 h at 70 C",adhesive or coating,1
@@ -1999,7 +2184,9 @@ drying_oils_uva,infrared,"walnut oil, after 24.0 h at 70 C",adhesive or coating,
 drying_oils_uva,infrared,"walnut oil, after 25.7 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"walnut oil, after 4.0 h at 70 C",adhesive or coating,1
 drying_oils_uva,infrared,"walnut oil, after 8.0 h at 70 C",adhesive or coating,1
-drying_oils_uva,infrared,"walnut oil, liquid",adhesive or coating,1
+dental_adhesive_ubq,infrared,"methacrylate dental adhesive Clearfil Universal Bond Quick 2, uncured",adhesive or coating,1
+dental_adhesive_ubq,infrared,"methacrylate dental adhesive Clearfil Universal Bond Quick, uncured",adhesive or coating,1
+dental_adhesive_ubq,infrared,"methacrylate dental adhesive Scotchbond Universal, uncured",adhesive or coating,1
 curtin_filaments,infrared,"PETG filament, Silver, Bambu-Lab",polymer,1
 curtin_filaments,infrared,"PETG filament, Transparent, Bambu-Lab",polymer,1
 curtin_filaments,infrared,"PETG-CF filament, Black, Bambu-Lab",polymer,1
@@ -2012,6 +2199,59 @@ curtin_filaments,infrared,"PLA-Marble filament, White, X3D",polymer,1
 curtin_filaments,infrared,"PLA-Tough filament, Silver, Bambu-Lab",polymer,1
 curtin_filaments,infrared,"PLA-Wood filament, Brown, X3D",polymer,1
 curtin_filaments,infrared,"PLA-Wood filament, Brown, eSUN",polymer,1
+cspbbr3_tum_raman,raman,CsSrBr3 crystal at 180 K,crystalline,1
+cspbbr3_tum_raman,raman,CsSrBr3 crystal at 280 K,crystalline,1
+cspbbr3_tum_raman,raman,CsSrBr3 crystal at 380 K,crystalline,1
+cspbbr3_tum_raman,raman,CsSrBr3 crystal at 480 K,crystalline,1
+cspbbr3_tum_raman,raman,CsSrBr3 crystal at 580 K,crystalline,1
+cspbbr3_tum_raman,raman,CsSrBr3 crystal at 80 K,crystalline,1
+cspbbr3_cells_bath,xrd,"CsPbBr3 in a carbon solar cell, annealed at 100 °C",crystalline,1
+cspbbr3_cells_bath,xrd,"CsPbBr3 in a carbon solar cell, annealed at 200 °C",crystalline,1
+cspbbr3_cells_bath,xrd,"CsPbBr3 in a carbon solar cell, annealed at 300 °C",crystalline,1
+csiro_mir,infrared,aegirine with other minerals,unmapped,1
+csiro_mir,infrared,augite with other minerals,unmapped,1
+csiro_mir,infrared,enstatite with other minerals,unmapped,1
+csiro_mir,infrared,hectorite with other minerals,unmapped,1
+csiro_mir,infrared,hedenbergite with other minerals,unmapped,1
+csiro_mir,infrared,meionite with other minerals,unmapped,1
+csiro_mir,infrared,nontronite with other minerals,unmapped,1
+csiro_mir,infrared,omphacite with other minerals,unmapped,1
+csiro_mir,infrared,orthoferrosilite with other minerals,unmapped,1
+csiro_mir,infrared,pyroxene with other minerals,unmapped,1
+csiro_mir,infrared,quartz with other minerals,unmapped,1
+csiro_mir,infrared,serpentine with other minerals,unmapped,1
+csiro_mir,infrared,sillimanite with other minerals,unmapped,1
+csiro_mir,infrared,staurolite with quartz,unmapped,1
+clay_activation_bath,tga,Bengaluru natural soil,soil or rock mixture,1
+clay_activation_bath,tga,Bengaluru synthetic soil,soil or rock mixture,1
+clay_activation_bath,tga,Bengaluru-nat-act,inorganic,1
+clay_activation_bath,tga,Bengaluru-syn-act,inorganic,1
+clay_activation_bath,tga,Bent-1Na:Al,inorganic,1
+clay_activation_bath,tga,Bristol natural soil,soil or rock mixture,1
+clay_activation_bath,tga,Bristol synthetic soil,soil or rock mixture,1
+clay_activation_bath,tga,Bristol-nat-act,inorganic,1
+clay_activation_bath,tga,Bristol-syn-act,inorganic,1
+clay_activation_bath,tga,ILL-0.25Na:Al,inorganic,1
+clay_activation_bath,tga,ILL-0.5Na:Al,inorganic,1
+clay_activation_bath,tga,ILL-0.75Na:Al,inorganic,1
+clay_activation_bath,tga,Kao-0.25Na:Al,inorganic,1
+clay_activation_bath,tga,Kao-0.5Na:Al,inorganic,1
+clay_activation_bath,tga,Kao-0.75Na:Al,inorganic,1
+clay_activation_bath,tga,Kao-1.25Na:Al,inorganic,1
+clay_activation_bath,tga,Kao-1.5Na:Al,inorganic,1
+clay_activation_bath,tga,Kao-1Na:Al,inorganic,1
+clay_activation_bath,tga,Khartoum natural soil,soil or rock mixture,1
+clay_activation_bath,tga,Khartoum synthetic soil,soil or rock mixture,1
+clay_activation_bath,tga,Khartoum-nat-act,inorganic,1
+clay_activation_bath,tga,Khartoum-nat-act10M,inorganic,1
+clay_activation_bath,tga,Khartoum-syn-act,inorganic,1
+clay_activation_bath,tga,Khartoum-syn-act10M,inorganic,1
+clay_activation_bath,tga,Mont-0.25Na:Al,inorganic,1
+clay_activation_bath,tga,Mont-0.5Na:Al,inorganic,1
+clay_activation_bath,tga,Mont-0.75Na:Al,inorganic,1
+clay_activation_bath,tga,Mont-1.25Na:Al,inorganic,1
+clay_activation_bath,tga,Mont-1.5Na:Al,inorganic,1
+clay_activation_bath,tga,Mont-1Na:Al,inorganic,1
 cer_zrc_tud,raman,"oxide scale, 1000C_1500s",unmapped,1
 cer_zrc_tud,raman,"oxide scale, 600C_1500s",unmapped,1
 cer_zrc_tud,raman,"oxide scale, 700C_1500s",unmapped,1
@@ -2031,6 +2271,7 @@ cer_knn_ferrite,infrared,composite of potassium sodium niobate and nickel zinc f
 cer_knn_ferrite,xrd,composite of potassium sodium niobate and nickel zinc ferrite 80KNN-20NZF,unmapped,1
 cer_knn_ferrite,xrd,composite of potassium sodium niobate and nickel zinc ferrite 90KNN-10NZF,unmapped,1
 cer_ceria_nanoshape,raman,"CeO2 ceria nanoparticles, shape B",crystalline,1
+cement_bi2o3_zut,tga,"Portland cement paste with 10 % bismuth and gadolinium oxide, 28 days",inorganic,1
 cem_isotopic_csic,xrd,"tricalcium silicate and slag glass blend, anhydrous, with internal standard",unmapped,1
 cem_cash_corundum,xrd,mixture of alumina (corundum) 10 % with a calcium silicate hydrate rich sample,unmapped,1
 cem_cash_corundum,xrd,mixture of alumina (corundum) 15 % with a calcium silicate hydrate rich sample,unmapped,1
@@ -2046,8 +2287,33 @@ cem_cash_corundum,xrd,mixture of alumina (corundum) 80.2 % with a calcium silica
 cem_cash_corundum,xrd,mixture of alumina (corundum) 90.0 % with a calcium silicate hydrate rich sample,unmapped,1
 cellulose_ma,infrared,MA,liquid,1
 cellulose_ma,tga,MA,liquid,1
-blop,infrared,Cornstarch,unmapped,1
-blop,raman,Cornstarch,unmapped,1
+brick_clay_dtu,tga,sewage sludge ash SSA-P1-ED,inorganic,1
+brick_clay_dtu,tga,sewage sludge ash SSA-P1-Raw,inorganic,1
+brick_clay_dtu,tga,sewage sludge ash SSA-P2-A2P,inorganic,1
+brick_clay_dtu,tga,sewage sludge ash SSA-P2-ED,inorganic,1
+brick_clay_dtu,tga,sewage sludge ash SSA-P2-Raw,inorganic,1
+bnt_bt_novisad,raman,bismuth sodium titanate with 10 % barium titanate,crystalline,1
+bnt_bt_novisad,raman,bismuth sodium titanate with 6 % barium titanate,crystalline,1
+bnt_bt_novisad,raman,bismuth sodium titanate with 8 % barium titanate,crystalline,1
+bivo4_rgo_sathyabama,xrd,bismuth oxide,crystalline,1
+bivo4_rgo_sathyabama,xrd,bismuth vanadate with reduced graphene oxide,crystalline,1
+biochar_hilber,tga,WR-Plastic-Feedstock,unmapped,1
+biochar_hilber,tga,WR-feedstock,unmapped,1
+bio_ramanbiolib,raman,cellulose,biological molecule,1
+bio_opuntia,infrared,prickly pear cellulose,biological material,1
+bio_opuntia,infrared,"prickly pear cladode, untreated",biological material,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha (sheet kontrola A 1),polymer,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha (sheet kontrola B 0),polymer,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet 105 A 0),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet 105 A 1),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet 105 B 0),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet 105 B 2),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet 25 B 0),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet 25 B 1),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet L A 0),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet L A 1),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet L B 0),composite,1
+bc_hap_gdansk,infrared,bacterial cellulose from kombucha with hydroxyapatite (sheet L B 1),composite,1
 batt_v2o5_mo,xrd,"V2O5 cathode with Mo, V1p4Mo0p6O5",crystalline,1
 batt_recycling_tud,xrd,"battery mass, black mass from spent LiFePO4 cells",unmapped,1
 batt_recycling_tud,xrd,"leaching residue, spent batteries",unmapped,1
@@ -2080,3 +2346,4 @@ asr_ftir,infrared,THERMOE,unmapped,1
 asr_ftir,infrared,TYGON_PS,unmapped,1
 asr_ftir,infrared,UI,unmapped,1
 adh_dicy_epoxy,infrared,phthalic anhydride,organic compound,1
+aafc_hebei,xrd,calcined coal gangue,inorganic,1

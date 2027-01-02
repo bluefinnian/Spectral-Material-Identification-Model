@@ -1,337 +1,345 @@
 record_id,part,group,source_id,instrument,sample_id,material_label,new_source
-fe_sulfates_sdu:4e29f22d8bbc82f8d9dc,train,fe_sulfates_sdu,fe_sulfates_sdu,VNIR (Shandong University),fe_sulfates_sdu/FeSO4-4H2O,other crystalline,True
-fe_sulfates_sdu:8dd661207cf97143dc0d,train,fe_sulfates_sdu,fe_sulfates_sdu,VNIR (Shandong University),fe_sulfates_sdu/FeSO4-7H2O,other crystalline,True
-fe_sulfates_sdu:00dad808e50f981ce058,train,fe_sulfates_sdu,fe_sulfates_sdu,VNIR (Shandong University),fe_sulfates_sdu/FeSO4-H2O,other crystalline,True
-mars_salts:cf5737da2dcdec973180,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Basalt_Hawaii_<25,other crystalline,True
-mars_salts:be4a184e47e15ba82272,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Hematite_<25,iron oxide,True
-mars_salts:7b92d3f819f420af9aa3,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Gypsum_<25,other crystalline,True
-mars_salts:4ef1159d71dad55181d9,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Non_Nau1_<25,other crystalline,True
-mars_salts:0487d1df01a8f6f3e6db,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Magnesite <25,other crystalline,True
-mars_salts:11af6d94f077b62e6854,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Basalt_Hawaii_25-63,other crystalline,True
-mars_salts:b7b7368f2d45312bddfc,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Hematite_25-63,iron oxide,True
-mars_salts:4e535bafc57f8712a1db,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Gypsum_25-63,other crystalline,True
-mars_salts:ff262e3c919b41a52f27,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Non_Nau1_25-63,other crystalline,True
-mars_salts:a299d47bad4c0b07ad5d,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Magnesite 25-63,other crystalline,True
-mars_salts:1d406fa5ee0aa206f479,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Basalt_Hawaii_63-180,other crystalline,True
-mars_salts:7256e3f24cd18e602f47,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Hematite_63-180,iron oxide,True
-mars_salts:229d94ca85fc23932ff6,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Gypsum_63-180,other crystalline,True
-mars_salts:62927eb1b0bedf815d90,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Non_Nau1_63-180,other crystalline,True
-mars_salts:9cfc6acaccb8cd831c5d,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Butlerite 639,other crystalline,True
-mars_salts:d3a76dba348ee4d615a0,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Ferricopiapite 168257,other crystalline,True
-mars_salts:215b31267dc7d3ecb9b6,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Metasideronatrite VZO111,other crystalline,True
-mars_salts:512e50245af6794c888c,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Botryogen ML-S87,other crystalline,True
-mars_salts:87b3dc9fa88ce91f692c,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Rhomboclase ML-S85,other crystalline,True
-pigments_granada:ca4638990cc5eb4abfcd,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:f0415fdb8c92ddb8140c,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:b9bc2350f67fbfc8dba4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:c697009503b8e1920f3d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:1e8d5b5e0886fee8961a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with gum arabic on paper,pigment or paint,True
-pigments_granada:a8610cb2319e1c5648e7,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with gum arabic on paper,pigment or paint,True
-pigments_granada:6f6b980f91f6a2720f5e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:3d9d31b67b5b92cacdc8,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:6f520805b45d1cba5c99,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on paper,pigment or paint,True
-pigments_granada:64af0c513f5c10d9a7de,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on paper,pigment or paint,True
-pigments_granada:fbc3ab05e10b8e8264b7,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:6b8fff5719a3cfc801f5,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:c81d8afb418d40854ea4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with gum arabic on paper,pigment or paint,True
-pigments_granada:4a056185376d9cfdb78c,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with gum arabic on paper,pigment or paint,True
-pigments_granada:cd4ea19915499bc41b6d,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:1be7fc983f9e2e7323e2,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:b4a6164bd1f2b92f0a2b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with gum arabic on paper,pigment or paint,True
-pigments_granada:6ef0ae3be204046e4e70,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with gum arabic on paper,pigment or paint,True
-pigments_granada:05a83c65aee5585f0da8,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:4f6e18337b3e058f90bb,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:76e4f9f22534aed7224e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on paper,pigment or paint,True
-pigments_granada:07363f9de7385769e637,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on paper,pigment or paint,True
-pigments_granada:9ea39f0d826d4f73f4ed,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:b036fe51bcc1b99a3c89,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:48148915170a428d9e13,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with gum arabic on paper,pigment or paint,True
-pigments_granada:59a8436a51391e8fccbe,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with gum arabic on paper,pigment or paint,True
-pigments_granada:8ca1ecc8f917b6931f9e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:7174031a4133a361805c,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:5aff17f283b1ee1ed02a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with gum arabic on paper,pigment or paint,True
-pigments_granada:03b826fa5b5caecd058d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with gum arabic on paper,pigment or paint,True
-pigments_granada:73fc27fbbd6ecca29eed,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:e801ebe40f6902b7896d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:90c8ed337a82e35ff7fc,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with gum arabic on paper,pigment or paint,True
-pigments_granada:5ea9933c0ef214749958,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with gum arabic on paper,pigment or paint,True
-pigments_granada:a1e52dc8289373895ea3,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:451fc65d3a215d093ac6,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:b4c59db05409f0953384,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on paper,pigment or paint,True
-pigments_granada:a1560b1683becddfe158,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on paper,pigment or paint,True
-pigments_granada:5feba213a495b445f9e7,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:260237558bd7b908812e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:d9faadd1b6a0391ab2b2,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with gum arabic on paper,pigment or paint,True
-pigments_granada:797800c50d1291070852,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with gum arabic on paper,pigment or paint,True
-pigments_granada:0e26af7f34bce84f58e8,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:c28d6a8b2c0defa869ee,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:4e7d8cc6acf118a1c2b5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with gum arabic on paper,pigment or paint,True
-pigments_granada:11ee5640d4cbe28453ea,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with gum arabic on paper,pigment or paint,True
-pigments_granada:1afffae8f0bb54cb1435,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:af0d48a1d250df75f955,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:9d10cdf2d085be7371fc,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on paper,pigment or paint,True
-pigments_granada:79c6937fab4ea2d73d7f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on paper,pigment or paint,True
-pigments_granada:6d8326145ea7c212a51e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:7141dcce1e467fce94cf,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:dba246ec49d6572d5632,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on paper,pigment or paint,True
-pigments_granada:b5545e273bc80c4556ad,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on paper,pigment or paint,True
-pigments_granada:0184a229b3a28e96ff6e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:618017e5575b19be2fe2,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:9ab58ca517a41936bab8,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on paper,pigment or paint,True
-pigments_granada:cf121b78492007f03ba4,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on paper,pigment or paint,True
-pigments_granada:0d409f29461680155c2c,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:409ad0751fc94ce37457,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:ecb1e89222794e43e89a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:bb38ef73510229ebe4f4,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:9a5815c980dbbd234486,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:5d581eeeded075c2440d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:cdcdafbdb9454101726f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:5461cac99651b922c097,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:58f86ad169b42dd5c378,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:2e02404d210a33e02dbf,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:601687e9c59f47611505,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:3bf3b384bcb383943b6b,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on paper,pigment or paint,True
-pigments_granada:6ba01905d48acd526b40,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:9fd3a0c2dd6c4f929c31,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:60d275921eb10dd1248e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on paper,pigment or paint,True
-pigments_granada:71b93aff3f02e387f41d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on paper,pigment or paint,True
-pigments_granada:5d347ed4c7769fbab1bf,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:772c2b483e53575b3f31,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:d9e15a35c71745c7552d,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with egg glair on paper,pigment or paint,True
-pigments_granada:99b5c206d616b6dae27f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with egg glair on paper,pigment or paint,True
-pigments_granada:cf8ce6bd0d10ae38cb30,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with egg glair on parchment,pigment or paint,True
-pigments_granada:fdf0eb6aa1053870ab56,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with egg glair on parchment,pigment or paint,True
-pigments_granada:f19c2942b07b23deacd0,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on paper,pigment or paint,True
-pigments_granada:afe97e79ad6b4012bd55,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on paper,pigment or paint,True
-pigments_granada:3ef57bb4b8492196f929,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on parchment,pigment or paint,True
-pigments_granada:c779fc61337308dbddc8,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on parchment,pigment or paint,True
-pigments_granada:bd0e5f07f13bd1bb3300,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with egg glair on paper,pigment or paint,True
-pigments_granada:c0aa08318d12f17e5b63,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with egg glair on paper,pigment or paint,True
-pigments_granada:5c1de47fbf45320b4808,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with egg glair on parchment,pigment or paint,True
-pigments_granada:d1c8c756bf29e651e765,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with egg glair on parchment,pigment or paint,True
-pigments_granada:93039610ba2388d888d9,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with egg glair on paper,pigment or paint,True
-pigments_granada:f871504d58b7891c022e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with egg glair on paper,pigment or paint,True
-pigments_granada:6724eebcb72853e1e5b4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with egg glair on parchment,pigment or paint,True
-pigments_granada:fdf10bf7968e6e87b27f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with egg glair on parchment,pigment or paint,True
-pigments_granada:c7603c6d2297a3f0371a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with egg glair on paper,pigment or paint,True
-pigments_granada:ca9b64d0785e62b2cc0f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with egg glair on paper,pigment or paint,True
-pigments_granada:6bbdf7dc001d510490a6,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with egg glair on parchment,pigment or paint,True
-pigments_granada:efe75b2f8076ce44ad79,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with egg glair on parchment,pigment or paint,True
-pigments_granada:87e50325bcd1f3a71382,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with egg glair on paper,pigment or paint,True
-pigments_granada:264f3543b23c65a39f09,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with egg glair on paper,pigment or paint,True
-pigments_granada:77a0a27c1926be8b01f6,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with egg glair on parchment,pigment or paint,True
-pigments_granada:ce5ecb9f3faf46f7898f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with egg glair on parchment,pigment or paint,True
-pigments_granada:020b4622edec32425828,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with egg glair on paper,pigment or paint,True
-pigments_granada:ea143efbaf2629292fce,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with egg glair on paper,pigment or paint,True
-pigments_granada:43292c5d98f1dca6f6c5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with egg glair on parchment,pigment or paint,True
-pigments_granada:bdb72acf3ad4d4521573,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with egg glair on parchment,pigment or paint,True
-pigments_granada:ca399f15e12af9b3d1fd,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with egg glair on paper,pigment or paint,True
-pigments_granada:5d48d700534dd8be50f0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with egg glair on paper,pigment or paint,True
-pigments_granada:16acebec898ecbbe437d,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with egg glair on parchment,pigment or paint,True
-pigments_granada:d72468f235fdb8df72cb,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with egg glair on parchment,pigment or paint,True
-pigments_granada:ef245830c5be249bb922,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on paper,pigment or paint,True
-pigments_granada:0b34b8d067a08bd1dcdb,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on paper,pigment or paint,True
-pigments_granada:8c1d9732af6fa9a23cfa,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on parchment,pigment or paint,True
-pigments_granada:fca01e9dcb7d3f68a771,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on parchment,pigment or paint,True
-pigments_granada:c79e44d8bcbcf88f782b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with egg glair on paper,pigment or paint,True
-pigments_granada:369920c317f428f6d9ca,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with egg glair on paper,pigment or paint,True
-pigments_granada:d59ee4c770c8b235b524,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with egg glair on parchment,pigment or paint,True
-pigments_granada:dac14e93e7d9eff73882,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with egg glair on parchment,pigment or paint,True
-pigments_granada:b9ce836324466ccd351f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with egg glair on paper,pigment or paint,True
-pigments_granada:2a612e72f31bb9a10e94,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with egg glair on paper,pigment or paint,True
-pigments_granada:df6b340f7fb3c60120bb,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with egg glair on parchment,pigment or paint,True
-pigments_granada:916c8512914bc989a240,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with egg glair on parchment,pigment or paint,True
-pigments_granada:ee3766ea02f4eaae564b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on paper,pigment or paint,True
-pigments_granada:861c7ca571628d68e0a0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on paper,pigment or paint,True
-pigments_granada:00731c03220c951b6f9b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on parchment,pigment or paint,True
-pigments_granada:5c619f350828b354a9d6,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on parchment,pigment or paint,True
-pigments_granada:0f1131520c1a33f32260,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with egg glair on paper,pigment or paint,True
-pigments_granada:77d811559ee7d59d0da0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with egg glair on paper,pigment or paint,True
-pigments_granada:bc931d06900362e4de61,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with egg glair on parchment,pigment or paint,True
-pigments_granada:34465bb0193314030a62,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with egg glair on parchment,pigment or paint,True
-pigments_granada:7aeb18d9aa69ff5e5bc0,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on paper,pigment or paint,True
-pigments_granada:bb4fce4c860f8635bda5,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on paper,pigment or paint,True
-pigments_granada:14cbee1e3d6af1e24cd4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:a2e7225d9cfdb1442fc8,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:f28a2a9dedeb3d4d5b08,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on paper,pigment or paint,True
-pigments_granada:9b602d9a7652716c370e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on paper,pigment or paint,True
-pigments_granada:631daca3c37d788fe1f2,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:a9c198bf320f5eb88a84,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:f9cdef5e23b315638299,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on paper,pigment or paint,True
-pigments_granada:09b31cb26cffd57c8b66,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on paper,pigment or paint,True
-pigments_granada:cd73a3b189bda6bc0309,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:4225293086886b547ef2,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on parchment,pigment or paint,True
-pigments_granada:9b12bb51d07412b647c5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Carmine painted with gum arabic on paper,pigment or paint,True
-pigments_granada:6be261ade6dce6bb458d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Carmine painted with gum arabic on paper,pigment or paint,True
-pigments_granada:944670c42d8498326205,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Carmine painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:02f114040d42e3185029,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Carmine painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:0691e2e52b794fe870ff,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Gamboge painted with gum arabic on paper,pigment or paint,True
-pigments_granada:735364d91cb620bca161,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Gamboge painted with gum arabic on paper,pigment or paint,True
-pigments_granada:e5982eb5747113229979,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Gamboge painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:42ae73a7de9875c4fc2a,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Gamboge painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:d1eee476630358849076,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Indigo painted with gum arabic on paper,pigment or paint,True
-pigments_granada:5d45402c732829a688c4,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Indigo painted with gum arabic on paper,pigment or paint,True
-pigments_granada:d6a7ab5e375dfdda4122,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Indigo painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:e6b9be4d5ba994788704,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Indigo painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:09660470e349c750ea74,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on paper,pigment or paint,True
-pigments_granada:e40244fafd2609bf1685,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on paper,pigment or paint,True
-pigments_granada:f64a7473a6e60c2ef6b5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:290499da71a3db173067,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:9420aa0773a9482783d0,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Saffron painted with gum arabic on paper,pigment or paint,True
-pigments_granada:bc68244f590cd947ec00,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Saffron painted with gum arabic on paper,pigment or paint,True
-pigments_granada:0f4a20dfd79c832d633f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Saffron painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:a023a26f33a16da7bd92,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Saffron painted with gum arabic on parchment,pigment or paint,True
-pigments_granada:cf2762799355bb05d8e5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Buckthorn on paper,pigment or paint,True
-pigments_granada:ecf2843c708bebb06d6a,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Buckthorn on paper,pigment or paint,True
-pigments_granada:b9bf6238bb06ed7ebb1f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Buckthorn on parchment,pigment or paint,True
-pigments_granada:2377d475c1bad6c9ac3e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Buckthorn on parchment,pigment or paint,True
-pyroxene_relab:2e9326953badbcd537d9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-AWB-169-A,other crystalline,True
-pyroxene_relab:205394af88b6ac049835,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-122-A,other crystalline,True
-pyroxene_relab:b56a0999f67109545b79,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-128-A,other crystalline,True
-pyroxene_relab:764c763a68aa2819eae2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-131-A,other crystalline,True
-pyroxene_relab:a8d30329f6be71b9ca08,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-132-A,other crystalline,True
-pyroxene_relab:c2d9684f8515b926afb1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-118-A,other crystalline,True
-pyroxene_relab:60bd47ddf59d8b0d5f49,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-120-A,other crystalline,True
-pyroxene_relab:839e206d6450428cd0e0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-121-A,other crystalline,True
-pyroxene_relab:7688fa02c9c04d447ecc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-122-A,other crystalline,True
-pyroxene_relab:975bf65aa65f33453fc1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-122-C,other crystalline,True
-pyroxene_relab:a63696115b0ca04336e5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-125-A,other crystalline,True
-pyroxene_relab:6d53330cab48619ef18b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-128-A,other crystalline,True
-pyroxene_relab:ee4a30d705b96f01a8c9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/JB-JLB-235,other crystalline,True
-pyroxene_relab:8cd7f522b466fc2fa679,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/JB-JLB-236,other crystalline,True
-pyroxene_relab:da2e05558fd100be5f72,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/SR-JFM-040-A,other crystalline,True
-pyroxene_relab:55c88563a02674d78fb3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/SR-JFM-042-A,other crystalline,True
-pyroxene_relab:7f18cc2882c571505536,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/PE-CMP-011,other crystalline,True
-pyroxene_relab:324adb57556101b73d97,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/PX-DWS-011,other crystalline,True
-pyroxene_relab:2bcc591b274678657826,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-001,other crystalline,True
-pyroxene_relab:038d8b49bb108f9a49a0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-002,other crystalline,True
-pyroxene_relab:63b275ded958dc94c0cf,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003-A,other crystalline,True
-pyroxene_relab:1d75575db2f63832ab7c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-004,other crystalline,True
-pyroxene_relab:e4311dcb16b868f0d28c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-009-A,other crystalline,True
-pyroxene_relab:224dc254463b45982cc3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-011-A,other crystalline,True
-pyroxene_relab:ea4e0b49d73570d22d6c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-022-A,other crystalline,True
-pyroxene_relab:e91e73a9a3a6ece779aa,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-023-A,other crystalline,True
-pyroxene_relab:0506e0fabfda4aa0b956,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-024-A,other crystalline,True
-pyroxene_relab:20b0c3787cf387df11f9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-025-A,other crystalline,True
-pyroxene_relab:c51225df5649ee0adb75,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-028-A,other crystalline,True
-pyroxene_relab:14f31209b6231c4032f0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-033-A,other crystalline,True
-pyroxene_relab:067795bcb6cf149ff287,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-036-A,other crystalline,True
-pyroxene_relab:a42eb57b50c1c6a05c80,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-037-A,other crystalline,True
-pyroxene_relab:75084f7691bc6f5a72f4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-039-A,other crystalline,True
-pyroxene_relab:6f60a6e6014fda49bd11,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-043-A,other crystalline,True
-pyroxene_relab:8eaebba6cdba5a93fe1f,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-050-A,other crystalline,True
-pyroxene_relab:307cc4ae15992ed4ca56,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-053-A,other crystalline,True
-pyroxene_relab:2fc0635198583cacd1e1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-054-A,other crystalline,True
-pyroxene_relab:2a9340e728ebc6e3791a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-055-A,other crystalline,True
-pyroxene_relab:aa2682bba33f35c17416,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-056-A,other crystalline,True
-pyroxene_relab:94f3f71e34e094ac6c06,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-057-A,other crystalline,True
-pyroxene_relab:e624fd46091d2c7c2c5f,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-058-A,other crystalline,True
-pyroxene_relab:b4479caf45d5dd1267f9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-061-A,other crystalline,True
-pyroxene_relab:be1b8d3c654393049d03,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-064-A,other crystalline,True
-pyroxene_relab:b273997faaf293043e48,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-065-A,other crystalline,True
-pyroxene_relab:dc1132bfd3383e9b97a8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-066-A,other crystalline,True
-pyroxene_relab:befa4980ca77734ca596,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-067-A,other crystalline,True
-pyroxene_relab:5d9d72045b2c6afa6edd,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-068-A,other crystalline,True
-pyroxene_relab:4e25c725fe6f61b3cd30,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-069-A,other crystalline,True
-pyroxene_relab:35426cd790175e60b4d6,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-070-A,other crystalline,True
-pyroxene_relab:a2ced3b09bc76e14f4e4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-071-A,other crystalline,True
-pyroxene_relab:e481d6d7d68ae8755d2b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-073-A,other crystalline,True
-pyroxene_relab:8c62b090a483e5dfc824,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-074-A,other crystalline,True
-pyroxene_relab:89909340858eae43c5bf,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-075-A,other crystalline,True
-pyroxene_relab:8e3cbfaa59e1617f96d5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-076-A,other crystalline,True
-pyroxene_relab:ea8d704f1d354dc35b0b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-077-A,other crystalline,True
-pyroxene_relab:632e6b692299c0d0c88e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-079-A,other crystalline,True
-pyroxene_relab:06fea06a542b86a8ece3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-082-A,other crystalline,True
-pyroxene_relab:283be3692d168aa0b88e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-083-A,other crystalline,True
-pyroxene_relab:8014af388d07d5825b7e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-085-A,other crystalline,True
-pyroxene_relab:d00b64793961727f5c7b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-087-A,other crystalline,True
-pyroxene_relab:5a3b5a17519b8d777ba8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-088-A,other crystalline,True
-pyroxene_relab:22b20415295254baa429,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-001,other crystalline,True
-pyroxene_relab:1310e198be14d2bc374a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-002,other crystalline,True
-pyroxene_relab:55daa0b97f2cda891a89,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003,other crystalline,True
-pyroxene_relab:a592937cd358680ee906,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-004,other crystalline,True
-pyroxene_relab:449f348e58e2dac22b2d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-009,other crystalline,True
-pyroxene_relab:e9ef3a5883f05c4359cc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-011,other crystalline,True
-pyroxene_relab:7f4a0233afd16fc878dc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-021-A,other crystalline,True
-pyroxene_relab:ffed30a8f25209337633,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-023-A,other crystalline,True
-pyroxene_relab:a3aafce0e38175a67e1c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-024-A,other crystalline,True
-pyroxene_relab:4ea3d09e064cf1d32bfa,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-025-A,other crystalline,True
-pyroxene_relab:fd7b48aaf7215e6e9362,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-028-A,other crystalline,True
-pyroxene_relab:240d518e5085255188e4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-033-A,other crystalline,True
-pyroxene_relab:c53398c22f877881f6e5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-036-A,other crystalline,True
-pyroxene_relab:0a7d734a2d624daa5705,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-037-A,other crystalline,True
-pyroxene_relab:0831afac5284b2eb8c73,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-039-A,other crystalline,True
-pyroxene_relab:2546d19e90e7bcea608a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-043-A,other crystalline,True
-pyroxene_relab:638bdea864fed3e8f4c9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-050-A,other crystalline,True
-pyroxene_relab:3d06b6fc774266354ecc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-051-A,other crystalline,True
-pyroxene_relab:fb5036ab1fcfcd1eb75b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-053-A,other crystalline,True
-pyroxene_relab:6a3c3ae63c3faceeb1e4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-054-A,other crystalline,True
-pyroxene_relab:910614cf332484f6617a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-055-A,other crystalline,True
-pyroxene_relab:cdc59a81c26703f8a448,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-056-A,other crystalline,True
-pyroxene_relab:1ef2101ce3f12ec2acf8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-057-A,other crystalline,True
-pyroxene_relab:7e9e85a05f1470c213d0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-058-A,other crystalline,True
-pyroxene_relab:db2b9b608f909388858e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-061-A,other crystalline,True
-pyroxene_relab:5fc7978a3ceb54240c2b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-064-A,other crystalline,True
-pyroxene_relab:a58ba092f07dff8005ae,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-065-A,other crystalline,True
-pyroxene_relab:add505541e9f2dd7fdf1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-066-A,other crystalline,True
-pyroxene_relab:e5164a749396813fd74c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-067-A,other crystalline,True
-pyroxene_relab:f3043eda2b3489b25450,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-068-A,other crystalline,True
-pyroxene_relab:15aa534ef85fe13ee7b7,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-070-A,other crystalline,True
-pyroxene_relab:3dbf37d01d6b05aec41b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-071-A,other crystalline,True
-pyroxene_relab:58fb2e8d0a60e5682ab3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-073-A,other crystalline,True
-pyroxene_relab:33a12d600d0d37914d14,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-074-A,other crystalline,True
-pyroxene_relab:852a22fe66ec2067780c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-075-A,other crystalline,True
-pyroxene_relab:211d45462dba699cb824,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-076-A,other crystalline,True
-pyroxene_relab:37c581caedca6b66ce74,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-077-A,other crystalline,True
-pyroxene_relab:1ca7174220f9144dadc2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-079-A,other crystalline,True
-pyroxene_relab:7c3d9a291391ba42f681,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-082-A,other crystalline,True
-pyroxene_relab:2854ce569b8f6908d07f,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-083-A,other crystalline,True
-pyroxene_relab:9b53b1bb0e34d565cbc3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-085-A,other crystalline,True
-pyroxene_relab:c8ec4921aa3f5601f155,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-087-A,other crystalline,True
-pyroxene_relab:099d6f51e68ac5394102,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-088-A,other crystalline,True
-pyroxene_relab:76a8d242543a2dbf69c4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-001,other crystalline,True
-pyroxene_relab:bc7a9a1b8039a3e7eb72,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-002,other crystalline,True
-pyroxene_relab:5e4ac54432e406a1005e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003,other crystalline,True
-pyroxene_relab:69b418c473f6f9410720,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003,other crystalline,True
-pyroxene_relab:fefb07a303a1592817d6,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-009,other crystalline,True
-pyroxene_relab:d403b36323498a7b951d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-011,other crystalline,True
-pyroxene_relab:c7cf28a1fabd76d87ed2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-021-A,other crystalline,True
-pyroxene_relab:e0d992df7be7e05a8294,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-023-A,other crystalline,True
-pyroxene_relab:0ad659f42bdb05488c02,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-024-A,other crystalline,True
-pyroxene_relab:f832b8a3ddaa33f8676d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-025-A,other crystalline,True
-pyroxene_relab:b5175aa9edb934064f4a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-028-A,other crystalline,True
-pyroxene_relab:eab71f1c8e708ee4e32a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-033-A,other crystalline,True
-pyroxene_relab:979ddd543021d642bb01,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-036-A,other crystalline,True
-pyroxene_relab:cf364eb932825fcac727,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-037-A,other crystalline,True
-pyroxene_relab:659e89e6511210e025c4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-039-A,other crystalline,True
-pyroxene_relab:c52c8b7c1e08d3cbaead,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-043-A,other crystalline,True
-pyroxene_relab:cbdd6959bcc638bc5908,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-050-A,other crystalline,True
-pyroxene_relab:eee2c1ad950576776b82,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-051-A,other crystalline,True
-pyroxene_relab:a0c97cacce2155dfca15,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-053-A,other crystalline,True
-pyroxene_relab:2be71736fa1af9faa01a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-054-A,other crystalline,True
-pyroxene_relab:8a26a2745579324949ed,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-055-A,other crystalline,True
-pyroxene_relab:0fca443b68c14ea48001,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-056-A,other crystalline,True
-pyroxene_relab:0f05e68a46b376017696,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-057-A,other crystalline,True
-pyroxene_relab:1458cb11669ee49d7e5d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-058-A,other crystalline,True
-pyroxene_relab:b6996861ec8f58a6f512,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-061-A,other crystalline,True
-pyroxene_relab:9cc5babc915ff28d3d0a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-064-A,other crystalline,True
-pyroxene_relab:f289834bfdf5e238989c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-065-A,other crystalline,True
-pyroxene_relab:0d8b29838bdc034dd48e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-066-A,other crystalline,True
-pyroxene_relab:31f2a8929631976ae1c9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-067-A,other crystalline,True
-pyroxene_relab:9e55eb2abb6ee1ae0696,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-068-A,other crystalline,True
-pyroxene_relab:d2dfc320b0912ee1daa8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-070-A,other crystalline,True
-pyroxene_relab:5db009aa34442cf3ad5b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-071-A,other crystalline,True
-pyroxene_relab:736317a268df95573d57,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-073-A,other crystalline,True
-pyroxene_relab:1df1fdc70754db0d7d78,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-074-A,other crystalline,True
-pyroxene_relab:c42976613bf0f34b8ddb,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-075-A,other crystalline,True
-pyroxene_relab:60d875297e1cc7efaeb5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-076-A,other crystalline,True
-pyroxene_relab:f31f5af94b63c1a86b31,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-077-A,other crystalline,True
-pyroxene_relab:0a9052ea684448b8c524,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-079-A,other crystalline,True
-pyroxene_relab:e7630224352ed261f3ee,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-082-A,other crystalline,True
-pyroxene_relab:876d1c0fb0f3ea577ebd,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-083-A,other crystalline,True
-pyroxene_relab:e6d0aa7d34552186ff34,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-085-A,other crystalline,True
-pyroxene_relab:572b508d2e3967497566,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-087-A,other crystalline,True
-pyroxene_relab:a36aaef10c748ff39ef2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-088-A,other crystalline,True
+fe_sulfates_sdu:4e29f22d8bbc82f8d9dc,train,fe_sulfates_sdu,fe_sulfates_sdu,VNIR (Shandong University),fe_sulfates_sdu/FeSO4-4H2O,other crystalline,False
+fe_sulfates_sdu:8dd661207cf97143dc0d,train,fe_sulfates_sdu,fe_sulfates_sdu,VNIR (Shandong University),fe_sulfates_sdu/FeSO4-7H2O,other crystalline,False
+fe_sulfates_sdu:00dad808e50f981ce058,train,fe_sulfates_sdu,fe_sulfates_sdu,VNIR (Shandong University),fe_sulfates_sdu/FeSO4-H2O,other crystalline,False
+mars_salts:cf5737da2dcdec973180,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Basalt_Hawaii_<25,other crystalline,False
+mars_salts:be4a184e47e15ba82272,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Hematite_<25,iron oxide,False
+mars_salts:7b92d3f819f420af9aa3,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Gypsum_<25,gypsum,False
+mars_salts:4ef1159d71dad55181d9,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Non_Nau1_<25,other crystalline,False
+mars_salts:0487d1df01a8f6f3e6db,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Magnesite <25,other crystalline,False
+mars_salts:11af6d94f077b62e6854,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Basalt_Hawaii_25-63,other crystalline,False
+mars_salts:b7b7368f2d45312bddfc,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Hematite_25-63,iron oxide,False
+mars_salts:4e535bafc57f8712a1db,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Gypsum_25-63,gypsum,False
+mars_salts:ff262e3c919b41a52f27,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Non_Nau1_25-63,other crystalline,False
+mars_salts:a299d47bad4c0b07ad5d,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Magnesite 25-63,other crystalline,False
+mars_salts:1d406fa5ee0aa206f479,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Basalt_Hawaii_63-180,other crystalline,False
+mars_salts:7256e3f24cd18e602f47,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Hematite_63-180,iron oxide,False
+mars_salts:229d94ca85fc23932ff6,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Gypsum_63-180,gypsum,False
+mars_salts:62927eb1b0bedf815d90,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Non_Nau1_63-180,other crystalline,False
+mars_salts:9cfc6acaccb8cd831c5d,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Butlerite 639,other crystalline,False
+mars_salts:d3a76dba348ee4d615a0,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Ferricopiapite 168257,other crystalline,False
+mars_salts:215b31267dc7d3ecb9b6,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Metasideronatrite VZO111,other crystalline,False
+mars_salts:512e50245af6794c888c,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Botryogen ML-S87,other crystalline,False
+mars_salts:87b3dc9fa88ce91f692c,validation,mars_salts,mars_salts,"reflectance, 350 to 2500 nm",mars_salts/Rhomboclase ML-S85,other crystalline,False
+pigments_granada:ca4638990cc5eb4abfcd,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:f0415fdb8c92ddb8140c,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:b9bc2350f67fbfc8dba4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:c697009503b8e1920f3d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:1e8d5b5e0886fee8961a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with gum arabic on paper,pigment or paint,False
+pigments_granada:a8610cb2319e1c5648e7,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with gum arabic on paper,pigment or paint,False
+pigments_granada:6f6b980f91f6a2720f5e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:3d9d31b67b5b92cacdc8,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:6f520805b45d1cba5c99,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on paper,pigment or paint,False
+pigments_granada:64af0c513f5c10d9a7de,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on paper,pigment or paint,False
+pigments_granada:fbc3ab05e10b8e8264b7,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:6b8fff5719a3cfc801f5,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:c81d8afb418d40854ea4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with gum arabic on paper,pigment or paint,False
+pigments_granada:4a056185376d9cfdb78c,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with gum arabic on paper,pigment or paint,False
+pigments_granada:cd4ea19915499bc41b6d,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:1be7fc983f9e2e7323e2,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:b4a6164bd1f2b92f0a2b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with gum arabic on paper,pigment or paint,False
+pigments_granada:6ef0ae3be204046e4e70,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with gum arabic on paper,pigment or paint,False
+pigments_granada:05a83c65aee5585f0da8,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:4f6e18337b3e058f90bb,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:76e4f9f22534aed7224e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on paper,pigment or paint,False
+pigments_granada:07363f9de7385769e637,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on paper,pigment or paint,False
+pigments_granada:9ea39f0d826d4f73f4ed,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:b036fe51bcc1b99a3c89,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:48148915170a428d9e13,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with gum arabic on paper,pigment or paint,False
+pigments_granada:59a8436a51391e8fccbe,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with gum arabic on paper,pigment or paint,False
+pigments_granada:8ca1ecc8f917b6931f9e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:7174031a4133a361805c,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:5aff17f283b1ee1ed02a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with gum arabic on paper,pigment or paint,False
+pigments_granada:03b826fa5b5caecd058d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with gum arabic on paper,pigment or paint,False
+pigments_granada:73fc27fbbd6ecca29eed,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:e801ebe40f6902b7896d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:90c8ed337a82e35ff7fc,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with gum arabic on paper,pigment or paint,False
+pigments_granada:5ea9933c0ef214749958,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with gum arabic on paper,pigment or paint,False
+pigments_granada:a1e52dc8289373895ea3,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:451fc65d3a215d093ac6,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:b4c59db05409f0953384,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on paper,pigment or paint,False
+pigments_granada:a1560b1683becddfe158,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on paper,pigment or paint,False
+pigments_granada:5feba213a495b445f9e7,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:260237558bd7b908812e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:d9faadd1b6a0391ab2b2,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with gum arabic on paper,pigment or paint,False
+pigments_granada:797800c50d1291070852,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with gum arabic on paper,pigment or paint,False
+pigments_granada:0e26af7f34bce84f58e8,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:c28d6a8b2c0defa869ee,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:4e7d8cc6acf118a1c2b5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with gum arabic on paper,pigment or paint,False
+pigments_granada:11ee5640d4cbe28453ea,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with gum arabic on paper,pigment or paint,False
+pigments_granada:1afffae8f0bb54cb1435,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:af0d48a1d250df75f955,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:9d10cdf2d085be7371fc,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on paper,pigment or paint,False
+pigments_granada:79c6937fab4ea2d73d7f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on paper,pigment or paint,False
+pigments_granada:6d8326145ea7c212a51e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:7141dcce1e467fce94cf,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:dba246ec49d6572d5632,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on paper,pigment or paint,False
+pigments_granada:b5545e273bc80c4556ad,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on paper,pigment or paint,False
+pigments_granada:0184a229b3a28e96ff6e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:618017e5575b19be2fe2,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:9ab58ca517a41936bab8,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on paper,pigment or paint,False
+pigments_granada:cf121b78492007f03ba4,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on paper,pigment or paint,False
+pigments_granada:0d409f29461680155c2c,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:409ad0751fc94ce37457,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Grape Seed Black painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:ecb1e89222794e43e89a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:bb38ef73510229ebe4f4,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:9a5815c980dbbd234486,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:5d581eeeded075c2440d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:cdcdafbdb9454101726f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:5461cac99651b922c097,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:58f86ad169b42dd5c378,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:2e02404d210a33e02dbf,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:601687e9c59f47611505,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:3bf3b384bcb383943b6b,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on paper,pigment or paint,False
+pigments_granada:6ba01905d48acd526b40,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:9fd3a0c2dd6c4f929c31,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:60d275921eb10dd1248e,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on paper,pigment or paint,False
+pigments_granada:71b93aff3f02e387f41d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on paper,pigment or paint,False
+pigments_granada:5d347ed4c7769fbab1bf,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:772c2b483e53575b3f31,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra fine) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:d9e15a35c71745c7552d,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with egg glair on paper,pigment or paint,False
+pigments_granada:99b5c206d616b6dae27f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with egg glair on paper,pigment or paint,False
+pigments_granada:cf8ce6bd0d10ae38cb30,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Smalt painted with egg glair on parchment,pigment or paint,False
+pigments_granada:fdf0eb6aa1053870ab56,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Smalt painted with egg glair on parchment,pigment or paint,False
+pigments_granada:f19c2942b07b23deacd0,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on paper,pigment or paint,False
+pigments_granada:afe97e79ad6b4012bd55,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on paper,pigment or paint,False
+pigments_granada:3ef57bb4b8492196f929,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on parchment,pigment or paint,False
+pigments_granada:c779fc61337308dbddc8,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lapislazuli painted with egg glair on parchment,pigment or paint,False
+pigments_granada:bd0e5f07f13bd1bb3300,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with egg glair on paper,pigment or paint,False
+pigments_granada:c0aa08318d12f17e5b63,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with egg glair on paper,pigment or paint,False
+pigments_granada:5c1de47fbf45320b4808,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead white painted with egg glair on parchment,pigment or paint,False
+pigments_granada:d1c8c756bf29e651e765,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead white painted with egg glair on parchment,pigment or paint,False
+pigments_granada:93039610ba2388d888d9,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with egg glair on paper,pigment or paint,False
+pigments_granada:f871504d58b7891c022e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with egg glair on paper,pigment or paint,False
+pigments_granada:6724eebcb72853e1e5b4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Calcite painted with egg glair on parchment,pigment or paint,False
+pigments_granada:fdf10bf7968e6e87b27f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Calcite painted with egg glair on parchment,pigment or paint,False
+pigments_granada:c7603c6d2297a3f0371a,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with egg glair on paper,pigment or paint,False
+pigments_granada:ca9b64d0785e62b2cc0f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with egg glair on paper,pigment or paint,False
+pigments_granada:6bbdf7dc001d510490a6,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Cinnabar painted with egg glair on parchment,pigment or paint,False
+pigments_granada:efe75b2f8076ce44ad79,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Cinnabar painted with egg glair on parchment,pigment or paint,False
+pigments_granada:87e50325bcd1f3a71382,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with egg glair on paper,pigment or paint,False
+pigments_granada:264f3543b23c65a39f09,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with egg glair on paper,pigment or paint,False
+pigments_granada:77a0a27c1926be8b01f6,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Hematite painted with egg glair on parchment,pigment or paint,False
+pigments_granada:ce5ecb9f3faf46f7898f,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Hematite painted with egg glair on parchment,pigment or paint,False
+pigments_granada:020b4622edec32425828,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with egg glair on paper,pigment or paint,False
+pigments_granada:ea143efbaf2629292fce,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with egg glair on paper,pigment or paint,False
+pigments_granada:43292c5d98f1dca6f6c5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Minium painted with egg glair on parchment,pigment or paint,False
+pigments_granada:bdb72acf3ad4d4521573,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Minium painted with egg glair on parchment,pigment or paint,False
+pigments_granada:ca399f15e12af9b3d1fd,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with egg glair on paper,pigment or paint,False
+pigments_granada:5d48d700534dd8be50f0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with egg glair on paper,pigment or paint,False
+pigments_granada:16acebec898ecbbe437d,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Orpiment painted with egg glair on parchment,pigment or paint,False
+pigments_granada:d72468f235fdb8df72cb,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Orpiment painted with egg glair on parchment,pigment or paint,False
+pigments_granada:ef245830c5be249bb922,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on paper,pigment or paint,False
+pigments_granada:0b34b8d067a08bd1dcdb,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on paper,pigment or paint,False
+pigments_granada:8c1d9732af6fa9a23cfa,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on parchment,pigment or paint,False
+pigments_granada:fca01e9dcb7d3f68a771,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Lead-tin yellow painted with egg glair on parchment,pigment or paint,False
+pigments_granada:c79e44d8bcbcf88f782b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with egg glair on paper,pigment or paint,False
+pigments_granada:369920c317f428f6d9ca,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with egg glair on paper,pigment or paint,False
+pigments_granada:d59ee4c770c8b235b524,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Malachite painted with egg glair on parchment,pigment or paint,False
+pigments_granada:dac14e93e7d9eff73882,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Malachite painted with egg glair on parchment,pigment or paint,False
+pigments_granada:b9ce836324466ccd351f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with egg glair on paper,pigment or paint,False
+pigments_granada:2a612e72f31bb9a10e94,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with egg glair on paper,pigment or paint,False
+pigments_granada:df6b340f7fb3c60120bb,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Verdigris painted with egg glair on parchment,pigment or paint,False
+pigments_granada:916c8512914bc989a240,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Verdigris painted with egg glair on parchment,pigment or paint,False
+pigments_granada:ee3766ea02f4eaae564b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on paper,pigment or paint,False
+pigments_granada:861c7ca571628d68e0a0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on paper,pigment or paint,False
+pigments_granada:00731c03220c951b6f9b,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on parchment,pigment or paint,False
+pigments_granada:5c619f350828b354a9d6,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Yellow ochre painted with egg glair on parchment,pigment or paint,False
+pigments_granada:0f1131520c1a33f32260,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with egg glair on paper,pigment or paint,False
+pigments_granada:77d811559ee7d59d0da0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with egg glair on paper,pigment or paint,False
+pigments_granada:bc931d06900362e4de61,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Burnt umber painted with egg glair on parchment,pigment or paint,False
+pigments_granada:34465bb0193314030a62,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Burnt umber painted with egg glair on parchment,pigment or paint,False
+pigments_granada:7aeb18d9aa69ff5e5bc0,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on paper,pigment or paint,False
+pigments_granada:bb4fce4c860f8635bda5,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on paper,pigment or paint,False
+pigments_granada:14cbee1e3d6af1e24cd4,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:a2e7225d9cfdb1442fc8,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (medium) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:f28a2a9dedeb3d4d5b08,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on paper,pigment or paint,False
+pigments_granada:9b602d9a7652716c370e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on paper,pigment or paint,False
+pigments_granada:631daca3c37d788fe1f2,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:a9c198bf320f5eb88a84,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (coarse) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:f9cdef5e23b315638299,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on paper,pigment or paint,False
+pigments_granada:09b31cb26cffd57c8b66,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on paper,pigment or paint,False
+pigments_granada:cd73a3b189bda6bc0309,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:4225293086886b547ef2,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Azurite (extra coarse) painted with egg glair on parchment,pigment or paint,False
+pigments_granada:755905a4c6b23ef9de38,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Gum arabic on paper,"plant gum, pectin or alginate",False
+pigments_granada:47b782be073383840d51,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Gum arabic on paper,"plant gum, pectin or alginate",False
+pigments_granada:603a7345f9ed4fbf2801,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Gum arabic on parchment,"plant gum, pectin or alginate",False
+pigments_granada:461ad888d1599c35baf0,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Gum arabic on parchment,"plant gum, pectin or alginate",False
+pigments_granada:cb38d12b7a9af6f74740,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Egg glair on paper,protein,False
+pigments_granada:c6f21e84d35b4d5ea8c3,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Egg glair on paper,protein,False
+pigments_granada:6b09b114cdddec50d8ab,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Egg glair on parchment,protein,False
+pigments_granada:fe52bc166fa89d22aad6,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Egg glair on parchment,protein,False
+pigments_granada:9b12bb51d07412b647c5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Carmine painted with gum arabic on paper,pigment or paint,False
+pigments_granada:6be261ade6dce6bb458d,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Carmine painted with gum arabic on paper,pigment or paint,False
+pigments_granada:944670c42d8498326205,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Carmine painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:02f114040d42e3185029,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Carmine painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:0691e2e52b794fe870ff,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Gamboge painted with gum arabic on paper,pigment or paint,False
+pigments_granada:735364d91cb620bca161,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Gamboge painted with gum arabic on paper,pigment or paint,False
+pigments_granada:e5982eb5747113229979,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Gamboge painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:42ae73a7de9875c4fc2a,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Gamboge painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:d1eee476630358849076,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Indigo painted with gum arabic on paper,pigment or paint,False
+pigments_granada:5d45402c732829a688c4,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Indigo painted with gum arabic on paper,pigment or paint,False
+pigments_granada:d6a7ab5e375dfdda4122,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Indigo painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:e6b9be4d5ba994788704,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Indigo painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:09660470e349c750ea74,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on paper,pigment or paint,False
+pigments_granada:e40244fafd2609bf1685,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on paper,pigment or paint,False
+pigments_granada:f64a7473a6e60c2ef6b5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:290499da71a3db173067,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Imperial yellow ink painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:9420aa0773a9482783d0,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Saffron painted with gum arabic on paper,pigment or paint,False
+pigments_granada:bc68244f590cd947ec00,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Saffron painted with gum arabic on paper,pigment or paint,False
+pigments_granada:0f4a20dfd79c832d633f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Saffron painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:a023a26f33a16da7bd92,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Saffron painted with gum arabic on parchment,pigment or paint,False
+pigments_granada:cf2762799355bb05d8e5,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Buckthorn on paper,pigment or paint,False
+pigments_granada:ecf2843c708bebb06d6a,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Buckthorn on paper,pigment or paint,False
+pigments_granada:b9bf6238bb06ed7ebb1f,train,pigments_granada,pigments_granada,"hyperspectral camera, SWIR (Granada)",pigments_granada/Buckthorn on parchment,pigment or paint,False
+pigments_granada:2377d475c1bad6c9ac3e,train,pigments_granada,pigments_granada,"hyperspectral camera, VNIR (Granada)",pigments_granada/Buckthorn on parchment,pigment or paint,False
+pyroxene_relab:2e9326953badbcd537d9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-AWB-169-A,other crystalline,False
+pyroxene_relab:205394af88b6ac049835,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-122-A,other crystalline,False
+pyroxene_relab:b56a0999f67109545b79,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-128-A,other crystalline,False
+pyroxene_relab:764c763a68aa2819eae2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-131-A,other crystalline,False
+pyroxene_relab:a8d30329f6be71b9ca08,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/RM-REM-132-A,other crystalline,False
+pyroxene_relab:c2d9684f8515b926afb1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-118-A,other crystalline,False
+pyroxene_relab:60bd47ddf59d8b0d5f49,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-120-A,other crystalline,False
+pyroxene_relab:839e206d6450428cd0e0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-121-A,other crystalline,False
+pyroxene_relab:7688fa02c9c04d447ecc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-122-A,other crystalline,False
+pyroxene_relab:975bf65aa65f33453fc1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-122-C,other crystalline,False
+pyroxene_relab:a63696115b0ca04336e5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-125-A,other crystalline,False
+pyroxene_relab:6d53330cab48619ef18b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/MT-PFV-128-A,other crystalline,False
+pyroxene_relab:ee4a30d705b96f01a8c9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/JB-JLB-235,other crystalline,False
+pyroxene_relab:8cd7f522b466fc2fa679,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/JB-JLB-236,other crystalline,False
+pyroxene_relab:da2e05558fd100be5f72,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/SR-JFM-040-A,other crystalline,False
+pyroxene_relab:55c88563a02674d78fb3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/SR-JFM-042-A,other crystalline,False
+pyroxene_relab:7f18cc2882c571505536,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/PE-CMP-011,other crystalline,False
+pyroxene_relab:324adb57556101b73d97,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/PX-DWS-011,other crystalline,False
+pyroxene_relab:2bcc591b274678657826,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-001,other crystalline,False
+pyroxene_relab:038d8b49bb108f9a49a0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-002,other crystalline,False
+pyroxene_relab:63b275ded958dc94c0cf,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003-A,other crystalline,False
+pyroxene_relab:1d75575db2f63832ab7c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-004,other crystalline,False
+pyroxene_relab:e4311dcb16b868f0d28c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-009-A,other crystalline,False
+pyroxene_relab:224dc254463b45982cc3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-011-A,other crystalline,False
+pyroxene_relab:ea4e0b49d73570d22d6c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-022-A,other crystalline,False
+pyroxene_relab:e91e73a9a3a6ece779aa,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-023-A,other crystalline,False
+pyroxene_relab:0506e0fabfda4aa0b956,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-024-A,other crystalline,False
+pyroxene_relab:20b0c3787cf387df11f9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-025-A,other crystalline,False
+pyroxene_relab:c51225df5649ee0adb75,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-028-A,other crystalline,False
+pyroxene_relab:14f31209b6231c4032f0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-033-A,other crystalline,False
+pyroxene_relab:067795bcb6cf149ff287,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-036-A,other crystalline,False
+pyroxene_relab:a42eb57b50c1c6a05c80,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-037-A,other crystalline,False
+pyroxene_relab:75084f7691bc6f5a72f4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-039-A,other crystalline,False
+pyroxene_relab:6f60a6e6014fda49bd11,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-043-A,other crystalline,False
+pyroxene_relab:8eaebba6cdba5a93fe1f,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-050-A,other crystalline,False
+pyroxene_relab:307cc4ae15992ed4ca56,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-053-A,other crystalline,False
+pyroxene_relab:2fc0635198583cacd1e1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-054-A,other crystalline,False
+pyroxene_relab:2a9340e728ebc6e3791a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-055-A,other crystalline,False
+pyroxene_relab:aa2682bba33f35c17416,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-056-A,other crystalline,False
+pyroxene_relab:94f3f71e34e094ac6c06,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-057-A,other crystalline,False
+pyroxene_relab:e624fd46091d2c7c2c5f,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-058-A,other crystalline,False
+pyroxene_relab:b4479caf45d5dd1267f9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-061-A,other crystalline,False
+pyroxene_relab:be1b8d3c654393049d03,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-064-A,other crystalline,False
+pyroxene_relab:b273997faaf293043e48,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-065-A,other crystalline,False
+pyroxene_relab:dc1132bfd3383e9b97a8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-066-A,other crystalline,False
+pyroxene_relab:befa4980ca77734ca596,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-067-A,other crystalline,False
+pyroxene_relab:5d9d72045b2c6afa6edd,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-068-A,other crystalline,False
+pyroxene_relab:4e25c725fe6f61b3cd30,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-069-A,other crystalline,False
+pyroxene_relab:35426cd790175e60b4d6,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-070-A,other crystalline,False
+pyroxene_relab:a2ced3b09bc76e14f4e4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-071-A,other crystalline,False
+pyroxene_relab:e481d6d7d68ae8755d2b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-073-A,other crystalline,False
+pyroxene_relab:8c62b090a483e5dfc824,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-074-A,other crystalline,False
+pyroxene_relab:89909340858eae43c5bf,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-075-A,other crystalline,False
+pyroxene_relab:8e3cbfaa59e1617f96d5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-076-A,other crystalline,False
+pyroxene_relab:ea8d704f1d354dc35b0b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-077-A,other crystalline,False
+pyroxene_relab:632e6b692299c0d0c88e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-079-A,other crystalline,False
+pyroxene_relab:06fea06a542b86a8ece3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-082-A,other crystalline,False
+pyroxene_relab:283be3692d168aa0b88e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-083-A,other crystalline,False
+pyroxene_relab:8014af388d07d5825b7e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-085-A,other crystalline,False
+pyroxene_relab:d00b64793961727f5c7b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-087-A,other crystalline,False
+pyroxene_relab:5a3b5a17519b8d777ba8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-088-A,other crystalline,False
+pyroxene_relab:22b20415295254baa429,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-001,other crystalline,False
+pyroxene_relab:1310e198be14d2bc374a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-002,other crystalline,False
+pyroxene_relab:55daa0b97f2cda891a89,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003,other crystalline,False
+pyroxene_relab:a592937cd358680ee906,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-004,other crystalline,False
+pyroxene_relab:449f348e58e2dac22b2d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-009,other crystalline,False
+pyroxene_relab:e9ef3a5883f05c4359cc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-011,other crystalline,False
+pyroxene_relab:7f4a0233afd16fc878dc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-021-A,other crystalline,False
+pyroxene_relab:ffed30a8f25209337633,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-023-A,other crystalline,False
+pyroxene_relab:a3aafce0e38175a67e1c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-024-A,other crystalline,False
+pyroxene_relab:4ea3d09e064cf1d32bfa,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-025-A,other crystalline,False
+pyroxene_relab:fd7b48aaf7215e6e9362,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-028-A,other crystalline,False
+pyroxene_relab:240d518e5085255188e4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-033-A,other crystalline,False
+pyroxene_relab:c53398c22f877881f6e5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-036-A,other crystalline,False
+pyroxene_relab:0a7d734a2d624daa5705,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-037-A,other crystalline,False
+pyroxene_relab:0831afac5284b2eb8c73,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-039-A,other crystalline,False
+pyroxene_relab:2546d19e90e7bcea608a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-043-A,other crystalline,False
+pyroxene_relab:638bdea864fed3e8f4c9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-050-A,other crystalline,False
+pyroxene_relab:3d06b6fc774266354ecc,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-051-A,other crystalline,False
+pyroxene_relab:fb5036ab1fcfcd1eb75b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-053-A,other crystalline,False
+pyroxene_relab:6a3c3ae63c3faceeb1e4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-054-A,other crystalline,False
+pyroxene_relab:910614cf332484f6617a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-055-A,other crystalline,False
+pyroxene_relab:cdc59a81c26703f8a448,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-056-A,other crystalline,False
+pyroxene_relab:1ef2101ce3f12ec2acf8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-057-A,other crystalline,False
+pyroxene_relab:7e9e85a05f1470c213d0,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-058-A,other crystalline,False
+pyroxene_relab:db2b9b608f909388858e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-061-A,other crystalline,False
+pyroxene_relab:5fc7978a3ceb54240c2b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-064-A,other crystalline,False
+pyroxene_relab:a58ba092f07dff8005ae,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-065-A,other crystalline,False
+pyroxene_relab:add505541e9f2dd7fdf1,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-066-A,other crystalline,False
+pyroxene_relab:e5164a749396813fd74c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-067-A,other crystalline,False
+pyroxene_relab:f3043eda2b3489b25450,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-068-A,other crystalline,False
+pyroxene_relab:15aa534ef85fe13ee7b7,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-070-A,other crystalline,False
+pyroxene_relab:3dbf37d01d6b05aec41b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-071-A,other crystalline,False
+pyroxene_relab:58fb2e8d0a60e5682ab3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-073-A,other crystalline,False
+pyroxene_relab:33a12d600d0d37914d14,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-074-A,other crystalline,False
+pyroxene_relab:852a22fe66ec2067780c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-075-A,other crystalline,False
+pyroxene_relab:211d45462dba699cb824,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-076-A,other crystalline,False
+pyroxene_relab:37c581caedca6b66ce74,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-077-A,other crystalline,False
+pyroxene_relab:1ca7174220f9144dadc2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-079-A,other crystalline,False
+pyroxene_relab:7c3d9a291391ba42f681,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-082-A,other crystalline,False
+pyroxene_relab:2854ce569b8f6908d07f,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-083-A,other crystalline,False
+pyroxene_relab:9b53b1bb0e34d565cbc3,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-085-A,other crystalline,False
+pyroxene_relab:c8ec4921aa3f5601f155,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-087-A,other crystalline,False
+pyroxene_relab:099d6f51e68ac5394102,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-088-A,other crystalline,False
+pyroxene_relab:76a8d242543a2dbf69c4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-001,other crystalline,False
+pyroxene_relab:bc7a9a1b8039a3e7eb72,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-002,other crystalline,False
+pyroxene_relab:5e4ac54432e406a1005e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003,other crystalline,False
+pyroxene_relab:69b418c473f6f9410720,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-003,other crystalline,False
+pyroxene_relab:fefb07a303a1592817d6,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-009,other crystalline,False
+pyroxene_relab:d403b36323498a7b951d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-011,other crystalline,False
+pyroxene_relab:c7cf28a1fabd76d87ed2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-021-A,other crystalline,False
+pyroxene_relab:e0d992df7be7e05a8294,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-023-A,other crystalline,False
+pyroxene_relab:0ad659f42bdb05488c02,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-024-A,other crystalline,False
+pyroxene_relab:f832b8a3ddaa33f8676d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-025-A,other crystalline,False
+pyroxene_relab:b5175aa9edb934064f4a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-028-A,other crystalline,False
+pyroxene_relab:eab71f1c8e708ee4e32a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-033-A,other crystalline,False
+pyroxene_relab:979ddd543021d642bb01,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-036-A,other crystalline,False
+pyroxene_relab:cf364eb932825fcac727,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-037-A,other crystalline,False
+pyroxene_relab:659e89e6511210e025c4,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-039-A,other crystalline,False
+pyroxene_relab:c52c8b7c1e08d3cbaead,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-043-A,other crystalline,False
+pyroxene_relab:cbdd6959bcc638bc5908,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-050-A,other crystalline,False
+pyroxene_relab:eee2c1ad950576776b82,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-051-A,other crystalline,False
+pyroxene_relab:a0c97cacce2155dfca15,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-053-A,other crystalline,False
+pyroxene_relab:2be71736fa1af9faa01a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-054-A,other crystalline,False
+pyroxene_relab:8a26a2745579324949ed,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-055-A,other crystalline,False
+pyroxene_relab:0fca443b68c14ea48001,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-056-A,other crystalline,False
+pyroxene_relab:0f05e68a46b376017696,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-057-A,other crystalline,False
+pyroxene_relab:1458cb11669ee49d7e5d,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-058-A,other crystalline,False
+pyroxene_relab:b6996861ec8f58a6f512,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-061-A,other crystalline,False
+pyroxene_relab:9cc5babc915ff28d3d0a,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-064-A,other crystalline,False
+pyroxene_relab:f289834bfdf5e238989c,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-065-A,other crystalline,False
+pyroxene_relab:0d8b29838bdc034dd48e,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-066-A,other crystalline,False
+pyroxene_relab:31f2a8929631976ae1c9,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-067-A,other crystalline,False
+pyroxene_relab:9e55eb2abb6ee1ae0696,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-068-A,other crystalline,False
+pyroxene_relab:d2dfc320b0912ee1daa8,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-070-A,other crystalline,False
+pyroxene_relab:5db009aa34442cf3ad5b,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-071-A,other crystalline,False
+pyroxene_relab:736317a268df95573d57,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-073-A,other crystalline,False
+pyroxene_relab:1df1fdc70754db0d7d78,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-074-A,other crystalline,False
+pyroxene_relab:c42976613bf0f34b8ddb,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-075-A,other crystalline,False
+pyroxene_relab:60d875297e1cc7efaeb5,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-076-A,other crystalline,False
+pyroxene_relab:f31f5af94b63c1a86b31,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-077-A,other crystalline,False
+pyroxene_relab:0a9052ea684448b8c524,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-079-A,other crystalline,False
+pyroxene_relab:e7630224352ed261f3ee,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-082-A,other crystalline,False
+pyroxene_relab:876d1c0fb0f3ea577ebd,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-083-A,other crystalline,False
+pyroxene_relab:e6d0aa7d34552186ff34,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-085-A,other crystalline,False
+pyroxene_relab:572b508d2e3967497566,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-087-A,other crystalline,False
+pyroxene_relab:a36aaef10c748ff39ef2,train,pyroxene_relab,pyroxene_relab,RELAB (Brown University),pyroxene_relab/DL-CMP-088-A,other crystalline,False
 ramses_vib:cb9bbc55ddae062d9a1b,train,ramses_vib,ramses_vib,Agilent 4300 handheld (RAMSES),ramses_vib/ABS_std1,ABS,False
 ramses_vib:4477f7d52e6ad249dd6e,train,ramses_vib,ramses_vib,Agilent 4300 handheld (RAMSES),ramses_vib/ABS_std2,ABS,False
 ramses_vib:82adb334a24169ae7840,train,ramses_vib,ramses_vib,Agilent 4300 handheld (RAMSES),ramses_vib/ABS_std3,ABS,False
@@ -2395,8 +2403,8 @@ usgs_splib07:24c01e417a7a2267bc75,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:57af4c490c1d98c60b21,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Azurite_WS316,other crystalline,False
 usgs_splib07:58210122763a4cfa086b,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Barite_HS79.3B,other crystalline,False
 usgs_splib07:2e7548f3014e337b2106,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Barite_HS79.3B,other crystalline,False
-usgs_splib07:44675af41112eccfef27,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Bassanite_GDS145_(syn),other crystalline,False
-usgs_splib07:ccff684522bae75177fc,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Bassanite_GDS145_(syn),other crystalline,False
+usgs_splib07:44675af41112eccfef27,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Bassanite_GDS145_(syn),calcium sulfate hemihydrate,False
+usgs_splib07:ccff684522bae75177fc,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Bassanite_GDS145_(syn),calcium sulfate hemihydrate,False
 usgs_splib07:40a74b4e84c08699222c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Bastnaesite_REE_WS320_crystl,other crystalline,False
 usgs_splib07:69b5ac83bbb5c556a408,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Beidellite_GDS124,other crystalline,False
 usgs_splib07:062c0e367877f5863ebf,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Beidellite_GDS124,other crystalline,False
@@ -2662,14 +2670,14 @@ usgs_splib07:b69beef6d6e7b4d28990,test,usgs_splib07,usgs_splib07,Beckman 5270,us
 usgs_splib07:68d7280996eb626ae89c,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Galena_S26-40,other crystalline,False
 usgs_splib07:fef90dc88876c065b0d4,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gaylussite_NMNH102876-2,other crystalline,False
 usgs_splib07:4f464c7fc1ef1a5d8d11,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Gaylussite_NMNH102876-2,other crystalline,False
-usgs_splib07:1670dfcb6f1db0790c79,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.1B,other crystalline,False
-usgs_splib07:319281623bb2ac1b7a21,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.2B,other crystalline,False
-usgs_splib07:80b26f8c14f6ed6252b8,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.3B,other crystalline,False
-usgs_splib07:e61b98b84b445f136407,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gibbsite_HS423.3B,other crystalline,False
-usgs_splib07:5a48a6d2a5e84aee689d,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Gibbsite_HS423.3B,other crystalline,False
-usgs_splib07:ef0e9631ace229068f5d,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.4B,other crystalline,False
-usgs_splib07:c5bb8b5d5016f83d0948,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.6,other crystalline,False
-usgs_splib07:fa8334ff41f52b22621c,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gibbsite_WS214,other crystalline,False
+usgs_splib07:1670dfcb6f1db0790c79,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.1B,aluminium hydroxide,False
+usgs_splib07:319281623bb2ac1b7a21,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.2B,aluminium hydroxide,False
+usgs_splib07:80b26f8c14f6ed6252b8,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.3B,aluminium hydroxide,False
+usgs_splib07:e61b98b84b445f136407,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gibbsite_HS423.3B,aluminium hydroxide,False
+usgs_splib07:5a48a6d2a5e84aee689d,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Gibbsite_HS423.3B,aluminium hydroxide,False
+usgs_splib07:ef0e9631ace229068f5d,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.4B,aluminium hydroxide,False
+usgs_splib07:c5bb8b5d5016f83d0948,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gibbsite_HS423.6,aluminium hydroxide,False
+usgs_splib07:fa8334ff41f52b22621c,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gibbsite_WS214,aluminium hydroxide,False
 usgs_splib07:7dfc9825b255720fdb11,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Glauconite_HS313.1B,other crystalline,False
 usgs_splib07:cc9e56a63ba60b041853,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Glauconite_HS313.3B,other crystalline,False
 usgs_splib07:5a53a062d286547a23af,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Glauconite_HS313.3B,other crystalline,False
@@ -2705,14 +2713,14 @@ usgs_splib07:c3c7ea081ab19d48d4ea,test,usgs_splib07,usgs_splib07,Beckman 5270,us
 usgs_splib07:4c6caf0dbd8b41ae07ac,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Grossular_WS484_Garnet,other crystalline,False
 usgs_splib07:a805f0097f0271a5e749,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Grossular_WS485_Garnet,other crystalline,False
 usgs_splib07:67154739f419bce529c5,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Grossular_WS485_Garnet,other crystalline,False
-usgs_splib07:3d4ee67ff1ae4c87c637,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.1B_(Selenite),other crystalline,False
-usgs_splib07:be1670e5a90eacd4396a,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.2B_(Selenite),other crystalline,False
-usgs_splib07:cdd5412f45dfac17791f,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.3B_(Selenite),other crystalline,False
-usgs_splib07:e670bc4d0d6b11a24976,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.3B_(Selenite),other crystalline,False
-usgs_splib07:d13612a77c47c103c040,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gypsum_HS333.3B_(Selenite),other crystalline,False
-usgs_splib07:bf7f9ac0066ff4389569,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Gypsum_HS333.3B_(Selenite),other crystalline,False
-usgs_splib07:e5fcf71a7c4527599a3b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.4B_(Selenite),other crystalline,False
-usgs_splib07:5ab75f28d1205777c739,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gypsum_SU2202,other crystalline,False
+usgs_splib07:3d4ee67ff1ae4c87c637,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.1B_(Selenite),gypsum,False
+usgs_splib07:be1670e5a90eacd4396a,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.2B_(Selenite),gypsum,False
+usgs_splib07:cdd5412f45dfac17791f,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.3B_(Selenite),gypsum,False
+usgs_splib07:e670bc4d0d6b11a24976,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.3B_(Selenite),gypsum,False
+usgs_splib07:d13612a77c47c103c040,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gypsum_HS333.3B_(Selenite),gypsum,False
+usgs_splib07:bf7f9ac0066ff4389569,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Gypsum_HS333.3B_(Selenite),gypsum,False
+usgs_splib07:e5fcf71a7c4527599a3b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Gypsum_HS333.4B_(Selenite),gypsum,False
+usgs_splib07:5ab75f28d1205777c739,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Gypsum_SU2202,gypsum,False
 usgs_splib07:4ec7cdb40a7d1d5f9152,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Halite_HS433.1B,other crystalline,False
 usgs_splib07:7433d11870f1d6db61e5,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Halite_HS433.2B,other crystalline,False
 usgs_splib07:63706b06d37af187e72e,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Halite_HS433.3B,other crystalline,False
@@ -3184,14 +3192,14 @@ usgs_splib07:6988eecf846d45726891,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:d62403a4eda575284415,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Psilomelane_HS139.3B,other crystalline,False
 usgs_splib07:bf98a9bca0aed879671e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Psilomelane_HS139.3B,other crystalline,False
 usgs_splib07:f9a4573592f1ad49175d,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Psilomelane_HS139.4B,other crystalline,False
-usgs_splib07:8a72be2dc34b99984f24,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Pyrite_GDS483.c_30-60um,other crystalline,False
-usgs_splib07:a080e3549b682139983c,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrite_GDS483.c_30-60um,other crystalline,False
-usgs_splib07:1f06d5faf65bcec7c4f9,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_HS35.3,other crystalline,False
-usgs_splib07:c56e96f3fdfbae4c0d3e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrite_HS35.3,other crystalline,False
-usgs_splib07:0b8dd7c825d948cf7f46,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S142-1,other crystalline,False
-usgs_splib07:521353b62af7f71eae3e,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S26-8,other crystalline,False
-usgs_splib07:099113f1e66afccea68d,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S29-4,other crystalline,False
-usgs_splib07:4b13f705cb26e6bfef75,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S30,other crystalline,False
+usgs_splib07:8a72be2dc34b99984f24,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Pyrite_GDS483.c_30-60um,pyrite,False
+usgs_splib07:a080e3549b682139983c,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrite_GDS483.c_30-60um,pyrite,False
+usgs_splib07:1f06d5faf65bcec7c4f9,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_HS35.3,pyrite,False
+usgs_splib07:c56e96f3fdfbae4c0d3e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrite_HS35.3,pyrite,False
+usgs_splib07:0b8dd7c825d948cf7f46,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S142-1,pyrite,False
+usgs_splib07:521353b62af7f71eae3e,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S26-8,pyrite,False
+usgs_splib07:099113f1e66afccea68d,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S29-4,pyrite,False
+usgs_splib07:4b13f705cb26e6bfef75,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrite_S30,pyrite,False
 usgs_splib07:636cf7e5bfac3392a321,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Pyrolusite_HS138.3B,manganese dioxide,False
 usgs_splib07:ba3a0e14a1f950c3ac48,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Pyrolusite_HS138.3B,manganese dioxide,False
 usgs_splib07:721785985d58c746ef3b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Pyrolusite_HS138.3B,manganese dioxide,False
@@ -3345,8 +3353,8 @@ usgs_splib07:580b67f9b19303823376,test,usgs_splib07,usgs_splib07,ASD FieldSpec,u
 usgs_splib07:b69b24d586c46f9dfb47,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Strontianite_HS272.3B,other crystalline,False
 usgs_splib07:ae573ded0776ca1bd04e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Strontianite_HS272.3B,other crystalline,False
 usgs_splib07:a9edd86f6979ebc7e6e2,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Strontianite_HS272.4B,other crystalline,False
-usgs_splib07:f0c2760cbbb796a07e35,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sulfur_GDS94_Reagent,other crystalline,False
-usgs_splib07:5e8f9a5e9b354bf302f0,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Sulfur_GDS94_Reagent,other crystalline,False
+usgs_splib07:f0c2760cbbb796a07e35,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Sulfur_GDS94_Reagent,sulfur,False
+usgs_splib07:5e8f9a5e9b354bf302f0,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Sulfur_GDS94_Reagent,sulfur,False
 usgs_splib07:9b4589cd2f820b49800d,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Syngenite_GDS139,other crystalline,False
 usgs_splib07:4802b54dad143c2ae547,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Syngenite_GDS139,other crystalline,False
 usgs_splib07:0cf6d8548a6659b77d35,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Talc_GDS23_74-250um_fr,talc,False
@@ -3482,10 +3490,89 @@ usgs_splib07:7b39fbdd1d1ab17abf42,test,usgs_splib07,usgs_splib07,Nicolet Magna 7
 usgs_splib07:99d05f5c6d5db725c592,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Zoisite_HS347.4B,other crystalline,False
 usgs_splib07:290d1a3c40ef6d6bc1f2,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Zoisite_HS347.6,other crystalline,False
 usgs_splib07:eda34180e54f4915f123,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Zunyite_GDS241B_lt150um,other crystalline,False
+usgs_splib07:ab7a0f8a2f91fc1d73da,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Adenine_SA-A8626_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:757f7d7b712d1c3ddcbc,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Adenine_SA-A8626,"DNA, RNA or nucleobase",False
+usgs_splib07:01ad27357b571639228b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Adenine_SA-A8626,"DNA, RNA or nucleobase",False
+usgs_splib07:2ee47186ee7bc002cd96,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Amylose_potato_SA-A0512,starch or glycogen,False
 usgs_splib07:24a45958ab6fcff1933c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cellulose_SA-C6288,cellulose,False
+usgs_splib07:5dba15de09073ba9acdf,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cytosine_SA-C3506_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:a4e80dc9970a3a40e609,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Cytosine_SA-C3506,"DNA, RNA or nucleobase",False
+usgs_splib07:912c337ebe3ad4f0342f,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Cytosine_SA-C3506,"DNA, RNA or nucleobase",False
+usgs_splib07:0cd7b505d6fae840b6bb,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Dihydrouracil_SA-D7628_100K,"DNA, RNA or nucleobase",False
+usgs_splib07:b876a99c763f8c4297da,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Dihydrouracil_SA-D7628_290K,"DNA, RNA or nucleobase",False
+usgs_splib07:2cfe6c2a3c9dcab2dcd1,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Dihydrouracil_SA-D7628_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:76a45732fdee93a20e45,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Dihydrouracil_SA-D7628,"DNA, RNA or nucleobase",False
+usgs_splib07:13578c30ffe434b18638,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/DL-Alanine_SA-A7502_85K,amino acid or peptide,False
+usgs_splib07:aaf217166ba6412bf323,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/DL-Alanine_SA-A7502,amino acid or peptide,False
+usgs_splib07:157098820bcec1d6d616,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/DL-Alanine_SA-A7502,amino acid or peptide,False
+usgs_splib07:7a91e01e8f8fb13bdafe,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Ellagic_Acid_SA-E2250,other biomolecule,False
+usgs_splib07:a42fd539c1a795945ac6,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Glucose_SA-G8270,sugar,False
+usgs_splib07:d4f8aa5fd9cebc2e9f9e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Glycine_SA-G7126_85K,amino acid or peptide,False
+usgs_splib07:a2666e2bd254f3842649,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Glycine_SA-G7126,amino acid or peptide,False
+usgs_splib07:852f7b1ab03755b11479,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Glycine_SA-G7126,amino acid or peptide,False
+usgs_splib07:3a816c52fe1f6246bc0f,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Guanine_SA-G11950_75K,"DNA, RNA or nucleobase",False
+usgs_splib07:d664bf4eff4e5a0c8933,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Guanine_SA-G11950_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:a6e43e1159aa8695fbcf,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Guanine_SA-G11950,"DNA, RNA or nucleobase",False
+usgs_splib07:aa8408c03357bf2047ef,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Guanine_SA-G11950,"DNA, RNA or nucleobase",False
+usgs_splib07:6824c959e95e7d9aa31c,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Hypoxanthine_SA-H9377_82K,"DNA, RNA or nucleobase",False
+usgs_splib07:9373465c0757995c6a7b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Hypoxanthine_SA-H9377_93K,"DNA, RNA or nucleobase",False
+usgs_splib07:3fbcb657cb1c302fdd65,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Hypoxanthine_SA-H9377,"DNA, RNA or nucleobase",False
+usgs_splib07:779f4f373bfbf28da37e,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Hypoxanthine_SA-H9377,"DNA, RNA or nucleobase",False
+usgs_splib07:dedf794d622a430f6b91,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Alanine_SA-26802,amino acid or peptide,False
+usgs_splib07:a70fc53950f20a773721,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Alanine_SA-26802_lt75um85K,amino acid or peptide,False
+usgs_splib07:7bf11771986cb1a06c7b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Alanine_SA-26802,amino acid or peptide,False
+usgs_splib07:d6a636514bae58d34154,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Cysteine_SA-W326305_84K,amino acid or peptide,False
+usgs_splib07:0642d8816d3f9c3cd492,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Cysteine_SA-W326305_85K,amino acid or peptide,False
+usgs_splib07:baf831c763f95a0464e8,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Cysteine_SA-W326305,amino acid or peptide,False
+usgs_splib07:dd2e7535ce40c5e04784,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Cysteine_SA-W326305,amino acid or peptide,False
+usgs_splib07:e23a82cfb903a3cb4a26,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Glutamine_NF_85K,amino acid or peptide,False
+usgs_splib07:c21120e60ab02908c609,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Glutamine_NF,amino acid or peptide,False
+usgs_splib07:7fb29654e24abf5055de,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Glutamine_NF,amino acid or peptide,False
+usgs_splib07:d11fe2324996645da4cd,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Histidine_SA-H8000_82K,amino acid or peptide,False
+usgs_splib07:7a0b16cec346cacd93e7,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Histidine_SA-H8000_85K,amino acid or peptide,False
+usgs_splib07:31acf3b0c35450f18846,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Histidine_SA-H8000,amino acid or peptide,False
+usgs_splib07:bb8d2f8cf6ca18d2d70f,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Histidine_SA-H8000,amino acid or peptide,False
+usgs_splib07:91923ae212accc63837c,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Lysine_SA-L5501_82K,amino acid or peptide,False
+usgs_splib07:fa81ffbff086f85d5362,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Lysine_SA-L5501_85K,amino acid or peptide,False
+usgs_splib07:2200e844c8a6b1e6bd90,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Lysine_SA-L5501,amino acid or peptide,False
+usgs_splib07:9fbb52a6657fa290d48d,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Lysine_SA-L5501,amino acid or peptide,False
+usgs_splib07:c622c66d2c106a85f532,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Proline_SA-P0380_82K,amino acid or peptide,False
+usgs_splib07:5647daba8ce04ea80888,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Proline_SA-P0380_85K,amino acid or peptide,False
+usgs_splib07:3fa288dc4bcb34a86ea1,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Proline_SA-P0380,amino acid or peptide,False
+usgs_splib07:e7f7baa94a3c11013f4c,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Proline_SA-P0380,amino acid or peptide,False
+usgs_splib07:721fef26ba5852f6d8b4,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Tyrosine_NF_85K,amino acid or peptide,False
+usgs_splib07:9dededed3f0e9b54fe98,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/L-Tyrosine_NF,amino acid or peptide,False
+usgs_splib07:481c80c27298a0e162ea,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/L-Tyrosine_NF,amino acid or peptide,False
 usgs_splib07:733ab8e3b6137e017f6b,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Lignin_alkali_SA-370959,lignin,False
-usgs_splib07:365fa455a6a640e6d9d6,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Starch_corn_Argo_GDS549,other polymer,False
-usgs_splib07:9edfcc60d72f3417179f,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Starch_potato_SA-33615,other polymer,False
+usgs_splib07:4c59f218764e9665cc4d,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Naringenin_SA-N5893,other biomolecule,False
+usgs_splib07:1c55f381ac663815b24e,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Protein_soy_powder_NC2,protein,False
+usgs_splib07:86cb5af44686f33b7ad8,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Protein_veg_powder_NC1,protein,False
+usgs_splib07:8d1f40ed1e30d3266b1a,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Purine_SA-P55805_85K,other biomolecule,False
+usgs_splib07:c8b1eac1ff54f934fc8f,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Purine_SA-P55805_90K,other biomolecule,False
+usgs_splib07:d138e12984a68dd03d00,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Purine_SA-P55805,other biomolecule,False
+usgs_splib07:b703d057e9c8961b8b9a,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Purine_SA-P55805,other biomolecule,False
+usgs_splib07:fe4d6010d378343dd3e9,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Quercetin_SA-Q4951,other biomolecule,False
+usgs_splib07:365fa455a6a640e6d9d6,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Starch_corn_Argo_GDS549,starch or glycogen,False
+usgs_splib07:9edfcc60d72f3417179f,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Starch_potato_SA-33615,starch or glycogen,False
+usgs_splib07:6515f68f24017c508b7c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Tannic_Acid_SA-403040,other biomolecule,False
+usgs_splib07:5079fe9063e8f5bc9ace,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Taurine_NF_85K,amino acid or peptide,False
+usgs_splib07:1450a1d839a52f547c51,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Taurine_NF,amino acid or peptide,False
+usgs_splib07:6c15690312220adac999,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Taurine_NF,amino acid or peptide,False
+usgs_splib07:886fa95f9edd820aba6e,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Theobromine_SA-T4500_85K,other biomolecule,False
+usgs_splib07:2e51cfc647540b0befd3,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Theobromine_SA-T4500_85K,other biomolecule,False
+usgs_splib07:482f439fd35f8cc20004,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Theobromine_SA-T4500,other biomolecule,False
+usgs_splib07:3968c95ca64690fce96b,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Theobromine_SA-T4500,other biomolecule,False
+usgs_splib07:6e7f71f4e62e43886e9d,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Thymine_SA-T0376_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:2ddb1d2dbc9acd2265db,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Thymine_SA-T0376,"DNA, RNA or nucleobase",False
+usgs_splib07:cd308c7baaf6a5695fcc,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Thymine_SA-T0376,"DNA, RNA or nucleobase",False
+usgs_splib07:da82e54bc7d0a1f04019,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Uracil_SA-U0750_75K,"DNA, RNA or nucleobase",False
+usgs_splib07:eba8416dfa887840096f,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Uracil_SA-U0750_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:862f181b7270558fc2e9,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Uracil_SA-U0750,"DNA, RNA or nucleobase",False
+usgs_splib07:08d0b7df9f509f5271b7,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Uracil_SA-U0750,"DNA, RNA or nucleobase",False
+usgs_splib07:a6b029f5dd6ec19671c0,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Xanthine_SA-X0626_85K,"DNA, RNA or nucleobase",False
+usgs_splib07:6d0b29ef0607b988c1d8,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Xanthine_SA-X0626_90K,"DNA, RNA or nucleobase",False
+usgs_splib07:33684100f506cc7c6632,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Xanthine_SA-X0626,"DNA, RNA or nucleobase",False
+usgs_splib07:ae154089a374bb2afe72,test,usgs_splib07,usgs_splib07,Nicolet Magna 760 FTIR,usgs_splib07/Xanthine_SA-X0626,"DNA, RNA or nucleobase",False
 usgs_splib07:a09dcb595a0f168d7512,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Biotite-Chlorite_Mx_BR93-36A,other crystalline,False
 usgs_splib07:cdaca9c5a63da4f736bf,test,usgs_splib07,usgs_splib07,Beckman 5270,usgs_splib07/Calcite+.33Muscov_AMX5_Ruby,calcite,False
 usgs_splib07:ed35be53ea66c60d532c,test,usgs_splib07,usgs_splib07,ASD FieldSpec,usgs_splib07/Calcite+Talc_PC99-1G,calcite,False

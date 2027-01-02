@@ -340,5 +340,230 @@
   "authors": "Siqueira, Guilherme; Renzetti, Reny; Teixeira, Ricardo; Henriques, Andréia",
   "laboratory": "",
   "title": "Detailed Structural and Microstructural Characterization by X-ray Powder Diffraction of AISI 316L Austenitic Stainless Steel under Different Cold-Working Conditions"
+ },
+ "zr_gd": {
+  "url": "https://doi.org/10.57760/sciencedb.07295",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Du, Chengjie",
+  "title": "Electrochemical, neutron absorption and characterization data set of Zr-Gd alloy",
+  "laboratory": "Jiangsu University of Science and Technology"
+ },
+ "crmnfeconi_sigma": {
+  "url": "https://www.repository.cam.ac.uk/items/1fe90365-2a5d-4371-9778-bed1c159b22c",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Jones, NG; Christofidou, K; McAuliffe, T; Mignanelli, P; Stone, H",
+  "title": "Research data supporting On the prediction and the formation of the sigma phase in CrMnCoFeNix high entropy alloys",
+  "laboratory": "University of Cambridge"
+ },
+ "ti_nb_cool": {
+  "url": "https://www.repository.cam.ac.uk/items/10a44418-054b-4d8d-ad48-97308bfc14e4",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Talbot, Christian; Church, Nicole; Hildyard, Emma; Connor, Leigh; Miller, James; Jones, Nick",
+  "title": "Research Data Supporting: On the stability and formation of the α″ and ω phases in Ti-Nb alloys upon cooling",
+  "laboratory": "University of Cambridge"
+ },
+ "ti24nb_cycle": {
+  "url": "https://www.repository.cam.ac.uk/items/2b5c9172-e749-4daa-b4fb-7bd42d848dac",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Hildyard, Emma; Connor, Leigh; Owen, Lewis; Rugg, David; Martin, Nigel; Stone, Howard; Jones, Nicholas",
+  "title": "Research data supporting The influence of microstructural condition on the phase transformations in Ti-24Nb (at.%)",
+  "laboratory": "University of Cambridge"
+ },
+ "ti24nb_quench": {
+  "url": "https://www.repository.cam.ac.uk/items/8f51202f-6bfa-4fef-98db-847124b29c96",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Pang, Ed; Hildyard, emma; Connor, Leigh; Pickering, E; Jones, Nicholas",
+  "title": "Research data supporting: \"The effect of quench rate on the β-α″ martensitic transformation in Ti Nb alloys\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti26nb_aged": {
+  "url": "https://www.repository.cam.ac.uk/items/ed396497-43b8-4eb3-bdcd-543ffb869c76",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Talbot, Christian; Church, Nicole; Jones, Nicholas",
+  "title": "Research data supporting \"Effect of prior processing on the decomposition of the β phase in Ti-Nb alloys during intermediate heat treatments\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti18nb_omega": {
+  "url": "https://www.repository.cam.ac.uk/items/c9e058a2-56d7-45f0-81df-25bda87cd2f9",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Church, Nicole; Reed, Oliver; Wise, G; Jones, Nick",
+  "title": "Research data supporting \"On the role of athermal and isothermal omega on the stress induced martensitic transformation in Ti-18Nb (at.%)\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti2448_quench": {
+  "url": "https://www.repository.cam.ac.uk/items/41f37d0c-93a8-42bb-93a1-0eeb727471bd",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Church, Nicole; Jones, Nicholas; Talbot, Christian",
+  "title": "Research data supporting \"On the Influence of Thermal History on the Martensitic Transformation in Ti-24Nb-4Zr-8Sn (wt%)\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti2448_stress": {
+  "url": "https://www.repository.cam.ac.uk/items/153ff06a-88f9-4199-ace4-584c46bdb121",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Church, Nicole; Jones, Nick",
+  "title": "Research Data Supporting \"The influence of stress on subsequent superelastic behaviour in Ti2448 (Ti-24Nb-4Zr-8Sn, wt%)\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti_fe_al_b2": {
+  "url": "https://www.repository.cam.ac.uk/items/c57d53b7-592d-492f-aa87-b31da18ab5cc",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Mellor, Rosie; Vacek, Petr; Jones, Nicholas; Midgley, Paul; Stone, Howard",
+  "title": "Research data supporting 'Precipitate nanostructuring that enhances lattice compatibility in a Ti-Fe-Al alloy'",
+  "laboratory": "University of Cambridge"
+ },
+ "cr_ta_si_ge": {
+  "url": "https://www.repository.cam.ac.uk/items/3d615afc-66d3-46ac-9a13-e8cee438b4ee",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Wilson, Alison; Pickering, EJ; Jones, CN; Rae, CMF; Stone, HJ",
+  "title": "Research data supporting “Addition of Ge to Cr-Ta-Si Laves phase-based alloys”",
+  "laboratory": "University of Cambridge"
+ },
+ "rsa_aged": {
+  "url": "https://www.repository.cam.ac.uk/items/5e06d0e0-368f-4b6a-9b27-9a25b1af2608",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Whitfield, Tamsin; Stone, Howard; Jones, Colin; Jones, Nick",
+  "title": "Research data supporting \"Microstructural degradation of the AlMo0.5NbTa0.5TiZr refractory metal high entropy superalloy at elevated temperatures\"",
+  "laboratory": "University of Cambridge"
+ },
+ "rsa_cast": {
+  "url": "https://www.repository.cam.ac.uk/items/6fa4062d-a897-4c01-a133-412eb0e01580",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Whitfield, Tamsin; Pickering, Ed; Owen, Lewis; Senkov, Oleg; Miracle, Daniel; Stone, Howard; Jones, Nicholas",
+  "title": "Research data supporting \"An assessment of the thermal stability of Refractory High Entropy Superalloys\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti_ta_nb_zr": {
+  "url": "https://www.repository.cam.ac.uk/items/bafa08ed-692a-4b85-9520-678ea935dac2",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Whitfield, Tamsin; Wise, George; Stone, Howard; Jones, Nick",
+  "title": "Research data supporting \"The influence of the Nb:Ta ratio on the microstructural evolution in Refractory Metal Superalloy systems\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti_nb_zr": {
+  "url": "https://www.repository.cam.ac.uk/items/e71414d2-b323-422c-90a3-e94cb5d365f3",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Whitfield, Tamsin; Wise, George; Pickering, Ed; Stone, Howard; Jones, Nick",
+  "title": "Research data supporting \"An investigation of the miscibility gap controlling phase formation in refractory metal high entropy superalloys via the Ti-Nb-Zr constituent system\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ni_co_al_ti_cr": {
+  "url": "https://www.repository.cam.ac.uk/items/7925405b-6b80-4016-b2d2-ba54f0cf168b",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Christofidou, Katerina A.; Jones, Nicholas G.; Pickering, Edward J.; Flacau, Roxana; Hardy, Mark C.; Stone, Howard J.",
+  "title": "Research Data Supporting \"The microstructure and hardness of Ni-Co-Al-Ti-Cr quinary alloys\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ni_dual": {
+  "url": "https://www.repository.cam.ac.uk/items/75887285-16d7-4312-b184-2a72fb3c8551",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "mignanelli, PM; jones, NG; Hardy, MC; Stone, HJ",
+  "title": "Research data supporting 'On the time-temperature-transformation behaviour of a new dual-superlattice nickel-base superalloy'",
+  "laboratory": "University of Cambridge"
+ },
+ "ni_delta": {
+  "url": "https://www.repository.cam.ac.uk/items/faf4f27b-b768-481b-a37a-7cf8cb2c0cfc",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Wise, George; Church, Nicole; Talbot, CEP; Mignanelli, Paul; Hardy, Mark; Jones, Nick; Stone, Howard",
+  "title": "Research Data Supporting \"Microstructural Stability and Evolution in a New Polycrystalline Ni-base Superalloy\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ni_alnb_oxid": {
+  "url": "https://www.repository.cam.ac.uk/items/2ba27f6c-8c52-4b6a-b2fe-8131a806272a",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Wise, George; Stone, Howard; Jones, Nick; Mignanelli, Paul; Hardy, Mark",
+  "title": "Research Data Supporting \"Oxidation Behaviour of New Nickel-Base Superalloys with Varying Aluminium : Niobium Ratio\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ni_nbtati_oxid": {
+  "url": "https://www.repository.cam.ac.uk/items/54dabeea-836d-4752-be7f-1d68d43b8568",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Wo, Jackson; Hardy, Mark; Stone, Howard",
+  "title": "Research Data Supporting \"The Effect of Nb, Ta, and Ti on the Oxidation of a New Polycrystalline Ni-Based Superalloy\"",
+  "laboratory": "University of Cambridge"
+ },
+ "co101_cast": {
+  "url": "https://www.repository.cam.ac.uk/items/856a394e-58ae-43ed-bdd6-d403a0a91f62",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Moffat, james; Whitfield, tamsin; Christofidou, katerina; Pickering, E; Jones, nicholas; Stone, Howard",
+  "title": "Research data supporting \"The effect of heat treatment on the oxidation resistance of  cobalt-based superalloys\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti_nb_o": {
+  "url": "https://zenodo.org/records/19087995",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Salata, K.; Preisler, D.; Stráský, J.; Kozlík, J.; Horák, L.; Holý, V.",
+  "title": "Ti-Nb-O alloys: raw 2D X-ray diffraction data and analysis scripts",
+  "laboratory": "Charles University, Prague"
+ },
+ "rsa_heated": {
+  "url": "https://www.repository.cam.ac.uk/items/7f18abe4-1d42-4c0f-bd8a-144ff6157501",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Wise, George; Church, Nicole; Pang, Hon Tong; Thompson, Rob; Stone, Howard; Jones, Nick",
+  "title": "Research data supporting \"The Viability of the Refractory Metal High Entropy Alloy AlMo0.5NbTa0.5TiZr for High Temperature Structural Applications\"",
+  "laboratory": "University of Cambridge"
+ },
+ "ti_ta_v_w": {
+  "url": "https://zenodo.org/records/15730663",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Korotkova, Iryna; Stone, Howard; Jones, Nick",
+  "title": "Dataset from project \"Research and Development of Ta-Ti-V-W High-Entropy Alloys for Generation IV Fusion Reactors\"",
+  "laboratory": "University of Cambridge"
+ },
+ "tife_mn": {
+  "url": "https://zenodo.org/records/4299001",
+  "licence_id": "CC-BY-4.0",
+  "public_ok": true,
+  "quote": "CC BY 4.0, as read from the deposit's record by the metals search",
+  "authors": "Dematteis, Erika Michela; Dreistadt, David Michael; Capurso, Giovanni; Jepsen, Julian; Cuevas, Fermin; Latroche, Michel",
+  "title": "Fundamental hydrogen storage properties of TiFe-alloy with partial substitution of Fe by Ti and Mn - Raw Dataset related to publication",
+  "laboratory": "ICMPE, CNRS, Thiais (France)"
  }
 }

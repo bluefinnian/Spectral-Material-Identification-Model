@@ -2,7 +2,7 @@
 
 Written by `python -m agents.technique_report`.
 
-**17,527 spectra and curves** from 101 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
+**17,695 spectra and curves** from 119 sources. 55 optical curves are calculated or come from a model and are marked `measured = false`; everything else is measured.
 
 Nothing usable was found for Auger electron spectra. Atomic absorption, neutron scattering, micro-CT and EBSD have no table either; the reasons are in data/techniques/SOURCES.md.
 
@@ -15,7 +15,7 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, neutron 
 | Atomic emission, LIBS | 2299 | 10 | 5 | 0 | gives elements | Good for minerals, metals and fillers. PE, PP and PS look alike; PVC shows weak chlorine. |
 | Atomic emission, glow discharge | 41 | 11 | 1 | 0 | gives elements | Alloy family and, with calibration, the grade. The records have certified compositions. |
 | DMA | 224 | 37 | 22 | 101 | narrows | Shows the glass transition as a drop in stiffness and a peak in the loss factor, also where DSC hardly sees it. Fillers, blends and ageing shift it. PE and PP melt instead. |
-| EDS | 2 | 2 | 2 | 0 | gives elements | One spectrum here; the others are in the main corpus. |
+| EDS | 4 | 3 | 3 | 0 | gives elements | One spectrum here; the others are in the main corpus. |
 | EELS, core loss | 188 | 93 | 33 | 62 | narrows | Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences. |
 | EELS, low loss | 80 | 47 | 20 | 38 | narrows | Gives the elements and how they are bonded in a spot of a few nanometres. Strong for oxides and ceramics; plastics all show carbon, with small differences. |
 | Evolved gas, infrared | 55 | 14 | 1 | 0 | names some plastics | Names the gas a plastic gives off, such as hydrogen chloride from PVC and acetic acid from EVA. PE and PP both give plain hydrocarbons. |
@@ -42,11 +42,12 @@ Nothing usable was found for Auger electron spectra. Atomic absorption, neutron 
 | SAXS | 22 | 3 | 2 | 0 | describes the sample | Spacing of the crystal layers in a plastic. Tells how it was cooled or filled, not what it is. |
 | ToF-SIMS, negative ions | 14 | 13 | 1 | 0 | names a plastic | The fragments of the outermost layers show the repeat unit. Sensitive to any film of dirt or additive; ion source and polarity change the pattern. Read off printed figures here. |
 | ToF-SIMS, positive ions | 39 | 33 | 2 | 11 | names a plastic | The fragments of the outermost layers show the repeat unit. Sensitive to any film of dirt or additive; ion source and polarity change the pattern. Read off printed figures here. |
-| UV-Vis | 106 | 15 | 17 | 21 | narrows | The absorption edge gives the band gap of a semiconductor or oxide; film thickness and particle size shift the curve. |
+| UV-Vis | 117 | 23 | 21 | 35 | narrows | The absorption edge gives the band gap of a semiconductor or oxide; film thickness and particle size shift the curve. |
 | UV-Vis transmittance | 11 | 2 | 2 | 0 | supports | Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness. |
+| UV-visible-near-infrared reflectance | 12 | 1 | 1 | 0 | supports | Colour and pigment absorption of a paint film, with weak bands of the binder beyond 1100 nm. One laboratory so far, so it can't be tested yet. |
 | WAXS | 2174 | 18 | 4 | 0 | names a crystalline material | The same measurement as powder diffraction, so it can use the existing pattern library. Amorphous plastics give only a broad hump. |
 | X-ray absorption (EELS Data Base) | 21 | 15 | 3 | 0 | narrows | Same edges as EELS. |
-| XPS | 132 | 18 | 17 | 10 | gives elements | Elements and their bonding in the outermost few nanometres. |
+| XPS | 275 | 29 | 29 | 38 | gives elements | Elements and their bonding in the outermost few nanometres. |
 
 `testable` counts the records of materials that at least two laboratories measured. Without that, a test would only show that a laboratory can be recognised.
 
@@ -168,6 +169,7 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | DMA | sbr_membrane_dma | CC-BY-4.0 | 3 |
 | EDS | cer_max_ti3alc2 | CC-BY-4.0 | 1 |
 | EDS | cer_sic_nanowire | CC-BY-4.0 | 1 |
+| EDS | ox_irox | CC-BY-4.0 | 2 |
 | EELS, core loss | eelsdb | ODbL-1.0 | 188 |
 | EELS, low loss | eelsdb | ODbL-1.0 | 80 |
 | Evolved gas, infrared | nrel_ega | none stated | 55 |
@@ -233,6 +235,10 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | UV-Vis | cer_mxene_ti3c2 | CC-BY-4.0 | 3 |
 | UV-Vis | cer_srtio3_ga | CC-BY-4.0 | 6 |
 | UV-Vis | cer_yag_cr | CC-BY-4.0 | 3 |
+| UV-Vis | gd_0app | CC-BY-4.0 | 5 |
+| UV-Vis | ox_bi2o3_biocl | CC-BY-4.0 | 2 |
+| UV-Vis | ox_ge_hyper | CC-BY-4.0 | 2 |
+| UV-Vis | ox_nio_battery | CC-BY-4.0 | 2 |
 | UV-Vis | semi_agins2_zns | CC-BY-4.0 | 47 |
 | UV-Vis | semi_bgcn | CC-BY-4.0 | 5 |
 | UV-Vis | semi_black_phosphorus | CC0-1.0 | 1 |
@@ -247,6 +253,7 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | UV-Vis | semi_zno_shilajit | CC-BY-4.0 | 1 |
 | UV-Vis transmittance | uvvis_pla | CC-BY-4.0 | 8 |
 | UV-Vis transmittance | uvvis_pmma | CC-BY-4.0 | 3 |
+| UV-visible-near-infrared reflectance | paint_acrylic_lagos | CC-BY-4.0 | 12 |
 | WAXS | furanoate | CC-BY-4.0 | 249 |
 | WAXS | pu_foam | CC-BY-4.0 | 4 |
 | WAXS | waxs_gypsum | CC-BY-4.0 | 1916 |
@@ -263,7 +270,21 @@ Calculated values are marked `measured = false`. Densities of 77,934 crystal str
 | XPS | cer_mxene_acetic | CC-BY-4.0 | 2 |
 | XPS | cer_mxene_mo | CC-BY-4.0 | 7 |
 | XPS | cer_mxene_ti3c2 | CC-BY-4.0 | 1 |
+| XPS | cer_sic_nanoparticle | CC-BY-4.0 | 5 |
 | XPS | cer_sic_nanowire | CC-BY-4.0 | 20 |
+| XPS | gd_d5qw | CC-BY-4.0 | 5 |
+| XPS | gd_x1q5 | CC-BY-4.0 | 4 |
+| XPS | ox_bath_fe_membrane | CC-BY-4.0 | 1 |
+| XPS | ox_co3o4_bam | not stated | 86 |
+| XPS | ox_ge_hyper | CC-BY-4.0 | 6 |
+| XPS | ox_ge_porous | CC-BY-4.0 | 3 |
+| XPS | ox_hfo2_ald | CC-BY-4.0 | 9 |
+| XPS | ox_irox | CC-BY-4.0 | 10 |
+| XPS | ox_mnruo2 | CC-BY-4.0 | 3 |
+| XPS | ox_nio_oer | CC-BY-4.0 | 3 |
+| XPS | ox_oes_xps | CC-BY-4.0 | 3 |
+| XPS | ox_ruo2_xps | CC-BY-4.0 | 1 |
+| XPS | ox_vo2b | CC-BY-4.0 | 4 |
 | XPS | semi_czts_al | CC-BY-4.0 | 20 |
 | XPS | semi_gan_as | CC-BY-4.0 | 10 |
 | XPS | semi_gcn_coo | CC0-1.0 | 4 |

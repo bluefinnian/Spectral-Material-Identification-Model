@@ -296,8 +296,10 @@ def build(sid, force=False):
     out = OUT / f"{sid}.parquet"
     if out.exists() and not force:
         return pq.read_metadata(out).num_rows, "cached", []
+    from . import version8
     s = Sink(sid)
     ADAPTERS[sid](s)
+    version8.relabel(s.rows)
     OUT.mkdir(exist_ok=True)
     tmp = out.with_suffix(".tmp")
     pq.write_table(pa.Table.from_pylist(s.rows, SCHEMA), tmp, compression="zstd")
@@ -306,7 +308,7 @@ def build(sid, force=False):
 
 
 def main(argv):
-    from . import adapters, deposits, literature, papers, simulate, gaps6, handover, version4, version5, version6, version7  # noqa: F401  registers every adapter
+    from . import adapters, deposits, literature, papers, simulate, gaps6, handover, version4, version5, version6, version7, version8  # noqa: F401  registers every adapter
     if (ROOT / "agents/private.py").exists():  # sources that stay out of the public repo
         from . import private  # noqa: F401
     force, ids = "--force" in argv, [a for a in argv if not a.startswith("-")]

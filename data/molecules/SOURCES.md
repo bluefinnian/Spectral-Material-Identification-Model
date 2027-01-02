@@ -30,6 +30,22 @@ PubChem itself measured none of them: it shows what these and other contributors
 | [liquid_ir](https://zenodo.org/records/25138987) | Liquid-phase infrared spectra for the identification of compounds in mixtures, measured part | Melle, Nguyen, Lopez, Schwalbe-Koda | CC-BY-4.0 | Only the pure liquids. The ten mixtures and the files EMS, TTE, TFA and EDA, whose short names are not explained in the deposit, are left out. The rest of the deposit is computed and was not taken. |
 | [alberts_ir](https://zenodo.org/records/15496312) | Measured spectra of 16 molecules, data for a paper on automated structure elucidation | Alberts, Hartrampf, Laino | CC-BY-4.0 | Infrared only. The 1H and 13C spectra are raw instrument files without peak lists. |
 | [chemotion_ms](https://doi.org/10.35097/1663) | Chemotion Repository, mass spectrometry data | Bräse, Jung, Huang, Lin; the chemist is named on every spectrum | CC-BY-NC-SA-4.0 | Downloaded by a person. The archive's own description and its DOI record name the same licence. The compounds were put on a heated probe as made, so residues and calibration ions can show. The m/z of these scans read about 0.04 % too high (0.1 at m/z 300): compare them at unit mass. |
+| [recetox_drugs](https://zenodo.org/records/6325572) | RECETOX Exposome HR-[ESI]-MS library, pharmaceuticals | Biomarker Analytical Laboratories, RECETOX, Masaryk University | CC-BY-NC-4.0 |  |
+| [bio_ms_endogenous](https://doi.org/10.5281/zenodo.21394919) | MS/MS of endogenous metabolite standards | Berkers, Della Vedova (Utrecht University) | CC-BY-4.0 |  |
+| [inertcap_gcms](https://zenodo.org/records/10951913) | MS-DIAL library, electron-impact spectra on an InertCap column | Tsugawa (deposit) | CC-BY-SA-4.0 |  |
+| [ir_paraguay](https://doi.org/10.5281/zenodo.20517832) | FTIR dataset of commercial pharmaceutical samples containing aspirin, ibuprofen and paracetamol in Paraguay | Herrera; Mello Román | CC-BY-4.0 |  |
+| [raman_paraguay](https://doi.org/10.5281/zenodo.11106420) | Raman responses for over-the-counter drugs in Paraguay | Ruiz Rodas; Mello Román; Herrera | CC-BY-4.0 |  |
+| [raman_api](https://doi.org/10.6084/m9.figshare.27931131) | Open-source Raman spectra of chemical compounds for active pharmaceutical ingredient development | Flanagan; Glavin | CC-BY-4.0 |  |
+| [raman_excipients](https://doi.org/10.5281/zenodo.3614035) | Reference data to the low-wavenumber Raman spectral database of pharmaceutical excipients | Bērziņš; Sales; Barnsley; Walker; Fraser-Miller; Gordon | CC-BY-4.0 |  |
+| [ecstasy_atr](https://doi.org/10.5281/zenodo.4120340) | Seized ecstasy pills: infrared spectra and image datasets | Patiny; Zasso; Esseiva; Wist | CC-BY-4.0 |  |
+| [nir_illicit](https://doi.org/10.21942/uva.21252300) | Near-infrared spectra of illicit drugs and casework samples by five portable spectrometers | Kranenburg; Weesepoel; Alewijn; Sap; Arisz; van Esch; Keizers; van Asten | CC-BY-4.0 |  |
+| [indomethacin_asd](https://doi.org/10.5281/zenodo.14846712) | Stability and recrystallization of amorphous solid dispersions prepared by hot-melt extrusion and spray drying | Martynek; Šoóš; Ridvan; Sivén | CC-BY-NC-4.0 |  |
+| [dexamethasone_sta](https://doi.org/10.6084/m9.figshare.30281845) | Thermal stability of dexamethasone | Svoboda | CC-BY-4.0 |  |
+| [who_antibiotics](https://doi.org/10.17632/n5wc25bg4f.1) | Raman and infrared spectra of WHO essential antibiotics | Mclean; Crouch; Giergiel; Gassner; Rossetti; Izgorodina; Kochan | CC-BY-4.0 |  |
+| [cod_drugs](https://www.crystallography.net/cod/) | Crystallography Open Database, crystal structures behind drug_xrd_SIMULATED | the authors of each entry, named in its row | CC0-1.0 |  |
+| [swgdrug_ir](https://www.swgdrug.org/ir.htm) | SWGDRUG infrared library 3.1 | SWGDRUG | not stated; private training only, never shared |  |
+| [swgdrug_ms](https://www.swgdrug.org/ms.htm) | SWGDRUG mass spectral library 3.14 | SWGDRUG | not stated; private training only, never shared |  |
+| [pyrolysis_markers_fhnw](https://doi.org/10.1016/j.polymertesting.2024.108620) | Pyrolysis markers of seven plastics | Grafinger et al. | CC-BY-4.0 |  |
 
 Contains information from nmrshiftdb2 (www.nmrshiftdb.org), which is made available under the nmrshiftdb2 Database License.
 

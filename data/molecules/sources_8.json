@@ -1,0 +1,178 @@
+{
+ "recetox_drugs": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-NC-4.0",
+  "url": "https://zenodo.org/records/6325572",
+  "title": "RECETOX Exposome HR-[ESI]-MS library, pharmaceuticals",
+  "by": "Biomarker Analytical Laboratories, RECETOX, Masaryk University",
+  "quote": null,
+  "role": "mass spectra"
+ },
+ "bio_ms_endogenous": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.21394919",
+  "title": "MS/MS of endogenous metabolite standards",
+  "by": "Berkers, Della Vedova (Utrecht University)",
+  "quote": null,
+  "role": "mass spectra"
+ },
+ "inertcap_gcms": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-SA-4.0",
+  "url": "https://zenodo.org/records/10951913",
+  "title": "MS-DIAL library, electron-impact spectra on an InertCap column",
+  "by": "Tsugawa (deposit)",
+  "quote": null,
+  "role": "mass spectra"
+ },
+ "ir_paraguay": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.20517832",
+  "title": "FTIR dataset of commercial pharmaceutical samples containing aspirin, ibuprofen and paracetamol in Paraguay",
+  "by": "Herrera; Mello Román",
+  "quote": null,
+  "role": "curves"
+ },
+ "raman_paraguay": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.11106420",
+  "title": "Raman responses for over-the-counter drugs in Paraguay",
+  "by": "Ruiz Rodas; Mello Román; Herrera",
+  "quote": null,
+  "role": "curves"
+ },
+ "raman_api": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.27931131",
+  "title": "Open-source Raman spectra of chemical compounds for active pharmaceutical ingredient development",
+  "by": "Flanagan; Glavin",
+  "quote": null,
+  "role": "curves"
+ },
+ "raman_excipients": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.3614035",
+  "title": "Reference data to the low-wavenumber Raman spectral database of pharmaceutical excipients",
+  "by": "Bērziņš; Sales; Barnsley; Walker; Fraser-Miller; Gordon",
+  "quote": null,
+  "role": "curves"
+ },
+ "ecstasy_atr": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.4120340",
+  "title": "Seized ecstasy pills: infrared spectra and image datasets",
+  "by": "Patiny; Zasso; Esseiva; Wist",
+  "quote": null,
+  "role": "curves"
+ },
+ "nir_illicit": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.21942/uva.21252300",
+  "title": "Near-infrared spectra of illicit drugs and casework samples by five portable spectrometers",
+  "by": "Kranenburg; Weesepoel; Alewijn; Sap; Arisz; van Esch; Keizers; van Asten",
+  "quote": null,
+  "role": "curves"
+ },
+ "indomethacin_asd": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-NC-4.0",
+  "url": "https://doi.org/10.5281/zenodo.14846712",
+  "title": "Stability and recrystallization of amorphous solid dispersions prepared by hot-melt extrusion and spray drying",
+  "by": "Martynek; Šoóš; Ridvan; Sivén",
+  "quote": null,
+  "role": "curves"
+ },
+ "dexamethasone_sta": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.30281845",
+  "title": "Thermal stability of dexamethasone",
+  "by": "Svoboda",
+  "quote": null,
+  "role": "curves"
+ },
+ "who_antibiotics": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/n5wc25bg4f.1",
+  "title": "Raman and infrared spectra of WHO essential antibiotics",
+  "by": "Mclean; Crouch; Giergiel; Gassner; Rossetti; Izgorodina; Kochan",
+  "quote": null,
+  "role": "curves"
+ },
+ "cod_drugs": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC0-1.0",
+  "url": "https://www.crystallography.net/cod/",
+  "title": "Crystallography Open Database, crystal structures behind drug_xrd_SIMULATED",
+  "by": "the authors of each entry, named in its row",
+  "quote": null,
+  "role": "simulated powder lines"
+ },
+ "swgdrug_ir": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "not stated; private training only, never shared",
+  "url": "https://www.swgdrug.org/ir.htm",
+  "title": "SWGDRUG infrared library 3.1",
+  "by": "SWGDRUG",
+  "quote": null,
+  "role": "infrared"
+ },
+ "swgdrug_ms": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "not stated; private training only, never shared",
+  "url": "https://www.swgdrug.org/ms.htm",
+  "title": "SWGDRUG mass spectral library 3.14",
+  "by": "SWGDRUG",
+  "quote": null,
+  "role": "mass spectra"
+ },
+ "pyrolysis_markers_fhnw": {
+  "kind": "by hand",
+  "rec": "",
+  "patterns": [],
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.1016/j.polymertesting.2024.108620",
+  "title": "Pyrolysis markers of seven plastics",
+  "by": "Grafinger et al.",
+  "quote": null,
+  "role": "values"
+ }
+}

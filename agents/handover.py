@@ -8,13 +8,15 @@ import json, re
 import numpy as np
 import pyarrow.parquet as pq
 
+from . import version8
 from .harvest import RAW, ROOT, SCHEMA, adapter
 from .registry import SOURCES
 from .version4 import METALS as METALS_4, NOT_STATED, metal
 from .version5 import METALS as METALS_5
 from .vocab import MORE, classify
 
-SETS = ["soft_materials", "inorganics", "inorganics_2", "soft_materials_7", "soft_materials_next", "inorganics_3", "inorganics_4", "inorganics_5", "minerals_open", "plastics_oils_sb2se3", "tartu_atr"]  # the last eight are new in version 7
+SETS = ["soft_materials", "inorganics", "inorganics_2", "soft_materials_7", "soft_materials_next", "inorganics_3", "inorganics_4", "inorganics_5", "minerals_open", "plastics_oils_sb2se3", "tartu_atr",  # the last eight are new in version 7
+        *version8.SETS]
 INFO = json.loads((ROOT / "data/handover_sources.json").read_text())  # {source: title, authors, laboratory, licence}; batt_graphite_mill2 is left out: its five patterns are those of batt_graphite_mill
 assert not set(INFO) & set(SOURCES), set(INFO) & set(SOURCES)
 
@@ -52,6 +54,11 @@ def _(s):
         r = {k: None if isinstance(v, float) and v != v else v for k, v in r.items()}
         if r["record_id"] in COPIES:
             continue
+        c = json.loads(r["conditions"]) if r["conditions"] else {}
+        new = INFO[s.sid]["set"] in version8.SETS
+        if new:
+            c = version8.tidy(r, c, s.sid)
+            r["conditions"] = json.dumps(c, ensure_ascii=False)
         lab = r["material_label"]
         if r["record_id"] in NOT_TANNED:
             lab = "unmapped"
@@ -65,7 +72,6 @@ def _(s):
             lab, fam = classify(lab)
             assert lab, r["material_label"]
             r["material_family"] = MORE.get(lab, fam)
-        c = json.loads(r["conditions"]) if r["conditions"] else {}
         if r["paper"] and not re.match(r"10\.\d{4,}/", str(r["paper"])):  # that column holds DOIs only
             c["reference"], r["paper"] = r["paper"], None
             r["conditions"] = json.dumps(c, ensure_ascii=False)

@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from agents import adapters, deposits, gaps6, handover, literature, papers, version4, version5, version6, version7  # noqa: E402,F401
+from agents import adapters, deposits, gaps6, handover, literature, papers, version4, version5, version6, version7, version8  # noqa: E402,F401
 from agents.registry import SOURCES  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[1] / "data/credits.json"

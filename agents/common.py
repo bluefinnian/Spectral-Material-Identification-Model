@@ -7,6 +7,7 @@ from .harvest import OUT
 COLS = ["record_id", "material_label", "grade", "material_family", "measurement_type", "instrument", "sample_id", "source_id", "licence_id", "simulated_flag",
         "label_basis", "components", "mixture_kind", "conditions", "material_raw", "value_kind",
         "phase", "form", "solvent", "temperature_C", "preparation", "paper"]
+METAL_THERMAL = ("dsc_al6xxx", "dsc_ni_super", "dsc_steel_dta")
 THERMAL = ["dsc", "tga", "dsc_isothermal", "dsc_oxidation"]
 
 
@@ -19,7 +20,9 @@ def channel(r):
     if r.measurement_type in THERMAL:
         if r.material_family in ("inorganic", "carbon") or r.source_id.startswith(("cer_", "cem_", "semi_", "batt_")) and r.material_family != "polymer":
             return "DSC/TGA, inorganic"
-        return "DSC/TGA, metal" if r.material_family == "crystalline" else "DSC/TGA, polymer"
+        if r.material_family == "crystalline":  # only the three metal sets are metals; every other crystal is an inorganic compound
+            return "DSC/TGA, metal" if r.source_id in METAL_THERMAL else "DSC/TGA, inorganic"
+        return "DSC/TGA, polymer"
     return r.measurement_type + (", SIMULATED" if r.simulated_flag else "")
 
 

@@ -87,11 +87,11 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [semi_zno_shilajit](https://doi.org/10.5281/zenodo.8329357) | UV-Vis added in version 6.  | Parthasarathi Perumal; Nazeer Ahamed Sathakkathulla; Kalaivani Kumaran; Ramaladevi Ravikumar; Justin Jayaraj Selvaraj; Vijayakumar Nagendran; Mariappan Gurusamy; Naazneen Shaik; Senthilkumar Gnanavadivel Prabhakaran; Vinothkumar Suruli Palanichamy; Vellaichamy Ganesan; Purushoth Prabhu Thiraviam; Seshan Gunalan; Suresh Rathinasamy | CC-BY-4.0 | yes |
 | [batt_biochar_tobacco](https://doi.org/10.5281/zenodo.25058013) | XPS added in version 7.  | he, shuyang | CC-BY-4.0 | yes |
 | [cem_aab_oxyanion](https://doi.org/10.58032/agh/a0oors) | XPS added in version 7.  | Król, Magdalena | CC-BY-4.0 | yes |
-| [cer_al2o3_film_chem](https://doi.org/10.34808/27wb-hr47) | XPS added in version 7.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
-| [cer_al2o3_film_xps](https://doi.org/10.34808/92k2-wd31) | XPS added in version 7.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
+| [cer_al2o3_film_chem](https://doi.org/10.34808/27wb-hr47) | XPS added in version 8.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
+| [cer_al2o3_film_xps](https://doi.org/10.34808/92k2-wd31) | XPS added in version 8.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
 | [cer_glassceramic_waste](https://doi.org/10.34808/x2xf-pg25) | XPS added in version 7.  | Natalia Anna Wójcik; Zuzanna Krupa; Maria Gazda; Sharafat Ali; Jacek Ryl; Stefania Wolff | CC-BY-4.0 | yes |
 | [cer_mxene_acetic](https://doi.org/10.14278/rodare.4578) | XPS added in version 7.  | Gurzeda, Bartosz Piotr; Boulanger, Nicolas; Li, Gui; Jørgensen, Mads Ry Vogel; Kantor, Innokenty; Baburin, Igor; Petre, Marta; Enachescu, Marius; Talyzin, Alexandr V. | CC-BY-4.0 | yes |
-| [cer_sic_nanowire](https://doi.org/10.17632/d6jv47y4gw.1) | EDS and XPS added in version 7.  | you, aichun; Xiao, Yupeng; Fu, Xianliang; Shen, Jinni; Xu, Man | CC-BY-4.0 | yes |
+| [cer_sic_nanowire](https://doi.org/10.17632/d6jv47y4gw.1) | EDS and XPS added in version 8.  | you, aichun; Xiao, Yupeng; Fu, Xianliang; Shen, Jinni; Xu, Man | CC-BY-4.0 | yes |
 | [coating_latex_dsc](https://doi.org/10.4121/622a18aa-6712-459e-b4e5-0c66bc98cfdd) | DMA added in version 7.  | Riccardo Biella; Santiago J. Garcia | CC-BY-4.0 | yes |
 | [collagen_des](https://doi.org/10.24339/4620715c-398f-4454-b6d2-f9da10afa12a) | DMA added in version 7.  | Davis, Stefan; Wise, Will; Abbott, Andrew; Bevan, Francesca; Paul, Gordon; Prasad, Kamalesh | CC-BY-4.0 | yes |
 | [leather_zeolite](https://doi.org/10.24339/3ffe0d06-04ba-415d-82c7-27b15f93c3eb) | 27Al solid-state NMR and SAXS added in version 7.  | Davis, Stefan; Wise, Will; Hendriksen, Wouter; Von Behr, Dirick; Zhang , Ethan ; Prabakar, Sujay | CC-BY-4.0 | yes |
@@ -109,6 +109,24 @@ Written by `python -m agents.technique_report`. The spectra are not in the publi
 | [xps_316l](https://zenodo.org/records/20493900) | XPS added in version 7.  | Hočevar, Matej; Šetina Batič, Barbara; Drobne, Damjana; Kononenko, Veno; Gregorčič, Peter | cc-by-4.0 | yes |
 | [xps_in718](https://zenodo.org/records/24399683) | XPS added in version 7.  | S, SURYA PRAKASH; Swaminathan, Vasanth | cc-by-4.0 | yes |
 | [xps_ti](https://zenodo.org/records/18278016) | XPS added in version 7.  | Pura, Jarosław | cc-by-4.0 | yes |
+| [cer_sic_nanoparticle](https://doi.org/10.17632/jbpbwtxxk8.1) | XPS added in version 8.  | Mahmood Adnan, Sara; Salah, Belal; Jlassi, khouloud; Usmonov, Botir; Khudayberdieva, Arofat; F. Shibl, Mohamed; A. Soliman, Kamal; Naiim Mobarak, Nadhratun; Eid, kamel | CC-BY-4.0 | yes |
+| [gd_0app](https://doi.org/10.34808/0app-dn14) | UV-Vis added in version 8.  | Marcin Stanisław Łapiński | CC-BY-4.0 | yes |
+| [gd_d5qw](https://doi.org/10.34808/d5qw-cg54) | XPS added in version 8.  | Ewa Iwona Mijowska | CC-BY-4.0 | yes |
+| [gd_x1q5](https://doi.org/10.34808/x1q5-fv38) | XPS added in version 8.  | Ewa Iwona Mijowska | CC-BY-4.0 | yes |
+| [ox_bath_fe_membrane](https://doi.org/10.15125/bath-00544) | XPS added in version 8.  | Mattia, Davide; Medina Llamas, Maria | CC-BY-4.0 | yes |
+| [ox_bi2o3_biocl](https://doi.org/10.5281/zenodo.20020715) | UV-Vis added in version 8.  | Ruiz-Castillo, Ana Laura; Hinojosa Reyes, Mariana; Camposeco, Roberto; Ruiz, Facundo | CC-BY-4.0 | yes |
+| [ox_co3o4_bam](https://doi.org/10.5281/zenodo.7941248) | XPS added in version 8.  | Knigge, Xenia; Radnik, Jörg | not stated | no |
+| [ox_ge_hyper](https://doi.org/10.5281/zenodo.18845748) | UV-Vis and XPS added in version 8.  | Gnatyuk, Dmytro; Hamed, Sara; Ebrahimzadeh, Masoud; Liu, Hanchen; Vähänissi, Ville; Laukkanen, Pekka; Savin, Hele; Liu, Xiaolong | CC-BY-4.0 | yes |
+| [ox_ge_porous](https://doi.org/10.5281/zenodo.13330359) | XPS added in version 8.  | Terletskaia, Mariia; Isometsä, Joonas; Miettinen, Mikko; Laukkanen, Pekka; Vähänissi, Ville; Savin, Hele | CC-BY-4.0 | yes |
+| [ox_hfo2_ald](https://doi.org/10.82444/warw.33881011.v1) | XPS added in version 8.  | Sophie L. Pain; Edris Khorani; Anup Yadav; Tim Niewelt; Antonio Leimenstoll; Brendan F. M. Healy; Marc Walker; David Walker; Nicholas E. Grant; John D. Murphy | CC-BY-4.0 | yes |
+| [ox_irox](https://doi.org/10.5281/zenodo.14333437) | EDS and XPS added in version 8.  | Khalakhan, Ivan; Paušová, Šárka; Bouzek, Karel | CC-BY-4.0 | yes |
+| [ox_mnruo2](https://doi.org/10.82444/warw.33797968.v1) | XPS added in version 8.  | Lucy McLeod; Geoffery H. Spikes; Reza J. Kashtiban; Marc Walker; Alan V. Chadwick; Jonathan D.B. Sharman; Richard I. Walton | CC-BY-4.0 | yes |
+| [ox_nio_battery](https://doi.org/10.5281/zenodo.24763504) | UV-Vis added in version 8.  | Saleh, Mahmood Mohammed Ali; Edbey, Khaled | CC-BY-4.0 | yes |
+| [ox_nio_oer](https://doi.org/10.5281/zenodo.12606523) | XPS added in version 8.  | Hofmann, Jan P. | CC-BY-4.0 | yes |
+| [ox_oes_xps](https://doi.org/10.5281/zenodo.20824228) | XPS added in version 8.  | Jussila, Laura; Pauna, Henri; Manzoor, Ubaid; Klapproth, Dennis; Ghosalya, Manoj; Esko, Kokkonen; Souza Filho, Isnaldi R.; Huttula, Marko; Urpelainen, Samuli; Fabritius, Timo | CC-BY-4.0 | yes |
+| [ox_ruo2_xps](https://doi.org/10.5281/zenodo.22069202) | XPS added in version 8.  | Lane, Quayannah Cierra; Kebede, Abebe | CC-BY-4.0 | yes |
+| [ox_vo2b](https://doi.org/10.5281/zenodo.21977987) | XPS added in version 8.  | PAL, BANABIR; Srivastava, Amar; Kumar, Abhinav; Mukherjee, Sumanta; Sarkar, Indranil; Mandal, Suman; Gorgoi, Mihaela; DI PIETRO, Paola; Lupi, Stefano; Drube, W; Arenholz, E; Chakhalian, J; Perucchi, Andrea; Parkin, Stuart; Venkatesan, T; Biermann, Silke; Tomczak, Jan M.; Sarma, D. D. | CC-BY-4.0 | yes |
+| [paint_acrylic_lagos](https://doi.org/10.17632/jp9mdbkmm2) | UV-visible-near-infrared reflectance added in version 8.  | Olayide OBIDI | CC-BY-4.0 | yes |
 
 The pyrolysis runs of the two sources alm_pygcms and tattoo_pigment_ms are copied from the mass spectrum table; see data/molecules/SOURCES.md.
 

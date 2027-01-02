@@ -1,4 +1,12 @@
 record_id,source_id,method,specimen,basis
+aafc_hebei:04f7f348e677b707ab4d,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:4ce307b7c58f9d0bb0f8,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:5bcf152242188085a471,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:7abd9844b494054f3bb5,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:7de066d0dfa30c9d9bf7,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:7e55c13bd149b277efdd,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:a548c4fb29658cc3745a,aafc_hebei,powder,powder,read from the deposit: powder
+aafc_hebei:cf820c49b652f3580b11,aafc_hebei,powder,powder,read from the deposit: powder
 bamboo_naoh:4d6066e32d76e942eefe,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 bamboo_naoh:90f55b49e9519e0c3fda,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 bamboo_naoh:b8ab6eff764c62f5038d,bamboo_naoh,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
@@ -512,6 +520,48 @@ batt_v2o5_mo:604a2270ceabc1f7a9cd,batt_v2o5_mo,powder,not stated,read from the d
 batt_v2o5_mo:a4654874cf41d03941b1,batt_v2o5_mo,powder,not stated,read from the deposit by the inorganics scripts
 batt_v2o5_mo:a6ccb9afaff88cf12726,batt_v2o5_mo,powder,not stated,read from the deposit by the inorganics scripts
 batt_v2o5_mo:b9888638d29a876c9768,batt_v2o5_mo,powder,not stated,read from the deposit by the inorganics scripts
+bc_hap_gdansk:09eb5ddecb05aa7ca28c,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:12fc644e7c6de7ba2bdc,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:217e413cce0f9e5b7493,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:5a4905265201ee4ce814,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:a0205299d9c829665bc7,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:ab4c4f063f2ec0cb6ab1,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:bd7d6c17da58aac7ac77,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bc_hap_gdansk:d8e3a6700f40cc0b83f2,bc_hap_gdansk,powder,powder,read from the deposit: powder
+bczt_madras:3763db7c6be7aa7254c9,bczt_madras,powder,powder,read from the deposit: powder
+bczt_madras:65e9f74ea858cb3ad2bf,bczt_madras,powder,powder,read from the deposit: powder
+bczt_madras:acf3e14dbe290e4199ce,bczt_madras,powder,powder,read from the deposit: powder
+bczt_madras:d0c90ffe7f0dc49a5453,bczt_madras,powder,powder,read from the deposit: powder
+bio_bc_alginate_gelatin:475b75525607cdff1119,bio_bc_alginate_gelatin,powder,not stated,read from the deposit by the inorganics scripts
+bio_bc_alginate_gelatin:6f67948cec50f33f721c,bio_bc_alginate_gelatin,powder,not stated,read from the deposit by the inorganics scripts
+bio_bc_alginate_gelatin:7e68df0338146d6ec502,bio_bc_alginate_gelatin,powder,not stated,read from the deposit by the inorganics scripts
+bio_bc_alginate_gelatin:cbccee32286d680c5f37,bio_bc_alginate_gelatin,powder,not stated,read from the deposit by the inorganics scripts
+bio_quercetin:05c904d4b70d5aa98fc2,bio_quercetin,powder,not stated,read from the deposit by the inorganics scripts
+bio_quercetin:3a75cc3762d7b790cea5,bio_quercetin,powder,not stated,read from the deposit by the inorganics scripts
+bio_quercetin:95f53c700859c1511daa,bio_quercetin,powder,not stated,read from the deposit by the inorganics scripts
+bio_quercetin:fdcbda2bdaab77a77945,bio_quercetin,powder,not stated,read from the deposit by the inorganics scripts
+bio_starch_film:f8db055005b8de6e5bed,bio_starch_film,powder,not stated,read from the deposit by the inorganics scripts
+bivo4_rgo_sathyabama:871aeaa85ebf5f03d614,bivo4_rgo_sathyabama,powder,powder,read from the deposit: powder
+bivo4_rgo_sathyabama:d866f730896391bd3a4c,bivo4_rgo_sathyabama,powder,powder,read from the deposit: powder
+bivo4_rgo_sathyabama:e38eece60f29f4ecb406,bivo4_rgo_sathyabama,powder,powder,read from the deposit: powder
+bivo4_rgo_sathyabama:fd3fe1ec1a5f542b4117,bivo4_rgo_sathyabama,powder,powder,read from the deposit: powder
+bnt_bt_novisad:00c63acdeabedeef3d4e,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:2406063caf856a90f8c3,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:247c2e7bf2be628aa5a9,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:3d45b62bedace7632cc9,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:4d4b3c3e89287313e6e4,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:53ef5e9039504410311c,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:7210fefaee471f36106c,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:72da94e04629218209b1,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:74bd1ec11d9d2cce7d79,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:7546be920f8dd69d1342,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:9bb451a5417783596ada,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:c0f8d3cb0934c3111a7f,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:d975187baac5a0158b3f,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:eaa5640c52090b399d51,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:ece15f9e7b2f7c9c9c8c,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:f02dae81fcb9cfaf97d3,bnt_bt_novisad,powder,powder,read from the deposit: powder
+bnt_bt_novisad:f6e6329cef5edd08f7c4,bnt_bt_novisad,powder,powder,read from the deposit: powder
 cem_aab_oxyanion:1b205a11bc6f0b400626,cem_aab_oxyanion,powder,not stated,read from the deposit by the inorganics scripts
 cem_aab_oxyanion:2b5b95f44f4a275b5efe,cem_aab_oxyanion,powder,not stated,read from the deposit by the inorganics scripts
 cem_aab_oxyanion:5845cd273a191f548748,cem_aab_oxyanion,powder,not stated,read from the deposit by the inorganics scripts
@@ -982,6 +1032,37 @@ cem_waste_fines_fungi:7da1b442d61f4b145beb,cem_waste_fines_fungi,powder,not stat
 cem_waste_fines_fungi:93186f895d161079d86a,cem_waste_fines_fungi,powder,not stated,read from the deposit by the inorganics scripts
 cem_waste_fines_fungi:999ba96d11c16733920b,cem_waste_fines_fungi,powder,not stated,read from the deposit by the inorganics scripts
 cem_waste_fines_fungi:bcab09f5f71df8e00faf,cem_waste_fines_fungi,powder,not stated,read from the deposit by the inorganics scripts
+cement_seeding_malaga:0907ce657a7e07b10afb,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:0b826b94963496d62c48,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:16c8b460b14b33f481a2,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:1a0c3597703d94cfcd4d,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:211627817bc48bc850b1,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:233e9b90312c92056c13,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:29ac0eee4ba6518675b0,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:2e392798ead91a4bd091,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:3227bdbbebcb7d9654ea,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:3c577a27e05e0eacea04,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:4385be6d6ffbb0c4c50f,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:4689aa68563434e62a63,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:56b22e899961ac6125e5,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:6df56f6e7ae618a0158c,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:756bad025cf1da811e27,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:80acc4136f66d1014b93,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:8a5e80328dcfa7ce40e8,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:91e1112ce3d2bdb32caa,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:9b30b2825345a239e520,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:a7df2c56522b6158269e,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:b51cb965caa4fbf0fde8,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:b5b39a7c5d5a3969206f,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:b6c655265d88d2b707a4,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:b84be4dd6aade7f1eca3,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:b8d1bb833eb3ef210c87,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:bc2f93b0185759d80770,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:c9e944be6cd95422ae0d,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:cfe3fc4c9b9ae821e587,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:d4eeb469f2764110fe6f,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:e13e5ab5eae94a21e4aa,cement_seeding_malaga,powder,powder,read from the deposit: powder
+cement_seeding_malaga:fa418e5a760fbe3ae0b6,cement_seeding_malaga,powder,powder,read from the deposit: powder
 cer_aregua_clay:0047771fe900acd01a4d,cer_aregua_clay,powder,not stated,read from the deposit by the inorganics scripts
 cer_aregua_clay:031c6677bf71c7422b49,cer_aregua_clay,powder,not stated,read from the deposit by the inorganics scripts
 cer_aregua_clay:03273042c75a301fb982,cer_aregua_clay,powder,not stated,read from the deposit by the inorganics scripts
@@ -1599,6 +1680,9 @@ cer_mxene_mo:a7386372c3bad5cfb618,cer_mxene_mo,not stated,not stated,read from t
 cer_mxene_mo:fccd381faedff75bdec4,cer_mxene_mo,not stated,not stated,read from the deposit by the inorganics scripts
 cer_mxene_ti3c2:54b02b3fc10fc123e4ed,cer_mxene_ti3c2,not stated,not stated,read from the deposit by the inorganics scripts
 cer_mxene_ti3c2:c5cbe52f825f6895ea27,cer_mxene_ti3c2,not stated,not stated,read from the deposit by the inorganics scripts
+cer_niobates_da:150537d4d17c6a245e06,cer_niobates_da,powder,not stated,read from the deposit by the inorganics scripts
+cer_niobates_da:6268225bf2fd44b705a4,cer_niobates_da,powder,not stated,read from the deposit by the inorganics scripts
+cer_niobates_da:c70c3e6fe1e1335f3816,cer_niobates_da,powder,not stated,read from the deposit by the inorganics scripts
 cer_nzp_thermal:24e15b13724ffff21e0c,cer_nzp_thermal,powder,not stated,read from the deposit by the inorganics scripts
 cer_nzp_thermal:2b5df2e0844d5ce232b4,cer_nzp_thermal,powder,not stated,read from the deposit by the inorganics scripts
 cer_nzp_thermal:5702401e10e8b23908cd,cer_nzp_thermal,powder,not stated,read from the deposit by the inorganics scripts
@@ -1708,6 +1792,10 @@ cer_zro2_defect:3c15b0aa2ed8b559e26c,cer_zro2_defect,powder,not stated,read from
 cer_zro2_defect:9b79a1fbcf7d4cff7ded,cer_zro2_defect,powder,not stated,read from the deposit by the inorganics scripts
 cer_zro2_defect:d7d218d98f45965ad863,cer_zro2_defect,powder,not stated,read from the deposit by the inorganics scripts
 cer_zro2_defect:f4d3b1e17b76d19be223,cer_zro2_defect,powder,not stated,read from the deposit by the inorganics scripts
+clay_activation_bath:01245714213d9b9e4ac9,clay_activation_bath,powder,powder,read from the deposit: powder
+clay_activation_bath:49155caede5176045ca5,clay_activation_bath,powder,powder,read from the deposit: powder
+clay_activation_bath:afae4d6a381719621a79,clay_activation_bath,powder,powder,read from the deposit: powder
+clay_activation_bath:c2161d340df9ea79f71e,clay_activation_bath,powder,powder,read from the deposit: powder
 cod:013e478b5b14ea5731ce,cod,powder,not stated,SIMULATED powder pattern
 cod:05a9e7fdb40ba469b105,cod,powder,not stated,SIMULATED powder pattern
 cod:05cfa6c16f42879c2a5c,cod,powder,not stated,SIMULATED powder pattern
@@ -1745,6 +1833,19 @@ cod:f4edd6ca2933efac03cd,cod,powder,not stated,SIMULATED powder pattern
 cod:f98af98704097ac5db0b,cod,powder,not stated,SIMULATED powder pattern
 collagen_des:c5cd88aeb5df95a87deb,collagen_des,not stated,solid,the source gives a curve but does not name the method
 collagen_des:e1c0000559785b1ebd70,collagen_des,not stated,solid,the source gives a curve but does not name the method
+cspbbr3_cells_bath:26e8dad6b30acdc3cb1e,cspbbr3_cells_bath,powder,solid,read from the deposit: film in a device
+cspbbr3_cells_bath:9990b10881a61fee3c90,cspbbr3_cells_bath,powder,solid,read from the deposit: film in a device
+cspbbr3_cells_bath:e5509ee31714f75f1ef5,cspbbr3_cells_bath,powder,solid,read from the deposit: film in a device
+cspbbr3_cells_bath:f1e7a21cb8ee18eea5b2,cspbbr3_cells_bath,powder,solid,read from the deposit: film in a device
+cspbbr3_superlattice_iit:2fc38bd02ade2a7c6f2c,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:36a38dfb17c0a6a15a92,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:37270acd69491e06e20a,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:6b4f0c0c5b92049f2de7,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:abf763d9868ca7405c26,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:d9907907d2f056f29650,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:dddf9ad397629ed5a100,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:f1ab76b736b8b3fce17a,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
+cspbbr3_superlattice_iit:f813086b163172b05ce7,cspbbr3_superlattice_iit,powder,solid,read from the deposit: oriented film
 dsc_ebeam:0dea94e728c7573ef8fc,dsc_ebeam,not stated,not stated,the source gives a curve but does not name the method
 dsc_ebeam:34ed3cb195ba4012c121,dsc_ebeam,not stated,not stated,the source gives a curve but does not name the method
 dsc_ebeam:57bce53496b87186dbf2,dsc_ebeam,not stated,not stated,the source gives a curve but does not name the method
@@ -1763,6 +1864,9 @@ dsc_plapha:7ac14665628e994ccbc6,dsc_plapha,not stated,solid,the source gives a c
 dsc_plapha:a273a61e8fb37613c0f9,dsc_plapha,not stated,solid,the source gives a curve but does not name the method
 dsc_plaphbv:49bcdd66326a02c0ea60,dsc_plaphbv,not stated,solid,the source gives a curve but does not name the method
 dsc_plaphbv:e24c26707d193095dded,dsc_plaphbv,not stated,solid,the source gives a curve but does not name the method
+fe2o3_tio2_tabasco:30517525332a156c6cd7,fe2o3_tio2_tabasco,powder,powder,read from the deposit: powder
+fe2o3_tio2_tabasco:c6ff3c0da10638a61507,fe2o3_tio2_tabasco,powder,powder,read from the deposit: powder
+fe2o3_tio2_tabasco:eff0c4380bae3c7a6a38,fe2o3_tio2_tabasco,powder,powder,read from the deposit: powder
 feldspar_vtir:5dce8f24b077db1282bf,feldspar_vtir,powder,powder,the specimen was a powder
 feldspar_vtir:64d9fc5eff307292df31,feldspar_vtir,powder,powder,the specimen was a powder
 feldspar_vtir:6ac409e2b121da17dbde,feldspar_vtir,powder,powder,the specimen was a powder
@@ -1772,6 +1876,97 @@ feldspar_vtir:c4d8ac5de158f1a313ee,feldspar_vtir,powder,powder,the specimen was 
 feldspar_vtir:cbe97fac1e55977647e7,feldspar_vtir,powder,powder,the specimen was a powder
 feldspar_vtir:e138595a685f469475e5,feldspar_vtir,powder,powder,the specimen was a powder
 feldspar_vtir:e28be1dc7ec564cd0171,feldspar_vtir,powder,powder,the specimen was a powder
+fluorographite_olomouc:d45a8940f906b48b7963,fluorographite_olomouc,powder,powder,read from the deposit: powder
+fluorographite_olomouc:e2f3eefe9fea117c4995,fluorographite_olomouc,powder,powder,read from the deposit: powder
+gd_01ag:39ba6fa954b93d28d9a2,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:585d5db1af5b595b155b,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:725a1976cf7586a08f0b,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:9d2781ffc87b047a2bc2,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:a4d511b2bfdb7fd4ef51,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:c47f53317b7c71f59cc3,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:d2696f41357715c43411,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:f82766282123c08efbbe,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_01ag:fbe32ab675d86fee7ccf,gd_01ag,powder,not stated,read from the deposit by the inorganics scripts
+gd_0vqh:559f3359c71441261257,gd_0vqh,powder,not stated,read from the deposit by the inorganics scripts
+gd_0vqh:6e5c67936642fed95c07,gd_0vqh,powder,not stated,read from the deposit by the inorganics scripts
+gd_68tt:96f966f84aea4c3742b3,gd_68tt,powder,not stated,read from the deposit by the inorganics scripts
+gd_68tt:d32dbdb59838f673d027,gd_68tt,powder,not stated,read from the deposit by the inorganics scripts
+gd_7eds:5188cdbbc4902d6accff,gd_7eds,not stated,not stated,read from the deposit by the inorganics scripts
+gd_7eds:6dc75905385d9f2eb75d,gd_7eds,not stated,not stated,read from the deposit by the inorganics scripts
+gd_7v8m:39268dca053065c194fd,gd_7v8m,not stated,not stated,read from the deposit by the inorganics scripts
+gd_7v8m:639422ddc1f708a7e538,gd_7v8m,not stated,not stated,read from the deposit by the inorganics scripts
+gd_7v8m:ea72a132f4fc68bac718,gd_7v8m,not stated,not stated,read from the deposit by the inorganics scripts
+gd_811e:7b6fc58f83794629faa4,gd_811e,powder,not stated,read from the deposit by the inorganics scripts
+gd_811e:83259a02c975e1005d9a,gd_811e,powder,not stated,read from the deposit by the inorganics scripts
+gd_811e:ea4a65c40a6f530e7d54,gd_811e,powder,not stated,read from the deposit by the inorganics scripts
+gd_811e:efbb3068eda74249e93b,gd_811e,powder,not stated,read from the deposit by the inorganics scripts
+gd_cbc8:a06eeecd089921551bee,gd_cbc8,powder,not stated,read from the deposit by the inorganics scripts
+gd_cbc8:d5d730d6eba1999d7fff,gd_cbc8,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:02660d41fed099c1568b,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:33ecaa76243a170637b7,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:5d6fd5f12b63cc3f989f,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:780f36ca7baed74604c3,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:8984428baa7bca7429a9,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:8d26116ce37b19cf549b,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:9df2e8e4dfcd8e7218ea,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:a28ca426158cd09ba1f3,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:ea39bf21f6b2f24f31b0,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_f6en:f25ced20428862487427,gd_f6en,powder,not stated,read from the deposit by the inorganics scripts
+gd_j0fj:db330ea24a58c2ba0fb0,gd_j0fj,powder,not stated,read from the deposit by the inorganics scripts
+gd_m5g5:b514c00d2c133c16c45d,gd_m5g5,powder,not stated,read from the deposit by the inorganics scripts
+gd_m5g5:be444fc12997fc9f5a3a,gd_m5g5,powder,not stated,read from the deposit by the inorganics scripts
+gd_vz96:14133598ed04e28169ba,gd_vz96,powder,not stated,read from the deposit by the inorganics scripts
+gd_vz96:1435d09a5ada87f64f95,gd_vz96,powder,not stated,read from the deposit by the inorganics scripts
+gd_vz96:43dc96c9901d6b895c14,gd_vz96,powder,not stated,read from the deposit by the inorganics scripts
+gd_vz96:9cc85d6361e8745c3697,gd_vz96,powder,not stated,read from the deposit by the inorganics scripts
+gd_vz96:abad77bc39cde12bfd67,gd_vz96,powder,not stated,read from the deposit by the inorganics scripts
+gd_vz96:cddffc3061090473997e,gd_vz96,powder,not stated,read from the deposit by the inorganics scripts
+gd_yhec:38f0a32902c6f79a62b8,gd_yhec,powder,not stated,read from the deposit by the inorganics scripts
+gd_yhec:6fdba53b4d68a125d8cf,gd_yhec,powder,not stated,read from the deposit by the inorganics scripts
+gd_yhec:7d7bcaef1c055dffeb1b,gd_yhec,powder,not stated,read from the deposit by the inorganics scripts
+gd_yhec:7f0f73caf8c152b53a08,gd_yhec,powder,not stated,read from the deposit by the inorganics scripts
+gd_yhec:ab3de9a24e12709f2f63,gd_yhec,powder,not stated,read from the deposit by the inorganics scripts
+gd_yhec:bd1fcdbbce6db1078066,gd_yhec,powder,not stated,read from the deposit by the inorganics scripts
+gd_yt18:1a58b70f5023ce05270a,gd_yt18,not stated,not stated,read from the deposit by the inorganics scripts
+gd_yt18:6f8c3ed2c2186eaf24e0,gd_yt18,not stated,not stated,read from the deposit by the inorganics scripts
+gd_yt18:e7936c0f1ae94b177ff6,gd_yt18,not stated,not stated,read from the deposit by the inorganics scripts
+gd_zqda:91220e938bfa59c8c40a,gd_zqda,powder,not stated,read from the deposit by the inorganics scripts
+gd_zqda:91a2983ee099beb56a77,gd_zqda,powder,not stated,read from the deposit by the inorganics scripts
+gelatin_chitosan_guangxi:25c2bcd1e94999f70baf,gelatin_chitosan_guangxi,powder,powder,read from the deposit: powder
+gelatin_chitosan_guangxi:3a3c0663d7c9d326fdf0,gelatin_chitosan_guangxi,powder,powder,read from the deposit: powder
+gelatin_chitosan_guangxi:46d0a03bbafd07ae39bd,gelatin_chitosan_guangxi,powder,powder,read from the deposit: powder
+gelatin_chitosan_guangxi:6134b31ea095046c35fc,gelatin_chitosan_guangxi,powder,powder,read from the deposit: powder
+gelatin_chitosan_guangxi:c45d01b2140e8da66186,gelatin_chitosan_guangxi,powder,powder,read from the deposit: powder
+gypsum_loughborough:256246812d912c2e26d0,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:40fb9ba2c2287ee313e3,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:53330f2a9be75bf40e3e,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:689f03dcaf20d2c670b2,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:7282d5205e67d6e2a54b,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:889afa193fc7c7a2fccb,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:8f28123b8c2a13982e0a,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:a914a22b9e88c64d9f0c,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:b9eb67f9f341bdfe3f3e,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:bdd2d2e8bf727a417760,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:c499899a6f7fac00885b,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:c74419048b6be163488a,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:d045134c17bb493b93d2,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:e1a7bedfc53292382f8e,gypsum_loughborough,powder,powder,read from the deposit: powder
+gypsum_loughborough:f6f635118d5d0b65ab4b,gypsum_loughborough,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:103073f6719995c9b33b,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:49125016be1646b804f0,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:4962d1392b7d9d00c189,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:4c6122e027dfd97deefa,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:4db40bdbf01823ba9c1d,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:69baba75b4eb73a2fd2d,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:893ea33501dc904791c1,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:b554b044b9193fea249c,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:c2ad8469f5b541174d96,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:de656bfb69b3afc6f1f0,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_orthoniobate_gdansk:ef4d048f7df9c135a3f1,he_orthoniobate_gdansk,powder,powder,read from the deposit: powder
+he_perovskite_gdansk:50f220ed7dae4cbcb4ca,he_perovskite_gdansk,powder,powder,read from the deposit: powder
+he_perovskite_gdansk:698bab87099f04e174f3,he_perovskite_gdansk,powder,powder,read from the deposit: powder
+he_perovskite_gdansk:739052514f1dc9b56c04,he_perovskite_gdansk,powder,powder,read from the deposit: powder
+he_perovskite_gdansk:d2840c0c905413371483,he_perovskite_gdansk,powder,powder,read from the deposit: powder
 hemp_antibacterial:3491d91b04fbd3f48b33,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_antibacterial:3ccf6f0be3a594e1f20f,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 hemp_antibacterial:5cf0f24a9d6ae0a02cdf,hemp_antibacterial,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
@@ -1802,6 +1997,16 @@ keratin_gdansk:3eb4cc933a604b8dee49,keratin_gdansk,powder,powder,a curve of inte
 keratin_gdansk:66844f621dd45696c666,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
 keratin_gdansk:cb96104056445df34e6a,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
 keratin_gdansk:ea85a1feaae075a26604,keratin_gdansk,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
+knn_film_ntnu:0dac93bdf9ed025a04f8,knn_film_ntnu,powder,solid,read from the deposit: epitaxial film
+knn_film_ntnu:2ac6ec1638fa1d61f371,knn_film_ntnu,powder,powder,read from the deposit: powder
+knn_film_ntnu:6af71151e8588fda3e6e,knn_film_ntnu,powder,solid,read from the deposit: epitaxial film
+knn_film_ntnu:8062382ef5c7cef7d8e4,knn_film_ntnu,powder,powder,read from the deposit: powder
+knn_film_ntnu:9b4610562e291b7cc32d,knn_film_ntnu,powder,solid,read from the deposit: epitaxial film
+knn_film_ntnu:b7c7aeeebe2fb804f906,knn_film_ntnu,powder,solid,read from the deposit: epitaxial film
+knn_film_ntnu:d9fcad46419717d140ca,knn_film_ntnu,powder,powder,read from the deposit: powder
+knn_ni_printed:4c95f0650fd99c578955,knn_ni_printed,powder,powder,read from the deposit: powder
+knn_ni_printed:7a92ab3bc62e0bda225d,knn_ni_printed,powder,powder,read from the deposit: powder
+knn_ni_printed:dc40fd2882abbb39f0c3,knn_ni_printed,powder,powder,read from the deposit: powder
 lacquer_kuancai:04297e7d0c3664b57f5d,lacquer_kuancai,powder,powder,a curve of intensity against angle from a powder diffractometer; not single crystal
 ldpe_modifiers:1a40dd4fa7aaecca59af,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
 ldpe_modifiers:288efa626695eb2967a4,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
@@ -1810,6 +2015,26 @@ ldpe_modifiers:a3cb442be2954ae250f3,ldpe_modifiers,not stated,not stated,the sou
 ldpe_modifiers:d9b9c4d439fc7e8ecd80,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
 ldpe_modifiers:e4d0c4c2a199129abef1,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
 ldpe_modifiers:f4183b188043ab700508,ldpe_modifiers,not stated,not stated,the source gives a curve but does not name the method
+lfp_naion_tuberlin:2ba69a84b843d44ed3f1,lfp_naion_tuberlin,powder,powder,read from the deposit: powder
+lfp_naion_tuberlin:323dc28df9c0f9b1be9b,lfp_naion_tuberlin,powder,powder,read from the deposit: powder
+lfp_naion_tuberlin:5a23455d496c00b09fda,lfp_naion_tuberlin,powder,powder,read from the deposit: powder
+lfp_naion_tuberlin:5c4dbd0441bd9c447ed0,lfp_naion_tuberlin,powder,powder,read from the deposit: powder
+lsfm_gdansk:0fa2344d141090e8b933,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:2a87a47330b09bc0bb01,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:3d66995acc6da32f8551,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:41299a2c9e904d49ae29,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:559e8130ccc4a84361fd,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:71266b16654bc716820c,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:92bf2bcbedb9ba344916,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:b7763a117167dddbdb77,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:b818275eabe953005172,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:bf012bd2b494e5bd0cb1,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:c6d117a2c1d878a96448,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:c7c0ebe75e919dcbd7ff,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:cda525a6950b458ca773,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:e2b9fe6051cf74ee0229,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:f38e319a1ea8c3ae0e83,lsfm_gdansk,powder,powder,read from the deposit: powder
+lsfm_gdansk:f497e82aa1fe45ac02e3,lsfm_gdansk,powder,powder,read from the deposit: powder
 metal_aa2024_chips:20a8738f52119ec1c032,metal_aa2024_chips,powder,powder,the specimen was a powder
 metal_aa2024_chips:511a8865a7a4a4f2eab5,metal_aa2024_chips,powder,powder,the specimen was a powder
 metal_aa2024_chips:a4c66e5807aa2338b011,metal_aa2024_chips,not stated,solid,the source gives a curve but does not name the method
@@ -1881,6 +2106,7 @@ metal_ca60_nitrided:d3ab98e7e3957313b205,metal_ca60_nitrided,grazing incidence,s
 metal_ca60_nitrided:f7a1f2de64f6bdca75f7,metal_ca60_nitrided,powder,solid,"deposit: ""Bragg-Brentano""; nitrided steel surface"
 metal_cmsx4_couple:c9b267794bd25d05ed50,metal_cmsx4_couple,not stated,not stated,the source gives a curve but does not name the method
 metal_cmsx4_couple:f0dde538e32a1761620d,metal_cmsx4_couple,not stated,not stated,the source gives a curve but does not name the method
+metal_co101_cast:2e699a1b80d5ca0b74dd,metal_co101_cast,not stated,solid,the source gives a curve but does not name the method
 metal_co_carbide:312ff6a85707e084c832,metal_co_carbide,not stated,solid,the source gives a curve but does not name the method
 metal_co_carbide:390202ce6c242ada61ed,metal_co_carbide,not stated,solid,the source gives a curve but does not name the method
 metal_co_carbide:708f886fad09634811a8,metal_co_carbide,not stated,solid,the source gives a curve but does not name the method
@@ -1954,6 +2180,17 @@ metal_cr_nb_ti_zr_grad:a56ba9801e3304133bac,metal_cr_nb_ti_zr_grad,not stated,so
 metal_cr_nb_ti_zr_grad:a6288ed8a21ec3840d4b,metal_cr_nb_ti_zr_grad,not stated,solid,the source gives a curve but does not name the method
 metal_cr_nb_ti_zr_grad:c0893dd48b5f3f198da4,metal_cr_nb_ti_zr_grad,not stated,solid,the source gives a curve but does not name the method
 metal_cr_nb_ti_zr_grad:c613451d47a7d1076850,metal_cr_nb_ti_zr_grad,not stated,solid,the source gives a curve but does not name the method
+metal_cr_ta_si_ge:2d5859868f2ddf14bf05,metal_cr_ta_si_ge,not stated,not stated,the source gives a curve but does not name the method
+metal_cr_ta_si_ge:f0db825b4bb5006329df,metal_cr_ta_si_ge,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:00b19965e0d2ab3abd80,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:28996b6b4329dd39ad8d,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:33a2938c20d0a24d55be,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:4c4a9e6786a6407dc3b0,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:62f8f34380d9cdf4b0b2,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:842ac585e20bd92b4dc8,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:886141ddcba56aa10720,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:e7623bc87a57d3e24efa,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
+metal_crmnfeconi_sigma:fed2b3924dbf15541b82,metal_crmnfeconi_sigma,not stated,not stated,the source gives a curve but does not name the method
 metal_cu_al_be_gd:1c15b9cabe6468e912bb,metal_cu_al_be_gd,not stated,not stated,the source gives a curve but does not name the method
 metal_cu_al_be_gd:40fcb9c88339305ff4ba,metal_cu_al_be_gd,not stated,not stated,the source gives a curve but does not name the method
 metal_cu_al_be_gd:49f909bde2169bff6342,metal_cu_al_be_gd,not stated,not stated,the source gives a curve but does not name the method
@@ -2197,7 +2434,60 @@ metal_ni_alnb:58fd8beade5a2c98190c,metal_ni_alnb,not stated,not stated,the sourc
 metal_ni_alnb:bed152f72443c0b3a157,metal_ni_alnb,not stated,not stated,the source gives a curve but does not name the method
 metal_ni_alnb:f3339efc337610b771f5,metal_ni_alnb,not stated,not stated,the source gives a curve but does not name the method
 metal_ni_alnb:fd86180f5f748de881b8,metal_ni_alnb,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:189c45aea436bd50755a,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:29dbdb814b07c7bbc89b,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:453d70fa56002986e040,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:487073bf4578e7601f90,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:8099ef656feb04253181,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:ae3a11b261ed265746bd,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:b6503626a6c03bae9e46,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_alnb_oxid:ce91a8e10bca9679a151,metal_ni_alnb_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:025ebd2732cd079f3238,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:0ab8136db20e16df7aea,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:11bd767b48d2f18b208b,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:28ee32a5e5e78db247d3,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:2f84737f7b500016cdaf,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:3878e16fa62464d101b5,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:3dfaeb905060f7031016,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:42a76c2ccd05145d4b47,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:4872cccb0f355a9c01da,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:4a5a5f3a634b9bd078d0,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:53c89c143f42c7bd4a1c,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:548dc89d3c2a27f2ba2f,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:5fbc7562a71c9dea587b,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:64d85157d12e455982c7,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:7014ba701aaef7d4e8cd,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:7df9c4b6d320653ffcd0,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:8d931b492557f97733e6,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:92de615d02d77da312e9,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:9cc2f297ed558829a126,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:a95ae7ad6b31fe3f195a,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:b09908eb51f39294c038,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:bee9231c8e04907131f3,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:bf9b7f6941f71b0ab917,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:c4272025360b03d2dadf,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:d51e6b37f1a1769ba2fc,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:e6191ea96714a685c704,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_co_al_ti_cr:ec7986107f6481b83962,metal_ni_co_al_ti_cr,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:1e0967265106145b1162,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:2522c1a9eeafb8bcee8f,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:41539e4e3de98b11ada9,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:d5d2993fc205ea90240c,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:d90954b331ad16c6db72,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:decc36875c52d5a1a942,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:df3f0285475039ed0f97,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:e42e060705697265c2da,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_delta:f6a50b0f01e6696fa831,metal_ni_delta,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_dual:76007c9f5eb7d3afb240,metal_ni_dual,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_dual:796a1d1ea13e935219d7,metal_ni_dual,not stated,not stated,the source gives a curve but does not name the method
+metal_ni_dual:7ed7b0067bc8118c2fe4,metal_ni_dual,not stated,not stated,the source gives a curve but does not name the method
 metal_ni_foam:91e5fe7e907d3fa22422,metal_ni_foam,not stated,solid,the source gives a curve but does not name the method
+metal_ni_nbtati_oxid:1e4120de62f7aea40373,metal_ni_nbtati_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_nbtati_oxid:40294bf0dec7258da399,metal_ni_nbtati_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_nbtati_oxid:b2d1eb92bfb17e235d18,metal_ni_nbtati_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_nbtati_oxid:bcc7670d3b6e0cf8a0d6,metal_ni_nbtati_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_nbtati_oxid:f3e6f360d7b2a320878f,metal_ni_nbtati_oxid,not stated,solid,the source gives a curve but does not name the method
+metal_ni_nbtati_oxid:fa23bf407dbb5f786f61,metal_ni_nbtati_oxid,not stated,solid,the source gives a curve but does not name the method
 metal_ni_tcp:6c5153854fed3ac3d4e8,metal_ni_tcp,powder,powder,the specimen was a powder
 metal_ni_tcp:88090edaf0dfe0a69633,metal_ni_tcp,powder,powder,the specimen was a powder
 metal_ni_tcp:d8cf742d7fa512bc12a2,metal_ni_tcp,powder,powder,the specimen was a powder
@@ -2248,6 +2538,15 @@ metal_pd_os:5fc49272dacd842bc150,metal_pd_os,not stated,solid,an electrodeposite
 metal_pd_os:983e10cbabe1a599246a,metal_pd_os,not stated,solid,an electrodeposited film
 metal_pd_os:a9fed7f3f689e047c5f9,metal_pd_os,not stated,solid,an electrodeposited film
 metal_pd_os:fc3bc2c2d17c88bf089a,metal_pd_os,not stated,solid,an electrodeposited film
+metal_rsa_aged:1280e83c6e5386a022b8,metal_rsa_aged,not stated,solid,the source gives a curve but does not name the method
+metal_rsa_aged:319ddbda2e6ea876e151,metal_rsa_aged,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_aged:5d6dae03623a528054eb,metal_rsa_aged,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_aged:f58a1b7b830be524f2cc,metal_rsa_aged,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_cast:0311d51a4d03b31ca97e,metal_rsa_cast,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_cast:dd26ee853676d196265f,metal_rsa_cast,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_heated:712e8d36524364a226ed,metal_rsa_heated,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_heated:74a2357e2294ff3a8324,metal_rsa_heated,not stated,not stated,the source gives a curve but does not name the method
+metal_rsa_heated:77ebef29312bf46c97da,metal_rsa_heated,not stated,not stated,the source gives a curve but does not name the method
 metal_sn_ag_ht:1bc0fa24c64dd1ae56ec,metal_sn_ag_ht,not stated,not stated,the source gives a curve but does not name the method
 metal_sn_ag_ht:3c9b4b60b55c4960f957,metal_sn_ag_ht,not stated,not stated,the source gives a curve but does not name the method
 metal_sn_ag_ht:51d2c60d128566a91135,metal_sn_ag_ht,not stated,not stated,the source gives a curve but does not name the method
@@ -2298,8 +2597,34 @@ metal_ti15mo:1a27f672fd795da4118d,metal_ti15mo,not stated,solid,the source gives
 metal_ti15mo:3a04d10447a15c6d32b4,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
 metal_ti15mo:3fdcba278173312ebdbc,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
 metal_ti15mo:8c9ed0793fdd6afbd1db,metal_ti15mo,not stated,solid,the source gives a curve but does not name the method
+metal_ti18nb_omega:4ca807110ae7e8a56834,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:9e11ed4ba05b89d6c8b8,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:9fd9389f07b1b3da746f,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:b866b5357cf08841c4a1,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:e7dd3b67c1031ab84a54,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:ecc0202be2e86e771a0d,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:f3bcb6e6ea552dff1e4f,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
+metal_ti18nb_omega:ff5e6fde284d0e635c26,metal_ti18nb_omega,not stated,not stated,the source gives a curve but does not name the method
 metal_ti2448:c04006eaebdee6e9c66f,metal_ti2448,not stated,not stated,the source gives a curve but does not name the method
 metal_ti2448:e15743974927de7da86d,metal_ti2448,not stated,not stated,the source gives a curve but does not name the method
+metal_ti2448_quench:aac3a48702dd0db12226,metal_ti2448_quench,not stated,solid,the source gives a curve but does not name the method
+metal_ti2448_quench:be8d763ea931971d6f79,metal_ti2448_quench,not stated,not stated,the source gives a curve but does not name the method
+metal_ti2448_stress:33b673e6d925fd68feb5,metal_ti2448_stress,not stated,not stated,the source gives a curve but does not name the method
+metal_ti2448_stress:5419e3e1fbe3e4978265,metal_ti2448_stress,not stated,solid,the source gives a curve but does not name the method
+metal_ti2448_stress:5f8ae94b78b23b9d4a7f,metal_ti2448_stress,not stated,solid,the source gives a curve but does not name the method
+metal_ti24nb_cycle:40f279b88abe65bc0084,metal_ti24nb_cycle,not stated,not stated,the source gives a curve but does not name the method
+metal_ti24nb_cycle:7c4f94f106ee7357e203,metal_ti24nb_cycle,not stated,not stated,the source gives a curve but does not name the method
+metal_ti24nb_cycle:b01bf0b71fd06b64e62c,metal_ti24nb_cycle,not stated,not stated,the source gives a curve but does not name the method
+metal_ti24nb_cycle:fca6a82cd0bbbac7f1bd,metal_ti24nb_cycle,not stated,not stated,the source gives a curve but does not name the method
+metal_ti24nb_quench:90f27c268e0c0e7dc3ef,metal_ti24nb_quench,not stated,solid,the source gives a curve but does not name the method
+metal_ti24nb_quench:9db71aa1c4939156bbb6,metal_ti24nb_quench,not stated,solid,the source gives a curve but does not name the method
+metal_ti24nb_quench:cd772bceeeeed62d0ebb,metal_ti24nb_quench,not stated,solid,the source gives a curve but does not name the method
+metal_ti24nb_quench:d33efe6f4274a28b9976,metal_ti24nb_quench,not stated,not stated,the source gives a curve but does not name the method
+metal_ti24nb_quench:d5ef722bdd8d1fa6486b,metal_ti24nb_quench,not stated,not stated,the source gives a curve but does not name the method
+metal_ti26nb_aged:20a6b4117e015d92939c,metal_ti26nb_aged,not stated,not stated,the source gives a curve but does not name the method
+metal_ti26nb_aged:4ba87e0d4a16fa02f2b9,metal_ti26nb_aged,not stated,solid,the source gives a curve but does not name the method
+metal_ti26nb_aged:6c56d61015cfc4e5a8e2,metal_ti26nb_aged,not stated,solid,the source gives a curve but does not name the method
+metal_ti26nb_aged:a06478517707a0ee1a32,metal_ti26nb_aged,not stated,not stated,the source gives a curve but does not name the method
 metal_ti5553_mo:22d4af8a4e6862c86a3c,metal_ti5553_mo,not stated,solid,the source gives a curve but does not name the method
 metal_ti5553_mo:c6c528d91e610b3a02b8,metal_ti5553_mo,not stated,solid,the source gives a curve but does not name the method
 metal_ti5553_mo:ed9df3082a706647afee,metal_ti5553_mo,not stated,solid,the source gives a curve but does not name the method
@@ -2319,6 +2644,8 @@ metal_ti_co_beta:7d0adaedcb470941b5e3,metal_ti_co_beta,not stated,solid,the sour
 metal_ti_co_beta:838c195f3cd0a5e834e1,metal_ti_co_beta,not stated,solid,the source gives a curve but does not name the method
 metal_ti_co_beta:a2d327db96baaa439883,metal_ti_co_beta,not stated,solid,the source gives a curve but does not name the method
 metal_ti_co_beta:b87eed318a3364c51341,metal_ti_co_beta,not stated,solid,the source gives a curve but does not name the method
+metal_ti_fe_al_b2:40cbcbc89ded7ed25559,metal_ti_fe_al_b2,not stated,solid,the source gives a curve but does not name the method
+metal_ti_fe_al_b2:825aafd1749f01fd5ea4,metal_ti_fe_al_b2,not stated,solid,the source gives a curve but does not name the method
 metal_ti_hydrogen:0279731ae712ac5ed219,metal_ti_hydrogen,powder,powder,the specimen was a powder
 metal_ti_hydrogen:0794d6d8b82c0d6cf44e,metal_ti_hydrogen,powder,powder,the specimen was a powder
 metal_ti_hydrogen:7c02e220c3452ffd3631,metal_ti_hydrogen,powder,powder,the specimen was a powder
@@ -2335,14 +2662,64 @@ metal_ti_nb_au:678e6ead0d1e77b1af1c,metal_ti_nb_au,not stated,solid,the source g
 metal_ti_nb_au:975806cb77d0284a7c6c,metal_ti_nb_au,not stated,solid,the source gives a curve but does not name the method
 metal_ti_nb_au:f11c1aee6410c6936fa9,metal_ti_nb_au,not stated,solid,the source gives a curve but does not name the method
 metal_ti_nb_au:f5aea29f6de640975ae0,metal_ti_nb_au,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_cool:034c5e672a7144044d46,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:0cba85d101456f4fc6fe,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:0f2cdff93251eecb44c2,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:146a261c79349686d432,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:27a37b80e050256715c5,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:50564293cfd5c8830750,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:6d1b371d3869fd8f5651,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:7355d905c01bd8bbf4de,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:7890f880465698ff4da6,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:7a98b716f966b0cc8547,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:8681dac1ed8571650b59,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:8dbf92406a212f01b6e6,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:b7f5c4f67f9e1c62aac3,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:be1e831e3ef927eb2326,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:eb1f25b9b7ff7f8cdcb0,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_cool:eb5a6e7497d5fcd321ed,metal_ti_nb_cool,not stated,not stated,the source gives a curve but does not name the method
 metal_ti_nb_fe_sn:0cb0df4a998972f8a94c,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
 metal_ti_nb_fe_sn:19a6f0028e8f8c0acf5d,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
 metal_ti_nb_fe_sn:8199f3990f90ea1b472e,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
 metal_ti_nb_fe_sn:ef13111cac2f5b1fbdda,metal_ti_nb_fe_sn,not stated,solid,deposit title: alloys made by PBF-LB (printed)
+metal_ti_nb_o:0795ad9fca33c116e36d,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:0be7803630b6cc9a7e47,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:22ba3b0101b48a4c5e4e,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:26a81acf610d88d7d8a7,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:43b7167a5d7e74469351,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:66ba028057e5ef38e4a5,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:787fdb6d8390df1d3b16,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:88671f288377c36fb988,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:8911c272741a77ba73a1,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:acd0d9244af904d00fbf,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:b3f32d30b6e95948f853,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:d05bd2b099851f576946,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:ebfd124c4d664c437384,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:ec8ee9ccb0c3d702a93c,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_o:f4a6600b06716a5a9712,metal_ti_nb_o,not stated,solid,the source gives a curve but does not name the method
 metal_ti_nb_sn:02baa78ab90a4b08283c,metal_ti_nb_sn,not stated,solid,the source gives a curve but does not name the method
 metal_ti_nb_sn:361ed819697c9a763fa9,metal_ti_nb_sn,not stated,solid,the source gives a curve but does not name the method
 metal_ti_nb_sn:3e978a28fc78b69e5f40,metal_ti_nb_sn,not stated,solid,the source gives a curve but does not name the method
 metal_ti_nb_sn:a7d87a9b2dbb5f49d1a5,metal_ti_nb_sn,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_zr:07d55711951fcc80ad31,metal_ti_nb_zr,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_zr:10a49f79fe93eacfe3b9,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:18dda17da97630e49bdb,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:19ecfd72ac9b4b78a4bd,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:1c0fd148a7faabf313e0,metal_ti_nb_zr,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_zr:2ec0df8f593d5b8cbd4c,metal_ti_nb_zr,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_zr:3c00d6c10120c22935c7,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:4aac7e753f52fe5b74bb,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:5295f988983e2e8e9db8,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:52c02f8a8bfb7daf7e16,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:55f5fb3901569f4f778d,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:618ecd04416e41c08e4d,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:8a8c2eda49a8332205c2,metal_ti_nb_zr,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_zr:996fea0e93d3cdf31cc5,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:a158d9d80396dce1b37b,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:c9f622231f226ac5ad8d,metal_ti_nb_zr,not stated,solid,the source gives a curve but does not name the method
+metal_ti_nb_zr:d288855dec3a5712f296,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:f333d0382989f4b00e08,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_nb_zr:f90b6f68e58b7150c9a7,metal_ti_nb_zr,not stated,not stated,the source gives a curve but does not name the method
 metal_ti_near_alpha:bf1dd19205af540d6a10,metal_ti_near_alpha,not stated,not stated,the source gives a curve but does not name the method
 metal_ti_near_alpha:c49ef4e31c4962ee5415,metal_ti_near_alpha,not stated,not stated,the source gives a curve but does not name the method
 metal_ti_nitride:095c63ead70116d02e28,metal_ti_nitride,powder,powder,the specimen was a powder
@@ -2363,6 +2740,61 @@ metal_ti_nitride:c05d8ddbee17a7935d96,metal_ti_nitride,powder,powder,the specime
 metal_ti_nitride:d39b4f6edb6fc689643e,metal_ti_nitride,powder,powder,the specimen was a powder
 metal_ti_nitride:e2a1da59733e0de36ea9,metal_ti_nitride,powder,powder,the specimen was a powder
 metal_ti_nitride:ec7026aaa5c08450a437,metal_ti_nitride,powder,powder,the specimen was a powder
+metal_ti_ta_nb_zr:088133f2c83e4ff1ceb5,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:215a05fa872bc2533a7d,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:2649a6230added1725c6,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:325d6870dd4491185909,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:3627aa4e28854f20c19d,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:46022c5500ac5d6a62ee,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:5d92e5a577c15d9459dd,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:6e7dd2e5ec73d2b87511,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:6f4551af610ac2c72b35,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:6ff3ba32dd03c366167c,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:759e901ee73c24d668e8,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:785a933203314bcd161d,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:7d2a29f750a879d2a767,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:81c981ce5ae0dfc2ee94,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:8240018300cbf073c906,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:869ea43ed30558f4dbbd,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:87b8b8d34e948833c21b,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:91703900cacb1e00d85d,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:953b1a7e1a35562a9e8a,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:9e91158159eb808de5ab,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:a9d68fcd4f1d869bbb5a,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:bf53d342cfcf552d4b65,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:c05555b617735f5a3629,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:cfc3c33555d5fe01d7c6,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_nb_zr:dc9a1d233f093c2817b3,metal_ti_ta_nb_zr,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:0ecad5cf79a48ff5cdb0,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:31db176070b853effd99,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:379f695e7f787c819979,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:3d7393fc656525f7a31c,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:476d74ff243579956cc0,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:49cf3335495419f15914,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:4fd26ee27341d86df1ed,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:55e0b0b77f35166ee907,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:5fe6e1fcda37fcb810c8,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:6ed0d3bee55034633d57,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:84f15500551cb55a450f,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:8ae99a416ea837d6feb7,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:905856adb27e63b62c56,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:9140af417dbf79b2de16,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:af78ba88d663de7c5118,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:b0d19d78b11ac681e18a,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:b681c7b39246625e7d52,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:c476399895f7679601a6,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:cfd5988a911a4fca9195,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:ef0f3a95ab545ddc8783,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_ti_ta_v_w:f28b5a8f979707fe0a75,metal_ti_ta_v_w,not stated,not stated,the source gives a curve but does not name the method
+metal_tife_mn:02a938058000fb7e3afb,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:03831a0e2023248b331c,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:5c4afb2596a0797cca22,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:7cb09f6bc64ded2a2cd3,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:95cce7bbfa30435cd5d5,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:b2476ae1234dd7860362,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:c7276f333ac8f7ba3361,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:e1dff442093a27bfcca3,metal_tife_mn,powder,powder,the specimen was a powder
+metal_tife_mn:f71f9fba2e019071ec7b,metal_tife_mn,powder,powder,the specimen was a powder
 metal_tifemoal:20291c19bb1aaad772bd,metal_tifemoal,not stated,not stated,the source gives a curve but does not name the method
 metal_tifemoal:2bd1edefd740f0626672,metal_tifemoal,not stated,not stated,the source gives a curve but does not name the method
 metal_tifemoal:2d019733c048381b6191,metal_tifemoal,not stated,not stated,the source gives a curve but does not name the method
@@ -2438,6 +2870,14 @@ metal_zn_mg:917bf4c47df5ab3478b0,metal_zn_mg,powder,powder,the specimen was a po
 metal_zn_mg:9568051f6a5ff3ea5d5c,metal_zn_mg,not stated,solid,the source gives a curve but does not name the method
 metal_zn_mg:cfcaf5979f7aabd7f618,metal_zn_mg,powder,powder,the specimen was a powder
 metal_zn_mg:d720c253b45c87a9ca87,metal_zn_mg,powder,powder,the specimen was a powder
+metal_zr_gd:06c376d095bfa6e25451,metal_zr_gd,not stated,not stated,the source gives a curve but does not name the method
+metal_zr_gd:74892b928c596b101b7c,metal_zr_gd,not stated,not stated,the source gives a curve but does not name the method
+metal_zr_gd:9373fc63982a20f18210,metal_zr_gd,not stated,not stated,the source gives a curve but does not name the method
+metal_zr_gd:e0232b07aa8621ced15b,metal_zr_gd,not stated,not stated,the source gives a curve but does not name the method
+metal_zr_gd:e55c67f3e6e1beb3786a,metal_zr_gd,not stated,not stated,the source gives a curve but does not name the method
+metal_zr_gd:f69afd083e922690f46b,metal_zr_gd,not stated,not stated,the source gives a curve but does not name the method
+mnfe2o4_gdansk:44c62b4e41cb05077e2d,mnfe2o4_gdansk,powder,powder,read from the deposit: powder
+mnfe2o4_gdansk:4eb61fd359dc23a8833e,mnfe2o4_gdansk,powder,powder,read from the deposit: powder
 mnhn:01f798c2d067aabbe136,mnhn,powder,powder,the specimen was a powder
 mnhn:04751a80d7b58f37def6,mnhn,powder,powder,the specimen was a powder
 mnhn:04d41b2be6d441e5b68f,mnhn,powder,powder,the specimen was a powder
@@ -2647,6 +3087,54 @@ mnhn:faa45b7c66c5657ea59e,mnhn,powder,powder,the specimen was a powder
 mnhn:fc775c7259568bbb42a5,mnhn,powder,powder,the specimen was a powder
 mnhn:fd65643d08d49ce68d9e,mnhn,powder,powder,the specimen was a powder
 mnhn:febf479f741a42703623,mnhn,powder,powder,the specimen was a powder
+mo2ga2c_gdansk:a2a08d0180f701518b36,mo2ga2c_gdansk,powder,powder,read from the deposit: powder
+mo2ga2c_gdansk:b14bae36856ae231563b,mo2ga2c_gdansk,powder,powder,read from the deposit: powder
+mo2ga2c_gdansk:be9f7cdcf5bfde759a29,mo2ga2c_gdansk,powder,powder,read from the deposit: powder
+mo2ga2c_gdansk:de658f638b40f571579a,mo2ga2c_gdansk,powder,powder,read from the deposit: powder
+mo2ga2c_gdansk:feb134be0c69ff50619f,mo2ga2c_gdansk,powder,powder,read from the deposit: powder
+mos2_boron_zut:2ff5da9cab079c1e09d5,mos2_boron_zut,powder,powder,read from the deposit: powder
+mos2_boron_zut:83bcc91b597b11e9d039,mos2_boron_zut,powder,powder,read from the deposit: powder
+mos2_boron_zut:deb1afdb8d0db62c5006,mos2_boron_zut,powder,powder,read from the deposit: powder
+mose2_boron_zut:17d653ee18ceb0cd983c,mose2_boron_zut,powder,powder,read from the deposit: powder
+mose2_boron_zut:cf5d688d322389fb694c,mose2_boron_zut,powder,powder,read from the deposit: powder
+mxene_manchester:1ce5e82369d21f9acaff,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:2598d7743b3a4e893a89,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:309f0482c75a9578c4e9,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:3397c53dd88ccc217dc9,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:33de413978cc78a2285d,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:589c0d2e6f687143780b,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:590ad219e350bcacd36f,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:5d1905ca33f964930a99,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:73b221465bbb0e378386,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:76d1db1b1a07764403da,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:7d569942b11069c6b20e,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:8752a2f3fdfa478cd653,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:8e61c1e42107428eae1b,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:95a7685790dec1fbc954,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:c0467a58521d5e254d53,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:d0f9767fcd8a4f4df41f,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:d1d1a4cbd7883b3c9229,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:f27a56b8a530081ae667,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_manchester:fe9c3ad56f54e1c294e2,mxene_manchester,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:0225b763d7c3a79f5c40,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:076820a902e8d039427e,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:076c10338371adfe9dcc,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:17b33f107ce18e129b66,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:2fd281e81af7256bc19a,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:316706fe6d45058afa1f,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:4da214f48b036ee7f45b,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:50bca0c85c5f38d096cc,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:685372cb53a3587e6ec3,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:7f79e9c114399488b7e0,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:8ce660c2580dfcd9a54d,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:95392f809188a04fe89b,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:a3efe61b95bb2f62c4b6,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:a845109e604df49f6182,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:b11ed2371838c1fa6e84,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:badcade839e21ed71dea,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:c93ef2f7d81eea3687ce,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:d01bc498cffccbe28e50,mxene_zut_szczecin,powder,powder,read from the deposit: powder
+mxene_zut_szczecin:ef81b1962b8773549206,mxene_zut_szczecin,powder,powder,read from the deposit: powder
 nb_minerals:055f5bec8f2142c19944,nb_minerals,powder,powder,the specimen was a powder
 nb_minerals:16e07b70deaaf44abeb7,nb_minerals,powder,powder,the specimen was a powder
 nb_minerals:1b7e501ff2d06a8f3231,nb_minerals,powder,powder,the specimen was a powder
@@ -2656,6 +3144,11 @@ nb_minerals:84726d561e75f498ac05,nb_minerals,powder,powder,the specimen was a po
 nb_minerals:df4a848133a4b991fa5a,nb_minerals,powder,powder,the specimen was a powder
 nb_minerals:ebea101f8879179f9f74,nb_minerals,powder,powder,the specimen was a powder
 nb_minerals:ef6be6cfe3d4d80f11ab,nb_minerals,powder,powder,the specimen was a powder
+nd2zr2o7_barc:ade258092ea9c5d3cd55,nd2zr2o7_barc,powder,powder,read from the deposit: powder
+nio_ysz_prague:294da5073c8f3de0619a,nio_ysz_prague,powder,powder,read from the deposit: powder
+nio_ysz_prague:63834a8ac8e130260d7c,nio_ysz_prague,powder,powder,read from the deposit: powder
+nio_ysz_prague:6ee6685f96a7c5c63e9b,nio_ysz_prague,powder,powder,read from the deposit: powder
+nio_ysz_prague:b490fa1c4b44475a6f8e,nio_ysz_prague,powder,powder,read from the deposit: powder
 opxrd:00463abd2ad2f39fd130,opxrd,powder,solid,the database describes itself as powder X-ray diffraction
 opxrd:00491e7fa5314baeaebb,opxrd,powder,solid,the database describes itself as powder X-ray diffraction
 opxrd:005e4a1123918c7e832d,opxrd,powder,powder,the database describes itself as powder X-ray diffraction
@@ -4772,6 +5265,103 @@ opxrd:ff8bd32405bbe29a3b6d,opxrd,powder,powder,the database describes itself as 
 opxrd:ff93f0a56c32905f6dbe,opxrd,powder,powder,the database describes itself as powder X-ray diffraction
 opxrd:ffafb77c96c25234c9a0,opxrd,powder,powder,the database describes itself as powder X-ray diffraction
 opxrd:ffbfc81045ed2e538f28,opxrd,powder,solid,the database describes itself as powder X-ray diffraction
+ox_bath_fe_microwave:4461a030ffbda4d0181e,ox_bath_fe_microwave,powder,not stated,read from the deposit by the inorganics scripts
+ox_bath_fe_microwave:76575ec8bb4caf138ce9,ox_bath_fe_microwave,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_biocl:023c4a14570c743ed60e,ox_bi2o3_biocl,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_biocl:03f34e1a567a7224fc2d,ox_bi2o3_biocl,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_biocl:1df3c818ef01d2bc66c4,ox_bi2o3_biocl,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_biocl:8db577d53e1d087bf4b3,ox_bi2o3_biocl,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_biocl:b2db365c4917b2c80a56,ox_bi2o3_biocl,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_biocl:f9748ff161729f64b1cd,ox_bi2o3_biocl,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_delta:3d9173c54d5727cb9a2b,ox_bi2o3_delta,powder,not stated,read from the deposit by the inorganics scripts
+ox_bi2o3_delta:ee9efb075bfb4c4aff1e,ox_bi2o3_delta,powder,not stated,read from the deposit by the inorganics scripts
+ox_bisbte:80f5326ce6216b13242e,ox_bisbte,powder,not stated,read from the deposit by the inorganics scripts
+ox_bisbte:85f81aa4153006739154,ox_bisbte,powder,not stated,read from the deposit by the inorganics scripts
+ox_bisbte:8da14a1ddaf4e28cd687,ox_bisbte,powder,not stated,read from the deposit by the inorganics scripts
+ox_bisbte:cdb02b0513858a6c9fb0,ox_bisbte,powder,not stated,read from the deposit by the inorganics scripts
+ox_bisbte:d108af3dd61416426993,ox_bisbte,powder,not stated,read from the deposit by the inorganics scripts
+ox_bisbte:ee9ba6159d05496afc2c,ox_bisbte,powder,not stated,read from the deposit by the inorganics scripts
+ox_cela:2bd535bff91059e328f6,ox_cela,powder,not stated,read from the deposit by the inorganics scripts
+ox_cela:35f5c1acc95bda25d834,ox_cela,powder,not stated,read from the deposit by the inorganics scripts
+ox_cela:3c99f50edc7ed2f88639,ox_cela,powder,not stated,read from the deposit by the inorganics scripts
+ox_cela:870f0bae790e487a1c1d,ox_cela,powder,not stated,read from the deposit by the inorganics scripts
+ox_cela:d571f1e89474c4c81d32,ox_cela,powder,not stated,read from the deposit by the inorganics scripts
+ox_cela:da4d799110020555b811,ox_cela,powder,not stated,read from the deposit by the inorganics scripts
+ox_cr2o3:642c93751cf2914b1c74,ox_cr2o3,powder,not stated,read from the deposit by the inorganics scripts
+ox_fe_xafs:1979b43558716dd912e5,ox_fe_xafs,powder,not stated,read from the deposit by the inorganics scripts
+ox_fe_xafs:69a6191ba1b5a98dbb1d,ox_fe_xafs,powder,not stated,read from the deposit by the inorganics scripts
+ox_fe_xafs:7dcbe60f2e6bd6b26de6,ox_fe_xafs,powder,not stated,read from the deposit by the inorganics scripts
+ox_fe_xafs:81290b7910a120a204e4,ox_fe_xafs,powder,not stated,read from the deposit by the inorganics scripts
+ox_fe_xafs:97ed56c2da1e281cdf5c,ox_fe_xafs,powder,not stated,read from the deposit by the inorganics scripts
+ox_fe_xafs:ef7fb5666e8c030bf3c9,ox_fe_xafs,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:0e395ab4a1ab91078253,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:3c1a2bfd5b04ebdf06e0,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:6a63ca47eac3cd0a8dd3,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:8e80249d074b49f0483e,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:98bac07daf9db3957cbe,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:99b773d52a4f5346fb60,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:adbea30acb12151048c4,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:c28a9ab8a2389920f68b,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:d8b6032ae4c56aac0122,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:f9a294abec2968efb69c,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_geo2:fe5bf9835cfbae831424,ox_geo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_ald:1597bfbe28eb0b7c7727,ox_hfo2_ald,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:05fd8658133c4bec2fee,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:7c050443d057217dee33,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:937c41ef4a8695ab2f4d,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:9efa39c58e06a120bcb3,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:b85ce881710a48af97e8,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:c4ce29002a27d0c55b3a,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:cad01cf17ee593670f88,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:d7afb2b5f3dc4c60cdae,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_hfo2_passiv:defc21560886454b1f21,ox_hfo2_passiv,grazing incidence,not stated,read from the deposit by the inorganics scripts
+ox_magmag:798da910c5201683d5c8,ox_magmag,powder,not stated,read from the deposit by the inorganics scripts
+ox_magmag:8d8e775c0519556d0b6a,ox_magmag,powder,not stated,read from the deposit by the inorganics scripts
+ox_magmag:beea96687985101197a6,ox_magmag,powder,not stated,read from the deposit by the inorganics scripts
+ox_magmag:e5932216f263e316cebe,ox_magmag,powder,not stated,read from the deposit by the inorganics scripts
+ox_magmag:f4dad2f2e4705d4333ff,ox_magmag,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:0c2f1313ab1897c1854d,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:1111f98c935eaebe464d,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:38727db0f0db21f3b141,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:8f4827dac8841a0cf624,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:b0c68c868dbe18388079,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:b2bae1b877b0cb45492f,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:c7677adcd371666c1c5b,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:ca8b7cc3bb2c2c4ac943,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:ce89d1faf159b8b8498a,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_mnruo2:e71d7457dad8c98d30d8,ox_mnruo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_natao3:191d214663291c83eb20,ox_natao3,powder,not stated,read from the deposit by the inorganics scripts
+ox_natao3:2b5b09aa836bc8a2e2ae,ox_natao3,powder,not stated,read from the deposit by the inorganics scripts
+ox_natao3:682676b9b0ef010efccc,ox_natao3,powder,not stated,read from the deposit by the inorganics scripts
+ox_natao3:7d5035dff85718cb6e28,ox_natao3,powder,not stated,read from the deposit by the inorganics scripts
+ox_natao3:dc6eb6417ecb5ca2de51,ox_natao3,powder,not stated,read from the deposit by the inorganics scripts
+ox_natao3:f12df289341266024aff,ox_natao3,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:1662be4196850aab3a4e,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:3f7441efbdd8e8c10340,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:43a4961c671bb8efad79,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:534c6f4c67eb251c2d24,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:97e6e933775afe3043fa,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:99c305869aaee7d32a0f,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_nb2o5_moo2:d5fabd3ac96c8d6749a0,ox_nb2o5_moo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_ruo2_raman:e6bf0607f4851aad05c5,ox_ruo2_raman,powder,not stated,read from the deposit by the inorganics scripts
+ox_sb_anode:07c0a678d49cc2ea4561,ox_sb_anode,powder,not stated,read from the deposit by the inorganics scripts
+ox_sb_anode:080f1941f8837639edee,ox_sb_anode,powder,not stated,read from the deposit by the inorganics scripts
+ox_sb_anode:155105ba0b5b34c3f5ab,ox_sb_anode,powder,not stated,read from the deposit by the inorganics scripts
+ox_sb_anode:7c662e69086c38177d43,ox_sb_anode,powder,not stated,read from the deposit by the inorganics scripts
+ox_uo2:4cd0eae939d35d4a16db,ox_uo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_uo2:91206d2476358bf8863c,ox_uo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_uo2:ed7c4d39a2d6835d88c9,ox_uo2,powder,not stated,read from the deposit by the inorganics scripts
+ox_vcro:130b49b99822664da7e0,ox_vcro,powder,not stated,read from the deposit by the inorganics scripts
+ox_vcro:499f913436239f9b2d80,ox_vcro,powder,not stated,read from the deposit by the inorganics scripts
+ox_vcro:6a8caf4a2fa5d2d1152c,ox_vcro,powder,not stated,read from the deposit by the inorganics scripts
+ox_vcro:a1745c8011b8818ac61c,ox_vcro,powder,not stated,read from the deposit by the inorganics scripts
+ox_vcro:bc1371eb8354a9b14538,ox_vcro,powder,not stated,read from the deposit by the inorganics scripts
+ox_vcro:bdd939d7689f9e2651a7,ox_vcro,powder,not stated,read from the deposit by the inorganics scripts
+ox_w_cd:1b3092c64830dca4a060,ox_w_cd,powder,not stated,read from the deposit by the inorganics scripts
+ox_w_cd:3b14f7a1931908ee7d6a,ox_w_cd,powder,not stated,read from the deposit by the inorganics scripts
+ox_w_cd:64650cabd2d44e6c2dcc,ox_w_cd,powder,not stated,read from the deposit by the inorganics scripts
+ox_w_cd:80ff447cf37b9181432f,ox_w_cd,powder,not stated,read from the deposit by the inorganics scripts
+ox_w_cd:b1bb73eb5f218ab4977e,ox_w_cd,powder,not stated,read from the deposit by the inorganics scripts
 pa6_pet_edmond:335532b9ee52dae85864,pa6_pet_edmond,powder,powder,the specimen was a powder
 pa6_pet_edmond:49dfa6f3751e47f6b43e,pa6_pet_edmond,powder,powder,the specimen was a powder
 pa6_pet_edmond:785cd4752c56c5a021b9,pa6_pet_edmond,not stated,not stated,the source gives a curve but does not name the method
@@ -4793,6 +5383,11 @@ pcl_peo_peg:e5321d8784124b3fb4b7,pcl_peo_peg,not stated,solid,the source gives a
 pcl_peo_peg:fbc7a8a299003fe7156a,pcl_peo_peg,not stated,solid,the source gives a curve but does not name the method
 pcl_peo_peg:fd54f4024f552f915646,pcl_peo_peg,not stated,solid,the source gives a curve but does not name the method
 pe_cell:a513dd3cf218618d102b,pe_cell,powder,not stated,SIMULATED powder pattern
+petpp_aerogel_xrd:067ebb51ceb22268a4a3,petpp_aerogel_xrd,powder,powder,the specimen was a powder
+petpp_aerogel_xrd:2dcb227b45490ac49964,petpp_aerogel_xrd,not stated,not stated,the source gives a curve but does not name the method
+petpp_aerogel_xrd:bf64ab2b358a0cd9655c,petpp_aerogel_xrd,not stated,not stated,the source gives a curve but does not name the method
+petpp_aerogel_xrd:e347247653989a8717f2,petpp_aerogel_xrd,not stated,not stated,the source gives a curve but does not name the method
+petpp_aerogel_xrd:f8cb3acf58fb1799d50b,petpp_aerogel_xrd,not stated,not stated,the source gives a curve but does not name the method
 phbv_eva_xrd:3087d54b08940f580530,phbv_eva_xrd,not stated,solid,the source gives a curve but does not name the method
 phbv_eva_xrd:4296901f1a87e8266792,phbv_eva_xrd,not stated,solid,the source gives a curve but does not name the method
 phbv_eva_xrd:4c2d24fae11dae234fd5,phbv_eva_xrd,not stated,solid,the source gives a curve but does not name the method
@@ -4835,6 +5430,30 @@ pla_annealed:d377753b395273948570,pla_annealed,not stated,solid,the source gives
 pla_annealed:e615d9419580b1a071da,pla_annealed,not stated,solid,the source gives a curve but does not name the method
 pla_annealed:f8a9c0674ba95c0ccc46,pla_annealed,not stated,solid,the source gives a curve but does not name the method
 pla_annealed:fb7fe111a7f99bff7619,pla_annealed,not stated,solid,the source gives a curve but does not name the method
+pla_joncryl_poznan:032e8ee48b83e7950b55,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:06c144a92cfc6104d1b2,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:0b0c1af82db917c9e2e1,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:0b116eaea865ed979485,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:199f5d83a13a72d92992,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:23837f844d386e175500,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:24307d1069ac51f4af18,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:287a94e321ce55a0344e,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:301e9b915272b4c767eb,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:3760b4bc3f8adde15016,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:3a87cabf9976ac1926a0,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:3bc5c4157d5d90437898,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:3caacf2ef82265710157,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:4d784c240fd60ef8883f,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:52e4a3cf3b20931c02f8,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:6b9bf59cda3702612466,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:8967936c2df433d20432,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:9b1112157daf41d53b76,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:abbc44a4c6b2a6652b36,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:c4ff67e58eeb0c3f8fcc,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:de8c2b93369854d06fc4,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:e411e63f22295a3e57f9,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:eb60de5458084c005f0f,pla_joncryl_poznan,powder,powder,read from the deposit: powder
+pla_joncryl_poznan:ef980a34b30f0a16febc,pla_joncryl_poznan,powder,powder,read from the deposit: powder
 pla_ldh:035855bf0bfe46b6137f,pla_ldh,not stated,not stated,the source gives a curve but does not name the method
 pla_ldh:11fcce82cd1b0f936000,pla_ldh,not stated,not stated,the source gives a curve but does not name the method
 pla_ldh:121cb70cd6281e72168a,pla_ldh,not stated,not stated,the source gives a curve but does not name the method
@@ -4914,6 +5533,12 @@ pla_printed_waxs:aedf722f06fe63124aeb,pla_printed_waxs,not stated,solid,the sour
 pla_printed_waxs:c46ff0c4ee395e73c828,pla_printed_waxs,not stated,solid,the source gives a curve but does not name the method
 pla_printed_waxs:ce8271169475136eaf49,pla_printed_waxs,not stated,solid,the source gives a curve but does not name the method
 pla_printed_waxs:fd09754c3e415ff8ddb5,pla_printed_waxs,not stated,solid,the source gives a curve but does not name the method
+plastics_raghav:4008c07bd5cbb8cf51dd,plastics_raghav,powder,powder,read from the deposit: powder
+plastics_raghav:470c8dba4d0f1e1305bb,plastics_raghav,powder,powder,read from the deposit: powder
+plastics_raghav:92e2be5153b9d7a304ad,plastics_raghav,powder,powder,read from the deposit: powder
+plastics_raghav:b101542a742fbab37f24,plastics_raghav,powder,powder,read from the deposit: powder
+plastics_raghav:db3cd49936bf8109c7c9,plastics_raghav,powder,powder,read from the deposit: powder
+plastics_raghav:ea79abb164e6349a7d60,plastics_raghav,powder,powder,read from the deposit: powder
 pmc_10023783:ea9f2b599050aebfb413,pmc_10023783,not stated,not stated,the source gives a curve but does not name the method
 pmc_10104804:146403d21643168ef92a,pmc_10104804,not stated,not stated,the source gives a curve but does not name the method
 pmc_10104804:3bdc72c74ae634594b90,pmc_10104804,not stated,not stated,the source gives a curve but does not name the method
@@ -5095,6 +5720,40 @@ pom_aged:33df551f28e670b6e53a,pom_aged,not stated,not stated,the source gives a 
 pom_aged:3b6be910414eeddc3de2,pom_aged,not stated,not stated,the source gives a curve but does not name the method
 pom_aged:a71ca47691d60fdc38d8,pom_aged,not stated,not stated,the source gives a curve but does not name the method
 pom_aged:c81b7fc460a05b3cdd03,pom_aged,not stated,not stated,the source gives a curve but does not name the method
+portland_hydration_yhwn:05d4c34cbd7996131c36,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:0a5128369c23863d895b,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:0a8dc8e05409f43578c3,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:151068cedbe59c6f9527,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:19f0e730563967227d7f,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:225621696c222fd7b028,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:282ce891d597368afb2a,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:29c8a00a224298fa10b3,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:3119ce7675731ff52bc1,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:3845af82a6189f1c721b,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:39f180aa9b3a9a63d78d,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:3df59c8bbaa57ce4c195,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:4ea20b1bff9827c9855d,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:52d35c287f4328ee9e78,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:532d3017f9825b6f1012,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:5e41b7a0162cb47dd357,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:662af1a598869fa587d9,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:6bbf2965153a528ea6d3,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:6ec62f132acb376f4de8,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:861aeaf3b74393b3f02f,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:973e7bb5fd66e94812a1,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:9859a95941b6b0a9489d,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:9c6cc9ba40a00d9b11b5,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:9e11d77c3991dd3b41d2,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:abffc80e624ab04ab5a5,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:cf7e0125ba7c00c508dc,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:d55bac41e7c3d1d20a31,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:e6184f68faaec19b4933,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:e8977a1b30efcac87c5f,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:e9df1363a1a891685140,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:ea4038e9342e6990e0ba,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:eb25d91fe8bd3c7e7b24,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:f1ae79349d0fad03ea59,portland_hydration_yhwn,powder,powder,read from the deposit: powder
+portland_hydration_yhwn:ffd60496347f31ad0fc2,portland_hydration_yhwn,powder,powder,read from the deposit: powder
 pp_basalt_silica:6c2d8b0b30efbd81a85b,pp_basalt_silica,not stated,not stated,the source gives a curve but does not name the method
 pp_basalt_silica:7ba2b11ce9f09a96dab8,pp_basalt_silica,not stated,not stated,the source gives a curve but does not name the method
 pp_basalt_silica:9c382d0f0b02caeae761,pp_basalt_silica,not stated,not stated,the source gives a curve but does not name the method
@@ -5113,6 +5772,11 @@ pp_grid:ba10691267d6675974f8,pp_grid,not stated,solid,the source gives a curve b
 pp_grid:d311f96d1d4b4356b3dd,pp_grid,not stated,solid,the source gives a curve but does not name the method
 pp_ps_hpt:141fff2a06e220728d4c,pp_ps_hpt,not stated,solid,the source gives a curve but does not name the method
 pp_ps_hpt:a1cb4ab7acdd74bd8796,pp_ps_hpt,not stated,solid,the source gives a curve but does not name the method
+pvc_cnt_deposita:1004dc8b773811d9bc7c,pvc_cnt_deposita,powder,powder,read from the deposit: powder
+pvc_cnt_deposita:14bd3fbac5eab0b02e51,pvc_cnt_deposita,powder,powder,read from the deposit: powder
+pvc_cnt_deposita:695f7d76f8e344e0a3cb,pvc_cnt_deposita,powder,powder,read from the deposit: powder
+pvc_cnt_deposita:8dc538aede31fd237598,pvc_cnt_deposita,powder,powder,read from the deposit: powder
+pvc_cnt_deposita:afaa1c4d952e48d7f058,pvc_cnt_deposita,powder,powder,read from the deposit: powder
 rubber_mullins:18eac4caf89dd5170fa4,rubber_mullins,not stated,not stated,the source gives a curve but does not name the method
 rubber_mullins:35738b2f1e6b357754b9,rubber_mullins,not stated,not stated,the source gives a curve but does not name the method
 rubber_mullins:400008fdfda68442d3d4,rubber_mullins,not stated,not stated,the source gives a curve but does not name the method
@@ -5410,6 +6074,10 @@ silk_weighted:5f7957e4fae356954f64,silk_weighted,powder,not stated,a curve of in
 silk_weighted:ab78b3cc953bfd65788c,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 silk_weighted:ace0d4029b07fe28e405,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 silk_weighted:e35db4382dc257cdab6d,silk_weighted,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+sns_c_xrd_gdansk:4c4c9c887405e76f2dbe,sns_c_xrd_gdansk,powder,powder,read from the deposit: powder
+sns_c_xrd_gdansk:50025ec69e9fb851f9ed,sns_c_xrd_gdansk,powder,powder,read from the deposit: powder
+sns_c_xrd_gdansk:927380b8044b9daf4e33,sns_c_xrd_gdansk,powder,powder,read from the deposit: powder
+sns_c_xrd_gdansk:df72e69e88644ca8e781,sns_c_xrd_gdansk,powder,powder,read from the deposit: powder
 sponge_silica:154b7aeac526f371e61c,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
 sponge_silica:3469bc3aeecceccc635d,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
 sponge_silica:46e40223d2e0a43ac0ae,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
@@ -5419,6 +6087,15 @@ sponge_silica:8087687370bcef92b20f,sponge_silica,not stated,not stated,the sourc
 sponge_silica:8a29f8303951d0633e09,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
 sponge_silica:ecbd34d140d32db59f5d,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
 sponge_silica:f07e5380208af3e111c7,sponge_silica,not stated,not stated,the source gives a curve but does not name the method
+srlalite_mn_uitm:6a092fb31108bb69854a,srlalite_mn_uitm,powder,powder,read from the deposit: powder
+srlalite_mn_uitm:76aacc6f84e12a71ef61,srlalite_mn_uitm,powder,powder,read from the deposit: powder
+srlalite_mn_uitm:9c737246034821dcd517,srlalite_mn_uitm,powder,powder,read from the deposit: powder
+srlalite_mn_uitm:a3d8b3af891412a24bcc,srlalite_mn_uitm,powder,powder,read from the deposit: powder
+srlalite_mn_uitm:f489bd4b0cc94f56b926,srlalite_mn_uitm,powder,powder,read from the deposit: powder
+talc_nitio3_zhejiang:4dfa5d9c0fa789d5ceca,talc_nitio3_zhejiang,powder,powder,read from the deposit: powder
+talc_nitio3_zhejiang:7742d6abe2bcbc40fe42,talc_nitio3_zhejiang,powder,powder,read from the deposit: powder
+talc_nitio3_zhejiang:77808c9ea383a736ce13,talc_nitio3_zhejiang,powder,powder,read from the deposit: powder
+talc_nitio3_zhejiang:ac6ce007fe1693392b0f,talc_nitio3_zhejiang,powder,powder,read from the deposit: powder
 tapes_xrd:02a573b891ec5bc4d13e,tapes_xrd,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 tapes_xrd:386ec5b59199a8c7c5f0,tapes_xrd,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 tapes_xrd:564b9a813c7b4cef3dda,tapes_xrd,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
@@ -5432,6 +6109,23 @@ tapes_xrd:d5fcdeee435367efc817,tapes_xrd,powder,not stated,a curve of intensity 
 tapes_xrd:d6b90d3c63c73409cd5d,tapes_xrd,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 tapes_xrd:e8e7610a50c031ce6b50,tapes_xrd,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 tapes_xrd:eac092f2442755fe21dc,tapes_xrd,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+tio2_sio2_zut:3d44986ccf0e8d0826ce,tio2_sio2_zut,powder,powder,read from the deposit: powder
+tio2_sio2_zut:59d6d708ecc5193262de,tio2_sio2_zut,powder,powder,read from the deposit: powder
+tio2_sulfated_umea:230464b999a9cff89822,tio2_sulfated_umea,powder,powder,read from the deposit: powder
+tio2_sulfated_umea:61b90358c03264af171d,tio2_sulfated_umea,powder,powder,read from the deposit: powder
+tio2_sulfated_umea:93f71428154f8728b13b,tio2_sulfated_umea,powder,powder,read from the deposit: powder
+tio2_sulfated_umea:cc099d26a7a7d620f226,tio2_sulfated_umea,powder,powder,read from the deposit: powder
+v2ctx_ni_gdansk:a89f4f2cd7d69b51e066,v2ctx_ni_gdansk,powder,powder,read from the deposit: powder
+v2o5_film_ht_gdansk:01567c3fec2a6e090d7a,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:0eface4d6a4cec54bae3,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:3fd4f40ca9afa841038f,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:44e726bdd8455bc57035,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:5ef0a90f0e927abae4f7,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:6380bed5eaa18c12b108,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:96bb0acddc4b3f4a1aab,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:9d1388335cd3004f7cef,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:c20428c6318b707d1829,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
+v2o5_film_ht_gdansk:d06d7381c3d1d0259835,v2o5_film_ht_gdansk,powder,solid,read from the deposit: textured film
 waxs_plape:04ba7b69d607ee68555d,waxs_plape,not stated,solid,the source gives a curve but does not name the method
 waxs_plape:148e189bf0ed1dd2fe26,waxs_plape,not stated,solid,the source gives a curve but does not name the method
 waxs_plape:6242fc0f88a337bd5338,waxs_plape,not stated,solid,the source gives a curve but does not name the method
@@ -5445,6 +6139,11 @@ wood_pulp_tga:979f589d7211ae0d8b44,wood_pulp_tga,powder,not stated,a curve of in
 wood_pulp_tga:d243469091fe15c4c6d6,wood_pulp_tga,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 wood_pulp_tga:e5720528aa482f9d6627,wood_pulp_tga,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
 wood_pulp_tga:f20fd76a0db44654e7fc,wood_pulp_tga,powder,not stated,a curve of intensity against angle from a powder diffractometer; not single crystal
+ws2_go_zut:5925fc2860aea75e626d,ws2_go_zut,powder,powder,read from the deposit: powder
+ws2_go_zut:5e97e78c4d81cf64b9cb,ws2_go_zut,powder,powder,read from the deposit: powder
+ws2_go_zut:5f00fa94e5b764aedc8c,ws2_go_zut,powder,powder,read from the deposit: powder
+ws2_go_zut:b3db356f82dfec8dbffb,ws2_go_zut,powder,powder,read from the deposit: powder
+ws2_go_zut:b9742c186c906dfce9a2,ws2_go_zut,powder,powder,read from the deposit: powder
 xrd_epoxy_y2o3:23395ce9ed3764a374ff,xrd_epoxy_y2o3,not stated,not stated,the source gives a curve but does not name the method
 xrd_epoxy_y2o3:2a7416fa41726b738a09,xrd_epoxy_y2o3,not stated,not stated,the source gives a curve but does not name the method
 xrd_epoxy_y2o3:5f8fb7de7941e6131453,xrd_epoxy_y2o3,not stated,not stated,the source gives a curve but does not name the method
@@ -5493,3 +6192,8 @@ xrd_pvdf_nax:d002c35b5245dcc17f47,xrd_pvdf_nax,not stated,not stated,the source 
 xrd_pvdf_nax:d2bfc9017d110507263d,xrd_pvdf_nax,not stated,not stated,the source gives a curve but does not name the method
 xrd_pvdf_nax:f418725c80020ccfee8c,xrd_pvdf_nax,not stated,not stated,the source gives a curve but does not name the method
 xrd_pvdf_nax:ff25537de348e9c23b2d,xrd_pvdf_nax,not stated,not stated,the source gives a curve but does not name the method
+y2ti2o7_nims:cab92c5987a2f5cd58a0,y2ti2o7_nims,powder,powder,read from the deposit: powder
+y2ti2o7_nims:e30277ab61df86d4b463,y2ti2o7_nims,powder,powder,read from the deposit: powder
+zeolite13x_imperial:0a8d98225f47b79d82bf,zeolite13x_imperial,powder,powder,read from the deposit: powder
+zeolite13x_imperial:969fc2d9b085865b4246,zeolite13x_imperial,powder,powder,read from the deposit: powder
+zeolite13x_imperial:f6978b33b774694c100b,zeolite13x_imperial,powder,powder,read from the deposit: powder

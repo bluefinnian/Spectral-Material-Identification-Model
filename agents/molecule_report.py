@@ -13,7 +13,7 @@ import re, zlib
 import numpy as np, pandas as pd, scipy.sparse as sp
 
 from .harvest import RAW, ROOT
-from . import tables7  # noqa: F401  adds the sources of version 7
+from . import tables7, tables8  # noqa: F401  add the sources of versions 7 and 8
 from .molecules import DATA, DEST, HELD, SOURCES
 
 SPLITS, FAMILY = ROOT / "splits", {"GC-MS (EI)": "EI", "EI-MS (direct inlet)": "EI", "LC-MS/MS": "MS/MS", "MS/MS (direct infusion)": "MS/MS", "GC-MS/MS (soft ionisation)": "MS/MS"}

@@ -7121,9 +7121,9 @@
  "cer_sic_neutron": {
   "authors": "Jagiełło, Jakub",
   "laboratory": "Lukasiewicz Institute of Microelectronics and Photonics",
-  "licence_id": "not stated",
-  "public_ok": false,
-  "quote": "no licence in the files or in the DOI record; not yet read from the RepOD page, so training only until it is",
+  "licence_id": "CC0-1.0",
+  "public_ok": true,
+  "quote": "licence read on the RepOD page by the project owner, 2027-01-01: \"CC creative commons zero 1.0 license\"",
   "same_laboratory": [],
   "set": "inorganics_5",
   "title": "Raw data for the article: Dosimetric platform and a genuine Raman protocol for passive estimation of fast-neutron fluence in irradiated SiC and SiC topped with epitaxial graphene",
@@ -7238,5 +7238,2447 @@
   "set": "plastics_oils_sb2se3",
   "title": "Raw data for \"Identifying Raman Modes of Sb2Se3 and their Symmetries using Angle-Resolved Polarised Raman Spectra\"",
   "url": "https://doi.org/10.17638/datacat.liverpool.ac.uk/1062"
+ },
+ "cer_niobates_da": {
+  "title": "PXRD data LiNbO3, KNbO3 and NaNbO3",
+  "authors": [
+   "Leif Carstensen",
+   "Technische Universität Darmstadt"
+  ],
+  "laboratory": "Technische Universitaet Darmstadt (Carstensen)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.48328/tudatalib-1890.2",
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_6"
+ },
+ "gd_vz96": {
+  "title": "XRD patterns of VO2 and V2O3 nanostructures",
+  "authors": [
+   "Marta Prześniak-Welenc",
+   "Barbara Kościelska"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/vz96-rm53",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_f6en": {
+  "title": "XRD patterns of V2O3 nanostructures",
+  "authors": [
+   "Marta Prześniak-Welenc",
+   "Barbara Kościelska"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/f6en-x082",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_yt18": {
+  "title": "XRD patterns  of VO2 and V6O13 nanostructures",
+  "authors": [
+   "Marta Prześniak-Welenc",
+   "Barbara Kościelska"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/yt18-7224",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_7v8m": {
+  "title": "XRD patterns of VO2 and V2O3 thin films obtained at 500°C",
+  "authors": [
+   "Marta Prześniak-Welenc",
+   "Barbara Kościelska"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/7v8m-2340",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_7eds": {
+  "title": "XRD patterns of VO2 and V2O3 thin films obtained at 700°C",
+  "authors": [
+   "Marta Prześniak-Welenc",
+   "Barbara Kościelska"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/7eds-2325",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_r08x": {
+  "title": "FTIR spectra of VO2 and V2O3 nanostructures",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/r08x-s366",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_9rsj": {
+  "title": "Thermal behavior of VO2/V2O3 nanostructures obtained at 400°C under argon atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/9rsj-y997",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_hn25": {
+  "title": "Thermal behavior of VO2/V2O3 nanostructures obtained at 600°C under argon atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/hn25-ja78",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_1q3n": {
+  "title": "Thermal behavior of VO2/V2O3 nanostructures obtained at 800°C under argon atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/1q3n-k446",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_hm8e": {
+  "title": "Thermal behavior of VO2/V2O3 nanostructures obtained at 700°C under argon atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/hm8e-ck93",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_80xx": {
+  "title": "Thermal behavior of VO2/V2O3 nanostructures obtained at 650°C under reducing atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/80xx-kh86",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_pagp": {
+  "title": "Thermal behavior of VO2/V2O3 nanostructures obtained at 1000°C under argon atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "laboratory": "Gdansk University of Technology (Przesniak-Welenc)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/pagp-m765",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_01ag": {
+  "title": "X-ray diffraction (XRD) of bulk boron and borophene flakes after the ball-milling process at different operating parameters",
+  "authors": [
+   "Ewa Iwona Mijowska"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/01ag-k860",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_0vqh": {
+  "title": "X-ray diffraction (XRD) patterns of bulk boron and exfoliated borophene with different numbers of layers  (six, four, and three)",
+  "authors": [
+   "Ewa Iwona Mijowska",
+   "Klaudia Natalia Zielinkiewicz"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/0vqh-5s67",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_j0fj": {
+  "title": "X-ray diffraction patterns of bulk boron, borophene, B&Ni(NO3)2, and B&Ni2+ samples",
+  "authors": [
+   "Ewa Iwona Mijowska",
+   "Klaudia Natalia Zielinkiewicz"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/j0fj-aw63",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_m5g5": {
+  "title": "XRD (X-ray diffraction) spectra of bulk boron and obtained borophene",
+  "authors": [
+   "Ewa Iwona Mijowska"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/m5g5-6j37",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_cbc8": {
+  "title": "X-ray diffraction (XRD) patterns of nickel(II) oxide (NiO) functionalized borophene and bulk boron",
+  "authors": [
+   "Ewa Iwona Mijowska"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/cbc8-9s34",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_gwf7": {
+  "title": "Fourier-transform infrared spectroscopy (FTIR) spectra of bulk boron and borophene flakes",
+  "authors": [
+   "Ewa Iwona Mijowska"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/gwf7-p649",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_yhec": {
+  "title": "Physicochemical data investiganting the properties of borophene obtained via ball milling method with different exfoliants",
+  "authors": [
+   "Ewa Iwona Mijowska",
+   "Klaudia Natalia Zielinkiewicz"
+  ],
+  "laboratory": "Mijowska group (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/yhec-9054",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_68tt": {
+  "title": "X-ray diffraction (XRD) of pristine bismuth oxide (Bi2O3) and gadolinium oxide (Gd2O3) structures",
+  "authors": [
+   "Tomasz Andrzej Kędzierski"
+  ],
+  "laboratory": "Kedzierski (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/68tt-tj64",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_811e": {
+  "title": "X-ray diffraction (XRD) of silica-coated bismuth oxide (Bi2O3) and gadolinium oxide (Gd2O3) structures",
+  "authors": [
+   "Tomasz Andrzej Kędzierski"
+  ],
+  "laboratory": "Kedzierski (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/811e-e547",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "gd_zqda": {
+  "title": "X-ray diffraction (XRD) of silica-coated bismuth oxide/gadolinium oxide (Bi2O3+Gd2O3) structures",
+  "authors": [
+   "Tomasz Andrzej Kędzierski"
+  ],
+  "laboratory": "Kedzierski (Bridge of Knowledge, Gdansk)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/zqda-as51",
+  "quote": "Bridge of Knowledge record page: licence link \"creativecommons.org/licenses/by/4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_nb2o5_moo2": {
+  "title": "Data for \"A composite of Nb2O5 and MoO2 as a high-capacity high-rate anode material for li-ion batteries\"",
+  "authors": [
+   "Richard I. Walton",
+   "Evé Wheeler-Jones",
+   "Melanie Loveridge"
+  ],
+  "laboratory": "University of Warwick (Walton)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.82444/warw.33860269.v1",
+  "quote": "figshare record: license name \"CC BY 4.0\", url \"https://creativecommons.org/licenses/by/4.0/\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_hfo2_passiv": {
+  "title": "Data for Mechanisms of silicon surface passivation by negatively charged hafnium oxide thin films",
+  "authors": [
+   "Ailish Wratten",
+   "Sophie L. Pain",
+   "David Walker",
+   "A. B. Renz",
+   "Edris Khorani",
+   "Tim Niewelt",
+   "Nicholas E. Grant",
+   "John D. Murphy"
+  ],
+  "laboratory": "University of Warwick (Wratten, Pain)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.82444/warw.33855988.v1",
+  "quote": "figshare record: license name \"CC BY 4.0\", url \"https://creativecommons.org/licenses/by/4.0/\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_hfo2_ald": {
+  "title": "Data for Influence of co-reactants on surface passivation by nanoscale hafnium oxide layers grown by atomic layer deposition on silicon",
+  "authors": [
+   "Sophie L. Pain",
+   "Edris Khorani",
+   "Anup Yadav",
+   "Tim Niewelt",
+   "Antonio Leimenstoll",
+   "Brendan F. M. Healy",
+   "Marc Walker",
+   "David Walker",
+   "Nicholas E. Grant",
+   "John D. Murphy"
+  ],
+  "laboratory": "University of Warwick (Wratten, Pain)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.82444/warw.33881011.v1",
+  "quote": "figshare record: license name \"CC BY 4.0\", url \"https://creativecommons.org/licenses/by/4.0/\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_mnruo2": {
+  "title": "Data for Structures of mixed manganese ruthenium oxides (Mn1−xRux)O2 crystallised under acidic hydrothermal conditions",
+  "authors": [
+   "Lucy McLeod",
+   "Geoffery H. Spikes",
+   "Reza J. Kashtiban",
+   "Marc Walker",
+   "Alan V. Chadwick",
+   "Jonathan D.B. Sharman",
+   "Richard I. Walton"
+  ],
+  "laboratory": "University of Warwick (Walton)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.82444/warw.33797968.v1",
+  "quote": "figshare record: license name \"CC BY 4.0\", url \"https://creativecommons.org/licenses/by/4.0/\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_natao3": {
+  "title": "Data for Hydrothermal synthesis of iridium-substituted NaTaO3 perovskites",
+  "authors": [
+   "David L. Burnett",
+   "Christopher D. Vincent",
+   "Jasmine A. Clayton",
+   "Reza J. Kashtiban",
+   "Richard I. Walton"
+  ],
+  "laboratory": "University of Warwick (Walton)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.82444/warw.33824224.v1",
+  "quote": "figshare record: license name \"CC BY 4.0\", url \"https://creativecommons.org/licenses/by/4.0/\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_geo2": {
+  "title": "Raman Spectroscopy and X-ray Diffraction Characterization Data for Tetragonal Germanium Dioxide Synthesis Experiments",
+  "authors": [
+   "Wenxin Shi",
+   "Huang Zhilong",
+   "Wang Xinsong",
+   "Wei Chen"
+  ],
+  "laboratory": "Institute of Geochemistry, Guiyang (Shi)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.57760/sciencedb.21679",
+  "quote": "DataCite record: rights \"Creative Commons Attribution 4.0 International\", https://creativecommons.org/licenses/by/4.0/legalcode",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_bath_fe_microwave": {
+  "title": "Data supporting: \"Microwave-assisted deep eutectic-solvothermal preparation of iron oxide nanoparticles for photoelectrochemical solar water splitting\"",
+  "authors": [
+   "Oliver Hammond",
+   "Karen Edler",
+   "Salvador Eslava"
+  ],
+  "laboratory": "University of Bath (Eslava)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.15125/bath-00376",
+  "quote": "DataCite record: rights \"Creative Commons Attribution 4.0 International\", https://creativecommons.org/licenses/by/4.0/legalcode",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_bath_fe_membrane": {
+  "title": "Dataset for 'Semi-continuous production of iron oxide nanoparticles via membrane emulsification'",
+  "authors": [
+   "Davide Mattia",
+   "Maria Medina Llamas"
+  ],
+  "laboratory": "University of Bath (Mattia)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.15125/bath-00544",
+  "quote": "DataCite record: rights \"Creative Commons Attribution 4.0 International\", https://creativecommons.org/licenses/by/4.0/legalcode",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_sb_anode": {
+  "title": "Anode materials based on antimony, silicon and their composites for Na-ion batteries - research data",
+  "authors": [
+   "Justyna Płotek"
+  ],
+  "laboratory": "AGH University of Krakow (Plotek)",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.58032/AGH/TPOBVZ",
+  "quote": "Dataset record: license name \"CC0 1.0\", url \"http://creativecommons.org/publicdomain/zero/1.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_bi2o3_delta": {
+  "title": "Nano-delta-bismuth oxide High Pressure-High Temperature treatment",
+  "authors": [
+   "Aleksander Szpakiewicz-Szatan",
+   "Jerzy Garbarczyk",
+   "Tomasz Pietrzak",
+   "Sylwester Rzoska",
+   "Jan Mizeracki"
+  ],
+  "laboratory": "Szpakiewicz-Szatan (glass ceramics)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.32358351.v1",
+  "quote": "DataCite record of 10.6084/m9.figshare.32358351.v1: rights \"Creative Commons Attribution 4.0 International\", https://creativecommons.org/licenses/by/4.0/legalcode",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_bi2o3_biocl": {
+  "title": "Experimental characterization dataset of Bi₂O₃, BiOCl and Bi₂O₃/BiOCl heterojunctions synthesized by hydrothermal method",
+  "authors": [
+   "Ana Laura Ruiz-Castillo",
+   "Mariana Hinojosa Reyes",
+   "Roberto Camposeco",
+   "Facundo Ruiz"
+  ],
+  "laboratory": "Autonomous University of San Luis Potosi",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.20020715",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_cr2o3": {
+  "title": "Cr2O3 X-Ray Diffraction Dataset",
+  "authors": [
+   "Nursu Aylin Kasa",
+   "Esra Sultan Doru",
+   "ÜMİT CAN ERİM",
+   "Sezgin BAKIRDERE"
+  ],
+  "laboratory": "Istanbul Medipol University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.21528206",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_cela": {
+  "title": "Data for '<b>Rapid, Aqueous and Calcination-Free Electrochemical Synthesis of Nanocrystalline Ce–La Oxides</b>'",
+  "authors": [
+   "Mark Isaacs"
+  ],
+  "laboratory": "University College London (Isaacs)",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.5522/04/35147194.v1",
+  "quote": "figshare record: license name \"CC0\", url \"https://creativecommons.org/publicdomain/zero/1.0/\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_v2o3_raman": {
+  "title": "Dataset: Terahertz displacive excitation of a coherent Raman-active phonon in V2O3",
+  "authors": [
+   "flavio giorgianni"
+  ],
+  "laboratory": "Paul Scherrer Institute (Giorgianni)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.19312271.v1",
+  "quote": "DataCite record of 10.6084/m9.figshare.19312271.v1: rights \"Creative Commons Attribution 4.0 International\", https://creativecommons.org/licenses/by/4.0/legalcode",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_vo2_ag": {
+  "title": "Dataset for \"Effect of an ultrathin Ag buffer layer on the electrical and optical properties of VO2 thin films\"",
+  "authors": [
+   "Daniel Chrastina",
+   "Camilla Baratto",
+   "Paolo Franceschini",
+   "Lorenzo Pandolfi",
+   "Andrea Tognazzi",
+   "Marco Gandolfi",
+   "Matteo Ferroni",
+   "Monica Bollani",
+   "Costantino De Angelis"
+  ],
+  "laboratory": "Politecnico di Milano",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.25093557",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_pcm": {
+  "title": "Database of New Phase Change Materials",
+  "authors": [
+   "Josef Resl",
+   "Yael Gutiérrez",
+   "Maria Losurdo"
+  ],
+  "laboratory": "Johannes Kepler University Linz",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.8128162",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_magmag": {
+  "title": "Quantifying lattice vibrational modes in mixed magnetite-maghemite nanoparticles (dataset)",
+  "authors": [
+   "Mireia Sainz-Menchón"
+  ],
+  "laboratory": "Sainz-Menchon (magnetite nanoparticles)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.14974983",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_hausm_ore": {
+  "title": "Beyond the Silicate Matrix: SQUID Magnetometry and Raman Spectroscopy Reveal Hidden Hausmannite in Sintered Manganese Ores",
+  "authors": [
+   "Ruslan Safarov",
+   "Yerlan Baikenov",
+   "Ruslan Kamatov",
+   "Ayat Sabitov",
+   "Abylaikhan Bolatbay",
+   "Jumat Kargin",
+   "Henry E Sanchez Cornejo",
+   "Luis de los Santos Valladares",
+   "Maris Klavins"
+  ],
+  "laboratory": "L. N. Gumilyov Eurasian National University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.19642586",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_fe_xafs": {
+  "title": "Data set from: Can laboratory-based XAFS compete with XRD and Mössbauer spectroscopy as a tool for quantitative species analysis?",
+  "authors": [
+   "Sebastian Praetz",
+   "Christopher Schlesiger",
+   "Damian Alexander Motz",
+   "Lena Heinrich",
+   "Eva Maria Heppke",
+   "Stephen Klimke",
+   "Moritz Jahns"
+  ],
+  "laboratory": "Technische Universitaet Berlin (Praetz)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.14959531",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_ge_hyper": {
+  "title": "Dataset for Challenges in Simultaneous Microstructuring and Hyperdoping of Germanium with Ultrafast Laser",
+  "authors": [
+   "Dmytro Gnatyuk",
+   "Sara Hamed",
+   "Masoud Ebrahimzadeh",
+   "Hanchen Liu",
+   "Ville Vähänissi",
+   "Pekka Laukkanen",
+   "Hele Savin",
+   "Xiaolong Liu"
+  ],
+  "laboratory": "Aalto University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.18845748",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_geo2_films": {
+  "title": "Optical properties of germania and titania at 1064nm and at 1550nm",
+  "authors": [
+   "Jessica Steinlechner"
+  ],
+  "laboratory": "Maastricht University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.10837976",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_bisbte": {
+  "title": "X-ray powder diffraction patterns of Bi2-xSbxTe3 (x=0, 0.2, 0.5, 1.5, 1.8, 2.0) nanoparticles",
+  "authors": [
+   "Inga Pudza"
+  ],
+  "laboratory": "Institute of Solid State Physics, University of Latvia",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.10819489",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_w_cd": {
+  "title": "X-ray diffraction patterns of SrWO4 and CdWO4 nanoparticles",
+  "authors": [
+   "Alexei Kuzmin",
+   "Inga Pudza"
+  ],
+  "laboratory": "Institute of Solid State Physics, University of Latvia",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.15424390",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_ruo2_raman": {
+  "title": "Data for \"Anomalous Phonon Selection Rules and Raman Optical Activity in RuO2\"",
+  "authors": [
+   "Xinwei Li"
+  ],
+  "laboratory": "National University of Singapore (Li)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.21410995",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_uo2": {
+  "title": "Preparation of ultrafine fibrous uranium dioxide by electrospinning_experimental dataset",
+  "authors": [
+   "Jiří Pinkas"
+  ],
+  "laboratory": "Masaryk University (Pinkas)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.3554961",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_vcro": {
+  "title": "Supplementary data for: K-edge XANES characterization of ultra-thin (V₁₋ₓCrx)₂O₃ films and binary vanadium oxide compounds",
+  "authors": [
+   "Tyler Hennen",
+   "Jonathan A. J. Rupp",
+   "Alexander Elias",
+   "Julient Tranchant",
+   "Danylo Babich",
+   "Marie-Paule Besland",
+   "Etienne Janod",
+   "Peter Warnicke",
+   "Rainer Waser",
+   "Dirk J. Wouters",
+   "Daniel Bedau"
+  ],
+  "laboratory": "RWTH Aachen (Hennen, Rupp)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.10450563",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_tl_mnox": {
+  "title": "Spectroscopic Data for Thallium Sorbed to Manganese Oxides",
+  "authors": [
+   "Rachel F. Phillips",
+   "Yi Wang",
+   "Frieder Klein",
+   "Gabriela Farfan",
+   "Hayley Gadol",
+   "Chadlin M. Ostrander",
+   "Colleen M. Hansel",
+   "Sune G. Nielsen"
+  ],
+  "laboratory": "University of Texas at El Paso",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.7868979",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "ox_co3o4_raman": {
+  "title": "Raman spectra of Co3O4 and ZnO thin layers on Si",
+  "authors": [
+   "Katarzyna Gwóźdź"
+  ],
+  "laboratory": "Wroclaw University of Science and Technology",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.11202997",
+  "quote": "Zenodo record: license \"cc-by-4.0\", access \"open\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "inorganics_7"
+ },
+ "bio_ramanbiolib": {
+  "title": "ramanbiolib 1.0.0.post4, an open Raman library of biomolecules",
+  "authors": [
+   "Marcelo Terán Miranda",
+   "named in each record and the authors of the 17 papers the spectra were read from"
+  ],
+  "laboratory": "17 published papers, one laboratory each; the paper of a record is in its conditions",
+  "licence_id": "ODbL-1.0",
+  "url": "https://github.com/mteranm/ramanbiolib",
+  "quote": "its README: \"The database files in this repository ... are licensed under the **Open Database License (ODbL)**\"",
+  "public_ok": false,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_chiral_raman": {
+  "title": "Raman spectra and HPLC‑MS data for unirradiated or UV‑irradiated chiral amino acids and sugars",
+  "authors": [
+   "Jianxun Shen"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.31287922",
+  "quote": "the deposit's record: \"Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode)\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_gelatin_alginate_4tu": {
+  "title": "IR-FTIR spectra of the raw material and films. Data underlying the research project \"Gelatin-alginate hydrogels for hard-to-heal wounds\" (GAlHyd)",
+  "authors": [
+   "Olha MAIKOVYCH",
+   "Pamela PASETTO"
+  ],
+  "laboratory": "Le Mans University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.4121/5e6597b4-a7f8-4044-9c6d-6263688faa31",
+  "quote": "the deposit's record: \"CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_bc_alginate_gelatin": {
+  "title": "Characterization data and excel file for TOPSIS algorithm",
+  "authors": [
+   "Touraj Amrabadi"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.21725303",
+  "quote": "the deposit's record: \"Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode)\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_opuntia": {
+  "title": "Structural characterization and antifungal activity of Algerian Opuntia ficus-indica polysaccharides: FTIR, GC-MS, colorimetric assays, and bioactivity dataStructural and antifungal data: Sequentially extracted polysaccharides from Algerian Opuntia ficus-indica cladodes (FTIR, GC, colorimetric assays)",
+  "authors": [
+   "Nassima Draou",
+   "Bokhari hassiba",
+   "Samia Gharbi",
+   "rahim Rouane",
+   "Kadda Hachem",
+   "Hakima Kebaili"
+  ],
+  "laboratory": "University of Science and Technology of Oran",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.29508983",
+  "quote": "the deposit's record: \"Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/legalcode)\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_starch_film": {
+  "title": "Raw characterization data (FTIR, XRD, TGA, EDX) for banana corm starch–cold-pressed mustard oil biodegradable packaging film",
+  "authors": [
+   "Md. Fahad Jubayer",
+   "Md. Mozammel Hoque",
+   "Md. Shahidullah Kayshar",
+   "Md. Masudur Rahman",
+   "Dr. Md Abdur Rashid Sarker"
+  ],
+  "laboratory": "Sylhet Agricultural University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.25761759",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_beet_protein": {
+  "title": "Sustainable Protein Extraction from Sugar Beet Leaves: A Comparative Study of Combined Techniques and Structural Properties",
+  "authors": [
+   "Ayça AKYÜZ",
+   "İdil Tekin",
+   "Zülal Aksoy",
+   "Seda Ersus"
+  ],
+  "laboratory": "Ege University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.17202055",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_spidroin": {
+  "title": "Dataset for the publication \"Utilizing the metastability of spidroins as a strategy for improving mechanical properties of biomimetic spider silk fibers\"",
+  "authors": [
+   "Fred-Eric Sammalisto",
+   "Topias Lankinen",
+   "Celine Tallroth",
+   "Rafael Lara",
+   "Matilda Backholm",
+   "Markus Linder"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.18335068",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_silk_hydrogel": {
+  "title": "FTIR dataset from the article \"Resistance to Degradation of Silk Fibroin Hydrogels Exposed to Neuroinflammatory Environments\"",
+  "authors": [
+   "Mahdi Yonesi",
+   "Milagros Ramos",
+   "Carmen Ramirez-Castillejo",
+   "Rocio Fernández-Serra",
+   "Fivos Panetsos",
+   "Adrian Belarra",
+   "Margarita Chevalier",
+   "Francisco J. Rojo",
+   "José Pérez-Rigueiro",
+   "Gustavo V. Guinea",
+   "Daniel Gonzalez-Nieto"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.7921117",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_wax": {
+  "title": "Natural wax batch-to-batch variability – Implications for oleogel application",
+  "authors": [
+   "Henriette Brykczynski",
+   "Thalea Schmidt",
+   "Ronja Spengler",
+   "Eckhard Flöter"
+  ],
+  "laboratory": "Technische Universität Berlin",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.18458747",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_plant_exudates": {
+  "title": "Dataset on the Chemistry of Australian Plant Exudates from Historical Collection",
+  "authors": [
+   "Rafaella Georgiou",
+   "Rachel S. Popelka-Filcoff",
+   "Dimosthenis Sokaras",
+   "Victoria Beltran",
+   "Ilaria Bonaduce",
+   "Jordan Spangler",
+   "Serge X. Cohen",
+   "Roy Lehmann",
+   "Sylvain Bernard",
+   "Jean-Pascal Rueff",
+   "Uwe Bergmann",
+   "Loïc Bertrand"
+  ],
+  "laboratory": "MNHN, CNRS and Flinders University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.5484203",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_enamel": {
+  "title": "FTIR spectra of enamel from African ungulates",
+  "authors": [
+   "Michael Toffolo",
+   "Maïlys Richard"
+  ],
+  "laboratory": "CNRS and CENIEH",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.12626814",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_bone_antler": {
+  "title": "Identifying Archaeological Bone and Antler and Methods to Soften Them Using Fourier Transform Infrared (FTIR) Spectroscopy: Test Studies",
+  "authors": [
+   "Grzegorz Osipowicz",
+   "Aleksandra Lisowska-Gaczorek",
+   "Mariusz Bosiak",
+   "Ryszard Grygiel",
+   "Krzysztof Szostek"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.16108826",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_bone_raman": {
+  "title": "Processed Raman spectra of bone mineralization in osteopetrosis murine models (oc/oc and Rankl-/-) and wild-type controls",
+  "authors": [
+   "Renzo Vanna",
+   "Cristina Sobacchi"
+  ],
+  "laboratory": "CNR-IRGB, Milan",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.20157093",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_pollen_spores": {
+  "title": "Data from: Characterizing aeroallergens by infrared spectroscopy of fungal spores and pollen",
+  "authors": [
+   "Boris Zimmermann",
+   "Zdenko Tkalčec",
+   "Armin Mešić",
+   "Achim Kohler"
+  ],
+  "laboratory": "Norwegian University of Life Sciences",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.5061/dryad.f4v0s",
+  "quote": "the deposit's record: \"cc-zero\"",
+  "public_ok": true,
+  "same_laboratory": [
+   "bio_pollen_multi"
+  ],
+  "set": "biology"
+ },
+ "bio_pollen_multi": {
+  "title": "Data from: A multiscale vibrational spectroscopic approach for identification and biochemical characterization of pollen",
+  "authors": [
+   "Murat Bağcıoğlu",
+   "Boris Zimmermann",
+   "Achim Kohler"
+  ],
+  "laboratory": "Norwegian University of Life Sciences",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.5281/zenodo.5013544",
+  "quote": "the deposit's record: \"cc-zero\"",
+  "public_ok": true,
+  "same_laboratory": [
+   "bio_pollen_spores"
+  ],
+  "set": "biology"
+ },
+ "bio_chitin_laccase": {
+  "title": "FTIR Microscopy data",
+  "authors": [
+   "Marcin Wysokowski"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.15012049",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_lipid_standards": {
+  "title": "Rapid assessment of lipidomics sample quality and quantity using attenuated total reflectance Fourier-transform infrared spectroscopy",
+  "authors": [
+   "Harley Robinson",
+   "Jeffrey Molendijk",
+   "Alok K. Shah",
+   "Tony Rahman",
+   "Greg Anderson",
+   "Michelle M Hill"
+  ],
+  "laboratory": "QIMR Berghofer",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.6592243",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_pha_lemon": {
+  "title": "Dataset. Exploring Lemon Industry By-Products for Polyhydroxyalkanoate Production: Comparative Performances of Haloferax mediterranei PHBV vs. Commercial PHBV",
+  "authors": [
+   "Salvador García-Chumillas",
+   "María Nicolás Liza",
+   "María Fuensanta Monzó Sánchez",
+   "Pablo Manuel Martínez Rubio",
+   "Alejandro Arribas",
+   "Rosa María Martínez-Espinosa",
+   "Ramon Pamies"
+  ],
+  "laboratory": "CETEC, Murcia",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.20066096",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_feather": {
+  "title": "Preservation of corneous beta proteins in Mesozoic feathers",
+  "authors": [
+   "Tiffany S. Slater",
+   "Nicholas P. Edwards",
+   "Samuel M. Webb",
+   "Fucheng Zhang",
+   "Maria E. McNamara"
+  ],
+  "laboratory": "University College Cork",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.8161216",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_oils_raman": {
+  "title": "Raman spectral datasets from Single bacterial cells and different oil.",
+  "authors": [
+   "Leibniz Institute of Photonic Technology",
+   "Shuxia Guo"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.15279321",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_olive": {
+  "title": "Chemometric classification and quantification of olive oil in blends with any edible vegetable oils using FTIR-ATR and Raman spectroscopy",
+  "authors": [
+   "Ana M. Jiménez-Carvelo"
+  ],
+  "laboratory": "University of Granada",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.14651816",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_quercetin": {
+  "title": "Navigating the Complex Solid Form Landscape of the Quercetin Flavonoid Molecule",
+  "authors": [
+   "Klitou Panayiotis",
+   "Parisi Emmanuele",
+   "Bordignon Simone",
+   "Bravetti Federica",
+   "Rosbottom Ian",
+   "Dell'Aera Marzia",
+   "Cuocci Corrado",
+   "Chierotti Michele Remo",
+   "Altomare Angela",
+   "Simone Elena"
+  ],
+  "laboratory": "Politecnico di Torino, Leeds and GSK",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.8146510",
+  "quote": "the deposit's record: \"cc-by-4.0\"",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "bio_nairdb": {
+  "title": "NAIRDB: a database of Fourier transform infrared (FTIR) data for nucleic acids",
+  "authors": [
+   "Elsa Balduzzi",
+   "Frédéric Geinguenaud",
+   "Dominik Sordyl",
+   "Satyabrata Maiti",
+   "Masoud Amiri Farsani",
+   "Grigory Nikolaev",
+   "Véronique Arluison",
+   "Janusz M Bujnicki"
+  ],
+  "laboratory": "SOLEIL synchrotron",
+  "licence_id": "other-research-only",
+  "url": "https://nairdb.genesilico.pl/",
+  "quote": "its FAQ: \"The data is freely accessible for research and academic purposes. Industry users interested in commercial use of NAIRDB data are encouraged to contact us.\" and its experiment pages: \"Pictures and data taken from NAIRDB must be cited in your work\"",
+  "public_ok": false,
+  "same_laboratory": [],
+  "set": "biology"
+ },
+ "paint_acrylic_lagos": {
+  "title": "Vibrational spectroscopy and non-parametric analysis for biodegradation evaluation: The acrylic-emulsion paint scenario",
+  "authors": [
+   "Olayide OBIDI"
+  ],
+  "laboratory": "University of Lagos; spectra measured at Virginia Tech",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/jp9mdbkmm2",
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "downloads_1230"
+ },
+ "pvdf_phases_ftir": {
+  "title": "FTIR spectra of 1 μm thick pure amorphous, α, β and γ polyvinyledene fluoride (PVDF) phases at 160 ◦C",
+  "authors": [
+   "Shubham Shubham"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/sfbpt6sjb3",
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "downloads_1230"
+ },
+ "petpp_aerogel_xrd": {
+  "title": "Compatibilization of poly (ethylene terephthalate)/ polypropylene blends via nanostructured silica aerogel",
+  "authors": [
+   "Saeed Noruzi"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/mjyr5yst78",
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution 4.0 International\" (https://creativecommons.org/licenses/by/4.0/legalcode)",
+  "public_ok": true,
+  "same_laboratory": [],
+  "set": "downloads_1230"
+ },
+ "plastics_optir_dijon": {
+  "title": "Infrared OPTIR and Raman spectra of environmental plastics",
+  "authors": [
+   "Pascale Winckler",
+   "Elie Sarkees",
+   "Nathan Neveu"
+  ],
+  "laboratory": "DImaCell imaging platform, Dijon",
+  "licence_id": "CC-BY-NC-SA-3.0",
+  "url": "https://doi.org/10.25666/n4d61940",
+  "quote": "DataCite record of the DOI: \"Creative Commons Attribution Non Commercial Share Alike 3.0 Unported\" (https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode)",
+  "public_ok": false,
+  "same_laboratory": [],
+  "set": "downloads_0101"
+ },
+ "csiro_mir": {
+  "title": "Mid Infrared Spectral Reference Library",
+  "authors": [
+   "Bobby Pejcic",
+   "Tina Shelton",
+   "Monica LeGras",
+   "Carsten Laukamp",
+   "Neil Francis",
+   "Ian Lau"
+  ],
+  "laboratory": "CSIRO Mineral Resources, Perth",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.25919/e11n-q040",
+  "quote": "the licence page in the download: \"Creative Commons Attribution 4.0 International Licence\"",
+  "public_ok": false,
+  "same_laboratory": [],
+  "set": "csiro_mir"
+ },
+ "bitumen_pmb_warsaw": {
+  "title": "Investigating the ageing process of polymer modified bitumen using a modified Thin-Film Oven Test in the aspect of recycling purpose within Weave-UNISONO 2021 project, NCN project No 2021/03/Y/ST8/00079",
+  "authors": [
+   "Miftah Farid",
+   "Jan Król"
+  ],
+  "laboratory": "Warsaw University of Technology (Krol)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.10866787",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "open_0101"
+ },
+ "bnt_bt_novisad": {
+  "title": "Structure and dielectric properties of (1-x)Bi0.5Na0.5TiO3-xBaTiO3 piezoceramics prepared using hydrothermally synthesized powders",
+  "authors": [
+   "Andrea Nesterovic",
+   "Jelena Vukmirović",
+   "Ivan Stijepović",
+   "Marija Milanović",
+   "Branimir Bajac",
+   "Elvira Tóth",
+   "Željka Cvejić",
+   "Vladimir V. Srdić"
+  ],
+  "laboratory": "University of Novi Sad",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.5061/dryad.kh189324r",
+  "quote": "record of the deposit: cc-zero (Zenodo record 4924443, the same deposit)",
+  "public_ok": true,
+  "set": "open_0101"
+ },
+ "sediment_toffolo": {
+  "title": "FTIR spectral library of the major components of archaeological sediments",
+  "authors": [
+   "Michael Toffolo"
+  ],
+  "laboratory": "CENIEH, Burgos (Toffolo)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.14170891",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "open_0101"
+ },
+ "serpentine_kii": {
+  "title": "Orientation data to reconstruct a stress state, and Raman spectrum data used to identify serpentine mineral phase and to estimate a metamorphic peak temperature",
+  "authors": [
+   "Yusuke Shimura",
+   "Shunsuke Endo",
+   "Yoshihiro Asahara",
+   "Toshiki Haji",
+   "Kentaro Ushimaru",
+   "Koshi Yamamoto"
+  ],
+  "laboratory": "Geological Survey of Japan and Nagoya University",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.18439918",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "open_0101"
+ },
+ "serpentine_swir": {
+  "title": "Raman spectra analysis for Serpentine: a MATLAB tool & data",
+  "authors": [
+   "Souradeep Mahato",
+   "Mathilde Cannat",
+   "Isabelle Martinez"
+  ],
+  "laboratory": "Institut de physique du globe de Paris",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.13646304",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "open_0101"
+ },
+ "biochar_hilber": {
+  "title": "Data of thermal analysis (TG) of Hilber et al. 2024",
+  "authors": [
+   "Ithaka Institute"
+  ],
+  "laboratory": "Ithaka Institute",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.12076799",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "carbon_activated_bam": {
+  "title": "Experimental raw data for \"Specific adsorption sites and conditions derived by thermal decomposition of activated carbons and adsorbed carbamazepine\"",
+  "authors": [
+   "Daniel Dittmann",
+   "et al."
+  ],
+  "laboratory": "BAM Berlin (Dittmann)",
+  "licence_id": "PDDL-1.0",
+  "url": "https://doi.org/10.5281/zenodo.3716316",
+  "quote": "record of the deposit: Open Data Commons Public Domain Dedication and Licence 1.0",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "clay_activation_bath": {
+  "title": "Dataset for \"A mild conditions synthesis route to produce hydrosodalite from kaolinite, compatible with extrusion processing\"",
+  "authors": [
+   "Alastair Marsh"
+  ],
+  "laboratory": "University of Bath (Marsh)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.15125/BATH-00590",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "geo_reference_wu": {
+  "title": "Kinetically resolved volatile and redox fingerprints of geologic materials by TGA/DSC-MicroGC",
+  "authors": [
+   "Shuzhuang Wu"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.20739985",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "graphite_intercalated_liberec": {
+  "title": "Measurement data for laser-exfoliation of sulfuric and nitric acid GICs",
+  "authors": [
+   "DIVAN COETZEE"
+  ],
+  "laboratory": "Technical University of Liberec",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.20298865",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "plastics_raghav": {
+  "title": "Evaluation of PET, HDPE, PVC, LDPE, PP, and PS Pyrolysis Kinetics: Insights from Model-Free and Model-Fitting Analysis",
+  "authors": [
+   "Himanshu Raghav",
+   "Elvy Rena Braganca",
+   "Bipul Sarkar",
+   "Sarang P Gumfekar",
+   "Navin Gopinathan"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.34696410",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "pu_electrospun_bologna": {
+  "title": "Dataset on biomimetic hierarchically arranged nanofibrous structures resembling the architecture and the passive mechanical properties of skeletal muscles: a step forward towards artificial muscles",
+  "authors": [
+   "Carlo Gotti",
+   "Alberto Sensini",
+   "Gianmaria Fornaia",
+   "Chiara Gualandi",
+   "Maria Letizia Focarete",
+   "Andrea Zucchelli"
+  ],
+  "laboratory": "University of Bologna",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6092/unibo/amsacta/6358",
+  "quote": "record of the deposit: cc_by_4",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "pu_hardsegment_model": {
+  "title": "Raw_data.rar from Synthesis and structure/properties characterizations of four polyurethane model hard segments",
+  "authors": [
+   "Lei Jiang",
+   "Zhiyong Ren",
+   "Wei Zhao",
+   "Wentao Liu",
+   "Hao Liu",
+   "Chengshen Zhu"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.6084/m9.figshare.6797828",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "pu_mdf_poznan": {
+  "title": "Upcycling of medium-density fiberboard and polyurethane foam wastes into novel composite materials [Dataset]",
+  "authors": [
+   "Aleksander Hejna",
+   "Mateusz Barczewski",
+   "Joanna Aniśko-Michalak",
+   "Adam Piasecki",
+   "Roman Barczewski",
+   "Paulina Kosmela",
+   "Jacek Andrzejewski",
+   "Marek Szostak"
+  ],
+  "laboratory": "Poznan University of Technology (Barczewski, Hejna)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.18978654",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "pu_pcm_gdansk": {
+  "title": "Characterization of petroleum-based and bio-based polyurethane phase change materials with different chain extenders",
+  "authors": [
+   "Aleksandra Ławniczak"
+  ],
+  "laboratory": "Gdansk University of Technology (polymer technology)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/xmfc-b438",
+  "quote": "record of the deposit: licence link creativecommons.org/licenses/by/4.0",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "pu_selfhealing_delft": {
+  "title": "Supplementary data to the paper: 3D Printing of a Self-Healing Thermo-plastic Polyurethane Through FDM: from Polymer Slab to Mechanical Assessment",
+  "authors": [
+   "Linda Ritzen",
+   "Vincenzo Montano",
+   "Santiago J. Garcia"
+  ],
+  "laboratory": "Delft University of Technology (Garcia)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.4121/13603775",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "sioc_fibre_kansas": {
+  "title": "Data from: Preparation and structure of SiOCN fibers derived from cyclic silazane/PAA hybrid precursor",
+  "authors": [
+   "Zhongkan Ren",
+   "Christel Gervais",
+   "Gurpreet Singh"
+  ],
+  "laboratory": "Kansas State University (Singh)",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.5281/zenodo.5012837",
+  "quote": "record of the deposit: cc-zero (Zenodo record)",
+  "public_ok": true,
+  "set": "thermal_0101"
+ },
+ "pu_wood_gdansk": {
+  "title": "Validation of polyurethane-wood composites properties",
+  "authors": [
+   "Adam Olszewski",
+   "Paulina Kosmela",
+   "Łukasz Piszczyk"
+  ],
+  "laboratory": "Gdansk University of Technology (polymer technology)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/nd6b-gm40",
+  "quote": "record of the deposit: licence link creativecommons.org/licenses/by/4.0",
+  "public_ok": true,
+  "set": "thermal_0101b"
+ },
+ "pur_pir_algae_gdansk": {
+  "title": "Bio based PUR-PIR foams thermal degradation (TG) and isoconversional kinetics",
+  "authors": [
+   "Adrian Olejnik",
+   "Paulina Kosmela",
+   "Łukasz Piszczyk"
+  ],
+  "laboratory": "Gdansk University of Technology (polymer technology)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/eyvg-8068",
+  "quote": "record of the deposit: licence link creativecommons.org/licenses/by/4.0",
+  "public_ok": true,
+  "set": "thermal_0101b"
+ },
+ "pur_pir_biopolyol_gdansk": {
+  "title": "Influence of bio-polyols with different molecular weight on properites of PUR-PIR foams",
+  "authors": [
+   "Adam Olszewski",
+   "Paulina Kosmela",
+   "Łukasz Piszczyk"
+  ],
+  "laboratory": "Gdansk University of Technology (polymer technology)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.34808/zqqm-cf70",
+  "quote": "record of the deposit: licence link creativecommons.org/licenses/by/4.0",
+  "public_ok": true,
+  "set": "thermal_0101b"
+ },
+ "brick_clay_dtu": {
+  "title": "Thermogravimetric analysis (TGA) of brick clay and sewage sludge ash",
+  "authors": [
+   "Frederikke Brandt Feldthus",
+   "Lisbeth M. Ottosen",
+   "Gunvor Marie Kirkelund",
+   "Ida Maria Gieysztor Bertelsen"
+  ],
+  "laboratory": "Technical University of Denmark (Ottosen)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.11583/DTU.30157066",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "epoxy_floor_wroclaw": {
+  "title": "Thermal properties and pull-off strength of epoxy resin coatings filled with quartz-feldspar powder from quarry waste",
+  "authors": [
+   "Kamil Krzywiński",
+   "Łukasz Sadowski",
+   "Roman Fedoruk",
+   "Sieradzki"
+  ],
+  "laboratory": "Wroclaw University of Science and Technology (Sadowski)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.18150/icbvip",
+  "quote": "record of the deposit: licence link creativecommons.org/licenses/by/4.0",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "epoxy_rtm6_cf": {
+  "title": "raw data of thermogravimetric analysis",
+  "authors": [
+   "Iman Taha",
+   "Dominik Grund",
+   "Manuel Orlishausen"
+  ],
+  "laboratory": "Fraunhofer IGCV, Augsburg",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/ynfw7px5p7",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "pdms_crosslinker_dtu": {
+  "title": "Data for: 'Effects of Crosslinker Role Reversal on the Properties of Hydrosilylation-Cured Silicone Elastomers'",
+  "authors": [
+   "Frederikke Bahrt Madsen",
+   "Liyun Yu",
+   "Anne Ladegaard Skov",
+   "Kasper Enemark-Rasmussen"
+  ],
+  "laboratory": "Technical University of Denmark (Skov)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.11583/DTU.31250992",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "pmma_black_tubs": {
+  "title": "Thermogravimetric decomposition data for black cast PMMA: The effect of sample size",
+  "authors": [
+   "Felix Armbrust",
+   "Jochen Zehfuß"
+  ],
+  "laboratory": "TU Braunschweig (Zehfuss)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.24355/dbbs.084-202606100939-0",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "pmma_cast_tubs": {
+  "title": "Thermogravimetric And Microscale Calorimeter Data on Cast PMMA (Version 2.0)",
+  "authors": [
+   "Felix Armbrust",
+   "Jochen Zehfuß",
+   "Olaf Riese"
+  ],
+  "laboratory": "TU Braunschweig (Zehfuss)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.24355/dbbs.084-202508070641-0",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "portland_hydration_yhwn": {
+  "title": "In-situ versus ex-situ x-ray diffraction (XRD) study of the early hydration of Portland cements containing calcium carbonate",
+  "authors": [
+   "Beatriz Goncalves"
+  ],
+  "laboratory": null,
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/yhwnfhrfp9.1",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "pu_chain_ext_strathclyde": {
+  "title": "Data for: \"Tailored design of transparent, thermally-triggered, self-healing polyurethane coatings by introduction of urea groups\"",
+  "authors": [
+   "John Liggat",
+   "Adam Grzelak"
+  ],
+  "laboratory": "University of Strathclyde (Liggat)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.15129/cbb97e22-552b-4dce-ba9c-208f1d754aa4",
+  "quote": "record of the deposit: CC BY 4.0",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "pu_soy_ufabc": {
+  "title": "Thermo-oxidative degradation kinetics of renewable hybrid polyurethane-urea obtained from air oxidized soybean oil",
+  "authors": [
+   "Otavio Bianchi"
+  ],
+  "laboratory": "Federal University of ABC (Bianchi)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/mhmzb2ssv7.1",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "pvc_cnt_deposita": {
+  "title": "Dados de Estudos das Propriedades Térmicas e de Impedância Elétrica de Nanocompósitos de PVC/nanotubos de carbono",
+  "authors": [
+   "Sergio H. Pezzin"
+  ],
+  "laboratory": "Santa Catarina State University (Pezzin)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.48472/deposita/qr8uam",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "thermal_0102"
+ },
+ "aafc_hebei": {
+  "title": "Research Data Supporting: Effect of Calcined Coal Gangue Replacement on Carbonation Kinetics, CO2 Uptake and Early-Age Strength of Alkali-Activated Foamed Concrete",
+  "authors": [
+   "Yihao Chu",
+   "Xiaolei Wang",
+   "Libo Liu",
+   "Xiaobin Wei",
+   "Gaojie Liu"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.24341430",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "bc_hap_gdansk": {
+  "title": "Physicochemical properties of SCOBY nanocellulose/hydroxyapatite",
+  "authors": [
+   "Alicja Stanisławska"
+  ],
+  "url": "https://doi.org/10.34808/qdmp-3h89",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "bczt_madras": {
+  "title": "Simultaneously Improved Dipolar Interaction at Inorganic-Inorganic and Organic-Inorganic Interfaces for Multimode Energy Harvesting from Heterostructured CoFe2O4@BCZT Loaded P(VDF-TrFE)",
+  "authors": [
+   "Abhishek Sasmal"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.15622709",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "bivo4_rgo_sathyabama": {
+  "title": "High performance BiVO4-rGO ternary nanocomposite synthesized via hydrothermal method for supercapacitor application",
+  "authors": [
+   "DAKSHANA MURUGAN",
+   "Murugadoss G",
+   "Subramanian S M",
+   "Sakthivel P"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.21858588",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "cement_bi2o3_zut": {
+  "title": "Thermgravimetric analysis (TGA) data of cement pastes containing pristine and silica-coated bismuth oxide and gadolinium oxide particles",
+  "authors": [
+   "Krzysztof Cendrowski"
+  ],
+  "url": "https://doi.org/10.34808/fx5a-cp08",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "West Pomeranian University of Technology, Szczecin (Mijowska)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "cement_seeding_malaga": {
+  "title": "G.. Raw data for: \"C-S-H seeding activation of Portland and Belite Cements: an enlightening in situ synchrotron powder diffraction study\"",
+  "authors": [
+   "Alejandro Morales-Cantero",
+   "Ana Cuesta",
+   "Angeles G. De la Torre",
+   "Isabel Santacruz",
+   "Oliver Mazanec",
+   "Pere Borralleras",
+   "Kai Steffen Weldert",
+   "Daniela Gastaldi",
+   "Fulvio Canonico",
+   "Miguel A Aranda"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.5513610",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "cf_peek_printed": {
+  "title": "Combined effects of fiber length and content on the mechanical and thermal conductivity of short carbon fiber reinforced polyether-ether-ketone composites manufactured by screw extrusion-based additive manufacturing",
+  "authors": [
+   "Siwei Lu",
+   "Yazhou Li",
+   "Changning Sun",
+   "Zhiming feng",
+   "Dichen Li"
+  ],
+  "url": "https://doi.org/10.6084/m9.figshare.34163973.v1",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: DataCite: \"Creative Commons Attribution 4.0 International\" (figshare prints none)",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "cfrp_bridges_delaware": {
+  "title": "ATR-FTIR test data and procedures",
+  "authors": [
+   "Ajay Baniya"
+  ],
+  "url": "https://doi.org/10.6084/m9.figshare.21729140.v3",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: DataCite: \"Creative Commons Attribution 4.0 International\" (figshare prints none)",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "cspbbr3_superlattice_iit": {
+  "title": "Experimental X-ray Diffraction Data for \"Cooling-Induced Order-Disorder Phase Transition in CsPbBr3 Nanocrystal Superlattices\"",
+  "authors": [
+   "Umberto Filippi",
+   "Stefano Toso",
+   "Sergio Marras",
+   "Dmitry Baranov",
+   "Liberato Manna"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.14173707",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "dental_adhesive_ubq": {
+  "title": "INFRARED DATABASE",
+  "authors": [
+   "GERARDO JOVES MENDEZ",
+   "MARIA FERNANDEZ BORQUE",
+   "CARMEN MARTIN CARRERAS-PRESAS",
+   "JULIA SANCHEZ ITUARTE",
+   "EVELINA Haroyan-Darbinyan",
+   "Toru NIKAIDO"
+  ],
+  "url": "https://doi.org/10.6084/m9.figshare.35024704.v1",
+  "other_urls": [],
+  "licence_id": "CC0-1.0",
+  "quote": "CC0 1.0: DataCite: \"Creative Commons Zero v1.0 Universal\" (figshare prints none)",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "epoxy_rtm_cranfield": {
+  "title": "Dataset for Cure Kinetics, Glass Transition Evolution and Cyclic Chemorheological Modeling ofa Liquid-Molding Aerospace Epoxy Resin",
+  "authors": [
+   "Mehdi Asareh",
+   "Festus Ifeanyi Anagwu",
+   "Alex Skordos"
+  ],
+  "url": "https://doi.org/10.6084/m9.figshare.30094984.v1",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: DataCite: \"Creative Commons Attribution 4.0 International\" (figshare prints none)",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "fe2o3_tio2_tabasco": {
+  "title": "XRD Data of Fe2O3-TiO2 (powder)",
+  "authors": [
+   "Ignacio Cuauhtémoc",
+   "Luis A. Estudillo-Wong",
+   "Adriana Jiménez-Vázquez"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.19927520",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "gelatin_chitosan_guangxi": {
+  "title": "Raw data for: Evaluation of gelatin/chitosan biocomposite films fortified with caffeic acid-crosslinked dialdehyde starch",
+  "authors": [
+   "Murong Liao",
+   "Zeshunji Luo",
+   "Yuting Lu",
+   "Zhiyong Qin"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.22672156",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "gypsum_loughborough": {
+  "title": "Dataset for publication \"Acid leaching technology for post-consumer gypsum purification\"",
+  "authors": [
+   "Miguel Castro-Diaz",
+   "Mohamed Osmani",
+   "Sergio Cavalaro",
+   "Paul Needham",
+   "Bill Parker",
+   "Tatiana Lovato"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.8279464",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "he_orthoniobate_gdansk": {
+  "title": "High temperature X-Ray difractogramms of multicomponent orthoniobate",
+  "authors": [
+   "Maria Gazda"
+  ],
+  "url": "https://doi.org/10.34808/d251-7255",
+  "other_urls": [],
+  "licence_id": "CC0-1.0",
+  "quote": "CC0 1.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (solid state physics)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "he_perovskite_gdansk": {
+  "title": "X-Ray difractogramms of multicomponent perovskites",
+  "authors": [
+   "Maria Gazda"
+  ],
+  "url": "https://doi.org/10.34808/nbd1-r105",
+  "other_urls": [],
+  "licence_id": "CC0-1.0",
+  "quote": "CC0 1.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (solid state physics)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "knn_film_ntnu": {
+  "title": "Data from: Epitaxial K0.5Na0.5NbO3 thin films by aqueous chemical solution deposition",
+  "authors": [
+   "Ky-Nam Pham",
+   "Nikolai H. Gaukås",
+   "Maxim Morozov",
+   "Thomas Tybell",
+   "Per Erik Vullum",
+   "Tor Grande",
+   "Mari-Ann Einarsrud"
+  ],
+  "url": "https://doi.org/10.5061/dryad.g05350g",
+  "other_urls": [],
+  "licence_id": "CC0-1.0",
+  "quote": "CC0 1.0: Zenodo record: \"cc-zero\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "knn_ni_printed": {
+  "title": "Functional gradient additive manufacturing of KNN/Ni integrated piezoelectric transducers",
+  "authors": [
+   "Shenhao Li",
+   "Mingli Ai",
+   "Guangming Zhang",
+   "Daosen song",
+   "Peikai Duan",
+   "Mengjie Wang",
+   "Kai Sun",
+   "Yahao Wang",
+   "Xunhao Sheng",
+   "Hongbo Lan"
+  ],
+  "url": "https://doi.org/10.6084/m9.figshare.33440440.v1",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: DataCite: \"Creative Commons Attribution 4.0 International\" (figshare prints none)",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "lsfm_gdansk": {
+  "title": "XRD patterns for Ni- and Co-doped LSFM: as-prepared and reduced in hydrogen",
+  "authors": [
+   "Agata Ducka"
+  ],
+  "url": "https://doi.org/10.34808/b28p-4q35",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (solid state physics)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "mnfe2o4_gdansk": {
+  "title": "Physicochemical and photocatalytic data of TiO2/MXene/MnFe2O4 photocatalysts",
+  "authors": [
+   "Anna Grzegórska"
+  ],
+  "url": "https://doi.org/10.34808/pd33-m856",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "mo2ga2c_gdansk": {
+  "title": "XRD pattern of Mo2Ga2C, Mo2CTx/Mo2GaC and Ni-Mo2CTx/Mo2Ga2C materials",
+  "authors": [
+   "Izabela Wysocka"
+  ],
+  "url": "https://doi.org/10.34808/zrgn-q635",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (Wysocka)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "mos2_boron_zut": {
+  "title": "X-ray dirffraction (XRD)/ Raman/X-ray photoelectron spectroscopy (XPS) data of molybdenum disulfide-borophene (B/MoS2) composite after electro-, photo- and photoelectrocatalytic hydrogen reaction",
+  "authors": [
+   "Daria Baranowska"
+  ],
+  "url": "https://doi.org/10.34808/xvd5-d467",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "West Pomeranian University of Technology, Szczecin (Mijowska)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "mose2_boron_zut": {
+  "title": "X-ray dirffraction (XRD) data of molybdenum diselenide-borophene (B/MoSe2) composite / Raman data of molybdenum diselenide-borophene (B/MoSe2) composite",
+  "authors": [
+   "Daria Baranowska"
+  ],
+  "url": "https://doi.org/10.34808/2ba7-j306",
+  "other_urls": [
+   "https://doi.org/10.34808/16xh-j766"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "West Pomeranian University of Technology, Szczecin (Mijowska)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "mxene_manchester": {
+  "title": "XRD analysis of MAX phase - PANalytical X'Pert Pro / XRD analysis of dropcast MXene and MAX phase/MXene suspensions - PANalytical X'Pert Pro / Quantitative phase analysis of powder X-ray diffraction patterns of Ti3C2Tz MXene synthesis products",
+  "authors": [
+   "James Bird"
+  ],
+  "url": "https://doi.org/10.48420/21316515.v2",
+  "other_urls": [
+   "https://doi.org/10.48420/21295800.v2",
+   "https://doi.org/10.48420/21758444.v3"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: deposit page: \"CC BY 4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "mxene_zut_szczecin": {
+  "title": "XRD patterns of MXenes catalysts / TGA data of MXenes catalysts / Raman spectra of MXenes catalysts / XRD patterns of MXenes ashes obtained after TGA measurement / XRD patterns of MXenes",
+  "authors": [
+   "Beata Zielińska",
+   "Bartosz Sławomir Środa"
+  ],
+  "url": "https://doi.org/10.34808/5zzp-fs45",
+  "other_urls": [
+   "https://doi.org/10.34808/5adk-ev27",
+   "https://doi.org/10.34808/af5b-r922",
+   "https://doi.org/10.34808/8cpm-b411",
+   "https://doi.org/10.34808/z7f8-9360"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "West Pomeranian University of Technology, Szczecin (Mijowska)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "nd2zr2o7_barc": {
+  "title": "Evolution of Fluorite to Pyrochlore Transformation in Chemically Precipitated nano- Nd₂Zr₂O",
+  "authors": [
+   "Rohini Garg"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.21274604",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "nio_ysz_prague": {
+  "title": "Dataset of \"Surface and Bulk Reduction Kinetics of Liquid Plasma-Sprayed NiO-YSZ Layers for Solid Oxide Cells\"",
+  "authors": [
+   "Michael Vorochta",
+   "Karel Bouzek",
+   "Šárka Paušová"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.18787255",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "pdms_membrane_crea": {
+  "title": "RAW FT IR data",
+  "authors": [
+   "NICOLA SIMONE",
+   "Pasqualino Gaudio"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.22954813",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "pla_cb_gdansk": {
+  "title": "Thermal analyses of multiple times processed poly(lactic acid)-carbon black composites / Thermal stability analysis of poly(lactic acid)-carbon black-nanodiamond composite / Physicochemical studies (Raman, XRD) of poly(lactic acid)-carbon black-nanodiamond composites / Physicochemical studies (Raman) of multiple times processed poly(lactic acid)-carbon black composites",
+  "authors": [
+   "Agata Rodak",
+   "Agnieszka Susik",
+   "Mateusz Cieślik",
+   "Krzysztof Formela"
+  ],
+  "url": "https://doi.org/10.34808/0qgw-hp37",
+  "other_urls": [
+   "https://doi.org/10.34808/wafp-cp91",
+   "https://doi.org/10.34808/jhn9-5v82",
+   "https://doi.org/10.34808/z1w9-gp76"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (polymer technology)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "pla_joncryl_poznan": {
+  "title": "The dataset on the assessment of effects of adding multifunctional epoxy copolymer Joncryl® ADR-4468, epoxidized linseed oil, potassium salt of 3,5-bis(methoxycarbonyl)benzenesulfonate, 1,2,3,6-Tetrahydro-2,6-dioxo-4-pyrimidinecarboxylic acid, and 6-Carboxy-2,4-dihydroxypyrimidine on the properties of polylactide (PLA): DMA, rheometry, WAXD, photography, FTIR, UV-Vis-NIR, tensile testing.",
+  "authors": [
+   "Barczewski Mateusz",
+   "Aniśko-Michalak Joanna",
+   "Mysiukiewicz Olga",
+   "Hejna Aleksander",
+   "Miklaszewski Andrzej",
+   "Andrzejewski Jacek"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.25754029",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "pvb_interlayer": {
+  "title": "Porfyris, Athanasios; Beltsios, Konstantinos; Papaspyrides, Constantine; Bordignon, Simone; Chierotti, Michele; Nejrotti, Stefano; Bonomo, Matteo; Barolo, Claudia; Piovano, Alessandro; Pfaendner, Rudolf; Yecora, Beatriz; Perez, Angelica. Plasticizer Content by TGA datasets - Mass loss curves of PVB grades and derivative TGA curves",
+  "authors": [
+   "Vasilis Nikitakos",
+   "D"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.14169880",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "sfm_sta_gdansk": {
+  "title": "DSC and TG results for strontium ferrite molybdate: pristine La, or Nb-doped",
+  "authors": [
+   "Agata Ducka"
+  ],
+  "url": "https://doi.org/10.34808/xsyw-bk61",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (solid state physics)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "sns_c_xrd_gdansk": {
+  "title": "XRD data for SnSx@C composite electrode materials",
+  "authors": [
+   "Zuzanna Zarach"
+  ],
+  "url": "https://doi.org/10.34808/h3ew-b645",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "srlalite_mn_uitm": {
+  "title": "Effects of Mn6+ substitution on dielectric and optical characteristics of SrLaLiTeO6 double perovskite",
+  "authors": [
+   "Muhammad Zharfan Halizan",
+   "Zakiah Mohamed",
+   "Ahmad Kamal Yahya"
+  ],
+  "url": "https://doi.org/10.5061/dryad.70rxwdbvk",
+  "other_urls": [],
+  "licence_id": "CC0-1.0",
+  "quote": "CC0 1.0: Zenodo record: \"cc-zero\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "talc_nitio3_zhejiang": {
+  "title": "Data from: Fabrication and electromagnetic performance of talc/NiTiO 3 composite",
+  "authors": [
+   "Wen-Li Qin",
+   "Tian Xia",
+   "Ying Ye",
+   "Ping-Ping Zhang"
+  ],
+  "url": "https://doi.org/10.5061/dryad.d1r5g",
+  "other_urls": [],
+  "licence_id": "CC0-1.0",
+  "quote": "CC0 1.0: Zenodo record: \"cc-zero\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "tio2_sio2_zut": {
+  "title": "XRD-TiO2 and SiO2",
+  "authors": [
+   "Beata Anna Tryba"
+  ],
+  "url": "https://doi.org/10.34808/w2b8-p035",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "West Pomeranian University of Technology, Szczecin (Mijowska)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "tio2_sulfated_umea": {
+  "title": "Linking surface sulfate to Brønsted/Lewis acidity and photoinduced charge trapping in anatase TiO₂ nanoparticles from thermolysis of titanyl sulfate",
+  "authors": [
+   "Österlund Lars",
+   "Svensson Fredric",
+   "Parola Stephane",
+   "Yan Yige",
+   "Khrouz Lhoussain"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.25807943",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "v2ctx_ni_gdansk": {
+  "title": "XRD patterns of nickel-modified V2CTx",
+  "authors": [
+   "Izabela Wysocka"
+  ],
+  "url": "https://doi.org/10.34808/cnvb-qz77",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (Wysocka)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "v2o5_film_ht_gdansk": {
+  "title": "Structure evolution of V2O5 thin films deposited on silicon substrate - High-Temperature X-ray Diffraction / Structure evolution of V2O5 thin films deposited on quartz glass substrate - High-Temperature X-ray Diffraction",
+  "authors": [
+   "Marta Prześniak-Welenc",
+   "Maria Gazda"
+  ],
+  "url": "https://doi.org/10.34808/n7zk-px84",
+  "other_urls": [
+   "https://doi.org/10.34808/86a4-2z33"
+  ],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (solid state physics)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "v2o5_thermal_gdansk": {
+  "title": "Thermal behaviour of vanadium xerogel powder and V2O5 nanorods under helium atmosphere",
+  "authors": [
+   "Marta Prześniak-Welenc"
+  ],
+  "url": "https://doi.org/10.34808/wqq2-at23",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "Gdansk University of Technology (solid state physics)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "wax_ester_tuberlin": {
+  "title": "Crystallization of wax esters in oleogels – relevance of chain length and ester bond position - research data set",
+  "authors": [
+   "Henriette Brykczynski",
+   "Eckhard Floeter",
+   "Ivana Adelaida Penagos Dordevic",
+   "Filip Van Bockstaele",
+   "Schmidt Thalea",
+   "Kato Rondou"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.14793587",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "ws2_go_zut": {
+  "title": "XRD (X-ray diffraction) patterns of WS2/userGOx (composites of tungsten disulfide and ultrafast self-expanded and reduced graphene oxide), ex-WS2 (exfoliated tungsten disulfide) and GO (graphene oxide)",
+  "authors": [
+   "Ewa Iwona Mijowska"
+  ],
+  "url": "https://doi.org/10.34808/7jkw-yw35",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: link on the deposit page",
+  "laboratory": "West Pomeranian University of Technology, Szczecin (Mijowska)",
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "y2ti2o7_nims": {
+  "title": "Comment on \"Doping-induced canted ferromagnetism in pyrochlore titanate [D. Sahu, et al. Phys. Rev. B 112, 144412 (2025)]\"",
+  "authors": [
+   "Alexei Belik"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.22743127",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "zeolite13x_imperial": {
+  "title": "Zinc-doped Zeolite 13X, Partially Zinc-doped Zeolite 13X, and pure Zeolite 13X X-Ray Powder Diffraction",
+  "authors": [
+   "Calum Green",
+   "James Le Houx"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.13329670",
+  "other_urls": [],
+  "licence_id": "CC-BY-4.0",
+  "quote": "CC BY 4.0: Zenodo record: \"cc-by-4.0\"",
+  "laboratory": null,
+  "public_ok": true,
+  "set": "second_sources_0102"
+ },
+ "coesite_sudetes": {
+  "title": "Mineral chemistry, Raman spectroscopy and SEM-EDS data from coesite-bearing eclogites of the Śnieżnik massif (Sudetes, SW Poland)",
+  "authors": [
+   "Małgorzata Nowak",
+   "Lucie Taj",
+   "Jacek Szczepański"
+  ],
+  "laboratory": "University of Wroclaw and Charles University",
+  "licence_id": "CC0-1.0",
+  "url": "https://doi.org/10.5281/zenodo.25387504",
+  "quote": "record of the deposit: Creative Commons Zero v1.0 Universal",
+  "public_ok": true,
+  "set": "second_sources_0102b"
+ },
+ "cspbbr3_cells_bath": {
+  "title": "Dataset for ''Screen printed carbon CsPbBr3 perovskite solar cells with high open-circuit photovoltage''",
+  "authors": [
+   "Isabella Poli",
+   "Petra Cameron"
+  ],
+  "laboratory": "University of Bath (Cameron)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.15125/BATH-00530",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "second_sources_0102b"
+ },
+ "cspbbr3_tum_raman": {
+  "title": "Disentangling the Effects of Structure and Lone-Pair Electrons in the Lattice Dynamics of Halide Perovskites",
+  "authors": [
+   "Sebastián Caicedo-Dávila",
+   "Adi Cohen",
+   "Silvia G. Motti",
+   "Masahiko Isobe",
+   "Kyle McCall",
+   "Manuel Grumet",
+   "Maksym V. Kovalenko",
+   "Omer Yaffe",
+   "Laura Herz",
+   "Douglas H. Fabini",
+   "David Egger"
+  ],
+  "laboratory": "Technical University of Munich (Egger)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.10975217",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "second_sources_0102b"
+ },
+ "fluorographite_olomouc": {
+  "title": "Decoding structural characteristics of fluorinated graphene via Computer-Aided spectroscopic analysis",
+  "authors": [
+   "Petr Lazar",
+   "Vítězslav Hrubý",
+   "Martin Petr",
+   "Zdeněk Baďura",
+   "Giorgio Zoppellaro",
+   "Michal Otyepka"
+  ],
+  "laboratory": "Palacky University Olomouc",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.19630474",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "second_sources_0102b"
+ },
+ "lfp_naion_tuberlin": {
+  "title": "Data set from: Operando laboratory XAS on battery materials using the DANOISE cell in a von Hámos spectrometer",
+  "authors": [
+   "Sebastian Praetz",
+   "Morten Johansen",
+   "Christopher Schlesiger",
+   "Delf Kober"
+  ],
+  "laboratory": "Technische Universitaet Berlin (Praetz)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.5281/zenodo.14922524",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "second_sources_0102b"
+ },
+ "ws2_cvd_bath": {
+  "title": "Dataset for \"Optimisation of processing conditions during CVD growth of 2D WS2 films from a chloride precursor\"",
+  "authors": [
+   "William Campbell",
+   "Francesco Reale",
+   "Sundaram Ravi",
+   "Simon Bending"
+  ],
+  "laboratory": "University of Bath (Bending)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.15125/BATH-01104",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "second_sources_0102b"
+ },
+ "minerals_reflect": {
+  "title": "Data for: External reflectance FTIR dataset (4000 - 400 cm-1) for the identification of relevant mineralogical phases forming Cultural Heritage materials",
+  "authors": [
+   "Mariano Mercurio"
+  ],
+  "laboratory": "University of Sannio (Mercurio)",
+  "licence_id": "CC-BY-4.0",
+  "url": "https://doi.org/10.17632/fpdvs2hh2t.1",
+  "quote": "record of the deposit: Creative Commons Attribution 4.0 International",
+  "public_ok": true,
+  "set": "minerals_reflect_0102"
  }
 }

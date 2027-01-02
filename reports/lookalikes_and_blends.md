@@ -8,22 +8,22 @@ A grade is counted only where the source names it. Sources stand for laboratorie
 
 | grade | infrared | Raman | DSC | TGA | diffraction |
 |---|---|---|---|---|---|
-| HDPE | 1,554 (11) | 418 (10) | 159 (7) | 15 (3) | 2 (1) |
-| LDPE | 1,480 (13) | 319 (7) | 231 (7) | 12 (6) | 1 (1) |
+| HDPE | 1,567 (13) | 424 (11) | 161 (8) | 18 (4) | 3 (2) |
+| LDPE | 1,493 (15) | 325 (8) | 233 (8) | 15 (7) | 2 (2) |
 | LLDPE | 42 (2) | 1 (1) | 11 (2) |  |  |
 | MDPE | 35 (2) |  |  |  |  |
 | ULDPE | 43 (2) |  |  |  |  |
 | UHMWPE | 25 (2) | 5 (2) | 1 (1) | 1 (1) |  |
-| PP | 2,849 (21) | 636 (18) | 214 (11) | 34 (6) | 8 (3) |
+| PP | 2,922 (23) | 698 (19) | 216 (12) | 34 (6) | 9 (4) |
 | PA6 | 141 (8) | 23 (5) | 81 (4) | 4 (3) | 2 (1) |
 | PA66 | 111 (5) | 11 (3) | 38 (2) | 3 (2) |  |
 | PA11 | 20 (2) | 1 (1) |  |  |  |
 | PA12 | 45 (3) | 12 (3) |  |  |  |
-| PET | 2,303 (22) | 544 (16) | 122 (9) | 10 (3) | 1 (1) |
+| PET | 2,424 (24) | 646 (17) | 124 (10) | 12 (4) | 2 (2) |
 | PETG | 62 (3) | 5 (3) | 63 (1) |  |  |
 | PBT | 48 (3) | 6 (4) | 27 (4) | 3 (1) |  |
 | PBAT | 90 (4) | 2 (2) | 21 (1) | 1 (1) | 1 (1) |
-| PS | 2,045 (18) | 598 (17) | 81 (1) | 11 (2) | 2 (2) |
+| PS | 2,082 (20) | 628 (18) | 83 (2) | 11 (2) | 3 (3) |
 | HIPS | 8 (1) |  | 18 (1) | 6 (1) |  |
 | ABS | 454 (11) | 427 (11) | 55 (2) | 8 (2) |  |
 | SAN | 55 (3) | 2 (2) | 18 (1) | 2 (1) |  |
@@ -36,14 +36,14 @@ One value per laboratory (the median of its runs), read by a program: largest en
 
 | grade | laboratories | lowest | median | highest |
 |---|---|---|---|---|
-| HDPE | 6 | 131 | 131 | 134 |
-| LDPE | 5 | 110 | 111 | 116 |
+| HDPE | 7 | 131 | 132 | 134 |
+| LDPE | 6 | 110 | 112 | 116 |
 | LLDPE | 1 | 119 | 119 | 119 |
 | UHMWPE | 1 | 134 | 134 | 134 |
-| PP | 9 | 142 | 164 | 168 |
+| PP | 10 | 142 | 163 | 168 |
 | PA6 | 3 | 204 | 220 | 222 |
 | PA66 | 2 | 260 | 262 | 264 |
-| PET | 9 | 129 | 249 | 254 |
+| PET | 10 | 129 | 248 | 254 |
 | PBT | 4 | 222 | 224 | 227 |
 | PBAT | 1 | 85 | 85 | 85 |
 
@@ -81,6 +81,7 @@ One value per laboratory (the median of its runs), read by a program: largest en
 | PEG + PLA | 10/90, 6/94, 8/92 |  |  | 3 |  |  | 1 |
 | PEO + PLLA | 10/90, 15/85, 20/80, 25/75, 30/70 |  |  | 50 |  |  | 1 |
 | PET + PLA | 50/50 |  |  | 2 |  |  | 1 |
+| PET + PP | 25/75 |  |  |  |  | 4 | 1 |
 | PET + cellulose | 20/80 |  |  |  | 1 |  | 1 |
 | PET + wool | 58/42 | 1 |  |  | 1 |  | 2 |
 | PP + PS | 50/50, 76/19, 78/19, 78/20, 79/20, 80/20 |  |  | 35 | 1 | 2 | 2 |
@@ -88,4 +89,4 @@ One value per laboratory (the median of its runs), read by a program: largest en
 | TPU + hydroxypropyl kraft hardwood lignin | 10/90, 15/85, 20/80, 30/70, 35/65, 40/60, 50/50 | 5 |  |  | 3 |  | 1 |
 | cellulose + silk | 100/0, 27/73, 49/51, 50/50, 71/29, 80/20, 85/15, 90/10, 95/5, 97/3 |  |  |  | 5 | 17 | 2 |
 
-369 records. Another 301 records are blends whose fractions the source does not give.
+373 records. Another 301 records are blends whose fractions the source does not give.

@@ -1,0 +1,576 @@
+{
+ "sediment_toffolo": {
+  "doi": "10.5281/zenodo.14170891",
+  "title": "FTIR spectral library of the major components of archaeological sediments",
+  "authors": [
+   "Toffolo, Michael"
+  ],
+  "aff": [
+   "Centro Nacional de Investigación sobre la Evolución Humana"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International",
+   "Copyright (C) 2024 The Author."
+  ],
+  "pub": "Zenodo"
+ },
+ "bitumen_pmb_warsaw": {
+  "doi": "10.5281/zenodo.10866787",
+  "title": "Investigating the ageing process of polymer modified bitumen using a modified Thin-Film Oven Test in the aspect of recycling purpose within Weave-UNISONO 2021 project, NCN project No 2021/03/Y/ST8/00079",
+  "authors": [
+   "Farid, Miftah",
+   "Król, Jan"
+  ],
+  "aff": [
+   "Warsaw University of Technology"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "bnt_bt_novisad": {
+  "doi": "10.5061/dryad.kh189324r",
+  "title": "Structure and dielectric properties of (1-x)Bi0.5Na0.5TiO3-xBaTiO3 piezoceramics prepared using hydrothermally synthesized powders",
+  "authors": [
+   "Nesterovic, Andrea",
+   "Vukmirović, Jelena",
+   "Stijepović, Ivan",
+   "Milanović, Marija",
+   "Bajac, Branimir",
+   "Tóth, Elvira",
+   "Cvejić, Željka",
+   "Srdić, Vladimir V."
+  ],
+  "rights": [
+   "cc-zero (Zenodo record 4924443, the same deposit)"
+  ]
+ },
+ "serpentine_swir": {
+  "doi": "10.5281/zenodo.13646304",
+  "title": "Raman spectra analysis for Serpentine: a MATLAB tool & data",
+  "authors": [
+   "Mahato, Souradeep",
+   "Cannat, Mathilde",
+   "Martinez, Isabelle"
+  ],
+  "aff": [
+   "Institut de physique du globe de Paris"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "serpentine_kii": {
+  "doi": "10.5281/zenodo.18439918",
+  "title": "Orientation data to reconstruct a stress state, and Raman spectrum data used to identify serpentine mineral phase and to estimate a metamorphic peak temperature",
+  "authors": [
+   "Shimura, Yusuke",
+   "Endo, Shunsuke",
+   "Asahara, Yoshihiro",
+   "Haji, Toshiki",
+   "Ushimaru, Kentaro",
+   "Yamamoto, Koshi"
+  ],
+  "aff": [
+   "Geological Survey of Japan",
+   "Nagoya University",
+   "Nagoya University Museum"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "carbon_activated_bam": {
+  "doi": "10.5281/zenodo.3716316",
+  "title": "Experimental raw data for \"Specific adsorption sites and conditions derived by thermal decomposition of activated carbons and adsorbed carbamazepine\"",
+  "authors": [
+   ", Dittmann"
+  ],
+  "aff": [
+   "Bundesanstalt für Materialforschung und -prüfung"
+  ],
+  "rights": [
+   "Open Data Commons Public Domain Dedication and Licence 1.0",
+   "Open Access"
+  ],
+  "pub": "Zenodo"
+ },
+ "geo_reference_wu": {
+  "doi": "10.5281/zenodo.20739985",
+  "title": "Kinetically resolved volatile and redox fingerprints of geologic materials by TGA/DSC-MicroGC",
+  "authors": [
+   "Wu, Shuzhuang"
+  ],
+  "aff": [],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "clay_activation_bath": {
+  "doi": "10.15125/BATH-00590",
+  "title": "Dataset for \"A mild conditions synthesis route to produce hydrosodalite from kaolinite, compatible with extrusion processing\"",
+  "authors": [
+   "Marsh, Alastair"
+  ],
+  "aff": [
+   "University of Bath"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International",
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "University of Bath"
+ },
+ "plastics_raghav": {
+  "doi": "10.6084/m9.figshare.34696410",
+  "title": "Evaluation of PET, HDPE, PVC, LDPE, PP, and PS Pyrolysis Kinetics: Insights from Model-Free and Model-Fitting Analysis",
+  "authors": [
+   "Himanshu Raghav",
+   "Elvy Rena Braganca",
+   "Bipul Sarkar",
+   "Sarang P Gumfekar",
+   "Navin Gopinathan"
+  ],
+  "aff": [],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "figshare"
+ },
+ "pu_pcm_gdansk": {
+  "doi": "10.34808/xmfc-b438",
+  "title": "Characterization of petroleum-based and bio-based polyurethane phase change materials with different chain extenders",
+  "authors": [
+   "Aleksandra Ławniczak"
+  ],
+  "aff": [],
+  "rights": [],
+  "pub": "Gdańsk University of Technology"
+ },
+ "pu_selfhealing_delft": {
+  "doi": "10.4121/13603775",
+  "title": "Supplementary data to the paper: 3D Printing of a Self-Healing Thermo-plastic Polyurethane Through FDM: from Polymer Slab to Mechanical Assessment",
+  "authors": [
+   "Ritzen, Linda",
+   "Montano, Vincenzo",
+   "Garcia, Santiago J."
+  ],
+  "aff": [],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "4TU.ResearchData"
+ },
+ "pu_electrospun_bologna": {
+  "doi": "10.6092/unibo/amsacta/6358",
+  "title": "Dataset on biomimetic hierarchically arranged nanofibrous structures resembling the architecture and the passive mechanical properties of skeletal muscles: a step forward towards artificial muscles",
+  "authors": [
+   "Gotti, Carlo",
+   "Sensini, Alberto",
+   "Fornaia, Gianmaria",
+   "Gualandi, Chiara",
+   "Focarete, Maria Letizia",
+   "Zucchelli, Andrea"
+  ],
+  "aff": [],
+  "rights": [
+   "cc_by_4"
+  ],
+  "pub": "Alma Mater Studiorum - Università di Bologna"
+ },
+ "pu_mdf_poznan": {
+  "doi": "10.5281/zenodo.18978654",
+  "title": "Upcycling of medium-density fiberboard and polyurethane foam wastes into novel composite materials [Dataset]",
+  "authors": [
+   "Hejna, Aleksander",
+   "Barczewski, Mateusz",
+   "Aniśko-Michalak, Joanna",
+   "Piasecki, Adam",
+   "Barczewski, Roman",
+   "Kosmela, Paulina",
+   "Andrzejewski, Jacek",
+   "Szostak, Marek"
+  ],
+  "aff": [
+   "Gdansk University of Technology",
+   "Politechnika Poznanska, Institute of Materials Science",
+   "Poznań University of Technology"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "pu_hardsegment_model": {
+  "doi": "10.6084/m9.figshare.6797828",
+  "title": "Raw_data.rar from Synthesis and structure/properties characterizations of four polyurethane model hard segments",
+  "authors": [
+   "Jiang, Lei",
+   "Ren, Zhiyong",
+   "Zhao, Wei",
+   "Liu, Wentao",
+   "Liu, Hao",
+   "Zhu, Chengshen"
+  ],
+  "aff": [],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "The Royal Society"
+ },
+ "graphite_intercalated_liberec": {
+  "doi": "10.5281/zenodo.20298865",
+  "title": "Measurement data for laser-exfoliation of sulfuric and nitric acid GICs",
+  "authors": [
+   "COETZEE, DIVAN"
+  ],
+  "aff": [
+   "Technical University of Liberec"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "biochar_hilber": {
+  "doi": "10.5281/zenodo.12076799",
+  "title": "Data of thermal analysis (TG) of Hilber et al. 2024",
+  "authors": [
+   "Ithaka Institute"
+  ],
+  "aff": [],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "sioc_fibre_kansas": {
+  "doi": "10.5281/zenodo.5012837",
+  "title": "Data from: Preparation and structure of SiOCN fibers derived from cyclic silazane/PAA hybrid precursor",
+  "authors": [
+   "Ren, Zhongkan",
+   "Gervais, Christel",
+   "Singh, Gurpreet"
+  ],
+  "rights": [
+   "cc-zero (Zenodo record)"
+  ]
+ },
+ "pur_pir_algae_gdansk": {
+  "doi": "10.34808/eyvg-8068",
+  "title": "Bio based PUR-PIR foams thermal degradation (TG) and isoconversional kinetics",
+  "authors": [
+   "Adrian Olejnik"
+  ],
+  "aff": [],
+  "rights": [],
+  "pub": "Gdańsk University of Technology"
+ },
+ "pur_pir_biopolyol_gdansk": {
+  "doi": "10.34808/zqqm-cf70",
+  "title": "Influence of bio-polyols with different molecular weight on properites of PUR-PIR foams",
+  "authors": [
+   "Adam Olszewski",
+   "Paulina Kosmela"
+  ],
+  "aff": [],
+  "rights": [],
+  "pub": "Gdańsk University of Technology"
+ },
+ "pu_wood_gdansk": {
+  "doi": "10.34808/nd6b-gm40",
+  "title": "Validation of polyurethane-wood composites properties",
+  "authors": [
+   "Adam Olszewski",
+   "Paulina Kosmela"
+  ],
+  "aff": [],
+  "rights": [],
+  "pub": "Gdańsk University of Technology"
+ },
+ "pvc_cnt_deposita": {
+  "doi": "10.48472/deposita/qr8uam",
+  "title": "Dados de Estudos das Propriedades Térmicas e de Impedância Elétrica de Nanocompósitos de PVC/nanotubos de carbono",
+  "authors": [
+   "Pezzin, Sergio H."
+  ],
+  "aff": [
+   "Universidade do Estado de Santa Catarina (UDESC)"
+  ],
+  "rights": [
+   "info:eu-repo/semantics/openAccess",
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Deposita Dados Ibict"
+ },
+ "pdms_crosslinker_dtu": {
+  "doi": "10.11583/DTU.31250992",
+  "title": "Data for: 'Effects of Crosslinker Role Reversal on the Properties of Hydrosilylation-Cured Silicone Elastomers'",
+  "authors": [
+   "Frederikke Bahrt Madsen",
+   "Liyun Yu",
+   "Anne Ladegaard Skov",
+   "Kasper Enemark-Rasmussen"
+  ],
+  "aff": [
+   "Technical University of Denmark"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Technical University of Denmark"
+ },
+ "pmma_cast_tubs": {
+  "doi": "10.24355/dbbs.084-202508070641-0",
+  "title": "Thermogravimetric And Microscale Calorimeter Data on Cast PMMA (Version 2.0)",
+  "authors": [
+   "Armbrust, Felix",
+   "Zehfuß, Jochen",
+   "Riese, Olaf"
+  ],
+  "aff": [
+   "Institut für Baustoffe, Massivbau und Brandschutz"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Universitätsbibliothek Braunschweig"
+ },
+ "pmma_black_tubs": {
+  "doi": "10.24355/dbbs.084-202606100939-0",
+  "title": "Thermogravimetric decomposition data for black cast PMMA: The effect of sample size",
+  "authors": [
+   "Armbrust, Felix",
+   "Zehfuß, Jochen"
+  ],
+  "aff": [
+   "Institut für Baustoffe, Massivbau und Brandschutz",
+   "Technische Universität Braunschweig"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Universitätsbibliothek Braunschweig"
+ },
+ "epoxy_rtm6_cf": {
+  "doi": "10.17632/ynfw7px5p7",
+  "title": "raw data of thermogravimetric analysis",
+  "authors": [
+   "Taha, Iman",
+   "Grund, Dominik",
+   "Orlishausen, Manuel"
+  ],
+  "aff": [
+   "Fraunhofer-Einrichtung fur Giesserei- Composite- und Verarbeitungstechnik"
+  ],
+  "rights": [
+   "info:eu-repo/semantics/openAccess",
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Mendeley Data"
+ },
+ "epoxy_floor_wroclaw": {
+  "doi": "10.18150/icbvip",
+  "title": "Thermal properties and pull-off strength of epoxy resin coatings filled with quartz-feldspar powder from quarry waste",
+  "authors": [
+   "Krzywiński, Kamil"
+  ],
+  "aff": [
+   "Wrocław University of Science and Technology"
+  ],
+  "rights": [],
+  "pub": "RepOD"
+ },
+ "pu_chain_ext_strathclyde": {
+  "doi": "10.15129/cbb97e22-552b-4dce-ba9c-208f1d754aa4",
+  "title": "Data for: \"Tailored design of transparent, thermally-triggered, self-healing polyurethane coatings by introduction of urea groups\"",
+  "authors": [
+   "Liggat, John",
+   "Grzelak, Adam"
+  ],
+  "aff": [
+   "Advanced Manufacturing and Materials",
+   "Innovation and Entrepreneurship",
+   "Pure And Applied Chemistry"
+  ],
+  "rights": [
+   "CC BY 4.0",
+   "CC BY 4.0"
+  ],
+  "pub": "University of Strathclyde"
+ },
+ "pu_soy_ufabc": {
+  "doi": "10.17632/mhmzb2ssv7.1",
+  "title": "Thermo-oxidative degradation kinetics of renewable hybrid polyurethane-urea obtained from air oxidized soybean oil",
+  "authors": [
+   "Bianchi, Otavio"
+  ],
+  "aff": [],
+  "rights": [
+   "info:eu-repo/semantics/openAccess",
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Mendeley"
+ },
+ "portland_hydration_yhwn": {
+  "doi": "10.17632/yhwnfhrfp9.1",
+  "title": "In-situ versus ex-situ x-ray diffraction (XRD) study of the early hydration of Portland cements containing calcium carbonate",
+  "authors": [
+   "Beatriz Goncalves"
+  ],
+  "aff": [],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Mendeley"
+ },
+ "brick_clay_dtu": {
+  "doi": "10.11583/DTU.30157066",
+  "title": "Thermogravimetric analysis (TGA) of brick clay and sewage sludge ash",
+  "authors": [
+   "Feldthus, Frederikke Brandt",
+   "Ottosen, Lisbeth M.",
+   "Kirkelund, Gunvor Marie",
+   "Bertelsen, Ida Maria Gieysztor"
+  ],
+  "aff": [
+   "Technical University of Denmark"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Technical University of Denmark"
+ },
+ "coesite_sudetes": {
+  "doi": "10.5281/zenodo.25387504",
+  "title": "Mineral chemistry, Raman spectroscopy and SEM-EDS data from coesite-bearing eclogites of the Śnieżnik massif (Sudetes, SW Poland)",
+  "authors": [
+   "Nowak, Małgorzata",
+   "Taj, Lucie",
+   "Szczepański, Jacek"
+  ],
+  "aff": [
+   "Charles University",
+   "University of Wrocław"
+  ],
+  "rights": [
+   "Creative Commons Zero v1.0 Universal"
+  ],
+  "pub": "Zenodo"
+ },
+ "fluorographite_olomouc": {
+  "doi": "10.5281/zenodo.19630474",
+  "title": "Decoding structural characteristics of fluorinated graphene via Computer-Aided spectroscopic analysis",
+  "authors": [
+   "Lazar, Petr",
+   "Hrubý, Vítězslav",
+   "Petr, Martin",
+   "Baďura, Zdeněk",
+   "Zoppellaro, Giorgio",
+   "Otyepka, Michal"
+  ],
+  "aff": [
+   "Palacký University Olomouc",
+   "Regional Centre of Advanced Technologies and Materials",
+   "Univerzita Palackého v Olomouci Přírodovědecká fakulta"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "cspbbr3_tum_raman": {
+  "doi": "10.5281/zenodo.10975217",
+  "title": "Disentangling the Effects of Structure and Lone-Pair Electrons in the Lattice Dynamics of Halide Perovskites",
+  "authors": [
+   "Caicedo-Dávila, Sebastián",
+   "Cohen, Adi",
+   "G. Motti, Silvia",
+   "Isobe, Masahiko",
+   "McCall, Kyle",
+   "Grumet, Manuel",
+   "Kovalenko, Maksym V.",
+   "Yaffe, Omer",
+   "Herz, Laura",
+   "Fabini, Douglas H.",
+   "Egger, David"
+  ],
+  "aff": [
+   "ETH Zurich",
+   "Massachusetts Institute of Technology",
+   "Max Planck Institute for Solid State Research"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Springer Nature"
+ },
+ "ws2_cvd_bath": {
+  "doi": "10.15125/BATH-01104",
+  "title": "Dataset for \"Optimisation of processing conditions during CVD growth of 2D WS2 films from a chloride precursor\"",
+  "authors": [
+   "Campbell, William",
+   "Reale, Francesco",
+   "Ravi, Sundaram",
+   "Bending, Simon"
+  ],
+  "aff": [
+   "Oxford Instruments",
+   "University of Bath"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "University of Bath"
+ },
+ "cspbbr3_cells_bath": {
+  "doi": "10.15125/BATH-00530",
+  "title": "Dataset for ''Screen printed carbon CsPbBr3 perovskite solar cells with high open-circuit photovoltage''",
+  "authors": [
+   "Poli, Isabella",
+   "Cameron, Petra"
+  ],
+  "aff": [
+   "University of Bath"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International",
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "University of Bath"
+ },
+ "lfp_naion_tuberlin": {
+  "doi": "10.5281/zenodo.14922524",
+  "title": "Data set from: Operando laboratory XAS on battery materials using the DANOISE cell in a von Hámos spectrometer",
+  "authors": [
+   "Praetz, Sebastian",
+   "Johansen, Morten",
+   "Schlesiger, Christopher",
+   "Kober, Delf"
+  ],
+  "aff": [
+   "Technische Universität Berlin"
+  ],
+  "rights": [
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Zenodo"
+ },
+ "minerals_reflect": {
+  "doi": "10.17632/fpdvs2hh2t.1",
+  "title": "Data for: External reflectance FTIR dataset (4000 - 400 cm-1) for the identification of relevant mineralogical phases forming Cultural Heritage materials",
+  "authors": [
+   "Mercurio, Mariano"
+  ],
+  "aff": [],
+  "rights": [
+   "info:eu-repo/semantics/openAccess",
+   "Creative Commons Attribution 4.0 International"
+  ],
+  "pub": "Mendeley"
+ }
+}

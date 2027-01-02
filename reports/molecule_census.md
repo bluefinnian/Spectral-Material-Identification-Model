@@ -2,11 +2,11 @@
 
 Written by `python -m agents.molecule_report`. All spectra are measured; computed ones were left out.
 
-**338,803 mass spectra** of 53,126 molecules and **164,167 one-dimensional NMR spectra** of 63,636 molecules (11,717 of the NMR rows repeat another row's peak list for the same molecule and are marked).
+**358,632 mass spectra** of 53,885 molecules and **164,296 one-dimensional NMR spectra** of 63,669 molecules (11,725 of the NMR rows repeat another row's peak list for the same molecule and are marked).
 
 These identify molecules: monomers, additives, solvents, breakdown and pyrolysis products. They do not identify a plastic directly, because a solid polymer has to be dissolved, extracted or pyrolysed first. The table of polymer spectra below shows how few spectra were taken on a polymer itself.
 
-1,173 electron-impact spectra are marked `derivative`: they show a strong ion heavier than the molecule they are filed under, because the sample was silylated or similar first. They are left out of the splits, the search and the counts per molecule.
+1,661 electron-impact spectra are marked `derivative`: they show a strong ion heavier than the molecule they are filed under, because the sample was silylated or similar first. They are left out of the splits, the search and the counts per molecule.
 
 Spectra from HMDB, MoNA and the no-derivatives part of MassBank, like all others here, are for private training and are not in the public repository.
 
@@ -14,11 +14,11 @@ Spectra from HMDB, MoNA and the no-derivatives part of MassBank, like all others
 
 | technique | spectra | molecules | laboratories |
 |---|---|---|---|
-| LC-MS/MS | 309410 | 43248 | 92 |
+| LC-MS/MS | 328390 | 44032 | 104 |
 | EI-MS (direct inlet) | 11825 | 8200 | 8 |
 | LC-MS | 6417 | 1849 | 14 |
 | MS/MS (direct infusion) | 5546 | 1733 | 13 |
-| GC-MS (EI) | 2801 | 1759 | 9 |
+| GC-MS (EI) | 3650 | 2154 | 11 |
 | MS (soft ionisation, direct) | 1062 | 849 | 4 |
 | EI-MS (direct probe) | 566 | 535 | 1 |
 | GC-MS/MS (soft ionisation) | 475 | 96 | 1 |
@@ -30,10 +30,10 @@ Spectra from HMDB, MoNA and the no-derivatives part of MassBank, like all others
 
 | nucleus | spectra | molecules | sources |
 |---|---|---|---|
-| 13C | 76488 | 37719 | 14801 |
-| 1H | 71207 | 25363 | 18619 |
-| 31P | 14482 | 13601 | 180 |
-| 19F | 1439 | 1032 | 296 |
+| 13C | 76529 | 37742 | 14815 |
+| 1H | 71270 | 25396 | 18642 |
+| 31P | 14483 | 13602 | 181 |
+| 19F | 1463 | 1046 | 316 |
 | 11B | 317 | 293 | 9 |
 | 29Si | 71 | 60 | 20 |
 | 195Pt | 68 | 60 | 2 |
@@ -127,7 +127,7 @@ Of the 144,692 MassBank spectra, 144,692 are in the file from which MassBank's s
 ## Who measured them
 
 Every row has `authors`, `publication`, `licence_id` and `url`. Mass spectra: 100.0% name authors.
-NMRexp spectra: 99.5% give the paper's DOI, 80.3% also list the authors. nmrshiftdb2 spectra: 11.3% give a literature reference; the rest name only the submitter, often an institute's account (mainz, bulkload) and not a person.
+NMRexp spectra: 99.5% give the paper's DOI, 80.2% also list the authors. nmrshiftdb2 spectra: 11.3% give a literature reference; the rest name only the submitter, often an institute's account (mainz, bulkload) and not a person.
 
 ## Does a plain search work
 
@@ -135,14 +135,14 @@ The most similar training spectrum gives the answer; nothing is trained. Only te
 
 | spectra | split | test spectra | molecules in the library | best match is the right molecule, % |
 |---|---|---|---|---|
-| EI | grouped | 239 | 8449 | 55.6 |
-| EI | random (leaked) | 731 | 7378 | 69.4 |
-| MS/MS | grouped | 1000 | 41729 | 44.7 |
-| MS/MS | random (leaked) | 1000 | 41804 | 56.9 |
-| 13C | grouped | 1000 | 34296 | 85.2 |
-| 13C | random (leaked) | 1000 | 29974 | 86.6 |
-| 1H | grouped | 1000 | 22633 | 67.4 |
-| 1H | random (leaked) | 1000 | 20591 | 73.2 |
+| EI | grouped | 242 | 8735 | 55.8 |
+| EI | random (leaked) | 695 | 7525 | 71.7 |
+| MS/MS | grouped | 1000 | 42847 | 51.6 |
+| MS/MS | random (leaked) | 1000 | 42560 | 55.9 |
+| 13C | grouped | 1000 | 34313 | 85.2 |
+| 13C | random (leaked) | 1000 | 29962 | 83.8 |
+| 1H | grouped | 1000 | 22660 | 69.6 |
+| 1H | random (leaked) | 1000 | 20661 | 70.4 |
 
 The grouped rows are the ones to quote.
 
@@ -151,13 +151,15 @@ The grouped rows are the ones to quote.
 | source_id | licence_id | spectra |
 |---|---|---|
 | alm_pygcms | CC-BY-4.0 | 210 |
+| bio_ms_endogenous | CC-BY-4.0 | 2289 |
 | chemotion_ms | CC-BY-NC-SA-4.0 | 582 |
 | eliquid_ms | CC-BY-4.0 | 191 |
 | etplib_np | CC-BY-4.0 | 8 |
 | flavonoids_ms | CC-BY-4.0 | 1821 |
-| gnps | CC-BY-4.0 | 30384 |
+| gnps | CC-BY-4.0 | 30755 |
 | gnps | CC-BY-NC-SA-4.0 | 49 |
-| gnps | CC0-1.0 | 68589 |
+| gnps | CC0-1.0 | 73208 |
+| inertcap_gcms | CC-BY-SA-4.0 | 494 |
 | massbank | CC BY | 72073 |
 | massbank | CC BY-NC | 8432 |
 | massbank | CC BY-NC-ND | 149 |
@@ -165,17 +167,19 @@ The grouped rows are the ones to quote.
 | massbank | CC BY-SA | 23543 |
 | massbank | CC0 | 7019 |
 | mona | CC-BY-4.0 | 7 |
-| msnlib | CC-BY-4.0 | 91014 |
+| msnlib | CC-BY-4.0 | 102510 |
 | plastic_migrants | CC-BY-4.0 | 52 |
 | polymer_oligomer_ms | CC-BY-4.0 | 56 |
+| recetox_drugs | CC-BY-NC-4.0 | 205 |
 | recetox_esi | CC-BY-NC-4.0 | 153 |
 | recetox_exposome | CC-BY-NC-4.0 | 434 |
 | recetox_metabolome | CC-BY-NC-4.0 | 353 |
+| swgdrug_ms | not stated; training only, under the project owner's decision of 2027-01-01, never shared | 355 |
 | tattoo_pigment_ms | CC0-1.0 | 208 |
 
 | source_id | licence_id | spectra |
 |---|---|---|
 | hmdb | HMDB terms (non-commercial) | 25 |
-| nmrexp | CC-BY-4.0 | 103082 |
+| nmrexp | CC-BY-4.0 | 103211 |
 | nmrshiftdb2 | nmrshiftdb2 Database License | 60424 |
 | npmrd | CC-BY-NC-4.0 | 636 |

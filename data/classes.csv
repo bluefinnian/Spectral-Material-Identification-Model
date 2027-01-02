@@ -161,3 +161,45 @@ amino acid or peptide,biological molecule,biology,\b(L-|D-|DL-)?(alanine|arginin
 protein,biological molecule,biology,^(?!.*tempera)(?=.*\bprotein (soy|veg) powder)|\b(albumin|casein|caseinate|zein|gluten|lysozyme|h(a)?emoglobin|myoglobin|insulin|whey protein|soy protein|egg (white|glair)|myofibrillar protein|sericin|ferritin|trypsin)\b,biology
 "fat, oil or fatty acid",biological molecule,biology,\b(linoleic|oleic|stearic|palmitic|lauric|myristic|arachidic|linolenic) acid\b|\b(olive|linseed|sunflower|rapeseed|canola|soybean|palm|coconut|walnut|poppy(seed)?|safflower|hemp(seed)?|peanut|corn|sesame|castor|tung|fish) oil\b(?!.*(paint|after|\bin\b|pigment|varnish|lead|epoxid|alkyd|polym))|\btri(stearin|olein|palmitin|laurin)\b|\bcholesterol\b,biology
 other biomolecule,biological molecule,biology,\b(citric acid|malic acid|ascorbic acid|riboflavin|quercetin|ellagic acid|theobromine|urea|uric acid|melanin|beta-carotene|β-carotene|orotic acid|naringenin|tannic acid|purine)\b,biology
+gypsum,crystalline,minerals,,version 8
+calcium sulfate hemihydrate,crystalline,minerals,,version 8
+aluminium hydroxide,crystalline,minerals,,version 8
+pyrite,crystalline,minerals,,version 8
+fayalite,crystalline,minerals,,version 8
+sulfur,crystalline,minerals,,version 8
+glassy carbon,carbon,carbons,,version 8
+expandable graphite,carbon,carbons,,version 8
+bismuth sodium titanate,crystalline,ceramics,,version 8
+potassium niobate,crystalline,ceramics,,version 8
+sodium niobate,crystalline,ceramics,,version 8
+vanadium dioxide,crystalline,oxides,,version 8
+vanadium sesquioxide,crystalline,oxides,,version 8
+vanadium oxide V6O13,crystalline,oxides,,version 8
+boron,crystalline,metalloids,,version 8
+antimony,crystalline,metalloids,,version 8
+selenium,crystalline,metalloids,,version 8
+bismuth oxide,crystalline,oxides,,version 8
+bismuth oxychloride,crystalline,oxides,,version 8
+gadolinium oxide,crystalline,oxides,,version 8
+molybdenum dioxide,crystalline,oxides,,version 8
+hafnium dioxide,crystalline,oxides,,version 8
+manganese ruthenium oxide,crystalline,oxides,,version 8
+manganese sesquioxide,crystalline,oxides,,version 8
+ruthenium dioxide,crystalline,oxides,,version 8
+todorokite / birnessite,crystalline,oxides,,version 8
+hausmannite,crystalline,oxides,,version 8
+sodium tantalate,crystalline,oxides,,version 8
+germanium dioxide,crystalline,oxides,,version 8
+chromium oxide,crystalline,oxides,,version 8
+cobalt oxide Co3O4,crystalline,oxides,,version 8
+iridium oxide,inorganic,oxides,,version 8
+uranium oxide U3O8,crystalline,oxides,,version 8
+lanthanum hydroxide,crystalline,oxides,,version 8
+antimony sulfide,crystalline,chalcogenides,,version 8
+gallium sulfide,crystalline,chalcogenides,,version 8
+gallium selenide,crystalline,chalcogenides,,version 8
+bismuth antimony telluride,crystalline,chalcogenides,,version 8
+bismuth telluride,crystalline,chalcogenides,,version 8
+antimony telluride,crystalline,chalcogenides,,version 8
+cadmium tungstate,crystalline,oxides,,version 8
+strontium tungstate,crystalline,oxides,,version 8

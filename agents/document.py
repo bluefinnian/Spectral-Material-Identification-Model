@@ -8,7 +8,7 @@ import pandas as pd
 from .harvest import OUT, RAW, ROOT, SCHEMA
 from .registry import SOURCES
 from .version4 import NOT_STATED  # also adds the sources of version 4
-from . import gaps6, handover, version5, version6, version7  # noqa: F401  adds the sources of versions 5 to 7
+from . import gaps6, handover, version5, version6, version7, version8  # noqa: F401  adds the sources of versions 5 to 8
 
 LIC = ROOT / "data/licences"
 COD_QUOTE = "All data in the {} and the database itself are dedicated to the public domain and licensed under the CC0 License ."

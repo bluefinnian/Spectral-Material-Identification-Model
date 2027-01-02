@@ -12,10 +12,10 @@ reports/technique_census.md, data/techniques/SOURCES.md
 import numpy as np, pandas as pd
 
 from .harvest import ROOT
-from . import six_techniques as six, techniques, tables6, tables7
+from . import six_techniques as six, techniques, tables6, tables7, tables8
 from .techniques import DEST
 
-FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) | getattr(tables6, k, {}) | getattr(tables7, k, {}) for k in ("FILES", "SOURCES", "NOT_USED"))
+FILES, SOURCES, NOT_USED = (getattr(techniques, k) | getattr(six, k) | getattr(tables6, k, {}) | getattr(tables7, k, {}) | getattr(tables8, k, {}) for k in ("FILES", "SOURCES", "NOT_USED"))
 
 ROLE = {  # technique: (role, why)
     "Py-GC-MS": ("names a plastic", "Each plastic breaks into its own small molecules; also works on black, filled or tiny samples. PE and PP need the chromatogram as well as the masses, because both give hydrocarbons."),
@@ -35,6 +35,7 @@ ROLE = {  # technique: (role, why)
     "Optical constants (n, k)": ("narrows", "The refractive index rules most materials out, but several share any one value."),
     "UV-Vis transmittance": ("supports", "Clear plastics hardly absorb in the visible. Shows colourants, ageing and absorbing additives; the curve depends on thickness."),
     "UV-Vis": ("narrows", "The absorption edge gives the band gap of a semiconductor or oxide; film thickness and particle size shift the curve."),
+    "UV-visible-near-infrared reflectance": ("supports", "Colour and pigment absorption of a paint film, with weak bands of the binder beyond 1100 nm. One laboratory so far, so it can't be tested yet."),
     "Near-infrared reflectance": ("narrows", "Fast and needs no contact, the method of recycling plants. Carbon black can hide the bands; the black pieces here were recognised about as often as the others, but one laboratory supplied most of them."),
     "Near-infrared, raw counts": ("training only", "Real recycling plant, but without a white reference, so it can't be compared with other instruments."),
     "Near-infrared, wet or in water": ("training only", "Water absorbs most of the light beyond 1400 nm, so the bands of the plastic fade with depth. Shows what a dry library can't recognise."),
