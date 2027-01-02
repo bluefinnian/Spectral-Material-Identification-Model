@@ -1,0 +1,14 @@
+material,label,source,rank,plain_rank,system,likely,guess,like,space_group,log_odds
+B,boron,gd_01ag,0,0,False,False,,,0,
+V6O13,vanadium oxide V6O13,gd_7v8m,1,3,True,False,V11O20,Ce11O20,2,-8.3
+V2O3,vanadium sesquioxide,gd_f6en,0,0,False,False,,,0,
+BiOCl,bismuth oxychloride,ox_bi2o3_biocl,1,0,True,False,BiClO,AmBrO,129,2.2
+Bi2Te3,bismuth telluride,ox_bisbte,3,0,True,False,Bi8Te9,Bi8Te9,166,19.9
+Sb2Te3,antimony telluride,ox_bisbte,2,2,True,False,Sb8Te9,Sb8Te9,166,18.5
+HfO2,hafnium dioxide,ox_hfo2_ald,1,0,True,False,HfO2,ZrO2,14,3.6
+NaTaO3,sodium tantalate,ox_natao3,4,0,False,True,TaNaO3,FeBiO3,1,70.8
+MoO2,molybdenum dioxide,ox_nb2o5_moo2,1,0,True,False,MoO2,TaO2,136,12.0
+Sb,antimony,ox_sb_anode,1,0,True,False,Sb,Bi,166,15.1
+U3O8,uranium oxide U3O8,ox_uo2,0,0,False,False,U(HO)8,U(HO)8,15,0.6
+CdWO4,cadmium tungstate,ox_w_cd,0,0,False,False,Cd3WO6,Ba3WO6,1,1.6
+SrWO4,strontium tungstate,ox_w_cd,1,0,True,False,SrWO4,SrMoO4,88,22.0

@@ -152,6 +152,11 @@ MODEL = ROOT / "models/outside.pkl"
 TRUST = .7
 
 
+def trust(g):
+    """{group: (right when said present, right when said absent)}. Absence of a rare group is nearly always right, so it only counts where the clue at least halves the error of always saying no, seen on 5 materials or more."""
+    return {k: (float(r.right_when_present), float(r.right_when_absent) if r.have_it >= 5 and 1 - r.right_when_absent <= .5 * r.have_it / r.materials else 0.) for k, r in g.iterrows()}
+
+
 def build():
     """Readers from every spectrum with known chemistry, for materials that really are outside the library. They hold training spectra, so the file stays out of the public repository."""
     import pickle
@@ -160,7 +165,7 @@ def build():
     for c in ("infrared", "raman"):
         d, X = t.spectra(c); b[c] = Reader().fit(X, d.name.to_numpy(), t.molecules() if c == "infrared" else None)
         g = pd.read_csv(ROOT / "results/outside_groups_dev.csv"); g = g[g.channel == c].set_index("group")
-        b[c].trust = {k: (float(r.right_when_present), float(r.right_when_absent)) for k, r in g.iterrows()}
+        b[c].trust = trust(g)
     MODEL.parent.mkdir(exist_ok=True); MODEL.write_bytes(pickle.dumps(b))
 
 
@@ -183,7 +188,7 @@ def plastic(spectra, elements=None, maybe=(), Tg=None, Tm=None, model=None, top=
             L = L + by_value(k, v); used.append(k)
     u, F = families(L[None]); o = np.argsort(-L)[:top]
     have = {n for c in spectra for n in T.name[np.unique(b[c].i)]}
-    return dict(kind="plastic or organic material", used=used, family=str(u[F[0].argmax()]), stated=bool(F.max() >= STATE), families={str(u[i]): round(float(F[0, i]), 2) for i in np.argsort(-F[0])[:3]}, clues=clues,
+    return dict(kind="plastic or organic material", used=used, family=str(u[F[0].argmax()]), stated=bool(F.max() >= STATE and used != ["raman"]), families={str(u[i]): round(float(F[0, i]), 2) for i in np.argsort(-F[0])[:3]}, clues=clues,
                 candidates=[dict(name=T.name[i], family=T.family[i], on_file=T.name[i] in have, behind=round(float(L[o[0]] - L[i]), 1)) for i in o])
 
 
@@ -245,4 +250,5 @@ def show(g):
 
 
 if __name__ == "__main__":
-    build()
+    from ident import outside       # so that the saved readers belong to this module and not to the script
+    outside.build()

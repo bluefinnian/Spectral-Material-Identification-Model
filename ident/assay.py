@@ -15,7 +15,7 @@ import csv, html, re, sys, zipfile
 from collections import defaultdict
 from pathlib import Path
 
-SYMBOLS = set("H Li Be B C N O F Na Mg Al Si P S Cl K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Rb Sr Y Zr Nb Mo Ru Rh Pd Ag Cd In Sn Sb Te Cs Ba La Ce Pr Nd Sm Gd Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Th U".split())
+SYMBOLS = set("H Li Be B C N O F Na Mg Al Si P S Cl K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Rb Sr Y Zr Nb Mo Ru Rh Pd Ag Cd In Sn Sb Te I Cs Ba La Ce Pr Nd Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Th U".split())
 NAMES = dict(C="carbon", N="nitrogen", S="sulfur", P="phosphorus", Si="silicon", Mn="manganese", Cr="chromium", Ni="nickel", Mo="molybdenum", Cu="copper", Al="aluminium", Ti="titanium", V="vanadium", Mg="magnesium", Zn="zinc", Sn="tin", Pb="lead", Fe="iron", Co="cobalt", W="tungsten", Nb="niobium", B="boron", Be="beryllium", O="oxygen", Zr="zirconium", Bi="bismuth", H="hydrogen")
 XRAY_BLIND = {"H", "Li", "Be", "B", "C", "N", "O", "F"}
 LIGHT = {"Mg", "Al", "Si", "P", "S"}
