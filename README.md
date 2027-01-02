@@ -194,7 +194,7 @@ These identify molecules, not solid plastics, so they have their own tables: `co
 
 ## Metals and alloys
 
-`agents/metals.py` and `agents/metals_third.py` fetch 1,981 measured diffraction patterns and 171 XPS scans of metals from open deposits; none of them is in this repository. `ident/alloy.py` fits the cell freely instead of looking up a fixed one, because an alloy's cell moves with its composition. Scores on sources it had not seen, and what it can't do: [reports/metals_card.md](reports/metals_card.md).
+`agents/metals.py`, `agents/metals_third.py` and `agents/metals_phases.py` fetch 2,194 measured diffraction patterns and 171 XPS scans of metals from open deposits; none of them is in this repository. `ident/alloy.py` fits the cell freely instead of looking up a fixed one, because an alloy's cell moves with its composition. Scores on sources it had not seen, and what it can't do: [reports/metals_card.md](reports/metals_card.md).
 
 Grey and ductile cast iron differ in the shape of their graphite and hardly in their elements, so this one question is answered from an optical image (`ident/graphite.py`). The trial and its limits: [reports/graphite.md](reports/graphite.md).
 

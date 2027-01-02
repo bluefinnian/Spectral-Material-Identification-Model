@@ -139,6 +139,25 @@ Only the first row is an unseen test. Several of the steels that fit nothing are
 
 **Dissolved metal from the cell** (`ident/solute.py`): for two known metals in one phase, a rough share of the second. On the database's own two-metal cells, each left out in turn, it answers 188 of 503; half are within 3 at %, one in ten is off by more than 11, and the range holds the truth in 84 %. It is a hint, not an analysis.
 
+### Phases that are no simple metal structure, January 2027
+
+Most metals are built like one of three simple crystals: fcc, bcc or hcp. Some parts aren't. Steel hardened with much carbon is bcc stretched in one direction (martensite). Titanium alloys can turn into an orthorhombic martensite when quenched, or grow omega, a brittle phase inside the cubic one. Other alloys are mostly one compound, such as titanium aluminide or sigma. `ident/special.py` looks for these **when the elements are given**, and the result lists them under `special`. If a compound or a martensite is the main phase, the structure answer is withdrawn with the reason, instead of naming the nearest simple structure.
+
+**Data for it.** A fourth search (`agents/metals_phases.py`) added 213 patterns from 24 deposits: 21 from the University of Cambridge archive and 3 from Zenodo (Cambridge again, Charles University in Prague, CNRS in Thiais). They hold titanium-niobium alloys with omega or orthorhombic martensite, high-entropy alloys with sigma, a chromium-tantalum Laves alloy, refractory and nickel superalloys with ordered phases, Ta-Ti-V-W alloys and hydrogen storage alloys built on TiFe. Eight sets don't state the wavelength; it was set from the first line of the main phase, so their cell sizes prove nothing.
+
+**Before anything was taught**, the tool as it was answered 117 of the 132 labelled patterns in the first 21 sets (elements given) and 116 had the right main structure. The wrong one is mostly sigma and was called hcp with fcc. It named none of the special phases. The last three sets were scored once with the new code: 37 of 38 right, and one answer withdrawn by mistake (TiFe beside TiFe2), fixed since.
+
+| Phase | Tuned on | Not seen before, scored once |
+|---|---|---|
+| Orthorhombic titanium martensite | found in the fast-quenched Ti-24Nb and Ti-24Nb-4Zr-8Sn | Ti-Nb-O alloys: 4 found. Of the six whose authors call them martensite alone, 3 found; one is read as hcp and two show omega lines instead. No false call on the two cubic ones |
+| Omega | Ti-18Nb, Ti-24Nb | Ti-Nb-Zr aged to grow omega: 4 of 20, three of them after 100 h; Ti-15Mo: 3 of 4, both aged at 550 C among them. No call in about 46 other titanium alloy patterns |
+| Compounds | sigma in CrMnFeCo (3 of 3), TaCr2 (2 of 2) | Cu2Mg and CuMg2 (3 of 3). Missed: Cr2Zr beside bcc, magnesium-platinum compounds, small amounts of sigma |
+| Tetragonal martensite of steel | SIMULATED patterns only | no open measured pattern with split lines was found. No false call on the steels tried |
+
+**False calls.** All 561 older and new alloy patterns with known elements were run again. The first version withdrew 21 good answers, because ordered iron-nickel and iron nitride have the lines of plain fcc: duplex and maraging steels and mixed fcc and bcc alloys were "mostly Fe2Ni2". That was fixed by giving a compound no credit for lines that a cubic phase in the fit already explains. After the fix all 21 are back and no right answer of the earlier runs changed. Two compound calls remain that nothing confirms, both on patterns without an answer anyway: AlCu4 in an Al-Cu-Fe quasicrystal and sigma in one high-entropy film. The cold Ni-Ti-Nb alloy that was called hcp with bcc now gets its monoclinic martensite by name.
+
+**Limits.** The compound library is SIMULATED from known crystal structures. Ordered versions of fcc, hcp and bcc (Ni3Al, Ti3Al, TiFe) keep the lines of the simple structure, so the answer stays the simple one. The sigma entry is an iron-chromium crystal: it says "sigma", not the exact metals. Omega in small amounts is missed more often than found, so no mention of omega doesn't mean there is none. The carbon content from the stretch of martensite uses c/a = 1 + 0.045 x wt % and is unchecked on real steel.
+
 ## XPS and Auger
 
 Surveys not seen before: main metal found in 13 of 14 (4 sources; three of them are pure metals or a simple alloy from similar experiments), but 6 of 14 also got an element that isn't there, all small peaks. XPS sees the outer few nanometres: fresh Inconel 718 powder showed oxygen, carbon and niobium, and no nickel. It supports the other techniques and never names a grade. The Auger lines inside the survey give the X-ray source away: some 316L files that state aluminium radiation only make sense with magnesium radiation. No open set of Auger spectra of metals was found, also not on 30 December. Since then 38 scans of printed and cast Ti-Nb-Ta-Sn were added; they are not scored. Six surveys of zirconium-gadolinium, 1 January 2027, looked at once: zirconium found in all six, gadolinium in none of the five that hold it (1 to 9 %), and a small false metal in four.
@@ -151,7 +170,7 @@ No open spectra found, only concentrations. Those can go straight into `--compos
 
 - Give the X-ray tube. For 7 sources it isn't stated and was read from the strongest line; see `agents/metals.py`.
 - Heights are ignored because rolled, printed and cast metal has preferred orientation. Phase shares are peak-height shares, not weight per cent.
-- Tetragonal martensite, omega phase and other structures outside fcc, bcc, hcp, B2 and white tin are not fitted.
+- Martensite, omega and compounds are looked for only when the elements are given. Without them, such a metal may be called by the nearest simple structure.
 - Two patterns that the corpus files as Au and Cu (`pmc_13176337`) both show a cell of 3.53 A, which is nickel. Probably a coating on nickel; the label needs a check.
 - After the scores were known, one line was changed: solid hydrogen no longer appears among the compounds. No other setting was touched.
 - The label of the duplex steel was corrected after scoring: its deposit names ferrite only, and we had first expected austenite as well.
