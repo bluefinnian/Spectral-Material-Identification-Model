@@ -331,3 +331,10 @@ def test_simulated_compounds_are_named(library, formula, group, elements):
 def test_ordered_cubic_alloys_do_not_stand_in_for_a_second_phase(library):
     r = alloy.identify(*pattern([("bcc", 2.873, np.nan, 4000), ("fcc", 3.595, np.nan, 1200)]), elements=["Fe", "Cr", "Ni"], library=library)
     assert r["answer"] == "bcc+fcc" and r["special"] == []                # iron-nickel (tetrataenite) has the lines of fcc
+
+
+def test_simulated_cubic_metal_keeps_the_answer_beside_a_smaller_compound(library):
+    j = next(j for j, q in enumerate(library.info) if q["formula"] == "Co3W" and int(q["space_group"]) == 194)
+    lines = cell("fcc", 3.573, np.nan) + [(t, .5 * i / library.i[j].max()) for t, i in zip(library.t[j], library.i[j]) if 20 < t < 100]
+    r = alloy.identify(*draw(lines), 1.5418, ["Co", "Ni", "W"], library=library)
+    assert r["answer"] == "fcc" and [f["structure"] for f in r["phases"]] == ["fcc"] and r["special"][0]["name"] == "Co3W" and r["special"][0]["beside"] == ["fcc"]

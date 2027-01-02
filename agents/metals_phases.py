@@ -43,6 +43,14 @@ PHASES = {
     "rsa_heated": ("cambridge", "7f18abe4-1d42-4c0f-bd8a-144ff6157501", "Refractory superalloy AlMo0.5NbTa0.5TiZr, heated and cooled, synchrotron", r"^(?!__MACOSX).*SXRD/azint_DS_Oleg_0001_scan0(001|124|245)_pilatus\.xye$"),
     "ti_ta_v_w": ("zenodo", "15730663", "Ta-Ti-V-W alloys for fusion, homogenised or held hot, two tubes", r"^(?!.*[Bb]akelite).*_exported\.xy$"),
     "tife_mn": ("zenodo", "4299001", "Ti-Fe-Mn hydrogen storage alloys built on ordered TiFe", r"_FP\.dat$"),
+    # downloaded by hand from Mendeley Data on 2 January 2027, for corpus version 9
+    "erboco": ("mendeley", "8szt2kt6mb.1", "Ten cobalt-nickel superalloy matrix alloys, 1000 h at 800 C, with D019 chi or C14 Laves phase", ""),
+    "crconi_wrought": ("mendeley", "kxzm28vmh2.1", "Wrought CrCoNi-based superalloy with sigma phase", ""),
+    "ss316l_gradient": ("mendeley", "phhwn9x64k.1", "Printed 316L with a gradient structure", ""),
+    "al_mn_cu": ("mendeley", "n9c26ctsmh.1", "Al-Mn-Cu alloy with quasicrystals, as cast and aged, synchrotron", ""),
+    "cermet_tools": ("mendeley", "xg2rngb8xn.1", "Four titanium carbonitride cutting tools", ""),
+    "zr_hana4": ("mendeley", "c3mhth8s78.1", "HANA-4 zirconium alloy with hydrogen", ""),
+    "rsa_kit": ("mendeley", "d742ccty5f.3", "Refractory superalloy AlMo0.5NbTa0.5TiZr, as cast and annealed, Karlsruhe", ""),
 }
 
 
@@ -144,3 +152,23 @@ def rows(name, d, F, r, H):
         for p in F(r"_FP\.dat$"):
             n = re.search(r"s0(\d)", p.name)[1]; a = re.search(r"TiFe(\d*)(?:Mn(\d+))?_FP", p.name); fe, mn = float(a[1] or 100) / 100, float(a[2] or 0) / 100; y = [float(v) for v in p.read_text().split()[3:]]
             x = [20 + .02 * i for i in range(len(y))]; c = f"TiFe{fe:g}" + (f"Mn{mn:g}" if mn else ""); yield r(x, y, CU, c, c, {k: v for k, v in dict(Ti=1, Fe=fe, Mn=mn).items() if v}, "bcc", "source", comp_unit="at ratio", state="annealed powder", other_phases="; ".join(filter(None, ["ordered TiFe (B2), the matrix", also.get("0" + n, "")])))
+    elif name == "erboco":             # graphite lines near 26.4, 54.5 and 77.5 degrees are the mount; sheet A carries another alloy's file name. The tube isn't stated, copper fits. The deposit doesn't say which alloy holds which phase
+        for p in F(r"\.dat$"):
+            k = p.stem.split("_", 2)[2].replace("star", "*"); yield r(*two(p), CU, f"gamma-({k})", "cobalt-nickel superalloy matrix", {}, "fcc", "source", state="1000 h at 800 C", other_phases="D019 chi (Co3W type) or C14 Laves phase; graphite of the mount" + ("; identity doubtful" if k == "Co" else ""))
+    elif name == "crconi_wrought":
+        yield r(*two(F(r"\.dat$")[0]), CU, "superalloy with sigma", "wrought CrCoNi-based superalloy", {}, "fcc", "source", other_phases="sigma, ordered Ni3Al (same lattice); graphite of the mount")
+    elif name == "ss316l_gradient":    # the file's columns have no names
+        for p in F(r"\.dat$"):
+            one = "column 0" in p.name; yield r(*two(p), CU, "first pattern" if one else "second pattern", "316L", dict(Fe=67, Cr=17, Ni=12, Mo=2.5), "fcc", state="printed", other_phases="bcc martensite (read from the pattern)" if one else "")
+    elif name == "al_mn_cu":           # the file writes the wavelength as nm
+        for p in F(r"\.dat$"):
+            hot = "400deg" in p.name; yield r(*two(p), .999996, "1 h at 400 C" if hot else "as cast", "Al-Mn-Cu-Be-Sc-Zr", dict(Al=93.1, Mn=3.17, Cu=3.08, Be=.35, Sc=.21, Zr=.14), "fcc", "source", composition_basis="measured", state="aged 1 h at 400 C" if hot else "as cast", other_phases="icosahedral quasicrystal; Al3(Sc,Zr)")
+    elif name == "cermet_tools":       # not a metal: the carbonitride has the lines of fcc
+        for p in F(r"\.dat$"):
+            yield r(*two(p), 1.7902, p.name[:4], "Ti(C,N) cermet", {}, "", state="sintered tool", other_phases="titanium carbonitride, secondary carbides, metal binder")
+    elif name == "zr_hana4":
+        for p in F(r"\.dat$"):
+            yield r(*two(p), CU, p.name.replace(".ras.dat", ""), "HANA-4", {}, "hcp", state="hydrogen added", other_phases="zirconium hydride")
+    elif name == "rsa_kit":
+        for p in F(r"\.dat$"):
+            hot = "annealed" in p.name; yield r(*two(p), 1.7902, "annealed" if hot else "as cast", "AlMo0.5NbTa0.5TiZr", parse("AlMo0.5NbTa0.5TiZr"), "bcc", "source", comp_unit="at ratio", state="1400 C 24 h" if hot else "as cast", other_phases="ordered B2, Al-Zr compound possible")
