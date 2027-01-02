@@ -1,0 +1,23 @@
+channel,group,materials,have_it,said_present,right_when_present,said_absent,right_when_absent
+infrared,benzene ring,74,24,0.218,0.553,0.381,0.785
+infrared,C=O,74,34,0.401,0.802,0.394,0.806
+infrared,ester or carbonate,74,19,0.216,0.503,0.524,0.881
+infrared,amide or urethane,74,12,0.156,0.527,0.605,0.954
+infrared,O-H,74,20,0.253,0.468,0.308,0.894
+infrared,ether C-O-C,74,24,0.226,0.559,0.39,0.856
+infrared,nitrile,74,6,0.11,0.327,0.699,0.963
+infrared,N-H,74,12,0.172,0.617,0.54,0.938
+infrared,C=C,74,8,0.092,0.171,0.45,0.891
+infrared,CH2 chain,74,20,0.115,0.503,0.422,0.726
+infrared,C-Cl,74,3,0.059,0.23,0.832,0.969
+raman,benzene ring,66,25,0.183,0.905,0.538,0.846
+raman,C=O,66,30,0.216,0.6,0.418,0.698
+raman,ester or carbonate,66,18,0.181,0.505,0.553,0.834
+raman,amide or urethane,66,10,0.118,0.641,0.64,0.931
+raman,O-H,66,19,0.149,0.459,0.483,0.75
+raman,ether C-O-C,66,22,0.262,0.624,0.511,0.794
+raman,nitrile,66,5,0.097,0.265,0.661,0.946
+raman,N-H,66,9,0.179,0.369,0.571,0.966
+raman,C=C,66,9,0.092,0.385,0.665,0.924
+raman,CH2 chain,66,16,0.146,0.556,0.515,0.86
+raman,C-Cl,66,3,0.077,0.415,0.742,0.989

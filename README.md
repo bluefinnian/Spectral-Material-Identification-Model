@@ -59,6 +59,10 @@ python -m ident.build && python -m ident.near_infrared && python -m ident.figure
 
 Each job takes a config file and a seed and writes plain files to `results/`. On a cluster, set `MMI_SCHEDULER=slurm` (or `pbs`), `MMI_CPUS`, `MMI_HOURS` and `MMI_SETUP`, and give several seeds: `jobs/submit.sh jobs/configs/mixtures.yaml "0 1 2 3" --set series=500`. The scheduler lines are all in `jobs/submit.sh`.
 
+### When nothing in the library fits
+
+If the tool can't name a sample, it adds an educated guess, reasoned from the chemistry and always marked as a guess. For plastics it reads chemical groups from infrared and Raman, and uses the elements and DSC values if you give them, to rank 134 plastics, many of them with no spectrum on file. For powder patterns with known elements it looks for a related compound with the same structure type. With infrared, Raman and elements, a plastic the tool had never seen was first in 29 % of cases and in the first five in 67 %; a new crystal's structure type was first in 6 of 13. Build it once with `python -m ident.outside`; leave it out with `--no-guess`. Scores and limits: [reports/outside_card.md](reports/outside_card.md).
+
 ### Biological samples
 
 Add `--biological` when the sample is a protein, sugar, fat, nucleic acid, or a material such as wood, silk, leather or bone. The infrared, Raman, DSC and TGA lists then hold only the materials that `data/biological.csv` counts as biological, and a sample that reads as a plastic or a mineral is reported as such. The page has the same choice beside the composition. It never gives a name for now: the present model met 614 infrared and Raman spectra of biological samples for the first time, named 91 and was right on 17 ([results/biological.csv](results/biological.csv), made by `python -m ident.biological`; most errors were fats read as polyethylene, and pollen and collagen read as cellulose, polyurethane or keratin). The next corpus version takes in those spectra (`agents/biology.py`, 1,126 records from 25 sources) and twelve new classes, and the same list marks them for training.

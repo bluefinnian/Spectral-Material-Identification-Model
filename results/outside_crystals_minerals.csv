@@ -1,0 +1,109 @@
+material,label,source,rank,plain_rank,system,likely,guess,like,space_group,log_odds
+Aegirine,other crystalline,mnhn,0,0,False,False,Na5.76Fe5.76Si10.24O41.936,K5.76Ga5.76Si10.24O41.936,88,-6.7
+Albite,other crystalline,mnhn,1,1,True,False,Na2Al2.002Si5.998O16,Na2Ga2.002Si5.998O16,2,3.8
+Alunite,other crystalline,mnhn,1,0,True,False,KAl3(SO7)2,KFe3(SO7)2,166,5.1
+Analcime,other crystalline,mnhn,0,0,False,False,,,0,
+Anatase,TiO2 anatase,mnhn,0,0,True,False,TiO2,ReO2,136,-1.4
+Andalusite,other crystalline,mnhn,0,0,True,False,Al5.652Si0.348O9.176,Al5.652Si0.348O9.176,55,3.8
+Andradite,other crystalline,mnhn,1,1,True,False,Ca8.64Fe31.36Si24O96,Ca8.64Fe31.36Si24O96,230,13.4
+Anglesite,other crystalline,mnhn,2,0,True,False,PbSO2,BaSO2,62,40.2
+Anhydrite,other crystalline,mnhn,0,0,False,False,CaS3O8,SrTe3O8,84,3.3
+Anorthite,other crystalline,mnhn,0,0,True,True,CaAlSi3O8,NaAlSi3O8,2,19.0
+Anthophyllite,other crystalline,mnhn,0,0,False,False,,,0,
+Apatite,hydroxyapatite / calcium phosphate,mnhn,4,0,True,False,La9.316Si6O26,Sm9.316Si6O26,176,21.0
+Aragonite,other crystalline,mnhn,1,0,True,False,CaCO3,SrCO3,62,11.9
+Autunite,other crystalline,mnhn,0,0,False,False,CaU2(PO8)2,CaU2(SiO8)2,4,-4.6
+Boracite,other crystalline,mnhn,1,0,True,False,Mg3B7ClO13,Mn3B7ClO13,29,28.0
+Brookite,other crystalline,mnhn,0,0,False,False,TiO2,SiO2,14,-7.9
+Brucite,other crystalline,mnhn,0,0,False,False,,,0,
+Calcite,calcite,mnhn,0,0,False,False,,,0,
+Cassiterite,tin dioxide,mnhn,3,0,True,False,Sn1.48O4,Sn1.48O4,136,21.5
+Celestine,other crystalline,mnhn,1,0,True,True,SrSO4,PbSO4,62,37.6
+Celsian,other crystalline,mnhn,1,0,True,False,BaAl2(SiO4)2,BaGa2(SiO4)2,15,-0.0
+Cerussite,other crystalline,mnhn,1,0,True,True,PbCO3,SrCO3,62,24.4
+Chalcopyrite,other crystalline,mnhn,4,0,False,False,Cu6Fe4S9,Cu6As4S9,1,14.0
+Chrysoberyl,other crystalline,mnhn,0,0,False,False,BeAlO4,FeSbO4,136,-6.5
+Colemanite,other crystalline,mnhn,0,0,False,False,CaBO2,NaBO2,167,-9.5
+Columbite,other crystalline,mnhn,3,0,False,False,Nb2.668Fe1.332O8,Ta2.668Mn1.332O8,14,20.4
+Covellite,other crystalline,mnhn,1,0,True,True,CuS,CuSe,194,20.7
+Crandallite,other crystalline,mnhn,0,0,False,False,AlCa11(PO8)8,AlFe11(PO8)8,14,-3.7
+Cristobalite,other crystalline,mnhn,1,0,True,False,SiO2,GeO2,92,-2.4
+Cryolite,other crystalline,mnhn,2,0,True,False,Na3AlF6,Na3FeF6,4,31.4
+Cuprite,copper oxide,mnhn,0,0,False,False,,,0,
+Danburite,other crystalline,mnhn,1,0,True,True,CaSi2(BO4)2,SrGe2(BO4)2,62,18.2
+Diaspore,other crystalline,mnhn,1,0,True,True,AlHO2,GaHO2,62,16.5
+Dickite,other crystalline,mnhn,0,0,False,False,,,0,
+Dioptase,other crystalline,mnhn,0,0,True,True,CuSiO3,CuSiO3,148,20.5
+Dolomite,other crystalline,mnhn,0,0,False,False,,,0,
+Enstatite,other crystalline,mnhn,0,0,False,False,,,0,
+Fluorite,other crystalline,mnhn,2,0,True,False,CaHF,CaHF,216,15.9
+Franklinite,spinel ZnFe2O4-ZnAl2O4,mnhn,3,3,False,False,Zn2FeMnO6,Ba2NdMoO6,2,26.9
+Galena,other crystalline,mnhn,3,0,False,False,PbS2,CuS2,4,24.4
+Gibbsite,aluminium hydroxide,mnhn,0,0,False,False,Al4.998O14.994,Rh4.998O14.994,166,0.0
+Glauconite,other crystalline,mnhn,0,0,False,False,KAlSiO4,KAlSiO4,168,-7.8
+Goethite,iron oxide,mnhn,1,0,True,False,FeHO2,GaHO2,62,4.1
+Grossular,other crystalline,mnhn,0,0,False,False,AlCa4Si8H16O29,KCa4Si8H16O29,128,10.0
+Gypsum,gypsum,mnhn,2,0,False,False,Ca2S3O14,V2S3O14,136,-1.3
+Halloysite,other crystalline,mnhn,0,0,False,False,,,0,
+Hambergite,other crystalline,mnhn,0,0,True,False,Be3(BO3)2,Mg3(BO3)2,58,-11.0
+Hematite,iron oxide,mnhn,0,0,False,False,,,0,
+Heulandite,other crystalline,mnhn,3,0,True,False,Na8Al6Si30O81.036,Na8Al6Si30O81.036,12,6.6
+Hypersthene,other crystalline,mnhn,0,0,False,False,,,0,
+Illite,other crystalline,mnhn,2,2,False,False,K2Al2.02Si5.98O16,K2Al2.02Si5.98O16,2,12.5
+Ilmenite,other crystalline,mnhn,1,0,True,False,TiFeO3,TiCoO3,148,12.4
+Jadeite,other crystalline,mnhn,0,0,True,False,Na2Al5Si8(HO12)2,Ca2Mg5Si8(HO12)2,12,5.3
+Kaolinite,clay mineral / raw clay,mnhn,0,0,False,False,,,0,
+Kyanite,other crystalline,mnhn,0,0,False,False,Al4SiO9,Fe4SiO9,146,-4.6
+Laumontite,other crystalline,mnhn,0,0,False,False,,,0,
+Lazulite,other crystalline,mnhn,1,0,True,False,Al2Mg(PO5)2,Al2Fe(PO5)2,14,4.8
+Lepidocrocite,iron oxide,mnhn,1,0,True,False,FeHO2,AlHO2,63,-1.9
+Leucite,other crystalline,mnhn,0,0,False,False,KAlSiH2O5,LiAlSiH2O5,33,10.2
+Linarite,other crystalline,mnhn,1,0,True,False,Cu2Pb2S2O11,Cu2Pb2Se2O11,11,10.8
+Maghemite,iron oxide,mnhn,0,0,False,False,Fe2O3,Ga2O3,167,-10.6
+Magnetite,iron oxide,mnhn,2,0,True,False,FeO2,FeO2,227,10.0
+Manganite,other crystalline,mnhn,0,0,False,False,MnO2,WO2,136,7.2
+Microcline,other crystalline,mnhn,1,0,True,False,KAlSi3O8,NaAlSi3O8,2,2.4
+Mimetite,other crystalline,mnhn,1,0,True,True,As3Pb5ClO12,P3Pb5ClO12,176,33.7
+Monazite,other crystalline,mnhn,1,0,True,True,PrPO4,CePO4,14,25.3
+Montmorillonite,clay mineral / raw clay,mnhn,0,0,False,False,Ca16Al15.84Si32.16O96,K16Al15.84Si32.16O96,230,-9.9
+Muscovite,other crystalline,mnhn,0,0,False,False,K2.464Al1.056Si1.056O1.792,Na2.464Al1.056Si1.056O1.792,29,-8.9
+Olivine,other crystalline,mnhn,0,1,False,False,,,0,
+Orthoclase,other crystalline,mnhn,1,0,True,True,KAlSi3O8,KGaSi3O8,12,20.1
+Petalite,other crystalline,mnhn,0,0,True,False,Li3Al4SiO19,Li3Cr4PO19,8,0.1
+Phosgenite,other crystalline,mnhn,1,0,True,True,Pb2CCl2O3,Pb2CBr2O3,127,16.6
+Phosphosiderite,other crystalline,mnhn,1,0,True,False,FeP(H2O3)2,ScP(H2O3)2,14,13.7
+Portlandite,other crystalline,mnhn,0,0,False,False,,,0,
+Prehnite,other crystalline,mnhn,0,0,False,False,Ca17.7104Si12Al18O72,Na17.7104Ti12P18O72,2,-4.6
+Pyrite,pyrite,mnhn,2,0,False,True,FeS2,CuS2,4,38.0
+Pyrolusite,manganese dioxide,mnhn,3,0,False,False,Mn3O4,Pt3O4,229,6.2
+Pyromorphite,other crystalline,mnhn,2,1,False,True,P3Pb5ClO12,As3Pb5ClO12,14,39.6
+Pyrope,other crystalline,mnhn,3,0,True,False,Mg29.12Al5.76Si29.12O96,Mg29.12Al5.76Si29.12O96,230,20.6
+Pyrophyllite,other crystalline,mnhn,0,0,True,False,Al3(SiO3)4,Mg3(SiO3)4,15,2.0
+Pyrrhotite,other crystalline,mnhn,1,0,True,False,FeS,CrS,194,-2.6
+Quartz,quartz,mnhn,3,0,True,False,Si2O3,Al2O3,167,5.9
+Rhodochrosite,other crystalline,mnhn,1,0,True,False,MnCO3,ZnCO3,167,12.2
+Romanechite,other crystalline,mnhn,0,0,False,False,,,0,
+Sanidine,other crystalline,mnhn,1,0,True,False,KAlSi3O8,KAlGe3O8,12,7.7
+Scheelite,other crystalline,mnhn,1,0,True,True,CaWO4,NaReO4,88,20.6
+Senarmontite,other crystalline,mnhn,2,0,False,True,Sb11O20,Ce11O20,2,38.1
+Siderite,other crystalline,mnhn,1,0,True,False,FeCO3,ZnCO3,167,14.5
+Smithsonite,other crystalline,mnhn,1,0,True,True,ZnCO3,FeCO3,167,18.5
+Sphalerite,zinc sulfide,mnhn,0,0,False,True,ZnS2,CuS2,4,26.5
+Spinel,other crystalline,mnhn,0,1,False,False,,,0,
+Spodumene,other crystalline,mnhn,1,0,True,False,LiAl(SiO3)2,LiGa(SiO3)2,15,18.1
+Stibiotantalite,other crystalline,mnhn,3,0,True,False,TaSb3O8,TaSb3O8,33,15.8
+Strontianite,other crystalline,mnhn,1,0,True,True,SrCO3,CaCO3,62,23.7
+Talc,talc,mnhn,0,0,False,False,,,0,
+Todorokite,todorokite / birnessite,mnhn,0,0,False,False,MnO2,CoO2,166,-1.6
+Ulexite,other crystalline,mnhn,0,0,False,False,NaCaBO3,NaCaBO3,59,-12.2
+Vanadinite,other crystalline,mnhn,1,0,True,False,V3Pb5ClO12,As3Pb5ClO12,176,21.6
+Variscite,other crystalline,mnhn,1,0,True,False,AlPO6,FeAsO6,61,4.4
+Vermiculite,other crystalline,mnhn,0,0,False,False,Mg0.702Si2H5.712O6.856,Na0.702Co2H5.712O6.856,194,-7.4
+Vivianite,other crystalline,mnhn,0,0,False,False,,,0,
+Wagnerite,other crystalline,mnhn,1,0,True,False,Mg4P2O7F2,Ca4Si2O7F2,14,-12.8
+Wavellite,other crystalline,mnhn,0,0,False,False,AlPO3,LiPO3,7,-5.8
+Witherite,other crystalline,mnhn,3,0,False,False,Ba(CO)4,Ba(CO)4,140,9.6
+Wollastonite,other crystalline,mnhn,1,1,True,False,Ca4.74Mn1.26Si6O18,Ca4.74Fe1.26Si6O18,2,15.7
+Wulfenite,other crystalline,mnhn,2,0,False,False,MoPbO4,VBiO4,15,22.2
+Zincite,zinc oxide,mnhn,1,0,True,False,ZnO,MnO,186,11.8
+Zircon,other crystalline,mnhn,1,0,True,True,ZrSiO4,HfSiO4,141,19.3

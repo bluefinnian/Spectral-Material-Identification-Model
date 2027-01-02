@@ -660,6 +660,7 @@ def run(argv=None):
     p.add_argument("--natural-fibre", action="store_true", help="you know that the sample is a natural plant fibre and not viscose, which --sem cannot tell")
     p.add_argument("--eds", metavar="FILE", help="EDS spectrum, .msa or energy and counts; its elements go to --powder, --ebsd and --sem unless you give --elements"); p.add_argument("--eds-kv", type=float, help="beam voltage in kV, if the file doesn't say")
     p.add_argument("--ebsd", metavar="MAP", help="EBSD map (.ctf), or the crystal system or space group your EBSD software gives, such as cubic or 225; chooses between phases that fit --powder equally well, or lists phases with the right --elements")
+    p.add_argument("--no-guess", action="store_true", help="leave out the educated guess that is added when nothing in the library can be named (ident/outside.py)")
     from . import chiral
     chiral.add_arguments(p)
     a = p.parse_args(argv)
@@ -723,7 +724,10 @@ def run(argv=None):
     sem = shape(a.sem, r, weights, **known)
     if sem:
         r["lookalike"] = sem
-    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), show_techniques(more), show_molecules(mol), chiral.show(forms), show_shape(sem)) if v))
+    from . import outside
+    if r["status"] == "ABSTAIN" and not a.no_guess and not a.biological and (found := outside.from_case(files, r, need, maybe, a.wavelength, a.ir_kind)):
+        r["educated_guess"] = found
+    print(json.dumps(r, indent=1, default=str) if a.json else "\n\n".join(v for v in (show_microscope(scope), show_metals(met), show(r), outside.show(r.get("educated_guess")), show_techniques(more), show_molecules(mol), chiral.show(forms), show_shape(sem)) if v))
     return 0
 
 

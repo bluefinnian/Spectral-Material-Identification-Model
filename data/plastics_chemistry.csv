@@ -1,0 +1,135 @@
+name,family,smiles,pattern
+PE,polyolefin,CCCCCC,^(pe|hdpe|ldpe|lldpe)$
+PP,polyolefin,CC(C)CC(C)CC(C),^pp$
+poly(1-butene),polyolefin,CC(CC)CC(CC),poly\(1[_-]butene|poly\(1-butadiene
+poly(4-methyl-1-pentene),polyolefin,CC(CC(C)C)CC(CC(C)C),4[_-]methyl[_-]1[_-]pentene
+ethylene-propylene copolymer,polyolefin,CCCCC(C)CCC(C),^e/p$|ethylene[_ -]propylene$|ethylene[_ -]propylene copolymer|^pe-co-pp$
+butyl rubber or polyisobutylene,rubber,CC(C)(C)CC(C)(C)C,isobutyl
+natural rubber or polyisoprene,rubber,CC(C)=CCCC(C)=CC,natural rubber|naturkautschuk|^ci$
+polybutadiene,rubber,CC(C=C)CC(C=C),polybutadiene
+SBR or styrene-butadiene,rubber,CC(c1ccccc1)CCC=CC,^sbr$|^sbc$|^styrol-?butadien|^styrene[_/ -]butadiene|styrene butadiene
+styrene-isoprene,rubber,CC(c1ccccc1)CCC(C)=CC,styrene[_/ -]isoprene
+EPDM,rubber,CCCCC(C)CCC1CC2CC1C=C2,epdm|propylen-dien
+NBR,rubber,CC(C#N)CCC=CC,^nbr$|^nitrile$|nitrile-butadien
+hydrogenated NBR,rubber,CC(C#N)CCCCCC,hydrolierter acryl
+polyepichlorohydrin,rubber,CC(CCl)OCC(CCl)O,epichlor
+epoxidised natural rubber,rubber,CC1(C)OC1CCC(C)=CC,^enr$
+PS,styrenic,CC(c1ccccc1)CC(c1ccccc1),^ps$
+ABS,styrenic,CC(c1ccccc1)CC=CCC(C#N)C,^abs$
+SAN,styrenic,CC(c1ccccc1)CC(C#N)C,^san$|styrol[- ]acryl
+ASA,styrenic,CC(c1ccccc1)CC(C#N)CC(C(=O)OCCCC)C,^asa$
+styrene-allyl alcohol,styrenic,CC(c1ccccc1)CC(CO)C,styrene[_ ]allyl
+PAN,acrylic,CC(C#N)CC(C#N),^pan$|pan/ma$|pan/aa|pan/mma
+PMMA,acrylic,CC(C)(C(=O)OC)CC(C)(C(=O)OC),^pmma$
+poly(2-hydroxyethyl methacrylate),acrylic,CC(C)(C(=O)OCCO)CC(C)(C(=O)OCCO),hydroxyethyl[_ ]methacryl
+polyacrylic acid,acrylic,CC(C(=O)O)CC(C(=O)O),^paa\b
+polyacrylamide,acrylic,CC(C(N)=O)CC(C(N)=O),^pam$|^paam$|polyacrylamide
+PNIPAM,acrylic,CC(C(=O)NC(C)C)CC(C(=O)NC(C)C),pnipam
+ethylene-acrylic acid copolymer,vinyl,CCCCC(C(=O)O)CC,ethylene[_ ](meth)?acrylic
+ethylene-acrylate copolymer,vinyl,CCCCC(C(=O)OCC)CC,ethylen-acrylat
+EVA,vinyl,CCCCC(OC(C)=O)CC,^eva$
+polyvinyl acetate,vinyl,CC(OC(C)=O)CC(OC(C)=O),vinyl[_ ]acetate\)|polyvinyl acetate
+PVA (polyvinyl alcohol),vinyl,CC(O)CC(O),^pva$|polyvinyl alcohol|polyvinylalkohol
+EVOH,vinyl,CCCCC(O)CC,^evoh$
+polyvinyl butyral,vinyl,CC1CC(C)OC(CCC)O1,butyral
+PVP,vinyl,CC(N1CCCC1=O)CC(N1CCCC1=O),vinylpyrrolidone|^pvp$
+PVC,chlorinated vinyl,CC(Cl)CC(Cl)CC(Cl),^pvc$|cpvc
+PVDC,chlorinated vinyl,CC(Cl)(Cl)CC(Cl)(Cl),vinylidene[_ ]chloride
+modacrylic,chlorinated vinyl,CC(C#N)CC(Cl),modacrylic fibre
+PTFE,fluoropolymer,FC(F)(C)C(F)(F)C(F)(F)C,^ptfe$|^fep$|\(fep\)
+PVDF,fluoropolymer,CC(F)(F)CC(F)(F),^pvdf$|vinylidene[_ ]fluoride|vinylidenfluorid
+PET,aromatic polyester,CCOC(=O)c1ccc(cc1)C(=O)OCCO,^pet$|^petg|polyethylene terephthalate|^polyester( \(pest\))?$|^pest$|umwelt/pest|fibre_polyester$|polyester pet
+PBT,aromatic polyester,CCCCOC(=O)c1ccc(cc1)C(=O)OC,^pbt$
+PTT,aromatic polyester,CCCOC(=O)c1ccc(cc1)C(=O)OC,^ptt$
+PEN,aromatic polyester,CCOC(=O)c1ccc2cc(ccc2c1)C(=O)OC,^pen$
+PBAT,aromatic polyester,CCCCOC(=O)c1ccc(cc1)C(=O)OCCCCOC(=O)CCCCC(=O)OC,^pbat$
+PC,aromatic polyester,COC(=O)Oc1ccc(cc1)C(C)(C)c1ccc(OC)cc1,^pc$
+bisphenol fumarate polyester,aromatic polyester,CC(C)(c1ccccc1)c1ccc(OCC(C)OC(=O)C=CC(=O)OC)cc1,propane[_ ]fumarate
+PLA,aliphatic polyester,CC(C(=O)OC)OC(=O)C(C)OC,^pla$|^plga$
+PHB,aliphatic polyester,CC(CC(=O)OC)OC(=O)CC(C)OC,^phb|^pha$|hydroxybut
+PCL,aliphatic polyester,CCCCCC(=O)OCCCCCC(=O)OC,^pcl$|caprolactone
+PBS,aliphatic polyester,CCCCOC(=O)CCC(=O)OCCCC,^pbs$
+PA,polyamide,CCCCCC(=O)NCCCCCC(=O)NC,^pa$|^pa8$|nylon
+PA6-3-T,polyamide,CC(C)(C)CC(C)CCNC(=O)c1ccc(cc1)C(=O)NC,^pa6-3-t$
+aramid,polyamide,O=C(Nc1ccc(NC(C)=O)cc1)c1ccc(cc1)C(=O)NC,aramid
+polyether block amide,polyamide,CCCCCC(=O)NCCCC(=O)OCCCCOCCCCO,block amide
+PU,polyurethane,CCCCOC(=O)Nc1ccc(Cc2ccc(NC(=O)OC)cc2)cc1,^pu$|urethan
+POM,polyether,COCOCOCOC,^pom$
+PEG or polyethylene oxide,polyether,CCOCCOCCOCC,^peg$|ethylene oxide
+PPO,polyether,Cc1cc(OC)cc(C)c1Oc1c(C)cc(C)cc1C,phenylene oxide
+silicone,siloxane,C[Si](C)(OC)O[Si](C)(C)O[Si](C)(C)C,^silicone$
+cellulose,polysaccharide,OCC1OC(OC)C(O)C(O)C1OC1OC(CO)C(OC)C(O)C1O,^cellulose$
+starch,polysaccharide,OCC1OC(OC)C(O)C(O)C1O,^starch
+chitin or chitosan,polysaccharide,CC(=O)NC1C(O)C(OC)C(CO)OC1OC,chitin|chitosan
+cellulose acetate,cellulose ester,CC(=O)OCC1OC(OC)C(OC(C)=O)C(O)C1OC,cellulose[_ -](tri|di)?acetate|^ca$|cigarette_filter|fibre_acetate|zigaretten
+cellulose propionate,cellulose ester,CCC(=O)OCC1OC(OC)C(OC(=O)CC)C(O)C1OC,cellulose[_ ]propionate
+cellulose nitrate,cellulose ester,O(CC1OC(OC)C(O[N+](=O)[O-])C(O[N+](=O)[O-])C1OC)[N+](=O)[O-],nitrocellulose|cellulose nitrate
+methyl or ethyl cellulose,cellulose ether,COCC1OC(OC)C(OC)C(O)C1OC,methyl cellulose|ethyl cellulose
+silk,protein,NCC(=O)NC(C)C(=O)NCC(=O)NC(CO)C(=O)NC,^silk$
+"keratin (wool, hair, feather)",protein,NC(CS)C(=O)NC(CC(C)C)C(=O)NC(CCC(=O)O)C(=O)NC,^keratin|^wool$
+collagen or gelatin,protein,NCC(=O)N1CCCC1C(=O)N1CC(O)CC1C(=O)NC,^collagen
+PEEK,high-performance,COc1ccc(cc1)C(=O)c1ccc(Oc2ccc(OC)cc2)cc1,peek|etheretherketone
+PPS,high-performance,CSc1ccc(Sc2ccc(SC)cc2)cc1,^pps$
+polysulfone,high-performance,COc1ccc(cc1)C(C)(C)c1ccc(Oc2ccc(cc2)S(=O)(=O)c2ccccc2)cc1,^psu$|^polysulfone|70 polysulfone
+polyphenylsulfone or polyethersulfone,high-performance,O=S(=O)(c1ccccc1)c1ccc(Oc2ccc(OC)cc2)cc1,phenylsulfon|ether[_ ]sulphone|^ppsu$|^pes$
+PEI,high-performance,CN1C(=O)c2ccc(Oc3ccc(cc3)C(C)(C)c3ccccc3)cc2C1=O,^pei$
+polyimide,high-performance,O=C1N(c2ccc(Oc3ccccc3)cc2)C(=O)c2cc3C(=O)N(C)C(=O)c3cc12,polyimide|^pi\b
+epoxy,epoxy or phenolic,CC(C)(c1ccc(OCC(O)CN)cc1)c1ccc(OCC(O)CNC)cc1,^epoxy$
+phenoxy resin,epoxy or phenolic,CC(C)(c1ccc(OC)cc1)c1ccc(OCC(O)COC)cc1,phenoxy
+phenol-formaldehyde resin,epoxy or phenolic,Oc1c(C)cccc1Cc1cccc(C)c1O,phenol-form|^pf$
+polyketone,aliphatic ketone,CCC(=O)CCC(=O)CC,^polyketone$
+polyvinyl fluoride,fluoropolymer,CC(F)CC(F)CC(F),^pvf$
+PCTFE,fluoropolymer,FC(F)(C)C(F)(Cl)C(F)(F)C,^pctfe$
+ETFE,fluoropolymer,CCC(F)(F)C(F)(F)CC,^etfe$
+ECTFE,fluoropolymer,CCC(F)(F)C(F)(Cl)CC,^ectfe$
+PFA,fluoropolymer,FC(F)(C)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C,^pfa$
+fluoroelastomer (FKM),fluoropolymer,CC(F)(F)CC(F)(F)C(F)(C(F)(F)F)C,^fkm$|viton
+polysulfonated fluoropolymer (Nafion),fluoropolymer,FC(F)(C)C(F)(OC(F)(F)C(F)(F)S(=O)(=O)O)C(F)(F)C,nafion
+polychloroprene,rubber,CC(Cl)=CCCC(Cl)=CC,chloroprene|neoprene
+chlorosulfonated polyethylene,rubber,CCCCC(Cl)CCC(S(=O)(=O)Cl)CC,chlorosulfonated
+SEBS,rubber,CC(c1ccccc1)CCCCCC(CC)CC,^sebs$
+polysulfide rubber,rubber,CCOCOCCSSCCOCOCCSS,polysulfide
+polynorbornene,rubber,CC=CC1CCC(C1)C=C,norbornene
+poly(alpha-methylstyrene),styrenic,CC(C)(c1ccccc1)CC(C)(c1ccccc1),alpha-methylstyrene
+polystyrene sulfonate,styrenic,CC(c1ccc(cc1)S(=O)(=O)O)CC(c1ccc(cc1)S(=O)(=O)O),styrene ?sulfonate$
+styrene-maleic anhydride,styrenic,CC(c1ccccc1)C1C(=O)OC(=O)C1C,^sma$|maleic anhydride$
+polymethyl acrylate,acrylic,CC(C(=O)OC)CC(C(=O)OC),^pma$
+polyethyl acrylate,acrylic,CC(C(=O)OCC)CC(C(=O)OCC),^pea$
+polybutyl acrylate,acrylic,CC(C(=O)OCCCC)CC(C(=O)OCCCC),^pba$
+polyethyl methacrylate,acrylic,CC(C)(C(=O)OCC)CC(C)(C(=O)OCC),^pema$
+polybutyl methacrylate,acrylic,CC(C)(C(=O)OCCCC)CC(C)(C(=O)OCCCC),^pbma$
+polymethacrylic acid,acrylic,CC(C)(C(=O)O)CC(C)(C(=O)O),^pmaa$
+polyvinyl formal,vinyl,CC1CC(C)OCO1,vinyl formal
+polyvinyl methyl ether,vinyl,CC(OC)CC(OC),vinyl methyl ether
+polyvinylpyridine,vinyl,CC(c1ccncc1)CC(c1ccncc1),vinylpyridine
+vinyl chloride-vinyl acetate copolymer,chlorinated vinyl,CC(Cl)CC(Cl)CC(OC(C)=O)C,vinyl chloride.*vinyl ?acetate
+polyethylene furanoate (PEF),aromatic polyester,CCOC(=O)c1ccc(o1)C(=O)OC,^pef$
+polyarylate,aromatic polyester,CC(C)(c1ccc(OC(=O)c2cccc(c2)C(=O)OC)cc1)c1ccc(OC)cc1,^polyarylate$
+liquid crystal polyester,aromatic polyester,COc1ccc(cc1)C(=O)Oc1ccc2cc(ccc2c1)C(=O)OC,liquid crystal poly
+unsaturated polyester,aromatic polyester,CC(COC(=O)c1ccccc1C(=O)OCC(C)OC(=O)C=CC(=O)O)OC,^up$|unsaturated polyester
+polyglycolic acid,aliphatic polyester,C(C(=O)OCC(=O)OC)OC,^pga$
+polyethylene succinate,aliphatic polyester,CCOC(=O)CCC(=O)OCCOC,ethylene succinate
+polyethylene adipate,aliphatic polyester,CCOC(=O)CCCCC(=O)OCCOC,ethylene adipate
+polypropylene carbonate,aliphatic polyester,CC(COC(=O)OC)OC,propylene carbonate
+polydioxanone,aliphatic polyester,CCOCC(=O)OCCOCC(=O)OC,dioxanone
+polyphthalamide (PPA),polyamide,CCCCCCNC(=O)c1ccc(cc1)C(=O)NC,phthalamide
+polyethyloxazoline,polyamide,CCN(C(=O)CC)CCN(C(=O)CC)C,oxazoline
+polyurea,polyurethane,CNC(=O)Nc1ccc(Cc2ccc(NC(=O)NC)cc2)cc1,^polyurea$
+polypropylene glycol,polyether,CC(COC(C)CO)OC,propylene glycol
+polytetrahydrofuran,polyether,CCCCOCCCCOCCCCO,tetrahydrofuran
+polyphenylsilsesquioxane or phenyl silicone,siloxane,C[Si](O[Si](C)(c1ccccc1)O)(c1ccccc1)OC,phenyl ?silicone
+carboxymethyl cellulose,cellulose ether,OC(=O)COCC1OC(OC)C(O)C(O)C1OC,^cmc$|carboxymethyl
+cellulose acetate butyrate,cellulose ester,CC(=O)OCC1OC(OC)C(OC(=O)CCC)C(O)C1OC,butyrate
+alginate,polysaccharide,OC(=O)C1OC(OC)C(O)C(O)C1OC,^alginate$
+pullulan or dextran,polysaccharide,COCC1OC(OC)C(O)C(O)C1O,pullulan|dextran
+PEKK,high-performance,COc1ccc(cc1)C(=O)c1ccc(cc1)C(=O)c1ccc(OC)cc1,^pekk$
+polyamide-imide,high-performance,CNC(=O)c1ccc2C(=O)N(C)C(=O)c2c1,amide-imide
+polybenzimidazole,high-performance,c1ccc(cc1)-c1nc2cc(ccc2[nH]1)-c1ccc2[nH]cnc2c1,benzimidazole
+parylene,high-performance,CCc1ccc(CCc2ccc(CC)cc2)cc1,parylene
+melamine-formaldehyde resin,amino resin,CNc1nc(NC)nc(NCOC)n1,melamine
+urea-formaldehyde resin,amino resin,CNC(=O)NCNC(=O)NCO,urea-form
+polyaniline,conducting polymer,Nc1ccc(Nc2ccc(NC)cc2)cc1,polyaniline
+polypyrrole,conducting polymer,c1cc([nH]c1)-c1ccc([nH]1)-c1ccc[nH]1,polypyrrole
+PEDOT,conducting polymer,C1COc2c(O1)csc2-c1scc2OCCOc12,^pedot
+polythiophene (P3HT),conducting polymer,CCCCCCc1cc(sc1)-c1cc(CCCCCC)cs1,^p3ht$
+polyethylenimine,polyamine,CCNCCNCCNC,ethylenimine
