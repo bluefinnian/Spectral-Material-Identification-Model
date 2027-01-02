@@ -726,6 +726,24 @@
   "same": 228,
   "compared": 235
  },
+ "metals": {
+  "patterns": 305,
+  "deposits": 90,
+  "same": 610,
+  "compared": 610,
+  "alone": {
+   "patterns": 192,
+   "deposits": 68,
+   "named": 0.9323,
+   "right_when_named": 0.9832
+  },
+  "elements": {
+   "patterns": 156,
+   "deposits": 56,
+   "named": 0.9423,
+   "right_when_named": 0.9932
+  }
+ },
  "form": {
   "rotation": {
    "cases": 49,

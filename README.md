@@ -80,6 +80,7 @@ python -m share.chiral share/web/data                 # mirror-image forms: tabl
 python -m share.nmr fit; python -m share.nmr export share/web/data; python -m share.nmr check share/web/data     # NMR shifts, ten minutes; needs rdkit
 python -m share.advice share/web/data                 # what the other spectrum is worth, for the next-test suggestion
 python -m share.eds share/web/data                    # X-ray lines for raw EDS spectra, and the page's reader against agents/eds.py; needs xraylib
+python -m share.metals share/web/data                 # metal cells for powder patterns, and the page's reader against ident/alloy.py; ten minutes the first time
 python -m share.laboratories                          # every laboratory left out in turn
 python -m share.scorecard share/web/data              # the figures the page shows
 python -m share.page share/web/data                   # the list of sources
@@ -87,6 +88,8 @@ python -m share.check share/web/data                  # the page's engine agains
 ```
 
 The page also tells L from D (`share/web/chiral.js`, a port of `ident/chiral.py` that gives the same answer on 4,235 of 4,235 test questions): an optical rotation, a circular dichroism curve or the peaks of a chiral column. Raman optical activity, a structure as SMILES and your own reference curve are read by the command line only.
+
+A powder pattern of a metal gives its structure, cell and alloy families (`share/web/metals.js`, a port of `ident/alloy.py`; same answer in 610 of 610 runs on 305 measured patterns), and with the elements also martensite and omega (`ident/special.py`). Compounds, nickel-titanium martensite and phase amounts are read by the command line only.
 
 A raw EDS spectrum (.msa) gives elements (`share/web/eds.js`, a port of `agents/eds.py` and `ident/eds_file.py`). On 235 measured NIST spectra the page and the Python tool gave the same elements for 228; the others differ in a weak element, and in one case in a strong one. Only the names are used, not the amounts.
 

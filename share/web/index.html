@@ -62,6 +62,7 @@
     <dt>NMR</dt><dd>13C or 1H shifts in ppm: typed, as a peak list, or pasted as the line from a paper. Letters for the splitting, such as d or q, help with 1H. A raw spectrum is not read.</dd>
     <dt>Composition</dt><dd>Elements, with amounts if known, in weight or atomic %. Or a result table from XRF, LIBS, spark emission or EDS, as CSV, text or Excel. Of raw spectra only EDS is read, as an .msa file: it gives the elements, without amounts. Structures and molecules without a known element are left out. Minor amounts, below 5 %, are not required of them.</dd>
     <dt>Biological material</dt><dd>Choose it if the sample is a protein, sugar, fat, nucleic acid, or a material such as wood, silk, leather or bone. The infrared, Raman, DSC and TGA lists then hold only biological materials, and a sample that reads as something else is reported as such. Crystal structures, molecules and alloys are not narrowed.</dd>
+    <dt>Metal or alloy</dt><dd>Choose it if the sample is a metal. The pattern then gives the structure (fcc, bcc, hcp or tin), the size of the cell and the alloy families that share it. With the elements it also looks for titanium and steel martensite, and for omega in titanium, zirconium and hafnium alloys. It is used without asking when the list of elements is complete and can only be a metal.</dd>
     <dt>Mirror-image form</dt><dd>The molecule, by name or InChIKey, and one of these: an optical rotation at the sodium line (589 nm) with its solvent, a circular dichroism curve in nm, a vibrational circular dichroism curve in cm⁻¹, or the peak areas of a chiral column with the time of a pure standard.</dd>
     <dt>Instrument</dt><dd>Sets the measuring error and the elements that cannot be seen, such as carbon by XRF. The errors for EDS and ICP are assumptions.</dd>
     <dt>Nothing else</dt><dd>Choose it when the list is complete. Any element not listed then counts as absent.</dd>
@@ -72,6 +73,7 @@
     <dt>Blends</dt><dd>Mixtures and filled plastics were not taught. At best the main part is found.</dd>
     <dt>Dark samples</dt><dd>Carbon black and fluorescent dyes can hide the Raman signal.</dd>
     <dt>Close relatives</dt><dd>HDPE and LDPE are separated only when a DSC melting point is added, as are nylon 6 and nylon 66. ASA is often read as ABS.</dd>
+    <dt>Metal phases</dt><dd>Steel martensite was tested on simulated patterns only. Omega was found in 7 of 24 measured patterns that hold it, so not seeing it does not rule it out. Compounds such as sigma or titanium aluminide, nickel-titanium martensite and phase amounts need the command line.</dd>
     <dt>DSC alone</dt><dd>A shortlist only. PVC and polyurethane, which hardly melt, are missed.</dd>
     <dt>TGA alone</dt><dd>Names hydrated cement only, when its calcium hydroxide step shows. Plastics and cellulose get a shortlist.</dd>
     <dt>Molecules</dt><dd>Only molecules on file can be found. Isomers are the most common mistake. The GC-MS library is small. NMR is for pure molecules in solution. Its lists were read from papers by software, and about 1 in 50 belongs to another molecule.</dd>
@@ -107,6 +109,9 @@
   <h3 class="sub">What to measure next</h3>
   <table class="stack" id="advice"></table>
   <p class="note">The estimate is the one shown with the suggestion. On these held-out cases it was too low.</p>
+  <h3 class="sub">Metals by powder XRD</h3>
+  <table class="stack" id="lattice"></table>
+  <p class="note">Right means the main structure: fcc, bcc, hcp or tin. At most four patterns of each data set are counted, because many are near copies. The method was adjusted on some of these patterns, so this is not an unseen test.</p>
   <h3 class="sub">Alloy grades by composition</h3>
   <table class="stack" id="grades"></table>
   <p class="note">The measured alloys are not an unseen test: they helped to set the error ranges and the allowance for small residuals. The simulated compositions are drawn within the limits of each grade.</p>
@@ -131,6 +136,7 @@
 <script src="chiral.js"></script>
 <script src="nmr.js"></script>
 <script src="eds.js"></script>
+<script src="metals.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

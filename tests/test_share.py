@@ -241,3 +241,26 @@ def test_the_page_reads_elements_from_a_raw_eds_spectrum(tmp_path):
     want = eds_file.identify(f)
     assert is_eds and not loss and not other and got["kv"] == 20 and not got["assumed"]
     assert got["sure"] == want["sure"] and {"Fe", "S"} <= set(got["sure"]) and sorted(got["maybe"]) == sorted(want["maybe"])
+
+
+def test_the_page_reads_metals_and_their_special_phases_as_the_tool_does(tmp_path):
+    import numpy as np
+    from ident import alloy, special
+    def draw(lines):
+        x = np.arange(20, 110, .02); y = np.full(len(x), 20.)
+        for t, h in lines:
+            y += 1000 * h * (.5 * np.exp(-np.log(2) * ((x - t) / .12) ** 2) + .5 / (1 + ((x - t) / .12) ** 2))
+        return x.tolist(), y.tolist()
+    def cell(kind, a, c=np.nan):
+        t = alloy.angle(alloy.spacing(kind, a, c), 1.5418, 0.); return [(u, h) for u, h in zip(t, alloy.LINES[kind][1]) if np.isfinite(u)]
+    beta = cell("bcc", 3.285)
+    ask = [(cell("fcc", 3.6), None), (cell("fcc", 4.05) + cell("hcp", 2.95, 4.685), ["Al", "Ti"]), (cell("tetra", 2.862, 2.862 * 1.05), ["Fe", "C"]), (cell("orth", 3.10, 4.90), ["Ti", "Nb"]), (beta + [(t, .06 * h) for d, h in special.OMEGA if np.isfinite(t := alloy.angle(np.array([d * 3.285]), 1.5418, 0.)[0]) and t > 20], ["Ti", "Nb"]), (beta, ["Ti", "Nb"])]
+    Q = [dict(zip("xy", draw(l)), el=el) for l, el in ask]; (tmp_path / "q.json").write_text(json.dumps(Q))
+    js = "const fs=require('fs'),[,w,f]=process.argv;require(w+'/metals.js');const M=new Metals(JSON.parse(fs.readFileSync(w+'/data/metals.json')));console.log(JSON.stringify([JSON.parse(fs.readFileSync(f)).map(q=>M.identify(q.x,q.y,1.54184,q.el&&new Set(q.el))),Metals.isMetal({Fe:null,C:null}),Metals.isMetal({Mg:null,O:null}),Metals.isMetal({Ti:null,C:null})]))"
+    got, steel, oxide, carbide = json.loads(subprocess.run(["node", "-e", js, str(WEB), str(tmp_path / "q.json")], capture_output=True, text=True, check=True).stdout)
+    assert steel and not oxide and not carbide
+    for q, v in zip(Q, got):
+        want = alloy.identify(q["x"], q["y"], 1.5418, q["el"])
+        assert (v["answer"] or "ABSTAIN") == want["answer"] and [s["kind"] for s in v["special"]] == [s["kind"] for s in want["special"]]
+        assert [p["structure"] for p in v["phases"]] == [p["structure"] for p in want["phases"]] and np.allclose([p["a"] for p in v["phases"]], [p["a"] for p in want["phases"]], atol=3e-4)
+    assert [[s["kind"] for s in v["special"]] for v in got[2:]] == [["martensite"], ["martensite"], ["omega"], []]
